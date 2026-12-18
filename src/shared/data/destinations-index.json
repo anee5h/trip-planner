@@ -10465,8 +10465,8 @@
       "Travel Hub",
       "City Hub"
     ],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chigasaki_City_Hall_20170721.JPG/3840px-Chigasaki_City_Hall_20170721.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chigasaki_City_Hall_20170721.JPG/3840px-Chigasaki_City_Hall_20170721.JPG",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg/1920px-Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg/1920px-Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg",
     "description": "A relaxed Shonan coastal resort city known for Southern Beach Chigasaki, Eboshi Rock views, and surf culture.",
     "highlights": [
       "Southern Beach Chigasaki",
@@ -10601,9 +10601,9 @@
     "municipalityId": "Kanagawa:chigasaki",
     "imageMetadata": {
       "source": "Wikimedia Commons",
-      "license": "CC0",
-      "attribution": "Waka77",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chigasaki_City_Hall_20170721.JPG"
+      "license": "CC BY 4.0",
+      "attribution": "Makoto_Lab",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg"
     },
     "transportMetadata": {
       "method": "legacy-fallback",
@@ -103981,7 +103981,7 @@
       "History",
       "Food"
     ],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Utsunomiya_montage.jpg/250px-Utsunomiya_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
     "totalTripHours": 10,
     "walkingMin": 50,
     "indoorPercent": 80,
@@ -104022,7 +104022,7 @@
       "rainFriendly": 8,
       "walkingIntensity": 5
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Utsunomiya_montage.jpg/250px-Utsunomiya_montage.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
     "transportOptions": {
       "train": 100,
       "car": 150
@@ -104150,6 +104150,12 @@
       "detail": "Canonical arrival Utsunomiya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "attribution": "Abasaa",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utsunomiya_Oya-ji_Temple.JPG"
     }
   },
   {
@@ -217037,12 +217043,12 @@
         "openingHours": "開館時間・休館日は変更される場合があるため、訪問前に公式案内をご確認ください。"
       }
     },
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg/1280px-Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg",
     "imageMetadata": {
       "source": "Wikimedia Commons",
       "license": "CC BY-SA 3.0",
-      "attribution": "Jnn, CC BY-SA 3.0, via Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg"
+      "attribution": "Japan Maik",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirakata_Park.jpg"
     },
     "transportOptions": {},
     "localAccessModes": [
@@ -217259,7 +217265,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg"
   },
   {
     "id": "ghibli-park-nagakute",
@@ -245123,13 +245130,12 @@
       "Kiryu",
       "Gunma"
     ],
-    "heroImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Watarase_Keikoku_Railway_banner_Scenery_in_Midori_City.jpg?width=1280",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG",
     "imageMetadata": {
-      "source": "wikimedia-commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watarase_Keikoku_Railway_banner_Scenery_in_Midori_City.jpg",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Raita Futo, cropped by Tmv",
-      "verifiedAt": "2026-08-31"
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "attribution": "Taketarou",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KiryuStationWataraseLine.JPG"
     },
     "coordinates": {
       "lat": 36.4113225,
@@ -245321,7 +245327,8 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG"
   },
   {
     "id": "eiheiji-temple",
@@ -246644,11 +246651,10 @@
     "collections": [],
     "relationships": {},
     "imageMetadata": {
-      "source": "Wikimedia Commons / Wikipedia",
-      "license": "CC-BY-SA / Public Domain",
-      "attribution": "Lead photograph of Wajima Morning Market via Wikipedia/Wikimedia Commons",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Wajima,_Ishikawa",
-      "url": null
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Asturio Cantabrio",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wajima_Asaichi_ac_(10).jpg"
     },
     "scoreMetadata": {
       "state": "estimated",
@@ -246662,8 +246668,8 @@
       },
       "noteKey": "destination.scoreEstimatedNote"
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wajima_City_Hall.jpg/1280px-Wajima_City_Hall.jpg",
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wajima_City_Hall.jpg/1280px-Wajima_City_Hall.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg",
     "admission": {
       "state": "not_applicable",
       "provenance": "verified_source",
@@ -246695,7 +246701,11 @@
       11,
       12
     ],
-    "bestSeason": "All Year (indoor)"
+    "bestSeason": "All Year (indoor)",
+    "heroImageSubject": {
+      "en": "Wajima Morning Market, before the January 2024 earthquake",
+      "ja": "輪島朝市（2024年1月の地震前）"
+    }
   },
   {
     "id": "toyama-city",
@@ -246915,11 +246925,10 @@
       ]
     },
     "imageMetadata": {
-      "source": "Wikimedia Commons / Wikipedia",
-      "license": "CC-BY-SA / Public Domain",
-      "attribution": "Lead photograph of Himi via Wikipedia/Wikimedia Commons",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Himi,_Toyama",
-      "url": null
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "kiwa dokokano",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kubo,_Himi,_Toyama_Prefecture_935-0024,_Japan_-_panoramio_(63).jpg"
     },
     "scoreMetadata": {
       "state": "estimated",
@@ -246933,8 +246942,8 @@
       },
       "noteKey": "destination.scoreEstimatedNote"
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Himi_city_hall.jpg/1280px-Himi_city_hall.jpg",
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Himi_city_hall.jpg/1280px-Himi_city_hall.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg/1920px-Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg/1920px-Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg",
     "admission": {
       "state": "not_applicable",
       "provenance": "verified_source",
@@ -247410,11 +247419,10 @@
       ]
     },
     "imageMetadata": {
-      "source": "Wikimedia Commons / Wikipedia",
-      "license": "CC-BY-SA / Public Domain",
-      "attribution": "Lead photograph of Kumano Kodo via Wikipedia/Wikimedia Commons",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kumano_Kodō",
-      "url": null
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "attribution": "Zairon",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg"
     },
     "scoreMetadata": {
       "state": "estimated",
@@ -247428,8 +247436,8 @@
       },
       "noteKey": "destination.scoreEstimatedNote"
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Map_Kumano_Kodo.png",
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/da/Map_Kumano_Kodo.png",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg/1920px-Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg/1920px-Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg",
     "admission": {
       "state": "not_applicable",
       "provenance": "verified_source",

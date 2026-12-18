@@ -71,11 +71,10 @@
     "nearbyDestinationIds": ["owase", "kumano-city"]
   },
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Kumano Kodo via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Kumano_Kodō",
-    "url": null
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "Zairon",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg"
   },
   "scoreMetadata": {
     "state": "estimated",
@@ -89,8 +88,8 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Map_Kumano_Kodo.png",
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/da/Map_Kumano_Kodo.png",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg/1920px-Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg/1920px-Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg",
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",

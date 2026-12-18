@@ -85,11 +85,10 @@
   "collections": [],
   "relationships": {},
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Wajima Morning Market via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Wajima,_Ishikawa",
-    "url": null
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Asturio Cantabrio",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wajima_Asaichi_ac_(10).jpg"
   },
   "scoreMetadata": {
     "state": "estimated",
@@ -103,8 +102,8 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wajima_City_Hall.jpg/1280px-Wajima_City_Hall.jpg",
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wajima_City_Hall.jpg/1280px-Wajima_City_Hall.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg",
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",
@@ -123,5 +122,9 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
   },
   "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-  "bestSeason": "All Year (indoor)"
+  "bestSeason": "All Year (indoor)",
+  "heroImageSubject": {
+    "en": "Wajima Morning Market, before the January 2024 earthquake",
+    "ja": "輪島朝市（2024年1月の地震前）"
+  }
 }

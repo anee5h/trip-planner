@@ -57,12 +57,12 @@
       "openingHours": "開館時間・休館日は変更される場合があるため、訪問前に公式案内をご確認ください。"
     }
   },
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg/1280px-Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg",
   "imageMetadata": {
     "source": "Wikimedia Commons",
     "license": "CC BY-SA 3.0",
-    "attribution": "Jnn, CC BY-SA 3.0, via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg"
+    "attribution": "Japan Maik",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirakata_Park.jpg"
   },
   "transportOptions": {},
   "localAccessModes": ["train", "bus"],
@@ -274,5 +274,6 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg"
 }

@@ -68120,6 +68120,827 @@
         }
       ],
       "sources": []
+    },
+    {
+      "id": "kai-553-hero-photos-round-2",
+      "sequence": 40,
+      "date": "2026-12-18",
+      "title": "KAI-553 replace the last 7 montage, map, banner and town hall hero photos that had a good replacement",
+      "baseCommit": "58679265946e55115cda5a6843716ad6f3b2d0c2",
+      "pr": {
+        "label": "KAI-553",
+        "status": "Open",
+        "url": null
+      },
+      "reason": "Seven heroes still showed a city hall or school, a route map, a montage or a website banner crop. Each is replaced by a Commons photo of the place with recorded licence and author. The Wajima Morning Market photo is from July 2022, before the January 2024 earthquake, and heroImageSubject says so.",
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated destination detail files, destinations-index.lite.json and destination-relationships.json.",
+          "npm run validate-all -- --profile deterministic reports 0 errors and 0 hero file-name warnings.",
+          "npm run audit:kai-306 passed after adding this maintenance ledger entry."
+        ],
+        "manual": [
+          "Each file sits in a Commons category for the right place (for example Beaches of Chigasaki, Views of Toyama Bay with Tateyama Mountains from Himi, Oya-ji, Nachi Falls, Hirakata Park, Watarase Keikoku Railway Wa 89-300).",
+          "The Wajima photo was taken in 2022-07 per Commons metadata; the new English and Japanese photo subject text needs native review."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "7368bbebb4fa591980a8ab5487e0d8439722d1f49a9c19ed7c34c776b0fd9cd3",
+      "afterCanonicalSha256": "32958c6ebdd6498e75b5dd31ae6c197286ef56bc3c104dad1c8004ad6f242df3",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Hirakata_Park.jpg",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:KiryuStationWataraseLine.JPG",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Kubo,_Himi,_Toyama_Prefecture_935-0024,_Japan_-_panoramio_(63).jpg",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Utsunomiya_Oya-ji_Temple.JPG",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Wajima_Asaichi_ac_(10).jpg",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "records": [
+        {
+          "id": "chigasaki-city",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chigasaki_City_Hall_20170721.JPG/3840px-Chigasaki_City_Hall_20170721.JPG",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg/1920px-Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chigasaki_City_Hall_20170721.JPG/3840px-Chigasaki_City_Hall_20170721.JPG",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg/1920px-Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC0",
+              "afterPresent": true,
+              "after": "CC BY 4.0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Waka77",
+              "afterPresent": true,
+              "after": "Makoto_Lab"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/File:Chigasaki_City_Hall_20170721.JPG",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg"
+            }
+          ]
+        },
+        {
+          "id": "utsunomiya-oya",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Utsunomiya_montage.jpg/250px-Utsunomiya_montage.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "tags",
+                "coordinates",
+                "comfort",
+                "image",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "bestSeason",
+                "weatherDependence",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "tags",
+                "coordinates",
+                "comfort",
+                "image",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "bestSeason",
+                "weatherDependence",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "imageMetadata"
+              ]
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Utsunomiya_montage.jpg/250px-Utsunomiya_montage.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG"
+            },
+            {
+              "path": ["imageMetadata"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "source": "Wikimedia Commons",
+                "license": "Public domain",
+                "attribution": "Abasaa",
+                "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utsunomiya_Oya-ji_Temple.JPG"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hirakata-park",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg/1280px-Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg",
+              "beforeParentKeys": [
+                "id",
+                "officialWebsite",
+                "officialWebsiteRequirement",
+                "name",
+                "nameJa",
+                "aliases",
+                "municipalityId",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "importance",
+                "coordinates",
+                "location",
+                "categories",
+                "tags",
+                "description",
+                "highlights",
+                "content",
+                "heroImage",
+                "imageMetadata",
+                "transportOptions",
+                "localAccessModes",
+                "localAccessUnestimated",
+                "transportMetadata",
+                "recommendedVisitHours",
+                "durationMetadata",
+                "ratings",
+                "ratingsSchemaVersion",
+                "ratingMetadata",
+                "seasonMetadata",
+                "crowdMetadata",
+                "reservation",
+                "parking",
+                "notes",
+                "notesJa",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "editorial",
+                "addedAt",
+                "walkingMin",
+                "walkingIntensity",
+                "walkingMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "officialWebsite",
+                "officialWebsiteRequirement",
+                "name",
+                "nameJa",
+                "aliases",
+                "municipalityId",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "importance",
+                "coordinates",
+                "location",
+                "categories",
+                "tags",
+                "description",
+                "highlights",
+                "content",
+                "heroImage",
+                "imageMetadata",
+                "transportOptions",
+                "localAccessModes",
+                "localAccessUnestimated",
+                "transportMetadata",
+                "recommendedVisitHours",
+                "durationMetadata",
+                "ratings",
+                "ratingsSchemaVersion",
+                "ratingMetadata",
+                "seasonMetadata",
+                "crowdMetadata",
+                "reservation",
+                "parking",
+                "notes",
+                "notesJa",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "editorial",
+                "addedAt",
+                "walkingMin",
+                "walkingIntensity",
+                "walkingMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "image"
+              ]
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Jnn, CC BY-SA 3.0, via Wikimedia Commons",
+              "afterPresent": true,
+              "after": "Japan Maik"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/File:Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Hirakata_Park.jpg"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg"
+            }
+          ]
+        },
+        {
+          "id": "watarase-keikoku-railway",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/Special:FilePath/Watarase_Keikoku_Railway_banner_Scenery_in_Midori_City.jpg?width=1280",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "officialWebsite",
+                "officialWebsiteRequirement",
+                "municipalityId",
+                "kind",
+                "role",
+                "placeType",
+                "importance",
+                "prefecture",
+                "region",
+                "categories",
+                "tags",
+                "heroImage",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "content",
+                "admission",
+                "transportOptions",
+                "localAccessModes",
+                "localAccessUnestimated",
+                "localTransport",
+                "recommendedVisitHours",
+                "ratings",
+                "ratingsSchemaVersion",
+                "ratingMetadata",
+                "collections",
+                "relationships",
+                "editorial",
+                "addedAt",
+                "status",
+                "travelEstimate",
+                "seasonMetadata",
+                "walkingMin",
+                "walkingIntensity",
+                "walkingMetadata",
+                "scoreMetadata"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "officialWebsite",
+                "officialWebsiteRequirement",
+                "municipalityId",
+                "kind",
+                "role",
+                "placeType",
+                "importance",
+                "prefecture",
+                "region",
+                "categories",
+                "tags",
+                "heroImage",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "content",
+                "admission",
+                "transportOptions",
+                "localAccessModes",
+                "localAccessUnestimated",
+                "localTransport",
+                "recommendedVisitHours",
+                "ratings",
+                "ratingsSchemaVersion",
+                "ratingMetadata",
+                "collections",
+                "relationships",
+                "editorial",
+                "addedAt",
+                "status",
+                "travelEstimate",
+                "seasonMetadata",
+                "walkingMin",
+                "walkingIntensity",
+                "walkingMetadata",
+                "scoreMetadata",
+                "image"
+              ]
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "wikimedia-commons",
+              "afterPresent": true,
+              "after": "Wikimedia Commons",
+              "beforeParentKeys": [
+                "source",
+                "sourceUrl",
+                "license",
+                "attribution",
+                "verifiedAt"
+              ],
+              "afterParentKeys": [
+                "source",
+                "license",
+                "attribution",
+                "sourceUrl"
+              ]
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/File:Watarase_Keikoku_Railway_banner_Scenery_in_Midori_City.jpg",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:KiryuStationWataraseLine.JPG"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC BY-SA 4.0",
+              "afterPresent": true,
+              "after": "Public domain"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Raita Futo, cropped by Tmv",
+              "afterPresent": true,
+              "after": "Taketarou"
+            },
+            {
+              "path": ["imageMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["image"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG"
+            }
+          ]
+        },
+        {
+          "id": "wajima-morning-market",
+          "changes": [
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons / Wikipedia",
+              "afterPresent": true,
+              "after": "Wikimedia Commons",
+              "beforeParentKeys": [
+                "source",
+                "license",
+                "attribution",
+                "sourceUrl",
+                "url"
+              ],
+              "afterParentKeys": [
+                "source",
+                "license",
+                "attribution",
+                "sourceUrl"
+              ]
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC-BY-SA / Public Domain",
+              "afterPresent": true,
+              "after": "CC BY-SA 4.0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Lead photograph of Wajima Morning Market via Wikipedia/Wikimedia Commons",
+              "afterPresent": true,
+              "after": "Asturio Cantabrio"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://en.wikipedia.org/wiki/Wajima,_Ishikawa",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Wajima_Asaichi_ac_(10).jpg"
+            },
+            {
+              "path": ["imageMetadata", "url"],
+              "beforePresent": true,
+              "before": null,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wajima_City_Hall.jpg/1280px-Wajima_City_Hall.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "kind",
+                "role",
+                "placeType",
+                "prefecture",
+                "region",
+                "categories",
+                "tags",
+                "coordinates",
+                "municipalityId",
+                "status",
+                "ratings",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "season",
+                "seasonMetadata",
+                "durationMetadata",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "weatherDependence",
+                "transportOptions",
+                "transportMetadata",
+                "travelEstimate",
+                "reservation",
+                "parking",
+                "officialWebsite",
+                "businessHours",
+                "openingHoursMetadata",
+                "description",
+                "notes",
+                "highlights",
+                "collections",
+                "relationships",
+                "imageMetadata",
+                "scoreMetadata",
+                "image",
+                "heroImage",
+                "admission",
+                "localTransport",
+                "bestMonths",
+                "bestSeason"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "kind",
+                "role",
+                "placeType",
+                "prefecture",
+                "region",
+                "categories",
+                "tags",
+                "coordinates",
+                "municipalityId",
+                "status",
+                "ratings",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "season",
+                "seasonMetadata",
+                "durationMetadata",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "weatherDependence",
+                "transportOptions",
+                "transportMetadata",
+                "travelEstimate",
+                "reservation",
+                "parking",
+                "officialWebsite",
+                "businessHours",
+                "openingHoursMetadata",
+                "description",
+                "notes",
+                "highlights",
+                "collections",
+                "relationships",
+                "imageMetadata",
+                "scoreMetadata",
+                "image",
+                "heroImage",
+                "admission",
+                "localTransport",
+                "bestMonths",
+                "bestSeason",
+                "heroImageSubject"
+              ]
+            },
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wajima_City_Hall.jpg/1280px-Wajima_City_Hall.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg"
+            },
+            {
+              "path": ["heroImageSubject"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "en": "Wajima Morning Market, before the January 2024 earthquake",
+                "ja": "輪島朝市（2024年1月の地震前）"
+              }
+            }
+          ]
+        },
+        {
+          "id": "himi",
+          "changes": [
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons / Wikipedia",
+              "afterPresent": true,
+              "after": "Wikimedia Commons",
+              "beforeParentKeys": [
+                "source",
+                "license",
+                "attribution",
+                "sourceUrl",
+                "url"
+              ],
+              "afterParentKeys": [
+                "source",
+                "license",
+                "attribution",
+                "sourceUrl"
+              ]
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC-BY-SA / Public Domain",
+              "afterPresent": true,
+              "after": "CC BY-SA 3.0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Lead photograph of Himi via Wikipedia/Wikimedia Commons",
+              "afterPresent": true,
+              "after": "kiwa dokokano"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://en.wikipedia.org/wiki/Himi,_Toyama",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Kubo,_Himi,_Toyama_Prefecture_935-0024,_Japan_-_panoramio_(63).jpg"
+            },
+            {
+              "path": ["imageMetadata", "url"],
+              "beforePresent": true,
+              "before": null,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Himi_city_hall.jpg/1280px-Himi_city_hall.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg/1920px-Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg"
+            },
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Himi_city_hall.jpg/1280px-Himi_city_hall.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg/1920px-Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg"
+            }
+          ]
+        },
+        {
+          "id": "kumano-kodo",
+          "changes": [
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons / Wikipedia",
+              "afterPresent": true,
+              "after": "Wikimedia Commons",
+              "beforeParentKeys": [
+                "source",
+                "license",
+                "attribution",
+                "sourceUrl",
+                "url"
+              ],
+              "afterParentKeys": [
+                "source",
+                "license",
+                "attribution",
+                "sourceUrl"
+              ]
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC-BY-SA / Public Domain",
+              "afterPresent": true,
+              "after": "CC BY 4.0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Lead photograph of Kumano Kodo via Wikipedia/Wikimedia Commons",
+              "afterPresent": true,
+              "after": "Zairon"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://en.wikipedia.org/wiki/Kumano_Kodō",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg"
+            },
+            {
+              "path": ["imageMetadata", "url"],
+              "beforePresent": true,
+              "before": null,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/d/da/Map_Kumano_Kodo.png",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg/1920px-Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg"
+            },
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/d/da/Map_Kumano_Kodo.png",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg/1920px-Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

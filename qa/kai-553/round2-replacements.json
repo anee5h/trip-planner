@@ -1,0 +1,178 @@
+{
+  "ticket": "KAI-553",
+  "date": "2026-12-18",
+  "follows": [
+    "qa/kai-553/hero-replacements.json",
+    "qa/kai-553/unsplash-replacements.json"
+  ],
+  "note": "Round 2. Candidates came from Commons searches that skip montage, banner, map, logo and town hall file names, landscape files of at least 1600 px. Photo choice was by eye, then each file was checked against its Commons categories and description.",
+  "stillPending": {
+    "koriyama-city": "only weak matches found",
+    "oki-islands": "Commons results were information boards and dance photos; the earlier Unsplash candidate had no location"
+  },
+  "changes": [
+    {
+      "id": "chigasaki-city",
+      "name": "Chigasaki City",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chigasaki_City_Hall_20170721.JPG/3840px-Chigasaki_City_Hall_20170721.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "Waka77",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chigasaki_City_Hall_20170721.JPG"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg/1920px-Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "attribution": "Makoto_Lab",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "utsunomiya-oya",
+      "name": "Utsunomiya & Oya",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Utsunomiya_montage.jpg/250px-Utsunomiya_montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "Public domain",
+          "attribution": "Abasaa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utsunomiya_Oya-ji_Temple.JPG"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "hirakata-park",
+      "name": "Hirakata Park",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg/1280px-Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Jnn, CC BY-SA 3.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Japan Maik",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirakata_Park.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "watarase-keikoku-railway",
+      "name": "Watarase Keikoku Railway",
+      "before": {
+        "heroImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Watarase_Keikoku_Railway_banner_Scenery_in_Midori_City.jpg?width=1280",
+        "imageMetadata": {
+          "source": "wikimedia-commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watarase_Keikoku_Railway_banner_Scenery_in_Midori_City.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Raita Futo, cropped by Tmv",
+          "verifiedAt": "2026-08-31"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "Public domain",
+          "attribution": "Taketarou",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KiryuStationWataraseLine.JPG"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "wajima-morning-market",
+      "name": "Wajima Morning Market",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wajima_City_Hall.jpg/1280px-Wajima_City_Hall.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Wajima Morning Market via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Wajima,_Ishikawa",
+          "url": null
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Asturio Cantabrio",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wajima_Asaichi_ac_(10).jpg"
+        },
+        "heroImageSubject": {
+          "en": "Wajima Morning Market, before the January 2024 earthquake",
+          "ja": "輪島朝市（2024年1月の地震前）"
+        }
+      }
+    },
+    {
+      "id": "himi",
+      "name": "Himi",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Himi_city_hall.jpg/1280px-Himi_city_hall.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Himi via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Himi,_Toyama",
+          "url": null
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg/1920px-Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "kiwa dokokano",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kubo,_Himi,_Toyama_Prefecture_935-0024,_Japan_-_panoramio_(63).jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "kumano-kodo",
+      "name": "Kumano Kodo",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/da/Map_Kumano_Kodo.png",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Kumano Kodo via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kumano_Kodō",
+          "url": null
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg/1920px-Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "attribution": "Zairon",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg"
+        },
+        "heroImageSubject": null
+      }
+    }
+  ]
+}
