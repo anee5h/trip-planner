@@ -13,7 +13,7 @@
   "description": "The capital of Fukushima Prefecture, set in a basin between mountain ranges and known for fruit growing and onsen districts.",
   "highlights": ["Fruit orchards", "Iizaka Onsen", "Azuma Mountains"],
   "tags": ["City", "Onsen", "Nature"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/34/Fukushima_Montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Fukushima_City_with_a_view_of_Fukushima_Station.jpg/1920px-Fukushima_City_with_a_view_of_Fukushima_Station.jpg",
   "role": "hub",
   "placeType": "hub",
   "kind": "city",
@@ -162,5 +162,12 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Fukushima_City_with_a_view_of_Fukushima_Station.jpg/1920px-Fukushima_City_with_a_view_of_Fukushima_Station.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Purplepumpkins",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukushima_City_with_a_view_of_Fukushima_Station.jpg"
   }
 }

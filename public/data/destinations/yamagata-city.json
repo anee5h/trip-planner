@@ -13,7 +13,7 @@
   "description": "The capital of Yamagata Prefecture, a gateway to Yamadera and the Zao mountain area.",
   "highlights": ["Kajo Park", "Yamadera access", "Yamagata food culture"],
   "tags": ["City", "Culture", "Nature"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Yamagata_Montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bunshokan%2C_Yamagata_20170401-3.jpg/1280px-Bunshokan%2C_Yamagata_20170401-3.jpg",
   "role": "hub",
   "placeType": "hub",
   "kind": "city",
@@ -178,5 +178,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bunshokan%2C_Yamagata_20170401-3.jpg/1280px-Bunshokan%2C_Yamagata_20170401-3.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Suicasmo",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunshokan,_Yamagata_20170401-3.jpg"
+  },
+  "heroImageSubject": {
+    "en": "Yamagata Bunshokan",
+    "ja": "山形県郷土館文翔館"
   }
 }

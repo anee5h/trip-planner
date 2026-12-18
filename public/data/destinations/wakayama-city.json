@@ -7,8 +7,8 @@
   "prefecture": "Wakayama",
   "region": "Kansai",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wakayama_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wakayama_montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Wakanoura_viewed_from_Mount_Takozushi.jpg/1920px-Wakanoura_viewed_from_Mount_Takozushi.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Wakanoura_viewed_from_Mount_Takozushi.jpg/1920px-Wakanoura_viewed_from_Mount_Takozushi.jpg",
   "description": "Coastal castle city famous for Wakayama Castle, Kuroshio Seafood Market, and Wakayama ramen.",
   "highlights": ["Explore Wakayama City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -183,5 +183,15 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wakayama_(city)",
   "wikipediaPageId": 6792871,
-  "wikidataId": "Q200747"
+  "wikidataId": "Q200747",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Saigen Jiro",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wakanoura_viewed_from_Mount_Takozushi.jpg"
+  },
+  "heroImageSubject": {
+    "en": "Kataonami Beach & Wakanoura Bay",
+    "ja": "片男波海水浴場・和歌の浦"
+  }
 }

@@ -17,7 +17,7 @@
     "Riverfront walks"
   ],
   "tags": ["City", "History", "Food"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Morioka_Montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg/1280px-171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg",
   "role": "hub",
   "placeType": "hub",
   "kind": "city",
@@ -167,5 +167,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg/1280px-171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "663highland",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg"
+  },
+  "heroImageSubject": {
+    "en": "Bank of Iwate Red Brick Building",
+    "ja": "岩手銀行赤レンガ館"
   }
 }

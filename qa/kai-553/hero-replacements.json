@@ -1,0 +1,1722 @@
+{
+  "ticket": "KAI-553",
+  "date": "2026-12-18",
+  "changed": 65,
+  "note": "Audit report and contact sheets are in the private agent context (research/2026-12-18-hero-image-audit). Replacement photos were chosen by eye from thumbnails; licences and authors come from Commons file pages and Unsplash photo data.",
+  "pendingReplacement": [
+    "hamarikyu-gardens",
+    "hirakata-park",
+    "izu",
+    "jogashima",
+    "kisarazu-city",
+    "koriyama-city",
+    "kumano-kodo",
+    "oki-islands",
+    "utsunomiya-oya",
+    "watarase-keikoku-railway"
+  ],
+  "otherUnresolved": {
+    "chigasaki-city": "town hall file (warning); no suitable Commons or Unsplash photo found",
+    "himi": "town hall file (warning); no suitable photo found",
+    "wajima-morning-market": "town hall file (warning); only photos of the January 2024 earthquake damage or the pre-quake market exist, owner to decide",
+    "arita-porcelain-town": "town hall file (warning); Unsplash replacement waits for quota"
+  },
+  "changes": [
+    {
+      "id": "akita-city",
+      "name": "Akita City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Akita_Montage2.jpg",
+        "image": null,
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "水だらけのプール",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akita_Montage2.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Kubota_Castle%2C_Omonogashira-gobansho.jpg/1920px-Kubota_Castle%2C_Omonogashira-gobansho.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Kubota_Castle%2C_Omonogashira-gobansho.jpg/1920px-Kubota_Castle%2C_Omonogashira-gobansho.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "掬茶, CC BY-SA 3.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kubota_Castle,_Omonogashira-gobansho.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Kubota Castle",
+          "ja": "久保田城"
+        }
+      }
+    },
+    {
+      "id": "beppu-city",
+      "name": "Beppu City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Beppu_Montage_2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Beppu_Montage_2.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "水だらけのプール",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beppu_Montage_2.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/180131_Umi-Jigoku.jpg/1920px-180131_Umi-Jigoku.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/180131_Umi-Jigoku.jpg/1920px-180131_Umi-Jigoku.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Totti",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:180131_Umi-Jigoku.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Beppu Hells (Jigoku Meguri)",
+          "ja": "別府地獄めぐり"
+        }
+      }
+    },
+    {
+      "id": "chiba-city",
+      "name": "Chiba City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chiba_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chiba_montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Chiba City via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chiba%20City"
+        }
+      },
+      "after": {
+        "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tiba%20Koen-3.JPG",
+        "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tiba%20Koen-3.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "江戸村のとくぞう",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiba_Koen-3.JPG"
+        },
+        "heroImageSubject": {
+          "en": "Chiba Park",
+          "ja": "千葉公園"
+        }
+      }
+    },
+    {
+      "id": "chiba-yoro-valley",
+      "name": "Yoro Valley",
+      "problem": "Unsplash: generic forest (duplicate)",
+      "before": {
+        "heroImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
+        "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+          "sourceUrl": "https://unsplash.com"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Yoro_Keikoku_01.JPG/1920px-Yoro_Keikoku_01.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Yoro_Keikoku_01.JPG/1920px-Yoro_Keikoku_01.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "Public domain",
+          "attribution": "Abasaa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoro_Keikoku_01.JPG"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "chofu-tokyo",
+      "name": "Chofu City",
+      "problem": "municipal building",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/17/Cyofushiyakusyo.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Cyofushiyakusyo.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Chofu via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chofu"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jindai-ji_in_Chofu%2C_Tokyo_002.jpg/1920px-Jindai-ji_in_Chofu%2C_Tokyo_002.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jindai-ji_in_Chofu%2C_Tokyo_002.jpg/1920px-Jindai-ji_in_Chofu%2C_Tokyo_002.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "掬茶",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jindai-ji_in_Chofu,_Tokyo_002.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Jindaiji Temple",
+          "ja": "深大寺"
+        }
+      }
+    },
+    {
+      "id": "choshi-city",
+      "name": "Choshi City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Choshi_Montage_2.jpg",
+        "image": null,
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "User:Suikotei\nHiroaki Kaneko\nUser:お口チャック\nくろふね\nUser:Xser21\nUser:Σ64\nUser:あばさー",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Choshi_Montage_2.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Byobugaura_01.jpg/1280px-Byobugaura_01.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Byobugaura_01.jpg/1280px-Byobugaura_01.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "attribution": "Σ64, CC BY 3.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Byobugaura_01.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Byobugaura Cliffs",
+          "ja": "屏風ケ浦"
+        }
+      }
+    },
+    {
+      "id": "disneysea",
+      "name": "DisneySea",
+      "problem": "aerial map-like PNG",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Tokyo_Disney_Sea_Aerial_2019.png/330px-Tokyo_Disney_Sea_Aerial_2019.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Tokyo_Disney_Sea_Aerial_2019.png/330px-Tokyo_Disney_Sea_Aerial_2019.png",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Tokyo DisneySea via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tokyo%20DisneySea"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Tokyo_DisneySea-Volcania.jpg/1920px-Tokyo_DisneySea-Volcania.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Tokyo_DisneySea-Volcania.jpg/1920px-Tokyo_DisneySea-Volcania.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 2.5",
+          "attribution": "Okwhatev at en.wikipedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_DisneySea-Volcania.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "fujisawa-city",
+      "name": "Fujisawa City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/22/Fujisawa_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Fujisawa_montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "水だらけのプール",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fujisawa_montage.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Enoshimajinja%20-05.jpg",
+        "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Enoshimajinja%20-05.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Aimaimyi",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enoshimajinja_-05.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Enoshima Shrine",
+          "ja": "江島神社"
+        }
+      }
+    },
+    {
+      "id": "fukuoka-city",
+      "name": "Fukuoka City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fukuoka_City_-_Montage_-_01.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fukuoka_City_-_Montage_-_01.JPG",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Fukuoka_Skyline_of_Seaside_Momochi.jpg/1920px-Fukuoka_Skyline_of_Seaside_Momochi.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Fukuoka_Skyline_of_Seaside_Momochi.jpg/1920px-Fukuoka_Skyline_of_Seaside_Momochi.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Nryate",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukuoka_Skyline_of_Seaside_Momochi.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "fukushima-city",
+      "name": "Fukushima City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/34/Fukushima_Montage.jpg",
+        "image": null,
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Fukushima_City_with_a_view_of_Fukushima_Station.jpg/1920px-Fukushima_City_with_a_view_of_Fukushima_Station.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Fukushima_City_with_a_view_of_Fukushima_Station.jpg/1920px-Fukushima_City_with_a_view_of_Fukushima_Station.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Purplepumpkins",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukushima_City_with_a_view_of_Fukushima_Station.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "funabashi-city",
+      "name": "Funabashi City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Funabashi_montage.jpg/1280px-Funabashi_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Funabashi_montage.jpg/1280px-Funabashi_montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Funabashi-Andersen-Park_33.jpg/1280px-Funabashi-Andersen-Park_33.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Funabashi-Andersen-Park_33.jpg/1280px-Funabashi-Andersen-Park_33.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "attribution": "RuinDig/Yuki Uchida, CC BY 4.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funabashi-Andersen-Park_33.jpg"
+        },
+        "heroImageSubject": {
+          "en": "H.C. Andersen Park",
+          "ja": "ふなばしアンデルセン公園"
+        }
+      }
+    },
+    {
+      "id": "hakodate-city",
+      "name": "Hakodate City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/69/Hakodate_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Hakodate_montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg/3840px-Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg/3840px-Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "attribution": "663highland",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Mount Hakodate Night View",
+          "ja": "函館山"
+        }
+      }
+    },
+    {
+      "id": "hakone-town",
+      "name": "Hakone Town",
+      "problem": "municipal building",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Hakone_Town_Hall.JPG/1920px-Hakone_Town_Hall.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Hakone_Town_Hall.JPG/1920px-Hakone_Town_Hall.JPG",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/1920px-View_of_Mount_Fuji_from_Lake_Ashi.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/1920px-View_of_Mount_Fuji_from_Lake_Ashi.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "Quercus acuta",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_Lake_Ashi.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "hamamatsu-city",
+      "name": "Hamamatsu City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hamamatsu_Montage2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hamamatsu_Montage2.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "水だらけのプール",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Montage2.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1920px-Hamamatsu_Castle%2C_enkei-3.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1920px-Hamamatsu_Castle%2C_enkei-3.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "Saigen Jiro",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Castle,_enkei-3.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "hatsukaichi-city",
+      "name": "Hatsukaichi City",
+      "problem": "unclear file (check)",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Bcxfu75k",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:廿日市市.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg/1280px-Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg/1280px-Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "さかおり, CC BY-SA 4.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Five-Story Pagoda (Gojunoto)",
+          "ja": "五重塔"
+        }
+      }
+    },
+    {
+      "id": "higashiyama-sky-tower-nagoya",
+      "name": "Higashiyama Sky Tower",
+      "problem": "Unsplash: Kyoto photo (duplicate)",
+      "before": {
+        "heroImage": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&q=80&w=1200",
+        "image": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&q=80&w=1200",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+          "sourceUrl": "https://unsplash.com"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sakura_and_Higashiyama_Sky_Tower_-_3.jpg/1280px-Sakura_and_Higashiyama_Sky_Tower_-_3.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sakura_and_Higashiyama_Sky_Tower_-_3.jpg/1280px-Sakura_and_Higashiyama_Sky_Tower_-_3.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "KKPCW",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakura_and_Higashiyama_Sky_Tower_-_3.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "himeji-city",
+      "name": "Himeji City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/67/Himeji_montage2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Himeji_montage2.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "User:Corpse Reviver\nUser:Corpse Reviver\nUser:663highland\nUser:Bgag\nUser:Geofrog\n",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himeji_montage2.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Nikos Kitsakis",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Himeji Castle (White Heron Castle)",
+          "ja": "姫路城（白鷺城）"
+        }
+      }
+    },
+    {
+      "id": "hino-city",
+      "name": "Hino City",
+      "problem": "Unsplash: lion (zoo photo reused)",
+      "before": {
+        "heroImage": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0",
+        "image": null,
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+          "sourceUrl": "https://unsplash.com"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg/1920px-%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg/1920px-%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "KΛNΛTΛ",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Takahata Fudoson",
+          "ja": "高幡不動尊"
+        }
+      }
+    },
+    {
+      "id": "inuyama-city",
+      "name": "Inuyama City",
+      "problem": "municipal building",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Inuyama_City_Hall_ac.jpg/1920px-Inuyama_City_Hall_ac.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Inuyama_City_Hall_ac.jpg/1920px-Inuyama_City_Hall_ac.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Asturio Cantabrio",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inuyama_City_Hall_ac.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Castle_in_Inuyama.JPG/1280px-Castle_in_Inuyama.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Castle_in_Inuyama.JPG/1280px-Castle_in_Inuyama.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "ThorstenS",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_in_Inuyama.JPG"
+        },
+        "heroImageSubject": {
+          "en": "Inuyama Castle (National Treasure Keep)",
+          "ja": "犬山城（国宝天守）"
+        }
+      }
+    },
+    {
+      "id": "ishigaki-city",
+      "name": "Ishigaki City",
+      "problem": "legacy image field named a montage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kabira_Bay_Ishigaki_Island40bs3s4592.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ishigaki_montage.JPG/1280px-Ishigaki_montage.JPG",
+        "imageMetadata": {
+          "attribution": "663highland via Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKabira_Bay_Ishigaki_Island40bs3s4592.jpg",
+          "source": "Wikimedia Commons"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kabira_Bay_Ishigaki_Island40bs3s4592.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kabira_Bay_Ishigaki_Island40bs3s4592.jpg",
+        "imageMetadata": {
+          "attribution": "663highland via Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKabira_Bay_Ishigaki_Island40bs3s4592.jpg",
+          "source": "Wikimedia Commons"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "kagoshima-city",
+      "name": "Kagoshima City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kagoshima_Montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kagoshima_Montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sengan-en2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sengan-en2.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "STA3816",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sengan-en2.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Sengan-en Garden",
+          "ja": "仙巌園"
+        }
+      }
+    },
+    {
+      "id": "kannai-yokohama",
+      "name": "Kannai",
+      "problem": "municipal building",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Kanagawa_prefectural_office02s3200.jpg/1920px-Kanagawa_prefectural_office02s3200.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Yokohama_Marine_Tower_Dscn1518a.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Yokohama Marine Tower via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Yokohama%20Marine%20Tower"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Minato_Mirai_In_Blue_%28cropped%29.jpg/1280px-Minato_Mirai_In_Blue_%28cropped%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Minato_Mirai_In_Blue_%28cropped%29.jpg/1280px-Minato_Mirai_In_Blue_%28cropped%29.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 2.0",
+          "attribution": "akumach from Kawasaki City, Japan",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minato_Mirai_In_Blue_(cropped).jpg"
+        },
+        "heroImageSubject": {
+          "en": "Yokohama City",
+          "ja": "横浜"
+        }
+      }
+    },
+    {
+      "id": "kitakyushu-city",
+      "name": "Kitakyushu City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/34/Kitakyushu_Montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Kitakyushu_Montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/90/Night_view_from_Sarakurayama.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Night_view_from_Sarakurayama.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Muyo, CC BY-SA 4.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Night_view_from_Sarakurayama.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Mount Sarakura",
+          "ja": "皿倉山"
+        }
+      }
+    },
+    {
+      "id": "kobe-city",
+      "name": "Kobe City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kobe_montage1.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kobe_montage1.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/20190901_Kobe_harbor-1.jpg/1920px-20190901_Kobe_harbor-1.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/20190901_Kobe_harbor-1.jpg/1920px-20190901_Kobe_harbor-1.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "Balon Greyjoy",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190901_Kobe_harbor-1.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "kochi-city",
+      "name": "Kochi City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kochi_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kochi_montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "File:Kochi Katsurahama Daytime 1.JPG by ja:利用者:京浜にけ (Japanese Wikipedia), Upload",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kochi_montage.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Kochi_Castle08s3872.jpg/1920px-Kochi_Castle08s3872.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Kochi_Castle08s3872.jpg/1920px-Kochi_Castle08s3872.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "attribution": "663highland",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kochi_Castle08s3872.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "kofu-city",
+      "name": "Kofu City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kofu_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kofu_montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Halowand",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kofu_montage.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Kofu_Castle_201904q.jpg/1920px-Kofu_Castle_201904q.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Kofu_Castle_201904q.jpg/1920px-Kofu_Castle_201904q.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "江戸村のとくぞう, CC BY-SA 4.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kofu_Castle_201904q.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Kofu Castle",
+          "ja": "甲府城"
+        }
+      }
+    },
+    {
+      "id": "kushiro-city",
+      "name": "Kushiro City",
+      "problem": "Unsplash: alpine lake, not Hokkaido",
+      "before": {
+        "heroImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+        "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+          "sourceUrl": "https://unsplash.com"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Nusamai-Bridge_West.jpg/1920px-Nusamai-Bridge_West.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Nusamai-Bridge_West.jpg/1920px-Nusamai-Bridge_West.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "MaedaAkihiko",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nusamai-Bridge_West.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "matsudo-city",
+      "name": "Matsudo City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Matsudo_montage.jpg/1280px-Matsudo_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Matsudo_montage.jpg/1280px-Matsudo_montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "QBK\nCLP\nWiiii\nY=x\nMayuno\nLos688\n京浜にけ",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsudo_montage.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg/1280px-YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg/1280px-YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Ka23 13, CC BY-SA 4.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Yagiri-no-Watashi Ferry",
+          "ja": "矢切の渡し"
+        }
+      }
+    },
+    {
+      "id": "matsumoto-city",
+      "name": "Matsumoto City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Matsumoto_Montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Matsumoto_Montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Matsumoto_Castle_Keep_Tower.jpg/1280px-Matsumoto_Castle_Keep_Tower.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Matsumoto_Castle_Keep_Tower.jpg/1280px-Matsumoto_Castle_Keep_Tower.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Lightning toothed whale (稲妻ノ歯鯨)\n\n This photo was taken with Canon EOS 500D",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_Keep_Tower.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Matsumoto Castle (Crow Castle)",
+          "ja": "松本城（烏城）"
+        }
+      }
+    },
+    {
+      "id": "matsuyama-city",
+      "name": "Matsuyama City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Matsuyama_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Matsuyama_montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "File:Dōgo Onsen Honkan.jpg by Simon, Uploaded by User:トトト\nFile:Shiki Masaoka sto",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsuyama_montage.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Asuka-no_yu.jpg/1280px-Asuka-no_yu.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Asuka-no_yu.jpg/1280px-Asuka-no_yu.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "Drivephotographer",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asuka-no_yu.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Dogo Onsen Annex Asuka-no-Yu",
+          "ja": "道後温泉別館 飛鳥乃湯泉"
+        }
+      }
+    },
+    {
+      "id": "miyazaki-city",
+      "name": "Miyazaki City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Miyazaki_Montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Miyazaki_Montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "水だらけのプール",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miyazaki_Montage.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aoshima_jinja%2C_Worship_Hall_01.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aoshima_jinja%2C_Worship_Hall_01.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Naokijp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aoshima_jinja,_Worship_Hall_01.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Aoshima Island & Devil's Washboard",
+          "ja": "青島・鬼の洗濯板"
+        }
+      }
+    },
+    {
+      "id": "morioka-city",
+      "name": "Morioka City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Morioka_Montage.jpg",
+        "image": null,
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg/1280px-171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg/1280px-171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "663highland",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Bank of Iwate Red Brick Building",
+          "ja": "岩手銀行赤レンガ館"
+        }
+      }
+    },
+    {
+      "id": "nagano-bessho-onsen",
+      "name": "Bessho Onsen",
+      "problem": "Unsplash: generic forest lake",
+      "before": {
+        "heroImage": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1000",
+        "image": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1000",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+          "sourceUrl": "https://unsplash.com"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Bessho_Onsen_01.JPG/1920px-Bessho_Onsen_01.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Bessho_Onsen_01.JPG/1920px-Bessho_Onsen_01.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "Public domain",
+          "attribution": "Abasaa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bessho_Onsen_01.JPG"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "naha-city",
+      "name": "Naha City",
+      "problem": "legacy image field named a montage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Naha_Shuri_Castle02s5s3200.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Naha_montage.jpg",
+        "imageMetadata": {
+          "attribution": "663highland via Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANaha_Shuri_Castle02s5s3200.jpg",
+          "source": "Wikimedia Commons"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Naha_Shuri_Castle02s5s3200.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Naha_Shuri_Castle02s5s3200.jpg",
+        "imageMetadata": {
+          "attribution": "663highland via Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANaha_Shuri_Castle02s5s3200.jpg",
+          "source": "Wikimedia Commons"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "nara-city",
+      "name": "Nara City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Nara_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Nara_montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "User:名古屋太郎\nUser:Douglaspperkins\nUser:Fg2\nUser:663highland\nUser:Jakubhal\ncomposit",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nara_montage.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/1920px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/1920px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Wiiii",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "nara-historic",
+      "name": "Historic Monuments of Ancient Nara",
+      "problem": "Unsplash: Kyoto photo (duplicate)",
+      "before": {
+        "heroImage": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?q=80&w=1280&auto=format&fit=crop",
+        "image": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?q=80&w=1280&auto=format&fit=crop",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+          "sourceUrl": "https://unsplash.com"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Yakushiji_Nara06s3s4440.jpg/1280px-Yakushiji_Nara06s3s4440.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Yakushiji_Nara06s3s4440.jpg/1280px-Yakushiji_Nara06s3s4440.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "attribution": "663highland",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakushiji_Nara06s3s4440.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Yakushi-ji Temple",
+          "ja": "薬師寺"
+        }
+      }
+    },
+    {
+      "id": "narita-city",
+      "name": "Narita City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Narita_montage2.jpg/1280px-Narita_montage2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Narita_montage2.jpg/1280px-Narita_montage2.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "User:Nanashinodensyaku\nHoku-sou-san at Japanese Wikipedia\nUser:Unaaari\nUser:名無し野",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narita_montage2.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/120803%20Narita-san%20Shinsho-ji%20Narita%20Chiba%20pref%20Japan01n.jpg",
+        "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/120803%20Narita-san%20Shinsho-ji%20Narita%20Chiba%20pref%20Japan01n.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "attribution": "663highland",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:120803_Narita-san_Shinsho-ji_Narita_Chiba_pref_Japan01n.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Shinsho-ji",
+          "ja": "成田山新勝寺"
+        }
+      }
+    },
+    {
+      "id": "noto",
+      "name": "Noto Peninsula",
+      "problem": "satellite/relief map",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Noto_Peninsula_Ishikawa_Japan_SRTM.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Noto_Peninsula_Ishikawa_Japan_SRTM.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Noto Peninsula via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Noto%20Peninsula"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mitsukejima.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mitsukejima.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Akimoto at Japanese Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitsukejima.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Noto Hanto Quasi-National Park",
+          "ja": "能登半島国定公園"
+        }
+      }
+    },
+    {
+      "id": "numazu-city",
+      "name": "Numazu City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Numazu_Montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Numazu_Montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg/1920px-View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg/1920px-View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Joli Rumi",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk,_Hakone,_Japan1.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "odawara-city",
+      "name": "Odawara City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Odawara_montage.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Odawara_montage.JPG",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/1920px-Odawara-jo.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/1920px-Odawara-jo.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "attribution": "Akonnchiroll",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odawara-jo.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "okayama-city",
+      "name": "Okayama City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/20/Okayama_Montage2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Okayama_Montage2.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Okayama_Castle%2C_November_2016_-02.jpg/1280px-Okayama_Castle%2C_November_2016_-02.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Okayama_Castle%2C_November_2016_-02.jpg/1280px-Okayama_Castle%2C_November_2016_-02.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Martin Falbisoner, CC BY-SA 4.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okayama_Castle,_November_2016_-02.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Okayama Castle (Crow Castle)",
+          "ja": "岡山城"
+        }
+      }
+    },
+    {
+      "id": "otaru-city",
+      "name": "Otaru City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/08/Otaru_Montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Otaru_Montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Otaru_Canal_HDR1.jpg/1920px-Otaru_Canal_HDR1.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Otaru_Canal_HDR1.jpg/1920px-Otaru_Canal_HDR1.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Tan Wei Liang Byorn",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otaru_Canal_HDR1.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "sagamihara-city",
+      "name": "Sagamihara City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/95/Sagamihara_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Sagamihara_montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lake_Sagami_-_2005_Nov_10_various_10.jpg/3840px-Lake_Sagami_-_2005_Nov_10_various_10.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lake_Sagami_-_2005_Nov_10_various_10.jpg/3840px-Lake_Sagami_-_2005_Nov_10_various_10.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "attribution": "Nesnad",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Sagami_-_2005_Nov_10_various_10.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Lake Sagami",
+          "ja": "相模湖"
+        }
+      }
+    },
+    {
+      "id": "saitama-city",
+      "name": "Saitama City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Saitama_city_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Saitama_city_montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Saitama City via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Saitama%20City"
+        }
+      },
+      "after": {
+        "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Front%20shrine%20of%20the%20Hikawa%20shrine.jpg",
+        "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Front%20shrine%20of%20the%20Hikawa%20shrine.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Ocdp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_shrine_of_the_Hikawa_shrine.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Musashi Ichinomiya Hikawa Shrine",
+          "ja": "武蔵一宮氷川神社"
+        }
+      }
+    },
+    {
+      "id": "saitama-shintoshin",
+      "name": "Saitama Shintoshin",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Saitama%20city%20montage.jpg?width=1600",
+        "image": null,
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "PRiMENON Ocdp ブツチチ Nishikaratsu Spitfireap Composition by Tamall",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saitama_city_montage.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "User:PRiMENON",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Saitama_Shintoshin_west_building.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "sakai-city",
+      "name": "Sakai City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sakai_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sakai_montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1920px-Old_Sakai_Lighthouse.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1920px-Old_Sakai_Lighthouse.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "Sakai Yayoi",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Sakai_Lighthouse.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "shirahama-town",
+      "name": "Shirahama Town",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Shirahama_montages.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Shirahama_montages.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "attribution": "mti",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirahama_montages.JPG"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg/1920px-131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg/1920px-131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "attribution": "663highland",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Shirahama White Beach & Coastal Resort",
+          "ja": "白良浜・白浜温泉リゾート"
+        }
+      }
+    },
+    {
+      "id": "shiretoko-national-park-hokkaido",
+      "name": "Shiretoko",
+      "problem": "satellite/relief map",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg/1280px-Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg/1280px-Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Shiretoko via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiretoko Peninsula Hokkaido Japan SRTM.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg/1920px-140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg/1920px-140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 2.5",
+          "attribution": "663highland",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "takaoka",
+      "name": "Takaoka City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Takaoka_montage.JPG/330px-Takaoka_montage.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Takaoka_montage.JPG/330px-Takaoka_montage.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "attribution": "shiro524 (talk)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takaoka_montage.JPG"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Takaoka_Daibutsu_5.jpg/1920px-Takaoka_Daibutsu_5.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Takaoka_Daibutsu_5.jpg/1920px-Takaoka_Daibutsu_5.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Zairon",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takaoka_Daibutsu_5.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "tokushima-city",
+      "name": "Tokushima City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tokushima_Montage2.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tokushima_Montage2.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bizan01.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bizan01.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Kansai explorer",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bizan01.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Mount Bizan Ropeway",
+          "ja": "眉山ロープウェイ"
+        }
+      }
+    },
+    {
+      "id": "tottori-city",
+      "name": "Tottori City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tottori_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tottori_montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1693188074158-00e5edb3d0ac",
+        "image": "https://images.unsplash.com/photo-1693188074158-00e5edb3d0ac",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Nakaharu Line (@rissun_line).",
+          "sourceUrl": "https://unsplash.com/photos/a-couple-of-people-standing-on-top-of-a-sandy-hill-uG5xy-QiyB8"
+        },
+        "heroImageSubject": {
+          "en": "Tottori Sand Dunes",
+          "ja": "鳥取砂丘"
+        }
+      }
+    },
+    {
+      "id": "wakayama-city",
+      "name": "Wakayama City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wakayama_montage.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wakayama_montage.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Wakanoura_viewed_from_Mount_Takozushi.jpg/1920px-Wakanoura_viewed_from_Mount_Takozushi.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Wakanoura_viewed_from_Mount_Takozushi.jpg/1920px-Wakanoura_viewed_from_Mount_Takozushi.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "Saigen Jiro",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wakanoura_viewed_from_Mount_Takozushi.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Kataonami Beach & Wakanoura Bay",
+          "ja": "片男波海水浴場・和歌の浦"
+        }
+      }
+    },
+    {
+      "id": "yamagata-city",
+      "name": "Yamagata City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Yamagata_Montage.jpg",
+        "image": null,
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bunshokan%2C_Yamagata_20170401-3.jpg/1280px-Bunshokan%2C_Yamagata_20170401-3.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bunshokan%2C_Yamagata_20170401-3.jpg/1280px-Bunshokan%2C_Yamagata_20170401-3.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Suicasmo",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunshokan,_Yamagata_20170401-3.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Yamagata Bunshokan",
+          "ja": "山形県郷土館文翔館"
+        }
+      }
+    },
+    {
+      "id": "yamanashi-nishizawa-valley",
+      "name": "Nishizawa Valley",
+      "problem": "Unsplash: generic forest (duplicate)",
+      "before": {
+        "heroImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
+        "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+          "sourceUrl": "https://unsplash.com"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Nishizawa-Valley.jpg/1280px-Nishizawa-Valley.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Nishizawa-Valley.jpg/1280px-Nishizawa-Valley.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "attribution": "Jordy Meow",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nishizawa-Valley.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "yamanashi-shosenkyo-gorge",
+      "name": "Shosenkyo Gorge",
+      "problem": "Unsplash: looks like Scottish highlands",
+      "before": {
+        "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1000",
+        "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1000",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+          "sourceUrl": "https://unsplash.com"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG/1920px-Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG/1920px-Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Sakaori (talk)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "nihonbashi",
+      "name": "Nihonbashi",
+      "problem": "hotel lounge interior",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tokyo_American_Club_in_Nihonbashi_8.jpg/1920px-Tokyo_American_Club_in_Nihonbashi_8.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tokyo_American_Club_in_Nihonbashi_8.jpg/1920px-Tokyo_American_Club_in_Nihonbashi_8.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "Syced",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_American_Club_in_Nihonbashi_8.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Chuo-dori_from_Nihonbashi.jpg/1920px-Chuo-dori_from_Nihonbashi.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Chuo-dori_from_Nihonbashi.jpg/1920px-Chuo-dori_from_Nihonbashi.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Sitao Xiang",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chuo-dori_from_Nihonbashi.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "okonomimura",
+      "name": "Okonomimura",
+      "problem": "logo",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Okonomi-mura_logo.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Okonomi-mura_logo.png",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "Public domain",
+          "attribution": "Okonomi-mura. Uploaded by Nihonjoe",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomi-mura_logo.png"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Signboard_of_Okonomimura_Building.jpg/1920px-Signboard_of_Okonomimura_Building.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Signboard_of_Okonomimura_Building.jpg/1920px-Signboard_of_Okonomimura_Building.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "そらみみ",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Signboard_of_Okonomimura_Building.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "matsushima-town",
+      "name": "Matsushima Town",
+      "problem": "municipal building",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Matsushima_Town-Hall.jpg/1280px-Matsushima_Town-Hall.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Matsushima_Town-Hall.jpg/1280px-Matsushima_Town-Hall.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsushima_Town-Hall.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Matsushima_Godaido_4.jpg/1280px-Matsushima_Godaido_4.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Matsushima_Godaido_4.jpg/1280px-Matsushima_Godaido_4.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Tak1701d",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsushima_Godaido_4.jpg"
+        },
+        "heroImageSubject": {
+          "en": "Godaido",
+          "ja": "五大堂"
+        }
+      }
+    },
+    {
+      "id": "matsushima-bay-cruise",
+      "name": "Matsushima Bay Cruise",
+      "problem": "flag close-up",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Japan%2C_sightseeing_boat_on_Matsushima_Bay_-_Oct_25%2C_2022_%281%29.jpg/1280px-Flag_of_Japan%2C_sightseeing_boat_on_Matsushima_Bay_-_Oct_25%2C_2022_%281%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Japan%2C_sightseeing_boat_on_Matsushima_Bay_-_Oct_25%2C_2022_%281%29.jpg/1280px-Flag_of_Japan%2C_sightseeing_boat_on_Matsushima_Bay_-_Oct_25%2C_2022_%281%29.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 2.0",
+          "attribution": "John Seb Barber",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan,_sightseeing_boat_on_Matsushima_Bay_-_Oct_25,_2022_(1).jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Matsushima_Bay_-_Matsushima6233.jpg/1920px-Matsushima_Bay_-_Matsushima6233.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Matsushima_Bay_-_Matsushima6233.jpg/1920px-Matsushima_Bay_-_Matsushima6233.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC0",
+          "attribution": "lumoplank",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsushima_Bay_-_Matsushima6233.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "fuji-hakone-izu",
+      "name": "Fuji-Hakone-Izu National Park",
+      "problem": "website banner",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Fuji-Hakone-Izu_National_Park_banner.jpg/1920px-Fuji-Hakone-Izu_National_Park_banner.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Fuji-Hakone-Izu_National_Park_banner.jpg/1920px-Fuji-Hakone-Izu_National_Park_banner.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "Shiraito-panoramic.png: Valentin Saussois\nderivative work: Inkey, CC BY-SA 3.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuji-Hakone-Izu_National_Park_banner.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Asagiri_Highland_and_Mount_Fuji.JPG/1920px-Asagiri_Highland_and_Mount_Fuji.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Asagiri_Highland_and_Mount_Fuji.JPG/1920px-Asagiri_Highland_and_Mount_Fuji.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Alpsdake",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asagiri_Highland_and_Mount_Fuji.JPG"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "iriomote-ishigaki",
+      "name": "Iriomote-Ishigaki National Park",
+      "problem": "website banner",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Iriomote-Ishigaki_National_Park_banner.jpg/1920px-Iriomote-Ishigaki_National_Park_banner.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Iriomote-Ishigaki_National_Park_banner.jpg/1920px-Iriomote-Ishigaki_National_Park_banner.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "No machine-readable author provided. Geomr~commonswiki assumed (based on copyright claims), CC BY-SA 3.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iriomote-Ishigaki_National_Park_banner.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mariyudo_iriomote_2007-04-05.jpg/1920px-Mariyudo_iriomote_2007-04-05.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mariyudo_iriomote_2007-04-05.jpg/1920px-Mariyudo_iriomote_2007-04-05.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "No machine-readable author provided. Geomr~commonswiki assumed (based on copyright claims).",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mariyudo_iriomote_2007-04-05.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "ureshino-onsen",
+      "name": "Ureshino Onsen",
+      "problem": "municipal building",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ureshino_city_office.JPG/1280px-Ureshino_city_office.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ureshino_city_office.JPG/1280px-Ureshino_city_office.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Ureshino Onsen via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ureshino,_Saga",
+          "url": null
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Ureshino_onsen.jpg/1920px-Ureshino_onsen.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Ureshino_onsen.jpg/1920px-Ureshino_onsen.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Totti",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ureshino_onsen.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "misasa-onsen",
+      "name": "Misasa Onsen",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Misasa_montage.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Misasa_montage.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Misasa Onsen via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Misasa,_Tottori",
+          "url": null
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Misasa_onsen_kawaranoyu_202106.jpg/1920px-Misasa_onsen_kawaranoyu_202106.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Misasa_onsen_kawaranoyu_202106.jpg/1920px-Misasa_onsen_kawaranoyu_202106.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "三塚",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Misasa_onsen_kawaranoyu_202106.jpg"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "yonago",
+      "name": "Yonago",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/80/Yonago_montage_2017.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Yonago_montage_2017.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Yonago via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Yonago,_Tottori",
+          "url": null
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Yonago_Castle_07.JPG/1920px-Yonago_Castle_07.JPG",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Yonago_Castle_07.JPG/1920px-Yonago_Castle_07.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 3.0",
+          "attribution": "by Reggaeman",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yonago_Castle_07.JPG"
+        },
+        "heroImageSubject": null
+      }
+    },
+    {
+      "id": "toyama-city",
+      "name": "Toyama City",
+      "problem": "montage collage",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Toyama_montage_0.png",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Toyama_montage_0.png",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Toyama City via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyama_(city)",
+          "url": null
+        }
+      },
+      "after": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg/1280px-TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg/1280px-TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_(1).jpg"
+        },
+        "heroImageSubject": {
+          "en": "Toyama Glass Art Museum",
+          "ja": "富山市ガラス美術館"
+        }
+      }
+    }
+  ]
+}

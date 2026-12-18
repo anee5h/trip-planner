@@ -7,8 +7,8 @@
   "prefecture": "Kanagawa",
   "region": "Kanto",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/22/Fujisawa_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Fujisawa_montage.jpg",
+  "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Enoshimajinja%20-05.jpg",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Enoshimajinja%20-05.jpg",
   "description": "A Shonan coastal hub serving as the mainland gateway to Enoshima Island, featuring Enoden coastal trains and surfing beaches.",
   "highlights": [
     "Enoshima Island Access",
@@ -142,9 +142,9 @@
   "municipalityId": "Kanagawa:fujisawa",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "attribution": "水だらけのプール",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fujisawa_montage.jpg"
+    "license": "CC BY-SA 3.0",
+    "attribution": "Aimaimyi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enoshimajinja_-05.jpg"
   },
   "seasonMetadata": {
     "method": "unknown",
@@ -195,5 +195,9 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "heroImageSubject": {
+    "en": "Enoshima Shrine",
+    "ja": "江島神社"
   }
 }

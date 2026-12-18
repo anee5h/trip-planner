@@ -7,8 +7,8 @@
   "prefecture": "Hyogo",
   "region": "Kansai",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kobe_montage1.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kobe_montage1.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/20190901_Kobe_harbor-1.jpg/1920px-20190901_Kobe_harbor-1.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/20190901_Kobe_harbor-1.jpg/1920px-20190901_Kobe_harbor-1.jpg",
   "description": "Cosmopolitan port city framed by Mt. Rokko, world-famous for Kobe Beef, Harborland, and Arima Onsen.",
   "highlights": ["Explore Kobe City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -209,5 +209,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kobe",
   "wikipediaPageId": 59056,
-  "wikidataId": "Q48320"
+  "wikidataId": "Q48320",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Balon Greyjoy",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190901_Kobe_harbor-1.jpg"
+  }
 }

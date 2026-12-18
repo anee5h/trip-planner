@@ -7,8 +7,8 @@
   "prefecture": "Kanagawa",
   "region": "Kanto",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Odawara_montage.JPG",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Odawara_montage.JPG",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/1920px-Odawara-jo.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/1920px-Odawara-jo.jpg",
   "description": "Kanagawa's historic gateway to Hakone, featuring the formidable Odawara Castle, kamaboko seafood, and ocean views.",
   "highlights": [
     "Odawara Castle Keep & Park",
@@ -188,5 +188,11 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82",
   "wikipediaPageId": 32683,
-  "wikidataId": "Q267258"
+  "wikidataId": "Q267258",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "Akonnchiroll",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odawara-jo.jpg"
+  }
 }

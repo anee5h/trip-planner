@@ -7,8 +7,8 @@
   "prefecture": "Fukuoka",
   "region": "Kyushu",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fukuoka_City_-_Montage_-_01.JPG",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fukuoka_City_-_Montage_-_01.JPG",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Fukuoka_Skyline_of_Seaside_Momochi.jpg/1920px-Fukuoka_Skyline_of_Seaside_Momochi.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Fukuoka_Skyline_of_Seaside_Momochi.jpg/1920px-Fukuoka_Skyline_of_Seaside_Momochi.jpg",
   "description": "Kyushu's largest metropolis, famous for Nakasu yatai food stalls, Hakata Tonkotsu ramen, and Ohori Park.",
   "highlights": ["Explore Fukuoka City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -192,5 +192,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukuoka",
   "wikipediaPageId": 61744,
-  "wikidataId": "Q26600"
+  "wikidataId": "Q26600",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Nryate",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukuoka_Skyline_of_Seaside_Momochi.jpg"
+  }
 }

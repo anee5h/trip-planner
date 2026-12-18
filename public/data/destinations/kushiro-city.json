@@ -8,8 +8,8 @@
   "prefecture": "Hokkaido",
   "region": "Hokkaido",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
-  "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Nusamai-Bridge_West.jpg/1920px-Nusamai-Bridge_West.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Nusamai-Bridge_West.jpg/1920px-Nusamai-Bridge_West.jpg",
   "description": "Eastern Hokkaido port city featuring Kushiro Marsh National Park (home to Japanese red-crowned cranes).",
   "highlights": ["Explore Kushiro City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -71,10 +71,10 @@
   "ratingsSchemaVersion": 2,
   "municipalityId": "Hokkaido:kushiro",
   "imageMetadata": {
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-    "sourceUrl": "https://unsplash.com"
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "MaedaAkihiko",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nusamai-Bridge_West.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",

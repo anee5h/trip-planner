@@ -84,11 +84,10 @@
     ]
   },
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Toyama City via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Toyama_(city)",
-    "url": null
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_(1).jpg"
   },
   "scoreMetadata": {
     "state": "estimated",
@@ -102,8 +101,8 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Toyama_montage_0.png",
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Toyama_montage_0.png",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg/1280px-TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg/1280px-TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg",
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",
@@ -120,5 +119,9 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "heroImageSubject": {
+    "en": "Toyama Glass Art Museum",
+    "ja": "富山市ガラス美術館"
   }
 }

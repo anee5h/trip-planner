@@ -7,6 +7,10 @@ import type {
 } from "./types";
 import https from "https";
 import dns from "dns";
+import {
+  HERO_IMAGE_PENDING_REPLACEMENT,
+  heroImageFileNameProblem,
+} from "./hero-image-policy";
 
 /** Hosts that the catalogue is allowed to reference for destination images. */
 export const ALLOWED_IMAGE_HOSTS = new Set([
@@ -665,6 +669,24 @@ const imageValidationRunner = {
           });
         } else {
           seenUrls.set(url, dest.id);
+        }
+
+        // KAI-553: montage, banner, map, logo, toilet or town hall files.
+        const fileProblem = heroImageFileNameProblem(url);
+        if (
+          fileProblem &&
+          (fileProblem.severity === "warning" ||
+            !HERO_IMAGE_PENDING_REPLACEMENT.has(dest.id))
+        ) {
+          issues.push({
+            severity: fileProblem.severity,
+            code:
+              fileProblem.severity === "error"
+                ? "IMAGE_NOT_A_PLACE_PHOTO"
+                : "IMAGE_CIVIC_BUILDING",
+            message: `Destination '${dest.id}' (${field}) ${fileProblem.reason}.`,
+            targetId: dest.id,
+          });
         }
 
         if (!urlsToTest.has(url)) {

@@ -8,8 +8,8 @@
   "prefecture": "Shizuoka",
   "region": "Chubu",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hamamatsu_Montage2.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hamamatsu_Montage2.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1920px-Hamamatsu_Castle%2C_enkei-3.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1920px-Hamamatsu_Castle%2C_enkei-3.jpg",
   "description": "Industrial and musical city featuring Lake Hamana, Nakatajima Sand Dunes, and gyoza dumplings.",
   "highlights": ["Explore Hamamatsu City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -72,9 +72,9 @@
   "municipalityId": "Shizuoka:hamamatsu",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "attribution": "水だらけのプール",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Montage2.jpg"
+    "license": "CC0",
+    "attribution": "Saigen Jiro",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Castle,_enkei-3.jpg"
   },
   "seasonMetadata": {
     "method": "unknown",

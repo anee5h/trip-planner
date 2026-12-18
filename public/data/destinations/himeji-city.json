@@ -7,8 +7,8 @@
   "prefecture": "Hyogo",
   "region": "Kansai",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/67/Himeji_montage2.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Himeji_montage2.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg",
   "description": "Historic castle city home to UNESCO World Heritage Himeji 'White Heron' Castle and Koko-en Garden.",
   "highlights": ["Explore Himeji City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -121,9 +121,9 @@
   "municipalityId": "Hyogo:himeji",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "attribution": "User:Corpse Reviver\nUser:Corpse Reviver\nUser:663highland\nUser:Bgag\nUser:Geofrog\n",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himeji_montage2.jpg"
+    "license": "CC BY-SA 4.0",
+    "attribution": "Nikos Kitsakis",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -185,5 +185,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Himeji",
   "wikipediaPageId": 329240,
-  "wikidataId": "Q209801"
+  "wikidataId": "Q209801",
+  "heroImageSubject": {
+    "en": "Himeji Castle (White Heron Castle)",
+    "ja": "姫路城（白鷺城）"
+  }
 }

@@ -76,11 +76,10 @@
     ]
   },
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Yonago via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Yonago,_Tottori",
-    "url": null
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "by Reggaeman",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yonago_Castle_07.JPG"
   },
   "scoreMetadata": {
     "state": "estimated",
@@ -94,8 +93,8 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Yonago_montage_2017.jpg",
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/80/Yonago_montage_2017.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Yonago_Castle_07.JPG/1920px-Yonago_Castle_07.JPG",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Yonago_Castle_07.JPG/1920px-Yonago_Castle_07.JPG",
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",

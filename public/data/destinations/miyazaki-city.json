@@ -7,8 +7,8 @@
   "prefecture": "Miyazaki",
   "region": "Kyushu",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Miyazaki_Montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Miyazaki_Montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aoshima_jinja%2C_Worship_Hall_01.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aoshima_jinja%2C_Worship_Hall_01.jpg",
   "description": "Subtropical resort city on Pacific coast, famous for Aoshima Island, palm trees, and Miyazaki beef.",
   "highlights": ["Explore Miyazaki City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -110,8 +110,8 @@
   "imageMetadata": {
     "source": "Wikimedia Commons",
     "license": "CC BY-SA 4.0",
-    "attribution": "水だらけのプール",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miyazaki_Montage.jpg"
+    "attribution": "Naokijp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aoshima_jinja,_Worship_Hall_01.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -173,5 +173,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Miyazaki_(city)",
   "wikipediaPageId": 6793360,
-  "wikidataId": "Q204308"
+  "wikidataId": "Q204308",
+  "heroImageSubject": {
+    "en": "Aoshima Island & Devil's Washboard",
+    "ja": "青島・鬼の洗濯板"
+  }
 }

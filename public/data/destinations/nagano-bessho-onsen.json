@@ -6,7 +6,7 @@
   "prefecture": "Nagano",
   "region": "Chubu",
   "categories": ["Relaxation", "History"],
-  "heroImage": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1000",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Bessho_Onsen_01.JPG/1920px-Bessho_Onsen_01.JPG",
   "description": "Known as the 'Kamakura of Shinshu', Bessho is Nagano's oldest hot spring town, boasting historic temples and therapeutic sulfur baths.",
   "highlights": [
     "Anraku-ji Temple (Octagonal Pagoda)",
@@ -64,7 +64,7 @@
   "relationships": {
     "gatewayHubId": "nagano-city"
   },
-  "image": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1000",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Bessho_Onsen_01.JPG/1920px-Bessho_Onsen_01.JPG",
   "walkingIntensity": "low",
   "role": "standalone",
   "placeType": "destination",
@@ -77,10 +77,10 @@
   "businessHours": "Walk-in onsen district; ryokan and public bath facilities set their own hours and fees",
   "municipalityId": "Nagano:ueda",
   "imageMetadata": {
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-    "sourceUrl": "https://unsplash.com"
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Abasaa",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bessho_Onsen_01.JPG"
   },
   "durationMetadata": {
     "method": "model",

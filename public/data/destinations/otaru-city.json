@@ -8,8 +8,8 @@
   "prefecture": "Hokkaido",
   "region": "Hokkaido",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/08/Otaru_Montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Otaru_Montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Otaru_Canal_HDR1.jpg/1920px-Otaru_Canal_HDR1.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Otaru_Canal_HDR1.jpg/1920px-Otaru_Canal_HDR1.jpg",
   "description": "Nostalgic canal port town near Sapporo, famous for stone warehouses, glasscraft shops, and fresh seafood sushi.",
   "highlights": ["Explore Otaru City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -132,5 +132,11 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Tan Wei Liang Byorn",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otaru_Canal_HDR1.jpg"
   }
 }

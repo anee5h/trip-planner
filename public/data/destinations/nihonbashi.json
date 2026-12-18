@@ -39,7 +39,7 @@
     "Chuo City",
     "destination-hub-expansion"
   ],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tokyo_American_Club_in_Nihonbashi_8.jpg/1920px-Tokyo_American_Club_in_Nihonbashi_8.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Chuo-dori_from_Nihonbashi.jpg/1920px-Chuo-dori_from_Nihonbashi.jpg",
   "coordinates": {
     "lat": 35.6838,
     "lng": 139.7744
@@ -132,12 +132,12 @@
   },
   "officialWebsite": "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
   "businessHours": "Open access",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tokyo_American_Club_in_Nihonbashi_8.jpg/1920px-Tokyo_American_Club_in_Nihonbashi_8.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Chuo-dori_from_Nihonbashi.jpg/1920px-Chuo-dori_from_Nihonbashi.jpg",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC0",
-    "attribution": "Syced",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_American_Club_in_Nihonbashi_8.jpg"
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sitao Xiang",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chuo-dori_from_Nihonbashi.jpg"
   },
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",

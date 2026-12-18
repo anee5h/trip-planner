@@ -6,7 +6,7 @@
   "prefecture": "Yamanashi",
   "region": "Chubu",
   "categories": ["Nature", "Hiking"],
-  "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1000",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG/1920px-Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG",
   "description": "Touted as one of Japan's most beautiful gorges, showcasing dramatic granite cliffs, Kakusenmei suspension bridge, and Senga Falls.",
   "highlights": [
     "Senga Falls",
@@ -74,7 +74,7 @@
   "relationships": {
     "parentDestinationId": "kofu-city"
   },
-  "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1000",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG/1920px-Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG",
   "walkingIntensity": "low",
   "role": "standalone",
   "placeType": "destination",
@@ -87,10 +87,10 @@
   "businessHours": "Open access",
   "municipalityId": "Yamanashi:kofu",
   "imageMetadata": {
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-    "sourceUrl": "https://unsplash.com"
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Sakaori (talk)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG"
   },
   "durationMetadata": {
     "method": "model",

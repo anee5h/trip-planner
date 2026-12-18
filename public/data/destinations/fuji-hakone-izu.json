@@ -41,13 +41,13 @@
   },
   "reservation": "None required",
   "parking": "Parking available at major visitor areas (fee varies)",
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Fuji-Hakone-Izu_National_Park_banner.jpg/1920px-Fuji-Hakone-Izu_National_Park_banner.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Fuji-Hakone-Izu_National_Park_banner.jpg/1920px-Fuji-Hakone-Izu_National_Park_banner.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Asagiri_Highland_and_Mount_Fuji.JPG/1920px-Asagiri_Highland_and_Mount_Fuji.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Asagiri_Highland_and_Mount_Fuji.JPG/1920px-Asagiri_Highland_and_Mount_Fuji.JPG",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "attribution": "Shiraito-panoramic.png: Valentin Saussois\nderivative work: Inkey, CC BY-SA 3.0, via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuji-Hakone-Izu_National_Park_banner.jpg"
+    "license": "CC BY-SA 4.0",
+    "attribution": "Alpsdake",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asagiri_Highland_and_Mount_Fuji.JPG"
   },
   "officialWebsite": "https://www.env.go.jp/park/fujihakone/index.html",
   "businessHours": "Open access (park; facility hours vary by season and area)",

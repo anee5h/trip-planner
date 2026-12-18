@@ -34,12 +34,12 @@
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Saitama City"],
-  "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Saitama%20city%20montage.jpg?width=1600",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "attribution": "PRiMENON Ocdp ブツチチ Nishikaratsu Spitfireap Composition by Tamall",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saitama_city_montage.jpg"
+    "license": "CC BY-SA 3.0",
+    "attribution": "User:PRiMENON",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Saitama_Shintoshin_west_building.jpg"
   },
   "coordinates": {
     "lat": 35.8936,
@@ -214,5 +214,6 @@
     "detail": "Canonical arrival Omiya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
-  }
+  },
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg"
 }

@@ -7,8 +7,8 @@
   "prefecture": "Wakayama",
   "region": "Kansai",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Shirahama_montages.JPG",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Shirahama_montages.JPG",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg/1920px-131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg/1920px-131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg",
   "description": "Subtropical resort town famous for white sand beaches, outdoor hot springs, and Engetsuto Island sunset views.",
   "highlights": ["Explore Shirahama Town", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -125,9 +125,9 @@
   "municipalityId": "Wakayama:shirahama",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY 3.0",
-    "attribution": "mti",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirahama_montages.JPG"
+    "license": "CC BY 2.5",
+    "attribution": "663highland",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -192,5 +192,9 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B5%9C%E7%94%BA",
   "wikipediaPageId": 3121,
-  "wikidataId": "Q1202728"
+  "wikidataId": "Q1202728",
+  "heroImageSubject": {
+    "en": "Shirahama White Beach & Coastal Resort",
+    "ja": "白良浜・白浜温泉リゾート"
+  }
 }

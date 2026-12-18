@@ -33,13 +33,13 @@
     "bus": 50,
     "car": 45
   },
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Matsushima_Town-Hall.jpg/1280px-Matsushima_Town-Hall.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Matsushima_Town-Hall.jpg/1280px-Matsushima_Town-Hall.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Matsushima_Godaido_4.jpg/1280px-Matsushima_Godaido_4.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Matsushima_Godaido_4.jpg/1280px-Matsushima_Godaido_4.jpg",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC0",
-    "attribution": "Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsushima_Town-Hall.jpg"
+    "license": "CC BY-SA 3.0",
+    "attribution": "Tak1701d",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsushima_Godaido_4.jpg"
   },
   "recommendedVisitHours": {
     "min": 8,
@@ -243,5 +243,9 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6%E7%94%BA",
   "wikipediaPageId": 64462,
-  "wikidataId": "Q1349082"
+  "wikidataId": "Q1349082",
+  "heroImageSubject": {
+    "en": "Godaido",
+    "ja": "五大堂"
+  }
 }

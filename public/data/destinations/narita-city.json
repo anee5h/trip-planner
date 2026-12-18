@@ -7,8 +7,8 @@
   "prefecture": "Chiba",
   "region": "Kanto",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Narita_montage2.jpg/1280px-Narita_montage2.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Narita_montage2.jpg/1280px-Narita_montage2.jpg",
+  "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/120803%20Narita-san%20Shinsho-ji%20Narita%20Chiba%20pref%20Japan01n.jpg",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/120803%20Narita-san%20Shinsho-ji%20Narita%20Chiba%20pref%20Japan01n.jpg",
   "description": "The historic home of Naritasan Shinshoji Temple, lively Omotesando market street, and Narita International Airport.",
   "highlights": [
     "Naritasan Shinshoji Temple",
@@ -141,9 +141,9 @@
   "municipalityId": "Chiba:narita",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "attribution": "User:Nanashinodensyaku\nHoku-sou-san at Japanese Wikipedia\nUser:Unaaari\nUser:名無し野",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narita_montage2.jpg"
+    "license": "CC BY 2.5",
+    "attribution": "663highland",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:120803_Narita-san_Shinsho-ji_Narita_Chiba_pref_Japan01n.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -205,5 +205,9 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E5%B8%82",
   "wikipediaPageId": 17387,
-  "wikidataId": "Q273798"
+  "wikidataId": "Q273798",
+  "heroImageSubject": {
+    "en": "Shinsho-ji",
+    "ja": "成田山新勝寺"
+  }
 }

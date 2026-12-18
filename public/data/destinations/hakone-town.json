@@ -8,8 +8,8 @@
   "prefecture": "Kanagawa",
   "region": "Kanto",
   "categories": ["Onsen Town", "Mountain Resort", "Mount Fuji View", "Nature"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Hakone_Town_Hall.JPG/1920px-Hakone_Town_Hall.JPG",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Hakone_Town_Hall.JPG/1920px-Hakone_Town_Hall.JPG",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/1920px-View_of_Mount_Fuji_from_Lake_Ashi.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/1920px-View_of_Mount_Fuji_from_Lake_Ashi.jpg",
   "description": "Hakone is a mountain resort area known for its hot springs, Lake Ashi and Owakudani. Some viewpoints offer views of Mount Fuji on clear days.",
   "highlights": [
     "Lake Ashi Sightseeing Cruise",
@@ -194,5 +194,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hakone",
   "wikipediaPageId": 862651,
-  "wikidataId": "Q671040"
+  "wikidataId": "Q671040",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Quercus acuta",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_Lake_Ashi.jpg"
+  }
 }

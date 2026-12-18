@@ -4,7 +4,7 @@
   "prefecture": "Chiba",
   "region": "Kanto",
   "categories": ["Theme Park"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Tokyo_Disney_Sea_Aerial_2019.png/330px-Tokyo_Disney_Sea_Aerial_2019.png",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Tokyo_DisneySea-Volcania.jpg/1920px-Tokyo_DisneySea-Volcania.jpg",
   "totalTripHours": 13,
   "walkingMin": 60,
   "indoorPercent": 40,
@@ -37,7 +37,7 @@
     "rainFriendly": 4,
     "walkingIntensity": 5
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Tokyo_Disney_Sea_Aerial_2019.png/330px-Tokyo_Disney_Sea_Aerial_2019.png",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Tokyo_DisneySea-Volcania.jpg/1920px-Tokyo_DisneySea-Volcania.jpg",
   "transportOptions": {
     "train": 23
   },
@@ -47,10 +47,10 @@
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Tokyo DisneySea via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Tokyo%20DisneySea"
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "attribution": "Okwhatev at en.wikipedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_DisneySea-Volcania.jpg"
   },
   "status": "published",
   "travelEstimate": {
