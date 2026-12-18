@@ -69,11 +69,10 @@
   "collections": [],
   "relationships": {},
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Arita Porcelain Town via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Arita,_Saga",
-    "url": null
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "attribution": "Jong Hyuk Lee",
+    "sourceUrl": "https://unsplash.com/@arpia97?utm_source=meguruto&utm_medium=referral"
   },
   "scoreMetadata": {
     "state": "estimated",
@@ -87,8 +86,8 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Arita_Town_Hall.JPG/1280px-Arita_Town_Hall.JPG",
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Arita_Town_Hall.JPG/1280px-Arita_Town_Hall.JPG",
+  "image": "https://images.unsplash.com/photo-1786109390605-ba89844625d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
+  "heroImage": "https://images.unsplash.com/photo-1786109390605-ba89844625d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",

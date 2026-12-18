@@ -23,7 +23,7 @@
     "lat": 34.9083,
     "lng": 138.9317
   },
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Izu_Peninsula_Shizuoka_Japan_SRTM.jpg",
+  "heroImage": "https://images.unsplash.com/photo-1653047022586-079433f58713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTYzNjY5fA&ixlib=rb-4.1.0&q=80&w=1600",
   "prefecture": "Shizuoka",
   "totalTripHours": 8,
   "walkingMin": 290,
@@ -51,12 +51,12 @@
   "bestMonths": [7, 8],
   "notes": "A fantastic trip to Izu Peninsula. Known for its beaches and onsen vibes, it offers a great escape with an overall score of 8.6.",
   "schemaVersion": 2,
-  "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Izu_Peninsula_Shizuoka_Japan_SRTM.jpg",
+  "image": "https://images.unsplash.com/photo-1653047022586-079433f58713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTYzNjY5fA&ixlib=rb-4.1.0&q=80&w=1600",
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Izu Peninsula via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Izu%20Peninsula"
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "attribution": "wanderplans.com",
+    "sourceUrl": "https://unsplash.com/@wanderplans?utm_source=meguruto&utm_medium=referral"
   },
   "status": "verified",
   "travelEstimate": {

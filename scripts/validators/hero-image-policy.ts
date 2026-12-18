@@ -51,11 +51,7 @@ export function heroImageFileNameProblem(
  */
 export const HERO_IMAGE_PENDING_REPLACEMENT: ReadonlySet<string> =
   new Set<string>([
-    "hamarikyu-gardens",
     "hirakata-park",
-    "izu",
-    "jogashima",
-    "kisarazu-city",
     "koriyama-city",
     "kumano-kodo",
     "oki-islands",

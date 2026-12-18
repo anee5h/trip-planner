@@ -5,7 +5,7 @@
   "prefecture": "Gunma",
   "region": "Kanto",
   "categories": ["Relaxation", "Nature"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bath_in_kusatsu.jpg",
+  "heroImage": "https://images.unsplash.com/photo-1764057145915-39fc105ed2a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY5fA&ixlib=rb-4.1.0&q=80&w=1600",
   "description": "Ranked among Japan's top three hot spring towns, famous for its steam-billowing Yubatake central field and acidic, healing baths.",
   "highlights": [
     "Yubatake (Hot Water Field)",
@@ -56,12 +56,12 @@
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
-  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bath_in_kusatsu.jpg",
+  "image": "https://images.unsplash.com/photo-1764057145915-39fc105ed2a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY5fA&ixlib=rb-4.1.0&q=80&w=1600",
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Kusatsu Onsen via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Kusatsu%20Onsen"
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "attribution": "waa towaw",
+    "sourceUrl": "https://unsplash.com/@toowaaw?utm_source=meguruto&utm_medium=referral"
   },
   "status": "published",
   "travelEstimate": {

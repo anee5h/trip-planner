@@ -120,7 +120,18 @@ export function getPhotoCredit(
   return {
     author,
     license,
-    licenseUrl: license ? creativeCommonsDeedUrl(license) : undefined,
+    licenseUrl: license ? licenseUrlFor(license) : undefined,
     sourceUrl: safeHttpUrl(metadata.sourceUrl),
   };
+}
+
+/** The Unsplash API guidelines ask for a link back to Unsplash with these
+ *  referral tags next to the photographer credit. */
+const UNSPLASH_LICENSE_URL =
+  "https://unsplash.com/license?utm_source=meguruto&utm_medium=referral";
+
+function licenseUrlFor(license: string): string | undefined {
+  return license === "Unsplash License"
+    ? UNSPLASH_LICENSE_URL
+    : creativeCommonsDeedUrl(license);
 }

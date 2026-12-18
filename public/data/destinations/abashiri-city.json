@@ -8,8 +8,8 @@
   "prefecture": "Hokkaido",
   "region": "Hokkaido",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&q=80&w=1200",
-  "image": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&q=80&w=1200",
+  "heroImage": "https://images.unsplash.com/photo-1794237366932-360f0e9e42db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
+  "image": "https://images.unsplash.com/photo-1794237366932-360f0e9e42db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
   "description": "Okhotsk coastal city famous for winter sea drift ice cruise ships (Garinko) and Abashiri Prison Museum.",
   "highlights": ["Explore Abashiri City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -79,8 +79,8 @@
   "imageMetadata": {
     "source": "Unsplash",
     "license": "Unsplash License",
-    "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-    "sourceUrl": "https://unsplash.com"
+    "attribution": "Jaehui Jeong",
+    "sourceUrl": "https://unsplash.com/@jaehuijeong?utm_source=meguruto&utm_medium=referral"
   },
   "seasonMetadata": {
     "method": "model",

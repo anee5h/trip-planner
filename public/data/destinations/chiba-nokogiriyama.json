@@ -5,7 +5,7 @@
   "prefecture": "Chiba",
   "region": "Kanto",
   "categories": ["History", "Hiking", "Nature"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_port_of_Kanaya.jpg",
+  "heroImage": "https://images.unsplash.com/photo-1652786761014-bdf1c5dcd871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
   "description": "A saw-toothed mountain showcasing Nihon-ji temple, a massive 31-meter tall stone carving of Buddha, and the dizzying 'View of Hell' cliff overlook.",
   "highlights": [
     "Jigoku Nozoki (Hell Peek)",
@@ -60,12 +60,12 @@
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
-  "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_port_of_Kanaya.jpg",
+  "image": "https://images.unsplash.com/photo-1652786761014-bdf1c5dcd871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Mount Nokogiri (Chiba) via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Mount%20Nokogiri%20(Chiba)"
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "attribution": "wanderplans.com",
+    "sourceUrl": "https://unsplash.com/@wanderplans?utm_source=meguruto&utm_medium=referral"
   },
   "status": "published",
   "travelEstimate": {

@@ -172,6 +172,25 @@ describe("getPhotoCredit guards", () => {
       }),
     ).toBeNull();
   });
+
+  it("links the Unsplash licence back to Unsplash with the referral tags", () => {
+    expect(
+      getPhotoCredit({
+        source: "Unsplash",
+        license: "Unsplash License",
+        attribution: "PJH",
+        sourceUrl:
+          "https://unsplash.com/@pjh?utm_source=meguruto&utm_medium=referral",
+      }),
+    ).toEqual({
+      author: "PJH",
+      license: "Unsplash License",
+      licenseUrl:
+        "https://unsplash.com/license?utm_source=meguruto&utm_medium=referral",
+      sourceUrl:
+        "https://unsplash.com/@pjh?utm_source=meguruto&utm_medium=referral",
+    });
+  });
 });
 
 /** Catalogue regression check (raised in review of #538): a visible credit

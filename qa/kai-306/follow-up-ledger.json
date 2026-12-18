@@ -66752,6 +66752,686 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-553-unsplash-hero-photos",
+      "sequence": 38,
+      "date": "2026-12-18",
+      "title": "KAI-553 replace 9 Unsplash hero photos with verified, credited ones",
+      "baseCommit": "b080b898d6024e66376f23274703d0f6432b14a0",
+      "pr": {
+        "label": "KAI-553",
+        "status": "Open",
+        "url": null
+      },
+      "reason": "Nine Unsplash heroes were generic or unverified, or the destination had a montage, map or banner hero. Each replacement is an Unsplash photo whose location data names the place, with the photographer credited and linked to their profile with the Unsplash referral tags.",
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated destination detail files, destinations-index.lite.json and destination-relationships.json.",
+          "npm run validate-all -- --profile deterministic reports 0 errors.",
+          "npm run audit:kai-306 passed after adding this maintenance ledger entry."
+        ],
+        "manual": [
+          "Read each photo's location, description and photographer from the Unsplash API on 2026-12-18 and called its download-tracking endpoint.",
+          "Three other candidates were rejected because their Unsplash location was another place or missing."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "cc85af3dec7f5f387dae91abaa09eb262c610e1d03f87ef1182366b9e2ec27f1",
+      "afterCanonicalSha256": "a46fff90b970562c158e6fdd79467a1119c59391b5caacbe1d57baa44ab67713",
+      "sources": [
+        {
+          "url": "https://unsplash.com/photos/a-gazebo-in-the-middle-of-a-pond-surrounded-by-trees-byFszF9fXl8",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/a-large-body-of-water-surrounded-by-mountains-AJ2_VGOnMVY",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/a-large-statue-of-buddha-in-front-of-a-mountain-M-JU-54FOzw",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/floating-ice-chunks-on-cold-sea-4aMOmU_Srzw",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/houses-line-the-shore-of-a-serene-clear-bay-1UiWGhuPsDA",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/patterned-ceramic-bowls-on-teal-surface-CqV7h5sZRRw",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/steaming-hot-springs-with-traditional-japanese-buildings-in-background-hukznHu5U40",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/umihotaru-parking-area-in-tokyo-bay-omu7qZzwW1c",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/white-lighthouse-near-body-of-water-during-daytime-9oW82VkkO5s",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "records": [
+        {
+          "id": "abashiri-city",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&q=80&w=1200",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1794237366932-360f0e9e42db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&q=80&w=1200",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1794237366932-360f0e9e42db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Jaehui Jeong"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@jaehuijeong?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "chiba-nokogiriyama",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_port_of_Kanaya.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1652786761014-bdf1c5dcd871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_port_of_Kanaya.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1652786761014-bdf1c5dcd871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons / Wikipedia",
+              "afterPresent": true,
+              "after": "Unsplash"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC-BY-SA / Public Domain",
+              "afterPresent": true,
+              "after": "Unsplash License"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Lead photograph of Mount Nokogiri (Chiba) via Wikipedia/Wikimedia Commons",
+              "afterPresent": true,
+              "after": "wanderplans.com"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://en.wikipedia.org/wiki/Mount%20Nokogiri%20(Chiba)",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@wanderplans?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "gunma-kusatsu-onsen",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bath_in_kusatsu.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1764057145915-39fc105ed2a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY5fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bath_in_kusatsu.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1764057145915-39fc105ed2a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY5fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons / Wikipedia",
+              "afterPresent": true,
+              "after": "Unsplash"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC-BY-SA / Public Domain",
+              "afterPresent": true,
+              "after": "Unsplash License"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Lead photograph of Kusatsu Onsen via Wikipedia/Wikimedia Commons",
+              "afterPresent": true,
+              "after": "waa towaw"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://en.wikipedia.org/wiki/Kusatsu%20Onsen",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@toowaaw?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "izu",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Izu_Peninsula_Shizuoka_Japan_SRTM.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1653047022586-079433f58713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTYzNjY5fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Izu_Peninsula_Shizuoka_Japan_SRTM.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1653047022586-079433f58713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTYzNjY5fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons / Wikipedia",
+              "afterPresent": true,
+              "after": "Unsplash"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC-BY-SA / Public Domain",
+              "afterPresent": true,
+              "after": "Unsplash License"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Lead photograph of Izu Peninsula via Wikipedia/Wikimedia Commons",
+              "afterPresent": true,
+              "after": "wanderplans.com"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://en.wikipedia.org/wiki/Izu%20Peninsula",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@wanderplans?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "jogashima",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Miura_Peninsula_Kanagawa_Japan_SRTM.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1609108453409-cca2906e6da3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "kind",
+                "region",
+                "categories",
+                "tags",
+                "ratings",
+                "indoorPercent",
+                "coordinates",
+                "heroImage",
+                "prefecture",
+                "totalTripHours",
+                "walkingMin",
+                "comfort",
+                "transportOptions",
+                "season",
+                "highlights",
+                "description",
+                "bestMonths",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "image",
+                "bestSeason",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "walkingIntensity",
+                "role",
+                "placeType",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "seasonMetadata",
+                "durationMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "kind",
+                "region",
+                "categories",
+                "tags",
+                "ratings",
+                "indoorPercent",
+                "coordinates",
+                "heroImage",
+                "prefecture",
+                "totalTripHours",
+                "walkingMin",
+                "comfort",
+                "transportOptions",
+                "season",
+                "highlights",
+                "description",
+                "bestMonths",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "image",
+                "bestSeason",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "walkingIntensity",
+                "role",
+                "placeType",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "seasonMetadata",
+                "durationMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "imageMetadata"
+              ]
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Miura_Peninsula_Kanagawa_Japan_SRTM.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1609108453409-cca2906e6da3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["imageMetadata"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "source": "Unsplash",
+                "license": "Unsplash License",
+                "attribution": "MI ED",
+                "sourceUrl": "https://unsplash.com/@mikie109?utm_source=meguruto&utm_medium=referral"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kisarazu-city",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Kisarazu_montage.jpg/1280px-Kisarazu_montage.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1794340476283-f56f708c39b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Kisarazu_montage.jpg/1280px-Kisarazu_montage.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1794340476283-f56f708c39b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons",
+              "afterPresent": true,
+              "after": "Unsplash"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC BY-SA 4.0",
+              "afterPresent": true,
+              "after": "Unsplash License"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "User:Kentagon\n運転太郎\nHiroaki Kaneko\nhokkane4",
+              "afterPresent": true,
+              "after": "Artan"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/File:Kisarazu_montage.jpg",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@a_sadiku?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "hamarikyu-gardens",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg/1920px-Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1701254293809-d56cf5e4248c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg/1920px-Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1701254293809-d56cf5e4248c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons",
+              "afterPresent": true,
+              "after": "Unsplash"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC BY 2.0",
+              "afterPresent": true,
+              "after": "Unsplash License"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Steven-L-Johnson from Philadelphia",
+              "afterPresent": true,
+              "after": "Joan"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/File:Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo,_Japan_(14063687677).jpg",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@joanbam?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "ine-funaya-boathouses",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Michinoeki_Funayanosato_Ine_2017-04_ac_%281%29.jpg/1920px-Michinoeki_Funayanosato_Ine_2017-04_ac_%281%29.jpg",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1752478521436-c45144a94b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "nearHubs",
+                "role",
+                "kind",
+                "category",
+                "categories",
+                "description",
+                "notes",
+                "notesJa",
+                "reservation",
+                "reservationJa",
+                "parking",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "coordinates",
+                "officialWebsite",
+                "rating",
+                "editorial",
+                "content",
+                "relationships",
+                "status",
+                "ratings",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "heroImage",
+                "imageMetadata",
+                "municipalityId",
+                "transportOptions",
+                "collections",
+                "travelEstimate",
+                "seasonMetadata",
+                "walkingMin",
+                "walkingIntensity",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "nearHubs",
+                "role",
+                "kind",
+                "category",
+                "categories",
+                "description",
+                "notes",
+                "notesJa",
+                "reservation",
+                "reservationJa",
+                "parking",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "coordinates",
+                "officialWebsite",
+                "rating",
+                "editorial",
+                "content",
+                "relationships",
+                "status",
+                "ratings",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "heroImage",
+                "imageMetadata",
+                "municipalityId",
+                "transportOptions",
+                "collections",
+                "travelEstimate",
+                "seasonMetadata",
+                "walkingMin",
+                "walkingIntensity",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "image"
+              ]
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons",
+              "afterPresent": true,
+              "after": "Unsplash"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC BY-SA 4.0",
+              "afterPresent": true,
+              "after": "Unsplash License"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Asturio Cantabrio",
+              "afterPresent": true,
+              "after": "PJH"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/File:Michinoeki_Funayanosato_Ine_2017-04_ac_(1).jpg",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@dokae?utm_source=meguruto&utm_medium=referral"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1752478521436-c45144a94b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600"
+            }
+          ]
+        },
+        {
+          "id": "arita-porcelain-town",
+          "changes": [
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons / Wikipedia",
+              "afterPresent": true,
+              "after": "Unsplash",
+              "beforeParentKeys": [
+                "source",
+                "license",
+                "attribution",
+                "sourceUrl",
+                "url"
+              ],
+              "afterParentKeys": [
+                "source",
+                "license",
+                "attribution",
+                "sourceUrl"
+              ]
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC-BY-SA / Public Domain",
+              "afterPresent": true,
+              "after": "Unsplash License"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Lead photograph of Arita Porcelain Town via Wikipedia/Wikimedia Commons",
+              "afterPresent": true,
+              "after": "Jong Hyuk Lee"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://en.wikipedia.org/wiki/Arita,_Saga",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@arpia97?utm_source=meguruto&utm_medium=referral"
+            },
+            {
+              "path": ["imageMetadata", "url"],
+              "beforePresent": true,
+              "before": null,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Arita_Town_Hall.JPG/1280px-Arita_Town_Hall.JPG",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1786109390605-ba89844625d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600"
+            },
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Arita_Town_Hall.JPG/1280px-Arita_Town_Hall.JPG",
+              "afterPresent": true,
+              "after": "https://images.unsplash.com/photo-1786109390605-ba89844625d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
