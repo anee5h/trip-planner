@@ -70,11 +70,13 @@ function stationSearchKey(name: string) {
 }
 
 interface StationInputProps {
+  hideFromPrefix?: boolean;
   embedded?: boolean;
   allowCurrentLocation?: boolean;
 }
 
 export default function StationInput({
+  hideFromPrefix,
   embedded = false,
   allowCurrentLocation = true,
 }: StationInputProps) {
@@ -299,6 +301,7 @@ export default function StationInput({
   if (!isEditing && homeStation && !embedded) {
     return (
       <OriginLocationDisplay
+        hideFromPrefix={hideFromPrefix}
         origin={homeStation}
         onEdit={() => setIsEditing(true)}
         isCurrentLocation={isCurrentLocation}

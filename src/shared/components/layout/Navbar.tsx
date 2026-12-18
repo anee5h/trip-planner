@@ -8,6 +8,9 @@ import {
   Compass,
   HelpCircle,
   Settings2,
+  Monitor,
+  Sun,
+  Moon,
   Search,
   Layers,
   LogOut,
@@ -531,45 +534,60 @@ export default function Navbar() {
               <Settings2 className="h-5 w-5" aria-hidden="true" />
             </button>
             {preferencesOpen && (
-              <div className="absolute right-0 top-[calc(100%+0.5rem)] z-[60] w-48 origin-top-right rounded-xl border border-slate-200 bg-white p-1 shadow-xl animate-in fade-in zoom-in-95 duration-fast dark:border-slate-700 dark:bg-slate-900">
-                {[
-                  ["en", "English"],
-                  ["ja", "日本語"],
-                ].map(([value, label]) => (
-                  <button
-                    key={value}
-                    type="button"
-                    onClick={() => {
-                      setLocale(value as "en" | "ja");
-                      setPreferencesOpen(false);
-                    }}
-                    aria-pressed={locale === value}
-                    className={`min-h-11 w-full rounded-control px-3 text-left text-xs font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
-                      locale === value
-                        ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"
-                        : "text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
-                    }`}
-                  >
-                    {label}
-                  </button>
-                ))}
-                <div className="border-t border-slate-200 dark:border-slate-700">
-                  {(["system", "light", "dark"] as const).map((value) => (
-                    <button
-                      key={value}
-                      type="button"
-                      aria-pressed={theme === value}
-                      data-testid={"theme-" + value}
-                      className="min-h-11 w-full rounded-control px-3 text-left text-xs font-semibold hover:underline aria-pressed:bg-emerald-50 aria-pressed:text-emerald-800"
-                      onClick={() => {
-                        setTheme(value);
-                        setPreferencesOpen(false);
-                      }}
-                    >
-                      {t(`theme.${value}`)}
-                    </button>
-                  ))}
-                </div>
+              <div className="absolute -right-10 sm:right-0 top-[calc(100%+0.5rem)] z-[60] w-64 max-w-[calc(100vw-2rem)] rounded-2xl border border-slate-200 bg-white p-3 shadow-xl dark:border-slate-700 dark:bg-slate-900">
+                <fieldset>
+                  <legend className="mb-1.5 px-1 text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    {t("navigation.language")}
+                  </legend>
+                  <div className="grid grid-cols-2 gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
+                    {(["en", "ja"] as const).map((value) => (
+                      <button
+                        key={value}
+                        type="button"
+                        aria-pressed={locale === value}
+                        className={preferenceOption}
+                        onClick={() => {
+                          setLocale(value);
+                          setPreferencesOpen(false);
+                        }}
+                      >
+                        {value === "en" ? "English" : "日本語"}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
+                <fieldset className="mt-3">
+                  <legend className="mb-1.5 px-1 text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    {t("navigation.theme")}
+                  </legend>
+                  <div className="grid grid-cols-3 gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
+                    {(
+                      [
+                        ["system", Monitor],
+                        ["light", Sun],
+                        ["dark", Moon],
+                      ] as const
+                    ).map(([value, Icon]) => (
+                      <button
+                        key={value}
+                        type="button"
+                        aria-pressed={theme === value}
+                        data-testid={"theme-" + value}
+                        className={preferenceOption}
+                        onClick={() => {
+                          setTheme(value);
+                          setPreferencesOpen(false);
+                          preferencesRef.current
+                            ?.querySelector("button")
+                            ?.focus();
+                        }}
+                      >
+                        <Icon aria-hidden className="size-4" />
+                        {t(`theme.${value}`)}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
               </div>
             )}
           </div>
@@ -619,3 +637,6 @@ export default function Navbar() {
     </GlassSurface>
   );
 }
+
+const preferenceOption =
+  "flex min-h-11 flex-col items-center justify-center gap-1 rounded-lg py-1.5 text-xs font-semibold text-slate-600 hover:text-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-600 aria-pressed:bg-white aria-pressed:text-emerald-800 aria-pressed:shadow-sm aria-pressed:ring-1 aria-pressed:ring-emerald-600/40 dark:text-slate-300 dark:hover:text-emerald-200 dark:aria-pressed:bg-emerald-950 dark:aria-pressed:text-emerald-200 dark:aria-pressed:ring-emerald-400/60";

@@ -286,7 +286,9 @@ describe("Home Integration Tests", () => {
     // the primary CTA carries the hierarchy.
     expect(container.textContent).not.toContain("home.plannerHint");
     expect(container.textContent).toContain("home.find");
-    expect(container.textContent).toContain("origin.from");
+    expect(container.textContent).toContain("home.whereFrom");
+    expect(container.textContent).toContain("Tokyo Station, Tokyo");
+    expect(container.textContent).not.toContain("origin.from");
     const today = Array.from(container.querySelectorAll("button")).find(
       (button) => button.textContent?.startsWith("Today"),
     );

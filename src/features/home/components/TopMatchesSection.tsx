@@ -123,7 +123,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
             </p>
           </div>
 
-          <div className={`shrink-0 ${expanded ? "" : "md:hidden"}`}>
+          <div className={hasMoreMatches ? "shrink-0 md:hidden" : "shrink-0"}>
             <SectionViewAllLink
               to={`/destinations?${searchParamsString}`}
               ariaLabel={t("home.viewAllTopMatches")}
@@ -182,7 +182,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
           </div>
         )}
         {hasMoreMatches && !isEmpty && (
-          <div className="mt-6 hidden justify-center md:flex">
+          <div className="mt-6 hidden items-center justify-center gap-5 md:flex [&>a]:min-h-11 [&>a]:pt-0">
             <button
               type="button"
               aria-expanded={expanded}
@@ -196,6 +196,12 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
                 className={`size-4 transition-transform ${expanded ? "rotate-180" : ""}`}
               />
             </button>
+            {expanded && (
+              <SectionViewAllLink
+                to={`/destinations?${searchParamsString}`}
+                ariaLabel={t("home.viewAllTopMatches")}
+              />
+            )}
           </div>
         )}
         {leadRangeLabel && (

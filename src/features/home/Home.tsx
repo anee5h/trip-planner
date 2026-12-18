@@ -444,7 +444,7 @@ function HomeSurface() {
                 <span className="mb-1 block text-xs text-slate-500 max-lg:sr-only dark:text-slate-300">
                   {t("home.whereFrom")}
                 </span>
-                <StationInput />
+                <StationInput hideFromPrefix />
               </div>
               <div className="min-w-0">
                 <span className="mb-1 block text-xs text-slate-500 dark:text-slate-300">

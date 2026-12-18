@@ -222,7 +222,13 @@ describe("TopMatchesSection horizontal cards and expansion", () => {
     act(() => toggle.click());
     expect(toggle.getAttribute("aria-expanded")).toBe("true");
     expect(toggle.textContent).toContain("home.showLess");
-    expect(viewAllWrapper?.className).not.toContain("md:hidden");
+    const footerLink = toggle.parentElement?.querySelector(
+      '[aria-label="home.viewAllTopMatches"]',
+    );
+    expect(footerLink).toBeTruthy();
+    expect(footerLink?.getAttribute("href")).toEqual(
+      viewAllWrapper?.querySelector("a")?.getAttribute("href"),
+    );
     expect(
       wrappers.slice(4).every((w) => w.className === "hidden md:block h-full"),
     ).toBe(true);

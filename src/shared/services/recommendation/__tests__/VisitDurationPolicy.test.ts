@@ -102,6 +102,13 @@ describe("VisitDurationPolicy", () => {
       recommendedVisitHours: { min: 5, max: 11 },
     } as unknown as Destination;
 
+    expect(
+      formatEffectiveVisitDuration(
+        { ...shibuyaSky, recommendedVisitHours: { min: 1.5, max: 3 } },
+        "en",
+        true,
+      ),
+    ).toBe("1.5–3 hrs");
     expect(formatEffectiveVisitDuration(shibuyaSky, "en")).toBe("2–4 hours");
     expect(formatEffectiveVisitDuration(shibuyaSky, "ja")).toBe("2時間–4時間");
     expect(formatEffectiveVisitDuration(outlierObservationDeck, "en")).toBe(
