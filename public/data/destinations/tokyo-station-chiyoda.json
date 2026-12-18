@@ -3,7 +3,7 @@
   "name": "Tokyo Station",
   "prefecture": "Tokyo",
   "region": "Kanto",
-  "categories": ["City", "History", "Food", "Shopping"],
+  "categories": ["Railway", "History", "Food", "Shopping"],
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Tokyo-STA_Marunouchi-Entrance_2023.jpg/3840px-Tokyo-STA_Marunouchi-Entrance_2023.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Tokyo-STA_Marunouchi-Entrance_2023.jpg/3840px-Tokyo-STA_Marunouchi-Entrance_2023.jpg",
   "totalTripHours": 4,
@@ -74,12 +74,13 @@
   "relationships": {
     "parentDestinationId": "chiyoda-city"
   },
-  "role": "hub",
+  "kind": "station",
+  "role": "poi",
   "walkingIntensity": "low",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 4,
-    "max": 10
+    "min": 0.5,
+    "max": 1.5
   },
   "businessHours": "Open access",
   "editorial": {
@@ -113,8 +114,24 @@
           "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "recommendedVisitHours": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "duration-model-v1; kind band 'station'",
+          "accessedAt": "2026-08-14"
+        }
       ]
-    }
+    },
+    "changes": [
+      {
+        "changedAt": "2026-12-18",
+        "changedBy": "Meguruto editorial",
+        "summary": "Reclassified from a Chiyoda ward-area hub to a station POI inside Chiyoda; visit hours and admission reason re-derived for a POI.",
+        "method": "assisted"
+      }
+    ]
   },
   "nameJa": "東京駅（丸の内赤れんが駅舎）",
   "content": {
@@ -175,12 +192,12 @@
   "admission": {
     "state": "not_applicable",
     "provenance": "none",
-    "reasonCode": "hub_budget_not_applicable",
+    "reasonCode": "no_single_admission_product",
     "cost": {
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "The catalogue identity is the Tokyo Station hub/aggregate, not one operator-controlled admission product; destination-level admission is not applicable."
+    "basis": "The catalogue identity is Tokyo Station as a railway station and open concourse area, not one operator-controlled admission product; rail fares, shops and separate facilities are excluded."
   },
   "localTransport": {
     "kind": "not_applicable",
@@ -190,5 +207,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokyo_Station",
   "wikipediaPageId": 364805,
-  "wikidataId": "Q283196"
+  "wikidataId": "Q283196",
+  "durationMetadata": {
+    "method": "model",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "kind band 'station'"
+  }
 }

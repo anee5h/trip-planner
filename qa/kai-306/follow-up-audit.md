@@ -3345,3 +3345,21 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### keio-rail-land
 
 - Changed paths: `editorial.changes`, `editorial.fieldSources.admission`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`.
+
+## 45. Reclassify Tokyo Station as a station POI and rename Utsunomiya & Oya to Oya
+
+- Date: 2026-12-18.
+- Reason: Tokyo Station is a single railway station inside Chiyoda, not a city or ward hub, so it moves from role hub to a station POI with a POI admission reason and a model-derived visit window. Utsunomiya City already exists as its own hub, so the Oya area record is named Oya and drops the city-level gyoza highlight and tag. Oya Kannon is the main image of Oya-ji Temple per Wikipedia.
+- Related PR: No PR yet (branch fix/tokyo-station-poi-oya-name) (Not opened).
+- Canonical SHA-256: `62a5ce32b223` → `68d6d64407f2`.
+- Revert: no.
+
+- Source (2026-12-18): [https://en.wikipedia.org/wiki/%C5%8Cya-ji](https://en.wikipedia.org/wiki/%C5%8Cya-ji).
+
+### tokyo-station-chiyoda
+
+- Changed paths: `categories`, `role`, `recommendedVisitHours.min`, `recommendedVisitHours.max`, `editorial.fieldSources.recommendedVisitHours`, `editorial.changes`, `admission.reasonCode`, `admission.basis`, `kind`, `durationMetadata`.
+
+### utsunomiya-oya
+
+- Changed paths: `name`, `tags`, `highlights`, `editorial.changes`, `nameJa`, `content.en.name`, `content.en.highlights`, `content.ja.name`, `content.ja.highlights`.

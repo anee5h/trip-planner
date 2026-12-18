@@ -125,7 +125,6 @@
     "AREA_VENUE_CLAIM:tokyo-hinohara",
     "AREA_VENUE_CLAIM:tokyo-mt-mitake",
     "AREA_VENUE_CLAIM:tokyo-okutama",
-    "AREA_VENUE_CLAIM:tokyo-station-chiyoda",
     "AREA_VENUE_CLAIM:toshima-city",
     "AREA_VENUE_CLAIM:toyooka-city",
     "AREA_VENUE_CLAIM:tsujido-seaside-park",
@@ -426,7 +425,7 @@
     "LOCALE_RESERVATION_CONFLICT:yuigahama-beach"
   ],
   "countsByCode": {
-    "AREA_VENUE_CLAIM": 140,
+    "AREA_VENUE_CLAIM": 139,
     "LOCALE_HIGHLIGHTS_GENERIC": 199,
     "LOCALE_HOURS_CONFLICT": 28,
     "LOCALE_RESERVATION_CONFLICT": 56
