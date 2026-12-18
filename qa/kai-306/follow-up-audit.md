@@ -2987,3 +2987,57 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### toyama-city
 
 - Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`, `heroImageSubject`.
+
+## 38. KAI-553 replace 9 Unsplash hero photos with verified, credited ones
+
+- Date: 2026-12-18.
+- Reason: Nine Unsplash heroes were generic or unverified, or the destination had a montage, map or banner hero. Each replacement is an Unsplash photo whose location data names the place, with the photographer credited and linked to their profile with the Unsplash referral tags.
+- Related PR: KAI-553 (Open).
+- Canonical SHA-256: `cc85af3dec7f` → `a46fff90b970`.
+- Revert: no.
+
+- Source (2026-12-18): [https://unsplash.com/photos/a-gazebo-in-the-middle-of-a-pond-surrounded-by-trees-byFszF9fXl8](https://unsplash.com/photos/a-gazebo-in-the-middle-of-a-pond-surrounded-by-trees-byFszF9fXl8).
+- Source (2026-12-18): [https://unsplash.com/photos/a-large-body-of-water-surrounded-by-mountains-AJ2_VGOnMVY](https://unsplash.com/photos/a-large-body-of-water-surrounded-by-mountains-AJ2_VGOnMVY).
+- Source (2026-12-18): [https://unsplash.com/photos/a-large-statue-of-buddha-in-front-of-a-mountain-M-JU-54FOzw](https://unsplash.com/photos/a-large-statue-of-buddha-in-front-of-a-mountain-M-JU-54FOzw).
+- Source (2026-12-18): [https://unsplash.com/photos/floating-ice-chunks-on-cold-sea-4aMOmU_Srzw](https://unsplash.com/photos/floating-ice-chunks-on-cold-sea-4aMOmU_Srzw).
+- Source (2026-12-18): [https://unsplash.com/photos/houses-line-the-shore-of-a-serene-clear-bay-1UiWGhuPsDA](https://unsplash.com/photos/houses-line-the-shore-of-a-serene-clear-bay-1UiWGhuPsDA).
+- Source (2026-12-18): [https://unsplash.com/photos/patterned-ceramic-bowls-on-teal-surface-CqV7h5sZRRw](https://unsplash.com/photos/patterned-ceramic-bowls-on-teal-surface-CqV7h5sZRRw).
+- Source (2026-12-18): [https://unsplash.com/photos/steaming-hot-springs-with-traditional-japanese-buildings-in-background-hukznHu5U40](https://unsplash.com/photos/steaming-hot-springs-with-traditional-japanese-buildings-in-background-hukznHu5U40).
+- Source (2026-12-18): [https://unsplash.com/photos/umihotaru-parking-area-in-tokyo-bay-omu7qZzwW1c](https://unsplash.com/photos/umihotaru-parking-area-in-tokyo-bay-omu7qZzwW1c).
+- Source (2026-12-18): [https://unsplash.com/photos/white-lighthouse-near-body-of-water-during-daytime-9oW82VkkO5s](https://unsplash.com/photos/white-lighthouse-near-body-of-water-during-daytime-9oW82VkkO5s).
+
+### abashiri-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### chiba-nokogiriyama
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### gunma-kusatsu-onsen
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### izu
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### jogashima
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### kisarazu-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### hamarikyu-gardens
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### ine-funaya-boathouses
+
+- Changed paths: `heroImage`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `image`.
+
+### arita-porcelain-town
+
+- Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`.

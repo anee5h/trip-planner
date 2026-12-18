@@ -22,7 +22,7 @@
     "lat": 35.14,
     "lng": 139.62
   },
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Miura_Peninsula_Kanagawa_Japan_SRTM.jpg",
+  "heroImage": "https://images.unsplash.com/photo-1609108453409-cca2906e6da3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
   "prefecture": "Kanagawa",
   "totalTripHours": 8,
   "walkingMin": 60,
@@ -59,7 +59,7 @@
   "relationships": {
     "gatewayHubId": "yokosuka-city"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Miura_Peninsula_Kanagawa_Japan_SRTM.jpg",
+  "image": "https://images.unsplash.com/photo-1609108453409-cca2906e6da3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
   "bestSeason": "Summer",
   "weatherDependence": "moderate",
   "reservation": "Open access; no entrance reservation required.",
@@ -217,5 +217,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "imageMetadata": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "attribution": "MI ED",
+    "sourceUrl": "https://unsplash.com/@mikie109?utm_source=meguruto&utm_medium=referral"
   }
 }

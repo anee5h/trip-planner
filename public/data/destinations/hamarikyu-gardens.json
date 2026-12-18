@@ -40,7 +40,7 @@
     "Chuo City",
     "destination-hub-expansion"
   ],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg/1920px-Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg",
+  "heroImage": "https://images.unsplash.com/photo-1701254293809-d56cf5e4248c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
   "coordinates": {
     "lat": 35.6597,
     "lng": 139.7635
@@ -152,12 +152,12 @@
   },
   "officialWebsite": "https://www.tokyo-park.or.jp/park/hama-rikyu/",
   "businessHours": "09:00-17:00 (last entry 16:30), closed Dec 29-Jan 1",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg/1920px-Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg",
+  "image": "https://images.unsplash.com/photo-1701254293809-d56cf5e4248c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
   "imageMetadata": {
-    "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "attribution": "Steven-L-Johnson from Philadelphia",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo,_Japan_(14063687677).jpg"
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "attribution": "Joan",
+    "sourceUrl": "https://unsplash.com/@joanbam?utm_source=meguruto&utm_medium=referral"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
   "reservationJa": "事前予約不要。入園券は入口でご購入いただけます。",

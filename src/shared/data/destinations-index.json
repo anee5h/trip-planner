@@ -12,8 +12,8 @@
       "Travel Hub",
       "City Hub"
     ],
-    "heroImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&q=80&w=1200",
-    "image": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&q=80&w=1200",
+    "heroImage": "https://images.unsplash.com/photo-1794237366932-360f0e9e42db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
+    "image": "https://images.unsplash.com/photo-1794237366932-360f0e9e42db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
     "description": "Okhotsk coastal city famous for winter sea drift ice cruise ships (Garinko) and Abashiri Prison Museum.",
     "highlights": [
       "Explore Abashiri City",
@@ -94,8 +94,8 @@
     "imageMetadata": {
       "source": "Unsplash",
       "license": "Unsplash License",
-      "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-      "sourceUrl": "https://unsplash.com"
+      "attribution": "Jaehui Jeong",
+      "sourceUrl": "https://unsplash.com/@jaehuijeong?utm_source=meguruto&utm_medium=referral"
     },
     "seasonMetadata": {
       "method": "model",
@@ -8264,7 +8264,7 @@
       "Hiking",
       "Nature"
     ],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_port_of_Kanaya.jpg",
+    "heroImage": "https://images.unsplash.com/photo-1652786761014-bdf1c5dcd871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
     "description": "A saw-toothed mountain showcasing Nihon-ji temple, a massive 31-meter tall stone carving of Buddha, and the dizzying 'View of Hell' cliff overlook.",
     "highlights": [
       "Jigoku Nozoki (Hell Peek)",
@@ -8329,12 +8329,12 @@
     "parking": "Park parking lot available on site.",
     "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
     "schemaVersion": 2,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_port_of_Kanaya.jpg",
+    "image": "https://images.unsplash.com/photo-1652786761014-bdf1c5dcd871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
     "imageMetadata": {
-      "source": "Wikimedia Commons / Wikipedia",
-      "license": "CC-BY-SA / Public Domain",
-      "attribution": "Lead photograph of Mount Nokogiri (Chiba) via Wikipedia/Wikimedia Commons",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Mount%20Nokogiri%20(Chiba)"
+      "source": "Unsplash",
+      "license": "Unsplash License",
+      "attribution": "wanderplans.com",
+      "sourceUrl": "https://unsplash.com/@wanderplans?utm_source=meguruto&utm_medium=referral"
     },
     "status": "published",
     "travelEstimate": {
@@ -22352,7 +22352,7 @@
       "Relaxation",
       "Nature"
     ],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bath_in_kusatsu.jpg",
+    "heroImage": "https://images.unsplash.com/photo-1764057145915-39fc105ed2a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY5fA&ixlib=rb-4.1.0&q=80&w=1600",
     "description": "Ranked among Japan's top three hot spring towns, famous for its steam-billowing Yubatake central field and acidic, healing baths.",
     "highlights": [
       "Yubatake (Hot Water Field)",
@@ -22414,12 +22414,12 @@
     "parking": "Park parking lot available on site.",
     "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
     "schemaVersion": 2,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bath_in_kusatsu.jpg",
+    "image": "https://images.unsplash.com/photo-1764057145915-39fc105ed2a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY5fA&ixlib=rb-4.1.0&q=80&w=1600",
     "imageMetadata": {
-      "source": "Wikimedia Commons / Wikipedia",
-      "license": "CC-BY-SA / Public Domain",
-      "attribution": "Lead photograph of Kusatsu Onsen via Wikipedia/Wikimedia Commons",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kusatsu%20Onsen"
+      "source": "Unsplash",
+      "license": "Unsplash License",
+      "attribution": "waa towaw",
+      "sourceUrl": "https://unsplash.com/@toowaaw?utm_source=meguruto&utm_medium=referral"
     },
     "status": "published",
     "travelEstimate": {
@@ -33044,7 +33044,7 @@
       "lat": 34.9083,
       "lng": 138.9317
     },
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Izu_Peninsula_Shizuoka_Japan_SRTM.jpg",
+    "heroImage": "https://images.unsplash.com/photo-1653047022586-079433f58713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTYzNjY5fA&ixlib=rb-4.1.0&q=80&w=1600",
     "prefecture": "Shizuoka",
     "totalTripHours": 8,
     "walkingMin": 290,
@@ -33075,12 +33075,12 @@
     ],
     "notes": "A fantastic trip to Izu Peninsula. Known for its beaches and onsen vibes, it offers a great escape with an overall score of 8.6.",
     "schemaVersion": 2,
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Izu_Peninsula_Shizuoka_Japan_SRTM.jpg",
+    "image": "https://images.unsplash.com/photo-1653047022586-079433f58713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTYzNjY5fA&ixlib=rb-4.1.0&q=80&w=1600",
     "imageMetadata": {
-      "source": "Wikimedia Commons / Wikipedia",
-      "license": "CC-BY-SA / Public Domain",
-      "attribution": "Lead photograph of Izu Peninsula via Wikipedia/Wikimedia Commons",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Izu%20Peninsula"
+      "source": "Unsplash",
+      "license": "Unsplash License",
+      "attribution": "wanderplans.com",
+      "sourceUrl": "https://unsplash.com/@wanderplans?utm_source=meguruto&utm_medium=referral"
     },
     "status": "verified",
     "travelEstimate": {
@@ -33931,7 +33931,7 @@
       "lat": 35.14,
       "lng": 139.62
     },
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Miura_Peninsula_Kanagawa_Japan_SRTM.jpg",
+    "heroImage": "https://images.unsplash.com/photo-1609108453409-cca2906e6da3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
     "prefecture": "Kanagawa",
     "totalTripHours": 8,
     "walkingMin": 60,
@@ -33971,7 +33971,7 @@
     "relationships": {
       "gatewayHubId": "yokosuka-city"
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Miura_Peninsula_Kanagawa_Japan_SRTM.jpg",
+    "image": "https://images.unsplash.com/photo-1609108453409-cca2906e6da3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
     "bestSeason": "Summer",
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
@@ -34131,6 +34131,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "imageMetadata": {
+      "source": "Unsplash",
+      "license": "Unsplash License",
+      "attribution": "MI ED",
+      "sourceUrl": "https://unsplash.com/@mikie109?utm_source=meguruto&utm_medium=referral"
     }
   },
   {
@@ -42044,8 +42050,8 @@
       "Travel Hub",
       "City Hub"
     ],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Kisarazu_montage.jpg/1280px-Kisarazu_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Kisarazu_montage.jpg/1280px-Kisarazu_montage.jpg",
+    "heroImage": "https://images.unsplash.com/photo-1794340476283-f56f708c39b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
+    "image": "https://images.unsplash.com/photo-1794340476283-f56f708c39b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
     "description": "A Tokyo Bay coastal Chiba city known for Tokyo Bay Aqua-Line's Umihotaru, Mitsui Outlet Park, and fresh clam harvesting.",
     "highlights": [
       "Tokyo Bay Aqua-Line Umihotaru",
@@ -42179,10 +42185,10 @@
     "openingHoursJa": "09:00 - 17:00",
     "municipalityId": "Chiba:kisarazu",
     "imageMetadata": {
-      "source": "Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "attribution": "User:Kentagon\n運転太郎\nHiroaki Kaneko\nhokkane4",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kisarazu_montage.jpg"
+      "source": "Unsplash",
+      "license": "Unsplash License",
+      "attribution": "Artan",
+      "sourceUrl": "https://unsplash.com/@a_sadiku?utm_source=meguruto&utm_medium=referral"
     },
     "transportMetadata": {
       "method": "legacy-fallback",
@@ -111058,7 +111064,7 @@
       "Chuo City",
       "destination-hub-expansion"
     ],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg/1920px-Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg",
+    "heroImage": "https://images.unsplash.com/photo-1701254293809-d56cf5e4248c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
     "coordinates": {
       "lat": 35.6597,
       "lng": 139.7635
@@ -111174,12 +111180,12 @@
     },
     "officialWebsite": "https://www.tokyo-park.or.jp/park/hama-rikyu/",
     "businessHours": "09:00-17:00 (last entry 16:30), closed Dec 29-Jan 1",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg/1920px-Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg",
+    "image": "https://images.unsplash.com/photo-1701254293809-d56cf5e4248c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
     "imageMetadata": {
-      "source": "Wikimedia Commons",
-      "license": "CC BY 2.0",
-      "attribution": "Steven-L-Johnson from Philadelphia",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo,_Japan_(14063687677).jpg"
+      "source": "Unsplash",
+      "license": "Unsplash License",
+      "attribution": "Joan",
+      "sourceUrl": "https://unsplash.com/@joanbam?utm_source=meguruto&utm_medium=referral"
     },
     "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
     "reservationJa": "事前予約不要。入園券は入口でご購入いただけます。",
@@ -123773,12 +123779,12 @@
       "min": 1.5,
       "max": 2.5
     },
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Michinoeki_Funayanosato_Ine_2017-04_ac_%281%29.jpg/1920px-Michinoeki_Funayanosato_Ine_2017-04_ac_%281%29.jpg",
+    "heroImage": "https://images.unsplash.com/photo-1752478521436-c45144a94b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
     "imageMetadata": {
-      "source": "Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "attribution": "Asturio Cantabrio",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michinoeki_Funayanosato_Ine_2017-04_ac_(1).jpg"
+      "source": "Unsplash",
+      "license": "Unsplash License",
+      "attribution": "PJH",
+      "sourceUrl": "https://unsplash.com/@dokae?utm_source=meguruto&utm_medium=referral"
     },
     "municipalityId": "Kyoto:ine",
     "transportOptions": {
@@ -123834,7 +123840,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "image": "https://images.unsplash.com/photo-1752478521436-c45144a94b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600"
   },
   {
     "id": "kasamatsu-park-view",
@@ -245615,11 +245622,10 @@
     "collections": [],
     "relationships": {},
     "imageMetadata": {
-      "source": "Wikimedia Commons / Wikipedia",
-      "license": "CC-BY-SA / Public Domain",
-      "attribution": "Lead photograph of Arita Porcelain Town via Wikipedia/Wikimedia Commons",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Arita,_Saga",
-      "url": null
+      "source": "Unsplash",
+      "license": "Unsplash License",
+      "attribution": "Jong Hyuk Lee",
+      "sourceUrl": "https://unsplash.com/@arpia97?utm_source=meguruto&utm_medium=referral"
     },
     "scoreMetadata": {
       "state": "estimated",
@@ -245633,8 +245639,8 @@
       },
       "noteKey": "destination.scoreEstimatedNote"
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Arita_Town_Hall.JPG/1280px-Arita_Town_Hall.JPG",
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Arita_Town_Hall.JPG/1280px-Arita_Town_Hall.JPG",
+    "image": "https://images.unsplash.com/photo-1786109390605-ba89844625d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
+    "heroImage": "https://images.unsplash.com/photo-1786109390605-ba89844625d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
     "admission": {
       "state": "not_applicable",
       "provenance": "verified_source",

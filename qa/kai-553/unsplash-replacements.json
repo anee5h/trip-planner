@@ -1,0 +1,233 @@
+{
+  "ticket": "KAI-553",
+  "date": "2026-12-18",
+  "follows": "qa/kai-553/hero-replacements.json (PR #790)",
+  "note": "Each photo location was read from the Unsplash API; download tracking was called for each. The credit links the photographer profile and the Unsplash licence page, both with utm_source=meguruto&utm_medium=referral.",
+  "rejected": {
+    "kumano-kodo": "Unsplash location is Kamakura",
+    "watarase-keikoku-railway": "photo is Megane Bashi in Annaka, not the Watarase Keikoku Railway",
+    "oki-islands": "no location on the photo"
+  },
+  "pendingReplacement": [
+    "hirakata-park",
+    "koriyama-city",
+    "kumano-kodo",
+    "oki-islands",
+    "utsunomiya-oya",
+    "watarase-keikoku-railway"
+  ],
+  "changes": [
+    {
+      "id": "abashiri-city",
+      "name": "Abashiri City",
+      "unsplashLocation": "Abashiri, Hokkaido, Japan",
+      "photoPage": "https://unsplash.com/photos/floating-ice-chunks-on-cold-sea-4aMOmU_Srzw",
+      "before": {
+        "heroImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&q=80&w=1200",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+          "sourceUrl": "https://unsplash.com"
+        }
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1794237366932-360f0e9e42db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Jaehui Jeong",
+          "sourceUrl": "https://unsplash.com/@jaehuijeong?utm_source=meguruto&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "id": "arita-porcelain-town",
+      "name": "Arita Porcelain Town",
+      "unsplashLocation": "Arita, Saga, Japan",
+      "photoPage": "https://unsplash.com/photos/patterned-ceramic-bowls-on-teal-surface-CqV7h5sZRRw",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Arita_Town_Hall.JPG/1280px-Arita_Town_Hall.JPG",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Arita Porcelain Town via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Arita,_Saga",
+          "url": null
+        }
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1786109390605-ba89844625d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Jong Hyuk Lee",
+          "sourceUrl": "https://unsplash.com/@arpia97?utm_source=meguruto&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "id": "chiba-nokogiriyama",
+      "name": "Nokogiriyama",
+      "unsplashLocation": "Mount Nokogiri, Motona, Kyonan, Chiba, Japan",
+      "photoPage": "https://unsplash.com/photos/a-large-statue-of-buddha-in-front-of-a-mountain-M-JU-54FOzw",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_port_of_Kanaya.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Mount Nokogiri (Chiba) via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mount%20Nokogiri%20(Chiba)"
+        }
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1652786761014-bdf1c5dcd871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "wanderplans.com",
+          "sourceUrl": "https://unsplash.com/@wanderplans?utm_source=meguruto&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "id": "hamarikyu-gardens",
+      "name": "Hamarikyu Gardens",
+      "unsplashLocation": "Hamarikyu Gardens, 1-1 Hamarikyūteien, Chuo City, Tokyo, Japan",
+      "photoPage": "https://unsplash.com/photos/a-gazebo-in-the-middle-of-a-pond-surrounded-by-trees-byFszF9fXl8",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg/1920px-Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo%2C_Japan_%2814063687677%29.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY 2.0",
+          "attribution": "Steven-L-Johnson from Philadelphia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_style_toilet_at_Hamarikyu_Gardens_in_Tokyo,_Japan_(14063687677).jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1701254293809-d56cf5e4248c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Joan",
+          "sourceUrl": "https://unsplash.com/@joanbam?utm_source=meguruto&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "id": "ine-funaya-boathouses",
+      "name": "Ine Funaya Boathouses",
+      "unsplashLocation": "일본 교토부 Yoza District, 이네조",
+      "photoPage": "https://unsplash.com/photos/houses-line-the-shore-of-a-serene-clear-bay-1UiWGhuPsDA",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Michinoeki_Funayanosato_Ine_2017-04_ac_%281%29.jpg/1920px-Michinoeki_Funayanosato_Ine_2017-04_ac_%281%29.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Asturio Cantabrio",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michinoeki_Funayanosato_Ine_2017-04_ac_(1).jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1752478521436-c45144a94b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "PJH",
+          "sourceUrl": "https://unsplash.com/@dokae?utm_source=meguruto&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "id": "jogashima",
+      "name": "Miura Peninsula & Jogashima",
+      "unsplashLocation": "日本、神奈川県三浦市三崎町城ケ島城ヶ島 神奈川県立城ヶ島公園",
+      "photoPage": "https://unsplash.com/photos/white-lighthouse-near-body-of-water-during-daytime-9oW82VkkO5s",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Miura_Peninsula_Kanagawa_Japan_SRTM.jpg",
+        "imageMetadata": null
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1609108453409-cca2906e6da3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "MI ED",
+          "sourceUrl": "https://unsplash.com/@mikie109?utm_source=meguruto&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "id": "kisarazu-city",
+      "name": "Kisarazu City",
+      "unsplashLocation": "Umihotaru PA, 地先 海ほたる 中島 Kisarazu, Chiba, Japan",
+      "photoPage": "https://unsplash.com/photos/umihotaru-parking-area-in-tokyo-bay-omu7qZzwW1c",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Kisarazu_montage.jpg/1280px-Kisarazu_montage.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "attribution": "User:Kentagon\n運転太郎\nHiroaki Kaneko\nhokkane4",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kisarazu_montage.jpg"
+        }
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1794340476283-f56f708c39b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "Artan",
+          "sourceUrl": "https://unsplash.com/@a_sadiku?utm_source=meguruto&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "id": "gunma-kusatsu-onsen",
+      "name": "Kusatsu Onsen",
+      "unsplashLocation": "日本、群馬県草津町",
+      "photoPage": "https://unsplash.com/photos/steaming-hot-springs-with-traditional-japanese-buildings-in-background-hukznHu5U40",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bath_in_kusatsu.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Kusatsu Onsen via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Kusatsu%20Onsen"
+        }
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1764057145915-39fc105ed2a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY5fA&ixlib=rb-4.1.0&q=80&w=1600",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "waa towaw",
+          "sourceUrl": "https://unsplash.com/@toowaaw?utm_source=meguruto&utm_medium=referral"
+        }
+      }
+    },
+    {
+      "id": "izu",
+      "name": "Izu Peninsula",
+      "unsplashLocation": "Izu, Shizuoka, Japan",
+      "photoPage": "https://unsplash.com/photos/a-large-body-of-water-surrounded-by-mountains-AJ2_VGOnMVY",
+      "before": {
+        "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Izu_Peninsula_Shizuoka_Japan_SRTM.jpg",
+        "imageMetadata": {
+          "source": "Wikimedia Commons / Wikipedia",
+          "license": "CC-BY-SA / Public Domain",
+          "attribution": "Lead photograph of Izu Peninsula via Wikipedia/Wikimedia Commons",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Izu%20Peninsula"
+        }
+      },
+      "after": {
+        "heroImage": "https://images.unsplash.com/photo-1653047022586-079433f58713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTYzNjY5fA&ixlib=rb-4.1.0&q=80&w=1600",
+        "imageMetadata": {
+          "source": "Unsplash",
+          "license": "Unsplash License",
+          "attribution": "wanderplans.com",
+          "sourceUrl": "https://unsplash.com/@wanderplans?utm_source=meguruto&utm_medium=referral"
+        }
+      }
+    }
+  ]
+}

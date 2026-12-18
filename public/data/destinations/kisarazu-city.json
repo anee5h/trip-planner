@@ -7,8 +7,8 @@
   "prefecture": "Chiba",
   "region": "Kanto",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Kisarazu_montage.jpg/1280px-Kisarazu_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Kisarazu_montage.jpg/1280px-Kisarazu_montage.jpg",
+  "heroImage": "https://images.unsplash.com/photo-1794340476283-f56f708c39b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
+  "image": "https://images.unsplash.com/photo-1794340476283-f56f708c39b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
   "description": "A Tokyo Bay coastal Chiba city known for Tokyo Bay Aqua-Line's Umihotaru, Mitsui Outlet Park, and fresh clam harvesting.",
   "highlights": [
     "Tokyo Bay Aqua-Line Umihotaru",
@@ -134,10 +134,10 @@
   "openingHoursJa": "09:00 - 17:00",
   "municipalityId": "Chiba:kisarazu",
   "imageMetadata": {
-    "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "attribution": "User:Kentagon\n運転太郎\nHiroaki Kaneko\nhokkane4",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kisarazu_montage.jpg"
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "attribution": "Artan",
+    "sourceUrl": "https://unsplash.com/@a_sadiku?utm_source=meguruto&utm_medium=referral"
   },
   "transportMetadata": {
     "method": "legacy-fallback",
