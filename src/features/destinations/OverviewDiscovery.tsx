@@ -141,8 +141,11 @@ export function nearbyPreview(
     ...rails.featuredChildSights.map((p) => p.id),
     ...rails.hubMoreDestinations.map((p) => p.id),
   ]);
+  const isNestedAreaHub =
+    destination.role === "hub" &&
+    Boolean(destination.relationships?.parentDestinationId);
   const candidates =
-    destination.role === "hub"
+    destination.role === "hub" && !isNestedAreaHub
       ? rails.nearbyHubs
       : [
           ...rails.nearbyPlaces,

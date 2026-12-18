@@ -315,31 +315,59 @@ export class DestinationRelationshipService {
   /**
    * Returns places relevant to a destination without inferring municipality
    * membership from a shared prefecture. A destination's assigned hub always
-   * appears first, followed by explicit nearby places or sibling destinations.
+   * appears first. Explicit editorial relationships choose the candidate set
+   * over inferred siblings; either set is then ordered nearest first. Sibling
+   * inference keeps nested area hubs (for example Tokyo Station inside
+   * Chiyoda) because they are physical places and legitimate nearby
+   * destinations on a place page.
    */
   static getNearbyDestinations(destination: Destination): Destination[] {
     this.ensureIndex();
     const rels = destination.relationships;
-
-    const results: Destination[] = [];
     const parent = this.getParentDestination(destination);
-    if (parent) results.push(parent);
+    let related: Destination[] = [];
 
     // Explicit editorial relationships take precedence over inferred siblings.
     if (rels?.nearbyDestinationIds && rels.nearbyDestinationIds.length > 0) {
-      results.push(
-        ...rels.nearbyDestinationIds
-          .map((id) => this.byIdMap?.get(id))
-          .filter((d): d is Destination => Boolean(d)),
-      );
+      related = rels.nearbyDestinationIds
+        .map((id) => this.byIdMap?.get(id))
+        .filter((d): d is Destination => Boolean(d));
     } else if (rels?.parentDestinationId) {
-      results.push(
-        ...this.getChildDestinations(rels.parentDestinationId).filter(
-          (place) => place.id !== destination.id,
-        ),
+      const parentHub = this.byIdMap?.get(rels.parentDestinationId);
+      related = (
+        this.childrenByParentMap?.get(rels.parentDestinationId) ?? []
+      ).filter(
+        (place) =>
+          place.id !== destination.id &&
+          (!parentHub || place.prefecture === parentHub.prefecture),
       );
     }
 
+    const origin = destination.coordinates;
+    const ordered = related
+      .map((place, index) => {
+        const coordinates = place.coordinates;
+        const distanceKm =
+          origin && coordinates
+            ? getDistance(
+                origin.lat,
+                origin.lng,
+                coordinates.lat,
+                coordinates.lng,
+              )
+            : null;
+        return { place, index, distanceKm };
+      })
+      .sort((a, b) => {
+        if (a.distanceKm === null && b.distanceKm === null)
+          return a.index - b.index;
+        if (a.distanceKm === null) return 1;
+        if (b.distanceKm === null) return -1;
+        return a.distanceKm - b.distanceKm || a.index - b.index;
+      })
+      .map(({ place }) => place);
+
+    const results = parent ? [parent, ...ordered] : ordered;
     return Array.from(
       new Map(results.map((place) => [place.id, place])).values(),
     );

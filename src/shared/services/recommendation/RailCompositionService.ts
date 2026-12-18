@@ -171,6 +171,8 @@ export function getExperienceFamily(
 export interface DetailRailCompositionInput {
   destinationId: string;
   isHub: boolean;
+  /** Area hubs nested inside a ward/city hub (e.g. Tokyo Station) still preview nearby places. */
+  isNestedAreaHub?: boolean;
   featuredChildSights: readonly Destination[];
   hubMoreDestinations: readonly Destination[];
   greatAdditions: readonly DestinationCombo[];
@@ -232,7 +234,9 @@ export function composeDetailRails(
       hubMoreDestinations: claimDestinations(input.hubMoreDestinations, 6),
       greatAdditions: claimCombinations(),
       nearbyHubs: claimDestinations(input.nearbyHubs),
-      nearbyPlaces: [],
+      nearbyPlaces: input.isNestedAreaHub
+        ? claimDestinations(input.nearbyPlaces, 4)
+        : [],
       halfDaySiblings: [],
     };
   }

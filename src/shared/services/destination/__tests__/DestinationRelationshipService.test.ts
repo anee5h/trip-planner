@@ -87,4 +87,42 @@ describe("DestinationRelationshipService", () => {
       "ukimido-mangetsu-ji",
     ]);
   });
+
+  it("orders inferred siblings by straight-line distance after the assigned hub", async () => {
+    await loadRelationshipIndex();
+    const honmaru = (destinationsIndex as Destination[]).find(
+      (destination) => destination.id === "honmaru-palace",
+    );
+    expect(honmaru).toBeTruthy();
+
+    const nearby = DestinationRelationshipService.getNearbyDestinations(
+      honmaru!,
+    ).map((place) => place.id);
+
+    expect(nearby[0]).toBe("nagoya-city");
+    expect(nearby.slice(1, 4)).toEqual([
+      "nagoya-castle-aichi",
+      "osu-shopping-district",
+      "noritake-garden",
+    ]);
+  });
+
+  it("includes a nested area hub as a nearby sibling on place pages", async () => {
+    await loadRelationshipIndex();
+    const imperialPalace = (destinationsIndex as Destination[]).find(
+      (destination) => destination.id === "imperial-palace-chiyoda",
+    );
+    const tokyoStation = (destinationsIndex as Destination[]).find(
+      (destination) => destination.id === "tokyo-station-chiyoda",
+    );
+    expect(imperialPalace).toBeTruthy();
+    expect(tokyoStation?.role).toBe("hub");
+
+    const nearby = DestinationRelationshipService.getNearbyDestinations(
+      imperialPalace!,
+    ).map((place) => place.id);
+
+    expect(nearby[0]).toBe("chiyoda-city");
+    expect(nearby).toContain("tokyo-station-chiyoda");
+  });
 });
