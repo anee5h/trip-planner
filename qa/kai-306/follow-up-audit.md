@@ -3302,3 +3302,32 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### wajima-morning-market
 
 - Changed paths: `coordinates.lat`, `coordinates.lng`, `parking`, `officialWebsite`, `businessHours`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`, `description`, `notes`.
+
+## 43. KAI-554 credit the last 4 older Unsplash hero photos with their photographers
+
+- Date: 2026-12-18.
+- Reason: These four Unsplash heroes were still recorded as "Unverified" because the 50-requests-an-hour demo quota ran out before they were matched in #794. Each photographer was found by searching Unsplash and matching the result image path to the hero URL, then recorded with a profile link carrying the Unsplash referral tags. The hero images are unchanged.
+- Related PR: KAI-554 (Open).
+- Canonical SHA-256: `70319615dc31` → `a9236e2138b8`.
+- Revert: no.
+
+- Source (2026-12-18): [https://unsplash.com/photos/a-herd-of-cows-standing-on-top-of-a-lush-green-field-UdhpcfImQ9Y](https://unsplash.com/photos/a-herd-of-cows-standing-on-top-of-a-lush-green-field-UdhpcfImQ9Y).
+- Source (2026-12-18): [https://unsplash.com/photos/mt-fuji-japan-9Qwbfa_RM94](https://unsplash.com/photos/mt-fuji-japan-9Qwbfa_RM94).
+- Source (2026-12-18): [https://unsplash.com/photos/people-walking-on-street-during-daytime-9zYjlA4LqTU](https://unsplash.com/photos/people-walking-on-street-during-daytime-9zYjlA4LqTU).
+- Source (2026-12-18): [https://unsplash.com/photos/people-on-street-during-daytime-xcKF1LatmyE](https://unsplash.com/photos/people-on-street-during-daytime-xcKF1LatmyE).
+
+### mother-farm-chiba
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### mount-fuji
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### osaka-city
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### ueno-taito
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
