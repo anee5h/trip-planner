@@ -5,7 +5,7 @@ import type { Season } from "@/shared/utils/season";
 import { getFixedSeason } from "@/shared/utils/season";
 import { useTranslation } from "react-i18next";
 import { ScrollContainer } from "@/shared/components/ui/ScrollContainer";
-import HomeMatchCard from "./HomeMatchCard";
+import HomeRailCard from "./HomeRailCard";
 import { SectionViewAllLink } from "./SectionViewAllLink";
 import {
   HOME_RAIL_CARD_CLASS,
@@ -131,15 +131,18 @@ export const DiscoveryRail: React.FC<DiscoveryRailProps> = ({
         >
           {destinations.map((destination) => (
             <div key={destination.id} className={HOME_RAIL_CARD_CLASS}>
-              <HomeMatchCard
+              <HomeRailCard
                 destination={destination}
                 rank={0}
-                showRank={false}
                 partySize={partySize}
                 carMode={carMode}
                 publicModes={publicModes}
                 budgetTier={budgetTier}
-                travelDate={travelDate}
+                ferryTemporal={
+                  travelDate
+                    ? { travelDate: new Date(`${travelDate}T12:00:00`) }
+                    : undefined
+                }
                 duration={duration}
               />
             </div>

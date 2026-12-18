@@ -121,6 +121,20 @@ test.describe("KAI-74 homepage rails", () => {
         exact: true,
       }),
     ).toBeVisible();
+
+    const seasonal = railSection(page, "Best places to visit this summer");
+    await expect
+      .poll(() => seasonal.locator('[data-card-variant="rail"]').count())
+      .toBeGreaterThan(0);
+    const firstRailCard = seasonal
+      .locator('[data-card-variant="rail"]')
+      .first();
+    await expect(
+      firstRailCard.getByTestId("destination-card-footer"),
+    ).toHaveClass(/justify-between/);
+    await expect(
+      firstRailCard.getByTestId("destination-card-footer").getByRole("button"),
+    ).toHaveCount(4);
     await expect(
       page.getByRole("heading", {
         name: "Great escapes under 60 minutes",
@@ -235,8 +249,11 @@ test.describe("KAI-74 homepage rails", () => {
     // first load. Give that runtime work time to settle before asserting the
     // rail, while retaining the exact destination and geography checks below.
     await expect(section).toBeVisible({ timeout: 30_000 });
+    await expect
+      .poll(() => section.locator('[data-card-variant="rail"] h3').count())
+      .toBeGreaterThan(0);
     const cardNames = await section
-      .locator('a[href^="/destinations/"] h3')
+      .locator('[data-card-variant="rail"] h3')
       .allTextContents();
     // cross-rail composition; preserve the origin/eligibility contract below
     // without asserting stale destination membership or rank.

@@ -12,7 +12,7 @@ import RecentlyViewedRail from "../RecentlyViewedRail";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
-vi.mock("../HomeMatchCard", () => ({
+vi.mock("../HomeRailCard", () => ({
   default: ({ destination }: { destination: Destination }) => (
     <a href={`/destinations/${destination.id}`}>{destination.name}</a>
   ),

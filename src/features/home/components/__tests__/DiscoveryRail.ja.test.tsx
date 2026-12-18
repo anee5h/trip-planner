@@ -10,8 +10,8 @@ import type { Destination } from "@/shared/types/destination";
 import i18n from "@/i18n";
 import DiscoveryRail, { type DiscoveryRailKind } from "../DiscoveryRail";
 
-vi.mock("../HomeMatchCard", () => ({
-  default: () => <div data-testid="home-match-card" />,
+vi.mock("../HomeRailCard", () => ({
+  default: () => <div data-testid="destination-card" />,
 }));
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;

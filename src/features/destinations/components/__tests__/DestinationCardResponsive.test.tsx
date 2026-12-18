@@ -93,6 +93,9 @@ const hakoneTown = destinations.find(
 const bosoPeninsula = destinations.find(
   (candidate) => candidate.id === "boso-peninsula",
 ) as Destination;
+const skytree = destinations.find(
+  (candidate) => candidate.id === "tokyo-skytree-sumida",
+) as Destination;
 const verifiedTravelEstimate = {
   mode: "train" as const,
   timeRange: [114, 152] as [number, number],
@@ -194,6 +197,74 @@ describe("DestinationCard responsive content", () => {
       host.querySelector('[data-testid="destination-card"]')?.className,
     ).toContain("bg-emerald-50");
   });
+  it("renders the vertical rail variant with four evenly spread footer actions", () => {
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard destination={skytree} variant="rail" />
+        </MemoryRouter>,
+      ),
+    );
+
+    const card = host.querySelector('[data-testid="destination-card"]');
+    expect(card?.getAttribute("data-card-variant")).toBe("rail");
+    expect(card?.className).toContain("flex-col");
+    expect(card?.className).toContain("rounded-[14px]");
+    expect(card?.className).toContain("border-slate-200");
+
+    const image = host.querySelector('[data-testid="destination-card-image"]');
+    expect(image?.className).toContain("aspect-square");
+    expect(image?.querySelector("img")?.getAttribute("sizes")).toBe("252px");
+    expect(image?.querySelector("button")).toBeNull();
+
+    const footer = host.querySelector(
+      '[data-testid="destination-card-footer"]',
+    );
+    expect(footer?.className).toContain("justify-between");
+    expect(footer?.className).toContain("px-1");
+    expect(footer?.querySelectorAll("button")).toHaveLength(4);
+    expect(
+      host.querySelector("[data-testid='destination-card-travel-time']"),
+    ).not.toBeNull();
+  });
+
+  it("renders estimated rail travel time from a nearby origin", () => {
+    state.homeStationCoords = { lat: 35.4651, lng: 139.6224 };
+    const yokohamaChinatown = destinations.find(
+      (candidate) => candidate.id === "yokohama-chinatown",
+    ) as Destination;
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard destination={yokohamaChinatown} variant="rail" />
+        </MemoryRouter>,
+      ),
+    );
+
+    const text = host.textContent ?? "";
+    expect(text).toMatch(/\d+\s*min/);
+    expect(text).not.toContain("home.transportModes.travelUnavailable");
+  });
+
+  it("keeps a displayable travel estimate on rail cards in overnight trips", () => {
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard
+            destination={skytree}
+            variant="rail"
+            duration="2d1n"
+          />
+        </MemoryRouter>,
+      ),
+    );
+
+    const label = host.querySelector(
+      '[data-testid="destination-card-travel-label"]',
+    );
+    expect(label?.textContent).toMatch(/\d+\s*min/);
+  });
+
   it("hides the unverified score and duplicate mobile context", () => {
     render();
 

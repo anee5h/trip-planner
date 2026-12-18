@@ -60,6 +60,9 @@ test.describe("KAI-205 composition", () => {
     await expect(seasonal).toBeVisible();
 
     const topIds = await canonicalIds(top);
+    await expect
+      .poll(() => seasonal.locator('a[href^="/destinations/"]').count())
+      .toBeGreaterThan(0);
     const seasonalIds = await canonicalIds(seasonal);
     expect(topIds.length).toBeGreaterThan(0);
     expect(seasonalIds.length).toBeGreaterThan(0);

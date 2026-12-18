@@ -25,7 +25,7 @@ vi.mock("react-i18next", () => ({
   initReactI18next: { type: "3rdParty", init: vi.fn() },
 }));
 
-vi.mock("../HomeMatchCard", () => ({
+vi.mock("../HomeRailCard", () => ({
   default: ({
     destination,
     duration,

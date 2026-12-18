@@ -4,7 +4,7 @@ import { MapPin } from "lucide-react";
 import type { Destination } from "@/shared/types/destination";
 import { useTranslation } from "react-i18next";
 import { SectionViewAllLink } from "./SectionViewAllLink";
-import HomeMatchCard from "./HomeMatchCard";
+import HomeRailCard from "./HomeRailCard";
 import { ScrollContainer } from "@/shared/components/ui/ScrollContainer";
 import {
   excludeOriginAnchor,
@@ -115,15 +115,18 @@ export const UnexploredNearbyRail: React.FC<UnexploredNearbyRailProps> = ({
         >
           {nearbyUnvisited.map((dest) => (
             <div key={dest.id} className={HOME_RAIL_CARD_CLASS}>
-              <HomeMatchCard
+              <HomeRailCard
                 destination={dest}
                 rank={0}
-                showRank={false}
                 partySize={partySize}
                 carMode={carMode}
                 publicModes={publicModes}
                 budgetTier={budgetTier}
-                travelDate={travelDate}
+                ferryTemporal={
+                  travelDate
+                    ? { travelDate: new Date(`${travelDate}T12:00:00`) }
+                    : undefined
+                }
                 duration={duration}
               />
             </div>
