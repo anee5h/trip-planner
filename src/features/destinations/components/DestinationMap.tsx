@@ -24,6 +24,12 @@ L.Icon.Default.mergeOptions({
   shadowUrl: "https://unpkg.com/leaflet@1.7.1/dist/images/marker-shadow.png",
 });
 
+const hubMarkerIcon = L.divIcon({
+  className: "",
+  iconSize: [36, 36],
+  iconAnchor: [18, 18],
+  html: '<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="#047857" stroke="white" stroke-width="2"/><path d="M9 14l9-5 9 5-9 5zM9 19l9 5 9-5M9 23l9 5 9-5" stroke="white" stroke-width="1.7" fill="none"/></svg>',
+});
 const defaultMarkerIcon = L.icon({
   iconUrl: "https://unpkg.com/leaflet@1.7.1/dist/images/marker-icon.png",
   iconRetinaUrl:
@@ -337,7 +343,9 @@ export default function DestinationMap({
               icon={
                 highlightedId === dest.id
                   ? highlightedMarkerIcon
-                  : defaultMarkerIcon
+                  : dest.role === "hub"
+                    ? hubMarkerIcon
+                    : defaultMarkerIcon
               }
               zIndexOffset={highlightedId === dest.id ? 1000 : 0}
               eventHandlers={onSelect ? { click: () => onSelect(dest.id) } : {}}

@@ -61,10 +61,6 @@ const JOURNEY_COPY: Record<
   },
 };
 
-function isMobile(page: Page) {
-  return (page.viewportSize()?.width ?? 1024) < 768;
-}
-
 async function seedDeterministicHome(page: Page) {
   await page.clock.install({ time: "2026-08-12T12:00:00+09:00" });
   await page.addInitScript((origin) => {
@@ -93,15 +89,6 @@ async function selectOvernight(page: Page, locale: Locale) {
 }
 
 async function switchLocale(page: Page, target: "en" | "ja") {
-  if (isMobile(page)) {
-    const current = page.url().includes("/ja/") ? "ja" : "en";
-    if (current !== target) {
-      await page.getByTestId("navbar-mobile-language-toggle").click();
-      await expect(page.locator("html")).toHaveAttribute("lang", target);
-    }
-    return;
-  }
-
   await page.getByTestId("navbar-desktop-language-toggle").click();
   await page
     .getByRole("button", { name: target === "ja" ? "日本語" : "English" })
@@ -237,11 +224,7 @@ test.describe("KAI-297 product golden path", () => {
     page,
   }) => {
     await page.goto("/ja/");
-    if (isMobile(page)) {
-      await page.getByTestId("navbar-mobile-search").click();
-    } else {
-      await page.getByRole("button", { name: /^(Ctrl K|⌘K)$/ }).click();
-    }
+    await page.getByTestId("navbar-mobile-search").click();
     await expect(page.getByRole("dialog")).toHaveAccessibleName("目的地を検索");
   });
 

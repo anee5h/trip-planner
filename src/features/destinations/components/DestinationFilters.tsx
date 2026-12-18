@@ -11,6 +11,7 @@ import {
 } from "@/shared/components/ui/select";
 import {
   Search,
+  ArrowUpDown,
   Footprints,
   Coins,
   Filter,
@@ -633,22 +634,18 @@ export default function DestinationFilters({
   };
 
   return (
-    <div className="mb-5">
+    <div className="mb-2">
       {/* 1-Row Primary Filter Toolbar */}
-      <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-2.5">
+      <div className="relative flex flex-col lg:flex-row items-stretch lg:items-center gap-2">
         {/* Search Input Bar */}
-        <div className="relative flex-1 min-w-[200px]">
+        <div className="relative mr-[52px] flex-1 min-w-[200px] sm:mr-0">
           <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
           <Input
             ref={searchInputRef}
             type="search"
             aria-label={t("search.label")}
-            placeholder={
-              isJa
-                ? "目的地、キーワードで検索..."
-                : "Search destination, keyword..."
-            }
-            className="no-native-search-cancel pl-10 pr-11 h-11 bg-slate-100 dark:bg-[hsl(var(--surface-overlay))] border-transparent dark:border-[hsl(var(--border-subtle))] focus-visible:ring-emerald-500 rounded-control text-base md:text-base lg:text-xs font-medium"
+            placeholder={isJa ? "目的地を検索" : "Search destinations"}
+            className="no-native-search-cancel pl-10 placeholder:max-sm:text-sm placeholder:max-sm:truncate pr-11 h-11 bg-slate-100 dark:bg-[hsl(var(--surface-overlay))] border-transparent dark:border-[hsl(var(--border-subtle))] focus-visible:ring-emerald-500 rounded-control text-base md:text-base lg:text-xs font-medium"
             value={searchQuery}
             onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
               setSearchQuery(e.target.value)
@@ -785,8 +782,12 @@ export default function DestinationFilters({
               aria-label={isJa ? "並び替え" : "Sort by"}
               aria-busy={sortLoading}
               data-sort-loading={sortLoading || undefined}
-              className="order-4 h-11 w-full rounded-control border-slate-200 bg-slate-50 text-xs font-medium transition-colors hover:border-emerald-700 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] sm:order-none sm:w-36"
+              className="max-sm:absolute max-sm:top-0 max-sm:right-0 max-sm:size-11 max-sm:justify-center max-sm:p-0 max-sm:[&>div]:sr-only max-sm:[&>svg:last-child]:hidden h-11 rounded-control border-slate-200 bg-slate-50 text-xs font-medium transition-colors hover:border-emerald-700 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] sm:order-none sm:w-36"
             >
+              <ArrowUpDown
+                aria-hidden
+                className={`sm:hidden ${sortBy !== "recommended" ? "text-emerald-700 dark:text-emerald-300" : ""}`}
+              />
               {sortBy === "recommended" && (
                 <div className="flex items-center whitespace-nowrap">
                   <Compass className="w-3.5 h-3.5 mr-1.5 text-emerald-500 shrink-0" />{" "}

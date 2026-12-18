@@ -26,6 +26,7 @@ import {
   ChevronLeft,
   ChevronRight,
   CalendarDays,
+  Ticket,
 } from "lucide-react";
 import { getPaginationItems } from "./pagination";
 import { ExploreNoMatch } from "./components/ExploreNoMatch";
@@ -139,8 +140,6 @@ import {
   isAccessible,
   matchesThemeParkInterest,
 } from "@/shared/services/recommendation/RecommendationFilters";
-
-import { PageHeader } from "@/shared/components/ui/PageHeader";
 
 import { getWalkingIntensity } from "@/shared/utils/walking";
 import {
@@ -1614,26 +1613,27 @@ export default function Destinations() {
 
   return (
     <div
-      className={`container mx-auto px-4 pt-8 max-w-7xl ${
+      className={`container mx-auto px-4 pt-3 max-w-7xl ${
         comparing ? "pb-40" : "pb-24"
       } lg:pb-8`}
     >
-      <PageHeader
-        title={t("ui.destinations")}
-        description={t("ui.destinationsDescription")}
-        descriptionClassName="hidden sm:block"
-        stackActionsOnMobile
-      />
-      <Link
-        to="/collections"
-        className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 hover:underline dark:text-emerald-300"
-      >
-        {t("ui.curatedCollections")}
-      </Link>
-      <div className="mb-3 max-w-lg">
-        <StationInput />
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 md:justify-start">
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
+          {t("ui.destinations")}
+        </h1>
+        <Link
+          to="/collections"
+          className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 hover:underline md:hidden dark:text-emerald-300"
+        >
+          {t("ui.curatedCollections")}{" "}
+          <span aria-hidden className="ml-1">
+            ›
+          </span>
+        </Link>
+        <div className="w-full md:w-auto md:max-w-lg">
+          <StationInput />
+        </div>
       </div>
-
       <DestinationFilters
         searchQuery={searchQuery}
         setSearchQuery={setSearchQuery}
@@ -1717,10 +1717,10 @@ export default function Destinations() {
 
       <div
         id="results-grid"
-        className="mb-6 flex min-w-0 flex-wrap items-center justify-between gap-3 text-slate-600 dark:text-slate-300 font-medium scroll-mt-24"
+        className="mb-2 flex min-w-0 flex-wrap items-center justify-between gap-1 text-slate-600 dark:text-slate-300 font-medium scroll-mt-24"
       >
         <div className="flex min-w-0 flex-wrap items-center gap-2">
-          <span className="whitespace-nowrap text-base font-bold tracking-tight text-slate-900 sm:text-xl dark:text-white">
+          <span className="whitespace-nowrap text-sm font-bold tracking-tight text-slate-900 sm:text-lg dark:text-white">
             {catalogueStillLoading && allDestinations.length === 0
               ? locale === "ja"
                 ? "目的地を準備中…"
@@ -1798,10 +1798,10 @@ export default function Destinations() {
       {filteredAndSortedDestinations.length > 0 && effectiveView !== "map" && (
         <p
           data-testid="explore-estimate-legend"
-          className="-mt-3 mb-5 text-xs text-slate-500 dark:text-slate-300"
+          className="mb-3 flex items-center gap-1 text-xs text-slate-500 dark:text-slate-300"
         >
-          <span aria-hidden="true">{locale === "ja" ? "約 " : "~ "}</span>
-          {t("ui.provenance.estimatedExplain")}
+          <Ticket aria-hidden className="size-4" />
+          {t("ui.cardLegend")}
         </p>
       )}
 
@@ -1887,8 +1887,8 @@ export default function Destinations() {
             <>
               <div
                 ref={resultsGridRef}
-                className={`grid grid-cols-1 gap-6 md:grid-cols-2 ${
-                  effectiveView === "split" ? "" : "lg:grid-cols-3"
+                className={`grid grid-cols-1 gap-3 md:grid-cols-2 ${
+                  effectiveView === "split" ? "lg:grid-cols-1" : ""
                 }`}
               >
                 {filteredAndSortedDestinations
@@ -1936,6 +1936,7 @@ export default function Destinations() {
                         }`}
                       >
                         <DestinationCard
+                          variant="browse"
                           destination={dest}
                           estimateExplainedOnPage
                           duration={tripDuration}

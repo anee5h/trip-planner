@@ -398,23 +398,23 @@ function HomeSurface() {
       }`}
       data-home-display-mode={isStandalone ? "standalone" : "browser"}
     >
-      <section className="home-compact-surface relative bg-white py-3 sm:py-6 lg:py-8 dark:bg-slate-950">
+      <section className="home-compact-surface relative bg-white py-3 sm:py-4 dark:bg-slate-950">
         <div className="container mx-auto max-w-6xl px-4">
-          <div className="home-compact-heading mb-4 flex items-center justify-between gap-6 sm:mb-6 lg:gap-14">
+          <div className="home-compact-heading mb-3 flex items-center justify-between gap-5">
             <div>
               <h1
                 data-testid="home-headline"
-                className="text-[28px] font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl lg:text-5xl xl:text-[54px]"
+                className="text-[28px] font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl lg:text-[38px] xl:text-[42px]"
               >
                 {t("home.headline")}
                 {locale === "en" ? " " : null}
-                <span className="text-emerald-700 dark:text-emerald-300 lg:block">
+                <span className="text-emerald-700 dark:text-emerald-300">
                   {t("home.headlineAccent")}
                 </span>
               </h1>
               <p
                 data-testid="home-value-proposition"
-                className="home-value-proposition max-w-md mt-1.5 text-sm leading-snug text-slate-600 dark:text-slate-300 sm:mt-3 sm:text-base"
+                className="home-value-proposition max-w-xl mt-1.5 text-sm leading-snug text-slate-600 dark:text-slate-300 sm:mt-3 sm:text-base"
               >
                 <span className="hidden sm:inline">
                   {t("home.valueProposition")}
@@ -427,7 +427,7 @@ function HomeSurface() {
             <div
               aria-hidden="true"
               data-season={getFixedSeason()}
-              className="home-season-photo hidden h-44 w-1/2 shrink-0 rounded-3xl xl:h-52 bg-cover bg-center lg:block"
+              className="home-season-photo hidden h-[162px] w-2/5 shrink-0 rounded-2xl bg-cover bg-center lg:block"
             />
           </div>
 
@@ -571,7 +571,7 @@ function HomeSurface() {
             <div
               role="group"
               data-testid="home-quick-start"
-              className="mt-1 flex flex-wrap gap-2 pb-1"
+              className="flex flex-wrap gap-1.5"
               aria-label={t("home.quickStart.label")}
             >
               {(

@@ -75,8 +75,8 @@ test.describe("card rail equal-height contract", () => {
       );
       const section = h?.closest("section");
       if (!section) return [];
-      return [...section.querySelectorAll("div.overflow-hidden.flex.flex-col")]
-        .filter((el) => el.getBoundingClientRect().height > 150)
+      return [...section.querySelectorAll('[data-testid="destination-card"]')]
+        .filter((el) => el.getBoundingClientRect().height > 0)
         .map((el) => {
           const r = el.getBoundingClientRect();
           return { bottom: r.bottom, height: r.height } as DOMRect;

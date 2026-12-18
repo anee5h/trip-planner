@@ -85,20 +85,15 @@ test.describe("KAI-259 guest header", () => {
   }, testInfo) => {
     test.skip(!isMobile(testInfo.project.name), "mobile project only");
     await expectGuestHeader(page);
-    await expect(
-      page.getByTestId("navbar-mobile-language-toggle"),
-    ).toBeVisible();
-    await expect(page.getByTestId("navbar-mobile-theme-toggle")).toBeVisible();
-
+    const preferences = page.getByTestId("navbar-desktop-language-toggle");
+    await expect(preferences).toBeVisible();
     const signupBox = await page.getByTestId("navbar-signup-cta").boundingBox();
-    const languageBox = await page
-      .getByTestId("navbar-mobile-language-toggle")
-      .boundingBox();
-    const themeBox = await page
-      .getByTestId("navbar-mobile-theme-toggle")
-      .boundingBox();
-    expect(languageBox?.x).toBeLessThan(signupBox?.x ?? 0);
-    expect(themeBox?.x).toBeLessThan(signupBox?.x ?? 0);
+    expect((await preferences.boundingBox())?.x).toBeLessThan(
+      signupBox?.x ?? 0,
+    );
+    await preferences.click();
+    await expect(page.getByRole("button", { name: "日本語" })).toBeVisible();
+    await expect(page.getByTestId("theme-dark")).toBeVisible();
   });
 
   test("guest desktop header presents signup without a second login CTA", async ({

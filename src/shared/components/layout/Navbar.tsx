@@ -7,15 +7,13 @@ import {
   Calendar,
   Compass,
   HelpCircle,
-  Languages,
+  Settings2,
   Search,
   Layers,
   LogOut,
   Map,
   MessageSquare,
-  Moon,
   Sliders,
-  Sun,
   User as UserIcon,
   X,
 } from "lucide-react";
@@ -345,14 +343,34 @@ export default function Navbar() {
   const navigate = useNavigate();
   const { user, loading, signOut } = useAuth();
   const { locale, setLocale } = useLocale();
-  const { resolvedTheme, setTheme } = useTheme();
+  const { theme, setTheme } = useTheme();
   const { t } = useTranslation();
   const { openAuthModal } = useAuthModal();
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const feedbackMounted = useOpenedOnce(feedbackOpen);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
-  const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
+  const [preferencesOpen, setPreferencesOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const preferencesRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!preferencesOpen) return;
+    function outside(event: PointerEvent) {
+      if (!preferencesRef.current?.contains(event.target as Node))
+        setPreferencesOpen(false);
+    }
+    function escape(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setPreferencesOpen(false);
+        preferencesRef.current?.querySelector("button")?.focus();
+      }
+    }
+    document.addEventListener("pointerdown", outside);
+    document.addEventListener("keydown", escape);
+    return () => {
+      document.removeEventListener("pointerdown", outside);
+      document.removeEventListener("keydown", escape);
+    };
+  }, [preferencesOpen]);
   const signupImpressionTrackedRef = useRef(false);
 
   useEffect(() => {
@@ -440,12 +458,9 @@ export default function Navbar() {
           </Link>
         </div>
 
-        <div className="hidden min-w-0 flex-1 justify-center px-2 md:flex lg:px-6">
-          <GlobalSearch />
-        </div>
-
-        <div className="ml-auto flex shrink-0 items-center gap-1.5 lg:gap-3">
-          <nav className="hidden items-center gap-1 md:flex lg:gap-1.5">
+        <GlobalSearch />
+        <div className="ml-auto flex items-center gap-0 md:flex-1 md:justify-end lg:gap-2">
+          <nav className="mx-auto hidden items-center gap-1 md:flex lg:gap-1.5">
             <Link
               to="/destinations"
               className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold motion-safe:transition-colors lg:px-3 lg:text-sm ${
@@ -492,20 +507,31 @@ export default function Navbar() {
             </Link>
           </nav>
 
-          <div className="relative hidden md:block">
+          <button
+            type="button"
+            aria-keyshortcuts="Control+k Meta+k"
+            onClick={dispatchOpenSearch}
+            aria-label={t("search.label")}
+            aria-haspopup="dialog"
+            aria-expanded={isSearchOpen}
+            data-testid="navbar-mobile-search"
+            className="flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
+          >
+            <Search className="h-5 w-5" aria-hidden="true" />
+          </button>
+          <div className="relative" ref={preferencesRef}>
             <button
               type="button"
-              onClick={() => setLanguageMenuOpen((open) => !open)}
+              onClick={() => setPreferencesOpen((open) => !open)}
               className="flex min-h-11 min-w-11 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
-              aria-label={t("navigation.selectLanguage")}
-              aria-expanded={languageMenuOpen}
-              aria-haspopup="menu"
+              aria-label={t("navigation.settings")}
+              aria-expanded={preferencesOpen}
               data-testid="navbar-desktop-language-toggle"
             >
-              <Languages className="h-5 w-5" aria-hidden="true" />
+              <Settings2 className="h-5 w-5" aria-hidden="true" />
             </button>
-            {languageMenuOpen && (
-              <div className="absolute right-0 top-[calc(100%+0.5rem)] z-[60] w-36 origin-top-right rounded-xl border border-slate-200 bg-white p-1 shadow-xl animate-in fade-in zoom-in-95 duration-fast dark:border-slate-700 dark:bg-slate-900">
+            {preferencesOpen && (
+              <div className="absolute right-0 top-[calc(100%+0.5rem)] z-[60] w-48 origin-top-right rounded-xl border border-slate-200 bg-white p-1 shadow-xl animate-in fade-in zoom-in-95 duration-fast dark:border-slate-700 dark:bg-slate-900">
                 {[
                   ["en", "English"],
                   ["ja", "日本語"],
@@ -515,8 +541,9 @@ export default function Navbar() {
                     type="button"
                     onClick={() => {
                       setLocale(value as "en" | "ja");
-                      setLanguageMenuOpen(false);
+                      setPreferencesOpen(false);
                     }}
+                    aria-pressed={locale === value}
                     className={`min-h-11 w-full rounded-control px-3 text-left text-xs font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
                       locale === value
                         ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"
@@ -526,63 +553,25 @@ export default function Navbar() {
                     {label}
                   </button>
                 ))}
+                <div className="border-t border-slate-200 dark:border-slate-700">
+                  {(["system", "light", "dark"] as const).map((value) => (
+                    <button
+                      key={value}
+                      type="button"
+                      aria-pressed={theme === value}
+                      data-testid={"theme-" + value}
+                      className="min-h-11 w-full rounded-control px-3 text-left text-xs font-semibold hover:underline aria-pressed:bg-emerald-50 aria-pressed:text-emerald-800"
+                      onClick={() => {
+                        setTheme(value);
+                        setPreferencesOpen(false);
+                      }}
+                    >
+                      {t(`theme.${value}`)}
+                    </button>
+                  ))}
+                </div>
               </div>
             )}
-          </div>
-
-          <button
-            type="button"
-            onClick={() =>
-              setTheme(resolvedTheme === "dark" ? "light" : "dark")
-            }
-            className="hidden min-h-11 min-w-11 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300 md:flex"
-            aria-label={t("navigation.toggleTheme")}
-          >
-            {resolvedTheme === "dark" ? (
-              <Sun className="h-5 w-5 text-amber-400" aria-hidden="true" />
-            ) : (
-              <Moon className="h-5 w-5 text-slate-600" aria-hidden="true" />
-            )}
-          </button>
-
-          <div className="flex items-center gap-0.5 md:hidden">
-            <button
-              type="button"
-              onClick={dispatchOpenSearch}
-              aria-label={t("search.label")}
-              aria-haspopup="dialog"
-              aria-expanded={isSearchOpen}
-              data-testid="navbar-mobile-search"
-              className="flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
-            >
-              <Search className="h-5 w-5" aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              onClick={() => setLocale(locale === "en" ? "ja" : "en")}
-              className="flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
-              aria-label={t("navigation.selectLanguage")}
-              title={t("navigation.selectLanguage")}
-              data-testid="navbar-mobile-language-toggle"
-            >
-              <Languages className="h-5 w-5" aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              onClick={() =>
-                setTheme(resolvedTheme === "dark" ? "light" : "dark")
-              }
-              className="flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
-              aria-label={t("navigation.toggleTheme")}
-              title={t("navigation.toggleTheme")}
-              data-testid="navbar-mobile-theme-toggle"
-            >
-              {resolvedTheme === "dark" ? (
-                <Sun className="h-5 w-5 text-amber-400" aria-hidden="true" />
-              ) : (
-                <Moon className="h-5 w-5 text-slate-600" aria-hidden="true" />
-              )}
-            </button>
           </div>
 
           <div className="flex min-w-0 items-center justify-end">

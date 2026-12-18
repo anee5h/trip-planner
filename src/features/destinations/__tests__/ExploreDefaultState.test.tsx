@@ -74,6 +74,12 @@ vi.mock("react-i18next", () => ({
         "destination.durationOptions.2d1n": "2D1N",
         "ui.destinations":
           localeMock.language === "ja" ? "目的地" : "Destinations",
+        "ui.curatedCollections":
+          localeMock.language === "ja"
+            ? "特集コレクション"
+            : "Curated collections",
+        "ui.cardLegend":
+          localeMock.language === "ja" ? "大人の入場料" : "Adult admission",
         "ui.destinationsDescription":
           localeMock.language === "ja"
             ? "日本全国の旅先を探してみましょう。地域・都道府県・コレクション・予算・興味でフィルタリングできます。"
@@ -247,7 +253,7 @@ describe("Fresh Explore — no origin, no URL params", () => {
     const text = container.textContent ?? "";
 
     expect(text).toContain("目的地");
-    expect(text).toContain("日本全国の旅先を探してみましょう。");
+    expect(text).toContain("特集コレクション");
     expect(text).toContain("リスト");
     expect(text).not.toContain("グリッド");
     expect(text).toContain("マップ");
@@ -304,17 +310,17 @@ describe("Fresh Explore — no origin, no URL params", () => {
     ).not.toBeNull();
   });
 
-  it("marks the legend with the same prefix the prices print, per language", async () => {
+  it("explains adult admission in each language", async () => {
     const en = await renderDestinations("/destinations");
     expect(
       en.querySelector('[data-testid="explore-estimate-legend"]')?.textContent,
-    ).toMatch(/^~/);
+    ).toContain("Adult admission");
 
     localeMock.language = "ja";
     const ja = await renderDestinations("/destinations");
     expect(
       ja.querySelector('[data-testid="explore-estimate-legend"]')?.textContent,
-    ).toMatch(/^約/);
+    ).toContain("大人の入場料");
   });
 
   it("shows the full eligible catalogue without a transport filter", async () => {

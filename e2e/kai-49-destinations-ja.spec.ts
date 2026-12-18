@@ -24,13 +24,11 @@ test.describe("KAI-49 Japanese Explore localization", () => {
       page.getByRole("heading", { name: "目的地", level: 1 }),
     ).toBeVisible();
     await expect(
-      page.getByText("日本全国の旅先を探してみましょう。", { exact: false }),
+      page.getByText("特集コレクション", { exact: false }),
     ).toHaveCount(1);
     // KAI-442: one layout, so no Grid / Map toggle in the header.
     await expect(page.getByTestId("explore-view-toggle")).toHaveCount(0);
-    await expect(page.locator("#results-grid")).toContainText(
-      /該当する目的地：\d+件/,
-    );
+    await expect(page.locator("#results-grid")).toContainText(/目的地 \d+件/);
 
     const body = (await page.locator("body").innerText()) ?? "";
     expect(body).not.toMatch(

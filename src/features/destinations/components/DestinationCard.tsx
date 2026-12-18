@@ -1,3 +1,5 @@
+import { cardAdmission } from "./cardAdmission";
+import { useDestinationRelationships } from "@/shared/hooks/useDestinationRelationships";
 import { toast } from "sonner";
 import { exploreSearchOf } from "@/features/destinations/destinationSearchParams";
 import { lazy, memo, useMemo, useState } from "react";
@@ -30,6 +32,8 @@ import { Button } from "@/shared/components/ui/button";
 import {
   MapPin,
   TrainFront,
+  TrainFrontTunnel,
+  Ticket,
   Bus,
   Car,
   Plane,
@@ -151,7 +155,7 @@ interface DestinationCardProps {
   /** Detail-page rails use a denser card while retaining all actions. */
   compact?: boolean;
   /** Saved surfaces use the same card family with a mobile-only dense layout. */
-  variant?: "default" | "saved";
+  variant?: "default" | "saved" | "browse";
   /** Explicit current-page anchor for local/final-segment rails. */
   journeyOrigin?: Destination;
   journeyScope?: JourneyScope;
@@ -200,6 +204,10 @@ function DestinationCard({
   const wardGroup = getWardGroup(destination);
   const virtualGroup = destination.virtualGroup;
 
+  const scoredDestination = destination as Partial<ScoredDestination>;
+  const match = scoredDestination.match;
+  const browse = variant === "browse" && !virtualGroup && !wardGroup && !match;
+  const hub = browse && destination.role === "hub";
   const localizedDestination = getLocalizedPlace(destination, locale);
   const parent =
     DestinationRelationshipService.getParentDestination(destination);
@@ -294,8 +302,7 @@ function DestinationCard({
   // Beta product decision (KAI-89): the overall destination score is hidden
   // from all user-facing surfaces; scoreMetadata stays internal (rubric,
   // provenance, gates) and never affects ranking.
-  const scoredDestination = destination as Partial<ScoredDestination>;
-  const match = scoredDestination.match;
+
   const isOvernight = isOvernightDuration(duration);
   const hasCuratedVisitHours = hasCuratedVisitDuration(destination);
   const overnightCapacity = getOvernightCapacityThresholds(duration);
@@ -638,15 +645,211 @@ function DestinationCard({
     ],
   );
 
+  const travelRow =
+    !isMultiPlaceGroup &&
+    !match &&
+    (() => {
+      // The Tokyo wards group shows the fastest shared gateway
+      // estimate across its members, not legacy transport options.
+      const gateway = wardGroup?.gatewayEstimate;
+
+      // KAI-275: an explicit transport icon per mode. MapPin is a
+      // LOCATION icon (used only on the location row above) and
+      // must never stand in for a transport mode; unknown modes
+      // fall back to a neutral route icon instead. The one
+      // exception below is the same-anchor "Already there" state
+      // (KAI-278), which represents no journey at all — a
+      // location pin, not a mode claim.
+      const TRANSPORT_ICONS: Record<string, LucideIcon> = {
+        train: TrainFront,
+        shinkansen: TrainFrontTunnel,
+        bus: Bus,
+        car: Car,
+        my_car: Car,
+        flight: Plane,
+        ferry: Ship,
+      };
+      const candidates = [
+        gateway,
+        preferredTransport,
+        overnightSummary?.travelEstimate,
+      ];
+      const hasUnsupportedEstimate = candidates.some(
+        (candidate) => candidate && !isTravelEstimateDisplayable(candidate),
+      );
+      // A ward gateway is a specific shared journey claim. If
+      // it is unsupported, do not silently replace it with a
+      // different member's preferred or overnight journey.
+      const transport = localAccessUnavailable
+        ? undefined
+        : gateway
+          ? isTravelEstimateDisplayable(gateway)
+            ? gateway
+            : undefined
+          : candidates
+              .slice(1)
+              .find(
+                (candidate) =>
+                  candidate && isTravelEstimateDisplayable(candidate),
+              );
+      const mode = transport?.mode;
+      const modeLabel = mode ? t(`home.transportModes.${mode}`) : undefined;
+      // KAI-278: same-origin destinations render an explicit
+      // state rather than a journey estimate (no mode claim).
+      const isSameAnchor = sameOriginAnchor && !gateway;
+      if (
+        !transport &&
+        !isSameAnchor &&
+        (omitUnsupportedTripFacts || hasUnsupportedEstimate)
+      ) {
+        return null;
+      }
+      const scopeLabel =
+        journeyScope === "local_access"
+          ? locale === "ja"
+            ? "現地アクセス"
+            : "Local access"
+          : journeyScope === "origin_journey"
+            ? locale === "ja"
+              ? "出発地からの旅程"
+              : "Origin journey"
+            : undefined;
+      const formattedTime = isSameAnchor
+        ? cardCopy.alreadyThere
+        : transport
+          ? formatTravelEstimateLabel(transport, locale, {
+              compact: true,
+            })
+          : "";
+
+      const isDriving = mode === "car" || mode === "my_car";
+
+      const Icon = isSameAnchor
+        ? MapPin
+        : mode
+          ? (TRANSPORT_ICONS[mode] ?? Route)
+          : Route;
+
+      return (
+        <div
+          data-testid="destination-card-travel-time"
+          className={`flex min-w-0 flex-wrap items-start gap-x-1 gap-y-0.5 whitespace-normal ${isSavedVariant ? "text-[11px]" : ""} ${compact || browse ? "" : "md:col-span-2"}`}
+        >
+          <Icon className="mr-0 mt-0.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
+          {scopeLabel && !isSameAnchor && (
+            <span
+              data-testid="destination-card-journey-scope"
+              className="shrink-0 text-[10px] font-bold uppercase tracking-wide text-slate-600 dark:text-slate-400"
+            >
+              {scopeLabel}
+            </span>
+          )}
+          <span
+            data-testid="destination-card-travel-label"
+            title={formattedTime || cardCopy.travelUnavailable}
+            className="min-w-0 break-words"
+          >
+            {formattedTime || cardCopy.travelUnavailable}
+            {formattedTime && !isSameAnchor && isDriving
+              ? t("compare.driving")
+              : ""}
+          </span>
+          {modeLabel && !isSameAnchor && (
+            <span
+              data-testid="destination-card-transport-mode"
+              className={
+                browse && mode !== "shinkansen"
+                  ? "sr-only"
+                  : "shrink-0 text-[10px] font-bold text-slate-500 dark:text-slate-400 md:text-xs"
+              }
+            >
+              {modeLabel}
+            </span>
+          )}
+        </div>
+      );
+    })();
+  const warnings = (
+    <>
+      {" "}
+      {cardBudgetExceedance && (
+        <div
+          data-testid="destination-card-budget-warning"
+          className="col-span-2 flex min-w-0 items-center rounded-lg border border-amber-200 bg-amber-50 px-2 py-1 text-xs font-semibold text-amber-800 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-300"
+        >
+          <AlertTriangle className="mr-1.5 size-3.5 shrink-0" />
+          <span>
+            {cardBudgetExceedance === "above"
+              ? t("ui.budgetStatus.above", {
+                  amount: formatYenAmount(budgetCap!),
+                })
+              : t("ui.budgetStatus.mayExceed", {
+                  amount: formatYenAmount(budgetCap!),
+                })}
+          </span>
+        </div>
+      )}
+      {(durationEst?.isBorderline || durationEst?.isImpossible) && (
+        <div
+          data-testid="destination-card-duration-warning"
+          className={`col-span-2 flex min-w-0 items-center rounded-lg border px-2 py-1 text-xs font-semibold ${
+            durationEst.isImpossible
+              ? "border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-800 dark:bg-rose-950/40 dark:text-rose-300"
+              : "border-amber-200 bg-amber-50 text-amber-800 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-300"
+          }`}
+        >
+          <AlertTriangle className="mr-1.5 size-3.5 shrink-0" />
+          <span
+            className="line-clamp-2 break-words"
+            title={
+              locale === "ja"
+                ? durationEst.warningMessage?.ja
+                : durationEst.warningMessage?.en
+            }
+          >
+            {locale === "ja"
+              ? durationEst.warningMessage?.ja
+              : durationEst.warningMessage?.en}
+          </span>
+        </div>
+      )}
+    </>
+  );
+  const entry = browse ? cardAdmission(destination) : null;
+  const regionLabel = [
+    formatPrefecture(destination.prefecture, locale),
+    localizePlaceLabel(destination.region, locale),
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  const entryLabel =
+    entry === "free"
+      ? t("ui.freeEntry")
+      : entry
+        ? "¥" +
+          formatYenAmount(entry[0]) +
+          (entry[0] === entry[1]
+            ? ""
+            : (locale === "ja" ? "〜" : "–") + formatYenAmount(entry[1]))
+        : null;
+  const name = formatPlaceName(localizedDestination, locale);
   return (
     <Card
       data-testid="destination-card"
       data-card-variant={variant}
-      className={`relative overflow-hidden h-full group rounded-card shadow-none motion-safe:transition-[transform,box-shadow] duration-fast hover:shadow-card motion-safe:hover:-translate-y-0.5 motion-safe:active:scale-[0.995] border-slate-100 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`}
+      className={
+        browse
+          ? `relative grid h-full min-w-0 grid-cols-[clamp(72px,28%,124px)_minmax(0,1fr)] grid-rows-[1fr_auto] items-center gap-x-2 sm:gap-x-3 rounded-xl p-2 shadow-none ${hub ? "bg-emerald-50 border-emerald-100 dark:bg-emerald-950/60 dark:border-emerald-900" : "bg-white dark:bg-slate-900"}`
+          : `relative overflow-hidden h-full group rounded-card shadow-none motion-safe:transition-[transform,box-shadow] duration-fast hover:shadow-card motion-safe:hover:-translate-y-0.5 motion-safe:active:scale-[0.995] border-slate-100 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`
+      }
     >
       <div
         data-testid="destination-card-image"
-        className={`relative overflow-hidden ${isSavedVariant ? "col-start-1 row-start-1 h-[100px] p-2 md:col-auto md:row-auto md:h-[160px] md:min-h-0 md:p-0" : compact ? "h-[112px] sm:h-[128px] md:h-[132px]" : "aspect-[16/9] w-full"}`}
+        className={
+          browse
+            ? "relative row-span-2 aspect-square w-full overflow-hidden rounded-lg"
+            : `relative overflow-hidden ${isSavedVariant ? "col-start-1 row-start-1 h-[100px] p-2 md:col-auto md:row-auto md:h-[160px] md:min-h-0 md:p-0" : compact ? "h-[112px] sm:h-[128px] md:h-[132px]" : "aspect-[16/9] w-full"}`
+        }
       >
         <LazyImage
           src={localizedDestination.heroImage}
@@ -657,9 +860,11 @@ function DestinationCard({
           }
           responsive
           sizes={
-            isSavedVariant
-              ? "(max-width: 767px) 112px, (max-width: 1200px) 50vw, 33vw"
-              : "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            browse
+              ? "124px"
+              : isSavedVariant
+                ? "(max-width: 767px) 112px, (max-width: 1200px) 50vw, 33vw"
+                : "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           }
           className={`w-full h-full object-cover ${isSavedVariant ? "rounded-xl" : ""} motion-safe:group-hover:scale-[1.03] motion-safe:transition-transform duration-sheet ease-motion ${visited ? "saturate-50 dark:saturate-100" : ""}`}
         />
@@ -675,79 +880,81 @@ function DestinationCard({
             </Badge>
           </div>
         )}
-        <div
-          data-testid="destination-card-badges"
-          className={`absolute left-2 top-2 z-20 flex flex-wrap items-center gap-1 md:left-3 md:top-3 md:gap-2 ${isSavedVariant ? "max-w-[90%]" : "right-16"}`}
-        >
-          {isSavedVariant ? (
-            <>
-              {savedBadgeLabel && (
-                <Badge className="max-w-full whitespace-normal break-words bg-emerald-700/90 px-1.5 py-0.5 text-center text-[9px] font-extrabold leading-tight text-white shadow-md backdrop-blur-md">
-                  {savedBadgeLabel}
-                </Badge>
-              )}
-              {savedBadgeOverflow > 0 && (
-                <Badge className="shrink-0 bg-slate-900/80 px-1.5 py-0.5 text-[9px] font-extrabold text-white shadow-md backdrop-blur-md">
-                  +{savedBadgeOverflow}
-                </Badge>
-              )}
-            </>
-          ) : (
-            <>
-              {rank !== undefined && (
-                <Badge className="bg-slate-900/90 px-2 py-0.5 text-[10px] font-black text-white shadow-md backdrop-blur-md dark:bg-white dark:text-slate-950 md:text-xs">
-                  #{rank}
-                </Badge>
-              )}
-              {virtualGroup ? (
-                <Badge className="bg-emerald-700/90 px-2 py-0.5 text-[10px] font-extrabold text-white shadow-md backdrop-blur-md md:text-xs">
-                  {t(virtualGroup.badgeKey)}
-                </Badge>
-              ) : wardGroup ? (
-                <Badge className="bg-emerald-700/90 px-2 py-0.5 text-[10px] font-extrabold text-white shadow-md backdrop-blur-md md:text-xs">
-                  {t("destination.tokyoWardsBadge")}
-                </Badge>
-              ) : (
-                <>
-                  {destination.kind && (
-                    <Badge className="bg-emerald-700/90 px-2 py-0.5 text-[10px] font-extrabold capitalize text-white shadow-md backdrop-blur-md md:text-xs">
-                      {localizePlaceLabel(destination.kind, locale)}
-                    </Badge>
-                  )}
-                  {semanticTag &&
-                    (() => {
-                      const tag = semanticTag;
-                      let badgeStyle =
-                        "bg-slate-900/70 hover:bg-slate-900 text-white backdrop-blur-md border border-white/20";
-                      if (tag === "12 Original Keeps") {
-                        badgeStyle =
-                          "bg-amber-500 hover:bg-amber-600 text-white border-amber-300 font-bold shadow-md";
-                      } else if (tag === "World's Tallest Tower") {
-                        badgeStyle =
-                          "bg-sky-700 hover:bg-sky-800 text-white border-sky-300 font-bold shadow-md";
-                      } else if (tag === "Top 100 Castle") {
-                        badgeStyle =
-                          "bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold border-amber-300 shadow-md";
-                      } else if (tag === "Free Observatory") {
-                        badgeStyle =
-                          "bg-emerald-700 hover:bg-emerald-800 text-white border-emerald-300 font-bold shadow-md";
-                      }
+        {!browse && (
+          <div
+            data-testid="destination-card-badges"
+            className={`absolute left-2 top-2 z-20 flex flex-wrap items-center gap-1 md:left-3 md:top-3 md:gap-2 ${isSavedVariant ? "max-w-[90%]" : "right-16"}`}
+          >
+            {isSavedVariant ? (
+              <>
+                {savedBadgeLabel && (
+                  <Badge className="max-w-full whitespace-normal break-words bg-emerald-700/90 px-1.5 py-0.5 text-center text-[9px] font-extrabold leading-tight text-white shadow-md backdrop-blur-md">
+                    {savedBadgeLabel}
+                  </Badge>
+                )}
+                {savedBadgeOverflow > 0 && (
+                  <Badge className="shrink-0 bg-slate-900/80 px-1.5 py-0.5 text-[9px] font-extrabold text-white shadow-md backdrop-blur-md">
+                    +{savedBadgeOverflow}
+                  </Badge>
+                )}
+              </>
+            ) : (
+              <>
+                {rank !== undefined && (
+                  <Badge className="bg-slate-900/90 px-2 py-0.5 text-[10px] font-black text-white shadow-md backdrop-blur-md dark:bg-white dark:text-slate-950 md:text-xs">
+                    #{rank}
+                  </Badge>
+                )}
+                {virtualGroup ? (
+                  <Badge className="bg-emerald-700/90 px-2 py-0.5 text-[10px] font-extrabold text-white shadow-md backdrop-blur-md md:text-xs">
+                    {t(virtualGroup.badgeKey)}
+                  </Badge>
+                ) : wardGroup ? (
+                  <Badge className="bg-emerald-700/90 px-2 py-0.5 text-[10px] font-extrabold text-white shadow-md backdrop-blur-md md:text-xs">
+                    {t("destination.tokyoWardsBadge")}
+                  </Badge>
+                ) : (
+                  <>
+                    {destination.kind && (
+                      <Badge className="bg-emerald-700/90 px-2 py-0.5 text-[10px] font-extrabold capitalize text-white shadow-md backdrop-blur-md md:text-xs">
+                        {localizePlaceLabel(destination.kind, locale)}
+                      </Badge>
+                    )}
+                    {semanticTag &&
+                      (() => {
+                        const tag = semanticTag;
+                        let badgeStyle =
+                          "bg-slate-900/70 hover:bg-slate-900 text-white backdrop-blur-md border border-white/20";
+                        if (tag === "12 Original Keeps") {
+                          badgeStyle =
+                            "bg-amber-500 hover:bg-amber-600 text-white border-amber-300 font-bold shadow-md";
+                        } else if (tag === "World's Tallest Tower") {
+                          badgeStyle =
+                            "bg-sky-700 hover:bg-sky-800 text-white border-sky-300 font-bold shadow-md";
+                        } else if (tag === "Top 100 Castle") {
+                          badgeStyle =
+                            "bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold border-amber-300 shadow-md";
+                        } else if (tag === "Free Observatory") {
+                          badgeStyle =
+                            "bg-emerald-700 hover:bg-emerald-800 text-white border-emerald-300 font-bold shadow-md";
+                        }
 
-                      return (
-                        <Badge
-                          key={tag}
-                          className={`${destination.kind ? "hidden md:inline-flex" : "inline-flex"} ${badgeStyle}`}
-                        >
-                          {localizePlaceLabel(tag, locale)}
-                        </Badge>
-                      );
-                    })()}
-                </>
-              )}
-            </>
-          )}
-        </div>
-        {!isSavedVariant && !wardGroup && !virtualGroup && (
+                        return (
+                          <Badge
+                            key={tag}
+                            className={`${destination.kind ? "hidden md:inline-flex" : "inline-flex"} ${badgeStyle}`}
+                          >
+                            {localizePlaceLabel(tag, locale)}
+                          </Badge>
+                        );
+                      })()}
+                  </>
+                )}
+              </>
+            )}
+          </div>
+        )}
+        {!browse && !isSavedVariant && !wardGroup && !virtualGroup && (
           <div className="absolute right-3 top-3 z-10 flex">
             <BucketListButton
               destinationId={destination.id}
@@ -768,514 +975,454 @@ function DestinationCard({
         </div>
       )}
 
-      <CardHeader
-        className={`${isSavedVariant ? "col-start-2 row-start-1 min-w-0 p-2 pb-0 pr-10" : "p-3 pb-1"} md:col-auto md:row-auto md:p-3 md:pb-1`}
-      >
-        <h3
-          title={
-            virtualGroup
-              ? virtualGroup.name
-              : wardGroup
-                ? t("destination.tokyoWardsGroup")
-                : formatPlaceName(localizedDestination, locale)
-          }
-          className={`${isSavedVariant ? "text-base sm:text-lg md:text-xl" : compact ? "text-base sm:text-lg" : "text-lg sm:text-xl"} line-clamp-2 ${isSavedVariant ? "min-h-10 md:min-h-12" : compact ? "min-h-11" : "min-h-12"} min-w-0 font-extrabold leading-[1.15] tracking-tight`}
+      {browse ? (
+        <div
+          className="min-w-0 space-y-1 py-1 text-xs font-medium text-slate-600 dark:text-slate-300 sm:text-[13px]"
+          data-testid="destination-card-content"
         >
-          {virtualGroup
-            ? virtualGroup.name
-            : wardGroup
-              ? t("destination.tokyoWardsGroup")
-              : formatPlaceName(localizedDestination, locale)}
-        </h3>
-
-        {!isMultiPlaceGroup && (
-          <div className="mt-0.5 flex h-5 min-w-0 items-center text-xs font-medium text-slate-500 dark:text-slate-300 md:mt-1 md:text-sm">
-            <MapPin className="mr-1 size-3.5 shrink-0 text-emerald-500" />
-            <span className="truncate capitalize" title={locationLabel}>
-              {locationLabel}
-            </span>
-          </div>
-        )}
-
-        {sortedCollections.length > 0 && (
-          <div className="mt-1 hidden min-h-5 items-center gap-1.5 overflow-hidden md:flex">
-            {visibleCollections.map((col) => (
-              <Link
-                key={col.id}
-                to={`/collections/${col.slug}`}
-                onClick={(e) => e.stopPropagation()}
-                className="inline-flex max-w-full shrink-0"
+          <h3 className="break-words text-base font-bold leading-tight text-slate-950 dark:text-white sm:text-lg">
+            {name}
+          </h3>
+          <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+            {hub ? (
+              <HubSummary
+                id={destination.id}
+                fallback={typeLabel ?? locationLabel}
+              />
+            ) : sortedCollections.length ? (
+              <div className="relative z-10 flex min-w-0 max-w-full flex-wrap gap-1">
+                {sortedCollections.map((col) => (
+                  <Link
+                    key={col.id}
+                    to={`/collections/${col.slug}`}
+                    className="max-w-full"
+                  >
+                    <CollectionBadge collection={col} size="sm" />
+                  </Link>
+                ))}
+              </div>
+            ) : (
+              <span>{typeLabel ?? locationLabel}</span>
+            )}
+            {(hasCuratedVisitHours || (isOvernight && durationEst)) && (
+              <span
+                data-testid="destination-card-visit-duration"
+                className="ml-auto inline-flex items-center gap-1 text-right"
               >
-                <CollectionBadge collection={col} size="sm" />
-              </Link>
-            ))}
-            {desktopCollectionOverflow > 0 && (
-              <span className="inline-flex rounded-full border border-slate-200 bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
-                +{desktopCollectionOverflow}
+                <Timer aria-hidden className="size-4 shrink-0" />
+                <span className="sr-only">{t("ui.visitTime")} </span>
+                {isOvernight && durationEst
+                  ? formatTripDurationLabel(durationEst, locale)
+                  : formatEffectiveVisitDuration(destination, locale)}
               </span>
             )}
           </div>
-        )}
-      </CardHeader>
+          {isLocalAccessJourney && (
+            <p data-testid="journey-scope">
+              {localAccessUnavailable
+                ? t("ui.noLocalAccess")
+                : t("ui.localFrom", {
+                    name: localizedLocalJourneyOrigin?.name,
+                  })}
+            </p>
+          )}
+          <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+            {travelRow}
+            <span
+              data-testid="destination-card-entry-or-region"
+              className="ml-auto inline-flex items-center gap-1 text-right tabular-nums"
+            >
+              {entryLabel ? (
+                <>
+                  <Ticket aria-hidden className="size-4 shrink-0" />
+                  <span className="sr-only">{t("ui.adultEntry")} </span>
+                  {entryLabel}
+                </>
+              ) : (
+                regionLabel
+              )}
+            </span>
+          </div>
+          {warnings}
+          {conditionLabel && (
+            <p data-testid="destination-card-condition-label">
+              {conditionLabel}
+            </p>
+          )}
+          {explicitTravelDate && (
+            <NewYearClosureNotice
+              destination={destination}
+              tripDate={explicitTravelDate}
+              tripEndDate={explicitTravelEndDate}
+              locale={locale}
+            />
+          )}
+        </div>
+      ) : (
+        <>
+          <CardHeader
+            className={`${isSavedVariant ? "col-start-2 row-start-1 min-w-0 p-2 pb-0 pr-10" : "p-3 pb-1"} md:col-auto md:row-auto md:p-3 md:pb-1`}
+          >
+            <h3
+              title={
+                virtualGroup
+                  ? virtualGroup.name
+                  : wardGroup
+                    ? t("destination.tokyoWardsGroup")
+                    : formatPlaceName(localizedDestination, locale)
+              }
+              className={`${isSavedVariant ? "text-base sm:text-lg md:text-xl" : compact ? "text-base sm:text-lg" : "text-lg sm:text-xl"} line-clamp-2 ${isSavedVariant ? "min-h-10 md:min-h-12" : compact ? "min-h-11" : "min-h-12"} min-w-0 font-extrabold leading-[1.15] tracking-tight`}
+            >
+              {virtualGroup
+                ? virtualGroup.name
+                : wardGroup
+                  ? t("destination.tokyoWardsGroup")
+                  : formatPlaceName(localizedDestination, locale)}
+            </h3>
 
-      <CardContent
-        data-testid="destination-card-content"
-        className={`${isSavedVariant ? "col-span-2 col-start-1 row-start-2 min-w-0 p-2 pb-1 pt-0" : "p-3 pb-2 pt-0"} md:col-auto md:row-auto md:flex-grow md:p-3 md:pb-2 md:pt-0`}
-      >
-        {isMultiPlaceGroup ? null : (
-          <>
-            {match ? (
-              // SMART MATCH VIEW (Homepage Recommendation)
-              <div className="space-y-2">
-                <div className="flex items-center justify-between border-b border-slate-100 pb-2 dark:border-slate-800">
-                  <span className="font-bold text-slate-700 dark:text-slate-300">
-                    {cardCopy.match}
-                  </span>
-                  <span className="text-xl font-extrabold text-emerald-500">
-                    {match.confidence}%
-                  </span>
-                </div>
+            {!isMultiPlaceGroup && (
+              <div className="mt-0.5 flex h-5 min-w-0 items-center text-xs font-medium text-slate-500 dark:text-slate-300 md:mt-1 md:text-sm">
+                <MapPin className="mr-1 size-3.5 shrink-0 text-emerald-500" />
+                <span className="truncate capitalize" title={locationLabel}>
+                  {locationLabel}
+                </span>
+              </div>
+            )}
 
-                {strongestReasonCopy ? (
-                  <div
-                    data-testid="destination-card-match-reason"
-                    className="flex min-w-0 items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300"
+            {sortedCollections.length > 0 && (
+              <div className="mt-1 hidden min-h-5 items-center gap-1.5 overflow-hidden md:flex">
+                {visibleCollections.map((col) => (
+                  <Link
+                    key={col.id}
+                    to={`/collections/${col.slug}`}
+                    onClick={(e) => e.stopPropagation()}
+                    className="inline-flex max-w-full shrink-0"
                   >
-                    <CheckCircle2 className="size-3.5 shrink-0 text-emerald-500" />
-                    <span
-                      className="truncate"
-                      title={strongestReasonCopy.title}
-                    >
-                      {strongestReasonCopy.title}
-                    </span>
-                  </div>
-                ) : (
-                  <div
-                    data-testid="destination-card-match-reason"
-                    className="flex min-w-0 items-center gap-2 text-xs font-medium text-slate-500 dark:text-slate-300"
-                  >
-                    <span className="truncate">
-                      {t("ui.noSpecificMatchReason")}
-                    </span>
-                  </div>
-                )}
-                {transportCostWarningCopy && (
-                  <div
-                    className="flex min-w-0 items-center gap-1.5 rounded-md border border-amber-200 bg-amber-50 px-2 py-1 text-[11px] font-semibold text-amber-800 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200"
-                    title={transportCostWarningCopy.description}
-                  >
-                    <AlertTriangle className="size-3.5 shrink-0" />
-                    <span className="truncate">
-                      {transportCostWarningCopy.title}
-                    </span>
-                  </div>
+                    <CollectionBadge collection={col} size="sm" />
+                  </Link>
+                ))}
+                {desktopCollectionOverflow > 0 && (
+                  <span className="inline-flex rounded-full border border-slate-200 bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                    +{desktopCollectionOverflow}
+                  </span>
                 )}
               </div>
-            ) : (
-              // STANDARD EXPLORE VIEW (Simple, elegant tags instead of raw numbers)
-              <div>
-                {/* Forecast/seasonal condition label for the planned date: clearly
-                labelled evidence, never a fake forecast icon. */}
-                {conditionLabel && (
-                  <p
-                    data-testid="destination-card-condition-label"
-                    className="mb-1.5 break-words text-[10px] font-semibold leading-snug text-emerald-700 dark:text-emerald-300"
-                  >
-                    {conditionLabel}
-                  </p>
-                )}
-                {!virtualGroup && !wardGroup && explicitTravelDate && (
-                  <NewYearClosureNotice
-                    destination={destination}
-                    tripDate={explicitTravelDate}
-                    tripEndDate={explicitTravelEndDate}
-                    locale={locale}
-                    className="mb-1.5"
-                  />
-                )}
-                {journeyScope === "local_access" && (
-                  <p
-                    data-testid="journey-scope"
-                    className="mb-1 line-clamp-1 text-[10px] font-semibold text-slate-500 dark:text-slate-400"
-                  >
-                    {localAccessUnavailable
-                      ? locale === "ja"
-                        ? "現地アクセスは利用できません"
-                        : "Local access unavailable"
-                      : locale === "ja"
-                        ? `現地アクセス · ${localizedLocalJourneyOrigin?.name ?? "ハブ"}から`
-                        : `Local access · from ${localizedLocalJourneyOrigin?.name ?? "hub"}`}
-                  </p>
-                )}
-                <div
-                  className={`grid text-xs font-semibold text-slate-700 dark:text-slate-300 ${isSavedVariant || compact ? "grid-cols-1 gap-y-1.5" : "grid-cols-2 gap-x-2 gap-y-1"} ${compact ? "" : "md:grid-cols-2 md:gap-x-3 md:gap-y-1.5"} md:text-sm`}
-                >
-                  {(() => {
-                    // The Tokyo wards group shows the fastest shared gateway
-                    // estimate across its members, not legacy transport options.
-                    const gateway = wardGroup?.gatewayEstimate;
+            )}
+          </CardHeader>
 
-                    // KAI-275: an explicit transport icon per mode. MapPin is a
-                    // LOCATION icon (used only on the location row above) and
-                    // must never stand in for a transport mode; unknown modes
-                    // fall back to a neutral route icon instead. The one
-                    // exception below is the same-anchor "Already there" state
-                    // (KAI-278), which represents no journey at all — a
-                    // location pin, not a mode claim.
-                    const TRANSPORT_ICONS: Record<string, LucideIcon> = {
-                      train: TrainFront,
-                      shinkansen: TrainFront,
-                      bus: Bus,
-                      car: Car,
-                      my_car: Car,
-                      flight: Plane,
-                      ferry: Ship,
-                    };
-                    const candidates = [
-                      gateway,
-                      preferredTransport,
-                      overnightSummary?.travelEstimate,
-                    ];
-                    const hasUnsupportedEstimate = candidates.some(
-                      (candidate) =>
-                        candidate && !isTravelEstimateDisplayable(candidate),
-                    );
-                    // A ward gateway is a specific shared journey claim. If
-                    // it is unsupported, do not silently replace it with a
-                    // different member's preferred or overnight journey.
-                    const transport = localAccessUnavailable
-                      ? undefined
-                      : gateway
-                        ? isTravelEstimateDisplayable(gateway)
-                          ? gateway
-                          : undefined
-                        : candidates
-                            .slice(1)
-                            .find(
-                              (candidate) =>
-                                candidate &&
-                                isTravelEstimateDisplayable(candidate),
-                            );
-                    const mode = transport?.mode;
-                    const modeLabel = mode
-                      ? t(`home.transportModes.${mode}`)
-                      : undefined;
-                    // KAI-278: same-origin destinations render an explicit
-                    // state rather than a journey estimate (no mode claim).
-                    const isSameAnchor = sameOriginAnchor && !gateway;
-                    if (
-                      !transport &&
-                      !isSameAnchor &&
-                      (omitUnsupportedTripFacts || hasUnsupportedEstimate)
-                    ) {
-                      return null;
-                    }
-                    const scopeLabel =
-                      journeyScope === "local_access"
-                        ? locale === "ja"
-                          ? "現地アクセス"
-                          : "Local access"
-                        : journeyScope === "origin_journey"
-                          ? locale === "ja"
-                            ? "出発地からの旅程"
-                            : "Origin journey"
-                          : undefined;
-                    const formattedTime = isSameAnchor
-                      ? cardCopy.alreadyThere
-                      : transport
-                        ? formatTravelEstimateLabel(transport, locale, {
-                            compact: true,
-                          })
-                        : "";
-
-                    const isDriving = mode === "car" || mode === "my_car";
-
-                    const Icon = isSameAnchor
-                      ? MapPin
-                      : mode
-                        ? (TRANSPORT_ICONS[mode] ?? Route)
-                        : Route;
-
-                    return (
-                      <div
-                        data-testid="destination-card-travel-time"
-                        className={`flex min-w-0 flex-wrap items-start gap-x-1 gap-y-0.5 whitespace-normal ${isSavedVariant ? "text-[11px]" : ""} ${compact ? "" : "md:col-span-2"}`}
-                      >
-                        <Icon className="mr-0 mt-0.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
-                        {scopeLabel && !isSameAnchor && (
-                          <span
-                            data-testid="destination-card-journey-scope"
-                            className="shrink-0 text-[10px] font-bold uppercase tracking-wide text-slate-600 dark:text-slate-400"
-                          >
-                            {scopeLabel}
-                          </span>
-                        )}
-                        <span
-                          data-testid="destination-card-travel-label"
-                          title={formattedTime || cardCopy.travelUnavailable}
-                          className="min-w-0 break-words"
-                        >
-                          {formattedTime || cardCopy.travelUnavailable}
-                          {formattedTime && !isSameAnchor && isDriving
-                            ? t("compare.driving")
-                            : ""}
-                        </span>
-                        {modeLabel && !isSameAnchor && (
-                          <span
-                            data-testid="destination-card-transport-mode"
-                            className="shrink-0 text-[10px] font-bold text-slate-500 dark:text-slate-400 md:text-xs"
-                          >
-                            {modeLabel}
-                          </span>
-                        )}
-                      </div>
-                    );
-                  })()}
-                  <div
-                    data-testid="destination-card-visit-duration"
-                    hidden={
-                      omitUnsupportedTripFacts &&
-                      !(isOvernight && durationEst) &&
-                      !hasCuratedVisitHours
-                    }
-                    className={`hidden min-w-0 items-center whitespace-normal md:flex ${compact ? "" : "md:col-span-2"}`}
-                  >
-                    <Timer className="mr-1.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
-                    <span className="min-w-0 break-words">
-                      {isOvernight && durationEst
-                        ? formatTripDurationLabel(durationEst, locale)
-                        : hasCuratedVisitHours
-                          ? t("destination.dayPlan.visitDuration", {
-                              duration: formatEffectiveVisitDuration(
-                                destination,
-                                locale,
-                              ),
-                              lng: locale,
-                            })
-                          : t("destination.dayPlan.visitDurationUnavailable", {
-                              lng: locale,
-                            })}
-                    </span>
-                  </div>
-                  <div
-                    data-testid="destination-card-cost-row"
-                    hidden={omitUnsupportedTripFacts && !cardEstimate}
-                    className={`flex min-w-0 flex-wrap items-center gap-x-1.5 gap-y-1 ${compact ? "" : "md:col-span-2"}`}
-                  >
-                    <div
-                      data-testid="destination-card-cost-value-group"
-                      className="flex min-w-fit flex-auto items-center gap-x-1.5"
-                    >
-                      <JapaneseYen className="size-3.5 shrink-0 text-slate-500 md:size-4" />
-                      <span
-                        data-testid={
-                          cardEstimate && cardEstimate.scope !== "complete"
-                            ? "destination-card-cost-scope"
-                            : undefined
-                        }
-                        data-cost-value="true"
-                        className={
-                          cardEstimate && cardEstimate.scope !== "complete"
-                            ? "flex-auto whitespace-normal break-words leading-tight"
-                            : "flex-auto truncate"
-                        }
-                        title={
-                          cardEstimate && cardEstimate.scope !== "complete"
-                            ? cardEstimate.scope === "on_site" ||
-                              cardEstimate.scope === "partial_on_site"
-                              ? t("planner.budgetEstimate.onSiteEstimate")
-                              : cardEstimate.scope ===
-                                  "partial_origin_unavailable"
-                                ? t(
-                                    "planner.budgetEstimate.partialOriginUnavailable",
-                                  )
-                                : t("planner.budgetEstimate.partialTotal")
-                            : undefined
-                        }
-                      >
-                        {(() => {
-                          // KAI-276: partial completeness does not define scope.
-                          // The canonical origin component decides whether this
-                          // known subtotal is on-site-only or includes origin
-                          // transport while another required component is missing.
-                          if (
-                            cardEstimate &&
-                            cardEstimate.scope !== "complete"
-                          ) {
-                            const range = formatTravellerEstimateRange(
-                              cardBudgetRange,
-                              cardEstimate.quality,
-                              locale,
-                            );
-                            if (cardEstimate.scope === "on_site") {
-                              return `${range} · ${t("planner.budgetEstimate.onSiteShort")}`;
-                            }
-                            const known = formatLocalizedJPYRange(
-                              cardBudgetRange,
-                              locale,
-                            );
-                            // The long qualifier lives in the Partial badge beside
-                            // the value; "Known subtotal" keeps the number partial.
-                            const qualifier =
-                              cardEstimate.scope === "partial_on_site"
-                                ? ` · ${t("planner.budgetEstimate.onSiteShort")}`
-                                : "";
-                            return `${t("planner.budgetEstimate.knownSubtotal")} ${known}${qualifier}`;
-                          }
-                          return formatTravellerEstimateRange(
-                            cardBudgetRange,
-                            cardEstimate?.quality,
-                            locale,
-                          );
-                        })()}
-                        {budgetMode &&
-                        cardEstimate &&
-                        (cardEstimate.scope === "complete" ||
-                          cardEstimate.scope === "partial_total") &&
-                        budgetMode !==
-                          (
-                            preferredTransport ??
-                            overnightSummary?.travelEstimate
-                          )?.mode
-                          ? ` · ${t(`home.transportModes.${budgetMode as TransportMode}`)}`
-                          : ""}
-                        {partySize > 1
-                          ? locale === "ja"
-                            ? `（${partySize}人分）`
-                            : ` for ${partySize}`
-                          : ""}
+          <CardContent
+            data-testid="destination-card-content"
+            className={`${isSavedVariant ? "col-span-2 col-start-1 row-start-2 min-w-0 p-2 pb-1 pt-0" : "p-3 pb-2 pt-0"} md:col-auto md:row-auto md:flex-grow md:p-3 md:pb-2 md:pt-0`}
+          >
+            {isMultiPlaceGroup ? null : (
+              <>
+                {match ? (
+                  // SMART MATCH VIEW (Homepage Recommendation)
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between border-b border-slate-100 pb-2 dark:border-slate-800">
+                      <span className="font-bold text-slate-700 dark:text-slate-300">
+                        {cardCopy.match}
+                      </span>
+                      <span className="text-xl font-extrabold text-emerald-500">
+                        {match.confidence}%
                       </span>
                     </div>
-                    {cardEstimate &&
-                      provenanceTiersFor(
-                        cardEstimate.quality,
-                        cardEstimate.scope.startsWith("partial"),
-                      )
-                        .filter(
-                          // Partial subtotals print no "~", so they keep their marker.
-                          (tier) =>
-                            !(
-                              estimateExplainedOnPage &&
-                              tier === "estimated" &&
-                              !cardEstimate.scope.startsWith("partial")
-                            ),
-                        )
-                        .map((tier) => (
-                          <ProvenanceBadge
-                            key={tier}
-                            tier={tier}
-                            label={
-                              tier !== "partial"
-                                ? undefined
-                                : cardEstimate.scope === "partial_on_site"
-                                  ? t("ui.provenance.excludesTravel")
+
+                    {strongestReasonCopy ? (
+                      <div
+                        data-testid="destination-card-match-reason"
+                        className="flex min-w-0 items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300"
+                      >
+                        <CheckCircle2 className="size-3.5 shrink-0 text-emerald-500" />
+                        <span
+                          className="truncate"
+                          title={strongestReasonCopy.title}
+                        >
+                          {strongestReasonCopy.title}
+                        </span>
+                      </div>
+                    ) : (
+                      <div
+                        data-testid="destination-card-match-reason"
+                        className="flex min-w-0 items-center gap-2 text-xs font-medium text-slate-500 dark:text-slate-300"
+                      >
+                        <span className="truncate">
+                          {t("ui.noSpecificMatchReason")}
+                        </span>
+                      </div>
+                    )}
+                    {transportCostWarningCopy && (
+                      <div
+                        className="flex min-w-0 items-center gap-1.5 rounded-md border border-amber-200 bg-amber-50 px-2 py-1 text-[11px] font-semibold text-amber-800 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200"
+                        title={transportCostWarningCopy.description}
+                      >
+                        <AlertTriangle className="size-3.5 shrink-0" />
+                        <span className="truncate">
+                          {transportCostWarningCopy.title}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                ) : (
+                  // STANDARD EXPLORE VIEW (Simple, elegant tags instead of raw numbers)
+                  <div>
+                    {/* Forecast/seasonal condition label for the planned date: clearly
+                labelled evidence, never a fake forecast icon. */}
+                    {conditionLabel && (
+                      <p
+                        data-testid="destination-card-condition-label"
+                        className="mb-1.5 break-words text-[10px] font-semibold leading-snug text-emerald-700 dark:text-emerald-300"
+                      >
+                        {conditionLabel}
+                      </p>
+                    )}
+                    {!virtualGroup && !wardGroup && explicitTravelDate && (
+                      <NewYearClosureNotice
+                        destination={destination}
+                        tripDate={explicitTravelDate}
+                        tripEndDate={explicitTravelEndDate}
+                        locale={locale}
+                        className="mb-1.5"
+                      />
+                    )}
+                    {journeyScope === "local_access" && (
+                      <p
+                        data-testid="journey-scope"
+                        className="mb-1 line-clamp-1 text-[10px] font-semibold text-slate-500 dark:text-slate-400"
+                      >
+                        {localAccessUnavailable
+                          ? locale === "ja"
+                            ? "現地アクセスは利用できません"
+                            : "Local access unavailable"
+                          : locale === "ja"
+                            ? `現地アクセス · ${localizedLocalJourneyOrigin?.name ?? "ハブ"}から`
+                            : `Local access · from ${localizedLocalJourneyOrigin?.name ?? "hub"}`}
+                      </p>
+                    )}
+                    <div
+                      className={`grid text-xs font-semibold text-slate-700 dark:text-slate-300 ${isSavedVariant || compact ? "grid-cols-1 gap-y-1.5" : "grid-cols-2 gap-x-2 gap-y-1"} ${compact ? "" : "md:grid-cols-2 md:gap-x-3 md:gap-y-1.5"} md:text-sm`}
+                    >
+                      {travelRow}
+                      <div
+                        data-testid="destination-card-visit-duration"
+                        hidden={
+                          omitUnsupportedTripFacts &&
+                          !(isOvernight && durationEst) &&
+                          !hasCuratedVisitHours
+                        }
+                        className={`hidden min-w-0 items-center whitespace-normal md:flex ${compact ? "" : "md:col-span-2"}`}
+                      >
+                        <Timer className="mr-1.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
+                        <span className="min-w-0 break-words">
+                          {isOvernight && durationEst
+                            ? formatTripDurationLabel(durationEst, locale)
+                            : hasCuratedVisitHours
+                              ? t("destination.dayPlan.visitDuration", {
+                                  duration: formatEffectiveVisitDuration(
+                                    destination,
+                                    locale,
+                                  ),
+                                  lng: locale,
+                                })
+                              : t(
+                                  "destination.dayPlan.visitDurationUnavailable",
+                                  {
+                                    lng: locale,
+                                  },
+                                )}
+                        </span>
+                      </div>
+                      <div
+                        data-testid="destination-card-cost-row"
+                        hidden={omitUnsupportedTripFacts && !cardEstimate}
+                        className={`flex min-w-0 flex-wrap items-center gap-x-1.5 gap-y-1 ${compact ? "" : "md:col-span-2"}`}
+                      >
+                        <div
+                          data-testid="destination-card-cost-value-group"
+                          className="flex min-w-fit flex-auto items-center gap-x-1.5"
+                        >
+                          <JapaneseYen className="size-3.5 shrink-0 text-slate-500 md:size-4" />
+                          <span
+                            data-testid={
+                              cardEstimate && cardEstimate.scope !== "complete"
+                                ? "destination-card-cost-scope"
+                                : undefined
+                            }
+                            data-cost-value="true"
+                            className={
+                              cardEstimate && cardEstimate.scope !== "complete"
+                                ? "flex-auto whitespace-normal break-words leading-tight"
+                                : "flex-auto truncate"
+                            }
+                            title={
+                              cardEstimate && cardEstimate.scope !== "complete"
+                                ? cardEstimate.scope === "on_site" ||
+                                  cardEstimate.scope === "partial_on_site"
+                                  ? t("planner.budgetEstimate.onSiteEstimate")
                                   : cardEstimate.scope ===
                                       "partial_origin_unavailable"
                                     ? t(
                                         "planner.budgetEstimate.partialOriginUnavailable",
                                       )
-                                    : cardEstimate.scope === "partial_total"
-                                      ? t("planner.budgetEstimate.partialTotal")
-                                      : undefined
-                            }
-                            explain={
-                              tier === "estimated"
-                                ? t("ui.provenance.estimatedExplain")
+                                    : t("planner.budgetEstimate.partialTotal")
                                 : undefined
                             }
-                          />
-                        ))}
-                  </div>
-                  {cardBudgetExceedance && (
-                    <div
-                      data-testid="destination-card-budget-warning"
-                      className="col-span-2 flex min-w-0 items-center rounded-lg border border-amber-200 bg-amber-50 px-2 py-1 text-xs font-semibold text-amber-800 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-300"
-                    >
-                      <AlertTriangle className="mr-1.5 size-3.5 shrink-0" />
-                      <span>
-                        {cardBudgetExceedance === "above"
-                          ? t("ui.budgetStatus.above", {
-                              amount: formatYenAmount(budgetCap!),
-                            })
-                          : t("ui.budgetStatus.mayExceed", {
-                              amount: formatYenAmount(budgetCap!),
-                            })}
-                      </span>
-                    </div>
-                  )}
-                  {(durationEst?.isBorderline || durationEst?.isImpossible) && (
-                    <div
-                      data-testid="destination-card-duration-warning"
-                      className={`col-span-2 flex min-w-0 items-center rounded-lg border px-2 py-1 text-xs font-semibold ${
-                        durationEst.isImpossible
-                          ? "border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-800 dark:bg-rose-950/40 dark:text-rose-300"
-                          : "border-amber-200 bg-amber-50 text-amber-800 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-300"
-                      }`}
-                    >
-                      <AlertTriangle className="mr-1.5 size-3.5 shrink-0" />
-                      <span
-                        className="line-clamp-2 break-words"
-                        title={
-                          locale === "ja"
-                            ? durationEst.warningMessage?.ja
-                            : durationEst.warningMessage?.en
-                        }
+                          >
+                            {(() => {
+                              // KAI-276: partial completeness does not define scope.
+                              // The canonical origin component decides whether this
+                              // known subtotal is on-site-only or includes origin
+                              // transport while another required component is missing.
+                              if (
+                                cardEstimate &&
+                                cardEstimate.scope !== "complete"
+                              ) {
+                                const range = formatTravellerEstimateRange(
+                                  cardBudgetRange,
+                                  cardEstimate.quality,
+                                  locale,
+                                );
+                                if (cardEstimate.scope === "on_site") {
+                                  return `${range} · ${t("planner.budgetEstimate.onSiteShort")}`;
+                                }
+                                const known = formatLocalizedJPYRange(
+                                  cardBudgetRange,
+                                  locale,
+                                );
+                                // The long qualifier lives in the Partial badge beside
+                                // the value; "Known subtotal" keeps the number partial.
+                                const qualifier =
+                                  cardEstimate.scope === "partial_on_site"
+                                    ? ` · ${t("planner.budgetEstimate.onSiteShort")}`
+                                    : "";
+                                return `${t("planner.budgetEstimate.knownSubtotal")} ${known}${qualifier}`;
+                              }
+                              return formatTravellerEstimateRange(
+                                cardBudgetRange,
+                                cardEstimate?.quality,
+                                locale,
+                              );
+                            })()}
+                            {budgetMode &&
+                            cardEstimate &&
+                            (cardEstimate.scope === "complete" ||
+                              cardEstimate.scope === "partial_total") &&
+                            budgetMode !==
+                              (
+                                preferredTransport ??
+                                overnightSummary?.travelEstimate
+                              )?.mode
+                              ? ` · ${t(`home.transportModes.${budgetMode as TransportMode}`)}`
+                              : ""}
+                            {partySize > 1
+                              ? locale === "ja"
+                                ? `（${partySize}人分）`
+                                : ` for ${partySize}`
+                              : ""}
+                          </span>
+                        </div>
+                        {cardEstimate &&
+                          provenanceTiersFor(
+                            cardEstimate.quality,
+                            cardEstimate.scope.startsWith("partial"),
+                          )
+                            .filter(
+                              // Partial subtotals print no "~", so they keep their marker.
+                              (tier) =>
+                                !(
+                                  estimateExplainedOnPage &&
+                                  tier === "estimated" &&
+                                  !cardEstimate.scope.startsWith("partial")
+                                ),
+                            )
+                            .map((tier) => (
+                              <ProvenanceBadge
+                                key={tier}
+                                tier={tier}
+                                label={
+                                  tier !== "partial"
+                                    ? undefined
+                                    : cardEstimate.scope === "partial_on_site"
+                                      ? t("ui.provenance.excludesTravel")
+                                      : cardEstimate.scope ===
+                                          "partial_origin_unavailable"
+                                        ? t(
+                                            "planner.budgetEstimate.partialOriginUnavailable",
+                                          )
+                                        : cardEstimate.scope === "partial_total"
+                                          ? t(
+                                              "planner.budgetEstimate.partialTotal",
+                                            )
+                                          : undefined
+                                }
+                                explain={
+                                  tier === "estimated"
+                                    ? t("ui.provenance.estimatedExplain")
+                                    : undefined
+                                }
+                              />
+                            ))}
+                      </div>
+                      {warnings}
+                      <div
+                        data-testid="destination-card-sun"
+                        className="hidden min-w-0 items-center whitespace-nowrap md:flex"
                       >
-                        {locale === "ja"
-                          ? durationEst.warningMessage?.ja
-                          : durationEst.warningMessage?.en}
-                      </span>
-                    </div>
-                  )}
-                  <div
-                    data-testid="destination-card-sun"
-                    className="hidden min-w-0 items-center whitespace-nowrap md:flex"
-                  >
-                    {/* Sun/shade splits were batch-template artefacts, not
+                        {/* Sun/shade splits were batch-template artefacts, not
                         source-verified; KAI-89 removes them as unsourced.
                         No sun-exposure claim is shown without a sourced
                         split. */}
-                  </div>
-                </div>
+                      </div>
+                    </div>
 
-                {isOvernight && overnightSummary && (
-                  <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-bold text-emerald-700 dark:text-emerald-300">
-                    {overnightSummary.placeCount > 0 && (
-                      <span>
-                        {t("destination.tripAreas.places", {
-                          places: overnightSummary.placeCount,
-                        })}
-                      </span>
-                    )}
-                    {overnightSummary.placeCount > 0 && <span>·</span>}
-                    {overnightSummary.capacityMinutes > 0 && (
-                      <span>
-                        {overnightSummary.capacityMinutes >=
-                        overnightCapacity.strongMinutes
-                          ? t("destination.tripAreas.plentyForDays", {
-                              days: overnightCapacity.days,
-                            })
-                          : t("destination.tripAreas.readyForDays", {
-                              days: overnightCapacity.days,
+                    {isOvernight && overnightSummary && (
+                      <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-bold text-emerald-700 dark:text-emerald-300">
+                        {overnightSummary.placeCount > 0 && (
+                          <span>
+                            {t("destination.tripAreas.places", {
+                              places: overnightSummary.placeCount,
                             })}
-                      </span>
+                          </span>
+                        )}
+                        {overnightSummary.placeCount > 0 && <span>·</span>}
+                        {overnightSummary.capacityMinutes > 0 && (
+                          <span>
+                            {overnightSummary.capacityMinutes >=
+                            overnightCapacity.strongMinutes
+                              ? t("destination.tripAreas.plentyForDays", {
+                                  days: overnightCapacity.days,
+                                })
+                              : t("destination.tripAreas.readyForDays", {
+                                  days: overnightCapacity.days,
+                                })}
+                          </span>
+                        )}
+                      </div>
                     )}
                   </div>
                 )}
-              </div>
+              </>
             )}
-          </>
-        )}
-      </CardContent>
-
+          </CardContent>
+        </>
+      )}
       <CardFooter
         data-testid="destination-card-footer"
         className={
-          isSavedVariant
-            ? "col-span-2 col-start-1 row-start-3 flex items-center justify-between gap-2 p-2 pt-1 md:col-auto md:row-auto md:p-3 md:pt-1"
-            : "flex items-center gap-1.5 p-3 pt-0 md:p-3 md:pt-0"
+          browse
+            ? "col-start-2 flex flex-wrap items-center justify-start gap-x-0 min-[360px]:gap-x-1 border-t border-slate-300/60 p-0 dark:border-slate-700 [&>button]:relative [&>button]:z-10"
+            : isSavedVariant
+              ? "col-span-2 col-start-1 row-start-3 flex items-center justify-between gap-2 p-2 pt-1 md:col-auto md:row-auto md:p-3 md:pt-1"
+              : "flex items-center gap-1.5 p-3 pt-0 md:p-3 md:pt-0"
         }
       >
+        {browse && (
+          <BucketListButton
+            destinationId={destination.id}
+            destinationName={localizedDestination.name}
+            className="size-11 bg-transparent! p-0 shadow-none!"
+          />
+        )}
         {virtualGroup ? (
           <span className="text-xs font-bold text-slate-500 dark:text-slate-300 px-1">
             {t("ui.places", { count: virtualGroup.placeCount })}
@@ -1357,7 +1504,11 @@ function DestinationCard({
               ? linkState
               : { ...linkState, exploreSearch }
           }
-          className="ml-auto"
+          className={
+            browse
+              ? "absolute inset-0 rounded-xl focus-visible:ring-2 focus-visible:ring-emerald-600"
+              : "ml-auto"
+          }
           onClick={(event) => {
             recommendationAnalytics.trackClick(destination.id, rank);
             if (
@@ -1388,17 +1539,23 @@ function DestinationCard({
             });
           }}
         >
-          <Button
-            variant="default"
-            size="sm"
-            className={
-              isSavedVariant
-                ? "min-h-11 bg-emerald-700 px-3 text-xs font-semibold text-white shadow-sm hover:bg-emerald-800 md:px-4 md:text-sm"
-                : "min-h-11 bg-emerald-700 px-4 font-semibold text-white shadow-sm hover:bg-emerald-800"
-            }
-          >
-            {cardCopy.viewDetails}
-          </Button>
+          {browse ? (
+            <span className="sr-only">
+              {cardCopy.viewDetails} {name}
+            </span>
+          ) : (
+            <Button
+              variant="default"
+              size="sm"
+              className={
+                isSavedVariant
+                  ? "min-h-11 bg-emerald-700 px-3 text-xs font-semibold text-white shadow-sm hover:bg-emerald-800 md:px-4 md:text-sm"
+                  : "min-h-11 bg-emerald-700 px-4 font-semibold text-white shadow-sm hover:bg-emerald-800"
+              }
+            >
+              {cardCopy.viewDetails}
+            </Button>
+          )}
         </Link>
       </CardFooter>
 
@@ -1442,3 +1599,17 @@ function DestinationCard({
 }
 
 export default memo(DestinationCard);
+
+function HubSummary({ id, fallback }: { id: string; fallback: string }) {
+  const { t } = useTranslation();
+  const { status } = useDestinationRelationships();
+  const count =
+    status === "ready"
+      ? DestinationRelationshipService.getChildDestinations(id).length
+      : 0;
+  return (
+    <span className="font-semibold text-emerald-800 dark:text-emerald-300">
+      {count ? t("ui.places", { count }) : fallback}
+    </span>
+  );
+}

@@ -129,6 +129,71 @@ afterEach(() => {
 });
 
 describe("DestinationCard responsive content", () => {
+  it.each([
+    ["verified_paid", 1000, 1500, "1,500"],
+    ["verified_free", 0, 0, "ui.freeEntry"],
+    ["verified_paid", 0, 0, "Shiga"],
+  ] as const)(
+    "shows only validated admission or geography (%s %i)",
+    (state, min, max, label) => {
+      const place: Destination = {
+        ...destination,
+        admission: {
+          state,
+          provenance: "verified_source",
+          cost: { kind: "bounded", min, max },
+          scope: "general_entry",
+          sourceUrls: ["https://example.test/admission"],
+          checkedAt: "2026-01-01",
+          basis:
+            state === "verified_free"
+              ? "Free admission"
+              : "official adult admission",
+        },
+      };
+      act(() =>
+        root.render(
+          <MemoryRouter>
+            <DestinationCard destination={place} variant="browse" />
+          </MemoryRouter>,
+        ),
+      );
+      expect(
+        host.querySelector('[data-testid="destination-card-entry-or-region"]')
+          ?.textContent,
+      ).toContain(label);
+      expect(host.querySelectorAll("button").length).toBeGreaterThanOrEqual(4);
+    },
+  );
+  it("keeps hub geography even when the record includes an admission fact", () => {
+    const hub: Destination = {
+      ...destination,
+      role: "hub",
+      admission: {
+        state: "verified_paid",
+        provenance: "verified_source",
+        cost: { kind: "bounded", min: 500, max: 500 },
+        scope: "general_entry",
+        sourceUrls: ["https://example.test/admission"],
+        checkedAt: "2026-01-01",
+        basis: "official adult admission",
+      },
+    };
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard destination={hub} variant="browse" />
+        </MemoryRouter>,
+      ),
+    );
+    expect(
+      host.querySelector('[data-testid="destination-card-entry-or-region"]')
+        ?.textContent,
+    ).toBe("Shiga · Kansai");
+    expect(
+      host.querySelector('[data-testid="destination-card"]')?.className,
+    ).toContain("bg-emerald-50");
+  });
   it("hides the unverified score and duplicate mobile context", () => {
     render();
 
