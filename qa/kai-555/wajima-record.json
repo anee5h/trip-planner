@@ -1,0 +1,82 @@
+{
+  "ticket": "KAI-555",
+  "date": "2026-12-18",
+  "record": "wajima-morning-market",
+  "officialSource": {
+    "url": "https://asaichi.info/",
+    "owner": "輪島市朝市組合 (Wajima Morning Market Association)",
+    "readOn": "2026-12-18",
+    "facts": {
+      "listing": "出張輪島朝市（常設）",
+      "address": "〒928-0022 石川県輪島市宅田町41 パワーシティ 輪島ワイプラザ内",
+      "hours": "9:00〜13:00",
+      "closed": "水曜日（不定休）",
+      "note": "輪島ワイプラザは営業しています。",
+      "associationPhone": "0768-22-7653",
+      "originalStreetAddress": "石川県輪島市河井町1部115番地 (association office)"
+    }
+  },
+  "secondarySources": [
+    "https://sato-umi.com/wajima-morning-market/ (private 2026 guide; start date 10 July 2024 at the plaza, move into one store section in June 2025, 42 vendors, land readjustment ongoing)",
+    "https://www.japan-guide.com/ad/travel-in-noto-peninsula-after-earthquake/ (sponsored; about 30 shops at the plaza)"
+  ],
+  "changedFields": {
+    "description": {
+      "before": "One of Japan's three great morning markets — a centuries-old Noto street of stalls selling craft, seafood and the region's famous lacquerware.",
+      "after": "One of Japan's three great morning markets: a centuries-old Noto street of stalls selling craft, seafood and the region's famous lacquerware. The street burned in the January 2024 earthquake fires. The market now runs as a smaller \"travelling\" market inside Power City Wajima Wai Plaza while the old street area is being restored."
+    },
+    "notes": {
+      "before": "The Wajima asaichi runs every day regardless of weather; pair it with the Wajima-nuri lacquer studios and the morning catch direct from the port.",
+      "after": "Go to the temporary market at Wai Plaza, not Asaichi-dori, which is still a restoration area. It is open 9:00 to 13:00 and closed on Wednesdays, with occasional other closures; call the market association on 0768-22-7653 before travelling. Pair it with the Wajima-nuri lacquer studios and the morning catch direct from the port."
+    },
+    "businessHours": {
+      "before": "Open daily 08:00 - 12:00 (variable in winter; check official notice)",
+      "after": "Open 09:00 - 13:00, closed Wednesdays (irregular closures possible); temporary market at Power City Wajima Wai Plaza. Check with the market association before visiting."
+    },
+    "openingHoursMetadata": {
+      "before": {
+        "sourceUrl": "https://www.noto-wajima.jp/",
+        "verifiedAt": "2026-09-05"
+      },
+      "after": {
+        "sourceUrl": "https://asaichi.info/",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    "officialWebsite": {
+      "before": "https://www.noto-wajima.jp/",
+      "after": "https://asaichi.info/"
+    },
+    "coordinates": {
+      "before": {
+        "lat": 37.3945,
+        "lng": 136.9007
+      },
+      "after": {
+        "lat": 37.386,
+        "lng": 136.9048
+      }
+    },
+    "parking": {
+      "before": "Public lots near the market",
+      "after": "Parking at Wai Plaza is not confirmed; ask the market association (0768-22-7653)."
+    }
+  },
+  "notChanged": {
+    "indoorPercent": "20 is model-owned and predates the move into a shopping plaza; changing it moves the comfort and weather scores, so it needs its own change",
+    "content.ja": "the record has no Japanese content block, so Japanese pages show the English text",
+    "stallCountAndStartDate": "only in secondary sources, so not stated in the record",
+    "admission": "Predates this change: not_applicable / free_area_with_optional_paid_components with no source and a basis that describes \"market streets\". The association site lists no entry fee, which is not evidence of free entry. Changing it to unavailable (source_missing) is the rule-conformant fix but moves the Wajima budget estimate from a range to unavailable and needs two pinned budget baselines updated, so it is left for its own decision."
+  },
+  "coordinateSource": {
+    "provider": "Geospatial Information Authority of Japan (国土地理院) address search",
+    "query": "石川県輪島市宅田町41",
+    "result": {
+      "lat": 37.386044,
+      "lng": 136.904831
+    },
+    "checkedOn": "2026-12-18",
+    "distanceFromOldPinKm": 1.01,
+    "note": "Raised in review: text sent visitors to the plaza while the map pin and routes still targeted the old street."
+  }
+}

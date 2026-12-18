@@ -120474,17 +120474,17 @@
       "ja": "輪島朝市（2024年1月の地震前）"
     },
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg",
-    "description": "One of Japan's three great morning markets — a centuries-old Noto street of stalls selling craft, seafood and the region's famous lacquerware.",
+    "description": "One of Japan's three great morning markets: a centuries-old Noto street of stalls selling craft, seafood and the region's famous lacquerware. The street burned in the January 2024 earthquake fires. The market now runs as a smaller \"travelling\" market inside Power City Wajima Wai Plaza while the old street area is being restored.",
     "highlights": [
       "Haggle for morning-fresh Noto seafood",
       "Buy Wajima-nuri lacquerware from the makers",
       "Eat the seasonal 'amime' fish-sandwich snack"
     ],
     "coordinates": {
-      "lat": 37.3945,
-      "lng": 136.9007
+      "lat": 37.386,
+      "lng": 136.9048
     },
-    "officialWebsite": "https://www.noto-wajima.jp/",
+    "officialWebsite": "https://asaichi.info/",
     "status": "verified",
     "season": {
       "spring": 7,
@@ -120558,7 +120558,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open daily 08:00 - 12:00 (variable in winter; check official notice)",
+    "businessHours": "Open 09:00 - 13:00, closed Wednesdays (irregular closures possible); temporary market at Power City Wajima Wai Plaza. Check with the market association before visiting.",
     "relationships": {}
   },
   {

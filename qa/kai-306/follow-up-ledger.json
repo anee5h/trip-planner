@@ -69206,6 +69206,122 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-555-wajima-morning-market-status",
+      "sequence": 42,
+      "date": "2026-12-18",
+      "title": "KAI-555 update the Wajima Morning Market record for its post-earthquake location, hours and map pin",
+      "baseCommit": "22c5312c8f1c30f562ad14842e8785f7b623ef8d",
+      "pr": {
+        "label": "KAI-555",
+        "status": "Open",
+        "url": null
+      },
+      "reason": "The record described the pre-2024 street market (open daily 8:00 to 12:00, \"runs every day\") and never mentioned the January 2024 earthquake and fire. The market association now lists the market as the travelling market (出張輪島朝市（常設）) inside Power City Wajima Wai Plaza, 輪島市宅田町41, 9:00 to 13:00, closed Wednesdays. Description, notes, hours, hours source and official website are updated to match. The coordinates move to that address (about 1.0 km from the old street) so map pins and routes target where the market is, and the parking text no longer claims lots near the old street. The admission block is deliberately not changed here: it predates this change, and changing it moves the Wajima budget estimate, which is a separate decision.",
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated the destination detail file, the lite index and the relationship index.",
+          "npm run validate-all -- --profile deterministic reports 0 errors; npm run check:catalog-ci passes.",
+          "npm run audit:kai-306 passed after adding this maintenance ledger entry."
+        ],
+        "manual": [
+          "Read the association site (輪島市朝市組合, asaichi.info) on 2026-12-18: address 輪島市宅田町41 inside Power City Wajima Wai Plaza, hours 9:00 to 13:00, closed Wednesdays (irregular), association phone 0768-22-7653.",
+          "Coordinates 37.3860, 136.9048 come from the Geospatial Information Authority of Japan address search for that address (37.386044, 136.904831), rounded to four decimals.",
+          "The start date, stall counts and the old street status come from a 2026 guide and an advertorial, not an official page, so the record does not state them."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "b433faa2328a461a1338d943a349a65a0021d39dd452293b0e3a93203f1b5ae3",
+      "afterCanonicalSha256": "70319615dc31668a2283dabf5cc1b935483bbc1fc3c0af108926df88fa4a6153",
+      "sources": [
+        {
+          "url": "https://asaichi.info/",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E8%BC%AA%E5%B3%B6%E5%B8%82%E5%AE%85%E7%94%B0%E7%94%BA41",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://sato-umi.com/wajima-morning-market/",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://www.japan-guide.com/ad/travel-in-noto-peninsula-after-earthquake/",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "records": [
+        {
+          "id": "wajima-morning-market",
+          "changes": [
+            {
+              "path": ["coordinates", "lat"],
+              "beforePresent": true,
+              "before": 37.3945,
+              "afterPresent": true,
+              "after": 37.386
+            },
+            {
+              "path": ["coordinates", "lng"],
+              "beforePresent": true,
+              "before": 136.9007,
+              "afterPresent": true,
+              "after": 136.9048
+            },
+            {
+              "path": ["parking"],
+              "beforePresent": true,
+              "before": "Public lots near the market",
+              "afterPresent": true,
+              "after": "Parking at Wai Plaza is not confirmed; ask the market association (0768-22-7653)."
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.noto-wajima.jp/",
+              "afterPresent": true,
+              "after": "https://asaichi.info/"
+            },
+            {
+              "path": ["businessHours"],
+              "beforePresent": true,
+              "before": "Open daily 08:00 - 12:00 (variable in winter; check official notice)",
+              "afterPresent": true,
+              "after": "Open 09:00 - 13:00, closed Wednesdays (irregular closures possible); temporary market at Power City Wajima Wai Plaza. Check with the market association before visiting."
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.noto-wajima.jp/",
+              "afterPresent": true,
+              "after": "https://asaichi.info/"
+            },
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-09-05",
+              "afterPresent": true,
+              "after": "2026-12-18"
+            },
+            {
+              "path": ["description"],
+              "beforePresent": true,
+              "before": "One of Japan's three great morning markets — a centuries-old Noto street of stalls selling craft, seafood and the region's famous lacquerware.",
+              "afterPresent": true,
+              "after": "One of Japan's three great morning markets: a centuries-old Noto street of stalls selling craft, seafood and the region's famous lacquerware. The street burned in the January 2024 earthquake fires. The market now runs as a smaller \"travelling\" market inside Power City Wajima Wai Plaza while the old street area is being restored."
+            },
+            {
+              "path": ["notes"],
+              "beforePresent": true,
+              "before": "The Wajima asaichi runs every day regardless of weather; pair it with the Wajima-nuri lacquer studios and the morning catch direct from the port.",
+              "afterPresent": true,
+              "after": "Go to the temporary market at Wai Plaza, not Asaichi-dori, which is still a restoration area. It is open 9:00 to 13:00 and closed on Wednesdays, with occasional other closures; call the market association on 0768-22-7653 before travelling. Pair it with the Wajima-nuri lacquer studios and the morning catch direct from the port."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
