@@ -69444,6 +69444,156 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-498-keio-admission",
+      "sequence": 44,
+      "date": "2026-12-18",
+      "title": "KAI-498 correct Keio Rail-Land general admission",
+      "baseCommit": "a6b708a58ad7c0709f0dfd23da59b26228ec00bc",
+      "pr": {
+        "label": "PR #798",
+        "status": "Open",
+        "url": "https://github.com/anee5h/trip-planner/pull/798"
+      },
+      "reason": "The operator lists ¥400 for ages one and up. The previous tourism article gave ¥310. Use the same admission for cards, details and estimates.",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details",
+          "npm run audit:kai-306",
+          "Legacy catalogue budget regression test"
+        ],
+        "manual": [
+          "Checked the operator fee guide on 2026-12-18. Infants under one enter free."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.keio-rail-land.jp/guide/index.html",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "a9236e2138b8d9b0c0ae11b3ae51bcb4a5d0f98687a667c1e0213142c552d566",
+      "afterCanonicalSha256": "62a5ce32b223b9ffa5042fbd1bc856b7950b81a162c8e737ca84d9d6e82f3166",
+      "records": [
+        {
+          "id": "keio-rail-land",
+          "changes": [
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-12-18",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Checked general admission against the operator fee guide and updated ¥310 to ¥400.",
+                  "method": "assisted"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "admission"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.keio-rail-land.jp/guide/index.html",
+                  "accessedAt": "2026-12-18",
+                  "quote": "入館料 400円 （1歳以上）"
+                }
+              ],
+              "beforeParentKeys": ["comfort", "season", "bestMonths"],
+              "afterParentKeys": [
+                "comfort",
+                "season",
+                "bestMonths",
+                "admission"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 310,
+              "afterPresent": true,
+              "after": 400
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 310,
+              "afterPresent": true,
+              "after": 400
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Verified admission ¥310 (ledger LEDGER_VERIFIED); source: https://www.japan.travel/en/au/news-blog/keio-rail-land-railway-museum/",
+              "afterPresent": true,
+              "after": "Operator lists ¥400 per visitor aged one or older. Infants under one enter free. Optional activities are separate.",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.japan.travel/en/au/news-blog/keio-rail-land-railway-museum/"
+              ],
+              "afterPresent": true,
+              "after": ["https://www.keio-rail-land.jp/guide/index.html"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-14",
+              "afterPresent": true,
+              "after": "2026-12-18"
+            },
+            {
+              "path": ["admission", "reviewIntervalMonths"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 12
+            }
+          ]
+        }
+      ]
     }
   ]
 }

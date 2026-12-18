@@ -104,9 +104,13 @@ export default function CollectionDetails() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
           {selectedGroup.destinations.map((dest) => (
-            <DestinationCard key={dest.id} destination={dest} />
+            <DestinationCard
+              variant="browse"
+              key={dest.id}
+              destination={dest}
+            />
           ))}
         </div>
       </div>
@@ -305,7 +309,7 @@ export default function CollectionDetails() {
               </span>
             </h2>
           </div>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
             {getUNESCOPropertyGroupDestinations(locale).map((group) => (
               <DestinationCard key={group.id} destination={group} />
             ))}
@@ -345,9 +349,13 @@ export default function CollectionDetails() {
               {t("ui.unvisitedFirst")}
             </label>
           </div>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
             {destinations.map((dest) => (
-              <DestinationCard key={dest.id} destination={dest} />
+              <DestinationCard
+                variant="browse"
+                key={dest.id}
+                destination={dest}
+              />
             ))}
           </div>
         </div>

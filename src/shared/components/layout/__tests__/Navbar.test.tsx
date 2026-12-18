@@ -300,21 +300,27 @@ describe("Navbar Component", () => {
     expect(search?.getAttribute("aria-expanded")).toBe("false");
   });
 
-  it("exposes language and theme toggles beside the guest CTA on mobile", () => {
+  it("lets guests change language and theme from preferences", () => {
     const node = renderNavbar();
-
-    const languageToggle = node.querySelector<HTMLButtonElement>(
-      '[data-testid="navbar-mobile-language-toggle"]',
+    const open = () =>
+      node
+        .querySelector<HTMLButtonElement>(
+          '[data-testid="navbar-desktop-language-toggle"]',
+        )!
+        .click();
+    act(open);
+    act(() =>
+      Array.from(node.querySelectorAll("button"))
+        .find((b) => b.textContent === "日本語")!
+        .click(),
     );
-    const themeToggle = node.querySelector<HTMLButtonElement>(
-      '[data-testid="navbar-mobile-theme-toggle"]',
-    );
-
-    expect(languageToggle).not.toBeNull();
-    expect(themeToggle).not.toBeNull();
-    act(() => languageToggle?.click());
-    act(() => themeToggle?.click());
     expect(localeState.setLocale).toHaveBeenCalledWith("ja");
+    act(open);
+    act(() =>
+      node
+        .querySelector<HTMLButtonElement>('[data-testid="theme-dark"]')!
+        .click(),
+    );
     expect(themeState.setTheme).toHaveBeenCalledWith("dark");
   });
 
@@ -407,19 +413,18 @@ describe("Navbar Component", () => {
     ).toContain("無料登録");
   });
 
-  it("keeps desktop language switching and exposes the mobile language toggle", () => {
+  it("closes preferences on Escape and restores focus", () => {
     const node = renderNavbar();
-    const desktopLanguageContainer = node.querySelector<HTMLDivElement>(
-      "div.relative.hidden.md\\:block",
-    );
-    expect(desktopLanguageContainer).not.toBeNull();
-
-    const langToggle = node.querySelector<HTMLButtonElement>(
-      '[data-testid="navbar-mobile-language-toggle"]',
-    );
-    expect(langToggle).not.toBeNull();
-    act(() => langToggle?.click());
-    expect(localeState.setLocale).toHaveBeenCalledWith("ja");
+    const toggle = node.querySelector<HTMLButtonElement>(
+      '[data-testid="navbar-desktop-language-toggle"]',
+    )!;
+    act(() => toggle.click());
+    expect(toggle.getAttribute("aria-expanded")).toBe("true");
+    act(() => {
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" }));
+    });
+    expect(toggle.getAttribute("aria-expanded")).toBe("false");
+    expect(document.activeElement).toBe(toggle);
   });
 
   it("closes the right-side account sheet with its accessible close control", () => {

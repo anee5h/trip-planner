@@ -34,12 +34,12 @@ test("Home trip planner steppers are interactive", async ({ page }) => {
 
 test("Home search opens a destination result and navigates", async ({
   page,
-}, testInfo) => {
+}) => {
   await page.goto("/");
-  if (testInfo.project.name.includes("mobile")) {
-    await page.getByTestId("navbar-mobile-search").click();
-  }
-  const search = page.locator('input[placeholder*="Search"]:visible').first();
+  await page.getByTestId("navbar-mobile-search").click();
+  const dialog = page.getByRole("dialog", { name: "Search destinations" });
+  await expect(dialog).toBeVisible();
+  const search = dialog.locator('input[placeholder*="Search"]').first();
   await expect(search).toBeVisible();
   await search.fill("Abashiri");
   const result = page.getByRole("button", { name: /Abashiri/i }).first();

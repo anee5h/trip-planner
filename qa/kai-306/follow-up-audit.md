@@ -3331,3 +3331,17 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### ueno-taito
 
 - Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+## 44. KAI-498 correct Keio Rail-Land general admission
+
+- Date: 2026-12-18.
+- Reason: The operator lists ¥400 for ages one and up. The previous tourism article gave ¥310. Use the same admission for cards, details and estimates.
+- Related PR: [PR #798](https://github.com/anee5h/trip-planner/pull/798) (Open).
+- Canonical SHA-256: `a9236e2138b8` → `62a5ce32b223`.
+- Revert: no.
+
+- Source (2026-12-18): [https://www.keio-rail-land.jp/guide/index.html](https://www.keio-rail-land.jp/guide/index.html).
+
+### keio-rail-land
+
+- Changed paths: `editorial.changes`, `editorial.fieldSources.admission`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`.
