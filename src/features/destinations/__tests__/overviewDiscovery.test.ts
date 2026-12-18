@@ -1,13 +1,15 @@
-import { afterEach, describe, expect, it } from "vitest";
+import { afterAll, afterEach, beforeAll, describe, expect, it } from "vitest";
 import {
   areaLinks,
   nearbyLocationLabel,
   nearbyPreview,
 } from "../OverviewDiscovery";
 import {
+  DestinationRelationshipService,
   loadRelationshipIndex,
   resetRelationshipIndexForTests,
 } from "@/shared/services/destination/DestinationRelationshipService";
+import { composeDetailRails } from "@/shared/services/recommendation/RailCompositionService";
 import destinationsIndex from "@/shared/data/destinations-index.json";
 import type { Destination } from "@/shared/types/destination";
 import type { DetailRailComposition } from "@/shared/services/recommendation/RailCompositionService";
@@ -203,6 +205,75 @@ describe("Overview discovery", () => {
     it("shows no link for an unknown municipality or without one", () => {
       expect(areaLinks(sight("x", "Nowhere:none"), "en", "").city).toBeNull();
       expect(areaLinks(place("x", 35), "en", "").city).toBeNull();
+    });
+  });
+
+  describe("catalogue nearby previews", () => {
+    const byId = new Map(
+      (destinationsIndex as Destination[]).map((destination) => [
+        destination.id,
+        destination,
+      ]),
+    );
+    const railsFor = (destination: Destination) => {
+      const parentId = destination.relationships?.parentDestinationId;
+      const nearbyPlaces =
+        DestinationRelationshipService.getNearbyDestinations(destination);
+      const halfDaySiblings = parentId
+        ? DestinationRelationshipService.getChildDestinations(parentId).filter(
+            (place) =>
+              place.id !== destination.id &&
+              (place.recommendedVisitHours?.max ?? 99) <= 4,
+          )
+        : [];
+      const nearbyHubs =
+        destination.role === "hub"
+          ? DestinationRelationshipService.getNearbyHubs(destination, 50)
+          : [];
+      return composeDetailRails({
+        destinationId: destination.id,
+        isHub: destination.role === "hub",
+        isNestedAreaHub: destination.role === "hub" && Boolean(parentId),
+        featuredChildSights:
+          destination.role === "hub"
+            ? DestinationRelationshipService.getFeaturedChildDestinations(
+                destination,
+              )
+            : [],
+        hubMoreDestinations: [],
+        greatAdditions: [],
+        nearbyHubs,
+        nearbyPlaces,
+        halfDaySiblings,
+      });
+    };
+    const previewIds = (id: string) => {
+      const destination = byId.get(id);
+      expect(destination, id).toBeDefined();
+      return nearbyPreview(destination!, railsFor(destination!)).map(
+        ({ place }) => place.id,
+      );
+    };
+
+    beforeAll(async () => {
+      resetRelationshipIndexForTests();
+      await loadRelationshipIndex();
+    });
+
+    afterAll(() => resetRelationshipIndexForTests());
+
+    it("puts Nagoya Castle first for Honmaru Palace", () => {
+      expect(previewIds("honmaru-palace")[0]).toBe("nagoya-castle-aichi");
+    });
+
+    it("shows Tokyo Station and Imperial Palace as nearby places", () => {
+      expect(previewIds("imperial-palace-chiyoda")).toContain(
+        "tokyo-station-chiyoda",
+      );
+      expect(previewIds("tokyo-station-chiyoda")).toContain(
+        "imperial-palace-chiyoda",
+      );
+      expect(previewIds("tokyo-station-chiyoda")).not.toContain("chuo-city");
     });
   });
 });

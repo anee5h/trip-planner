@@ -318,4 +318,31 @@ describe("ordered Detail rail composition", () => {
     expect(composed.nearbyPlaces).toEqual([]);
     expect(composed.halfDaySiblings).toEqual([]);
   });
+
+  it("keeps parent-ward places for a nested area hub nearby preview", () => {
+    const composed = composeDetailRails({
+      destinationId: "tokyo-station-chiyoda",
+      isHub: true,
+      isNestedAreaHub: true,
+      featuredChildSights: [],
+      hubMoreDestinations: [],
+      greatAdditions: [],
+      nearbyHubs: [place("chiyoda-city"), place("chuo-city")],
+      nearbyPlaces: [
+        place("chiyoda-city"),
+        place("imperial-palace-chiyoda"),
+        place("edo-castle-tokyo"),
+      ],
+      halfDaySiblings: [],
+    });
+
+    expect(composed.nearbyHubs.map(({ id }) => id)).toEqual([
+      "chiyoda-city",
+      "chuo-city",
+    ]);
+    expect(composed.nearbyPlaces.map(({ id }) => id)).toEqual([
+      "imperial-palace-chiyoda",
+      "edo-castle-tokyo",
+    ]);
+  });
 });

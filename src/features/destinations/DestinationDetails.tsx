@@ -1609,6 +1609,9 @@ export default function DestinationDetails() {
       composeDetailRails({
         destinationId: destination?.id ?? "",
         isHub: destination?.role === "hub",
+        isNestedAreaHub:
+          destination?.role === "hub" &&
+          Boolean(destination.relationships?.parentDestinationId),
         featuredChildSights,
         hubMoreDestinations,
         greatAdditions: nearbyCombinations,
@@ -1619,6 +1622,7 @@ export default function DestinationDetails() {
     [
       destination?.id,
       destination?.role,
+      destination?.relationships?.parentDestinationId,
       featuredChildSights,
       halfDaySiblings,
       hubMoreDestinations,
