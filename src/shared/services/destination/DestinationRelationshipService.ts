@@ -315,10 +315,11 @@ export class DestinationRelationshipService {
   /**
    * Returns places relevant to a destination without inferring municipality
    * membership from a shared prefecture. A destination's assigned hub always
-   * appears first, followed by explicit nearby places or sibling destinations
-   * ordered nearest first. Sibling inference keeps nested area hubs (for
-   * example Tokyo Station inside Chiyoda) because they are physical places
-   * and legitimate nearby destinations on a place page.
+   * appears first. Explicit editorial relationships choose the candidate set
+   * over inferred siblings; either set is then ordered nearest first. Sibling
+   * inference keeps nested area hubs (for example Tokyo Station inside
+   * Chiyoda) because they are physical places and legitimate nearby
+   * destinations on a place page.
    */
   static getNearbyDestinations(destination: Destination): Destination[] {
     this.ensureIndex();
