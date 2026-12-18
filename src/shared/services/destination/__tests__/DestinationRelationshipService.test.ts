@@ -107,7 +107,7 @@ describe("DestinationRelationshipService", () => {
     ]);
   });
 
-  it("includes a nested area hub as a nearby sibling on place pages", async () => {
+  it("includes Tokyo Station (a station POI, not a hub) as a nearby sibling on place pages", async () => {
     await loadRelationshipIndex();
     const imperialPalace = (destinationsIndex as Destination[]).find(
       (destination) => destination.id === "imperial-palace-chiyoda",
@@ -116,7 +116,8 @@ describe("DestinationRelationshipService", () => {
       (destination) => destination.id === "tokyo-station-chiyoda",
     );
     expect(imperialPalace).toBeTruthy();
-    expect(tokyoStation?.role).toBe("hub");
+    expect(tokyoStation?.role).toBe("poi");
+    expect(tokyoStation?.kind).toBe("station");
 
     const nearby = DestinationRelationshipService.getNearbyDestinations(
       imperialPalace!,

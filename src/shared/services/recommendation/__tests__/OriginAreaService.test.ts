@@ -195,6 +195,57 @@ describe("resolveOriginMunicipalityId — confidence guard", () => {
 
 // ── isOriginLocalDestination ─────────────────────────────────────────────────
 
+describe("resolveOriginMunicipalityId — station POI anchors", () => {
+  // Tokyo Station is a station POI (not a hub) but the default home origin:
+  // it must still resolve Chiyoda even though the Chuo ward hub is closer
+  // than the Chiyoda ward hub's centroid.
+  const station = { lat: 35.6812, lng: 139.7671 };
+  const chiyodaWard = dest({
+    id: "chiyoda-city",
+    role: "hub",
+    kind: "ward",
+    municipalityId: "Tokyo:chiyoda",
+    coordinates: { lat: 35.694, lng: 139.7536 },
+  });
+  const chuoWard = dest({
+    id: "chuo-city",
+    role: "hub",
+    kind: "ward",
+    municipalityId: "Tokyo:chuo",
+    coordinates: { lat: 35.6706, lng: 139.772 },
+  });
+  const tokyoStation = dest({
+    id: "tokyo-station-chiyoda",
+    role: "poi",
+    kind: "station",
+    municipalityId: "Tokyo:chiyoda",
+    coordinates: station,
+  });
+
+  it("resolves from a station POI at the origin", () => {
+    expect(
+      resolveOriginMunicipalityId(station, [
+        chiyodaWard,
+        chuoWard,
+        tokyoStation,
+      ]),
+    ).toBe("Tokyo:chiyoda");
+  });
+
+  it("ignores non-station POIs", () => {
+    const museum = dest({
+      id: "museum",
+      role: "poi",
+      kind: "museum",
+      municipalityId: "Tokyo:chiyoda",
+      coordinates: station,
+    });
+    expect(
+      resolveOriginMunicipalityId(station, [chiyodaWard, chuoWard, museum]),
+    ).not.toBe("Tokyo:chiyoda");
+  });
+});
+
 describe("isOriginLocalDestination", () => {
   const osakaDest = dest({ id: "osaka", municipalityId: "Osaka:osaka" });
 

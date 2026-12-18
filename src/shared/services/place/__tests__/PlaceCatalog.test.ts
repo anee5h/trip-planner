@@ -71,11 +71,11 @@ describe("PlaceCatalog", () => {
   it("keeps official website links destination-only", () => {
     const places = getFullPlaces();
     expect(places.filter((place) => place.placeType === "hub")).toHaveLength(
-      163,
+      162,
     );
     expect(
       places.filter((place) => place.placeType === "destination"),
-    ).toHaveLength(1068);
+    ).toHaveLength(1069);
     expect(
       places
         .filter(

@@ -1606,7 +1606,7 @@
     },
     "remainingManualDebt": {
       "genericTemplateCopyRecords": 0,
-      "missingBudgetRecords": 721,
+      "missingBudgetRecords": 722,
       "missingSeasonRecords": 0,
       "explicitlyUnknownBudget": 0,
       "explicitlyUnknownSeason": 346
@@ -5861,7 +5861,7 @@
         {
           "id": "4b9f3c3ff6be",
           "severity": "review",
-          "count": 34,
+          "count": 35,
           "ids": [
             "akashi-kaikyo-bridge",
             "amanoiwato-shrine",
@@ -5894,6 +5894,7 @@
             "shiraito-falls",
             "shomyo-falls",
             "takegawara-onsen-beppu",
+            "tokyo-station-chiyoda",
             "uji-tea-culture-center",
             "yagiri-no-watashi-matsudo",
             "yokokan-garden"
@@ -6285,24 +6286,6 @@
           }
         },
         {
-          "id": "99843a89b1e2",
-          "severity": "review",
-          "count": 5,
-          "ids": [
-            "kouri-island-okinawa",
-            "miyajima-itsukushima",
-            "oshima",
-            "sado-island",
-            "tokyo-station-chiyoda"
-          ],
-          "value": { "max": 10, "min": 4 },
-          "disposition": {
-            "category": "E",
-            "action": "manual-review",
-            "reason": "unclassified by KAI-89 audit agents; requires editorial review"
-          }
-        },
-        {
           "id": "e229b7d66d77",
           "severity": "review",
           "count": 5,
@@ -6335,6 +6318,23 @@
             "category": "C",
             "action": "manual-review",
             "reason": "Historic towns/onsen full-day."
+          }
+        },
+        {
+          "id": "99843a89b1e2",
+          "severity": "review",
+          "count": 4,
+          "ids": [
+            "kouri-island-okinawa",
+            "miyajima-itsukushima",
+            "oshima",
+            "sado-island"
+          ],
+          "value": { "max": 10, "min": 4 },
+          "disposition": {
+            "category": "E",
+            "action": "manual-review",
+            "reason": "unclassified by KAI-89 audit agents; requires editorial review"
           }
         },
         {

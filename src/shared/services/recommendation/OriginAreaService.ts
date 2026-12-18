@@ -32,10 +32,12 @@ export function resolveOriginMunicipalityId(
 ): string | undefined {
   if (!homeCoords) return undefined;
 
-  // Nearest hub per municipality.
+  // Nearest hub per municipality. Station POIs (Tokyo Station) are precise
+  // anchors for their municipality even though they are not city hubs.
   const nearestByMuni = new Map<string, number>();
   for (const d of allDestinations) {
-    if (d.role !== "hub" || !d.coordinates || !d.municipalityId) continue;
+    if (d.role !== "hub" && d.kind !== "station") continue;
+    if (!d.coordinates || !d.municipalityId) continue;
     const distanceKm = getDistance(
       homeCoords.lat,
       homeCoords.lng,
