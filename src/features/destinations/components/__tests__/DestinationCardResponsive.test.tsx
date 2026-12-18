@@ -1020,7 +1020,7 @@ describe("DestinationCard badges", () => {
     expect(host.textContent).not.toContain("Typical conditions for December");
   });
 
-  it("says explicitly when a match has no specific reason", () => {
+  it("omits the match-reason row when a match has no specific reason", () => {
     renderDest({
       match: {
         confidence: 70,
@@ -1040,9 +1040,8 @@ describe("DestinationCard badges", () => {
     });
 
     expect(
-      host.querySelector('[data-testid="destination-card-match-reason"]')
-        ?.textContent,
-    ).toContain("ui.noSpecificMatchReason");
+      host.querySelector('[data-testid="destination-card-match-reason"]'),
+    ).toBeNull();
     expect(host.textContent).not.toContain("Highly Rated Choice");
   });
 
