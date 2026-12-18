@@ -134,8 +134,8 @@
   "imageMetadata": {
     "source": "Unsplash",
     "license": "Unsplash License",
-    "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-    "sourceUrl": "https://unsplash.com"
+    "attribution": "Stijn te Strake",
+    "sourceUrl": "https://unsplash.com/@stijntestrake?utm_source=meguruto&utm_medium=referral"
   },
   "comfortMetadata": {
     "method": "model",

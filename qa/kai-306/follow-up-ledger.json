@@ -69322,6 +69322,128 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-554-unsplash-credits-round-2",
+      "sequence": 43,
+      "date": "2026-12-18",
+      "title": "KAI-554 credit the last 4 older Unsplash hero photos with their photographers",
+      "baseCommit": "5c223ffa36b27a157a516279df256cedc03da991",
+      "pr": {
+        "label": "KAI-554",
+        "status": "Open",
+        "url": null
+      },
+      "reason": "These four Unsplash heroes were still recorded as \"Unverified\" because the 50-requests-an-hour demo quota ran out before they were matched in #794. Each photographer was found by searching Unsplash and matching the result image path to the hero URL, then recorded with a profile link carrying the Unsplash referral tags. The hero images are unchanged.",
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated the destination detail files.",
+          "npm run audit:kai-306 passed after adding this maintenance ledger entry."
+        ],
+        "manual": [
+          "Matched each photo by its image path in Unsplash search results on 2026-12-18 and called its download-tracking endpoint. Unsplash returned no location for these photos, so the match rests on the identical image path.",
+          "Compared each photo page title with the hero thumbnail reviewed earlier: Mount Fuji with cherry blossoms, an Osaka neon street, the Ameyoko crowd in Ueno, and cows at sunset."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "70319615dc31668a2283dabf5cc1b935483bbc1fc3c0af108926df88fa4a6153",
+      "afterCanonicalSha256": "a9236e2138b8d9b0c0ae11b3ae51bcb4a5d0f98687a667c1e0213142c552d566",
+      "sources": [
+        {
+          "url": "https://unsplash.com/photos/a-herd-of-cows-standing-on-top-of-a-lush-green-field-UdhpcfImQ9Y",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/mt-fuji-japan-9Qwbfa_RM94",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/people-walking-on-street-during-daytime-9zYjlA4LqTU",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/people-on-street-during-daytime-xcKF1LatmyE",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "records": [
+        {
+          "id": "mother-farm-chiba",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Stijn te Strake"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@stijntestrake?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "mount-fuji",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "JJ Ying"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@jjying?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "osaka-city",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Kit Ko"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@kokit1202?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "ueno-taito",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Koukichi Takahashi"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@koukichi_t?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

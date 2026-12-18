@@ -1,0 +1,64 @@
+{
+  "ticket": "KAI-554",
+  "date": "2026-12-18",
+  "follows": "qa/kai-554/unsplash-credits.json (PR #794)",
+  "note": "Matched by identical image path after the demo quota reset; download tracking called for each.",
+  "credited": [
+    {
+      "id": "mother-farm-chiba",
+      "photographer": "Stijn te Strake",
+      "profile": "https://unsplash.com/@stijntestrake?utm_source=meguruto&utm_medium=referral",
+      "photoPage": "https://unsplash.com/photos/a-herd-of-cows-standing-on-top-of-a-lush-green-field-UdhpcfImQ9Y",
+      "imageUrl": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&w=1000",
+      "before": {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+        "sourceUrl": "https://unsplash.com"
+      }
+    },
+    {
+      "id": "mount-fuji",
+      "photographer": "JJ Ying",
+      "profile": "https://unsplash.com/@jjying?utm_source=meguruto&utm_medium=referral",
+      "photoPage": "https://unsplash.com/photos/mt-fuji-japan-9Qwbfa_RM94",
+      "imageUrl": "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?q=80&w=1280&auto=format&fit=crop",
+      "before": {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+        "sourceUrl": "https://unsplash.com"
+      }
+    },
+    {
+      "id": "osaka-city",
+      "photographer": "Kit Ko",
+      "profile": "https://unsplash.com/@kokit1202?utm_source=meguruto&utm_medium=referral",
+      "photoPage": "https://unsplash.com/photos/people-walking-on-street-during-daytime-9zYjlA4LqTU",
+      "imageUrl": "https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&q=80&w=1200",
+      "before": {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+        "sourceUrl": "https://unsplash.com"
+      }
+    },
+    {
+      "id": "ueno-taito",
+      "photographer": "Koukichi Takahashi",
+      "profile": "https://unsplash.com/@koukichi_t?utm_source=meguruto&utm_medium=referral",
+      "photoPage": "https://unsplash.com/photos/people-on-street-during-daytime-xcKF1LatmyE",
+      "imageUrl": "https://images.unsplash.com/photo-1556326059-3cfc41f90fb1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "before": {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+        "sourceUrl": "https://unsplash.com"
+      }
+    }
+  ],
+  "noUnsplashPhotos": {
+    "koriyama-city": "0 results for Koriyama, Koriyama Fukushima and Kaiseizan Koriyama; Lake Inawashiro has 4 photos but the lake is not in Koriyama",
+    "oki-islands": "0 or 1 unrelated results for Oki Islands, Oki Islands Shimane, Oki Dozen, Kuniga coast, Oki Islands cliff and Shimane coast"
+  }
+}
