@@ -3231,3 +3231,57 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### kumano-kodo
 
 - Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`.
+
+## 41. KAI-554 credit 8 older Unsplash hero photos with their photographers and replace the Nikko Toshogu hero
+
+- Date: 2026-12-18.
+- Reason: These Unsplash heroes were recorded as "Unverified", so no credit showed. Each photographer was found by searching Unsplash and matching the result image path to the hero URL, then recorded with a profile link carrying the Unsplash referral tags; the hero images are unchanged. The Nikko Toshogu Shrine hero was a row of Jizo statues at Kanmangafuchi, not the shrine, so it is replaced by a Commons photo of the shrine's Yomeimon gate instead of being credited.
+- Related PR: KAI-554 (Open).
+- Canonical SHA-256: `32958c6ebdd6` → `b433faa2328a`.
+- Revert: no.
+
+- Source (2026-12-18): [https://unsplash.com/photos/lawson-store-with-mount-fuji-in-the-background-Eksn6gxDdBc](https://unsplash.com/photos/lawson-store-with-mount-fuji-in-the-background-Eksn6gxDdBc).
+- Source (2026-12-18): [https://unsplash.com/photos/mount-fuji-and-autumn-maple-leaves-GhvpEtG5HMs](https://unsplash.com/photos/mount-fuji-and-autumn-maple-leaves-GhvpEtG5HMs).
+- Source (2026-12-18): [https://unsplash.com/photos/two-women-in-purple-and-pink-kimono-standing-on-street-_UIN-pFfJ7c](https://unsplash.com/photos/two-women-in-purple-and-pink-kimono-standing-on-street-_UIN-pFfJ7c).
+- Source (2026-12-18): [https://unsplash.com/photos/cars-in-neon-shibuya-intersection-alY6_OpdwRQ](https://unsplash.com/photos/cars-in-neon-shibuya-intersection-alY6_OpdwRQ).
+- Source (2026-12-18): [https://unsplash.com/photos/adult-lion-walking-beside-tree-ZxNKxnR32Ng](https://unsplash.com/photos/adult-lion-walking-beside-tree-ZxNKxnR32Ng).
+- Source (2026-12-18): [https://unsplash.com/photos/people-on-digital-light-projection-hill-GI10ZiPO_3w](https://unsplash.com/photos/people-on-digital-light-projection-hill-GI10ZiPO_3w).
+- Source (2026-12-18): [https://unsplash.com/photos/city-buildings-near-body-of-water-during-daytime-Vk1Jd1ghpTI](https://unsplash.com/photos/city-buildings-near-body-of-water-during-daytime-Vk1Jd1ghpTI).
+- Source (2026-12-18): [https://unsplash.com/photos/two-giraffe-and-three-zebra-on-green-grass-field-under-trees-at-daytime-ttpNCevA1tA](https://unsplash.com/photos/two-giraffe-and-three-zebra-on-green-grass-field-under-trees-at-daytime-ttpNCevA1tA).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg](https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg).
+
+### fujikawaguchiko-town
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### gotemba-city
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### kyoto-historic
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### nikko-toshogu-shrine-tochigi
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### shibuya-city
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### tama-zoological-park
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### teamlab-borderless-azabudai
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### yokohama-landmark-tower-sky-garden
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### yokohama-zoorasia
+
+- Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.

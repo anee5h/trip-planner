@@ -12,8 +12,8 @@
     "Shrines",
     "History"
   ],
-  "heroImage": "https://images.unsplash.com/photo-1614651857407-9b22acceb43a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "image": "https://images.unsplash.com/photo-1614651857407-9b22acceb43a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Nikko_Toshogu_Yomeimon_Gate_2024.jpg/1920px-Nikko_Toshogu_Yomeimon_Gate_2024.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Nikko_Toshogu_Yomeimon_Gate_2024.jpg/1920px-Nikko_Toshogu_Yomeimon_Gate_2024.jpg",
   "description": "UNESCO World Heritage complex housing the lavishly gilded Yomeimon Gate, Tokugawa Ieyasu's mausoleum, and three wise monkeys wood carving.",
   "highlights": [
     "Yomeimon Gate",
@@ -167,10 +167,10 @@
   "openingHoursJa": "09:00〜17:00（4〜10月）、09:00〜16:00（11〜3月）",
   "municipalityId": "Tochigi:nikko",
   "imageMetadata": {
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-    "sourceUrl": "https://unsplash.com"
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Jpatokal",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg"
   },
   "durationMetadata": {
     "method": "model",

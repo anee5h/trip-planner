@@ -141,8 +141,8 @@
   "imageMetadata": {
     "source": "Unsplash",
     "license": "Unsplash License",
-    "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-    "sourceUrl": "https://unsplash.com"
+    "attribution": "Francesco",
+    "sourceUrl": "https://unsplash.com/@detpho?utm_source=meguruto&utm_medium=referral"
   },
   "transportMetadata": {
     "method": "legacy-fallback",

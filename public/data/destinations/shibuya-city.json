@@ -134,8 +134,8 @@
   "imageMetadata": {
     "source": "Unsplash",
     "license": "Unsplash License",
-    "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-    "sourceUrl": "https://unsplash.com"
+    "attribution": "Jezael Melgoza",
+    "sourceUrl": "https://unsplash.com/@jezar?utm_source=meguruto&utm_medium=referral"
   },
   "transportMetadata": {
     "method": "legacy-fallback",

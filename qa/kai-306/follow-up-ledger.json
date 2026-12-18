@@ -68941,6 +68941,271 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-554-unsplash-credits",
+      "sequence": 41,
+      "date": "2026-12-18",
+      "title": "KAI-554 credit 8 older Unsplash hero photos with their photographers and replace the Nikko Toshogu hero",
+      "baseCommit": "1d88ca6ea2bba7563443f6c6c06cb53cb5b8835f",
+      "pr": {
+        "label": "KAI-554",
+        "status": "Open",
+        "url": null
+      },
+      "reason": "These Unsplash heroes were recorded as \"Unverified\", so no credit showed. Each photographer was found by searching Unsplash and matching the result image path to the hero URL, then recorded with a profile link carrying the Unsplash referral tags; the hero images are unchanged. The Nikko Toshogu Shrine hero was a row of Jizo statues at Kanmangafuchi, not the shrine, so it is replaced by a Commons photo of the shrine's Yomeimon gate instead of being credited.",
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated the destination detail files.",
+          "npm run audit:kai-306 passed after adding this maintenance ledger entry."
+        ],
+        "manual": [
+          "Matched each Unsplash photo by its image path in search results on 2026-12-18 and called its download-tracking endpoint. Unsplash returned no location for these photos, so the match rests on the identical image path.",
+          "The Yomeimon photo sits in the Commons category \"Yōmeimon, Nikkō Tōshō-gū\" and was taken on 2024-04-19."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "32958c6ebdd6498e75b5dd31ae6c197286ef56bc3c104dad1c8004ad6f242df3",
+      "afterCanonicalSha256": "b433faa2328a461a1338d943a349a65a0021d39dd452293b0e3a93203f1b5ae3",
+      "sources": [
+        {
+          "url": "https://unsplash.com/photos/lawson-store-with-mount-fuji-in-the-background-Eksn6gxDdBc",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/mount-fuji-and-autumn-maple-leaves-GhvpEtG5HMs",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/two-women-in-purple-and-pink-kimono-standing-on-street-_UIN-pFfJ7c",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/cars-in-neon-shibuya-intersection-alY6_OpdwRQ",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/adult-lion-walking-beside-tree-ZxNKxnR32Ng",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/people-on-digital-light-projection-hill-GI10ZiPO_3w",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/city-buildings-near-body-of-water-during-daytime-Vk1Jd1ghpTI",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://unsplash.com/photos/two-giraffe-and-three-zebra-on-green-grass-field-under-trees-at-daytime-ttpNCevA1tA",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "records": [
+        {
+          "id": "fujikawaguchiko-town",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Olegs Jonins"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@jo_negatives?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "gotemba-city",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Andreas Rasmussen"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@andreasdress?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-historic",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Sorasak"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@boontohhgraphy?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "nikko-toshogu-shrine-tochigi",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://images.unsplash.com/photo-1614651857407-9b22acceb43a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Nikko_Toshogu_Yomeimon_Gate_2024.jpg/1920px-Nikko_Toshogu_Yomeimon_Gate_2024.jpg"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://images.unsplash.com/photo-1614651857407-9b22acceb43a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Nikko_Toshogu_Yomeimon_Gate_2024.jpg/1920px-Nikko_Toshogu_Yomeimon_Gate_2024.jpg"
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Unsplash",
+              "afterPresent": true,
+              "after": "Wikimedia Commons"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "Unsplash License",
+              "afterPresent": true,
+              "after": "CC BY-SA 4.0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Jpatokal"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg"
+            }
+          ]
+        },
+        {
+          "id": "shibuya-city",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Jezael Melgoza"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@jezar?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "tama-zoological-park",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Francesco"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@detpho?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "teamlab-borderless-azabudai",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "note thanun"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@notethanun?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "yokohama-landmark-tower-sky-garden",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Takashi Kato"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@k0a8t1o6?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        },
+        {
+          "id": "yokohama-zoorasia",
+          "changes": [
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+              "afterPresent": true,
+              "after": "Nikolay Tchaouchev"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://unsplash.com",
+              "afterPresent": true,
+              "after": "https://unsplash.com/@nxn?utm_source=meguruto&utm_medium=referral"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
