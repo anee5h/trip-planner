@@ -146,7 +146,7 @@ test.describe("KAI-74 homepage rails", () => {
     const top = railSection(page, "Top matches for you");
     await assertRailCardLimit(top);
     const region = railRegion(top, "Top matches for you");
-    // KAI-440: top matches are a wrapping grid (lead card + columns), not a scroll rail.
+    // KAI-440: top matches are a two-column wrapping grid on desktop.
     await expect(top.getByRole("button", { name: "Scroll right" })).toHaveCount(
       0,
     );
@@ -162,10 +162,12 @@ test.describe("KAI-74 homepage rails", () => {
         .locator('a[href^="/destinations/"]')
         .evaluateAll((links) =>
           links
-            .slice(1, 4)
+            .slice(0, 4)
             .map((l) => Math.round(l.getBoundingClientRect().top)),
         );
-      expect(new Set(boxes).size).toBe(1);
+      expect(boxes[0]).toBe(boxes[1]);
+      expect(boxes[2]).toBe(boxes[3]);
+      expect(boxes[2]).toBeGreaterThan(boxes[0]);
     }
   });
 

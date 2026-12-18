@@ -112,6 +112,11 @@ async function viewAllFromTopMatches(page: Page) {
     name: COPY.viewAll,
     exact: true,
   });
+  if (!(await viewAll.isVisible())) {
+    await section
+      .getByRole("button", { name: "See more", exact: true })
+      .click();
+  }
   await expect(viewAll).toBeVisible();
   // The serializer must emit the explicit none state before we click.
   const href = (await viewAll.getAttribute("href")) ?? "";

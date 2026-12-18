@@ -23,10 +23,10 @@ async function railBottomDeltas(
 }
 
 test.describe("card rail equal-height contract", () => {
-  test("Home top matches: all sibling cards share one bottom edge", async ({
+  test("Home top matches: each desktop row shares one bottom edge", async ({
     page,
   }, testInfo) => {
-    // KAI-440: mobile stacks full-width cards, so only the desktop columns align.
+    // KAI-440: mobile stacks full-width cards, so only desktop rows align.
     test.skip(testInfo.project.name.includes("mobile"));
     await page.goto("/");
     await expect(page.locator("#recommendations")).toBeVisible();
@@ -36,19 +36,26 @@ test.describe("card rail equal-height contract", () => {
       )
       .toBeGreaterThanOrEqual(2);
 
-    const { delta, count } = await railBottomDeltas(page, () => {
+    const rowDeltas = await page.evaluate(() => {
       const sec = document.querySelector("#recommendations");
       if (!sec) return [];
-      // The lead card spans the full row (KAI-440), so compare the rest.
-      return [...sec.querySelectorAll("a[href^='/destinations/']")]
-        .slice(1, 4)
-        .map((l) => {
-          const r = l.getBoundingClientRect();
-          return { bottom: r.bottom, height: r.height } as DOMRect;
-        });
+      const groups = new Map<number, number[]>();
+      for (const link of sec.querySelectorAll<HTMLElement>(
+        "a[href^='/destinations/']",
+      )) {
+        const rect = link.getBoundingClientRect();
+        if (rect.width === 0 || rect.height === 0) continue;
+        const row = Math.round(rect.top / 8) * 8;
+        const bottoms = groups.get(row) ?? [];
+        bottoms.push(rect.bottom);
+        groups.set(row, bottoms);
+      }
+      return [...groups.values()]
+        .filter((bottoms) => bottoms.length > 1)
+        .map((bottoms) => Math.max(...bottoms) - Math.min(...bottoms));
     });
-    expect(count).toBeGreaterThanOrEqual(2);
-    expect(delta).toBeLessThanOrEqual(BOTTOM_TOLERANCE_PX);
+    expect(rowDeltas.length).toBeGreaterThanOrEqual(2);
+    expect(Math.max(...rowDeltas)).toBeLessThanOrEqual(BOTTOM_TOLERANCE_PX);
   });
 
   test("Nearby hubs rail: card containers share one bottom edge", async ({

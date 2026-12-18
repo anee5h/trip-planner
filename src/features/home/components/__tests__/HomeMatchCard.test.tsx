@@ -43,14 +43,16 @@ vi.mock("react-router-dom", async () => {
       children,
       to,
       state,
+      className,
     }: {
       children: React.ReactNode;
       to: string;
       state?: Record<string, unknown>;
+      className?: string;
     }) => {
       if ((globalThis as any).__useRealRouterLink) {
         return (
-          <actual.Link to={to} state={state}>
+          <actual.Link to={to} state={state} className={className}>
             {children}
           </actual.Link>
         );
@@ -58,6 +60,7 @@ vi.mock("react-router-dom", async () => {
       return (
         <a
           href={to}
+          className={className}
           data-router-state={state ? JSON.stringify(state) : undefined}
         >
           {children}
@@ -1303,6 +1306,34 @@ describe("HomeMatchCard — hub locality", () => {
     });
 
     expect(host.textContent).toContain("Minato City");
+    act(() => root.unmount());
+    host.remove();
+  });
+});
+
+describe("HomeMatchCard — horizontal layout", () => {
+  it("renders a square inset photo beside the details", async () => {
+    const host = document.createElement("div");
+    document.body.appendChild(host);
+    const root = createRoot(host);
+    await act(async () => {
+      root.render(
+        <MemoryRouter>
+          <HomeMatchCard destination={seikoMuseum} rank={1} horizontal />
+        </MemoryRouter>,
+      );
+    });
+
+    const link = host.querySelector("a");
+    expect(link?.className).toContain("flex-row");
+    expect(link?.className).toContain("p-3");
+    const photo = link?.firstElementChild as HTMLElement;
+    expect(photo.className).toContain("h-[140px]");
+    expect(photo.className).toContain("w-[140px]");
+    expect(photo.className).toContain("md:h-[192px]");
+    expect(photo.className).toContain("md:w-[192px]");
+    expect(photo.className).not.toContain("aspect-[16/10]");
+    expect(host.querySelector("h3")?.className).toContain("md:text-2xl");
     act(() => root.unmount());
     host.remove();
   });

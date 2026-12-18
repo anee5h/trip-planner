@@ -20,7 +20,14 @@ vi.mock("react-i18next", () => ({
 vi.mock("@/shared/context/LocaleContext", () => ({
   useLocale: () => ({ locale: "en" }),
 }));
-vi.mock("../HomeMatchCard", () => ({ default: () => null }));
+vi.mock("../HomeMatchCard", () => ({
+  default: (props: { horizontal?: boolean }) => (
+    <div
+      data-testid="home-match-card"
+      data-horizontal={props.horizontal ? "true" : "false"}
+    />
+  ),
+}));
 
 function renderWithLeadRange(
   range: unknown,
@@ -147,5 +154,98 @@ describe("TopMatchesSection range explanation", () => {
     expect(renderWithLeadRange([3000, 9000], {}, "2d1n")).toContain(
       "home.rangeItemStay",
     );
+  });
+});
+
+describe("TopMatchesSection horizontal cards and expansion", () => {
+  const makeDestinations = (count: number) =>
+    Array.from({ length: count }, (_, index) => ({
+      id: `place-${index}`,
+      estimatedCostRange: [3000, 9000],
+    })) as unknown as Destination[];
+
+  function renderSection(recommendations: Destination[]) {
+    const host = document.createElement("div");
+    const root = createRoot(host);
+    act(() => {
+      root.render(
+        <MemoryRouter>
+          <TopMatchesSection
+            recommendations={recommendations}
+            hasUserApplied
+            onApplyChange={() => {}}
+            appliedState={
+              {
+                tripDuration: "fullDay",
+                publicModes: [],
+              } as unknown as ResolvedPlannerState
+            }
+          />
+        </MemoryRouter>,
+      );
+    });
+    return host;
+  }
+
+  it("caps top matches at eight, shows four first, and expands two more rows", () => {
+    const host = renderSection(makeDestinations(10));
+    const cards = Array.from(
+      host.querySelectorAll('[data-testid="home-match-card"]'),
+    );
+    expect(cards).toHaveLength(8);
+    expect(
+      cards.every((card) => card.getAttribute("data-horizontal") === "true"),
+    ).toBe(true);
+    const wrappers = cards.map((card) => card.parentElement as HTMLElement);
+    expect(
+      wrappers.slice(0, 4).every((w) => w.className === "block h-full"),
+    ).toBe(true);
+    expect(
+      wrappers
+        .slice(4)
+        .every(
+          (w) =>
+            w.className.includes("hidden") && !w.className.includes("md:block"),
+        ),
+    ).toBe(true);
+    const toggle = host.querySelector(
+      'button[aria-controls="top-matches-grid"]',
+    ) as HTMLButtonElement;
+    expect(toggle).toBeTruthy();
+    expect(toggle.getAttribute("aria-expanded")).toBe("false");
+    expect(toggle.textContent).toContain("ui.seeMore");
+    const viewAllWrapper = host.querySelector(
+      '[aria-label="home.viewAllTopMatches"]',
+    )?.parentElement;
+    expect(viewAllWrapper?.className).toContain("md:hidden");
+
+    act(() => toggle.click());
+    expect(toggle.getAttribute("aria-expanded")).toBe("true");
+    expect(toggle.textContent).toContain("home.showLess");
+    expect(viewAllWrapper?.className).not.toContain("md:hidden");
+    expect(
+      wrappers.slice(4).every((w) => w.className === "hidden md:block h-full"),
+    ).toBe(true);
+
+    act(() => toggle.click());
+    expect(toggle.getAttribute("aria-expanded")).toBe("false");
+    expect(
+      wrappers
+        .slice(4)
+        .every(
+          (w) =>
+            w.className.includes("hidden") && !w.className.includes("md:block"),
+        ),
+    ).toBe(true);
+  });
+
+  it("hides See more when there are no extra rows", () => {
+    const host = renderSection(makeDestinations(4));
+    expect(
+      host.querySelectorAll('[data-testid="home-match-card"]'),
+    ).toHaveLength(4);
+    expect(
+      host.querySelector('button[aria-controls="top-matches-grid"]'),
+    ).toBeNull();
   });
 });

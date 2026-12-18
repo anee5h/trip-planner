@@ -12,9 +12,10 @@ const FORECAST_DATES = ["2026-08-12", "2026-08-13", "2026-08-14"];
 type Locale = "en" | "ja";
 
 const REPRESENTATIVE_RECOMMENDATION_PATH: Partial<Record<Locale, string>> = {
-  // Mount Fuji ranks first for overnight but has no nearby stops to plan with.
+  // Mount Fuji ranks first for overnight but has no nearby stops; Hakone
+  // stays within the first four visible Home matches in both locales.
   en: "/destinations/hakone-town",
-  ja: "/ja/destinations/kyoto-city",
+  ja: "/ja/destinations/hakone-town",
 };
 
 const JOURNEY_COPY: Record<

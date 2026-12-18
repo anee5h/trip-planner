@@ -58,9 +58,16 @@ test("KAI-276: Home Today View all preserves the selected date", async ({
   const section = page
     .getByRole("heading", { name: /^(Top matches for you|.+ trips from .+)$/ })
     .locator("xpath=ancestor::section[1]");
-  const href = await section
-    .getByRole("link", { name: "View all top matches", exact: true })
-    .getAttribute("href");
+  const viewAll = section.getByRole("link", {
+    name: "View all top matches",
+    exact: true,
+  });
+  if (!(await viewAll.isVisible())) {
+    await section
+      .getByRole("button", { name: "See more", exact: true })
+      .click();
+  }
+  const href = await viewAll.getAttribute("href");
   expect(href).toContain("date=2026-08-12");
 });
 
@@ -210,10 +217,17 @@ test("KAI-276: browser history and logo navigation preserve the active context",
   await expect(page).toHaveURL(/\/destinations\/[^/?]+/);
   await page.getByRole("link", { name: "Meguruto home" }).click();
   await expect(page).toHaveURL(/\/$/);
+  await expect(page.locator("#recommendations")).toBeVisible();
   const viewAll = page
     .getByRole("heading", { name: /^(Top matches for you|.+ trips from .+)$/ })
     .locator("xpath=ancestor::section[1]")
     .getByRole("link", { name: /View all top matches/i });
+  if (!(await viewAll.isVisible())) {
+    const seeMore = page.getByRole("button", { name: "See more", exact: true });
+    await expect(seeMore).toBeVisible();
+    await seeMore.click();
+  }
+  await expect(viewAll).toBeVisible();
   await expect.poll(() => viewAll.getAttribute("href")).toMatch(/partySize=4/);
   await expect
     .poll(() => viewAll.getAttribute("href"))
