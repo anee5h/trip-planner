@@ -64,7 +64,9 @@
       "sortOrder": 14
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "nara-city"
+  },
   "content": {
     "en": {
       "name": "Mount Wakakusa",

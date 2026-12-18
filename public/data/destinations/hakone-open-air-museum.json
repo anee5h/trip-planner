@@ -64,7 +64,9 @@
       "sortOrder": 7
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "hakone-town"
+  },
   "content": {
     "en": {
       "name": "Hakone Open-Air Museum",

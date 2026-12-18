@@ -64,7 +64,9 @@
       "sortOrder": 56
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "kofu-city"
+  },
   "content": {
     "en": {
       "name": "Kofu Castle",

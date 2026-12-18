@@ -120,7 +120,9 @@
     "confidence": "beta"
   },
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "fukuoka-city"
+  },
   "editorial": {
     "lifecycle": "approved",
     "freshness": "current",

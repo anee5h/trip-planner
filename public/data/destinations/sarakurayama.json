@@ -64,7 +64,9 @@
       "sortOrder": 12
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "kitakyushu-city"
+  },
   "content": {
     "en": {
       "name": "Mount Sarakura",

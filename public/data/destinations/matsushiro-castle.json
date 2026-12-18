@@ -64,7 +64,9 @@
       "sortOrder": 57
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "nagano-city"
+  },
   "content": {
     "en": {
       "name": "Matsushiro Castle",

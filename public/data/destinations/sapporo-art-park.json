@@ -64,7 +64,9 @@
       "sortOrder": 8
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "sapporo-city"
+  },
   "content": {
     "en": {
       "name": "Sapporo Art Park",

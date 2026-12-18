@@ -65,7 +65,9 @@
       "sortOrder": 47
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "akita-city"
+  },
   "content": {
     "en": {
       "name": "Kubota Castle",

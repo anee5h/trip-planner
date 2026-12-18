@@ -64,7 +64,9 @@
       "sortOrder": 91
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "karatsu-city"
+  },
   "content": {
     "en": {
       "name": "Nagoya Castle (Hizen)",

@@ -3041,3 +3041,149 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### arita-porcelain-town
 
 - Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`.
+
+## 39. Link 18 contained attractions to their city hubs and refresh 16 hub window models
+
+- Date: 2026-12-18.
+- Reason: Audit of all hub-POI links found 18 contained attractions whose municipality matched an existing hub but had no parentDestinationId (including Odawara Castle and Odawara City), while 35 regional, national/quasi-national park and region-scoped standalones are deliberate. Added the missing parent links; KAI-89 hub-window models refreshed for the 16 affected hubs.
+- Related PR: hub POI relationship audit (Local change; PR not opened).
+- Canonical SHA-256: `a46fff90b970` → `7368bbebb4fa`.
+- Revert: no.
+
+- Sources: none.
+
+### akita-city
+
+- Changed paths: `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### fukuoka-city
+
+- Changed paths: `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### hachinohe-city
+
+- Changed paths: `recommendedVisitHours.min`, `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### hakone-town
+
+- Changed paths: `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### kagoshima-city
+
+- Changed paths: `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### kitakyushu-city
+
+- Changed paths: `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### kofu-city
+
+- Changed paths: `recommendedVisitHours.min`, `durationMetadata.basis`.
+
+### nagano-city
+
+- Changed paths: `recommendedVisitHours.min`, `durationMetadata.basis`.
+
+### nara-city
+
+- Changed paths: `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### odawara-city
+
+- Changed paths: `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### okayama-city
+
+- Changed paths: `durationMetadata.basis`.
+
+### okazaki-city
+
+- Changed paths: `durationMetadata.basis`.
+
+### sapporo-city
+
+- Changed paths: `durationMetadata.basis`.
+
+### takamatsu-city
+
+- Changed paths: `durationMetadata.basis`.
+
+### karatsu-city
+
+- Changed paths: `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### miyoshi-city
+
+- Changed paths: `durationMetadata.basis`.
+
+### ne-castle-hachinohe
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### kubota-castle
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### odawara-castle
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### kofu-castle
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### matsushiro-castle
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### okazaki-castle
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### hizen-nagoya-castle
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### kagoshima-castle
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### sarakurayama
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### wakakusayama
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### inujima
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### hakone-open-air-museum
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### sapporo-art-park
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### ogijima
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### nokonoshima-island-park
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### iya-no-kazurabashi-tokushima
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### oboke-koboke-gorges-tokushima
+
+- Changed paths: `relationships.parentDestinationId`.
+
+### kagami-pond
+
+- Changed paths: `relationships.parentDestinationId`.

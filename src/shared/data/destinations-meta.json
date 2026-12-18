@@ -3310,7 +3310,9 @@
     "role": "standalone",
     "kind": "museum",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "hakone-town"
+    }
   },
   {
     "id": "hakone-town",
@@ -4087,7 +4089,9 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "karatsu-city"
+    }
   },
   {
     "id": "hokkaido-jingu",
@@ -4592,7 +4596,9 @@
     "role": "standalone",
     "kind": "island",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "okayama-city"
+    }
   },
   {
     "id": "inuyama-castle-aichi",
@@ -4874,7 +4880,9 @@
     "role": "standalone",
     "kind": "bridge",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "miyoshi-city"
+    }
   },
   {
     "id": "iya-valley-tokushima",
@@ -5210,7 +5218,8 @@
     "kind": "lake",
     "status": "verified",
     "relationships": {
-      "relatedDestinationIds": ["togakushi-shrine"]
+      "relatedDestinationIds": ["togakushi-shrine"],
+      "parentDestinationId": "nagano-city"
     }
   },
   {
@@ -5221,7 +5230,9 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "kagoshima-city"
+    }
   },
   {
     "id": "kagoshima-city",
@@ -6549,7 +6560,9 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "kofu-city"
+    }
   },
   {
     "id": "kofu-city",
@@ -6786,7 +6799,9 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "akita-city"
+    }
   },
   {
     "id": "kujukushima-pearl-sea-resort",
@@ -7865,7 +7880,9 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "nagano-city"
+    }
   },
   {
     "id": "matsuyama-castle-ehime",
@@ -9661,7 +9678,9 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "hachinohe-city"
+    }
   },
   {
     "id": "nebuta-museum-wa-rasse-aomori",
@@ -10050,7 +10069,9 @@
     "role": "standalone",
     "kind": "park",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "fukuoka-city"
+    }
   },
   {
     "id": "noritake-garden",
@@ -10259,7 +10280,9 @@
     "role": "standalone",
     "kind": "nature",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "miyoshi-city"
+    }
   },
   {
     "id": "obuse-town",
@@ -10314,7 +10337,9 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "odawara-city"
+    }
   },
   {
     "id": "odawara-city",
@@ -10391,7 +10416,9 @@
     "role": "standalone",
     "kind": "island",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "takamatsu-city"
+    }
   },
   {
     "id": "ohara-museum-of-art",
@@ -10557,7 +10584,9 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "okazaki-city"
+    }
   },
   {
     "id": "okazaki-city",
@@ -11926,7 +11955,9 @@
     "role": "standalone",
     "kind": "park",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "sapporo-city"
+    }
   },
   {
     "id": "sapporo-beer-museum",
@@ -11998,7 +12029,9 @@
     "role": "standalone",
     "kind": "mountain",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "kitakyushu-city"
+    }
   },
   {
     "id": "saru-hashi",
@@ -15369,7 +15402,9 @@
     "role": "standalone",
     "kind": "mountain",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "nara-city"
+    }
   },
   {
     "id": "wakasa-wan",

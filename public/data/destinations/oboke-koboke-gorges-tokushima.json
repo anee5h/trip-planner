@@ -127,7 +127,9 @@
     "confidence": "beta"
   },
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "miyoshi-city"
+  },
   "editorial": {
     "lifecycle": "approved",
     "freshness": "current",
