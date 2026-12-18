@@ -7,8 +7,8 @@
   "prefecture": "Chiba",
   "region": "Kanto",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Matsudo_montage.jpg/1280px-Matsudo_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Matsudo_montage.jpg/1280px-Matsudo_montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg/1280px-YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg/1280px-YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg",
   "description": "A historic Chiba city along the Edo River, known for Tojo-tei Edo-period residence, Yagiri ferry, and local ramen culture.",
   "highlights": [
     "Tojo-tei Historic Residence",
@@ -140,8 +140,8 @@
   "imageMetadata": {
     "source": "Wikimedia Commons",
     "license": "CC BY-SA 4.0",
-    "attribution": "QBK\nCLP\nWiiii\nY=x\nMayuno\nLos688\n京浜にけ",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsudo_montage.jpg"
+    "attribution": "Ka23 13, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -198,5 +198,9 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "heroImageSubject": {
+    "en": "Yagiri-no-Watashi Ferry",
+    "ja": "矢切の渡し"
   }
 }

@@ -4,8 +4,8 @@
   "prefecture": "Kanagawa",
   "region": "Kanto",
   "categories": ["History", "Food", "Baseball"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Kanagawa_prefectural_office02s3200.jpg/1920px-Kanagawa_prefectural_office02s3200.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Yokohama_Marine_Tower_Dscn1518a.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Minato_Mirai_In_Blue_%28cropped%29.jpg/1280px-Minato_Mirai_In_Blue_%28cropped%29.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Minato_Mirai_In_Blue_%28cropped%29.jpg/1280px-Minato_Mirai_In_Blue_%28cropped%29.jpg",
   "totalTripHours": 3,
   "walkingMin": 40,
   "indoorPercent": 75,
@@ -49,10 +49,10 @@
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Yokohama Marine Tower via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Yokohama%20Marine%20Tower"
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "attribution": "akumach from Kawasaki City, Japan",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minato_Mirai_In_Blue_(cropped).jpg"
   },
   "status": "published",
   "travelEstimate": {
@@ -198,5 +198,9 @@
     "detail": "Canonical arrival Shin-Yokohama Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "heroImageSubject": {
+    "en": "Yokohama City",
+    "ja": "横浜"
   }
 }

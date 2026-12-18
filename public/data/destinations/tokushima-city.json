@@ -8,8 +8,8 @@
   "prefecture": "Tokushima",
   "region": "Shikoku",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tokushima_Montage2.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tokushima_Montage2.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bizan01.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bizan01.jpg",
   "description": "Eastern Shikoku city world-famous for the Awa Odori summer dance festival and the Mount Bizan ropeway.",
   "highlights": ["Explore Tokushima City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -127,5 +127,15 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Kansai explorer",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bizan01.jpg"
+  },
+  "heroImageSubject": {
+    "en": "Mount Bizan Ropeway",
+    "ja": "眉山ロープウェイ"
   }
 }

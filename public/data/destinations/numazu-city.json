@@ -8,8 +8,8 @@
   "prefecture": "Shizuoka",
   "region": "Chubu",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Numazu_Montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Numazu_Montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg/1920px-View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg/1920px-View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg",
   "description": "Suruga Bay port city famous for Numazu Deep Sea Aquarium and fresh seafood dining.",
   "highlights": ["Explore Numazu City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -125,5 +125,11 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Joli Rumi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk,_Hakone,_Japan1.jpg"
   }
 }

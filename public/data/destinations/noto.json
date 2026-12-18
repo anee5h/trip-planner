@@ -23,7 +23,7 @@
     "lat": 37.2167,
     "lng": 136.9667
   },
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Noto_Peninsula_Ishikawa_Japan_SRTM.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mitsukejima.jpg",
   "prefecture": "Ishikawa",
   "totalTripHours": 8,
   "walkingMin": 290,
@@ -52,12 +52,12 @@
   "bestMonths": [7, 8],
   "notes": "A fantastic trip to Noto Peninsula. Known for its scenic drive and seafood vibes, it offers a great escape with an overall score of 8.6.",
   "schemaVersion": 2,
-  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Noto_Peninsula_Ishikawa_Japan_SRTM.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mitsukejima.jpg",
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Noto Peninsula via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Noto%20Peninsula"
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Akimoto at Japanese Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitsukejima.jpg"
   },
   "status": "verified",
   "travelEstimate": {
@@ -201,5 +201,9 @@
         }
       ]
     }
+  },
+  "heroImageSubject": {
+    "en": "Noto Hanto Quasi-National Park",
+    "ja": "能登半島国定公園"
   }
 }

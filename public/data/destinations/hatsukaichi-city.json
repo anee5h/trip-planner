@@ -7,8 +7,8 @@
   "prefecture": "Hiroshima",
   "region": "Chugoku",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg/1280px-Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg/1280px-Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg",
   "description": "Coastal city encompassing sacred Miyajima Island and UNESCO World Heritage Itsukushima Floating Torii Gate.",
   "highlights": ["Explore Hatsukaichi City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -70,8 +70,8 @@
   "imageMetadata": {
     "source": "Wikimedia Commons",
     "license": "CC BY-SA 4.0",
-    "attribution": "Bcxfu75k",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:廿日市市.jpg"
+    "attribution": "さかおり, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -135,5 +135,9 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "heroImageSubject": {
+    "en": "Five-Story Pagoda (Gojunoto)",
+    "ja": "五重塔"
   }
 }

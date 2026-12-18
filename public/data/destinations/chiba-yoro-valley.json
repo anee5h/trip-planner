@@ -5,7 +5,7 @@
   "prefecture": "Chiba",
   "region": "Kanto",
   "categories": ["Nature", "Hiking"],
-  "heroImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Yoro_Keikoku_01.JPG/1920px-Yoro_Keikoku_01.JPG",
   "description": "A scenic forested river valley in the heart of Chiba, famous for its autumn leaves hikes and unique Awamata double waterfall cascades.",
   "highlights": [
     "Awamata Falls",
@@ -68,7 +68,7 @@
   "relationships": {
     "gatewayHubId": "chiba-city"
   },
-  "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Yoro_Keikoku_01.JPG/1920px-Yoro_Keikoku_01.JPG",
   "walkingIntensity": "low",
   "role": "standalone",
   "placeType": "destination",
@@ -143,10 +143,10 @@
   "openingHoursJa": "散策自由（24時間開放）",
   "municipalityId": "Chiba:otaki",
   "imageMetadata": {
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "attribution": "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
-    "sourceUrl": "https://unsplash.com"
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Abasaa",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoro_Keikoku_01.JPG"
   },
   "durationMetadata": {
     "method": "model",

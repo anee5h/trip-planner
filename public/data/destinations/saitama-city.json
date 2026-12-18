@@ -21,7 +21,7 @@
     "lat": 35.8617,
     "lng": 139.6455
   },
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Saitama_city_montage.jpg",
+  "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Front%20shrine%20of%20the%20Hikawa%20shrine.jpg",
   "prefecture": "Saitama",
   "totalTripHours": 8,
   "walkingMin": 60,
@@ -40,12 +40,12 @@
   ],
   "description": "Saitama's capital city combining Omiya Railway Museum, Omiya Bonsai Village, Musashi Ichinomiya Hikawa Shrine, and Super Arena.",
   "schemaVersion": 2,
-  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Saitama_city_montage.jpg",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Front%20shrine%20of%20the%20Hikawa%20shrine.jpg",
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Saitama City via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Saitama%20City"
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Ocdp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_shrine_of_the_Hikawa_shrine.jpg"
   },
   "status": "published",
   "travelEstimate": {
@@ -213,5 +213,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Saitama_(city)",
   "wikipediaPageId": 6792822,
-  "wikidataId": "Q134635"
+  "wikidataId": "Q134635",
+  "heroImageSubject": {
+    "en": "Musashi Ichinomiya Hikawa Shrine",
+    "ja": "武蔵一宮氷川神社"
+  }
 }

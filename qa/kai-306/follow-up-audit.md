@@ -2653,3 +2653,337 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yomiuriland
 
 - Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `editorial.checkedAt`, `editorial.reviewedAt`, `editorial.changeSummary`, `editorial.fieldSources`, `editorial.changes`, `heroImageSubject`.
+
+## 37. KAI-553 replace 63 hero photos that were montages, maps, banners, town halls or wrong places, and align 2 legacy image fields (65 records)
+
+- Date: 2026-12-18.
+- Reason: An audit of all 1,130 hero photos found montages, locator maps, website banners, municipal buildings, a toilet and wrong-place Unsplash photos used as heroes. Each is replaced by a photo of the place with recorded source, licence and author; two legacy image fields that still named montages now match heroImage.
+- Related PR: KAI-553 (Open).
+- Canonical SHA-256: `86e7abed7d88` → `cc85af3dec7f`.
+- Revert: no.
+
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File%3AKabira_Bay_Ishigaki_Island40bs3s4592.jpg](https://commons.wikimedia.org/wiki/File%3AKabira_Bay_Ishigaki_Island40bs3s4592.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File%3ANaha_Shuri_Castle02s5s3200.jpg](https://commons.wikimedia.org/wiki/File%3ANaha_Shuri_Castle02s5s3200.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:120803_Narita-san_Shinsho-ji_Narita_Chiba_pref_Japan01n.jpg](https://commons.wikimedia.org/wiki/File:120803_Narita-san_Shinsho-ji_Narita_Chiba_pref_Japan01n.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg](https://commons.wikimedia.org/wiki/File:131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg](https://commons.wikimedia.org/wiki/File:140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg](https://commons.wikimedia.org/wiki/File:171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:180131_Umi-Jigoku.jpg](https://commons.wikimedia.org/wiki/File:180131_Umi-Jigoku.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:20190901_Kobe_harbor-1.jpg](https://commons.wikimedia.org/wiki/File:20190901_Kobe_harbor-1.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Aoshima_jinja,_Worship_Hall_01.jpg](https://commons.wikimedia.org/wiki/File:Aoshima_jinja,_Worship_Hall_01.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Asagiri_Highland_and_Mount_Fuji.JPG](https://commons.wikimedia.org/wiki/File:Asagiri_Highland_and_Mount_Fuji.JPG).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Asuka-no_yu.jpg](https://commons.wikimedia.org/wiki/File:Asuka-no_yu.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg](https://commons.wikimedia.org/wiki/File:Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Bessho_Onsen_01.JPG](https://commons.wikimedia.org/wiki/File:Bessho_Onsen_01.JPG).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Bizan01.jpg](https://commons.wikimedia.org/wiki/File:Bizan01.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Bunshokan,_Yamagata_20170401-3.jpg](https://commons.wikimedia.org/wiki/File:Bunshokan,_Yamagata_20170401-3.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Byobugaura_01.jpg](https://commons.wikimedia.org/wiki/File:Byobugaura_01.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Castle_in_Inuyama.JPG](https://commons.wikimedia.org/wiki/File:Castle_in_Inuyama.JPG).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Chuo-dori_from_Nihonbashi.jpg](https://commons.wikimedia.org/wiki/File:Chuo-dori_from_Nihonbashi.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Enoshimajinja_-05.jpg](https://commons.wikimedia.org/wiki/File:Enoshimajinja_-05.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Front_shrine_of_the_Hikawa_shrine.jpg](https://commons.wikimedia.org/wiki/File:Front_shrine_of_the_Hikawa_shrine.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Fukuoka_Skyline_of_Seaside_Momochi.jpg](https://commons.wikimedia.org/wiki/File:Fukuoka_Skyline_of_Seaside_Momochi.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Fukushima_City_with_a_view_of_Fukushima_Station.jpg](https://commons.wikimedia.org/wiki/File:Fukushima_City_with_a_view_of_Fukushima_Station.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Funabashi-Andersen-Park_33.jpg](https://commons.wikimedia.org/wiki/File:Funabashi-Andersen-Park_33.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Hamamatsu_Castle,_enkei-3.jpg](https://commons.wikimedia.org/wiki/File:Hamamatsu_Castle,_enkei-3.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg](https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Japanese_Saitama_Shintoshin_west_building.jpg](https://commons.wikimedia.org/wiki/File:Japanese_Saitama_Shintoshin_west_building.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Jindai-ji_in_Chofu,_Tokyo_002.jpg](https://commons.wikimedia.org/wiki/File:Jindai-ji_in_Chofu,_Tokyo_002.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg](https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Kochi_Castle08s3872.jpg](https://commons.wikimedia.org/wiki/File:Kochi_Castle08s3872.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Kofu_Castle_201904q.jpg](https://commons.wikimedia.org/wiki/File:Kofu_Castle_201904q.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Kubota_Castle,_Omonogashira-gobansho.jpg](https://commons.wikimedia.org/wiki/File:Kubota_Castle,_Omonogashira-gobansho.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Lake_Sagami_-_2005_Nov_10_various_10.jpg](https://commons.wikimedia.org/wiki/File:Lake_Sagami_-_2005_Nov_10_various_10.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Mariyudo_iriomote_2007-04-05.jpg](https://commons.wikimedia.org/wiki/File:Mariyudo_iriomote_2007-04-05.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_Keep_Tower.jpg](https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_Keep_Tower.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Matsushima_Bay_-_Matsushima6233.jpg](https://commons.wikimedia.org/wiki/File:Matsushima_Bay_-_Matsushima6233.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Matsushima_Godaido_4.jpg](https://commons.wikimedia.org/wiki/File:Matsushima_Godaido_4.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Minato_Mirai_In_Blue_(cropped).jpg](<https://commons.wikimedia.org/wiki/File:Minato_Mirai_In_Blue_(cropped).jpg>).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Misasa_onsen_kawaranoyu_202106.jpg](https://commons.wikimedia.org/wiki/File:Misasa_onsen_kawaranoyu_202106.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Mitsukejima.jpg](https://commons.wikimedia.org/wiki/File:Mitsukejima.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG](https://commons.wikimedia.org/wiki/File:Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Night_view_from_Sarakurayama.jpg](https://commons.wikimedia.org/wiki/File:Night_view_from_Sarakurayama.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Nishizawa-Valley.jpg](https://commons.wikimedia.org/wiki/File:Nishizawa-Valley.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Nusamai-Bridge_West.jpg](https://commons.wikimedia.org/wiki/File:Nusamai-Bridge_West.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Odawara-jo.jpg](https://commons.wikimedia.org/wiki/File:Odawara-jo.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Okayama_Castle,_November_2016_-02.jpg](https://commons.wikimedia.org/wiki/File:Okayama_Castle,_November_2016_-02.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Old_Sakai_Lighthouse.jpg](https://commons.wikimedia.org/wiki/File:Old_Sakai_Lighthouse.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Otaru_Canal_HDR1.jpg](https://commons.wikimedia.org/wiki/File:Otaru_Canal_HDR1.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Sakura_and_Higashiyama_Sky_Tower_-_3.jpg](https://commons.wikimedia.org/wiki/File:Sakura_and_Higashiyama_Sky_Tower_-_3.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Sengan-en2.jpg](https://commons.wikimedia.org/wiki/File:Sengan-en2.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Signboard_of_Okonomimura_Building.jpg](https://commons.wikimedia.org/wiki/File:Signboard_of_Okonomimura_Building.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg](https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_(1).jpg](<https://commons.wikimedia.org/wiki/File:TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_(1).jpg>).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Takaoka_Daibutsu_5.jpg](https://commons.wikimedia.org/wiki/File:Takaoka_Daibutsu_5.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Tiba_Koen-3.JPG](https://commons.wikimedia.org/wiki/File:Tiba_Koen-3.JPG).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Tokyo_DisneySea-Volcania.jpg](https://commons.wikimedia.org/wiki/File:Tokyo_DisneySea-Volcania.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Ureshino_onsen.jpg](https://commons.wikimedia.org/wiki/File:Ureshino_onsen.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_Lake_Ashi.jpg](https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_Lake_Ashi.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk,_Hakone,_Japan1.jpg](https://commons.wikimedia.org/wiki/File:View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk,_Hakone,_Japan1.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Wakanoura_viewed_from_Mount_Takozushi.jpg](https://commons.wikimedia.org/wiki/File:Wakanoura_viewed_from_Mount_Takozushi.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg](https://commons.wikimedia.org/wiki/File:YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Yakushiji_Nara06s3s4440.jpg](https://commons.wikimedia.org/wiki/File:Yakushiji_Nara06s3s4440.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Yonago_Castle_07.JPG](https://commons.wikimedia.org/wiki/File:Yonago_Castle_07.JPG).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Yoro_Keikoku_01.JPG](https://commons.wikimedia.org/wiki/File:Yoro_Keikoku_01.JPG).
+- Source (2026-12-18): [https://unsplash.com/photos/a-couple-of-people-standing-on-top-of-a-sandy-hill-uG5xy-QiyB8](https://unsplash.com/photos/a-couple-of-people-standing-on-top-of-a-sandy-hill-uG5xy-QiyB8).
+
+### akita-city
+
+- Changed paths: `heroImage`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `image`, `heroImageSubject`.
+
+### beppu-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### chiba-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### chiba-yoro-valley
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### chofu-tokyo
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### choshi-city
+
+- Changed paths: `heroImage`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `image`, `heroImageSubject`.
+
+### disneysea
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### fujisawa-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### fukuoka-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### fukushima-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### funabashi-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### hakodate-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### hakone-town
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### hamamatsu-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### hatsukaichi-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### higashiyama-sky-tower-nagoya
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### himeji-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### hino-city
+
+- Changed paths: `heroImage`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `image`, `heroImageSubject`.
+
+### inuyama-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### ishigaki-city
+
+- Changed paths: `image`.
+
+### kagoshima-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### kannai-yokohama
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### kitakyushu-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### kobe-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### kochi-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### kofu-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### kushiro-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### matsudo-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### matsumoto-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### matsuyama-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### miyazaki-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### morioka-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### nagano-bessho-onsen
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### naha-city
+
+- Changed paths: `image`.
+
+### nara-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### nara-historic
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### narita-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### noto
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### numazu-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### odawara-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### okayama-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### otaru-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### sagamihara-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### saitama-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### saitama-shintoshin
+
+- Changed paths: `heroImage`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `image`.
+
+### sakai-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### shirahama-town
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### shiretoko-national-park-hokkaido
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### takaoka
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### tokushima-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### tottori-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### wakayama-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### yamagata-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`, `heroImageSubject`.
+
+### yamanashi-nishizawa-valley
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### yamanashi-shosenkyo-gorge
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### nihonbashi
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### okonomimura
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### matsushima-town
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### matsushima-bay-cruise
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### fuji-hakone-izu
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### iriomote-ishigaki
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### ureshino-onsen
+
+- Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`.
+
+### misasa-onsen
+
+- Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`.
+
+### yonago
+
+- Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`.
+
+### toyama-city
+
+- Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`, `heroImageSubject`.

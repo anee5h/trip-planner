@@ -12,7 +12,7 @@
   "description": "An eastern Chiba fishing city on the Pacific, known for coastal scenery, seafood, and the Choshi Electric Railway.",
   "highlights": ["Inubohsaki", "Coastal scenery", "Choshi Electric Railway"],
   "tags": ["Coast", "Food", "Scenic Rail"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Choshi_Montage_2.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Byobugaura_01.jpg/1280px-Byobugaura_01.jpg",
   "role": "hub",
   "placeType": "hub",
   "kind": "city",
@@ -140,9 +140,9 @@
   "municipalityId": "Chiba:choshi",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "attribution": "User:Suikotei\nHiroaki Kaneko\nUser:お口チャック\nくろふね\nUser:Xser21\nUser:Σ64\nUser:あばさー",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Choshi_Montage_2.jpg"
+    "license": "CC BY 3.0",
+    "attribution": "Σ64, CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Byobugaura_01.jpg"
   },
   "seasonMetadata": {
     "method": "unknown",
@@ -199,5 +199,10 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Byobugaura_01.jpg/1280px-Byobugaura_01.jpg",
+  "heroImageSubject": {
+    "en": "Byobugaura Cliffs",
+    "ja": "屏風ケ浦"
   }
 }

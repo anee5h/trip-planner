@@ -32,7 +32,7 @@
     "Hiroshima City",
     "destination-hub-expansion"
   ],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Okonomi-mura_logo.png",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Signboard_of_Okonomimura_Building.jpg/1920px-Signboard_of_Okonomimura_Building.jpg",
   "coordinates": {
     "lat": 34.3914,
     "lng": 132.4614
@@ -124,12 +124,12 @@
   },
   "officialWebsite": "https://www.okonomimura.jp/",
   "businessHours": "No building-wide hours; each stall sets its own (most 11:00–22:00, some to 01:00–02:00).",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Okonomi-mura_logo.png",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Signboard_of_Okonomimura_Building.jpg/1920px-Signboard_of_Okonomimura_Building.jpg",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "Public domain",
-    "attribution": "Okonomi-mura. Uploaded by Nihonjoe",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okonomi-mura_logo.png"
+    "license": "CC BY-SA 4.0",
+    "attribution": "そらみみ",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Signboard_of_Okonomimura_Building.jpg"
   },
   "municipalityId": "Hiroshima:hiroshima",
   "openingHoursJa": "ビル全体の定時はありません。各店舗ごとに異なり、多くは11:00〜22:00、深夜1:00〜2:00頃まで営業する店もあります。",

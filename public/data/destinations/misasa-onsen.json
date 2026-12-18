@@ -82,11 +82,10 @@
     ]
   },
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Misasa Onsen via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Misasa,_Tottori",
-    "url": null
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "三塚",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Misasa_onsen_kawaranoyu_202106.jpg"
   },
   "scoreMetadata": {
     "state": "estimated",
@@ -100,8 +99,8 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Misasa_montage.JPG",
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Misasa_montage.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Misasa_onsen_kawaranoyu_202106.jpg/1920px-Misasa_onsen_kawaranoyu_202106.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Misasa_onsen_kawaranoyu_202106.jpg/1920px-Misasa_onsen_kawaranoyu_202106.jpg",
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",

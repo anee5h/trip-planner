@@ -8,8 +8,8 @@
   "prefecture": "Okayama",
   "region": "Chugoku",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/20/Okayama_Montage2.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Okayama_Montage2.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Okayama_Castle%2C_November_2016_-02.jpg/1280px-Okayama_Castle%2C_November_2016_-02.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Okayama_Castle%2C_November_2016_-02.jpg/1280px-Okayama_Castle%2C_November_2016_-02.jpg",
   "description": "Sunny city featuring Korakuen Garden (Three Great Gardens of Japan), Okayama 'Crow' Castle, and Momotaro folklore.",
   "highlights": ["Explore Okayama City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -133,5 +133,15 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Martin Falbisoner, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okayama_Castle,_November_2016_-02.jpg"
+  },
+  "heroImageSubject": {
+    "en": "Okayama Castle (Crow Castle)",
+    "ja": "岡山城"
   }
 }

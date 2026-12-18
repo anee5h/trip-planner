@@ -8,8 +8,8 @@
   "prefecture": "Aichi",
   "region": "Chubu",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Inuyama_City_Hall_ac.jpg/1920px-Inuyama_City_Hall_ac.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Inuyama_City_Hall_ac.jpg/1920px-Inuyama_City_Hall_ac.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Castle_in_Inuyama.JPG/1280px-Castle_in_Inuyama.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Castle_in_Inuyama.JPG/1280px-Castle_in_Inuyama.JPG",
   "description": "Historic castle town featuring National Treasure Inuyama Castle overlooking the Kiso River.",
   "highlights": ["Explore Inuyama City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -62,9 +62,9 @@
   "municipalityId": "Aichi:inuyama",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "attribution": "Asturio Cantabrio",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inuyama_City_Hall_ac.jpg"
+    "license": "CC BY-SA 3.0",
+    "attribution": "ThorstenS",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_in_Inuyama.JPG"
   },
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -128,5 +128,9 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "heroImageSubject": {
+    "en": "Inuyama Castle (National Treasure Keep)",
+    "ja": "犬山城（国宝天守）"
   }
 }

@@ -8,8 +8,8 @@
   "prefecture": "Hokkaido",
   "region": "Hokkaido",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/69/Hakodate_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Hakodate_montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg/3840px-Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg/3840px-Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg",
   "description": "Southern Hokkaido port city celebrated for Mt. Hakodate night view, Goryokaku star fort, and Morning Market.",
   "highlights": ["Explore Hakodate City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -127,5 +127,15 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "attribution": "663highland",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg"
+  },
+  "heroImageSubject": {
+    "en": "Mount Hakodate Night View",
+    "ja": "函館山"
   }
 }

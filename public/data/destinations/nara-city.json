@@ -7,8 +7,8 @@
   "prefecture": "Nara",
   "region": "Kansai",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Nara_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Nara_montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/1920px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/1920px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
   "description": "Japan's 8th-century capital, renowned for free-roaming sacred deer in Nara Park and Todai-ji Great Buddha.",
   "highlights": ["Explore Nara City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -122,8 +122,8 @@
   "imageMetadata": {
     "source": "Wikimedia Commons",
     "license": "CC BY-SA 3.0",
-    "attribution": "User:名古屋太郎\nUser:Douglaspperkins\nUser:Fg2\nUser:663highland\nUser:Jakubhal\ncomposit",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nara_montage.jpg"
+    "attribution": "Wiiii",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",

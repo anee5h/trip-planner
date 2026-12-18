@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { Destination } from "../src/shared/types/destination";
+import { heroImageFileNameProblemForName } from "./validators/hero-image-policy";
 
 const indexPath = path.join(
   process.cwd(),
@@ -18,9 +19,9 @@ async function findImage(destination: Destination) {
     generator: "search",
     gsrsearch: `${destination.name} Japan`,
     gsrnamespace: "6",
-    gsrlimit: "5",
+    gsrlimit: "10",
     prop: "imageinfo",
-    iiprop: "url|extmetadata",
+    iiprop: "url|size|extmetadata",
     iiurlwidth: "1600",
   }).toString();
   const response = await fetch(search, {
@@ -32,12 +33,24 @@ async function findImage(destination: Destination) {
     title: string;
     imageinfo?: Array<{
       thumburl?: string;
+      width?: number;
+      height?: number;
       url?: string;
       descriptionurl?: string;
       extmetadata?: Record<string, { value?: string }>;
     }>;
   }>;
-  const page = pages.find((candidate) => candidate.imageinfo?.[0]?.thumburl);
+  // KAI-553: skip montages, banners, maps, logos, town halls, and small or
+  // portrait files; the first search hit is often one of those.
+  const page = pages.find((candidate) => {
+    const candidateInfo = candidate.imageinfo?.[0];
+    return (
+      candidateInfo?.thumburl &&
+      (candidateInfo.width ?? 0) >= 1280 &&
+      (candidateInfo.width ?? 0) >= (candidateInfo.height ?? 0) &&
+      !heroImageFileNameProblemForName(candidate.title)
+    );
+  });
   const info = page?.imageinfo?.[0];
   if (!page || !info?.thumburl) return null;
   const metadata = info.extmetadata || {};

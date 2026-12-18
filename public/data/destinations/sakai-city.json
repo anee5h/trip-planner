@@ -7,8 +7,8 @@
   "prefecture": "Osaka",
   "region": "Kansai",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sakai_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sakai_montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1920px-Old_Sakai_Lighthouse.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1920px-Old_Sakai_Lighthouse.jpg",
   "description": "Ancient port city famous for Mozu Kofun Burial Mounds (UNESCO) and traditional Japanese kitchen knives.",
   "highlights": ["Explore Sakai City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -189,5 +189,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sakai",
   "wikipediaPageId": 466743,
-  "wikidataId": "Q193428"
+  "wikidataId": "Q193428",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Sakai Yayoi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Sakai_Lighthouse.jpg"
+  }
 }

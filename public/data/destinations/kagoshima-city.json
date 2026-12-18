@@ -7,8 +7,8 @@
   "prefecture": "Kagoshima",
   "region": "Kyushu",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kagoshima_Montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kagoshima_Montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sengan-en2.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sengan-en2.jpg",
   "description": "Southern coastal city known as 'Naples of Japan', facing active Sakurajima volcano across Kagoshima Bay.",
   "highlights": ["Explore Kagoshima City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -167,5 +167,15 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kagoshima",
   "wikipediaPageId": 16910,
-  "wikidataId": "Q15674"
+  "wikidataId": "Q15674",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "STA3816",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sengan-en2.jpg"
+  },
+  "heroImageSubject": {
+    "en": "Sengan-en Garden",
+    "ja": "仙巌園"
+  }
 }

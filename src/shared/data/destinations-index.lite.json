@@ -773,7 +773,12 @@
     "region": "Tohoku",
     "categories": ["City", "Culture", "Food"],
     "tags": ["City", "Culture", "Festivals"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Akita_Montage2.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Kubota_Castle%2C_Omonogashira-gobansho.jpg/1920px-Kubota_Castle%2C_Omonogashira-gobansho.jpg",
+    "heroImageSubject": {
+      "en": "Kubota Castle",
+      "ja": "久保田城"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Kubota_Castle%2C_Omonogashira-gobansho.jpg/1920px-Kubota_Castle%2C_Omonogashira-gobansho.jpg",
     "description": "The capital of Akita Prefecture, known for the Kanto Matsuri festival and access to the Sea of Japan coast.",
     "highlights": ["Kanto Matsuri", "Senshu Park", "Akita food culture"],
     "coordinates": {
@@ -3138,8 +3143,12 @@
     "region": "Kyushu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Beppu City", "Oita Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Beppu_Montage_2.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Beppu_Montage_2.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/180131_Umi-Jigoku.jpg/1920px-180131_Umi-Jigoku.jpg",
+    "heroImageSubject": {
+      "en": "Beppu Hells (Jigoku Meguri)",
+      "ja": "別府地獄めぐり"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/180131_Umi-Jigoku.jpg/1920px-180131_Umi-Jigoku.jpg",
     "description": "Japan's premier hot spring discharge resort, famous for the Seven Hells of Beppu (Jigoku Meguri).",
     "highlights": ["Explore Beppu City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -4019,8 +4028,12 @@
     "region": "Kanto",
     "categories": ["City", "Museum"],
     "tags": ["Urban", "Shopping"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chiba_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chiba_montage.jpg",
+    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tiba%20Koen-3.JPG",
+    "heroImageSubject": {
+      "en": "Chiba Park",
+      "ja": "千葉公園"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tiba%20Koen-3.JPG",
     "description": "Chiba Prefecture's capital facing Tokyo Bay, home to Makuhari Messe, Chiba Port Tower, and urban monorail system.",
     "highlights": [
       "Makuhari Messe Event Complex",
@@ -5039,8 +5052,8 @@
     "region": "Kanto",
     "categories": ["Nature", "Hiking"],
     "tags": ["Waterfalls", "Foliage", "Hiking", "Valley"],
-    "heroImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
-    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Yoro_Keikoku_01.JPG/1920px-Yoro_Keikoku_01.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Yoro_Keikoku_01.JPG/1920px-Yoro_Keikoku_01.JPG",
     "description": "A scenic forested river valley in the heart of Chiba, famous for its autumn leaves hikes and unique Awamata double waterfall cascades.",
     "highlights": [
       "Awamata Falls",
@@ -5578,8 +5591,12 @@
     "region": "Kanto",
     "categories": ["Culture", "Nature", "Food"],
     "tags": ["Temple", "Soba Noodles", "Botanical Gardens"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/17/Cyofushiyakusyo.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Cyofushiyakusyo.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jindai-ji_in_Chofu%2C_Tokyo_002.jpg/1920px-Jindai-ji_in_Chofu%2C_Tokyo_002.jpg",
+    "heroImageSubject": {
+      "en": "Jindaiji Temple",
+      "ja": "深大寺"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jindai-ji_in_Chofu%2C_Tokyo_002.jpg/1920px-Jindai-ji_in_Chofu%2C_Tokyo_002.jpg",
     "description": "Leafy suburban Tokyo town famous for Jindaiji Temple, hand-made Soba noodles, and GeGeGe no Kitaro anime heritage.",
     "highlights": [
       "Jindaiji Temple",
@@ -5690,7 +5707,12 @@
     "region": "Kanto",
     "categories": ["City", "Culture", "Food"],
     "tags": ["Coast", "Food", "Scenic Rail"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Choshi_Montage_2.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Byobugaura_01.jpg/1280px-Byobugaura_01.jpg",
+    "heroImageSubject": {
+      "en": "Byobugaura Cliffs",
+      "ja": "屏風ケ浦"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Byobugaura_01.jpg/1280px-Byobugaura_01.jpg",
     "description": "An eastern Chiba fishing city on the Pacific, known for coastal scenery, seafood, and the Choshi Electric Railway.",
     "highlights": ["Inubohsaki", "Coastal scenery", "Choshi Electric Railway"],
     "coordinates": {
@@ -6447,8 +6469,8 @@
     "region": "Kanto",
     "categories": ["Theme Park"],
     "tags": ["Theme Park", "Walk-heavy"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Tokyo_Disney_Sea_Aerial_2019.png/330px-Tokyo_Disney_Sea_Aerial_2019.png",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Tokyo_Disney_Sea_Aerial_2019.png/330px-Tokyo_Disney_Sea_Aerial_2019.png",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Tokyo_DisneySea-Volcania.jpg/1920px-Tokyo_DisneySea-Volcania.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Tokyo_DisneySea-Volcania.jpg/1920px-Tokyo_DisneySea-Volcania.jpg",
     "description": "DisneySea is a scenic destination in the Chiba region of Japan, offering rich history and cultural attractions.",
     "highlights": ["DisneySea Transit Steamer", "Soaring"],
     "coordinates": {
@@ -8166,8 +8188,12 @@
     "region": "Kanto",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Fujisawa City", "Kanagawa Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/22/Fujisawa_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Fujisawa_montage.jpg",
+    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Enoshimajinja%20-05.jpg",
+    "heroImageSubject": {
+      "en": "Enoshima Shrine",
+      "ja": "江島神社"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Enoshimajinja%20-05.jpg",
     "description": "A Shonan coastal hub serving as the mainland gateway to Enoshima Island, featuring Enoden coastal trains and surfing beaches.",
     "highlights": [
       "Enoshima Island Access",
@@ -8738,8 +8764,8 @@
     "region": "Kyushu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Fukuoka City", "Fukuoka Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fukuoka_City_-_Montage_-_01.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fukuoka_City_-_Montage_-_01.JPG",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Fukuoka_Skyline_of_Seaside_Momochi.jpg/1920px-Fukuoka_Skyline_of_Seaside_Momochi.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Fukuoka_Skyline_of_Seaside_Momochi.jpg/1920px-Fukuoka_Skyline_of_Seaside_Momochi.jpg",
     "description": "Kyushu's largest metropolis, famous for Nakasu yatai food stalls, Hakata Tonkotsu ramen, and Ohori Park.",
     "highlights": ["Explore Fukuoka City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -9075,7 +9101,8 @@
     "region": "Tohoku",
     "categories": ["City", "Culture", "Food"],
     "tags": ["City", "Onsen", "Nature"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/34/Fukushima_Montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Fukushima_City_with_a_view_of_Fukushima_Station.jpg/1920px-Fukushima_City_with_a_view_of_Fukushima_Station.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Fukushima_City_with_a_view_of_Fukushima_Station.jpg/1920px-Fukushima_City_with_a_view_of_Fukushima_Station.jpg",
     "description": "The capital of Fukushima Prefecture, set in a basin between mountain ranges and known for fruit growing and onsen districts.",
     "highlights": ["Fruit orchards", "Iizaka Onsen", "Azuma Mountains"],
     "coordinates": {
@@ -9169,8 +9196,12 @@
     "region": "Kanto",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Funabashi City", "Chiba Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Funabashi_montage.jpg/1280px-Funabashi_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Funabashi_montage.jpg/1280px-Funabashi_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Funabashi-Andersen-Park_33.jpg/1280px-Funabashi-Andersen-Park_33.jpg",
+    "heroImageSubject": {
+      "en": "H.C. Andersen Park",
+      "ja": "ふなばしアンデルセン公園"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Funabashi-Andersen-Park_33.jpg/1280px-Funabashi-Andersen-Park_33.jpg",
     "description": "A major commercial Chiba city home to Hanzankansen Park, Funabashi Andersen Park, and lively shopping districts.",
     "highlights": [
       "Funabashi Andersen Park",
@@ -12239,8 +12270,12 @@
     "region": "Hokkaido",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Hakodate City", "Hokkaido Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/69/Hakodate_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Hakodate_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg/3840px-Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg",
+    "heroImageSubject": {
+      "en": "Mount Hakodate Night View",
+      "ja": "函館山"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg/3840px-Kanemori_Red_Brick_Warehouse_Hakodate_Hokkaido_pref_Japan01n.jpg",
     "description": "Southern Hokkaido port city celebrated for Mt. Hakodate night view, Goryokaku star fort, and Morning Market.",
     "highlights": ["Explore Hakodate City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -12462,8 +12497,8 @@
       "Nature"
     ],
     "tags": ["Hakone Onsen", "Mount Fuji View", "Owakudani", "Lake Ashi"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Hakone_Town_Hall.JPG/1920px-Hakone_Town_Hall.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Hakone_Town_Hall.JPG/1920px-Hakone_Town_Hall.JPG",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/1920px-View_of_Mount_Fuji_from_Lake_Ashi.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/1920px-View_of_Mount_Fuji_from_Lake_Ashi.jpg",
     "description": "Hakone is a mountain resort area known for its hot springs, Lake Ashi and Owakudani. Some viewpoints offer views of Mount Fuji on clear days.",
     "highlights": [
       "Lake Ashi Sightseeing Cruise",
@@ -12680,8 +12715,8 @@
     "region": "Chubu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Hamamatsu City", "Shizuoka Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hamamatsu_Montage2.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hamamatsu_Montage2.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1920px-Hamamatsu_Castle%2C_enkei-3.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1920px-Hamamatsu_Castle%2C_enkei-3.jpg",
     "description": "Industrial and musical city featuring Lake Hamana, Nakatajima Sand Dunes, and gyoza dumplings.",
     "highlights": ["Explore Hamamatsu City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -13009,8 +13044,12 @@
     "region": "Chugoku",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Hatsukaichi City", "Hiroshima Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg/1280px-Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg",
+    "heroImageSubject": {
+      "en": "Five-Story Pagoda (Gojunoto)",
+      "ja": "五重塔"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg/1280px-Autumnal_leaves_and_Itsukushima_shrine_five-storied_pagoda.jpg",
     "description": "Coastal city encompassing sacred Miyajima Island and UNESCO World Heritage Itsukushima Floating Torii Gate.",
     "highlights": ["Explore Hatsukaichi City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -13229,8 +13268,8 @@
       "Alps Panorama",
       "Elevation 214m"
     ],
-    "heroImage": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&q=80&w=1200",
-    "image": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&q=80&w=1200",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sakura_and_Higashiyama_Sky_Tower_-_3.jpg/1280px-Sakura_and_Higashiyama_Sky_Tower_-_3.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sakura_and_Higashiyama_Sky_Tower_-_3.jpg/1280px-Sakura_and_Higashiyama_Sky_Tower_-_3.jpg",
     "description": "Perched atop an 80m hill inside Higashiyama Zoo & Botanical Gardens, this 134-meter pencil tower reaches a total elevation of 214 meters, offering panoramic views of Central Japan Alps.",
     "highlights": [
       "134m Pencil Sky Tower",
@@ -13691,8 +13730,12 @@
     "region": "Kansai",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Himeji City", "Hyogo Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/67/Himeji_montage2.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Himeji_montage2.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg",
+    "heroImageSubject": {
+      "en": "Himeji Castle (White Heron Castle)",
+      "ja": "姫路城（白鷺城）"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg",
     "description": "Historic castle city home to UNESCO World Heritage Himeji 'White Heron' Castle and Koko-en Garden.",
     "highlights": ["Explore Himeji City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -13785,7 +13828,12 @@
     "region": "Kanto",
     "categories": ["City", "Culture", "Food"],
     "tags": ["Family", "Nature", "History"],
-    "heroImage": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg/1920px-%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
+    "heroImageSubject": {
+      "en": "Takahata Fudoson",
+      "ja": "高幡不動尊"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg/1920px-%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
     "description": "A Tama-area city west of central Tokyo, home to Tama Zoological Park and the Tama Hills landscape.",
     "highlights": ["Tama Zoological Park", "Tama Hills", "Shinsengumi history"],
     "coordinates": {
@@ -16098,8 +16146,12 @@
     "region": "Chubu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Inuyama City", "Aichi Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Inuyama_City_Hall_ac.jpg/1920px-Inuyama_City_Hall_ac.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Inuyama_City_Hall_ac.jpg/1920px-Inuyama_City_Hall_ac.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Castle_in_Inuyama.JPG/1280px-Castle_in_Inuyama.JPG",
+    "heroImageSubject": {
+      "en": "Inuyama Castle (National Treasure Keep)",
+      "ja": "犬山城（国宝天守）"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Castle_in_Inuyama.JPG/1280px-Castle_in_Inuyama.JPG",
     "description": "Historic castle town featuring National Treasure Inuyama Castle overlooking the Kiso River.",
     "highlights": ["Explore Inuyama City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -16422,7 +16474,7 @@
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Hub", "Okinawa", "Islands", "Beach", "Nature"],
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kabira_Bay_Ishigaki_Island40bs3s4592.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ishigaki_montage.JPG/1280px-Ishigaki_montage.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kabira_Bay_Ishigaki_Island40bs3s4592.jpg",
     "description": "Yaeyama archipelago tropical island hub, famous for Kabira Bay turquoise waters, coral reefs, and stargazing.",
     "highlights": ["Explore Ishigaki City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -18143,8 +18195,12 @@
     "region": "Kyushu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Kagoshima City", "Kagoshima Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kagoshima_Montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kagoshima_Montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sengan-en2.jpg",
+    "heroImageSubject": {
+      "en": "Sengan-en Garden",
+      "ja": "仙巌園"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sengan-en2.jpg",
     "description": "Southern coastal city known as 'Naples of Japan', facing active Sakurajima volcano across Kagoshima Bay.",
     "highlights": ["Explore Kagoshima City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -19273,8 +19329,12 @@
     "region": "Kanto",
     "categories": ["History", "Food", "Baseball"],
     "tags": ["History", "Food", "Baseball"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Kanagawa_prefectural_office02s3200.jpg/1920px-Kanagawa_prefectural_office02s3200.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Yokohama_Marine_Tower_Dscn1518a.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Minato_Mirai_In_Blue_%28cropped%29.jpg/1280px-Minato_Mirai_In_Blue_%28cropped%29.jpg",
+    "heroImageSubject": {
+      "en": "Yokohama City",
+      "ja": "横浜"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Minato_Mirai_In_Blue_%28cropped%29.jpg/1280px-Minato_Mirai_In_Blue_%28cropped%29.jpg",
     "description": "Yokohama's historic downtown district around Kannai Station, with the prefectural government buildings, Bashamichi's Western-style commercial architecture, and remnants of the foreign settlement era.",
     "highlights": ["History", "Food", "Baseball"],
     "coordinates": {
@@ -22149,8 +22209,12 @@
     "region": "Kyushu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Kitakyushu City", "Fukuoka Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/34/Kitakyushu_Montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Kitakyushu_Montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/90/Night_view_from_Sarakurayama.jpg",
+    "heroImageSubject": {
+      "en": "Mount Sarakura",
+      "ja": "皿倉山"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Night_view_from_Sarakurayama.jpg",
     "description": "Northern Kyushu port city featuring Kokura Castle, Mojiko Retro district, and Kawachi Wisteria Garden.",
     "highlights": ["Explore Kitakyushu City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -22579,8 +22643,8 @@
     "region": "Kansai",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Kobe City", "Hyogo Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kobe_montage1.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kobe_montage1.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/20190901_Kobe_harbor-1.jpg/1920px-20190901_Kobe_harbor-1.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/20190901_Kobe_harbor-1.jpg/1920px-20190901_Kobe_harbor-1.jpg",
     "description": "Cosmopolitan port city framed by Mt. Rokko, world-famous for Kobe Beef, Harborland, and Arima Onsen.",
     "highlights": ["Explore Kobe City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -23274,8 +23338,8 @@
     "region": "Shikoku",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Kochi City", "Kochi Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kochi_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kochi_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Kochi_Castle08s3872.jpg/1920px-Kochi_Castle08s3872.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Kochi_Castle08s3872.jpg/1920px-Kochi_Castle08s3872.jpg",
     "description": "Southern Pacific coastal city featuring original wooden Kochi Castle, Katsurahama Beach, and Hirome Market.",
     "highlights": ["Explore Kochi City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -23378,8 +23442,12 @@
     "region": "Chubu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Kofu City", "Yamanashi Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kofu_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kofu_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Kofu_Castle_201904q.jpg/1920px-Kofu_Castle_201904q.jpg",
+    "heroImageSubject": {
+      "en": "Kofu Castle",
+      "ja": "甲府城"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Kofu_Castle_201904q.jpg/1920px-Kofu_Castle_201904q.jpg",
     "description": "Historic home of samurai warlord Takeda Shingen, featuring Maizuru Castle Park and Shosenkyo Gorge.",
     "highlights": ["Explore Kofu City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -25109,8 +25177,8 @@
     "region": "Hokkaido",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Kushiro City", "Hokkaido Travel", "Regional Hub"],
-    "heroImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
-    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Nusamai-Bridge_West.jpg/1920px-Nusamai-Bridge_West.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Nusamai-Bridge_West.jpg/1920px-Nusamai-Bridge_West.jpg",
     "description": "Eastern Hokkaido port city featuring Kushiro Marsh National Park (home to Japanese red-crowned cranes).",
     "highlights": ["Explore Kushiro City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -27192,8 +27260,12 @@
     "region": "Kanto",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Matsudo City", "Chiba Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Matsudo_montage.jpg/1280px-Matsudo_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Matsudo_montage.jpg/1280px-Matsudo_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg/1280px-YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg",
+    "heroImageSubject": {
+      "en": "Yagiri-no-Watashi Ferry",
+      "ja": "矢切の渡し"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg/1280px-YagiriNoWatashi_Matsudo_Chiba_Japan_JAN2016.jpg",
     "description": "A historic Chiba city along the Edo River, known for Tojo-tei Edo-period residence, Yagiri ferry, and local ramen culture.",
     "highlights": [
       "Tojo-tei Historic Residence",
@@ -27626,8 +27698,12 @@
     "region": "Chubu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Matsumoto City", "Nagano Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Matsumoto_Montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Matsumoto_Montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Matsumoto_Castle_Keep_Tower.jpg/1280px-Matsumoto_Castle_Keep_Tower.jpg",
+    "heroImageSubject": {
+      "en": "Matsumoto Castle (Crow Castle)",
+      "ja": "松本城（烏城）"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Matsumoto_Castle_Keep_Tower.jpg/1280px-Matsumoto_Castle_Keep_Tower.jpg",
     "description": "Alpine castle city featuring National Treasure Matsumoto 'Crow' Castle and gateway to Kamikochi.",
     "highlights": ["Explore Matsumoto City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -27942,8 +28018,12 @@
     "region": "Shikoku",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Matsuyama City", "Ehime Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Matsuyama_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Matsuyama_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Asuka-no_yu.jpg/1280px-Asuka-no_yu.jpg",
+    "heroImageSubject": {
+      "en": "Dogo Onsen Annex Asuka-no-Yu",
+      "ja": "道後温泉別館 飛鳥乃湯泉"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Asuka-no_yu.jpg/1280px-Asuka-no_yu.jpg",
     "description": "Largest city in Shikoku, featuring historic Matsuyama Castle atop Mt. Katsuyama and 3,000-year-old Dogo Onsen.",
     "highlights": ["Explore Matsuyama City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -29356,8 +29436,12 @@
     "region": "Kyushu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Miyazaki City", "Miyazaki Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Miyazaki_Montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Miyazaki_Montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aoshima_jinja%2C_Worship_Hall_01.jpg",
+    "heroImageSubject": {
+      "en": "Aoshima Island & Devil's Washboard",
+      "ja": "青島・鬼の洗濯板"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Aoshima_jinja%2C_Worship_Hall_01.jpg",
     "description": "Subtropical resort city on Pacific coast, famous for Aoshima Island, palm trees, and Miyazaki beef.",
     "highlights": ["Explore Miyazaki City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -29547,7 +29631,12 @@
     "region": "Tohoku",
     "categories": ["City", "Culture", "Food"],
     "tags": ["City", "History", "Food"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Morioka_Montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg/1280px-171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg",
+    "heroImageSubject": {
+      "en": "Bank of Iwate Red Brick Building",
+      "ja": "岩手銀行赤レンガ館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg/1280px-171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg",
     "description": "The capital of Iwate Prefecture, a castle-town city where the Kitakami and Nakatsu rivers meet.",
     "highlights": [
       "Morioka Castle Site Park",
@@ -31211,8 +31300,8 @@
     "region": "Chubu",
     "categories": ["Relaxation", "History"],
     "tags": ["Shinshu Kamakura", "Sulfur baths", "Temples", "Onsen"],
-    "heroImage": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1000",
-    "image": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1000",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Bessho_Onsen_01.JPG/1920px-Bessho_Onsen_01.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Bessho_Onsen_01.JPG/1920px-Bessho_Onsen_01.JPG",
     "description": "Known as the 'Kamakura of Shinshu', Bessho is Nagano's oldest hot spring town, boasting historic temples and therapeutic sulfur baths.",
     "highlights": [
       "Anraku-ji Temple (Octagonal Pagoda)",
@@ -32592,7 +32681,7 @@
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Hub", "Okinawa", "History", "Food", "Shopping"],
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Naha_Shuri_Castle02s5s3200.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Naha_montage.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Naha_Shuri_Castle02s5s3200.jpg",
     "description": "Okinawa's capital and subtropical gateway, featuring Kokusai-dori shopping boulevard and historic Shuri Castle.",
     "highlights": ["Explore Naha City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -33229,8 +33318,8 @@
     "region": "Kansai",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Nara City", "Nara Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Nara_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Nara_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/1920px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/1920px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
     "description": "Japan's 8th-century capital, renowned for free-roaming sacred deer in Nara Park and Todai-ji Great Buddha.",
     "highlights": ["Explore Nara City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -33324,8 +33413,12 @@
       "Historic Monuments of Ancient Nara",
       "Nara"
     ],
-    "heroImage": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?q=80&w=1280&auto=format&fit=crop",
-    "image": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?q=80&w=1280&auto=format&fit=crop",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Yakushiji_Nara06s3s4440.jpg/1280px-Yakushiji_Nara06s3s4440.jpg",
+    "heroImageSubject": {
+      "en": "Yakushi-ji Temple",
+      "ja": "薬師寺"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Yakushiji_Nara06s3s4440.jpg/1280px-Yakushiji_Nara06s3s4440.jpg",
     "description": "Historic Monuments of Ancient Nara is a UNESCO World Heritage Site in Nara, designated for its outstanding universal cultural or natural value.",
     "highlights": [
       "UNESCO Heritage Monument",
@@ -33666,8 +33759,12 @@
     "region": "Kanto",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Narita City", "Chiba Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Narita_montage2.jpg/1280px-Narita_montage2.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Narita_montage2.jpg/1280px-Narita_montage2.jpg",
+    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/120803%20Narita-san%20Shinsho-ji%20Narita%20Chiba%20pref%20Japan01n.jpg",
+    "heroImageSubject": {
+      "en": "Shinsho-ji",
+      "ja": "成田山新勝寺"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/120803%20Narita-san%20Shinsho-ji%20Narita%20Chiba%20pref%20Japan01n.jpg",
     "description": "The historic home of Naritasan Shinshoji Temple, lively Omotesando market street, and Narita International Airport.",
     "highlights": [
       "Naritasan Shinshoji Temple",
@@ -35496,8 +35593,12 @@
     "region": "Chubu",
     "categories": ["Coast", "Nature"],
     "tags": ["Scenic Drive", "Seafood", "Rugged"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Noto_Peninsula_Ishikawa_Japan_SRTM.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Noto_Peninsula_Ishikawa_Japan_SRTM.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mitsukejima.jpg",
+    "heroImageSubject": {
+      "en": "Noto Hanto Quasi-National Park",
+      "ja": "能登半島国定公園"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mitsukejima.jpg",
     "description": "Discover Noto Peninsula, a prominent destination in Ishikawa. With its rich mix of scenic drive, seafood, rugged, it's a highly recommended spot for a 8-hour getaway.",
     "highlights": [
       "Explore top-rated coast locations",
@@ -35603,8 +35704,8 @@
     "region": "Chubu",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Numazu City", "Shizuoka Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Numazu_Montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Numazu_Montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg/1920px-View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg/1920px-View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk%2C_Hakone%2C_Japan1.jpg",
     "description": "Suruga Bay port city famous for Numazu Deep Sea Aquarium and fresh seafood dining.",
     "highlights": ["Explore Numazu City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -36376,8 +36477,8 @@
     "region": "Kanto",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Odawara City", "Kanagawa Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Odawara_montage.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Odawara_montage.JPG",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/1920px-Odawara-jo.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/1920px-Odawara-jo.jpg",
     "description": "Kanagawa's historic gateway to Hakone, featuring the formidable Odawara Castle, kamaboko seafood, and ocean views.",
     "highlights": [
       "Odawara Castle Keep & Park",
@@ -37023,8 +37124,12 @@
     "region": "Chugoku",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Okayama City", "Okayama Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/20/Okayama_Montage2.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Okayama_Montage2.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Okayama_Castle%2C_November_2016_-02.jpg/1280px-Okayama_Castle%2C_November_2016_-02.jpg",
+    "heroImageSubject": {
+      "en": "Okayama Castle (Crow Castle)",
+      "ja": "岡山城"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Okayama_Castle%2C_November_2016_-02.jpg/1280px-Okayama_Castle%2C_November_2016_-02.jpg",
     "description": "Sunny city featuring Korakuen Garden (Three Great Gardens of Japan), Okayama 'Crow' Castle, and Momotaro folklore.",
     "highlights": ["Explore Okayama City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -39343,8 +39448,8 @@
     "region": "Hokkaido",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Otaru City", "Hokkaido Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/08/Otaru_Montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Otaru_Montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Otaru_Canal_HDR1.jpg/1920px-Otaru_Canal_HDR1.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Otaru_Canal_HDR1.jpg/1920px-Otaru_Canal_HDR1.jpg",
     "description": "Nostalgic canal port town near Sapporo, famous for stone warehouses, glasscraft shops, and fresh seafood sushi.",
     "highlights": ["Explore Otaru City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -40787,8 +40892,12 @@
     "region": "Kanto",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Sagamihara City", "Kanagawa Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/95/Sagamihara_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Sagamihara_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lake_Sagami_-_2005_Nov_10_various_10.jpg/3840px-Lake_Sagami_-_2005_Nov_10_various_10.jpg",
+    "heroImageSubject": {
+      "en": "Lake Sagami",
+      "ja": "相模湖"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lake_Sagami_-_2005_Nov_10_various_10.jpg/3840px-Lake_Sagami_-_2005_Nov_10_various_10.jpg",
     "description": "A spacious green Kanagawa city home to Lake Sagami, JAXA Sagamihara Campus, and Sagamihara Park.",
     "highlights": [
       "Lake Sagami Resort",
@@ -40896,8 +41005,12 @@
     "region": "Kanto",
     "categories": ["City", "Museum", "Shrine"],
     "tags": ["Bonsai", "Railway Museum"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Saitama_city_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Saitama_city_montage.jpg",
+    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Front%20shrine%20of%20the%20Hikawa%20shrine.jpg",
+    "heroImageSubject": {
+      "en": "Musashi Ichinomiya Hikawa Shrine",
+      "ja": "武蔵一宮氷川神社"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Front%20shrine%20of%20the%20Hikawa%20shrine.jpg",
     "description": "Saitama's capital city combining Omiya Railway Museum, Omiya Bonsai Village, Musashi Ichinomiya Hikawa Shrine, and Super Arena.",
     "highlights": [
       "Omiya Railway Museum",
@@ -41133,7 +41246,8 @@
     "region": "Kanto",
     "categories": ["Culture"],
     "tags": ["Culture", "Saitama City"],
-    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Saitama%20city%20montage.jpg?width=1600",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg",
     "description": "Modern urban district in Saitama City developed on former railway freight yards. It is home to the Saitama Super Arena, the Cocoon City shopping complex and the Keyaki Hiroba open plaza, with broad pedestrian spaces.",
     "highlights": ["Culture", "Shopping"],
     "coordinates": {
@@ -41454,8 +41568,8 @@
     "region": "Kansai",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Sakai City", "Osaka Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sakai_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sakai_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1920px-Old_Sakai_Lighthouse.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1920px-Old_Sakai_Lighthouse.jpg",
     "description": "Ancient port city famous for Mozu Kofun Burial Mounds (UNESCO) and traditional Japanese kitchen knives.",
     "highlights": ["Explore Sakai City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -44883,8 +44997,12 @@
     "region": "Kansai",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Shirahama Town", "Wakayama Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Shirahama_montages.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Shirahama_montages.JPG",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg/1920px-131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg",
+    "heroImageSubject": {
+      "en": "Shirahama White Beach & Coastal Resort",
+      "ja": "白良浜・白浜温泉リゾート"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg/1920px-131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan05s3.jpg",
     "description": "Subtropical resort town famous for white sand beaches, outdoor hot springs, and Engetsuto Island sunset views.",
     "highlights": ["Explore Shirahama Town", "Local Culture & Cuisine"],
     "coordinates": {
@@ -45205,8 +45323,8 @@
     "region": "Hokkaido",
     "categories": ["World Heritage", "Nature", "Sightseeing"],
     "tags": ["UNESCO World Heritage", "Shiretoko", "Hokkaido"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg/1280px-Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg/1280px-Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg/1920px-140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg/1920px-140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg",
     "description": "National park (1964) on the Shiretoko Peninsula in eastern Hokkaido — drift ice, brown bears, Steller's sea eagles, waterfalls and primeval forest. The peninsula was inscribed as a UNESCO World Heritage Site (2005) for its natural value.",
     "highlights": [
       "Drift ice and Shiretoko Five Lakes",
@@ -47166,8 +47284,8 @@
     "region": "Chubu",
     "categories": ["City", "Shrine", "History"],
     "tags": ["Great Buddha", "Doraemon", "Crafts"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Takaoka_montage.JPG/330px-Takaoka_montage.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Takaoka_montage.JPG/330px-Takaoka_montage.JPG",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Takaoka_Daibutsu_5.jpg/1920px-Takaoka_Daibutsu_5.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Takaoka_Daibutsu_5.jpg/1920px-Takaoka_Daibutsu_5.jpg",
     "description": "Discover Takaoka, a prominent destination in Toyama. With its rich mix of great buddha, doraemon, crafts, it's a highly recommended spot for a 8-hour getaway.",
     "highlights": [
       "Explore top-rated city locations",
@@ -49845,8 +49963,12 @@
     "region": "Shikoku",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Tokushima City", "Tokushima Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tokushima_Montage2.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tokushima_Montage2.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bizan01.jpg",
+    "heroImageSubject": {
+      "en": "Mount Bizan Ropeway",
+      "ja": "眉山ロープウェイ"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bizan01.jpg",
     "description": "Eastern Shikoku city world-famous for the Awa Odori summer dance festival and the Mount Bizan ropeway.",
     "highlights": ["Explore Tokushima City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -51116,8 +51238,12 @@
     "region": "Chugoku",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Tottori City", "Tottori Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tottori_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tottori_montage.jpg",
+    "heroImage": "https://images.unsplash.com/photo-1693188074158-00e5edb3d0ac",
+    "heroImageSubject": {
+      "en": "Tottori Sand Dunes",
+      "ja": "鳥取砂丘"
+    },
+    "image": "https://images.unsplash.com/photo-1693188074158-00e5edb3d0ac",
     "description": "Coastal capital famous for Tottori Sand Dunes (Japan's largest sand dunes) and Sand Museum.",
     "highlights": ["Explore Tottori City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -53841,8 +53967,12 @@
     "region": "Kansai",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Wakayama City", "Wakayama Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wakayama_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wakayama_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Wakanoura_viewed_from_Mount_Takozushi.jpg/1920px-Wakanoura_viewed_from_Mount_Takozushi.jpg",
+    "heroImageSubject": {
+      "en": "Kataonami Beach & Wakanoura Bay",
+      "ja": "片男波海水浴場・和歌の浦"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Wakanoura_viewed_from_Mount_Takozushi.jpg/1920px-Wakanoura_viewed_from_Mount_Takozushi.jpg",
     "description": "Coastal castle city famous for Wakayama Castle, Kuroshio Seafood Market, and Wakayama ramen.",
     "highlights": ["Explore Wakayama City", "Local Culture & Cuisine"],
     "coordinates": {
@@ -54156,7 +54286,12 @@
     "region": "Tohoku",
     "categories": ["City", "Culture", "Food"],
     "tags": ["City", "Culture", "Nature"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Yamagata_Montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bunshokan%2C_Yamagata_20170401-3.jpg/1280px-Bunshokan%2C_Yamagata_20170401-3.jpg",
+    "heroImageSubject": {
+      "en": "Yamagata Bunshokan",
+      "ja": "山形県郷土館文翔館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bunshokan%2C_Yamagata_20170401-3.jpg/1280px-Bunshokan%2C_Yamagata_20170401-3.jpg",
     "description": "The capital of Yamagata Prefecture, a gateway to Yamadera and the Zao mountain area.",
     "highlights": ["Kajo Park", "Yamadera access", "Yamagata food culture"],
     "coordinates": {
@@ -54265,8 +54400,8 @@
     "region": "Chubu",
     "categories": ["Nature", "Hiking"],
     "tags": ["Five-Tier Falls", "Active Hiking", "Valleys", "Forest Therapy"],
-    "heroImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
-    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Nishizawa-Valley.jpg/1280px-Nishizawa-Valley.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Nishizawa-Valley.jpg/1280px-Nishizawa-Valley.jpg",
     "description": "A spectacular mountain valley featuring Nanatsugama Godan Falls, pristine forest trails, and therapeutic forest walking paths.",
     "highlights": [
       "Nanatsugama Godan Falls (Five-Tier Cascades)",
@@ -54367,8 +54502,8 @@
     "region": "Chubu",
     "categories": ["Nature", "Hiking"],
     "tags": ["Gorge hikes", "Granite peaks", "Waterfalls", "Foliage"],
-    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1000",
-    "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1000",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG/1920px-Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG/1920px-Nagatoro_Bridge_in_Shosenkyo_entrance_of_Tenjinmori.JPG",
     "description": "Touted as one of Japan's most beautiful gorges, showcasing dramatic granite cliffs, Kakusenmei suspension bridge, and Senga Falls.",
     "highlights": [
       "Senga Falls",
@@ -57333,8 +57468,8 @@
       "Chuo City",
       "destination-hub-expansion"
     ],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tokyo_American_Club_in_Nihonbashi_8.jpg/1920px-Tokyo_American_Club_in_Nihonbashi_8.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tokyo_American_Club_in_Nihonbashi_8.jpg/1920px-Tokyo_American_Club_in_Nihonbashi_8.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Chuo-dori_from_Nihonbashi.jpg/1920px-Chuo-dori_from_Nihonbashi.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Chuo-dori_from_Nihonbashi.jpg/1920px-Chuo-dori_from_Nihonbashi.jpg",
     "description": "Tokyo's historic commercial zero-mile marker and financial district, famous for centuries-old department stores and traditional artisan shops. The iconic stone bridge has served as Japan's road network origin since 1603.",
     "highlights": ["History", "Culture", "Shopping"],
     "coordinates": {
@@ -63037,8 +63172,8 @@
       "Hiroshima City",
       "destination-hub-expansion"
     ],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Okonomi-mura_logo.png",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Okonomi-mura_logo.png",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Signboard_of_Okonomimura_Building.jpg/1920px-Signboard_of_Okonomimura_Building.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Signboard_of_Okonomimura_Building.jpg/1920px-Signboard_of_Okonomimura_Building.jpg",
     "description": "Okonomimura is a distinct visitor stop within Hiroshima City, selected to support a varied local itinerary.",
     "highlights": ["Food", "Culture", "Experience"],
     "coordinates": {
@@ -82325,8 +82460,12 @@
     "region": "Tohoku",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Hub", "Miyagi", "Matsushima", "Nihon Sankei"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Matsushima_Town-Hall.jpg/1280px-Matsushima_Town-Hall.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Matsushima_Town-Hall.jpg/1280px-Matsushima_Town-Hall.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Matsushima_Godaido_4.jpg/1280px-Matsushima_Godaido_4.jpg",
+    "heroImageSubject": {
+      "en": "Godaido",
+      "ja": "五大堂"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Matsushima_Godaido_4.jpg/1280px-Matsushima_Godaido_4.jpg",
     "description": "The waterfront gateway town of Matsushima Bay — one of Japan's Three Great Views — with the Zuigan-ji temple complex, cruise piers and oyster stalls all walkable from Matsushima-Kaigan Station, about 40 minutes from Sendai.",
     "highlights": [
       "National Treasure Zuigan-ji",
@@ -83160,8 +83299,8 @@
     "region": "Tohoku",
     "categories": ["Nature", "Experience", "Viewpoint"],
     "tags": ["Nature", "Experience", "Matsushima Town"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Japan%2C_sightseeing_boat_on_Matsushima_Bay_-_Oct_25%2C_2022_%281%29.jpg/1280px-Flag_of_Japan%2C_sightseeing_boat_on_Matsushima_Bay_-_Oct_25%2C_2022_%281%29.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Japan%2C_sightseeing_boat_on_Matsushima_Bay_-_Oct_25%2C_2022_%281%29.jpg/1280px-Flag_of_Japan%2C_sightseeing_boat_on_Matsushima_Bay_-_Oct_25%2C_2022_%281%29.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Matsushima_Bay_-_Matsushima6233.jpg/1920px-Matsushima_Bay_-_Matsushima6233.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Matsushima_Bay_-_Matsushima6233.jpg/1920px-Matsushima_Bay_-_Matsushima6233.jpg",
     "description": "A 50-minute sightseeing cruise from Chuo Pier past more than 30 of Matsushima Bay's pine-clad islands — the definitive way to see one of Japan's Three Great Views from the water.",
     "highlights": [
       "50-minute round trip",
@@ -95131,8 +95270,8 @@
     "region": "Chubu",
     "categories": ["Nature", "Park", "Outdoors"],
     "tags": ["National Park", "国立公園", "Nature", "Shizuoka"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Fuji-Hakone-Izu_National_Park_banner.jpg/1920px-Fuji-Hakone-Izu_National_Park_banner.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Fuji-Hakone-Izu_National_Park_banner.jpg/1920px-Fuji-Hakone-Izu_National_Park_banner.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Asagiri_Highland_and_Mount_Fuji.JPG/1920px-Asagiri_Highland_and_Mount_Fuji.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Asagiri_Highland_and_Mount_Fuji.JPG/1920px-Asagiri_Highland_and_Mount_Fuji.JPG",
     "description": "Japan's most visited national park (1936), wrapping Mt. Fuji, the Hakone caldera with Lake Ashi, and the Izu Peninsula coast with its beaches, onsen and cliffs.",
     "highlights": [
       "Mt. Fuji views",
@@ -96997,8 +97136,8 @@
     "region": "Okinawa",
     "categories": ["Nature", "Park", "Outdoors"],
     "tags": ["National Park", "国立公園", "Nature", "Okinawa"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Iriomote-Ishigaki_National_Park_banner.jpg/1920px-Iriomote-Ishigaki_National_Park_banner.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Iriomote-Ishigaki_National_Park_banner.jpg/1920px-Iriomote-Ishigaki_National_Park_banner.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mariyudo_iriomote_2007-04-05.jpg/1920px-Mariyudo_iriomote_2007-04-05.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mariyudo_iriomote_2007-04-05.jpg/1920px-Mariyudo_iriomote_2007-04-05.jpg",
     "description": "National park (1972) of the Yaeyama islands: Iriomote's mangrove rivers and Iriomote cat habitat, the coral lagoons of Ishigaki, and the Taketomi village.",
     "highlights": [
       "Iriomote mangroves",
@@ -119713,8 +119852,8 @@
     "region": "Kyushu",
     "categories": ["Onsen", "Relaxation", "Food"],
     "tags": ["Ureshino", "Tea"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ureshino_city_office.JPG/1280px-Ureshino_city_office.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ureshino_city_office.JPG/1280px-Ureshino_city_office.JPG",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Ureshino_onsen.jpg/1920px-Ureshino_onsen.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Ureshino_onsen.jpg/1920px-Ureshino_onsen.jpg",
     "description": "Smooth 'beauty bath' town famous for its silky sodium water and the hand-finished Ureshino tea noodles.",
     "highlights": [
       "Bathe in the silky sodium spring",
@@ -119806,8 +119945,8 @@
     "region": "Chugoku",
     "categories": ["Onsen", "Relaxation", "Nature"],
     "tags": ["Radium Onsen", "Tottori"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Misasa_montage.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Misasa_montage.JPG",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Misasa_onsen_kawaranoyu_202106.jpg/1920px-Misasa_onsen_kawaranoyu_202106.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Misasa_onsen_kawaranoyu_202106.jpg/1920px-Misasa_onsen_kawaranoyu_202106.jpg",
     "description": "One of Japan's three oldest radium hot springs, tucked into the Misasa river valley beneath the granite walls of Mitoku-san.",
     "highlights": [
       "Soak in the radioactive-hot spring bathhouses",
@@ -120006,8 +120145,8 @@
     "region": "Chugoku",
     "categories": ["Town", "Food", "Transit Hub"],
     "tags": ["Yonago Castle", "Gate of San'in"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/80/Yonago_montage_2017.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Yonago_montage_2017.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Yonago_Castle_07.JPG/1920px-Yonago_Castle_07.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Yonago_Castle_07.JPG/1920px-Yonago_Castle_07.JPG",
     "description": "San'in's lively gateway — castle-crowned hills, Shotengai food streets and the water gates of the Sakaiminato coast nearby.",
     "highlights": [
       "Climb Yonago Castle ruins for the coast panorama",
@@ -120392,8 +120531,12 @@
     "region": "Chubu",
     "categories": ["City", "Food", "Culture"],
     "tags": ["Kansui Park", "Toyama Bay"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Toyama_montage_0.png",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Toyama_montage_0.png",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg/1280px-TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg",
+    "heroImageSubject": {
+      "en": "Toyama Glass Art Museum",
+      "ja": "富山市ガラス美術館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg/1280px-TOYAMA_KIRARI_Toyama_Glass_Art_Museum_ac_%281%29.jpg",
     "description": "Toyama prefecture's capital — a bay-side city of ringed canals, the glass-art museum at its centre and the snow-alps terminal at its edge.",
     "highlights": [
       "See the Kengo Kuma glass museum at Kansui Park",

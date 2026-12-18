@@ -23,7 +23,7 @@
     "lat": 36.7417,
     "lng": 137.015
   },
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Takaoka_montage.JPG/330px-Takaoka_montage.JPG",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Takaoka_Daibutsu_5.jpg/1920px-Takaoka_Daibutsu_5.jpg",
   "prefecture": "Toyama",
   "totalTripHours": 8,
   "walkingMin": 360,
@@ -58,7 +58,7 @@
       "kanayamachi-casting-district"
     ]
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Takaoka_montage.JPG/330px-Takaoka_montage.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Takaoka_Daibutsu_5.jpg/1920px-Takaoka_Daibutsu_5.jpg",
   "weatherDependence": "moderate",
   "reservation": "None required",
   "parking": "Available on site",
@@ -74,9 +74,9 @@
   "businessHours": "No fixed hours (city area)",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY 3.0",
-    "attribution": "shiro524 (talk)",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takaoka_montage.JPG"
+    "license": "CC BY-SA 4.0",
+    "attribution": "Zairon",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takaoka_Daibutsu_5.jpg"
   },
   "seasonMetadata": {
     "method": "unknown",

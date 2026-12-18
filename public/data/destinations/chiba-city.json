@@ -21,7 +21,7 @@
     "lat": 35.6073,
     "lng": 140.1063
   },
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chiba_montage.jpg",
+  "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tiba%20Koen-3.JPG",
   "prefecture": "Chiba",
   "totalTripHours": 8,
   "walkingMin": 60,
@@ -41,12 +41,12 @@
   ],
   "description": "Chiba Prefecture's capital facing Tokyo Bay, home to Makuhari Messe, Chiba Port Tower, and urban monorail system.",
   "schemaVersion": 2,
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chiba_montage.jpg",
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tiba%20Koen-3.JPG",
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Chiba City via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Chiba%20City"
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "江戸村のとくぞう",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiba_Koen-3.JPG"
   },
   "status": "published",
   "travelEstimate": {
@@ -208,5 +208,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chiba_(city)",
   "wikipediaPageId": 6792812,
-  "wikidataId": "Q170616"
+  "wikidataId": "Q170616",
+  "heroImageSubject": {
+    "en": "Chiba Park",
+    "ja": "千葉公園"
+  }
 }

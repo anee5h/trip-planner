@@ -1764,6 +1764,37 @@ describe("image validator transient network recovery", () => {
     });
   });
 
+  it("rejects montage hero files and only warns on town hall files (KAI-553)", async () => {
+    const commons = (file: string) =>
+      `https://upload.wikimedia.org/wikipedia/commons/a/ab/${file}`;
+    const result = await imagesValidator.validateDeterministic(
+      makeContext([
+        { id: "city-with-montage", url: commons("Kobe_montage1.jpg") },
+        { id: "town-with-hall", url: commons("Hakone_Town_Hall.JPG") },
+        { id: "real-photo", url: commons("Himeji_castle_in_may_2015.jpg") },
+      ]),
+    );
+
+    expect(result.passed).toBe(false);
+    expect(result.issues).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          severity: "error",
+          code: "IMAGE_NOT_A_PLACE_PHOTO",
+          targetId: "city-with-montage",
+        }),
+        expect.objectContaining({
+          severity: "warning",
+          code: "IMAGE_CIVIC_BUILDING",
+          targetId: "town-with-hall",
+        }),
+      ]),
+    );
+    expect(
+      result.issues.filter((issue) => issue.targetId === "real-photo"),
+    ).toEqual([]);
+  });
+
   it("keeps local image policy and required-image errors blocking", async () => {
     const context = makeContext([
       { id: "wrong-scheme", url: "http://upload.wikimedia.org/image.jpg" },

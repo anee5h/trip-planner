@@ -4,7 +4,7 @@
   "prefecture": "Tokyo",
   "region": "Kanto",
   "categories": ["Culture", "Nature", "Food"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/17/Cyofushiyakusyo.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jindai-ji_in_Chofu%2C_Tokyo_002.jpg/1920px-Jindai-ji_in_Chofu%2C_Tokyo_002.jpg",
   "description": "Leafy suburban Tokyo town famous for Jindaiji Temple, hand-made Soba noodles, and GeGeGe no Kitaro anime heritage.",
   "highlights": [
     "Jindaiji Temple",
@@ -53,12 +53,12 @@
     "lng": 139.5407066
   },
   "schemaVersion": 2,
-  "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Cyofushiyakusyo.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jindai-ji_in_Chofu%2C_Tokyo_002.jpg/1920px-Jindai-ji_in_Chofu%2C_Tokyo_002.jpg",
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Chofu via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Chofu"
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "掬茶",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jindai-ji_in_Chofu,_Tokyo_002.jpg"
   },
   "status": "published",
   "travelEstimate": {
@@ -201,5 +201,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ch%C5%8Dfu",
   "wikipediaPageId": 329697,
-  "wikidataId": "Q210667"
+  "wikidataId": "Q210667",
+  "heroImageSubject": {
+    "en": "Jindaiji Temple",
+    "ja": "深大寺"
+  }
 }

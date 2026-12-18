@@ -7,8 +7,8 @@
   "prefecture": "Chiba",
   "region": "Kanto",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Funabashi_montage.jpg/1280px-Funabashi_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Funabashi_montage.jpg/1280px-Funabashi_montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Funabashi-Andersen-Park_33.jpg/1280px-Funabashi-Andersen-Park_33.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Funabashi-Andersen-Park_33.jpg/1280px-Funabashi-Andersen-Park_33.jpg",
   "description": "A major commercial Chiba city home to Hanzankansen Park, Funabashi Andersen Park, and lively shopping districts.",
   "highlights": [
     "Funabashi Andersen Park",
@@ -201,5 +201,15 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Funabashi",
   "wikipediaPageId": 199755,
-  "wikidataId": "Q271417"
+  "wikidataId": "Q271417",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "RuinDig/Yuki Uchida, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funabashi-Andersen-Park_33.jpg"
+  },
+  "heroImageSubject": {
+    "en": "H.C. Andersen Park",
+    "ja": "ふなばしアンデルセン公園"
+  }
 }

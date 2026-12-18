@@ -8,8 +8,8 @@
   "prefecture": "Ehime",
   "region": "Shikoku",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Matsuyama_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Matsuyama_montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Asuka-no_yu.jpg/1280px-Asuka-no_yu.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Asuka-no_yu.jpg/1280px-Asuka-no_yu.jpg",
   "description": "Largest city in Shikoku, featuring historic Matsuyama Castle atop Mt. Katsuyama and 3,000-year-old Dogo Onsen.",
   "highlights": ["Explore Matsuyama City", "Local Culture & Cuisine"],
   "totalTripHours": 6,
@@ -72,9 +72,9 @@
   "municipalityId": "Ehime:matsuyama",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY-SA 3.0",
-    "attribution": "File:Dōgo Onsen Honkan.jpg by Simon, Uploaded by User:トトト\nFile:Shiki Masaoka sto",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsuyama_montage.jpg"
+    "license": "CC0",
+    "attribution": "Drivephotographer",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asuka-no_yu.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -138,5 +138,9 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "heroImageSubject": {
+    "en": "Dogo Onsen Annex Asuka-no-Yu",
+    "ja": "道後温泉別館 飛鳥乃湯泉"
   }
 }

@@ -74,11 +74,10 @@
   "collections": [],
   "relationships": {},
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Ureshino Onsen via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Ureshino,_Saga",
-    "url": null
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Totti",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ureshino_onsen.jpg"
   },
   "scoreMetadata": {
     "state": "estimated",
@@ -92,8 +91,8 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ureshino_city_office.JPG/1280px-Ureshino_city_office.JPG",
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ureshino_city_office.JPG/1280px-Ureshino_city_office.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Ureshino_onsen.jpg/1920px-Ureshino_onsen.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Ureshino_onsen.jpg/1920px-Ureshino_onsen.jpg",
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",

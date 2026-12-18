@@ -7,8 +7,8 @@
   "prefecture": "Kanagawa",
   "region": "Kanto",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/95/Sagamihara_montage.jpg",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Sagamihara_montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lake_Sagami_-_2005_Nov_10_various_10.jpg/3840px-Lake_Sagami_-_2005_Nov_10_various_10.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lake_Sagami_-_2005_Nov_10_various_10.jpg/3840px-Lake_Sagami_-_2005_Nov_10_various_10.jpg",
   "description": "A spacious green Kanagawa city home to Lake Sagami, JAXA Sagamihara Campus, and Sagamihara Park.",
   "highlights": [
     "Lake Sagami Resort",
@@ -199,5 +199,15 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sagamihara",
   "wikipediaPageId": 451296,
-  "wikidataId": "Q209779"
+  "wikidataId": "Q209779",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "Nesnad",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Sagami_-_2005_Nov_10_various_10.jpg"
+  },
+  "heroImageSubject": {
+    "en": "Lake Sagami",
+    "ja": "相模湖"
+  }
 }

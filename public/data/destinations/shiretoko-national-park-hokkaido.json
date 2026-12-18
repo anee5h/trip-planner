@@ -4,7 +4,7 @@
   "prefecture": "Hokkaido",
   "region": "Hokkaido",
   "categories": ["World Heritage", "Nature", "Sightseeing"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg/1280px-Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg/1920px-140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg",
   "description": "National park (1964) on the Shiretoko Peninsula in eastern Hokkaido — drift ice, brown bears, Steller's sea eagles, waterfalls and primeval forest. The peninsula was inscribed as a UNESCO World Heritage Site (2005) for its natural value.",
   "highlights": [
     "Drift ice and Shiretoko Five Lakes",
@@ -33,12 +33,12 @@
     "lng": 145.02
   },
   "schemaVersion": 2,
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg/1280px-Shiretoko_Peninsula_Hokkaido_Japan_SRTM.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg/1920px-140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Shiretoko via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiretoko Peninsula Hokkaido Japan SRTM.jpg"
+    "license": "CC BY 2.5",
+    "attribution": "663highland",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg"
   },
   "status": "verified",
   "collections": [
