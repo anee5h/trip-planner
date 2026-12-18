@@ -440,6 +440,12 @@ test("PR A: Hakone keeps its estimate but discloses uncertain affordability in E
     await expect(note).toContainText(expected);
     await expect(note).not.toContainText(/Within your|予算内に収まる見込み/);
 
+    // Axe samples the blended text colour during the cost panel fade-in.
+    await page.locator("#detail-panel-cost").evaluate(async (panel) => {
+      await Promise.all(
+        panel.getAnimations().map((animation) => animation.finished),
+      );
+    });
     const a11y = await new AxeBuilder({ page })
       .include('[data-testid="budget-fit-note"]')
       .withTags([

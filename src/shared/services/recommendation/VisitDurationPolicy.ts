@@ -44,8 +44,18 @@ function formatVisitDurationEndpoint(minutes: number, locale: "en" | "ja") {
 export function formatEffectiveVisitDuration(
   dest: Destination,
   locale: "en" | "ja",
+  compact = false,
 ): string {
   const duration = getEffectiveVisitDuration(dest);
+  if (
+    compact &&
+    locale === "en" &&
+    duration.minMins >= 60 &&
+    duration.minMins !== duration.maxMins
+  ) {
+    const hours = (minutes: number) => Math.round(minutes / 6) / 10;
+    return `${duration.source === "curated" ? "" : "~"}${hours(duration.minMins)}–${hours(duration.maxMins)} hrs`;
+  }
   const range =
     duration.minMins === duration.maxMins
       ? formatVisitDurationEndpoint(duration.minMins, locale)

@@ -59,6 +59,19 @@ afterEach(() => {
 });
 
 describe("OriginLocationDisplay", () => {
+  it("omits the prefix when the planner already labels the origin", () => {
+    act(() =>
+      root.render(
+        <OriginLocationDisplay
+          origin="Nakayama Station (中山駅), Kanagawa"
+          onEdit={vi.fn()}
+          hideFromPrefix
+        />,
+      ),
+    );
+    expect(host.textContent).toContain("Nakayama Station, Kanagawa");
+    expect(host.textContent).not.toContain("From");
+  });
   it("updates to the active locale without mixed-language text", () => {
     render();
     expect(host.textContent).toContain("From");

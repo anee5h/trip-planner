@@ -5,6 +5,7 @@ import { formatOriginLocation } from "@/shared/utils/formatOriginLocation";
 import { GlassSurface } from "@/shared/components/ui/GlassSurface";
 
 interface OriginLocationDisplayProps {
+  hideFromPrefix?: boolean;
   origin: string;
   onEdit: () => void;
   editDisabled?: boolean;
@@ -13,6 +14,7 @@ interface OriginLocationDisplayProps {
 }
 
 export function OriginLocationDisplay({
+  hideFromPrefix = false,
   origin,
   onEdit,
   editDisabled = false,
@@ -39,9 +41,11 @@ export function OriginLocationDisplay({
         <MapPin className="size-4 shrink-0 text-emerald-500" />
         <div className="min-w-0">
           <p className="min-w-0 truncate text-sm" title={formattedText}>
-            <span className="text-slate-500 dark:text-slate-300">
-              {t("origin.from")} {locale === "ja" ? "　" : ""}
-            </span>
+            {!hideFromPrefix && (
+              <span className="text-slate-500 dark:text-slate-300">
+                {t("origin.from")} {locale === "ja" ? "　" : ""}
+              </span>
+            )}
             <span className="font-semibold text-slate-700 dark:text-slate-200">
               {formattedText}
             </span>

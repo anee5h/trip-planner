@@ -790,6 +790,7 @@ function DestinationCard({
       return (
         <div
           data-testid="destination-card-travel-time"
+          title={rail && !isSameAnchor ? modeLabel : undefined}
           className={`flex min-w-0 flex-wrap items-start gap-x-1 gap-y-0.5 whitespace-normal ${isSavedVariant ? "text-[11px]" : ""} ${compact || compactCard ? "" : "md:col-span-2"}`}
         >
           <Icon className="mr-0 mt-0.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
@@ -807,7 +808,7 @@ function DestinationCard({
             className="min-w-0 break-words"
           >
             {formattedTime || cardCopy.travelUnavailable}
-            {formattedTime && !isSameAnchor && isDriving
+            {formattedTime && !isSameAnchor && isDriving && !rail
               ? t("compare.driving")
               : ""}
           </span>
@@ -815,7 +816,7 @@ function DestinationCard({
             <span
               data-testid="destination-card-transport-mode"
               className={
-                compactCard && mode !== "shinkansen"
+                rail || (browse && mode !== "shinkansen")
                   ? "sr-only"
                   : "shrink-0 text-[10px] font-bold text-slate-500 dark:text-slate-400 md:text-xs"
               }
@@ -917,7 +918,7 @@ function DestinationCard({
         <span className="sr-only">{t("ui.visitTime")} </span>
         {isOvernight && durationEst
           ? formatTripDurationLabel(durationEst, locale)
-          : formatEffectiveVisitDuration(destination, locale)}
+          : formatEffectiveVisitDuration(destination, locale, true)}
       </span>
     ) : null;
   const entryOrRegionNode = (
