@@ -256,7 +256,7 @@ test.describe("KAI-89 rendered data safety", () => {
       page
         .locator(`a[href^="${hrefPrefix}"]`)
         .first()
-        .locator('xpath=ancestor::div[contains(@class,"rounded-card")]');
+        .locator('xpath=ancestor::*[@data-testid="destination-card"]');
     const scoreChips =
       '[data-testid="meguruto-score"], [data-testid="meguruto-score-estimated"], [data-testid="meguruto-score-unavailable"]';
     await page.goto("/destinations?q=otsu");

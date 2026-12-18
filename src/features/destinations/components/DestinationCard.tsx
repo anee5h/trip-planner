@@ -455,6 +455,59 @@ function DestinationCard({
     visitDate,
     childCount,
   ]);
+  const linkedDetailState =
+    virtualGroup || wardGroup || !exploreSearch
+      ? linkState
+      : { ...linkState, exploreSearch };
+  const navigateWithFreshSearch = () => {
+    const freshSearch = exploreSearchOf({
+      search:
+        typeof window !== "undefined"
+          ? window.location.search
+          : location.search,
+      state: location.state,
+    });
+    navigate(detailPath, {
+      state: {
+        ...(linkState ?? {}),
+        ...(freshSearch ? { exploreSearch: freshSearch } : {}),
+      },
+    });
+  };
+  const handleDetailLinkClick = (
+    event: React.MouseEvent<HTMLAnchorElement>,
+  ) => {
+    recommendationAnalytics.trackClick(destination.id, rank);
+    if (
+      virtualGroup ||
+      wardGroup ||
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return;
+    }
+    event.preventDefault();
+    navigateWithFreshSearch();
+  };
+  const handleCardClick = (event: React.MouseEvent<HTMLDivElement>) => {
+    if (!browse) return;
+    if ((event.target as Element).closest("a,button")) return;
+    if (
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return;
+    }
+    recommendationAnalytics.trackClick(destination.id, rank);
+    navigateWithFreshSearch();
+  };
   // KAI-278 same-origin semantics: when the destination shares the canonical
   // origin anchor (Tokyo Station -> Tokyo Station), there is no journey to
   // estimate. Skip the origin-aware engine call entirely so a raw 14-19 min
@@ -837,9 +890,10 @@ function DestinationCard({
     <Card
       data-testid="destination-card"
       data-card-variant={variant}
+      onClick={browse ? handleCardClick : undefined}
       className={
         browse
-          ? `relative grid h-full min-w-0 grid-cols-[clamp(72px,28%,124px)_minmax(0,1fr)] grid-rows-[1fr_auto] items-center gap-x-2 sm:gap-x-3 rounded-xl p-2 shadow-none ${hub ? "bg-emerald-50 border-emerald-100 dark:bg-emerald-950/60 dark:border-emerald-900" : "bg-white dark:bg-slate-900"}`
+          ? `relative grid h-full min-w-0 cursor-pointer grid-cols-[clamp(72px,28%,124px)_minmax(0,1fr)] grid-rows-[1fr_auto] items-center gap-x-2 sm:gap-x-3 rounded-xl p-2 shadow-none ${hub ? "bg-emerald-50 border-emerald-100 dark:bg-emerald-950/60 dark:border-emerald-900" : "bg-white dark:bg-slate-900"}`
           : `relative overflow-hidden h-full group rounded-card shadow-none motion-safe:transition-[transform,box-shadow] duration-fast hover:shadow-card motion-safe:hover:-translate-y-0.5 motion-safe:active:scale-[0.995] border-slate-100 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`
       }
     >
@@ -981,7 +1035,15 @@ function DestinationCard({
           data-testid="destination-card-content"
         >
           <h3 className="break-words text-base font-bold leading-tight text-slate-950 dark:text-white sm:text-lg">
-            {name}
+            <Link
+              to={detailPath}
+              state={linkedDetailState}
+              onClick={handleDetailLinkClick}
+              className="-my-0.5 inline-block min-h-6 max-w-full break-words rounded-sm py-0.5 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
+            >
+              <span className="sr-only">{cardCopy.viewDetails} </span>
+              {name}
+            </Link>
           </h3>
           <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
             {hub ? (
@@ -995,7 +1057,7 @@ function DestinationCard({
                   <Link
                     key={col.id}
                     to={`/collections/${col.slug}`}
-                    className="max-w-full"
+                    className="inline-flex min-h-6 max-w-full items-center"
                   >
                     <CollectionBadge collection={col} size="sm" />
                   </Link>
@@ -1497,53 +1559,13 @@ function DestinationCard({
         {/* Explore - dominant CTA takes remaining space; the Tokyo 23 Wards
             group opens the filtered ward list instead of a details page, and
             a virtual group opens its group target (destination or listing). */}
-        <Link
-          to={detailPath}
-          state={
-            virtualGroup || wardGroup || !exploreSearch
-              ? linkState
-              : { ...linkState, exploreSearch }
-          }
-          className={
-            browse
-              ? "absolute inset-0 rounded-xl focus-visible:ring-2 focus-visible:ring-emerald-600"
-              : "ml-auto"
-          }
-          onClick={(event) => {
-            recommendationAnalytics.trackClick(destination.id, rank);
-            if (
-              virtualGroup ||
-              wardGroup ||
-              event.defaultPrevented ||
-              event.button !== 0 ||
-              event.metaKey ||
-              event.ctrlKey ||
-              event.shiftKey ||
-              event.altKey
-            ) {
-              return;
-            }
-            event.preventDefault();
-            const freshSearch = exploreSearchOf({
-              search:
-                typeof window !== "undefined"
-                  ? window.location.search
-                  : location.search,
-              state: location.state,
-            });
-            navigate(detailPath, {
-              state: {
-                ...(linkState ?? {}),
-                ...(freshSearch ? { exploreSearch: freshSearch } : {}),
-              },
-            });
-          }}
-        >
-          {browse ? (
-            <span className="sr-only">
-              {cardCopy.viewDetails} {name}
-            </span>
-          ) : (
+        {!browse && (
+          <Link
+            to={detailPath}
+            state={linkedDetailState}
+            className="ml-auto"
+            onClick={handleDetailLinkClick}
+          >
             <Button
               variant="default"
               size="sm"
@@ -1555,8 +1577,8 @@ function DestinationCard({
             >
               {cardCopy.viewDetails}
             </Button>
-          )}
-        </Link>
+          </Link>
+        )}
       </CardFooter>
 
       <ModalBoundary>
