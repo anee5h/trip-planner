@@ -2639,3 +2639,17 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### ginza-urban
 
 - Changed paths: `reservation`, `businessHours`, `editorial.checkedAt`, `editorial.reviewedAt`, `editorial.changeSummary`, `editorial.fieldSources.highlights`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.reservation`, `editorial.changes`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+## 36. KAI-541 replace Yomiuriland spring blossom photo with winter Jewellumination image
+
+- Date: 2026-12-18.
+- Reason: Replace Yomiuriland's spring cherry-blossom photo with a CC0 winter Jewellumination image that matches the November–February best months and illumination highlight, while recording image provenance and subject.
+- Related PR: KAI-541 (Open).
+- Canonical SHA-256: `9403ae00c1f4` → `86e7abed7d88`.
+- Revert: no.
+
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg](https://commons.wikimedia.org/wiki/File:Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg).
+
+### yomiuriland
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `editorial.checkedAt`, `editorial.reviewedAt`, `editorial.changeSummary`, `editorial.fieldSources`, `editorial.changes`, `heroImageSubject`.
