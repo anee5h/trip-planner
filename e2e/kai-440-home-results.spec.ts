@@ -9,12 +9,35 @@ test("Home results use the saved origin and show a lead card", async ({
   await expect(results.getByRole("heading", { level: 2 })).toContainText(
     /trips from/i,
   );
-  const cards = results
-    .getByRole("region", { name: "Top matches for you" })
-    .locator("a[href*='/destinations/']");
-  await expect(cards).toHaveCount(10);
+  const region = results.getByRole("region", { name: "Top matches for you" });
+  const cards = region.locator("a[href*='/destinations/']");
+  await expect(cards).toHaveCount(8);
+  await expect(region.locator("a[href*='/destinations/']:visible")).toHaveCount(
+    4,
+  );
   await expect(cards.first().locator("h3")).toBeVisible();
   await expect(cards.first().locator("img")).toBeVisible();
+});
+
+test("desktop See more expands two more rows and Show less collapses them", async ({
+  page,
+}, testInfo) => {
+  test.skip(testInfo.project.name.includes("mobile"), "desktop expansion");
+  await page.goto("/");
+  const toggle = page.getByRole("button", { name: "See more", exact: true });
+  await expect(toggle).toBeVisible();
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  const cards = page.locator(
+    "#recommendations a[href*='/destinations/']:visible",
+  );
+  await expect(cards).toHaveCount(4);
+  await toggle.click();
+  const showLess = page.getByRole("button", { name: "Show less", exact: true });
+  await expect(showLess).toHaveAttribute("aria-expanded", "true");
+  await expect(cards).toHaveCount(8);
+  await showLess.click();
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await expect(cards).toHaveCount(4);
 });
 
 test("Find trips lands below the sticky header with reduced motion", async ({

@@ -158,11 +158,15 @@ async function topMatchesViewAllHref(page: Page): Promise<string | null> {
     .filter({ visible: true })
     .first()
     .locator("xpath=ancestor::section[1]");
-  return section
+  const viewAll = section
     .getByRole("link", { name: /View all top matches|もっと見る/i })
-    .filter({ visible: true })
-    .first()
-    .getAttribute("href");
+    .first();
+  if (!(await viewAll.isVisible())) {
+    await section
+      .getByRole("button", { name: "See more", exact: true })
+      .click();
+  }
+  return viewAll.getAttribute("href");
 }
 
 test.beforeEach(async ({ page }) => setup(page));

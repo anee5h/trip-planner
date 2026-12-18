@@ -75,7 +75,8 @@ interface HomeMatchCardProps {
   rank: number;
   isTopMatch?: boolean;
   showRank?: boolean;
-  featured?: boolean;
+  /** Two-column Home results use a horizontal photo-beside-details layout. */
+  horizontal?: boolean;
   partySize?: number;
   carMode?: string;
   publicModes?: string[];
@@ -128,7 +129,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   rank,
   isTopMatch,
   showRank = true,
-  featured = false,
+  horizontal = false,
   partySize = 2,
   carMode = "none",
   publicModes = ALL_PUBLIC_MODES,
@@ -482,10 +483,18 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         ...(effectiveVibe !== undefined ? { vibe: effectiveVibe } : {}),
         ...(budget !== undefined ? { budget } : {}),
       }}
-      className={`group relative flex h-full flex-1 cursor-pointer flex-col overflow-hidden rounded-card bg-transparent motion-safe:transition-transform duration-fast motion-safe:active:scale-[0.995] ${featured ? "md:flex-row" : ""}`}
+      className={`group relative flex h-full flex-1 cursor-pointer ${
+        horizontal
+          ? "min-w-0 flex-row items-start gap-3 rounded-card bg-transparent p-3 md:gap-5 md:p-3.5"
+          : "flex-col overflow-hidden rounded-card bg-transparent"
+      } motion-safe:transition-transform duration-fast motion-safe:active:scale-[0.995]`}
     >
       <div
-        className={`relative aspect-[16/10] w-full shrink-0 overflow-hidden rounded-image bg-slate-100 dark:bg-slate-800 ${featured ? "md:aspect-auto md:h-[272px] md:w-1/2" : "sm:h-48 sm:aspect-auto"}`}
+        className={
+          horizontal
+            ? "relative h-[140px] w-[140px] shrink-0 overflow-hidden rounded-image bg-slate-100 dark:bg-slate-800 md:h-[192px] md:w-[192px]"
+            : "relative aspect-[16/10] w-full shrink-0 overflow-hidden rounded-image bg-slate-100 dark:bg-slate-800 sm:h-48 sm:aspect-auto"
+        }
       >
         <LazyImage
           src={destination.heroImage}
@@ -493,14 +502,12 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
           alt={photoSubject(destination, locale) ?? title}
           responsive
           deferUntilVisible
-          // KAI-129: card image renders ~177-201px (mobile) / 248-308px
-          // (desktop). Give the browser an accurate sizes hint so it picks
-          // the 250/330/500 variant, never the multi-megapixel original.
+          // KAI-129: size the fetched variant to the rendered card image.
           // deferUntilVisible: rail-aware — don't fetch horizontally
           // off-screen rail cards on cold load.
           sizes={
-            featured
-              ? "(min-width: 1024px) 560px, (min-width: 768px) 50vw, 100vw"
+            horizontal
+              ? "(min-width: 768px) 192px, 140px"
               : "(min-width: 1024px) 370px, (min-width: 640px) 50vw, 100vw"
           }
           className="w-full h-full object-cover motion-safe:group-hover:scale-[1.03] motion-safe:transition-transform duration-sheet ease-motion"
@@ -527,7 +534,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
             Tokyo 23 Wards group (it is not a real catalogue destination). */}
         {!wardGroup && (
           <div
-            className="absolute top-2.5 right-2.5 sm:top-3 sm:right-3 z-10"
+            className={`absolute z-10 ${horizontal ? "right-2 top-2 md:right-2.5 md:top-2.5" : "right-2.5 top-2.5 sm:right-3 sm:top-3"}`}
             onClick={(e) => {
               e.stopPropagation();
               e.preventDefault();
@@ -544,11 +551,11 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
       </div>
 
       <div
-        className={`flex flex-1 flex-col ${featured ? "py-4 md:justify-center md:px-7" : "py-4"}`}
+        className={`flex min-w-0 flex-1 flex-col ${horizontal ? "self-stretch" : "py-4"}`}
       >
         <div className="flex flex-col">
           <h3
-            className={`${featured ? "text-xl md:text-3xl" : "text-lg"} font-bold text-slate-900 dark:text-white break-words leading-tight group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors`}
+            className={`${horizontal ? "text-lg md:text-2xl" : "text-lg"} font-bold text-slate-900 dark:text-white break-words leading-tight group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors`}
           >
             {title}
           </h3>
@@ -560,7 +567,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         </div>
 
         <div
-          className={`flex flex-col pt-2 ${featured ? "md:flex-none" : ""} flex-1`}
+          className={`flex flex-col pt-2 ${horizontal ? "min-h-0 flex-1" : "flex-1"}`}
         >
           {/* Trip-area line: wards · places · capacity */}
           {(isOvernight || wardGroup) && (
@@ -694,7 +701,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               to the next line when it does not fit, so an open explanation
               never squeezes the price. */}
           <div
-            className={`mt-auto flex flex-col gap-1 pt-2 text-xs font-semibold text-slate-600 dark:text-slate-300 ${featured ? "md:mt-2 md:text-sm" : ""}`}
+            className={`mt-auto flex flex-col gap-1 pt-2 text-xs font-semibold text-slate-600 dark:text-slate-300 ${horizontal ? "md:text-[13px]" : ""}`}
           >
             <div className="flex min-w-0 flex-wrap items-center gap-x-1 gap-y-0.5 sm:gap-x-1.5">
               {travelTimeText && (

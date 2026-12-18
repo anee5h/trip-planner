@@ -1,5 +1,5 @@
-import { memo } from "react";
-import React from "react";
+import React, { memo, useEffect, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import type { Destination } from "@/shared/types/destination";
 import HomeMatchCard from "./HomeMatchCard";
 import { serializePlannerSearchParams } from "@/features/destinations/destinationSearchParams";
@@ -31,6 +31,9 @@ interface TopMatchesSectionProps {
   onApplyChange: (change: Partial<PlannerControlsState>) => void;
 }
 
+const TOP_MATCHES_MAX = 8;
+const TOP_MATCHES_COLLAPSED = 4;
+
 export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
   recommendations,
   originLabel,
@@ -42,7 +45,12 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
 }) => {
   const { t } = useTranslation();
   const { locale } = useLocale();
-  const topMatches = recommendations.slice(0, 10);
+  const [expanded, setExpanded] = useState(false);
+  useEffect(() => {
+    setExpanded(false);
+  }, [recommendations]);
+  const topMatches = recommendations.slice(0, TOP_MATCHES_MAX);
+  const hasMoreMatches = topMatches.length > TOP_MATCHES_COLLAPSED;
   const isOvernight = isOvernightDuration(appliedState.tripDuration);
 
   const station =
@@ -115,13 +123,15 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
             </p>
           </div>
 
-          <SectionViewAllLink
-            to={`/destinations?${searchParamsString}`}
-            ariaLabel={t("home.viewAllTopMatches")}
-          />
+          <div className={`shrink-0 ${expanded ? "" : "md:hidden"}`}>
+            <SectionViewAllLink
+              to={`/destinations?${searchParamsString}`}
+              ariaLabel={t("home.viewAllTopMatches")}
+            />
+          </div>
         </div>
 
-        {/* Top matches horizontal scroll rail */}
+        {/* Top matches: horizontal cards, two rows on desktop, then See more */}
         {isEmpty ? (
           <NoTripsMatch
             applied={appliedState}
@@ -130,45 +140,62 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
           />
         ) : (
           <div
+            id="top-matches-grid"
             role="region"
             aria-label={t("home.topMatchesForYou")}
-            className="grid gap-4 md:grid-cols-3 md:gap-7"
+            className="grid gap-4 md:grid-cols-2 md:gap-x-6 md:gap-y-5"
           >
-            {topMatches.map((dest, index) => (
-              <div
-                key={dest.id}
-                className={
-                  index === 0 && topMatches.length % 3 === 1
-                    ? "md:col-span-3"
-                    : "h-full"
-                }
-              >
-                <HomeMatchCard
-                  destination={dest}
-                  rank={index + 1}
-                  isTopMatch
-                  showRank={false}
-                  featured={index === 0 && topMatches.length % 3 === 1}
-                  partySize={appliedState.partySize}
-                  carMode={appliedState.carMode}
-                  publicModes={appliedState.publicModes}
-                  budgetKind={
-                    appliedState.customBudgetCap !== undefined
-                      ? "custom"
-                      : "preset"
-                  }
-                  budgetTier={
-                    appliedState.customBudgetCap !== undefined
-                      ? undefined
-                      : appliedState.budgetTier
-                  }
-                  travelDate={travelDate}
-                  duration={appliedState.tripDuration}
-                  budget={appliedState.budget}
-                  vibe={appliedState.vibe}
-                />
-              </div>
-            ))}
+            {topMatches.map((dest, index) => {
+              const beyondFirstRows = index >= TOP_MATCHES_COLLAPSED;
+              return (
+                <div
+                  key={dest.id}
+                  className={`${beyondFirstRows ? (expanded ? "hidden md:block" : "hidden") : "block"} h-full`}
+                >
+                  <HomeMatchCard
+                    destination={dest}
+                    rank={index + 1}
+                    isTopMatch
+                    showRank={false}
+                    horizontal
+                    partySize={appliedState.partySize}
+                    carMode={appliedState.carMode}
+                    publicModes={appliedState.publicModes}
+                    budgetKind={
+                      appliedState.customBudgetCap !== undefined
+                        ? "custom"
+                        : "preset"
+                    }
+                    budgetTier={
+                      appliedState.customBudgetCap !== undefined
+                        ? undefined
+                        : appliedState.budgetTier
+                    }
+                    travelDate={travelDate}
+                    duration={appliedState.tripDuration}
+                    budget={appliedState.budget}
+                    vibe={appliedState.vibe}
+                  />
+                </div>
+              );
+            })}
+          </div>
+        )}
+        {hasMoreMatches && !isEmpty && (
+          <div className="mt-6 hidden justify-center md:flex">
+            <button
+              type="button"
+              aria-expanded={expanded}
+              aria-controls="top-matches-grid"
+              onClick={() => setExpanded((value) => !value)}
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-2 text-sm font-semibold text-emerald-700 transition-colors hover:bg-emerald-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:border-slate-700 dark:bg-slate-950 dark:text-emerald-300 dark:hover:bg-emerald-950/40"
+            >
+              {expanded ? t("home.showLess") : t("ui.seeMore")}
+              <ChevronDown
+                aria-hidden="true"
+                className={`size-4 transition-transform ${expanded ? "rotate-180" : ""}`}
+              />
+            </button>
           </div>
         )}
         {leadRangeLabel && (
