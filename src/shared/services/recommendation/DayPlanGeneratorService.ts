@@ -152,12 +152,14 @@ export function buildUsablePlanCandidates(
     const transitMins = transitEst.usable ? transitEst.durationMinutes : 999;
     const ratingVal = dest.ratings?.overall;
     const baseScore = ratingVal !== undefined ? ratingVal * 20 : undefined;
-    // Unrated candidates have no recommendation score. -Infinity is used only
-    // as a route sort key so they follow rated candidates, never as a score.
+    // Rated candidates carry their rating-based route score. Unrated
+    // candidates have no recommendation score; their route score is the
+    // transit/category penalty only, and the comparator keeps all rated
+    // candidates ahead of unrated ones.
     const routeScore = transitEst.usable
       ? baseScore !== undefined
         ? baseScore - transitMins * 0.8
-        : Number.NEGATIVE_INFINITY
+        : -(transitMins * 0.8)
       : -999;
     const candidate: PlannedCandidate = {
       destination: dest,
@@ -173,10 +175,7 @@ export function buildUsablePlanCandidates(
   });
 
   const usable = plannedCandidates.filter(
-    (c) =>
-      c.required ||
-      c.routeScore === Number.NEGATIVE_INFINITY ||
-      c.routeScore > -999,
+    (c) => c.required || c.routeScore > -999,
   );
 
   return {
@@ -189,6 +188,9 @@ export function buildUsablePlanCandidates(
     optional: usable
       .filter((c) => !c.required)
       .sort((a, b) => {
+        const aRated = a.recommendationScore !== undefined;
+        const bRated = b.recommendationScore !== undefined;
+        if (aRated !== bRated) return aRated ? -1 : 1;
         if (a.routeScore === b.routeScore) return 0;
         return b.routeScore - a.routeScore;
       }),
@@ -354,7 +356,7 @@ export interface PlannedCandidate {
   destination: Destination;
   /** Absent for unrated destinations (unknown is not zero). */
   recommendationScore?: number;
-  /** Route/rating sort key; -Infinity for usable unrated candidates. */
+  /** Rated route score, or transit penalty only for unrated candidates. */
   routeScore: number;
   minVisitMins: number;
   preferredVisitMins: number;
@@ -1045,7 +1047,8 @@ function simulateRouteIncremental(
       bestTransitResult = transit;
     } else {
       let bestIdx = -1;
-      let bestScore = -Infinity;
+      let bestRated = false;
+      let bestScore = Number.NEGATIVE_INFINITY;
 
       for (let i = 0; i < remaining.length; i++) {
         const cand = remaining[i];
@@ -1064,13 +1067,20 @@ function simulateRouteIncremental(
           currentLocation.id === dest.id ? 0 : transit.durationMinutes;
         const cat = dest.categories?.[0] || dest.kind || "attraction";
         const catPenalty = (categoryCounts.get(cat) || 0) * 15;
-        const seqScore =
-          cand.recommendationScore !== undefined
-            ? cand.recommendationScore - tMins * 0.8 - catPenalty
-            : Number.NEGATIVE_INFINITY;
+        const rated = cand.recommendationScore !== undefined;
+        // Unrated stops have no rating term, but still rank by transit and
+        // category penalties; rated stops always sort ahead of unrated ones.
+        const seqScore = rated
+          ? cand.recommendationScore! - tMins * 0.8 - catPenalty
+          : -(tMins * 0.8) - catPenalty;
 
-        if (bestIdx === -1 || seqScore > bestScore) {
+        if (
+          bestIdx === -1 ||
+          (rated && !bestRated) ||
+          (rated === bestRated && seqScore > bestScore)
+        ) {
           bestScore = seqScore;
+          bestRated = rated;
           bestIdx = i;
           bestTransitMins = tMins;
           bestTransitResult = transit;
