@@ -65,7 +65,7 @@
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
   },
-  "officialWebsite": "http://jozankei.jp",
+  "officialWebsite": "http://jozankei.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
@@ -138,8 +138,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Jozankei Onsen site presents the hot-spring district as an open walkable area; individual baths, ryokan stays, dining and parking are separate.",
-    "sourceUrls": ["http://jozankei.jp"],
+    "basis": "Official Jozankei Tourist Association site describes the Jozankei hot-spring town (温泉街) with accommodations, day-trip baths, sightseeing spots and dining; the district is an open area with individual bath/ryokan fees and activities separate.",
+    "sourceUrls": ["https://jozankei.jp/about/"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

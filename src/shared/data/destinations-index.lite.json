@@ -161243,7 +161243,7 @@
       "lat": 34.55413889,
       "lng": 135.49472222
     },
-    "officialWebsite": "https://www.city.sakai.lg.jp/",
+    "officialWebsite": "https://www.mozu8.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -162552,7 +162552,7 @@
       "lat": 34.672086,
       "lng": 135.49796
     },
-    "officialWebsite": "https://www.city.osaka.lg.jp/",
+    "officialWebsite": "https://www.americamura.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -162661,7 +162661,7 @@
       "lat": 34.66786111,
       "lng": 135.50263889
     },
-    "officialWebsite": "https://www.city.osaka.lg.jp/",
+    "officialWebsite": "https://osaka-info.jp/spot/hozenji-yokocho/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -163673,15 +163673,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "Official Honmyoji temple precinct guide describes the temple grounds and halls as a place for visitors; no gate admission product is listed for general grounds visiting. Optional prayers, amulets and events are separate.",
-      "sourceUrls": ["http://www.honmyouji.jp/annai.html"],
+      "basis": "Opening/admission was not verified against a specific source that states the temple admission policy; left unavailable rather than inferred from a temple precinct page.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -165275,7 +165275,7 @@
       "lat": 42.965278,
       "lng": 141.1625
     },
-    "officialWebsite": "http://jozankei.jp",
+    "officialWebsite": "http://jozankei.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -165316,8 +165316,8 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Jozankei Onsen site presents the hot-spring district as an open walkable area; individual baths, ryokan stays, dining and parking are separate.",
-      "sourceUrls": ["http://jozankei.jp"],
+      "basis": "Official Jozankei Tourist Association site describes the Jozankei hot-spring town (温泉街) with accommodations, day-trip baths, sightseeing spots and dining; the district is an open area with individual bath/ryokan fees and activities separate.",
+      "sourceUrls": ["https://jozankei.jp/about/"],
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -165929,7 +165929,7 @@
       "lat": 37.334444444,
       "lng": 140.046638888
     },
-    "officialWebsite": "https://www.city.koriyama.lg.jp/",
+    "officialWebsite": "https://www.city.koriyama.lg.jp/soshiki/144/3089.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {

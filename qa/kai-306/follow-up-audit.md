@@ -6902,9 +6902,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 55. KAI-565 — Add 47 city-coverage places in Kansai, Chugoku, Kyushu, Hokkaido and Tohoku
 
 - Date: 2026-12-19.
-- Reason: Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; remaining entries stay unavailable/source_missing. Review fixes: correct English a/an articles; restore strict kai564 assertions with separate KAI-565 branch; use neutral reservation copy for KAI-565 records without explicit reservation-policy evidence; upgrade unsupported open-area admission claims and drop placeholder opening-hours metadata.
+- Reason: Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; unsupported entries remain unavailable/source_missing. Review fixes: correct English a/an articles; restore strict kai564 assertions with separate KAI-565 branch; neutralize unsourced KAI-565 reservation claims; set honmyoji-temple admission unavailable; update open-area officialWebsite/source URLs to specific official/tourism pages; drop placeholder opening-hours metadata.
 - Related PR: KAI-565 (Local work).
-- Canonical SHA-256: `4da75e1a5786` → `194f03d6ba6d`.
+- Canonical SHA-256: `4da75e1a5786` → `1751a9f0cbd7`.
 - Revert: no.
 
 - Source (2026-12-19): [https://80000.or.jp/](https://80000.or.jp/).

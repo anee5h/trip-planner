@@ -345162,7 +345162,7 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://www.city.sakai.lg.jp/",
+    "officialWebsite": "https://www.mozu8.com/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mozu-hachimangu1.jpg/1280px-Mozu-hachimangu1.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mozu-hachimangu1.jpg/1280px-Mozu-hachimangu1.jpg",
@@ -348773,7 +348773,7 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://www.city.osaka.lg.jp/",
+    "officialWebsite": "https://www.americamura.jp/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Amerikamura_2014.jpg/1280px-Amerikamura_2014.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Amerikamura_2014.jpg/1280px-Amerikamura_2014.jpg",
@@ -349088,7 +349088,7 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://www.city.osaka.lg.jp/",
+    "officialWebsite": "https://osaka-info.jp/spot/hozenji-yokocho/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg/1280px-%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg/1280px-%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg",
@@ -351668,7 +351668,7 @@
           "Check the official website for visiting information"
         ],
         "notes": "Check the official website for current opening hours, admission, access and temporary closures for Honmyoji Temple before planning a visit.",
-        "reservation": "No reservation required; this is an open public area.",
+        "reservation": "Check the official website for admission and reservation requirements.",
         "parking": "Check the official website for parking and access information.",
         "openingHours": "See the official website for current opening hours and closure days."
       },
@@ -351681,7 +351681,7 @@
           "公式サイトで見学情報を確認"
         ],
         "notes": "浄池廟の奥には長い石段があり、これを上ると清正の銅像がある。",
-        "reservation": "予約不要です。",
+        "reservation": "入館・予約の要否は公式サイトで確認してください。",
         "parking": "駐車場・アクセスは公式サイトで確認してください。",
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
@@ -351752,17 +351752,15 @@
     "status": "published",
     "addedAt": "2026-12-19",
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "Official Honmyoji temple precinct guide describes the temple grounds and halls as a place for visitors; no gate admission product is listed for general grounds visiting. Optional prayers, amulets and events are separate.",
-      "sourceUrls": [
-        "http://www.honmyouji.jp/annai.html"
-      ],
+      "basis": "Opening/admission was not verified against a specific source that states the temple admission policy; left unavailable rather than inferred from a temple precinct page.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -356096,7 +356094,7 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "http://jozankei.jp",
+    "officialWebsite": "http://jozankei.jp/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
@@ -356169,9 +356167,9 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Jozankei Onsen site presents the hot-spring district as an open walkable area; individual baths, ryokan stays, dining and parking are separate.",
+      "basis": "Official Jozankei Tourist Association site describes the Jozankei hot-spring town (温泉街) with accommodations, day-trip baths, sightseeing spots and dining; the district is an open area with individual bath/ryokan fees and activities separate.",
       "sourceUrls": [
-        "http://jozankei.jp"
+        "https://jozankei.jp/about/"
       ],
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
@@ -357868,7 +357866,7 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://www.city.koriyama.lg.jp/",
+    "officialWebsite": "https://www.city.koriyama.lg.jp/soshiki/144/3089.html",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/37/NunobikiKogen.jpg",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/NunobikiKogen.jpg",

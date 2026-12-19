@@ -233576,7 +233576,7 @@
         "status": "Local work",
         "url": null
       },
-      "reason": "Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; remaining entries stay unavailable/source_missing. Review fixes: correct English a/an articles; restore strict kai564 assertions with separate KAI-565 branch; use neutral reservation copy for KAI-565 records without explicit reservation-policy evidence; upgrade unsupported open-area admission claims and drop placeholder opening-hours metadata.",
+      "reason": "Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; unsupported entries remain unavailable/source_missing. Review fixes: correct English a/an articles; restore strict kai564 assertions with separate KAI-565 branch; neutralize unsourced KAI-565 reservation claims; set honmyoji-temple admission unavailable; update open-area officialWebsite/source URLs to specific official/tourism pages; drop placeholder opening-hours metadata.",
       "validation": {
         "automated": [
           "npm run validate:catalog-fast passed with 0 errors after adding 47 records and updating admissions.",
@@ -233587,7 +233587,8 @@
         "manual": [
           "Verified every PR 4 city now exceeds 1.0 place per 100,000 residents.",
           "Swapped/corrected candidates for same-city alternatives: Mozu Hachimangu Shrine, Terukuni Shrine, Otokoyama facts, Akita City Red Brick Museum, Kaikyokan and Ishin Furusato Museum.",
-          "Verified official admission facts and specific supporting pages; unsupported open-area claims remain unavailable; KAI-260 90% gate passes.",
+          "Verified official admission facts and specific supporting pages; unsupported open-area claims and honmyoji-temple remain unavailable; KAI-260 90% gate passes.",
+          "Updated officialWebsite/source URLs for Mozu Hachimangu, America-mura, Hozenji Yokocho, Jozankei Onsen and Nunobiki Windy Plateau to specific official/tourism pages.",
           "Removed placeholder openingHoursMetadata from all 175 records added on 2026-12-19.",
           "Kept explicit unknown season markers and removed template season/rating vectors; neutral reservation copy for KAI-565 records without explicit reservation-policy evidence, open-area wording for not_applicable; restored strict kai564 assertions with explicit KAI565 id exclusion.",
           "Corrected a/an English articles.",
@@ -235142,7 +235143,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "4da75e1a5786f0b9316b6b7ade532ecf8a3686317378a7cd040f265dd0d0be44",
-      "afterCanonicalSha256": "194f03d6ba6d418cf3e0809110ad8270623c8955ad9d8dabf3ba0031a83d71d6",
+      "afterCanonicalSha256": "1751a9f0cbd7d4e559d302b9531f4ee38ad26c26338ab4b9012cc28e4e0665e9",
       "records": [
         {
           "id": "akita-city",
@@ -252783,7 +252784,7 @@
                     "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
                   }
                 },
-                "officialWebsite": "https://www.city.sakai.lg.jp/",
+                "officialWebsite": "https://www.mozu8.com/",
                 "officialWebsiteRequirement": "required",
                 "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mozu-hachimangu1.jpg/1280px-Mozu-hachimangu1.jpg",
                 "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mozu-hachimangu1.jpg/1280px-Mozu-hachimangu1.jpg",
@@ -256453,7 +256454,7 @@
                     "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
                   }
                 },
-                "officialWebsite": "https://www.city.osaka.lg.jp/",
+                "officialWebsite": "https://www.americamura.jp/",
                 "officialWebsiteRequirement": "required",
                 "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Amerikamura_2014.jpg/1280px-Amerikamura_2014.jpg",
                 "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Amerikamura_2014.jpg/1280px-Amerikamura_2014.jpg",
@@ -256770,7 +256771,7 @@
                     "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
                   }
                 },
-                "officialWebsite": "https://www.city.osaka.lg.jp/",
+                "officialWebsite": "https://osaka-info.jp/spot/hozenji-yokocho/",
                 "officialWebsiteRequirement": "required",
                 "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg/1280px-%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg",
                 "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg/1280px-%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg",
@@ -259388,7 +259389,7 @@
                       "Check the official website for visiting information"
                     ],
                     "notes": "Check the official website for current opening hours, admission, access and temporary closures for Honmyoji Temple before planning a visit.",
-                    "reservation": "No reservation required; this is an open public area.",
+                    "reservation": "Check the official website for admission and reservation requirements.",
                     "parking": "Check the official website for parking and access information.",
                     "openingHours": "See the official website for current opening hours and closure days."
                   },
@@ -259401,7 +259402,7 @@
                       "公式サイトで見学情報を確認"
                     ],
                     "notes": "浄池廟の奥には長い石段があり、これを上ると清正の銅像がある。",
-                    "reservation": "予約不要です。",
+                    "reservation": "入館・予約の要否は公式サイトで確認してください。",
                     "parking": "駐車場・アクセスは公式サイトで確認してください。",
                     "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
                   }
@@ -259472,15 +259473,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "Official Honmyoji temple precinct guide describes the temple grounds and halls as a place for visitors; no gate admission product is listed for general grounds visiting. Optional prayers, amulets and events are separate.",
-                  "sourceUrls": ["http://www.honmyouji.jp/annai.html"],
+                  "basis": "Opening/admission was not verified against a specific source that states the temple admission policy; left unavailable rather than inferred from a temple precinct page.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -263881,7 +263882,7 @@
                     "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
                   }
                 },
-                "officialWebsite": "http://jozankei.jp",
+                "officialWebsite": "http://jozankei.jp/",
                 "officialWebsiteRequirement": "required",
                 "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
                 "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
@@ -263954,8 +263955,8 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Jozankei Onsen site presents the hot-spring district as an open walkable area; individual baths, ryokan stays, dining and parking are separate.",
-                  "sourceUrls": ["http://jozankei.jp"],
+                  "basis": "Official Jozankei Tourist Association site describes the Jozankei hot-spring town (温泉街) with accommodations, day-trip baths, sightseeing spots and dining; the district is an open area with individual bath/ryokan fees and activities separate.",
+                  "sourceUrls": ["https://jozankei.jp/about/"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -265682,7 +265683,7 @@
                     "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
                   }
                 },
-                "officialWebsite": "https://www.city.koriyama.lg.jp/",
+                "officialWebsite": "https://www.city.koriyama.lg.jp/soshiki/144/3089.html",
                 "officialWebsiteRequirement": "required",
                 "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/37/NunobikiKogen.jpg",
                 "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/NunobikiKogen.jpg",
