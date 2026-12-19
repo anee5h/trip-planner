@@ -84,13 +84,6 @@
     "accessibility": 7
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.1,
-    "summer": 9.2,
-    "autumn": 8.7,
-    "winter": 6.4
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Check the shrine's official guidance for booking requirements for services or special visits.",
   "parking": "Check local parking and public transport guidance.",
@@ -249,5 +242,11 @@
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
   "wikipediaPageId": 1659910,
   "wikidataId": "Q714828",
-  "openingHours": "No visiting hours are listed for the shrine grounds. Shrine offices and services keep separate schedules; check current access information before visiting."
+  "openingHours": "No visiting hours are listed for the shrine grounds. Shrine offices and services keep separate schedules; check current access information before visiting.",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

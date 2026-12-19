@@ -80,13 +80,6 @@
     "accessibility": 6.2
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.9,
-    "summer": 6.2,
-    "autumn": 7.9,
-    "winter": 6.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No reservation required for general temple ground visits.",
   "parking": "Temple visitor parking available on site.",
@@ -254,5 +247,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hikawa_Shrine_(Kawagoe)",
   "wikipediaPageId": 56028845,
-  "wikidataId": "Q11549607"
+  "wikidataId": "Q11549607",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

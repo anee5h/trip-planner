@@ -35,14 +35,6 @@
     "value": 9.6,
     "uniqueness": 9.9
   },
-  "season": {
-    "spring": 9.5,
-    "summer": 8.8,
-    "autumn": 9.9,
-    "winter": 8.8
-  },
-  "bestMonths": [3, 4, 5, 10, 11],
-  "bestSeason": "Autumn / Spring",
   "weatherDependence": "medium",
   "tags": [
     "UNESCO World Heritage",
@@ -222,5 +214,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

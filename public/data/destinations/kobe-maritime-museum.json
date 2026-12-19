@@ -72,13 +72,6 @@
     "accessibility": 8.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.9,
-    "summer": 8.8,
-    "autumn": 7.9,
-    "winter": 7
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -222,5 +215,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kobe_Maritime_Museum",
   "wikipediaPageId": 16715452,
-  "wikidataId": "Q5364119"
+  "wikidataId": "Q5364119",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

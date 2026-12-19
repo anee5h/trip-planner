@@ -79,13 +79,6 @@
     "accessibility": 9.3
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.2,
-    "summer": 8.7,
-    "autumn": 7.6,
-    "winter": 6.5
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Open access; no entrance reservation required.",
   "parking": "Park parking lot available on site.",
@@ -248,5 +241,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Enoshima",
   "wikipediaPageId": 309686,
-  "wikidataId": "Q989803"
+  "wikidataId": "Q989803",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

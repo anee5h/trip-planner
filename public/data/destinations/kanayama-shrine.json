@@ -79,13 +79,6 @@
     "accessibility": 8.3
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.6,
-    "summer": 8.9,
-    "autumn": 9.2,
-    "winter": 9.5
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No reservation required for general temple ground visits.",
   "parking": "Temple visitor parking available on site.",
@@ -232,5 +225,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanamara_Matsuri",
   "wikipediaPageId": 3744413,
-  "wikidataId": "Q584642"
+  "wikidataId": "Q584642",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

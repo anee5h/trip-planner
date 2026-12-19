@@ -74,13 +74,6 @@
     "accessibility": 7.7
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.6,
-    "summer": 9.3,
-    "autumn": 9.2,
-    "winter": 7.5
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -285,5 +278,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kinkaku-ji",
   "wikipediaPageId": 246341,
-  "wikidataId": "Q270983"
+  "wikidataId": "Q270983",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

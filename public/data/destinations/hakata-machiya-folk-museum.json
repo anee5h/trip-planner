@@ -75,13 +75,6 @@
     "accessibility": 6.5
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.6,
-    "summer": 7.3,
-    "autumn": 9.4,
-    "winter": 8.1
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -218,5 +211,11 @@
     "sourceUrls": ["https://hakatamachiya.com/access/"],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

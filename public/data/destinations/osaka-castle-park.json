@@ -73,13 +73,6 @@
     "accessibility": 7.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.3,
-    "summer": 8.6,
-    "autumn": 8.1,
-    "winter": 9.4
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -236,5 +229,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Osaka_Castle_Park",
   "wikipediaPageId": 22407363,
-  "wikidataId": "Q150118"
+  "wikidataId": "Q150118",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

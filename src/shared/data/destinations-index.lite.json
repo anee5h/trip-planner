@@ -1340,13 +1340,12 @@
     "officialWebsite": "https://www.ameyoko.net/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 8.3,
-      "autumn": 9.4,
-      "winter": 7.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -3950,13 +3949,12 @@
     "officialWebsite": "https://canalcity.co.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 9.2,
-      "autumn": 6.3,
-      "winter": 8.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -4183,13 +4181,12 @@
     "officialWebsite": "http://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kyodo/kyodo_top.html",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 8.1,
-      "summer": 8.2,
-      "autumn": 8.3,
-      "winter": 6.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -4293,13 +4290,12 @@
     "officialWebsite": "https://www.ccma-net.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 7.2,
-      "summer": 7.5,
-      "autumn": 7.8,
-      "winter": 8.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -4513,13 +4509,12 @@
     "officialWebsite": "https://www.city.chiba.jp/toshi/koenryokuchi/kanri/chuo-mihama/chibakouen.html",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 6.4,
-      "summer": 8.1,
-      "autumn": 8,
-      "winter": 6.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -4624,13 +4619,12 @@
     "officialWebsite": "http://chiba-portpark.com/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 7,
-      "summer": 6.3,
-      "autumn": 7.2,
-      "winter": 6.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -4973,13 +4967,12 @@
     "officialWebsite": "https://www.chibajinja.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 8.2,
-      "autumn": 8.9,
-      "winter": 8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -5193,13 +5186,12 @@
     "officialWebsite": "https://www.city.chiba.jp/zoo/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 7.2,
-      "summer": 8.9,
-      "autumn": 7.2,
-      "winter": 8.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -6721,13 +6713,12 @@
     "officialWebsite": "https://www.dotonbori.or.jp/en/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.4,
-      "summer": 7.7,
-      "autumn": 8.6,
-      "winter": 7.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -7062,13 +7053,12 @@
     "officialWebsite": "http://www.engakuji.or.jp",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.4,
-      "summer": 7.9,
-      "autumn": 9.2,
-      "winter": 8.7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -7169,13 +7159,12 @@
     "officialWebsite": "https://www.enosui.com/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.2,
-      "autumn": 9.3,
-      "winter": 7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -7385,13 +7374,12 @@
     "officialWebsite": "https://www.fujisawa-kanko.jp/spot/enoshima/17.html",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.2,
-      "summer": 8.7,
-      "autumn": 7.6,
-      "winter": 6.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -7495,13 +7483,12 @@
     "officialWebsite": "https://enoshima-seacandle.com",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.1,
-      "summer": 9.4,
-      "autumn": 7.3,
-      "winter": 7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -7604,13 +7591,12 @@
     "officialWebsite": "http://enoshimajinja.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.1,
-      "summer": 8.4,
-      "autumn": 6.9,
-      "winter": 7.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -8028,13 +8014,12 @@
     "officialWebsite": "http://fujiko-museum.com",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 9.5,
-      "summer": 8.6,
-      "autumn": 7.7,
-      "winter": 6.8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -8576,13 +8561,12 @@
     "officialWebsite": "https://www.fukuoka-art-museum.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 6.3,
-      "summer": 9.4,
-      "autumn": 7.5,
-      "winter": 7.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 55,
@@ -8694,13 +8678,12 @@
     "officialWebsite": "https://www.city.fukuoka.lg.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 7.8,
-      "autumn": 6.9,
-      "winter": 9.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -8928,13 +8911,12 @@
     "officialWebsite": "https://www.fukuokatower.co.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.4,
-      "summer": 7.5,
-      "autumn": 7.4,
-      "winter": 8.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -9036,13 +9018,12 @@
     "officialWebsite": "https://gofukuoka.jp/yatai/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.1,
-      "summer": 8.6,
-      "autumn": 8.5,
-      "winter": 6.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -9448,13 +9429,12 @@
     "officialWebsite": "https://inari.jp/en/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.1,
-      "summer": 9.2,
-      "autumn": 8.7,
-      "winter": 6.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -10536,13 +10516,12 @@
     "officialWebsite": "https://www.shokoku-ji.jp/ginkakuji/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.3,
-      "summer": 8,
-      "autumn": 6.9,
-      "winter": 7.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -10880,13 +10859,12 @@
     "officialWebsite": "http://goldengai.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.9,
-      "summer": 9,
-      "autumn": 8.5,
-      "winter": 6.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -11204,13 +11182,12 @@
     "officialWebsite": "https://www.city.setagaya.lg.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.1,
-      "summer": 6.8,
-      "autumn": 6.5,
-      "winter": 6.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -11867,14 +11844,12 @@
     },
     "officialWebsite": "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html",
     "status": "published",
-    "season": {
-      "spring": 9.5,
-      "summer": 8,
-      "autumn": 9.8,
-      "winter": 8.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 10, 11],
-    "bestSeason": "Autumn",
     "weatherDependence": "high",
     "totalTripHours": 3,
     "walkingMin": 5,
@@ -12090,13 +12065,12 @@
     "officialWebsite": "http://www.hakatamachiya.com/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.3,
-      "autumn": 9.4,
-      "winter": 8.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 55,
@@ -12979,13 +12953,12 @@
     "officialWebsite": "https://www.hasedera.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9.3,
-      "summer": 8.8,
-      "autumn": 6.7,
-      "winter": 6.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -13190,13 +13163,12 @@
     "officialWebsite": "http://www.heianjingu.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 8.7,
-      "autumn": 6.6,
-      "winter": 9.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -14758,13 +14730,12 @@
     "officialWebsite": "https://houkokuji.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.2,
-      "summer": 7.5,
-      "autumn": 7,
-      "winter": 8.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -15635,13 +15606,12 @@
     "officialWebsite": "https://www.ikutaryokuti.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.8,
-      "summer": 9.5,
-      "autumn": 7.2,
-      "winter": 6.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -15849,13 +15819,12 @@
     "officialWebsite": "https://www.city.chiba.jp/toshi/koenryokuchi/kanri/chuo-mihama/inagekaihinkoen.html",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 7.6,
-      "summer": 7.9,
-      "autumn": 8.2,
-      "winter": 8.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -15960,13 +15929,12 @@
     "officialWebsite": "https://www.trip-kamakura.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.3,
-      "summer": 9,
-      "autumn": 9.1,
-      "winter": 9.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -17030,13 +16998,12 @@
     "officialWebsite": "https://ningyo-muse.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 7.9,
-      "autumn": 7,
-      "winter": 9.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -17568,13 +17535,12 @@
     "officialWebsite": "https://www.city.kamakura.kanagawa.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.3,
-      "summer": 7.8,
-      "autumn": 9.1,
-      "winter": 8.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -18134,13 +18100,12 @@
     "officialWebsite": "http://www.kabukicho.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.9,
-      "summer": 8.6,
-      "autumn": 8.3,
-      "winter": 8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -18930,13 +18895,12 @@
     "officialWebsite": "https://www.enoden.co.jp/train/station/kamakurakokomae/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.1,
-      "summer": 6.4,
-      "autumn": 7.5,
-      "winter": 6.8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -19038,13 +19002,12 @@
     "officialWebsite": "https://www.kanayama-jinja.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.9,
-      "autumn": 9.2,
-      "winter": 9.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -19599,13 +19562,12 @@
     "officialWebsite": "https://koedo.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 7.8,
-      "autumn": 8.9,
-      "winter": 8.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -19707,13 +19669,12 @@
     "officialWebsite": "https://www.city.chiba.jp/kasori/infomation/overview/kasori_index.html",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.1,
-      "summer": 8.6,
-      "autumn": 9.1,
-      "winter": 8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -20031,13 +19992,12 @@
     "officialWebsite": "http://www.katori-jingu.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.2,
-      "summer": 9.3,
-      "autumn": 7,
-      "winter": 8.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -20490,13 +20450,12 @@
     "officialWebsite": "https://kawagoematsuri.jp/matsurimuseum/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 9.3,
-      "summer": 7,
-      "autumn": 6.3,
-      "winter": 7.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -20598,13 +20557,12 @@
     "officialWebsite": "https://www.kawagoehikawa.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.9,
-      "summer": 6.2,
-      "autumn": 7.9,
-      "winter": 6.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -20932,13 +20890,12 @@
     "officialWebsite": "http://kawasakidaishi.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 6.2,
-      "autumn": 8.9,
-      "winter": 8.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -21168,13 +21125,12 @@
     "officialWebsite": "https://www.kenninji.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.9,
-      "autumn": 8.8,
-      "winter": 8.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -21282,13 +21238,12 @@
     "officialWebsite": "https://www.shokoku-ji.jp/en/kinkakuji/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.6,
-      "summer": 9.3,
-      "autumn": 9.2,
-      "winter": 7.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -22164,13 +22119,12 @@
     "officialWebsite": "https://www.kawagoe.com/kitain/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9.3,
-      "summer": 8.8,
-      "autumn": 8.3,
-      "winter": 9.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -22377,13 +22331,12 @@
     "officialWebsite": "http://www.city.kobe.lg.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9.3,
-      "summer": 8.8,
-      "autumn": 6.5,
-      "winter": 7.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -22599,13 +22552,12 @@
     "officialWebsite": "https://www.kobe-oukoku.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 6.7,
-      "autumn": 7.8,
-      "winter": 8.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -22825,13 +22777,12 @@
     "officialWebsite": "https://www.harborland.co.jp/en/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.7,
-      "summer": 7,
-      "autumn": 7.9,
-      "winter": 7.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -22938,13 +22889,12 @@
     "officialWebsite": "http://www.kobe-maritime-museum.com/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 7.9,
-      "summer": 8.8,
-      "autumn": 7.9,
-      "winter": 7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 55,
@@ -23166,13 +23116,12 @@
     "officialWebsite": "https://www.kobe-port-tower.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.5,
-      "summer": 8.8,
-      "autumn": 6.3,
-      "winter": 9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -23607,13 +23556,12 @@
     "officialWebsite": "http://www.kamakura-komachi.com/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 6.5,
-      "autumn": 9.2,
-      "winter": 6.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -24037,13 +23985,12 @@
     "officialWebsite": "https://www.kotoku-in.jp/en/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.6,
-      "summer": 9.5,
-      "autumn": 7.4,
-      "winter": 6.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -24911,13 +24858,12 @@
     "officialWebsite": "https://kuromon.com/en/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 7.9,
-      "autumn": 8.8,
-      "winter": 7.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -25133,13 +25079,12 @@
     "officialWebsite": "https://yokanavi.com/spot/26906/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.6,
-      "summer": 6.7,
-      "autumn": 8.4,
-      "winter": 8.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -25569,13 +25514,12 @@
     "officialWebsite": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.9,
-      "summer": 6.2,
-      "autumn": 7.9,
-      "winter": 6.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -25684,13 +25628,12 @@
     "officialWebsite": "http://www.kyotomm.com/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 6.5,
-      "summer": 7.6,
-      "autumn": 6.9,
-      "winter": 6.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 55,
@@ -25793,13 +25736,12 @@
     "officialWebsite": "http://www.kyohaku.go.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 6.8,
-      "summer": 8.5,
-      "autumn": 6.8,
-      "winter": 8.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 55,
@@ -25902,13 +25844,12 @@
     "officialWebsite": "https://www.kyotorailwaymuseum.jp/en/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 7.1,
-      "summer": 6.2,
-      "autumn": 8.7,
-      "winter": 6.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 55,
@@ -26436,13 +26377,12 @@
     "officialWebsite": "http://www.lazona-kawasaki.com",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.7,
-      "summer": 8.4,
-      "autumn": 8.5,
-      "winter": 6.8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -26656,13 +26596,12 @@
     "officialWebsite": "https://www.midorimachi.jp/maiduru/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 7.3,
-      "summer": 6.4,
-      "autumn": 8.9,
-      "winter": 8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 190,
@@ -26764,13 +26703,12 @@
     "officialWebsite": "http://www.pref.chiba.lg.jp/kouen/toshikouen/guidemap/makuhari.html",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 6.4,
-      "summer": 9.1,
-      "autumn": 8.4,
-      "winter": 7.7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -28300,13 +28238,12 @@
     "officialWebsite": "https://www.harborland.co.jp/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 8.5,
-      "autumn": 6.4,
-      "winter": 9.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 190,
@@ -28953,13 +28890,12 @@
     "officialWebsite": "http://www.miraikan.jst.go.jp/index.html",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8,
-      "summer": 9.5,
-      "autumn": 9.4,
-      "winter": 7.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -31026,13 +30962,12 @@
     "officialWebsite": "https://musashiichinomiya-hikawa.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 8.3,
-      "autumn": 7.8,
-      "winter": 8.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -31134,13 +31069,12 @@
     "officialWebsite": "https://www.aeromuseum.or.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 6.8,
-      "autumn": 9.5,
-      "winter": 7.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -32955,13 +32889,12 @@
     "officialWebsite": "http://www.nakasukankou.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.4,
-      "summer": 8.3,
-      "autumn": 6.8,
-      "winter": 8.7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -33061,13 +32994,12 @@
     "officialWebsite": "https://www.nankinmachi.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.3,
-      "summer": 7.4,
-      "autumn": 6.9,
-      "winter": 8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -33167,13 +33099,12 @@
     "officialWebsite": "http://www.nanzen.net/keidai_nanzenin.html",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.3,
-      "summer": 9.2,
-      "autumn": 8.5,
-      "winter": 9.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -33723,13 +33654,12 @@
     "officialWebsite": "https://www.narita-airport.jp/en/fun/view/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.7,
-      "summer": 8.8,
-      "autumn": 8.1,
-      "winter": 7.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -33944,13 +33874,12 @@
     "officialWebsite": "https://www.naritasan.or.jp/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 7.2,
-      "summer": 9.1,
-      "autumn": 7.6,
-      "winter": 9.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -34154,13 +34083,12 @@
     "officialWebsite": "http://www.kahaku.go.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 7.2,
-      "summer": 9.5,
-      "autumn": 8.4,
-      "winter": 7.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -34609,13 +34537,12 @@
     "officialWebsite": "https://www.nihonminkaen.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 6.5,
-      "autumn": 9.2,
-      "winter": 6.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -35216,14 +35143,12 @@
     },
     "officialWebsite": "https://www.toshogu.jp/",
     "status": "published",
-    "season": {
-      "spring": 9.5,
-      "summer": 8.8,
-      "autumn": 9.9,
-      "winter": 8.8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Autumn / Spring",
     "weatherDependence": "medium",
     "totalTripHours": 3,
     "walkingMin": 120,
@@ -35340,13 +35265,12 @@
     "officialWebsite": "http://www.ninnaji.or.jp",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.9,
-      "summer": 8.8,
-      "autumn": 7.3,
-      "winter": 9.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -35555,13 +35479,12 @@
     "officialWebsite": "http://www.kyoto-nishiki.or.jp/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 7.8,
-      "autumn": 6.9,
-      "winter": 7.8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -35882,13 +35805,12 @@
     "officialWebsite": "https://www.kobe-kankou.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 6.7,
-      "autumn": 6.2,
-      "winter": 7.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 90,
@@ -35989,13 +35911,12 @@
     "officialWebsite": "https://www.kobeherb.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.2,
-      "summer": 9.3,
-      "autumn": 8.8,
-      "winter": 6.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 145,
@@ -36097,13 +36018,12 @@
     "officialWebsite": "https://www.kobeherb.com/view/ropeway/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.3,
-      "summer": 7.6,
-      "autumn": 9.3,
-      "winter": 7.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -36879,13 +36799,12 @@
     "officialWebsite": "https://www.ohorikouen.jp/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 8.1,
-      "summer": 7.8,
-      "autumn": 7.5,
-      "winter": 9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 190,
@@ -37737,13 +37656,12 @@
     "officialWebsite": "https://www.bonsai-art-museum.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 8.7,
-      "autumn": 6.6,
-      "winter": 9.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -37846,13 +37764,12 @@
     "officialWebsite": "https://omiyabonsaimura.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 8.9,
-      "autumn": 6.8,
-      "winter": 8.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -37954,13 +37871,12 @@
     "officialWebsite": "https://www.pref.saitama.lg.jp/omiya-park/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 8.9,
-      "summer": 8.6,
-      "autumn": 8.3,
-      "winter": 8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -38182,13 +38098,12 @@
     "officialWebsite": "http://shinjuku-omoide.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.4,
-      "summer": 9.1,
-      "autumn": 6.8,
-      "winter": 9.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -38391,13 +38306,12 @@
     "officialWebsite": "https://www.kaiyukan.com/language/eng/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8,
-      "autumn": 9.1,
-      "winter": 8.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 70,
@@ -38635,13 +38549,12 @@
     "officialWebsite": "https://www.osakacastlepark.jp/?lang=en",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 7.3,
-      "summer": 8.6,
-      "autumn": 8.1,
-      "winter": 9.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 190,
@@ -38868,13 +38781,12 @@
     "officialWebsite": "https://www.osaka-angenet.jp/konjyakukan/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 6.4,
-      "summer": 8.5,
-      "autumn": 7.2,
-      "winter": 9.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 55,
@@ -38977,13 +38889,12 @@
     "officialWebsite": "https://osakastationcity.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9.4,
-      "summer": 9.1,
-      "autumn": 7.2,
-      "winter": 6.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -40064,13 +39975,12 @@
     "officialWebsite": "https://tetsugakunomichi.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7,
-      "summer": 7.3,
-      "autumn": 7.6,
-      "winter": 7.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -40289,13 +40199,12 @@
     "officialWebsite": "https://renkeiji.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.9,
-      "summer": 6.8,
-      "autumn": 7.5,
-      "winter": 6.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -40527,13 +40436,12 @@
     "officialWebsite": "https://www.city.kyoto.lg.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7,
-      "summer": 8.9,
-      "autumn": 7.4,
-      "winter": 9.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -41339,13 +41247,12 @@
     "officialWebsite": "https://www.city.saitama.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 8.7,
-      "autumn": 8.4,
-      "winter": 8.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -41446,13 +41353,12 @@
     "officialWebsite": "https://www.stadium2002.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.3,
-      "summer": 6.4,
-      "autumn": 8.9,
-      "winter": 6.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -41554,13 +41460,12 @@
     "officialWebsite": "https://www.saitama-arena.co.jp/arena/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 6.5,
-      "autumn": 7.6,
-      "winter": 7.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -41987,13 +41892,12 @@
     "officialWebsite": "https://enoshima-seacandle.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 7.6,
-      "autumn": 6.7,
-      "winter": 7.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -42094,13 +41998,12 @@
     "officialWebsite": "https://www.sanjusangendo.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.4,
-      "summer": 6.5,
-      "autumn": 7.4,
-      "winter": 6.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -42760,13 +42663,12 @@
     "officialWebsite": "https://sasukeinari.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.6,
-      "summer": 7.3,
-      "autumn": 8.6,
-      "winter": 6.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -44431,13 +44333,12 @@
     "officialWebsite": "https://koedo.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.7,
-      "summer": 9.4,
-      "autumn": 7.1,
-      "winter": 6.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -44653,13 +44554,12 @@
     "officialWebsite": "https://www.city.shinjuku.lg.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9.5,
-      "summer": 7,
-      "autumn": 6.3,
-      "winter": 7.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "walkingMin": 60,
     "indoorPercent": 20,
@@ -44771,13 +44671,12 @@
     "officialWebsite": "https://www.shinsaibashi.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.6,
-      "summer": 7.3,
-      "autumn": 7,
-      "winter": 6.7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -44879,13 +44778,12 @@
     "officialWebsite": "https://shinsekai.osaka/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.9,
-      "summer": 8.2,
-      "autumn": 9.1,
-      "winter": 8.4
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -44988,13 +44886,12 @@
     "officialWebsite": "https://www.naritasan.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.8,
-      "summer": 8.1,
-      "autumn": 7.6,
-      "winter": 8.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -45633,13 +45530,12 @@
     "officialWebsite": "https://www.s-n-p.jp/shonankaigan_park/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 6.3,
-      "summer": 7.2,
-      "autumn": 6.5,
-      "winter": 9.2
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -46323,13 +46219,12 @@
     "officialWebsite": "https://sunshinecity.jp/aquarium/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 7.1,
-      "summer": 7.6,
-      "autumn": 6.5,
-      "winter": 7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -46437,13 +46332,12 @@
     "officialWebsite": "https://sunshinecity.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.1,
-      "summer": 8.8,
-      "autumn": 7.1,
-      "winter": 8.8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -46760,13 +46654,12 @@
     "officialWebsite": "https://www.koedo.com/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 7.6,
-      "summer": 6.9,
-      "autumn": 6.2,
-      "winter": 7.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -47956,14 +47849,12 @@
     },
     "officialWebsite": "https://www.tokyo-zoo.net/zoo/tama/",
     "status": "published",
-    "season": {
-      "spring": 9.5,
-      "summer": 6.5,
-      "autumn": 9.5,
-      "winter": 7.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -48181,13 +48072,12 @@
     "officialWebsite": "https://www.taromuseum.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 7.5,
-      "summer": 6.4,
-      "autumn": 8.7,
-      "winter": 7.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -48519,13 +48409,12 @@
     "officialWebsite": "http://www.senyo.co.jp/tempozan/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.4,
-      "summer": 6.7,
-      "autumn": 9.4,
-      "winter": 8.7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 145,
@@ -48628,13 +48517,12 @@
     "officialWebsite": "https://yokanavi.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.6,
-      "autumn": 9.5,
-      "winter": 8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -48735,13 +48623,12 @@
     "officialWebsite": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.3,
-      "autumn": 8,
-      "winter": 7.7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 70,
@@ -48954,13 +48841,12 @@
     "officialWebsite": "https://pref.spec.ed.jp/momas/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 7.1,
-      "summer": 6.4,
-      "autumn": 9.1,
-      "winter": 6.8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -49065,13 +48951,12 @@
     "officialWebsite": "http://www.nmao.go.jp",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 7.9,
-      "summer": 7.2,
-      "autumn": 8.3,
-      "winter": 7.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 55,
@@ -49176,13 +49061,12 @@
     "officialWebsite": "https://www.tochoji.net/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.5,
-      "summer": 6.8,
-      "autumn": 7.7,
-      "winter": 7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -49639,13 +49523,12 @@
     "officialWebsite": "https://koedo.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.9,
-      "summer": 7,
-      "autumn": 9.5,
-      "winter": 8.6
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -50510,13 +50393,12 @@
     "officialWebsite": "https://www.tnm.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
-    "season": {
-      "spring": 7.8,
-      "summer": 8.7,
-      "autumn": 8,
-      "winter": 7.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "low",
     "totalTripHours": 6,
     "walkingMin": 30,
@@ -51768,13 +51650,12 @@
     "officialWebsite": "https://www.shijou.metro.tokyo.lg.jp/toyosu/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 8.7,
-      "autumn": 8.4,
-      "winter": 8.1
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -52088,13 +51969,12 @@
     "officialWebsite": "http://www.kanagawa-park.or.jp/tujidou/",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 6.9,
-      "summer": 9.2,
-      "autumn": 8.1,
-      "winter": 7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -52528,13 +52408,12 @@
     "officialWebsite": "http://www.hachimangu.or.jp",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.7,
-      "autumn": 6.8,
-      "winter": 9.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -52637,13 +52516,12 @@
     "officialWebsite": "https://www.tsutenkaku.co.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 7.4,
-      "autumn": 8.1,
-      "winter": 7
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -52875,13 +52753,12 @@
     "officialWebsite": "http://www.kensetsu.metro.tokyo.jp/toubuk/ueno/index_top.html",
     "officialWebsiteRequirement": "none",
     "status": "published",
-    "season": {
-      "spring": 7.4,
-      "summer": 8.3,
-      "autumn": 7.6,
-      "winter": 6.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 60,
@@ -52987,14 +52864,12 @@
     },
     "officialWebsite": "https://www.tokyo-zoo.net/zoo/ueno/",
     "status": "published",
-    "season": {
-      "spring": 9.5,
-      "summer": 7,
-      "autumn": 9,
-      "winter": 7.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "totalTripHours": 4,
     "walkingMin": 50,
@@ -53198,13 +53073,12 @@
     "officialWebsite": "https://www.skybldg.co.jp/en/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7.9,
-      "summer": 8.2,
-      "autumn": 8.5,
-      "winter": 8.8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -53319,13 +53193,12 @@
     "officialWebsite": "https://www.usj.co.jp/web/en/us",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.5,
-      "autumn": 8,
-      "winter": 6.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 90,
@@ -54738,13 +54611,12 @@
     "officialWebsite": "https://www.yanakaginza.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 6.7,
-      "summer": 9.2,
-      "autumn": 6.5,
-      "winter": 9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -54845,13 +54717,12 @@
     "officialWebsite": "https://www.yasaka-jinja.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7,
-      "summer": 8.5,
-      "autumn": 8.4,
-      "winter": 6.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 110,
@@ -55675,14 +55546,12 @@
     },
     "officialWebsite": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/",
     "status": "published",
-    "season": {
-      "spring": 9.5,
-      "summer": 7,
-      "autumn": 9.5,
-      "winter": 7.5
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -56102,13 +55971,12 @@
     "officialWebsite": "http://www.jishu.or.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 8,
-      "summer": 7.5,
-      "autumn": 8.8,
-      "winter": 8.3
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -56432,13 +56300,12 @@
     "officialWebsite": "https://www.trip-kamakura.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
-    "season": {
-      "spring": 7,
-      "summer": 7.3,
-      "autumn": 7.6,
-      "winter": 7.9
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
     "weatherDependence": "moderate",
     "totalTripHours": 5,
     "walkingMin": 60,
@@ -82415,14 +82282,12 @@
       "lng": 141.0673
     },
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 8.4,
-      "autumn": 9.2,
-      "winter": 8
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 360,
     "indoorPercent": 30,

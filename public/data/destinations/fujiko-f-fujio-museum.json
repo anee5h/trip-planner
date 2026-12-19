@@ -79,13 +79,6 @@
     "accessibility": 7
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9.5,
-    "summer": 8.6,
-    "autumn": 7.7,
-    "winter": 6.8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -242,5 +235,11 @@
     "detail": "Canonical arrival Shinagawa Station / Shin-Yokohama Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }
