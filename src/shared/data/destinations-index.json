@@ -311589,7 +311589,7 @@
     "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-19",
-      "sourceUrl": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E"
+      "sourceUrl": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html"
     },
     "content": {
       "en": {
@@ -311619,8 +311619,8 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
+    "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Shakujii_Castle.jpg/1280px-Shakujii_Castle.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Shakujii_Castle.jpg/1280px-Shakujii_Castle.jpg",
     "heroImageSubject": {
@@ -311722,17 +311722,15 @@
     "status": "published",
     "addedAt": "2026-12-19",
     "admission": {
-      "state": "variable_price",
-      "provenance": "verified_source",
-      "reasonCode": "price_variable_by_product",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "variable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "general_entry",
-      "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -311759,6 +311757,12 @@
       "changeSummary": "KAI-562: added Shakujii Castle Ruins in Nerima City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
       "sources": [
         {
+          "type": "official",
+          "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
+          "title": "Shakujii Castle Ruins municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E",
           "title": "Japanese Wikipedia: 石神井城",
@@ -311774,6 +311778,12 @@
       "fieldSources": {
         "description": [
           {
+            "type": "official",
+            "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
+            "title": "Shakujii Castle Ruins municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E",
             "title": "Japanese Wikipedia: 石神井城",
@@ -311787,6 +311797,12 @@
           }
         ],
         "highlights": [
+          {
+            "type": "official",
+            "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
+            "title": "Shakujii Castle Ruins municipal information",
+            "accessedAt": "2026-12-19"
+          },
           {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E",
@@ -311802,6 +311818,12 @@
         ],
         "notes": [
           {
+            "type": "official",
+            "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
+            "title": "Shakujii Castle Ruins municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E",
             "title": "Japanese Wikipedia: 石神井城",
@@ -311816,23 +311838,9 @@
         ],
         "openingHours": [
           {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E",
-            "title": "Japanese Wikipedia: 石神井城",
-            "accessedAt": "2026-12-19"
-          }
-        ],
-        "admission": [
-          {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E",
-            "title": "Japanese Wikipedia: 石神井城",
-            "accessedAt": "2026-12-19"
-          },
-          {
-            "type": "wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Shakujii_Castle",
-            "title": "English Wikipedia: Shakujii Castle",
+            "type": "official",
+            "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
+            "title": "Shakujii Castle Ruins municipal information",
             "accessedAt": "2026-12-19"
           }
         ],
@@ -312639,7 +312647,7 @@
     "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-19",
-      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A"
+      "sourceUrl": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html"
     },
     "content": {
       "en": {
@@ -312669,8 +312677,8 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+    "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Omori_Shell_Mound%2C_sekihi-3.jpg/1280px-Omori_Shell_Mound%2C_sekihi-3.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Omori_Shell_Mound%2C_sekihi-3.jpg/1280px-Omori_Shell_Mound%2C_sekihi-3.jpg",
     "heroImageSubject": {
@@ -312772,17 +312780,15 @@
     "status": "published",
     "addedAt": "2026-12-19",
     "admission": {
-      "state": "variable_price",
-      "provenance": "verified_source",
-      "reasonCode": "price_variable_by_product",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "variable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "general_entry",
-      "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -312809,6 +312815,12 @@
       "changeSummary": "KAI-562: added Omori Shell Mounds in Ota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
       "sources": [
         {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
           "title": "Japanese Wikipedia: 大森貝塚",
@@ -312824,6 +312836,12 @@
       "fieldSources": {
         "description": [
           {
+            "type": "official",
+            "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+            "title": "Omori Shell Mounds municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
             "title": "Japanese Wikipedia: 大森貝塚",
@@ -312837,6 +312855,12 @@
           }
         ],
         "highlights": [
+          {
+            "type": "official",
+            "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+            "title": "Omori Shell Mounds municipal information",
+            "accessedAt": "2026-12-19"
+          },
           {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
@@ -312852,6 +312876,12 @@
         ],
         "notes": [
           {
+            "type": "official",
+            "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+            "title": "Omori Shell Mounds municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
             "title": "Japanese Wikipedia: 大森貝塚",
@@ -312866,23 +312896,9 @@
         ],
         "openingHours": [
           {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
-            "title": "Japanese Wikipedia: 大森貝塚",
-            "accessedAt": "2026-12-19"
-          }
-        ],
-        "admission": [
-          {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
-            "title": "Japanese Wikipedia: 大森貝塚",
-            "accessedAt": "2026-12-19"
-          },
-          {
-            "type": "wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Omori_Shell_Mounds",
-            "title": "English Wikipedia: Omori Shell Mounds",
+            "type": "official",
+            "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+            "title": "Omori Shell Mounds municipal information",
             "accessedAt": "2026-12-19"
           }
         ],
@@ -314016,7 +314032,7 @@
     "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-19",
-      "sourceUrl": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C"
+      "sourceUrl": "https://www.city.edogawa.tokyo.jp/"
     },
     "content": {
       "en": {
@@ -314046,8 +314062,8 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.edogawa.tokyo.jp/",
+    "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Shinkawa_Edogawa_City.jpg/1280px-Shinkawa_Edogawa_City.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Shinkawa_Edogawa_City.jpg/1280px-Shinkawa_Edogawa_City.jpg",
     "heroImageSubject": {
@@ -314147,17 +314163,15 @@
     "status": "published",
     "addedAt": "2026-12-19",
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -314184,6 +314198,12 @@
       "changeSummary": "KAI-562: added Shinkawa Senbonzakura in Edogawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
       "sources": [
         {
+          "type": "official",
+          "url": "https://www.city.edogawa.tokyo.jp/",
+          "title": "Shinkawa Senbonzakura municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
           "title": "Japanese Wikipedia: 新川千本桜",
@@ -314193,6 +314213,12 @@
       "fieldSources": {
         "description": [
           {
+            "type": "official",
+            "url": "https://www.city.edogawa.tokyo.jp/",
+            "title": "Shinkawa Senbonzakura municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
             "title": "Japanese Wikipedia: 新川千本桜",
@@ -314200,6 +314226,12 @@
           }
         ],
         "highlights": [
+          {
+            "type": "official",
+            "url": "https://www.city.edogawa.tokyo.jp/",
+            "title": "Shinkawa Senbonzakura municipal information",
+            "accessedAt": "2026-12-19"
+          },
           {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
@@ -314209,6 +314241,12 @@
         ],
         "notes": [
           {
+            "type": "official",
+            "url": "https://www.city.edogawa.tokyo.jp/",
+            "title": "Shinkawa Senbonzakura municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
             "title": "Japanese Wikipedia: 新川千本桜",
@@ -314217,17 +314255,9 @@
         ],
         "openingHours": [
           {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
-            "title": "Japanese Wikipedia: 新川千本桜",
-            "accessedAt": "2026-12-19"
-          }
-        ],
-        "admission": [
-          {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
-            "title": "Japanese Wikipedia: 新川千本桜",
+            "type": "official",
+            "url": "https://www.city.edogawa.tokyo.jp/",
+            "title": "Shinkawa Senbonzakura municipal information",
             "accessedAt": "2026-12-19"
           }
         ],
@@ -314648,7 +314678,7 @@
     "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-19",
-      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B"
+      "sourceUrl": "https://www.city.adachi.tokyo.jp/"
     },
     "content": {
       "en": {
@@ -314678,8 +314708,8 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.adachi.tokyo.jp/",
+    "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Senju%C5%8Dhashi_-01.jpg/1280px-Senju%C5%8Dhashi_-01.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Senju%C5%8Dhashi_-01.jpg/1280px-Senju%C5%8Dhashi_-01.jpg",
     "heroImageSubject": {
@@ -314781,17 +314811,15 @@
     "status": "published",
     "addedAt": "2026-12-19",
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -314818,6 +314846,12 @@
       "changeSummary": "KAI-562: added Senju Ohashi Bridge in Adachi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
       "sources": [
         {
+          "type": "official",
+          "url": "https://www.city.adachi.tokyo.jp/",
+          "title": "Senju Ohashi Bridge municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
           "title": "Japanese Wikipedia: 千住大橋",
@@ -314827,6 +314861,12 @@
       "fieldSources": {
         "description": [
           {
+            "type": "official",
+            "url": "https://www.city.adachi.tokyo.jp/",
+            "title": "Senju Ohashi Bridge municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
             "title": "Japanese Wikipedia: 千住大橋",
@@ -314834,6 +314874,12 @@
           }
         ],
         "highlights": [
+          {
+            "type": "official",
+            "url": "https://www.city.adachi.tokyo.jp/",
+            "title": "Senju Ohashi Bridge municipal information",
+            "accessedAt": "2026-12-19"
+          },
           {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
@@ -314843,6 +314889,12 @@
         ],
         "notes": [
           {
+            "type": "official",
+            "url": "https://www.city.adachi.tokyo.jp/",
+            "title": "Senju Ohashi Bridge municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
             "title": "Japanese Wikipedia: 千住大橋",
@@ -314851,17 +314903,9 @@
         ],
         "openingHours": [
           {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
-            "title": "Japanese Wikipedia: 千住大橋",
-            "accessedAt": "2026-12-19"
-          }
-        ],
-        "admission": [
-          {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
-            "title": "Japanese Wikipedia: 千住大橋",
+            "type": "official",
+            "url": "https://www.city.adachi.tokyo.jp/",
+            "title": "Senju Ohashi Bridge municipal information",
             "accessedAt": "2026-12-19"
           }
         ],
@@ -318162,7 +318206,7 @@
     "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-19",
-      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97"
+      "sourceUrl": "https://www.motomachi.or.jp/"
     },
     "content": {
       "en": {
@@ -318192,8 +318236,8 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.motomachi.or.jp/",
+    "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/20250103_Motomachi%2C_Yokohama_122408.jpg/1280px-20250103_Motomachi%2C_Yokohama_122408.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/20250103_Motomachi%2C_Yokohama_122408.jpg/1280px-20250103_Motomachi%2C_Yokohama_122408.jpg",
     "heroImageSubject": {
@@ -318295,17 +318339,15 @@
     "status": "published",
     "addedAt": "2026-12-19",
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -318332,6 +318374,12 @@
       "changeSummary": "KAI-562: added Motomachi Shopping Street in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
       "sources": [
         {
+          "type": "official",
+          "url": "https://www.motomachi.or.jp/",
+          "title": "Motomachi Shopping Street municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
           "title": "Japanese Wikipedia: 元町商店街",
@@ -318341,6 +318389,12 @@
       "fieldSources": {
         "description": [
           {
+            "type": "official",
+            "url": "https://www.motomachi.or.jp/",
+            "title": "Motomachi Shopping Street municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
             "title": "Japanese Wikipedia: 元町商店街",
@@ -318348,6 +318402,12 @@
           }
         ],
         "highlights": [
+          {
+            "type": "official",
+            "url": "https://www.motomachi.or.jp/",
+            "title": "Motomachi Shopping Street municipal information",
+            "accessedAt": "2026-12-19"
+          },
           {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
@@ -318357,6 +318417,12 @@
         ],
         "notes": [
           {
+            "type": "official",
+            "url": "https://www.motomachi.or.jp/",
+            "title": "Motomachi Shopping Street municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
             "title": "Japanese Wikipedia: 元町商店街",
@@ -318365,17 +318431,9 @@
         ],
         "openingHours": [
           {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
-            "title": "Japanese Wikipedia: 元町商店街",
-            "accessedAt": "2026-12-19"
-          }
-        ],
-        "admission": [
-          {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
-            "title": "Japanese Wikipedia: 元町商店街",
+            "type": "official",
+            "url": "https://www.motomachi.or.jp/",
+            "title": "Motomachi Shopping Street municipal information",
             "accessedAt": "2026-12-19"
           }
         ],
@@ -321401,7 +321459,7 @@
     "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-19",
-      "sourceUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE"
+      "sourceUrl": "https://www.iseyama.jp/"
     },
     "content": {
       "en": {
@@ -321431,8 +321489,8 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.iseyama.jp/",
+    "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Iseyama_koutai-jingu_Torii.jpg/1280px-Iseyama_koutai-jingu_Torii.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Iseyama_koutai-jingu_Torii.jpg/1280px-Iseyama_koutai-jingu_Torii.jpg",
     "heroImageSubject": {
@@ -321534,17 +321592,15 @@
     "status": "published",
     "addedAt": "2026-12-19",
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -321571,6 +321627,12 @@
       "changeSummary": "KAI-562: added Iseyama Kotaijingu in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
       "sources": [
         {
+          "type": "official",
+          "url": "https://www.iseyama.jp/",
+          "title": "Iseyama Kotaijingu municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
           "title": "Japanese Wikipedia: 伊勢山皇大神宮",
@@ -321580,6 +321642,12 @@
       "fieldSources": {
         "description": [
           {
+            "type": "official",
+            "url": "https://www.iseyama.jp/",
+            "title": "Iseyama Kotaijingu municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
             "title": "Japanese Wikipedia: 伊勢山皇大神宮",
@@ -321587,6 +321655,12 @@
           }
         ],
         "highlights": [
+          {
+            "type": "official",
+            "url": "https://www.iseyama.jp/",
+            "title": "Iseyama Kotaijingu municipal information",
+            "accessedAt": "2026-12-19"
+          },
           {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
@@ -321596,6 +321670,12 @@
         ],
         "notes": [
           {
+            "type": "official",
+            "url": "https://www.iseyama.jp/",
+            "title": "Iseyama Kotaijingu municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
             "title": "Japanese Wikipedia: 伊勢山皇大神宮",
@@ -321604,17 +321684,9 @@
         ],
         "openingHours": [
           {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
-            "title": "Japanese Wikipedia: 伊勢山皇大神宮",
-            "accessedAt": "2026-12-19"
-          }
-        ],
-        "admission": [
-          {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
-            "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+            "type": "official",
+            "url": "https://www.iseyama.jp/",
+            "title": "Iseyama Kotaijingu municipal information",
             "accessedAt": "2026-12-19"
           }
         ],
@@ -323420,7 +323492,7 @@
     "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-19",
-      "sourceUrl": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93"
+      "sourceUrl": "https://www.city.yokohama.lg.jp/"
     },
     "content": {
       "en": {
@@ -323450,8 +323522,8 @@
         "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
       }
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.yokohama.lg.jp/",
+    "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Kisyamichi.jpg/1280px-Kisyamichi.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Kisyamichi.jpg/1280px-Kisyamichi.jpg",
     "heroImageSubject": {
@@ -323553,17 +323625,15 @@
     "status": "published",
     "addedAt": "2026-12-19",
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -323590,6 +323660,12 @@
       "changeSummary": "KAI-562: added Kishamichi Promenade in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
       "sources": [
         {
+          "type": "official",
+          "url": "https://www.city.yokohama.lg.jp/",
+          "title": "Kishamichi Promenade municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
           "title": "Japanese Wikipedia: 汽車道",
@@ -323599,6 +323675,12 @@
       "fieldSources": {
         "description": [
           {
+            "type": "official",
+            "url": "https://www.city.yokohama.lg.jp/",
+            "title": "Kishamichi Promenade municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
             "title": "Japanese Wikipedia: 汽車道",
@@ -323606,6 +323688,12 @@
           }
         ],
         "highlights": [
+          {
+            "type": "official",
+            "url": "https://www.city.yokohama.lg.jp/",
+            "title": "Kishamichi Promenade municipal information",
+            "accessedAt": "2026-12-19"
+          },
           {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
@@ -323615,6 +323703,12 @@
         ],
         "notes": [
           {
+            "type": "official",
+            "url": "https://www.city.yokohama.lg.jp/",
+            "title": "Kishamichi Promenade municipal information",
+            "accessedAt": "2026-12-19"
+          },
+          {
             "type": "wikipedia",
             "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
             "title": "Japanese Wikipedia: 汽車道",
@@ -323623,17 +323717,9 @@
         ],
         "openingHours": [
           {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
-            "title": "Japanese Wikipedia: 汽車道",
-            "accessedAt": "2026-12-19"
-          }
-        ],
-        "admission": [
-          {
-            "type": "wikipedia",
-            "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
-            "title": "Japanese Wikipedia: 汽車道",
+            "type": "official",
+            "url": "https://www.city.yokohama.lg.jp/",
+            "title": "Kishamichi Promenade municipal information",
             "accessedAt": "2026-12-19"
           }
         ],

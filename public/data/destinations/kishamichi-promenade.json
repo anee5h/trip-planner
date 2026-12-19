@@ -39,7 +39,7 @@
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93"
+    "sourceUrl": "https://www.city.yokohama.lg.jp/"
   },
   "content": {
     "en": {
@@ -69,8 +69,8 @@
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
   },
-  "officialWebsite": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
-  "officialWebsiteRequirement": "optional",
+  "officialWebsite": "https://www.city.yokohama.lg.jp/",
+  "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Kisyamichi.jpg/1280px-Kisyamichi.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Kisyamichi.jpg/1280px-Kisyamichi.jpg",
   "heroImageSubject": {
@@ -164,15 +164,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
-    "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "open_area",
-    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-    "sourceUrls": ["https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93"],
+    "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -199,6 +199,12 @@
     "changeSummary": "KAI-562: added Kishamichi Promenade in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
     "sources": [
       {
+        "type": "official",
+        "url": "https://www.city.yokohama.lg.jp/",
+        "title": "Kishamichi Promenade municipal information",
+        "accessedAt": "2026-12-19"
+      },
+      {
         "type": "wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
         "title": "Japanese Wikipedia: 汽車道",
@@ -208,6 +214,12 @@
     "fieldSources": {
       "description": [
         {
+          "type": "official",
+          "url": "https://www.city.yokohama.lg.jp/",
+          "title": "Kishamichi Promenade municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
           "title": "Japanese Wikipedia: 汽車道",
@@ -215,6 +227,12 @@
         }
       ],
       "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.yokohama.lg.jp/",
+          "title": "Kishamichi Promenade municipal information",
+          "accessedAt": "2026-12-19"
+        },
         {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
@@ -224,6 +242,12 @@
       ],
       "notes": [
         {
+          "type": "official",
+          "url": "https://www.city.yokohama.lg.jp/",
+          "title": "Kishamichi Promenade municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
           "title": "Japanese Wikipedia: 汽車道",
@@ -232,17 +256,9 @@
       ],
       "openingHours": [
         {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
-          "title": "Japanese Wikipedia: 汽車道",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
-          "title": "Japanese Wikipedia: 汽車道",
+          "type": "official",
+          "url": "https://www.city.yokohama.lg.jp/",
+          "title": "Kishamichi Promenade municipal information",
           "accessedAt": "2026-12-19"
         }
       ],

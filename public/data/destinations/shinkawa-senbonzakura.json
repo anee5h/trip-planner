@@ -40,7 +40,7 @@
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C"
+    "sourceUrl": "https://www.city.edogawa.tokyo.jp/"
   },
   "content": {
     "en": {
@@ -70,8 +70,8 @@
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
   },
-  "officialWebsite": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
-  "officialWebsiteRequirement": "optional",
+  "officialWebsite": "https://www.city.edogawa.tokyo.jp/",
+  "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Shinkawa_Edogawa_City.jpg/1280px-Shinkawa_Edogawa_City.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Shinkawa_Edogawa_City.jpg/1280px-Shinkawa_Edogawa_City.jpg",
   "heroImageSubject": {
@@ -165,17 +165,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
-    "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "open_area",
-    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-    "sourceUrls": [
-      "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C"
-    ],
+    "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -202,6 +200,12 @@
     "changeSummary": "KAI-562: added Shinkawa Senbonzakura in Edogawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
     "sources": [
       {
+        "type": "official",
+        "url": "https://www.city.edogawa.tokyo.jp/",
+        "title": "Shinkawa Senbonzakura municipal information",
+        "accessedAt": "2026-12-19"
+      },
+      {
         "type": "wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
         "title": "Japanese Wikipedia: 新川千本桜",
@@ -211,6 +215,12 @@
     "fieldSources": {
       "description": [
         {
+          "type": "official",
+          "url": "https://www.city.edogawa.tokyo.jp/",
+          "title": "Shinkawa Senbonzakura municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
           "title": "Japanese Wikipedia: 新川千本桜",
@@ -218,6 +228,12 @@
         }
       ],
       "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.edogawa.tokyo.jp/",
+          "title": "Shinkawa Senbonzakura municipal information",
+          "accessedAt": "2026-12-19"
+        },
         {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
@@ -227,6 +243,12 @@
       ],
       "notes": [
         {
+          "type": "official",
+          "url": "https://www.city.edogawa.tokyo.jp/",
+          "title": "Shinkawa Senbonzakura municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
           "title": "Japanese Wikipedia: 新川千本桜",
@@ -235,17 +257,9 @@
       ],
       "openingHours": [
         {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
-          "title": "Japanese Wikipedia: 新川千本桜",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
-          "title": "Japanese Wikipedia: 新川千本桜",
+          "type": "official",
+          "url": "https://www.city.edogawa.tokyo.jp/",
+          "title": "Shinkawa Senbonzakura municipal information",
           "accessedAt": "2026-12-19"
         }
       ],

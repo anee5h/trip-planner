@@ -39,7 +39,7 @@
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE"
+    "sourceUrl": "https://www.iseyama.jp/"
   },
   "content": {
     "en": {
@@ -69,8 +69,8 @@
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
   },
-  "officialWebsite": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
-  "officialWebsiteRequirement": "optional",
+  "officialWebsite": "https://www.iseyama.jp/",
+  "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Iseyama_koutai-jingu_Torii.jpg/1280px-Iseyama_koutai-jingu_Torii.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Iseyama_koutai-jingu_Torii.jpg/1280px-Iseyama_koutai-jingu_Torii.jpg",
   "heroImageSubject": {
@@ -164,17 +164,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
-    "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "open_area",
-    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-    "sourceUrls": [
-      "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE"
-    ],
+    "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -201,6 +199,12 @@
     "changeSummary": "KAI-562: added Iseyama Kotaijingu in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
     "sources": [
       {
+        "type": "official",
+        "url": "https://www.iseyama.jp/",
+        "title": "Iseyama Kotaijingu municipal information",
+        "accessedAt": "2026-12-19"
+      },
+      {
         "type": "wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
         "title": "Japanese Wikipedia: 伊勢山皇大神宮",
@@ -210,6 +214,12 @@
     "fieldSources": {
       "description": [
         {
+          "type": "official",
+          "url": "https://www.iseyama.jp/",
+          "title": "Iseyama Kotaijingu municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
           "title": "Japanese Wikipedia: 伊勢山皇大神宮",
@@ -217,6 +227,12 @@
         }
       ],
       "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.iseyama.jp/",
+          "title": "Iseyama Kotaijingu municipal information",
+          "accessedAt": "2026-12-19"
+        },
         {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
@@ -226,6 +242,12 @@
       ],
       "notes": [
         {
+          "type": "official",
+          "url": "https://www.iseyama.jp/",
+          "title": "Iseyama Kotaijingu municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
           "title": "Japanese Wikipedia: 伊勢山皇大神宮",
@@ -234,17 +256,9 @@
       ],
       "openingHours": [
         {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
-          "title": "Japanese Wikipedia: 伊勢山皇大神宮",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
-          "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+          "type": "official",
+          "url": "https://www.iseyama.jp/",
+          "title": "Iseyama Kotaijingu municipal information",
           "accessedAt": "2026-12-19"
         }
       ],

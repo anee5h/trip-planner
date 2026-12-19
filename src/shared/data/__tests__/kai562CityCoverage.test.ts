@@ -159,11 +159,22 @@ describe("KAI-562 city coverage PR 1", () => {
       expect(place.addedAt, id).toBe("2026-12-19");
       expect(place.editorial?.lifecycle, id).toBe("published");
       expect(place.editorial?.sources.length, id).toBeGreaterThan(0);
-      expect(
-        place.editorial?.fieldSources?.admission?.length,
-        id,
-      ).toBeGreaterThan(0);
       expect(place.officialWebsite, id).toMatch(/^https?:\/\//);
+      expect(place.officialWebsite, id).not.toContain("wikipedia.org");
+      if (place.admission?.state !== "unavailable") {
+        expect(
+          place.editorial?.fieldSources?.admission?.length,
+          id,
+        ).toBeGreaterThan(0);
+      }
+      if (place.admission?.sourceUrls?.length) {
+        expect(
+          place.admission.sourceUrls.some(
+            (url) => !url.includes("wikipedia.org"),
+          ),
+          id,
+        ).toBe(true);
+      }
       expect(place.imageMetadata?.sourceUrl, id).toContain(
         "commons.wikimedia.org",
       );

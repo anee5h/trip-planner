@@ -148285,8 +148285,8 @@
       "lat": 35.73726111,
       "lng": 139.59679167
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
+    "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
       "spring": 8.9,
@@ -148347,17 +148347,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "variable_price",
-      "provenance": "verified_source",
-      "reasonCode": "price_variable_by_product",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "variable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "general_entry",
-      "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%9F%8E"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -148703,8 +148701,8 @@
       "lat": 35.59077778,
       "lng": 139.72916667
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+    "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
       "spring": 9.1,
@@ -148765,17 +148763,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "variable_price",
-      "provenance": "verified_source",
-      "reasonCode": "price_variable_by_product",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "variable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "general_entry",
-      "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -149262,8 +149258,8 @@
       "lat": 35.6734062,
       "lng": 139.8771539
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.edogawa.tokyo.jp/",
+    "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
       "spring": 9.2,
@@ -149324,17 +149320,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E5%8D%83%E6%9C%AC%E6%A1%9C"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -149540,8 +149534,8 @@
       "lat": 35.73944444,
       "lng": 139.7975
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.adachi.tokyo.jp/",
+    "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
       "spring": 8.9,
@@ -149602,17 +149596,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -150937,8 +150929,8 @@
       "lat": 35.4398466,
       "lng": 139.6472137
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.motomachi.or.jp/",
+    "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
       "spring": 8.5,
@@ -150999,17 +150991,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -152193,8 +152183,8 @@
       "lat": 35.45027778,
       "lng": 139.62611111
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.iseyama.jp/",
+    "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
       "spring": 9.1,
@@ -152255,17 +152245,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -153030,8 +153018,8 @@
       "lat": 35.4529248,
       "lng": 139.6347003
     },
-    "officialWebsite": "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93",
-    "officialWebsiteRequirement": "optional",
+    "officialWebsite": "https://www.city.yokohama.lg.jp/",
+    "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
       "spring": 8.7,
@@ -153092,17 +153080,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-      "sourceUrls": [
-        "https://ja.wikipedia.org/wiki/%E6%B1%BD%E8%BB%8A%E9%81%93"
-      ],
+      "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },

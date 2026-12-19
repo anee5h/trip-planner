@@ -39,7 +39,7 @@
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A"
+    "sourceUrl": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html"
   },
   "content": {
     "en": {
@@ -69,8 +69,8 @@
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
   },
-  "officialWebsite": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
-  "officialWebsiteRequirement": "optional",
+  "officialWebsite": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+  "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Omori_Shell_Mound%2C_sekihi-3.jpg/1280px-Omori_Shell_Mound%2C_sekihi-3.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Omori_Shell_Mound%2C_sekihi-3.jpg/1280px-Omori_Shell_Mound%2C_sekihi-3.jpg",
   "heroImageSubject": {
@@ -164,17 +164,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "variable_price",
-    "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "variable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "general_entry",
-    "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-    "sourceUrls": [
-      "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A"
-    ],
+    "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -201,6 +199,12 @@
     "changeSummary": "KAI-562: added Omori Shell Mounds in Ota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
     "sources": [
       {
+        "type": "official",
+        "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+        "title": "Omori Shell Mounds municipal information",
+        "accessedAt": "2026-12-19"
+      },
+      {
         "type": "wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
         "title": "Japanese Wikipedia: 大森貝塚",
@@ -216,6 +220,12 @@
     "fieldSources": {
       "description": [
         {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
           "title": "Japanese Wikipedia: 大森貝塚",
@@ -229,6 +239,12 @@
         }
       ],
       "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds municipal information",
+          "accessedAt": "2026-12-19"
+        },
         {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
@@ -244,6 +260,12 @@
       ],
       "notes": [
         {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
           "title": "Japanese Wikipedia: 大森貝塚",
@@ -258,23 +280,9 @@
       ],
       "openingHours": [
         {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
-          "title": "Japanese Wikipedia: 大森貝塚",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
-          "title": "Japanese Wikipedia: 大森貝塚",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Omori_Shell_Mounds",
-          "title": "English Wikipedia: Omori Shell Mounds",
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds municipal information",
           "accessedAt": "2026-12-19"
         }
       ],

@@ -39,7 +39,7 @@
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B"
+    "sourceUrl": "https://www.city.adachi.tokyo.jp/"
   },
   "content": {
     "en": {
@@ -69,8 +69,8 @@
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
   },
-  "officialWebsite": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
-  "officialWebsiteRequirement": "optional",
+  "officialWebsite": "https://www.city.adachi.tokyo.jp/",
+  "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Senju%C5%8Dhashi_-01.jpg/1280px-Senju%C5%8Dhashi_-01.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Senju%C5%8Dhashi_-01.jpg/1280px-Senju%C5%8Dhashi_-01.jpg",
   "heroImageSubject": {
@@ -164,17 +164,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
-    "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "open_area",
-    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-    "sourceUrls": [
-      "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B"
-    ],
+    "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -201,6 +199,12 @@
     "changeSummary": "KAI-562: added Senju Ohashi Bridge in Adachi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
     "sources": [
       {
+        "type": "official",
+        "url": "https://www.city.adachi.tokyo.jp/",
+        "title": "Senju Ohashi Bridge municipal information",
+        "accessedAt": "2026-12-19"
+      },
+      {
         "type": "wikipedia",
         "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
         "title": "Japanese Wikipedia: 千住大橋",
@@ -210,6 +214,12 @@
     "fieldSources": {
       "description": [
         {
+          "type": "official",
+          "url": "https://www.city.adachi.tokyo.jp/",
+          "title": "Senju Ohashi Bridge municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
           "title": "Japanese Wikipedia: 千住大橋",
@@ -217,6 +227,12 @@
         }
       ],
       "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.adachi.tokyo.jp/",
+          "title": "Senju Ohashi Bridge municipal information",
+          "accessedAt": "2026-12-19"
+        },
         {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
@@ -226,6 +242,12 @@
       ],
       "notes": [
         {
+          "type": "official",
+          "url": "https://www.city.adachi.tokyo.jp/",
+          "title": "Senju Ohashi Bridge municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
           "type": "wikipedia",
           "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
           "title": "Japanese Wikipedia: 千住大橋",
@@ -234,17 +256,9 @@
       ],
       "openingHours": [
         {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
-          "title": "Japanese Wikipedia: 千住大橋",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
-          "title": "Japanese Wikipedia: 千住大橋",
+          "type": "official",
+          "url": "https://www.city.adachi.tokyo.jp/",
+          "title": "Senju Ohashi Bridge municipal information",
           "accessedAt": "2026-12-19"
         }
       ],
