@@ -1,0 +1,360 @@
+{
+  "id": "yokohama-bay-bridge",
+  "name": "Yokohama Bay Bridge",
+  "nameJa": "横浜ベイブリッジ",
+  "aliases": ["横浜ベイブリッジ"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "bridge",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:yokohama",
+  "coordinates": {
+    "lat": 35.454378,
+    "lng": 139.673907
+  },
+  "categories": ["Landmark", "Photography", "Walking"],
+  "tags": [
+    "Yokohama Bay Bridge",
+    "横浜ベイブリッジ",
+    "Yokohama City",
+    "横浜",
+    "Kanagawa",
+    "Landmark",
+    "Photography",
+    "Walking"
+  ],
+  "description": "The Yokohama Bay Bridge (横浜ベイブリッジ, Yokohama Bei Buridji) is an 860 metres (2,820 ft) cable stayed bridge in Yokohama, Japan.",
+  "highlights": [
+    "Views from Yokohama Bay Bridge",
+    "Landmark crossing in Yokohama City",
+    "Check the official website for access notes"
+  ],
+  "notes": "Opened September 27, 1989, it crosses Tokyo Bay with a span of 460 metres (1,510 feet). The toll is ¥600. The bridge is part of the Bayshore Route of the Shuto Expressway.",
+  "notesJa": "横浜ベイブリッジの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.shutoko.jp/fun/lightup/baybridge/"
+  },
+  "content": {
+    "en": {
+      "name": "Yokohama Bay Bridge",
+      "description": "The Yokohama Bay Bridge (横浜ベイブリッジ, Yokohama Bei Buridji) is an 860 metres (2,820 ft) cable stayed bridge in Yokohama, Japan.",
+      "highlights": [
+        "Views from Yokohama Bay Bridge",
+        "Landmark crossing in Yokohama City",
+        "Check the official website for access notes"
+      ],
+      "notes": "Opened September 27, 1989, it crosses Tokyo Bay with a span of 460 metres (1,510 feet). The toll is ¥600. The bridge is part of the Bayshore Route of the Shuto Expressway.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "横浜ベイブリッジ",
+      "description": "横浜ベイブリッジ（よこはまベイブリッジ）は、1989年（平成元年）9月27日に開通した神奈川県横浜市にある長さ860 m（中央支間長460 m）の斜張橋である。 横浜港の本牧埠頭（横浜市中区）と対岸の大黒埠頭（横浜市鶴見区）を結ぶ形で架かっており、また横浜港と東京港方面を結ぶ港湾物流ルートの一端を担うことにより、都市部の渋滞を緩和する重要な輸送路である。",
+      "highlights": [
+        "横浜ベイブリッジからの眺望",
+        "横浜のランドマーク",
+        "公式サイトでアクセス情報を確認"
+      ],
+      "notes": "横浜ベイブリッジの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.shutoko.jp/fun/lightup/baybridge/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Yokohama_Bay_Bridge.jpg/1280px-Yokohama_Bay_Bridge.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Yokohama_Bay_Bridge.jpg/1280px-Yokohama_Bay_Bridge.jpg",
+  "heroImageSubject": {
+    "en": "Yokohama Bay Bridge",
+    "ja": "横浜ベイブリッジ"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "DeepSkyBlue, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yokohama_Bay_Bridge.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.5,
+    "max": 1
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Yokohama Bay Bridge; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Yokohama Bay Bridge and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 7.9,
+    "summer": 8.1,
+    "winter": 8.3,
+    "rain": 6.6,
+    "food": 6.5,
+    "photography": 8.7,
+    "relaxation": 8.1,
+    "value": 8.8,
+    "uniqueness": 8.4,
+    "family": 7.9,
+    "historyAndCulture": 8,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 8.1,
+    "autumn": 8.8,
+    "winter": 8
+  },
+  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
+    "sourceUrls": [
+      "https://www.shutoko.jp/fun/lightup/baybridge/",
+      "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8"
+    ],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "yokohama-city",
+    "nearbyDestinationIds": [
+      "cup-noodles-museum-yokohama",
+      "hakkeijima",
+      "kannai-yokohama",
+      "kirin-beer-yokohama-factory"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Yokohama Bay Bridge in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.shutoko.jp/fun/lightup/baybridge/",
+        "title": "Yokohama Bay Bridge official website",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+        "title": "Japanese Wikipedia: 横浜ベイブリッジ",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yokohama_Bay_Bridge",
+        "title": "English Wikipedia: Yokohama Bay Bridge",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.shutoko.jp/fun/lightup/baybridge/",
+          "title": "Yokohama Bay Bridge official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+          "title": "Japanese Wikipedia: 横浜ベイブリッジ",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Bay_Bridge",
+          "title": "English Wikipedia: Yokohama Bay Bridge",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.shutoko.jp/fun/lightup/baybridge/",
+          "title": "Yokohama Bay Bridge official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+          "title": "Japanese Wikipedia: 横浜ベイブリッジ",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Bay_Bridge",
+          "title": "English Wikipedia: Yokohama Bay Bridge",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.shutoko.jp/fun/lightup/baybridge/",
+          "title": "Yokohama Bay Bridge official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+          "title": "Japanese Wikipedia: 横浜ベイブリッジ",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Bay_Bridge",
+          "title": "English Wikipedia: Yokohama Bay Bridge",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.shutoko.jp/fun/lightup/baybridge/",
+          "title": "Yokohama Bay Bridge official website",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.shutoko.jp/fun/lightup/baybridge/",
+          "title": "Yokohama Bay Bridge official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+          "title": "Japanese Wikipedia: 横浜ベイブリッジ",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Bay_Bridge",
+          "title": "English Wikipedia: Yokohama Bay Bridge",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.shutoko.jp/fun/lightup/baybridge/",
+          "title": "Yokohama Bay Bridge official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+          "title": "Japanese Wikipedia: 横浜ベイブリッジ",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Bay_Bridge",
+          "title": "English Wikipedia: Yokohama Bay Bridge",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+          "title": "Japanese Wikipedia: 横浜ベイブリッジ",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Bay_Bridge",
+          "title": "English Wikipedia: Yokohama Bay Bridge",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

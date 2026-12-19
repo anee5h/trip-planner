@@ -1,0 +1,281 @@
+{
+  "id": "iseyama-kotaijingu",
+  "name": "Iseyama Kotaijingu",
+  "nameJa": "伊勢山皇大神宮",
+  "aliases": ["伊勢山皇大神宮"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "shrine",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:yokohama",
+  "coordinates": {
+    "lat": 35.45027778,
+    "lng": 139.62611111
+  },
+  "categories": ["Shrine", "History", "Culture"],
+  "tags": [
+    "Iseyama Kotaijingu",
+    "伊勢山皇大神宮",
+    "Yokohama City",
+    "横浜",
+    "Kanagawa",
+    "Shrine",
+    "History",
+    "Culture"
+  ],
+  "description": "Iseyama Kotaijingu is a shrine in Yokohama City, Kanagawa, Japan.",
+  "highlights": [
+    "Shrine grounds and history at Iseyama Kotaijingu",
+    "Quiet visit in Yokohama City",
+    "Check the official website for seasonal events"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Iseyama Kotaijingu before planning a visit.",
+  "notesJa": "神社本庁に属する神社で初めて破産宣告を受けた神社でもある。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE"
+  },
+  "content": {
+    "en": {
+      "name": "Iseyama Kotaijingu",
+      "description": "Iseyama Kotaijingu is a shrine in Yokohama City, Kanagawa, Japan.",
+      "highlights": [
+        "Shrine grounds and history at Iseyama Kotaijingu",
+        "Quiet visit in Yokohama City",
+        "Check the official website for seasonal events"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Iseyama Kotaijingu before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "伊勢山皇大神宮",
+      "description": "伊勢山皇大神宮（いせやまこうたいじんぐう）は、神奈川県横浜市西区宮崎町にある神社。 天照皇大神を祭神とし、桜の花が社紋である。 横浜では単に皇大神宮（こうたいじんぐう）とも称される。 旧社格は官幣国幣社等外別格、後に県社。",
+      "highlights": [
+        "伊勢山皇大神宮の社殿と由緒",
+        "横浜の静かな参拝スポット",
+        "公式サイトで季節の行事を確認"
+      ],
+      "notes": "神社本庁に属する神社で初めて破産宣告を受けた神社でもある。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+  "officialWebsiteRequirement": "optional",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Iseyama_koutai-jingu_Torii.jpg/1280px-Iseyama_koutai-jingu_Torii.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Iseyama_koutai-jingu_Torii.jpg/1280px-Iseyama_koutai-jingu_Torii.jpg",
+  "heroImageSubject": {
+    "en": "Iseyama Kotaijingu",
+    "ja": "伊勢山皇大神宮"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "桜男爵, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iseyama_koutai-jingu_Torii.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Iseyama Kotaijingu; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Iseyama Kotaijingu and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.5,
+    "summer": 8.2,
+    "winter": 8.3,
+    "rain": 6.3,
+    "food": 6.5,
+    "photography": 8.8,
+    "relaxation": 8.5,
+    "value": 8.8,
+    "uniqueness": 8.2,
+    "family": 8,
+    "historyAndCulture": 8.5,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.9,
+    "autumn": 8.9,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
+    "sourceUrls": [
+      "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE"
+    ],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "yokohama-city",
+    "nearbyDestinationIds": [
+      "cup-noodles-museum-yokohama",
+      "hakkeijima",
+      "kannai-yokohama",
+      "kirin-beer-yokohama-factory"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Iseyama Kotaijingu in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+        "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+          "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+          "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+          "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+          "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "admission": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+          "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+          "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+          "title": "Japanese Wikipedia: 伊勢山皇大神宮",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

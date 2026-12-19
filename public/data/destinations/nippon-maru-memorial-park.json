@@ -1,0 +1,361 @@
+{
+  "id": "nippon-maru-memorial-park",
+  "name": "Nippon Maru Memorial Park",
+  "nameJa": "日本丸メモリアルパーク",
+  "aliases": ["日本丸メモリアルパーク"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:yokohama",
+  "coordinates": {
+    "lat": 35.453667,
+    "lng": 139.633
+  },
+  "categories": ["Park", "Nature", "Family", "Walking"],
+  "tags": [
+    "Nippon Maru Memorial Park",
+    "日本丸メモリアルパーク",
+    "Yokohama City",
+    "横浜",
+    "Kanagawa",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking"
+  ],
+  "description": "Nippon Maru Memorial Park (日本丸メモリアルパーク, Nippon Maru Memoriaru Pāku) is a park in Yokohama, Kanagawa Prefecture, Japan.",
+  "highlights": [
+    "Walking paths and greenery at Nippon Maru Memorial Park",
+    "Outdoor space in Yokohama City",
+    "Check the official website for seasonal hours"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nippon Maru Memorial Park before planning a visit.",
+  "notesJa": "日本丸と展示ドックは国の重要文化財に指定されている（後述参照）。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.nippon-maru.or.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Nippon Maru Memorial Park",
+      "description": "Nippon Maru Memorial Park (日本丸メモリアルパーク, Nippon Maru Memoriaru Pāku) is a park in Yokohama, Kanagawa Prefecture, Japan.",
+      "highlights": [
+        "Walking paths and greenery at Nippon Maru Memorial Park",
+        "Outdoor space in Yokohama City",
+        "Check the official website for seasonal hours"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nippon Maru Memorial Park before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "日本丸メモリアルパーク",
+      "description": "日本丸メモリアルパーク（にっぽんまるメモリアルパーク）は、神奈川県横浜市西区のみなとみらい地区（23街区の一部）にある同地区で最初に整備された公園（港湾緑地）。 展示施設として帆船日本丸および展示ドック、海事博物館の横浜みなと博物館がある。",
+      "highlights": [
+        "日本丸メモリアルパークの園内を歩く",
+        "横浜の自然と憩いの場",
+        "公式サイトで季節の開園情報を確認"
+      ],
+      "notes": "日本丸と展示ドックは国の重要文化財に指定されている（後述参照）。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.nippon-maru.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/53/Kremlin.ru._Yokohama.jpeg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Kremlin.ru._Yokohama.jpeg",
+  "heroImageSubject": {
+    "en": "Nippon Maru Memorial Park",
+    "ja": "日本丸メモリアルパーク"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kremlin.ru._Yokohama.jpeg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nippon Maru Memorial Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nippon Maru Memorial Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.4,
+    "summer": 8.1,
+    "winter": 7.9,
+    "rain": 6.3,
+    "food": 6.9,
+    "photography": 8.7,
+    "relaxation": 8.3,
+    "value": 8.6,
+    "uniqueness": 8.2,
+    "family": 8.1,
+    "historyAndCulture": 7.8,
+    "walkability": 9.3
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.8,
+    "autumn": 8.9,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
+    "sourceUrls": [
+      "https://www.nippon-maru.or.jp/",
+      "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF"
+    ],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "yokohama-city",
+    "nearbyDestinationIds": [
+      "cup-noodles-museum-yokohama",
+      "hakkeijima",
+      "kannai-yokohama",
+      "kirin-beer-yokohama-factory"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Nippon Maru Memorial Park in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.nippon-maru.or.jp/",
+        "title": "Nippon Maru Memorial Park official website",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+        "title": "Japanese Wikipedia: 日本丸メモリアルパーク",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nippon_Maru_Memorial_Park",
+        "title": "English Wikipedia: Nippon Maru Memorial Park",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.nippon-maru.or.jp/",
+          "title": "Nippon Maru Memorial Park official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 日本丸メモリアルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nippon_Maru_Memorial_Park",
+          "title": "English Wikipedia: Nippon Maru Memorial Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.nippon-maru.or.jp/",
+          "title": "Nippon Maru Memorial Park official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 日本丸メモリアルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nippon_Maru_Memorial_Park",
+          "title": "English Wikipedia: Nippon Maru Memorial Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.nippon-maru.or.jp/",
+          "title": "Nippon Maru Memorial Park official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 日本丸メモリアルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nippon_Maru_Memorial_Park",
+          "title": "English Wikipedia: Nippon Maru Memorial Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.nippon-maru.or.jp/",
+          "title": "Nippon Maru Memorial Park official website",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.nippon-maru.or.jp/",
+          "title": "Nippon Maru Memorial Park official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 日本丸メモリアルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nippon_Maru_Memorial_Park",
+          "title": "English Wikipedia: Nippon Maru Memorial Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.nippon-maru.or.jp/",
+          "title": "Nippon Maru Memorial Park official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 日本丸メモリアルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nippon_Maru_Memorial_Park",
+          "title": "English Wikipedia: Nippon Maru Memorial Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 日本丸メモリアルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nippon_Maru_Memorial_Park",
+          "title": "English Wikipedia: Nippon Maru Memorial Park",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

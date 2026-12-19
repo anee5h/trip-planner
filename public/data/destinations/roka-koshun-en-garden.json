@@ -1,0 +1,319 @@
+{
+  "id": "roka-koshun-en-garden",
+  "name": "Roka Koshun-en Garden",
+  "nameJa": "蘆花恒春園",
+  "aliases": ["蘆花恒春園"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "garden",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:setagaya",
+  "coordinates": {
+    "lat": 35.66222222,
+    "lng": 139.61138889
+  },
+  "categories": ["Garden", "Nature", "Walking", "Photography"],
+  "tags": [
+    "Roka Koshun-en Garden",
+    "蘆花恒春園",
+    "Setagaya City",
+    "世田谷区",
+    "Tokyo",
+    "Garden",
+    "Nature",
+    "Walking",
+    "Photography"
+  ],
+  "description": "Roka Koshun-en Garden is a garden in Setagaya City, Tokyo, Japan.",
+  "highlights": [
+    "Garden scenery at Roka Koshun-en Garden",
+    "Seasonal plantings in Setagaya City",
+    "Check the official website for opening days and admission"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Roka Koshun-en Garden before planning a visit.",
+  "notesJa": "なお、都市計画上の名称は「東京都市計画公園第7・4・8号芦花公園」で、最寄駅の名称も「芦花公園駅」である。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.tokyo-park.or.jp/park/format/index007.html"
+  },
+  "content": {
+    "en": {
+      "name": "Roka Koshun-en Garden",
+      "description": "Roka Koshun-en Garden is a garden in Setagaya City, Tokyo, Japan.",
+      "highlights": [
+        "Garden scenery at Roka Koshun-en Garden",
+        "Seasonal plantings in Setagaya City",
+        "Check the official website for opening days and admission"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Roka Koshun-en Garden before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "蘆花恒春園",
+      "description": "蘆花恒春園（ろかこうしゅんえん）は、東京都世田谷区粕谷にある都立公園。 明治期から大正にかけて活躍した文豪・徳冨蘆花の旧邸宅と周囲の武蔵野の雑木林に開設された風致公園である。 公園内には広場の他、徳冨蘆花の旧宅などを現在でも見ることができ、晴耕雨読を旨とした晩年の蘆花の生活ぶりを垣間見ることができる。",
+      "highlights": [
+        "蘆花恒春園の庭園景観",
+        "世田谷区の季節の植栽",
+        "公式サイトで開園日・料金を確認"
+      ],
+      "notes": "なお、都市計画上の名称は「東京都市計画公園第7・4・8号芦花公園」で、最寄駅の名称も「芦花公園駅」である。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index007.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rokakosyunen.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rokakosyunen.jpg",
+  "heroImageSubject": {
+    "en": "Roka Koshun-en Garden",
+    "ja": "蘆花恒春園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "ITA-ATU, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rokakosyunen.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Roka Koshun-en Garden; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Roka Koshun-en Garden and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8,
+    "summer": 7.6,
+    "winter": 8.3,
+    "rain": 6.1,
+    "food": 7.4,
+    "photography": 9.1,
+    "relaxation": 8.2,
+    "value": 8.4,
+    "uniqueness": 8.4,
+    "family": 7.8,
+    "historyAndCulture": 8.2,
+    "walkability": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.7,
+    "autumn": 8.9,
+    "winter": 7.1
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
+    "cost": {
+      "kind": "variable"
+    },
+    "scope": "general_entry",
+    "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
+    "sourceUrls": [
+      "https://www.tokyo-park.or.jp/park/format/index007.html",
+      "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92"
+    ],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "setagaya-city",
+    "nearbyDestinationIds": [
+      "gotoku-ji",
+      "shimokitazawa-vintage-shopping-district",
+      "kinuta-park",
+      "setagaya-art-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Roka Koshun-en Garden in Setagaya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
+        "title": "Roka Koshun-en Garden official website",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92",
+        "title": "Japanese Wikipedia: 蘆花恒春園",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
+          "title": "Roka Koshun-en Garden official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92",
+          "title": "Japanese Wikipedia: 蘆花恒春園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
+          "title": "Roka Koshun-en Garden official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92",
+          "title": "Japanese Wikipedia: 蘆花恒春園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
+          "title": "Roka Koshun-en Garden official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92",
+          "title": "Japanese Wikipedia: 蘆花恒春園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
+          "title": "Roka Koshun-en Garden official website",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
+          "title": "Roka Koshun-en Garden official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92",
+          "title": "Japanese Wikipedia: 蘆花恒春園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
+          "title": "Roka Koshun-en Garden official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92",
+          "title": "Japanese Wikipedia: 蘆花恒春園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92",
+          "title": "Japanese Wikipedia: 蘆花恒春園",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

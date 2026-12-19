@@ -106,13 +106,33 @@
         "toneri-park",
         "adachi-park-of-living-things",
         "galaxcity",
-        "senju-shrine"
+        "senju-shrine",
+        "adachi-city-local-history-museum",
+        "senju-ohashi-bridge"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "adachi-city-local-history-museum",
+    "name": "Adachi City Local History Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "galaxcity"
       ]
     }
   },
@@ -293,6 +313,24 @@
         "itabashi-art-museum",
         "itabashi-science-education-museum",
         "itabashi-tropical-environment-greenhouse-dome"
+      ]
+    }
+  },
+  {
+    "id": "akatsuka-park",
+    "name": "Akatsuka Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "itabashi-city",
+      "nearbyDestinationIds": [
+        "tokyo-daibutsu-jorenji",
+        "akatsuka-botanical-garden",
+        "itabashi-art-museum",
+        "itabashi-science-education-museum"
       ]
     }
   },
@@ -1084,6 +1122,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "beppu-city"
+    }
+  },
+  {
+    "id": "berrick-hall",
+    "name": "Berrick Hall",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
     }
   },
   {
@@ -2132,7 +2188,9 @@
         "tokyo-sea-life-park",
         "shunkaen-bonsai-museum",
         "subway-museum",
-        "gyosen-park"
+        "gyosen-park",
+        "ojima-komatsugawa-park",
+        "shinozaki-park"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
@@ -3731,6 +3789,24 @@
     }
   },
   {
+    "id": "harbor-view-park",
+    "name": "Harbor View Park (Minato-no-Mieru-Oka Park)",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "harimaya-bridge-kochi",
     "name": "Harimaya Bridge",
     "prefecture": "Kochi",
@@ -4491,6 +4567,24 @@
     }
   },
   {
+    "id": "honmoku-sancho-park",
+    "name": "Honmoku Sancho Park",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "horikawa-canal-nichinan",
     "name": "Horikawa Canal",
     "prefecture": "Miyazaki",
@@ -4794,6 +4888,24 @@
     }
   },
   {
+    "id": "ikegami-ume-garden",
+    "name": "Ikegami Ume Garden",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "haneda-airport-terminal-3-observation-deck",
+        "senzokuike-park",
+        "anamori-inari-shrine"
+      ]
+    }
+  },
+  {
     "id": "iki-tsushima",
     "name": "Iki-Tsushima Quasi-National Park",
     "prefecture": "Nagasaki",
@@ -5051,6 +5163,24 @@
     }
   },
   {
+    "id": "iseyama-kotaijingu",
+    "name": "Iseyama Kotaijingu",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "ishidake-observatory",
     "name": "Ishidake Observatory",
     "prefecture": "Nagasaki",
@@ -5129,13 +5259,33 @@
         "akatsuka-botanical-garden",
         "itabashi-art-museum",
         "itabashi-tropical-environment-greenhouse-dome",
-        "itabashi-science-education-museum"
+        "itabashi-science-education-museum",
+        "itabashi-city-historical-museum",
+        "akatsuka-park"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "itabashi-city-historical-museum",
+    "name": "Itabashi City Historical Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "itabashi-city",
+      "nearbyDestinationIds": [
+        "tokyo-daibutsu-jorenji",
+        "akatsuka-botanical-garden",
+        "itabashi-art-museum",
+        "itabashi-science-education-museum"
       ]
     }
   },
@@ -5889,6 +6039,24 @@
         "kenroku-en",
         "dt-suzuki-museum",
         "national-crafts-museum-kanazawa"
+      ]
+    }
+  },
+  {
+    "id": "kanazawa-bunko",
+    "name": "Kanazawa Bunko",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
       ]
     }
   },
@@ -6654,6 +6822,24 @@
     }
   },
   {
+    "id": "kishamichi-promenade",
+    "name": "Kishamichi Promenade",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "kishi-station-tama-cat",
     "name": "Kishi Station Tama Cat Conductor",
     "prefecture": "Wakayama",
@@ -7162,6 +7348,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "kamakura-city"
+    }
+  },
+  {
+    "id": "komazawa-olympic-park",
+    "name": "Komazawa Olympic Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
     }
   },
   {
@@ -8887,6 +9091,24 @@
     }
   },
   {
+    "id": "mitsubishi-minatomirai-industrial-museum",
+    "name": "Mitsubishi Minatomirai Industrial Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "miyagawa-morning-market",
     "name": "Miyagawa Morning Market",
     "prefecture": "Gifu",
@@ -9144,6 +9366,24 @@
     "relationships": {
       "featuredDestinationIds": [],
       "nearbyDestinationIds": ["naha-city", "nago-city", "ishigaki-city"]
+    }
+  },
+  {
+    "id": "motomachi-shopping-street",
+    "name": "Motomachi Shopping Street",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
     }
   },
   {
@@ -9458,6 +9698,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "ome-tokyo"
+    }
+  },
+  {
+    "id": "musashiseki-park",
+    "name": "Musashiseki Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "toei-animation-museum",
+        "chihiro-art-museum-tokyo"
+      ]
     }
   },
   {
@@ -10375,6 +10633,24 @@
     "relationships": {}
   },
   {
+    "id": "nerima-art-museum",
+    "name": "Nerima Art Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "toei-animation-museum",
+        "chihiro-art-museum-tokyo"
+      ]
+    }
+  },
+  {
     "id": "nerima-city",
     "name": "Nerima City",
     "prefecture": "Tokyo",
@@ -10388,7 +10664,9 @@
         "shakujii-park",
         "toei-animation-museum",
         "chihiro-art-museum-tokyo",
-        "hikarigaoka-park"
+        "hikarigaoka-park",
+        "nerima-art-museum",
+        "shakujii-castle"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
@@ -10674,6 +10952,24 @@
     "relationships": {}
   },
   {
+    "id": "nippon-maru-memorial-park",
+    "name": "Nippon Maru Memorial Park",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "nippori-fabric-town",
     "name": "Nippori Fabric Town",
     "prefecture": "Tokyo",
@@ -10787,6 +11083,24 @@
     "status": "beta",
     "relationships": {
       "parentDestinationId": "aizuwakamatsu-city"
+    }
+  },
+  {
+    "id": "nogeyama-zoo",
+    "name": "Nogeyama Zoo",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
     }
   },
   {
@@ -11243,6 +11557,24 @@
     }
   },
   {
+    "id": "ojima-komatsugawa-park",
+    "name": "Ojima Komatsugawa Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "subway-museum",
+        "gyosen-park"
+      ]
+    }
+  },
+  {
     "id": "oka-castle-oita",
     "name": "Oka Castle",
     "prefecture": "Oita",
@@ -11591,6 +11923,24 @@
     }
   },
   {
+    "id": "omori-shell-mounds",
+    "name": "Omori Shell Mounds",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "haneda-airport-terminal-3-observation-deck",
+        "senzokuike-park",
+        "anamori-inari-shrine"
+      ]
+    }
+  },
+  {
     "id": "onioshidashi-park",
     "name": "Onioshidashi Park",
     "prefecture": "Gunma",
@@ -11850,6 +12200,24 @@
     }
   },
   {
+    "id": "osanbashi-terminal",
+    "name": "Osanbashi Yokohama International Passenger Terminal",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "oshima",
     "name": "Oshima",
     "prefecture": "Miyagi",
@@ -11917,13 +12285,33 @@
         "anamori-inari-shrine",
         "senzokuike-park",
         "omori-nori-museum",
-        "haneda-airport-terminal-3-observation-deck"
+        "haneda-airport-terminal-3-observation-deck",
+        "ota-city-local-history-museum",
+        "omori-shell-mounds"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "ota-city-local-history-museum",
+    "name": "Ota City Local History Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "haneda-airport-terminal-3-observation-deck",
+        "senzokuike-park",
+        "anamori-inari-shrine"
       ]
     }
   },
@@ -12234,6 +12622,24 @@
     }
   },
   {
+    "id": "rinko-park",
+    "name": "Rinko Park",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "rishiri-rebun-sarobetsu",
     "name": "Rishiri-Rebun-Sarobetsu National Park",
     "prefecture": "Hokkaido",
@@ -12265,6 +12671,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "asago-city"
+    }
+  },
+  {
+    "id": "roka-koshun-en-garden",
+    "name": "Roka Koshun-en Garden",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
     }
   },
   {
@@ -12742,6 +13166,24 @@
     }
   },
   {
+    "id": "sankeien-garden",
+    "name": "Sankeien Garden",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "sankyo-soko-rice-warehouses",
     "name": "Sankyo Soko Rice Warehouses",
     "prefecture": "Yamagata",
@@ -13192,6 +13634,24 @@
     }
   },
   {
+    "id": "senju-ohashi-bridge",
+    "name": "Senju Ohashi Bridge",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "bridge",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "galaxcity"
+      ]
+    }
+  },
+  {
     "id": "senju-shrine",
     "name": "Senju Shrine",
     "prefecture": "Tokyo",
@@ -13288,13 +13748,51 @@
         "shimokitazawa-vintage-shopping-district",
         "setagaya-art-museum",
         "kinuta-park",
-        "shoin-shrine"
+        "shoin-shrine",
+        "komazawa-olympic-park",
+        "setagaya-literary-museum"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "setagaya-hachimangu-shrine",
+    "name": "Setagaya Hachimangu Shrine",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
+    }
+  },
+  {
+    "id": "setagaya-literary-museum",
+    "name": "Setagaya Literary Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
       ]
     }
   },
@@ -13317,6 +13815,24 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "shakujii-castle",
+    "name": "Shakujii Castle Ruins",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "toei-animation-museum",
+        "chihiro-art-museum-tokyo"
+      ]
+    }
   },
   {
     "id": "shakujii-park",
@@ -13731,6 +14247,24 @@
     }
   },
   {
+    "id": "shinkawa-senbonzakura",
+    "name": "Shinkawa Senbonzakura",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "subway-museum",
+        "gyosen-park"
+      ]
+    }
+  },
+  {
     "id": "shinminato-kittokito-market",
     "name": "Shinminato Kittokito Market",
     "prefecture": "Toyama",
@@ -13744,6 +14278,24 @@
         "hotaruika-museum",
         "takaoka",
         "toyama-city"
+      ]
+    }
+  },
+  {
+    "id": "shinozaki-park",
+    "name": "Shinozaki Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "subway-museum",
+        "gyosen-park"
       ]
     }
   },
@@ -13992,6 +14544,24 @@
         "atami-city",
         "ito-city",
         "izu"
+      ]
+    }
+  },
+  {
+    "id": "shobunuma-park",
+    "name": "Shobunuma Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "galaxcity"
       ]
     }
   },
@@ -14280,13 +14850,32 @@
         "zenpukuji-park",
         "suginami-animation-museum",
         "koenji-pal-shopping-street",
-        "asagaya-pearl-center"
+        "asagaya-pearl-center",
+        "suginami-city-local-history-museum"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "suginami-city-local-history-museum",
+    "name": "Suginami City Local History Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "suginami-city",
+      "nearbyDestinationIds": [
+        "suginami-animation-museum",
+        "otaguro-park",
+        "koenji-pal-shopping-street",
+        "zenpukuji-park"
       ]
     }
   },
@@ -15015,6 +15604,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "hino-city"
+    }
+  },
+  {
+    "id": "tamagawadai-park",
+    "name": "Tamagawadai Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
     }
   },
   {
@@ -17104,6 +17711,60 @@
     }
   },
   {
+    "id": "yokohama-anpanman-children-s-museum",
+    "name": "Yokohama Anpanman Children's Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
+    "id": "yokohama-bay-bridge",
+    "name": "Yokohama Bay Bridge",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "bridge",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
+    "id": "yokohama-bay-side-marina",
+    "name": "Yokohama Bay Side Marina",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "district",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "yokohama-chinatown",
     "name": "Yokohama Chinatown",
     "prefecture": "Kanagawa",
@@ -17138,7 +17799,10 @@
         "yamashita-park-yokohama",
         "soji-ji-yokohama",
         "yokohama-red-brick-warehouse",
-        "kirin-beer-yokohama-factory"
+        "kirin-beer-yokohama-factory",
+        "sankeien-garden",
+        "yokohama-museum-of-art",
+        "osanbashi-terminal"
       ],
       "nearbyDestinationIds": [
         "hakone-town",
@@ -17158,6 +17822,60 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "yokohama-city"
+    }
+  },
+  {
+    "id": "yokohama-customs-museum",
+    "name": "Yokohama Customs Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
+    "id": "yokohama-doll-museum",
+    "name": "Yokohama Doll Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
+    "id": "yokohama-history-museum",
+    "name": "Yokohama History Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
     }
   },
   {
@@ -17185,6 +17903,78 @@
     }
   },
   {
+    "id": "yokohama-museum-of-art",
+    "name": "Yokohama Museum of Art",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
+    "id": "yokohama-park",
+    "name": "Yokohama Park",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
+    "id": "yokohama-port-museum",
+    "name": "Yokohama Port Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
+    "id": "yokohama-port-opening-memorial-hall",
+    "name": "Yokohama Port Opening Memorial Hall",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    }
+  },
+  {
     "id": "yokohama-red-brick-warehouse",
     "name": "Yokohama Red Brick Warehouse",
     "prefecture": "Kanagawa",
@@ -17194,6 +17984,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "yokohama-city"
+    }
+  },
+  {
+    "id": "yokohama-tram-museum",
+    "name": "Yokohama Tram Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
     }
   },
   {
