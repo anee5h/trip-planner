@@ -52,13 +52,13 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": [],
+    "featuredDestinationIds": ["yokosuka-museum-of-art", "mikasa-park"],
     "nearbyDestinationIds": ["yokohama-city", "fujisawa-city", "kamakura-city"]
   },
   "walkingIntensity": "low",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 6,
+    "min": 7,
     "max": 12
   },
   "businessHours": "Open access",
@@ -73,16 +73,16 @@
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
-    "reviewedAt": "2026-08-02",
-    "reviewedBy": "Meguruto Editorial Reviewer",
-    "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
+    "checkedAt": "2026-12-19",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "changeSummary": "KAI-563: added city-coverage places and refreshed featured sights for Yokosuka City.",
     "fieldSources": {
       "recommendedVisitHours": [
         {
           "type": "calculated",
           "url": "catalogue-model://kai-89",
-          "title": "hub-window-model-v1; hub exploration window: importance notable, 0 children, metro=false",
+          "title": "hub-window-model-v1; hub exploration window: importance notable, 4 children, metro=false",
           "accessedAt": "2026-08-14"
         }
       ],
@@ -149,7 +149,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 0 children, metro=false"
+    "basis": "hub exploration window: importance notable, 4 children, metro=false"
   },
   "comfortMetadata": {
     "method": "model",

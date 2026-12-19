@@ -1,0 +1,338 @@
+{
+  "id": "tochigi-prefectural-museum",
+  "name": "Tochigi Prefectural Museum",
+  "nameJa": "栃木県立博物館",
+  "aliases": ["栃木県立博物館"],
+  "prefecture": "Tochigi",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tochigi:utsunomiya",
+  "coordinates": {
+    "lat": 36.559429,
+    "lng": 139.8604446
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Tochigi Prefectural Museum",
+    "栃木県立博物館",
+    "Utsunomiya City",
+    "宇都宮市",
+    "Tochigi",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Tochigi Prefectural Museum (栃木県立博物館, Tochigi Kenritsu Hakubutsukan) is a prefectural museum in the city of Utsunomiya, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Tochigi Prefectural Museum",
+    "Indoor visit option in Utsunomiya City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "The collection relates to the history and natural history of Tochigi Prefecture. The museum opened in 1982.",
+  "notesJa": "栃木県立博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "http://www.muse.pref.tochigi.lg.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Tochigi Prefectural Museum",
+      "description": "Tochigi Prefectural Museum (栃木県立博物館, Tochigi Kenritsu Hakubutsukan) is a prefectural museum in the city of Utsunomiya, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Tochigi Prefectural Museum",
+        "Indoor visit option in Utsunomiya City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "The collection relates to the history and natural history of Tochigi Prefecture. The museum opened in 1982.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "栃木県立博物館",
+      "description": "栃木県立博物館（とちぎけんりつはくぶつかん）は、栃木県立の総合博物館である。 栃木県宇都宮市の栃木県中央公園内に立地している。",
+      "highlights": [
+        "栃木県立博物館の展示と地域文化",
+        "宇都宮市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "栃木県立博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "http://www.muse.pref.tochigi.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/15/Tochigi_prefectural_museum.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Tochigi_prefectural_museum.jpg",
+  "heroImageSubject": {
+    "en": "Tochigi Prefectural Museum",
+    "ja": "栃木県立博物館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "attribution": "Fk at Japanese Wikipedia, CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tochigi_prefectural_museum.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Tochigi Prefectural Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Tochigi Prefectural Museum and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 7.9,
+    "summer": 8,
+    "winter": 8.5,
+    "rain": 8.7,
+    "food": 7.4,
+    "photography": 9.1,
+    "relaxation": 8.5,
+    "value": 8.4,
+    "uniqueness": 8.9,
+    "family": 7.9,
+    "historyAndCulture": 7.9,
+    "walkability": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.3,
+    "autumn": 8.7,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "utsunomiya-city",
+    "nearbyDestinationIds": [
+      "utsunomiya-oya",
+      "kirasse-gyoza-food-hall",
+      "utsunomiya-futaarayama-shrine",
+      "utsunomiya-castle-ruins-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Tochigi Prefectural Museum in Utsunomiya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://www.muse.pref.tochigi.lg.jp/",
+        "title": "Tochigi Prefectural Museum official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 栃木県立博物館",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tochigi_Prefectural_Museum",
+        "title": "English Wikipedia: Tochigi Prefectural Museum",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://www.muse.pref.tochigi.lg.jp/",
+          "title": "Tochigi Prefectural Museum official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 栃木県立博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tochigi_Prefectural_Museum",
+          "title": "English Wikipedia: Tochigi Prefectural Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://www.muse.pref.tochigi.lg.jp/",
+          "title": "Tochigi Prefectural Museum official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 栃木県立博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tochigi_Prefectural_Museum",
+          "title": "English Wikipedia: Tochigi Prefectural Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://www.muse.pref.tochigi.lg.jp/",
+          "title": "Tochigi Prefectural Museum official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 栃木県立博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tochigi_Prefectural_Museum",
+          "title": "English Wikipedia: Tochigi Prefectural Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://www.muse.pref.tochigi.lg.jp/",
+          "title": "Tochigi Prefectural Museum official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://www.muse.pref.tochigi.lg.jp/",
+          "title": "Tochigi Prefectural Museum official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 栃木県立博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tochigi_Prefectural_Museum",
+          "title": "English Wikipedia: Tochigi Prefectural Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 栃木県立博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tochigi_Prefectural_Museum",
+          "title": "English Wikipedia: Tochigi Prefectural Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

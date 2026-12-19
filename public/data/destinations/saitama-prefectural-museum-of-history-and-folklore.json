@@ -1,0 +1,338 @@
+{
+  "id": "saitama-prefectural-museum-of-history-and-folklore",
+  "name": "Saitama Prefectural Museum of History and Folklore",
+  "nameJa": "埼玉県立歴史と民俗の博物館",
+  "aliases": ["埼玉県立歴史と民俗の博物館"],
+  "prefecture": "Saitama",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Saitama:saitama",
+  "coordinates": {
+    "lat": 35.92116667,
+    "lng": 139.63008333
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Saitama Prefectural Museum of History and Folklore",
+    "埼玉県立歴史と民俗の博物館",
+    "Saitama City",
+    "さいたま市",
+    "Saitama",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Saitama Prefectural Museum of History and Folklore (埼玉県立歴史と民俗の博物館, Saitama Kenritsu Rekishi to Minzoku no Hakubutsukan) is a prefectural museum in Saitama, Japan, dedicated to the history and folklore of Saitama Prefecture.",
+  "highlights": [
+    "Exhibits and local culture at Saitama Prefectural Museum of History and Folklore",
+    "Indoor visit option in Saitama City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "The museum opened in 1971.",
+  "notesJa": "埼玉県立歴史と民俗の博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://saitama-rekimin.spec.ed.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Saitama Prefectural Museum of History and Folklore",
+      "description": "Saitama Prefectural Museum of History and Folklore (埼玉県立歴史と民俗の博物館, Saitama Kenritsu Rekishi to Minzoku no Hakubutsukan) is a prefectural museum in Saitama, Japan, dedicated to the history and folklore of Saitama Prefecture.",
+      "highlights": [
+        "Exhibits and local culture at Saitama Prefectural Museum of History and Folklore",
+        "Indoor visit option in Saitama City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "The museum opened in 1971.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "埼玉県立歴史と民俗の博物館",
+      "description": "埼玉県立歴史と民俗の博物館（さいたまけんりつれきしとみんぞくのはくぶつかん）は、埼玉県さいたま市大宮区高鼻町の大宮公園内にある、歴史と民俗、美術の総合博物館である。 前身は1971年に現在地に開館した埼玉県立博物館で、2006年に埼玉県立民俗文化センターと統合して現名称となった。",
+      "highlights": [
+        "埼玉県立歴史と民俗の博物館の展示と地域文化",
+        "さいたま市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "埼玉県立歴史と民俗の博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://saitama-rekimin.spec.ed.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/12/Saitama-rekimin2006_0715.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Saitama-rekimin2006_0715.jpg",
+  "heroImageSubject": {
+    "en": "Saitama Prefectural Museum of History and Folklore",
+    "ja": "埼玉県立歴史と民俗の博物館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Dddeco at Japanese Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saitama-rekimin2006_0715.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Saitama Prefectural Museum of History and Folklore; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Saitama Prefectural Museum of History and Folklore and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.1,
+    "summer": 7.8,
+    "winter": 8,
+    "rain": 8.6,
+    "food": 7.5,
+    "photography": 8.9,
+    "relaxation": 8.4,
+    "value": 8.8,
+    "uniqueness": 8.3,
+    "family": 8,
+    "historyAndCulture": 7.9,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.3,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "saitama-city",
+    "nearbyDestinationIds": [
+      "iwatsuki-ningyo-museum",
+      "musashi-ichinomiya-hikawa-shrine",
+      "omiya-bonsai-art-museum",
+      "omiya-bonsai-village"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Saitama Prefectural Museum of History and Folklore in Saitama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://saitama-rekimin.spec.ed.jp/",
+        "title": "Saitama Prefectural Museum of History and Folklore official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E3%81%A8%E6%B0%91%E4%BF%97%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 埼玉県立歴史と民俗の博物館",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saitama_Prefectural_Museum_of_History_and_Folklore",
+        "title": "English Wikipedia: Saitama Prefectural Museum of History and Folklore",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://saitama-rekimin.spec.ed.jp/",
+          "title": "Saitama Prefectural Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E3%81%A8%E6%B0%91%E4%BF%97%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 埼玉県立歴史と民俗の博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saitama_Prefectural_Museum_of_History_and_Folklore",
+          "title": "English Wikipedia: Saitama Prefectural Museum of History and Folklore",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://saitama-rekimin.spec.ed.jp/",
+          "title": "Saitama Prefectural Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E3%81%A8%E6%B0%91%E4%BF%97%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 埼玉県立歴史と民俗の博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saitama_Prefectural_Museum_of_History_and_Folklore",
+          "title": "English Wikipedia: Saitama Prefectural Museum of History and Folklore",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://saitama-rekimin.spec.ed.jp/",
+          "title": "Saitama Prefectural Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E3%81%A8%E6%B0%91%E4%BF%97%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 埼玉県立歴史と民俗の博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saitama_Prefectural_Museum_of_History_and_Folklore",
+          "title": "English Wikipedia: Saitama Prefectural Museum of History and Folklore",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://saitama-rekimin.spec.ed.jp/",
+          "title": "Saitama Prefectural Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://saitama-rekimin.spec.ed.jp/",
+          "title": "Saitama Prefectural Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E3%81%A8%E6%B0%91%E4%BF%97%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 埼玉県立歴史と民俗の博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saitama_Prefectural_Museum_of_History_and_Folklore",
+          "title": "English Wikipedia: Saitama Prefectural Museum of History and Folklore",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E3%81%A8%E6%B0%91%E4%BF%97%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 埼玉県立歴史と民俗の博物館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saitama_Prefectural_Museum_of_History_and_Folklore",
+          "title": "English Wikipedia: Saitama Prefectural Museum of History and Folklore",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

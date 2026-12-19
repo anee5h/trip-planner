@@ -1,0 +1,302 @@
+{
+  "id": "kawasaki-art-center",
+  "name": "Kawasaki Art Center",
+  "nameJa": "川崎市アートセンター",
+  "aliases": ["川崎市アートセンター"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "cultural",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:kawasaki",
+  "coordinates": {
+    "lat": 35.60611111,
+    "lng": 139.50575
+  },
+  "categories": ["Culture", "Museum", "Indoor", "Family"],
+  "tags": [
+    "Kawasaki Art Center",
+    "川崎市アートセンター",
+    "Kawasaki City",
+    "川崎",
+    "Kanagawa",
+    "Culture",
+    "Museum",
+    "Indoor",
+    "Family"
+  ],
+  "description": "Kawasaki Art Center is a cultural facility in Kawasaki City, Kanagawa, Japan.",
+  "highlights": [
+    "Cultural facilities at Kawasaki Art Center",
+    "Events and exhibitions in Kawasaki City",
+    "Check the official website for current programs"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawasaki Art Center before planning a visit.",
+  "notesJa": "川崎市アートセンターの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "http://kawasaki-ac.jp"
+  },
+  "content": {
+    "en": {
+      "name": "Kawasaki Art Center",
+      "description": "Kawasaki Art Center is a cultural facility in Kawasaki City, Kanagawa, Japan.",
+      "highlights": [
+        "Cultural facilities at Kawasaki Art Center",
+        "Events and exhibitions in Kawasaki City",
+        "Check the official website for current programs"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawasaki Art Center before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "川崎市アートセンター",
+      "description": "川崎市アートセンター（かわさきしアートセンター）は、神奈川県川崎市麻生区に位置する川崎市立の芸術文化施設である。 2007年10月31日開館。 建設費は、約10億円。 指定管理者制度に基づき、川崎市文化財団グループ（公益財団法人川崎市文化財団、学校法人東成学園、学校法人神奈川映像学園の共同事業体）が、管理・運営を行っている。",
+      "highlights": [
+        "川崎市アートセンターの文化施設",
+        "川崎の展示・催し",
+        "公式サイトで最新プログラムを確認"
+      ],
+      "notes": "川崎市アートセンターの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "http://kawasaki-ac.jp",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kawasaki_Art_Center.JPG/1280px-Kawasaki_Art_Center.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kawasaki_Art_Center.JPG/1280px-Kawasaki_Art_Center.JPG",
+  "heroImageSubject": {
+    "en": "Kawasaki Art Center",
+    "ja": "川崎市アートセンター"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Dddeco, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kawasaki_Art_Center.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kawasaki Art Center; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kawasaki Art Center and around its main sights."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 85% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 7.9,
+    "summer": 7.7,
+    "winter": 8.4,
+    "rain": 8.3,
+    "food": 7.5,
+    "photography": 8.6,
+    "relaxation": 8.1,
+    "value": 8.9,
+    "uniqueness": 8.6,
+    "family": 7.9,
+    "historyAndCulture": 7.9,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.3,
+    "autumn": 8.6,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kawasaki-city",
+    "nearbyDestinationIds": [
+      "fujiko-f-fujio-museum",
+      "ikuta-ryokuchi",
+      "kanayama-shrine",
+      "kawasaki-daishi"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Kawasaki Art Center in Kawasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://kawasaki-ac.jp",
+        "title": "Kawasaki Art Center official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82%E3%82%A2%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+        "title": "Japanese Wikipedia: 川崎市アートセンター",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://kawasaki-ac.jp",
+          "title": "Kawasaki Art Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82%E3%82%A2%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川崎市アートセンター",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://kawasaki-ac.jp",
+          "title": "Kawasaki Art Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82%E3%82%A2%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川崎市アートセンター",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://kawasaki-ac.jp",
+          "title": "Kawasaki Art Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82%E3%82%A2%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川崎市アートセンター",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://kawasaki-ac.jp",
+          "title": "Kawasaki Art Center official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://kawasaki-ac.jp",
+          "title": "Kawasaki Art Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82%E3%82%A2%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川崎市アートセンター",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82%E3%82%A2%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川崎市アートセンター",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "id": "kawaguchi-city-green-center",
+  "name": "Kawaguchi City Green Center",
+  "nameJa": "川口市立グリーンセンター",
+  "aliases": ["川口市立グリーンセンター"],
+  "prefecture": "Saitama",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Saitama:kawaguchi",
+  "coordinates": {
+    "lat": 35.84586111,
+    "lng": 139.72627778
+  },
+  "categories": ["Park", "Nature", "Family", "Walking"],
+  "tags": [
+    "Kawaguchi City Green Center",
+    "川口市立グリーンセンター",
+    "Kawaguchi City",
+    "川口市",
+    "Saitama",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking"
+  ],
+  "description": "The Kawaguchi Green Center (川口市立グリーンセンター, Kawaguchi Shiritsu Gurīnsentā), sometimes also called the Botanical Garden of Kawaguchi-City, is a city park and botanical garden located at Araijuku 700, Kawaguchi, Saitama, Japan.",
+  "highlights": [
+    "Walking paths and greenery at Kawaguchi City Green Center",
+    "Outdoor space in Kawaguchi City",
+    "Check the official website for seasonal hours"
+  ],
+  "notes": "Admission is 300 yen for adults and 100 yen for children.",
+  "notesJa": "川口市立グリーンセンターの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://greencenter.1110city.com"
+  },
+  "content": {
+    "en": {
+      "name": "Kawaguchi City Green Center",
+      "description": "The Kawaguchi Green Center (川口市立グリーンセンター, Kawaguchi Shiritsu Gurīnsentā), sometimes also called the Botanical Garden of Kawaguchi-City, is a city park and botanical garden located at Araijuku 700, Kawaguchi, Saitama, Japan.",
+      "highlights": [
+        "Walking paths and greenery at Kawaguchi City Green Center",
+        "Outdoor space in Kawaguchi City",
+        "Check the official website for seasonal hours"
+      ],
+      "notes": "Admission is 300 yen for adults and 100 yen for children.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "川口市立グリーンセンター",
+      "description": "川口市立グリーンセンター（かわぐちしりつグリーンセンター）は、埼玉県川口市新井宿にある植物園。 2017年のグリーンセンター開園50周年や2018年の川口市の中核市移行を機に施設の更新が行われている。",
+      "highlights": [
+        "川口市立グリーンセンターの園内を歩く",
+        "川口市の自然と憩いの場",
+        "公式サイトで季節の開園情報を確認"
+      ],
+      "notes": "川口市立グリーンセンターの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://greencenter.1110city.com",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kawaguchi_Kawaguchi_Green_Center_Main_Gate_1.JPG/1280px-Kawaguchi_Kawaguchi_Green_Center_Main_Gate_1.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kawaguchi_Kawaguchi_Green_Center_Main_Gate_1.JPG/1280px-Kawaguchi_Kawaguchi_Green_Center_Main_Gate_1.JPG",
+  "heroImageSubject": {
+    "en": "Kawaguchi City Green Center",
+    "ja": "川口市立グリーンセンター"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "京浜にけ, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kawaguchi_Kawaguchi_Green_Center_Main_Gate_1.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kawaguchi City Green Center; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kawaguchi City Green Center and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.3,
+    "summer": 8.2,
+    "winter": 8,
+    "rain": 6.6,
+    "food": 7.1,
+    "photography": 8.9,
+    "relaxation": 8.1,
+    "value": 8.6,
+    "uniqueness": 8.8,
+    "family": 7.9,
+    "historyAndCulture": 8.4,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.8,
+    "autumn": 8.9,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "open_area",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kawaguchi-city",
+    "nearbyDestinationIds": [
+      "kawaguchi-science-museum",
+      "cupola-kawaguchi",
+      "kawaguchi-shrine",
+      "akayama-castle"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Kawaguchi City Green Center in Kawaguchi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://greencenter.1110city.com",
+        "title": "Kawaguchi City Green Center official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E5%B8%82%E7%AB%8B%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+        "title": "Japanese Wikipedia: 川口市立グリーンセンター",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kawaguchi_Green_Center",
+        "title": "English Wikipedia: Kawaguchi Green Center",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://greencenter.1110city.com",
+          "title": "Kawaguchi City Green Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E5%B8%82%E7%AB%8B%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川口市立グリーンセンター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kawaguchi_Green_Center",
+          "title": "English Wikipedia: Kawaguchi Green Center",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://greencenter.1110city.com",
+          "title": "Kawaguchi City Green Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E5%B8%82%E7%AB%8B%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川口市立グリーンセンター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kawaguchi_Green_Center",
+          "title": "English Wikipedia: Kawaguchi Green Center",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://greencenter.1110city.com",
+          "title": "Kawaguchi City Green Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E5%B8%82%E7%AB%8B%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川口市立グリーンセンター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kawaguchi_Green_Center",
+          "title": "English Wikipedia: Kawaguchi Green Center",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://greencenter.1110city.com",
+          "title": "Kawaguchi City Green Center official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://greencenter.1110city.com",
+          "title": "Kawaguchi City Green Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E5%B8%82%E7%AB%8B%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川口市立グリーンセンター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kawaguchi_Green_Center",
+          "title": "English Wikipedia: Kawaguchi Green Center",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E5%B8%82%E7%AB%8B%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 川口市立グリーンセンター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kawaguchi_Green_Center",
+          "title": "English Wikipedia: Kawaguchi Green Center",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

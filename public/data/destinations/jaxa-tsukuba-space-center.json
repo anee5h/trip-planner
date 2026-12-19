@@ -1,0 +1,333 @@
+{
+  "id": "jaxa-tsukuba-space-center",
+  "name": "JAXA Tsukuba Space Center",
+  "nameJa": "筑波宇宙センター",
+  "aliases": ["筑波宇宙センター"],
+  "prefecture": "Ibaraki",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Ibaraki:tsukuba",
+  "coordinates": {
+    "lat": 36.06577778,
+    "lng": 140.12980556
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "JAXA Tsukuba Space Center",
+    "筑波宇宙センター",
+    "Tsukuba City",
+    "つくば市",
+    "Ibaraki",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "The Tsukuba Space Center (TKSC) also known by its radio callsign Tsukuba, is the operations facility and headquarters for the Japan Aerospace Exploration Agency (JAXA) located in Tsukuba Science City in Ibaraki Prefecture.",
+  "highlights": [
+    "Exhibits and local culture at JAXA Tsukuba Space Center",
+    "Indoor visit option in Tsukuba City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "The facility opened in 1972 and serves as the primary location for Japan's space operations and research programs. Japanese astronauts involved in the International Space Station are trained in part here in addition to the training they receive at the Lyndon B.",
+  "notesJa": "略称がTSCでないのは、同じJAXAの種子島宇宙センター（TNSC）と区別するためである。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.jaxa.jp/about/centers/tksc/"
+  },
+  "content": {
+    "en": {
+      "name": "JAXA Tsukuba Space Center",
+      "description": "The Tsukuba Space Center (TKSC) also known by its radio callsign Tsukuba, is the operations facility and headquarters for the Japan Aerospace Exploration Agency (JAXA) located in Tsukuba Science City in Ibaraki Prefecture.",
+      "highlights": [
+        "Exhibits and local culture at JAXA Tsukuba Space Center",
+        "Indoor visit option in Tsukuba City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "The facility opened in 1972 and serves as the primary location for Japan's space operations and research programs. Japanese astronauts involved in the International Space Station are trained in part here in addition to the training they receive at the Lyndon B.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "筑波宇宙センター",
+      "description": "筑波宇宙センター（つくばうちゅうセンター、英：Tsukuba Space Center、略称：TKSC）は、茨城県つくば市の筑波研究学園都市内にある、宇宙航空研究開発機構（JAXA）が所有する宇宙開発計画関連の独立行政法人施設である。",
+      "highlights": [
+        "筑波宇宙センターの展示と地域文化",
+        "つくば市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "略称がTSCでないのは、同じJAXAの種子島宇宙センター（TNSC）と区別するためである。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.jaxa.jp/about/centers/tksc/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsukuba_Space_Center-01.jpg/1280px-Tsukuba_Space_Center-01.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsukuba_Space_Center-01.jpg/1280px-Tsukuba_Space_Center-01.jpg",
+  "heroImageSubject": {
+    "en": "JAXA Tsukuba Space Center",
+    "ja": "筑波宇宙センター"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Tnk3a, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsukuba_Space_Center-01.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting JAXA Tsukuba Space Center; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within JAXA Tsukuba Space Center and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.2,
+    "summer": 7.8,
+    "winter": 8.4,
+    "rain": 8.6,
+    "food": 6.5,
+    "photography": 8.7,
+    "relaxation": 8.8,
+    "value": 8.8,
+    "uniqueness": 8.9,
+    "family": 8.1,
+    "historyAndCulture": 8.3,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.4,
+    "autumn": 8.6,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "tsukuba-city",
+    "nearbyDestinationIds": ["ibaraki-mount-tsukuba", "tsukuba-expo-center"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added JAXA Tsukuba Space Center in Tsukuba City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.jaxa.jp/about/centers/tksc/",
+        "title": "JAXA Tsukuba Space Center official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%AE%87%E5%AE%99%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+        "title": "Japanese Wikipedia: 筑波宇宙センター",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tsukuba_Space_Center",
+        "title": "English Wikipedia: Tsukuba Space Center",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.jaxa.jp/about/centers/tksc/",
+          "title": "JAXA Tsukuba Space Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%AE%87%E5%AE%99%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 筑波宇宙センター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsukuba_Space_Center",
+          "title": "English Wikipedia: Tsukuba Space Center",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.jaxa.jp/about/centers/tksc/",
+          "title": "JAXA Tsukuba Space Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%AE%87%E5%AE%99%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 筑波宇宙センター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsukuba_Space_Center",
+          "title": "English Wikipedia: Tsukuba Space Center",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.jaxa.jp/about/centers/tksc/",
+          "title": "JAXA Tsukuba Space Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%AE%87%E5%AE%99%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 筑波宇宙センター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsukuba_Space_Center",
+          "title": "English Wikipedia: Tsukuba Space Center",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.jaxa.jp/about/centers/tksc/",
+          "title": "JAXA Tsukuba Space Center official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.jaxa.jp/about/centers/tksc/",
+          "title": "JAXA Tsukuba Space Center official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%AE%87%E5%AE%99%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 筑波宇宙センター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsukuba_Space_Center",
+          "title": "English Wikipedia: Tsukuba Space Center",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%AE%87%E5%AE%99%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+          "title": "Japanese Wikipedia: 筑波宇宙センター",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsukuba_Space_Center",
+          "title": "English Wikipedia: Tsukuba Space Center",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

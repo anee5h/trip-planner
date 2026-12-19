@@ -1,0 +1,301 @@
+{
+  "id": "seibuen-yuenchi",
+  "name": "Seibuen Yuenchi",
+  "nameJa": "西武園ゆうえんち",
+  "aliases": ["西武園ゆうえんち"],
+  "prefecture": "Saitama",
+  "region": "Kanto",
+  "kind": "amusement_park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Saitama:tokorozawa",
+  "coordinates": {
+    "lat": 35.76830556,
+    "lng": 139.44219444
+  },
+  "categories": ["Amusement Park", "Family", "Entertainment", "Photography"],
+  "tags": [
+    "Seibuen Yuenchi",
+    "西武園ゆうえんち",
+    "Tokorozawa City",
+    "所沢市",
+    "Saitama",
+    "Amusement Park",
+    "Family",
+    "Entertainment",
+    "Photography"
+  ],
+  "description": "Seibuen Yuenchi is a amusement park in Tokorozawa City, Saitama, Japan.",
+  "highlights": [
+    "Rides and attractions at Seibuen Yuenchi",
+    "Family outing in Tokorozawa City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Seibuen Yuenchi before planning a visit.",
+  "notesJa": "西武鉄道が所有し、グループ会社の西武レクリエーションが運営していたが、2020年（令和2年）10月1日から2023年（令和5年）3月31日までとしまえんを運営していた株式会社豊島園が商号を「株式会社西武園ゆうえんち」と変更して運営を引き継ぎ、2023年（令和5年）4月1日以降は、土地建物の所有を株式会社西武リアルティソリューションズ（現在の株式会社西武不動産）に移管したうえで、同社から運営の委託を受ける形で運営主体が株式会社横浜八景島に変更された。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.seibuen-yuuenchi.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Seibuen Yuenchi",
+      "description": "Seibuen Yuenchi is a amusement park in Tokorozawa City, Saitama, Japan.",
+      "highlights": [
+        "Rides and attractions at Seibuen Yuenchi",
+        "Family outing in Tokorozawa City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Seibuen Yuenchi before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "西武園ゆうえんち",
+      "description": "西武園ゆうえんち（せいぶえんゆうえんち）は、埼玉県所沢市山口にあるレトロテーマパーク。 メインゲート前に埼玉県と東京都の都県境があり、駐車場の一部が東京都東村山市に属する。",
+      "highlights": [
+        "西武園ゆうえんちのアトラクション",
+        "所沢市の家族向けスポット",
+        "公式サイトで時間・チケットを確認"
+      ],
+      "notes": "西武鉄道が所有し、グループ会社の西武レクリエーションが運営していたが、2020年（令和2年）10月1日から2023年（令和5年）3月31日までとしまえんを運営していた株式会社豊島園が商号を「株式会社西武園ゆうえんち」と変更して運営を引き継ぎ、2023年（令和5年）4月1日以降は、土地建物の所有を株式会社西武リアルティソリューションズ（現在の株式会社西武不動産）に移管したうえで、同社から運営の委託を受ける形で運営主体が株式会社横浜八景島に変更された。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.seibuen-yuuenchi.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seibuen_Yuenchi_Entrance_2021.jpg/1280px-Seibuen_Yuenchi_Entrance_2021.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seibuen_Yuenchi_Entrance_2021.jpg/1280px-Seibuen_Yuenchi_Entrance_2021.jpg",
+  "heroImageSubject": {
+    "en": "Seibuen Yuenchi",
+    "ja": "西武園ゆうえんち"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Kaze315, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seibuen_Yuenchi_Entrance_2021.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Seibuen Yuenchi; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Seibuen Yuenchi and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.2,
+    "summer": 8.1,
+    "winter": 8.3,
+    "rain": 6.5,
+    "food": 6.9,
+    "photography": 8.7,
+    "relaxation": 8.7,
+    "value": 8.5,
+    "uniqueness": 8.3,
+    "family": 7.8,
+    "historyAndCulture": 8.3,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9,
+    "summer": 7.7,
+    "autumn": 8.9,
+    "winter": 7.2
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "tokorozawa-city",
+    "nearbyDestinationIds": [
+      "tokorozawa-aviation-museum",
+      "tokorozawa-sakura-town",
+      "tokorozawa-shinmei-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Seibuen Yuenchi in Tokorozawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.seibuen-yuuenchi.jp/",
+        "title": "Seibuen Yuenchi official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1",
+        "title": "Japanese Wikipedia: 西武園ゆうえんち",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.seibuen-yuuenchi.jp/",
+          "title": "Seibuen Yuenchi official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1",
+          "title": "Japanese Wikipedia: 西武園ゆうえんち",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.seibuen-yuuenchi.jp/",
+          "title": "Seibuen Yuenchi official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1",
+          "title": "Japanese Wikipedia: 西武園ゆうえんち",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.seibuen-yuuenchi.jp/",
+          "title": "Seibuen Yuenchi official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1",
+          "title": "Japanese Wikipedia: 西武園ゆうえんち",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.seibuen-yuuenchi.jp/",
+          "title": "Seibuen Yuenchi official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.seibuen-yuuenchi.jp/",
+          "title": "Seibuen Yuenchi official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1",
+          "title": "Japanese Wikipedia: 西武園ゆうえんち",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1",
+          "title": "Japanese Wikipedia: 西武園ゆうえんち",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

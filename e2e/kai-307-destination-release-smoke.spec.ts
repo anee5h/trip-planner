@@ -1273,6 +1273,66 @@ for (const [ticket, id, name, description] of [
     "Sankeien Garden",
     /traditional Japanese-style garden in Naka Ward, Yokohama/,
   ],
+  [
+    "KAI-563",
+    "southern-beach-chigasaki",
+    "Southern Beach Chigasaki",
+    /Southern Beach Chigasaki is a beach in Chigasaki City/,
+  ],
+  [
+    "KAI-563",
+    "chigasaki-city-museum-of-art",
+    "Chigasaki City Museum of Art",
+    /Chigasaki City Museum of Art is a museum in Chigasaki City/,
+  ],
+  [
+    "KAI-563",
+    "yokosuka-museum-of-art",
+    "Yokosuka Museum of Art",
+    /opened in Kannonzaki Park/,
+  ],
+  [
+    "KAI-563",
+    "mikasa-park",
+    "Mikasa Park",
+    /park located in Yokosuka, Kanagawa/,
+  ],
+  [
+    "KAI-563",
+    "sagamihara-city-museum",
+    "Sagamihara City Museum",
+    /Sagamihara City Museum is a museum in Sagamihara City/,
+  ],
+  [
+    "KAI-563",
+    "kawasaki-marien",
+    "Kawasaki Marien",
+    /Kawasaki Marien is a viewpoint in Kawasaki City/,
+  ],
+  [
+    "KAI-563",
+    "kawaguchi-city-green-center",
+    "Kawaguchi City Green Center",
+    /Kawaguchi Green Center/,
+  ],
+  [
+    "KAI-563",
+    "tokorozawa-sakura-town",
+    "Tokorozawa Sakura Town",
+    /pop cultural attraction complex in Tokorozawa/,
+  ],
+  [
+    "KAI-563",
+    "saitama-arts-theater",
+    "Saitama Arts Theater",
+    /Saitama Arts Theater is a cultural facility in Saitama City/,
+  ],
+  [
+    "KAI-563",
+    "utsunomiya-castle-ruins-park",
+    "Utsunomiya Castle Ruins Park",
+    /Utsunomiya Castle Ruins Park is a historic site in Utsunomiya City/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

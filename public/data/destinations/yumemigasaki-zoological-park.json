@@ -1,0 +1,301 @@
+{
+  "id": "yumemigasaki-zoological-park",
+  "name": "Yumemigasaki Zoological Park",
+  "nameJa": "夢見ヶ崎動物公園",
+  "aliases": ["夢見ヶ崎動物公園"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "zoo",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:kawasaki",
+  "coordinates": {
+    "lat": 35.54913889,
+    "lng": 139.66519444
+  },
+  "categories": ["Zoo", "Family", "Nature"],
+  "tags": [
+    "Yumemigasaki Zoological Park",
+    "夢見ヶ崎動物公園",
+    "Kawasaki City",
+    "川崎",
+    "Kanagawa",
+    "Zoo",
+    "Family",
+    "Nature"
+  ],
+  "description": "Yumemigasaki Zoological Park is a zoo in Kawasaki City, Kanagawa, Japan.",
+  "highlights": [
+    "Animal exhibits at Yumemigasaki Zoological Park",
+    "Family visit in Kawasaki City",
+    "Check the official website for hours and admission"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yumemigasaki Zoological Park before planning a visit.",
+  "notesJa": "夢見ヶ崎動物公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.yumemizoo.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Yumemigasaki Zoological Park",
+      "description": "Yumemigasaki Zoological Park is a zoo in Kawasaki City, Kanagawa, Japan.",
+      "highlights": [
+        "Animal exhibits at Yumemigasaki Zoological Park",
+        "Family visit in Kawasaki City",
+        "Check the official website for hours and admission"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yumemigasaki Zoological Park before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "夢見ヶ崎動物公園",
+      "description": "夢見ヶ崎動物公園（ゆめみがさきどうぶつこうえん）は、神奈川県川崎市幸区南加瀬一丁目2-1にある市立の動物公園である。 一部敷地は北加瀬1丁目にまたがっている。",
+      "highlights": [
+        "夢見ヶ崎動物公園の動物展示",
+        "川崎の家族向けスポット",
+        "公式サイトで開園時間・料金を確認"
+      ],
+      "notes": "夢見ヶ崎動物公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.yumemizoo.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Yumemigasaki-doubutukouen.jpg/1280px-Yumemigasaki-doubutukouen.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Yumemigasaki-doubutukouen.jpg/1280px-Yumemigasaki-doubutukouen.jpg",
+  "heroImageSubject": {
+    "en": "Yumemigasaki Zoological Park",
+    "ja": "夢見ヶ崎動物公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wikimedia Commons contributor, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yumemigasaki-doubutukouen.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Yumemigasaki Zoological Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 50,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Yumemigasaki Zoological Park and around its main sights."
+  },
+  "indoorPercent": 25,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 4,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 25% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.1,
+    "summer": 7.8,
+    "winter": 8,
+    "rain": 6.9,
+    "food": 7.1,
+    "photography": 8.8,
+    "relaxation": 8.8,
+    "value": 8.8,
+    "uniqueness": 8.8,
+    "family": 8,
+    "historyAndCulture": 7.7,
+    "walkability": 8.5
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.1,
+    "autumn": 8.6,
+    "winter": 7.9
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kawasaki-city",
+    "nearbyDestinationIds": [
+      "fujiko-f-fujio-museum",
+      "ikuta-ryokuchi",
+      "kanayama-shrine",
+      "kawasaki-daishi"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Yumemigasaki Zoological Park in Kawasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.yumemizoo.com/",
+        "title": "Yumemigasaki Zoological Park official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E8%A6%8B%E3%83%B6%E5%B4%8E%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 夢見ヶ崎動物公園",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.yumemizoo.com/",
+          "title": "Yumemigasaki Zoological Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E8%A6%8B%E3%83%B6%E5%B4%8E%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 夢見ヶ崎動物公園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.yumemizoo.com/",
+          "title": "Yumemigasaki Zoological Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E8%A6%8B%E3%83%B6%E5%B4%8E%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 夢見ヶ崎動物公園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.yumemizoo.com/",
+          "title": "Yumemigasaki Zoological Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E8%A6%8B%E3%83%B6%E5%B4%8E%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 夢見ヶ崎動物公園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.yumemizoo.com/",
+          "title": "Yumemigasaki Zoological Park official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.yumemizoo.com/",
+          "title": "Yumemigasaki Zoological Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E8%A6%8B%E3%83%B6%E5%B4%8E%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 夢見ヶ崎動物公園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E8%A6%8B%E3%83%B6%E5%B4%8E%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 夢見ヶ崎動物公園",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
