@@ -74,12 +74,12 @@
   },
   "ratingsSchemaVersion": 2,
   "season": {
-    "spring": 8.4,
-    "summer": 8.1,
-    "autumn": 7.8,
-    "winter": 9.1
+    "spring": 7,
+    "summer": 9,
+    "autumn": 8,
+    "winter": 2
   },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
+  "bestMonths": [4, 5, 6, 7, 8, 9, 10],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -105,9 +105,15 @@
         "url": "https://www.rakuteneagles.jp/stadium/",
         "title": "Official website for Rakuten Mobile Park Miyagi",
         "accessedAt": "2026-07-29"
+      },
+      {
+        "type": "manual",
+        "url": "https://watabi.org/en/articles/japan-baseball-guide",
+        "title": "Japan baseball guide: NPB season dates and winter break",
+        "accessedAt": "2026-12-19"
       }
     ],
-    "checkedAt": "2026-08-11",
+    "checkedAt": "2026-12-19",
     "freshness": "current",
     "changeSummary": "KAI-57 existing-data audit correction",
     "changes": [
@@ -127,6 +133,12 @@
         "changedAt": "2026-08-11",
         "changedBy": "Meguruto editorial",
         "summary": "KAI-57 existing-data audit correction",
+        "method": "assisted"
+      },
+      {
+        "changedAt": "2026-12-19",
+        "changedBy": "Meguruto editorial",
+        "summary": "Jev audit follow-up: winter score and bestMonths now reflect the NPB season; reviewer sign-off pending.",
         "method": "assisted"
       }
     ],
@@ -212,5 +224,12 @@
     "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "bestSeason": "Summer",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Stadium visits follow the NPB schedule: regular season roughly late March to early October, playoffs to late October, no professional baseball November to January. Replaces unsourced template vector; low confidence for exact values."
   }
 }

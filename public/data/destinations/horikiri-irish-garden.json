@@ -150,18 +150,18 @@
     "confidence": "low"
   },
   "season": {
-    "spring": 9.1,
-    "summer": 7.9,
-    "autumn": 9.1,
-    "winter": 7.1
+    "spring": 5,
+    "summer": 10,
+    "autumn": 4,
+    "winter": 3
   },
-  "bestMonths": [3, 4, 5, 10, 11],
-  "bestSeason": "Spring & Autumn",
+  "bestMonths": [6],
+  "bestSeason": "Summer",
   "seasonMetadata": {
     "method": "manual",
     "modelVersion": "season-model-v1",
     "confidence": "low",
-    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+    "basis": "Iris festival peaks in early to mid June; the garden is free and open year-round but the draw is the June bloom. Replaces template-style foliage-led vector; low confidence for the off-season values."
   },
   "status": "published",
   "addedAt": "2026-12-18",
@@ -204,7 +204,7 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-18",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "freshness": "current",
     "changeSummary": "KAI-559: added Horikiri Iris Garden to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
     "sources": [
@@ -219,6 +219,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
         "title": "Japanese Wikipedia: 堀切菖蒲園",
         "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.gotokyo.org/en/spot/860/",
+        "title": "GO TOKYO: Horikiri Iris Garden (irises peak early to mid June, festival)",
+        "accessedAt": "2026-12-19"
       }
     ],
     "fieldSources": {
@@ -290,7 +296,15 @@
           "accessedAt": "2026-12-18"
         }
       ]
-    }
+    },
+    "changes": [
+      {
+        "changedAt": "2026-12-19",
+        "changedBy": "Meguruto editorial",
+        "summary": "Jev audit follow-up: season and bestMonths now follow the June iris peak instead of autumn foliage; reviewer sign-off pending.",
+        "method": "assisted"
+      }
+    ]
   },
   "scoreMetadata": {
     "state": "estimated",
