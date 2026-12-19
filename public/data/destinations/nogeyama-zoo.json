@@ -1,0 +1,337 @@
+{
+  "id": "nogeyama-zoo",
+  "name": "Nogeyama Zoo",
+  "nameJa": "野毛山動物園",
+  "aliases": ["野毛山動物園"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "zoo",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:yokohama",
+  "coordinates": {
+    "lat": 35.4475,
+    "lng": 139.62258333
+  },
+  "categories": ["Zoo", "Family", "Nature"],
+  "tags": [
+    "Nogeyama Zoo",
+    "野毛山動物園",
+    "Yokohama City",
+    "横浜",
+    "Kanagawa",
+    "Zoo",
+    "Family",
+    "Nature"
+  ],
+  "description": "Nogeyama Zoological Gardens (野毛山動物園, Nogeyama Dōbutsuen) is a free zoo opened in April 1951 and located in Nogeyama Park, in Nishi-ku, Yokohama, Japan.",
+  "highlights": [
+    "Animal exhibits at Nogeyama Zoo",
+    "Family visit in Yokohama City",
+    "Check the official website for hours and admission"
+  ],
+  "notes": "It covers 9. 6 hectares (24 acres) and houses about 1400 animals of 100 different species. It is open from 9:30 am to 4:00 pm and is closed on Mondays.",
+  "notesJa": "野毛山動物園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/"
+  },
+  "content": {
+    "en": {
+      "name": "Nogeyama Zoo",
+      "description": "Nogeyama Zoological Gardens (野毛山動物園, Nogeyama Dōbutsuen) is a free zoo opened in April 1951 and located in Nogeyama Park, in Nishi-ku, Yokohama, Japan.",
+      "highlights": [
+        "Animal exhibits at Nogeyama Zoo",
+        "Family visit in Yokohama City",
+        "Check the official website for hours and admission"
+      ],
+      "notes": "It covers 9. 6 hectares (24 acres) and houses about 1400 animals of 100 different species. It is open from 9:30 am to 4:00 pm and is closed on Mondays.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "野毛山動物園",
+      "description": "横浜市立野毛山動物園（よこはましりつのげやまどうぶつえん）は、神奈川県横浜市西区の野毛山公園内に位置する横浜市立の動物園。 旭区のこども自然公園（大池公園）内に分園の万騎が原ちびっこ動物園がある。",
+      "highlights": [
+        "野毛山動物園の動物展示",
+        "横浜の家族向けスポット",
+        "公式サイトで開園時間・料金を確認"
+      ],
+      "notes": "野毛山動物園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nogeyama_Zoo.JPG/1280px-Nogeyama_Zoo.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nogeyama_Zoo.JPG/1280px-Nogeyama_Zoo.JPG",
+  "heroImageSubject": {
+    "en": "Nogeyama Zoo",
+    "ja": "野毛山動物園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "attribution": "Dddeco, CC BY 2.5, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nogeyama_Zoo.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nogeyama Zoo; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 50,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nogeyama Zoo and around its main sights."
+  },
+  "indoorPercent": 25,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 25% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 7.9,
+    "summer": 7.7,
+    "winter": 7.8,
+    "rain": 7,
+    "food": 7.1,
+    "photography": 9.2,
+    "relaxation": 8.4,
+    "value": 8.7,
+    "uniqueness": 8.4,
+    "family": 7.8,
+    "historyAndCulture": 8,
+    "walkability": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9,
+    "summer": 8.1,
+    "autumn": 8.6,
+    "winter": 7.8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "yokohama-city",
+    "nearbyDestinationIds": [
+      "cup-noodles-museum-yokohama",
+      "hakkeijima",
+      "kannai-yokohama",
+      "kirin-beer-yokohama-factory"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Nogeyama Zoo in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
+        "title": "Nogeyama Zoo official website",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+        "title": "Japanese Wikipedia: 野毛山動物園",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nogeyama_Zoo",
+        "title": "English Wikipedia: Nogeyama Zoo",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
+          "title": "Nogeyama Zoo official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 野毛山動物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nogeyama_Zoo",
+          "title": "English Wikipedia: Nogeyama Zoo",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
+          "title": "Nogeyama Zoo official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 野毛山動物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nogeyama_Zoo",
+          "title": "English Wikipedia: Nogeyama Zoo",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
+          "title": "Nogeyama Zoo official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 野毛山動物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nogeyama_Zoo",
+          "title": "English Wikipedia: Nogeyama Zoo",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
+          "title": "Nogeyama Zoo official website",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
+          "title": "Nogeyama Zoo official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 野毛山動物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nogeyama_Zoo",
+          "title": "English Wikipedia: Nogeyama Zoo",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 野毛山動物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nogeyama_Zoo",
+          "title": "English Wikipedia: Nogeyama Zoo",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

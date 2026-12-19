@@ -1,0 +1,338 @@
+{
+  "id": "yokohama-anpanman-children-s-museum",
+  "name": "Yokohama Anpanman Children's Museum",
+  "nameJa": "横浜アンパンマンこどもミュージアム",
+  "aliases": ["横浜アンパンマンこどもミュージアム"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:yokohama",
+  "coordinates": {
+    "lat": 35.46305556,
+    "lng": 139.62872222
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Yokohama Anpanman Children's Museum",
+    "横浜アンパンマンこどもミュージアム",
+    "Yokohama City",
+    "横浜",
+    "Kanagawa",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Yokohama Anpanman Children's Museum (横浜アンパンマンこどもミュージアム, Yokohama Anpanman Kodomo Myūjiamu) is a complex in Minato Mirai 21, Yokohama, Kanagawa Prefecture, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Yokohama Anpanman Children's Museum",
+    "Indoor visit option in Yokohama City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "It is a complex facility combining a participatory museum and shopping mall themed around 'Anpanman'. Dedicated to Takashi Yanase's popular Anpanman franchise. It is one of five such complexes in Japan (the others being in Kobe, Sendai, Nagoya and Fukuoka).",
+  "notesJa": "事業主体は日本テレビ音楽株式会社、運営主体は株式会社ACM。 2007年4月20日、同地区の48街区に開館。 その後、2019年7月7日に現在の場所に移転リニューアルオープンした。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.yokohama-anpanman.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Yokohama Anpanman Children's Museum",
+      "description": "Yokohama Anpanman Children's Museum (横浜アンパンマンこどもミュージアム, Yokohama Anpanman Kodomo Myūjiamu) is a complex in Minato Mirai 21, Yokohama, Kanagawa Prefecture, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Yokohama Anpanman Children's Museum",
+        "Indoor visit option in Yokohama City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "It is a complex facility combining a participatory museum and shopping mall themed around 'Anpanman'. Dedicated to Takashi Yanase's popular Anpanman franchise. It is one of five such complexes in Japan (the others being in Kobe, Sendai, Nagoya and Fukuoka).",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "横浜アンパンマンこどもミュージアム",
+      "description": "横浜アンパンマンこどもミュージアム（よこはまアンパンマンこどもミュージアム）は、神奈川県横浜市西区のみなとみらい地区（61街区）に所在する、『アンパンマン』をテーマとした参加型ミュージアムとショッピングモールの複合施設である。",
+      "highlights": [
+        "横浜アンパンマンこどもミュージアムの展示と地域文化",
+        "横浜で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "事業主体は日本テレビ音楽株式会社、運営主体は株式会社ACM。 2007年4月20日、同地区の48街区に開館。 その後、2019年7月7日に現在の場所に移転リニューアルオープンした。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.yokohama-anpanman.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Yokohama_Anpanman_Children%27s_Museum_2019_-_03.jpg/1280px-Yokohama_Anpanman_Children%27s_Museum_2019_-_03.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Yokohama_Anpanman_Children%27s_Museum_2019_-_03.jpg/1280px-Yokohama_Anpanman_Children%27s_Museum_2019_-_03.jpg",
+  "heroImageSubject": {
+    "en": "Yokohama Anpanman Children's Museum",
+    "ja": "横浜アンパンマンこどもミュージアム"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Thirteen-fri, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yokohama_Anpanman_Children's_Museum_2019_-_03.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Yokohama Anpanman Children's Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Yokohama Anpanman Children's Museum and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.4,
+    "summer": 7.8,
+    "winter": 8,
+    "rain": 8.3,
+    "food": 6.5,
+    "photography": 8.8,
+    "relaxation": 8.6,
+    "value": 8.7,
+    "uniqueness": 8.8,
+    "family": 7.8,
+    "historyAndCulture": 7.9,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.5,
+    "autumn": 8.6,
+    "winter": 8.3
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "yokohama-city",
+    "nearbyDestinationIds": [
+      "cup-noodles-museum-yokohama",
+      "hakkeijima",
+      "kannai-yokohama",
+      "kirin-beer-yokohama-factory"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Yokohama Anpanman Children's Museum in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.yokohama-anpanman.jp/",
+        "title": "Yokohama Anpanman Children's Museum official website",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%E3%81%93%E3%81%A9%E3%82%82%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+        "title": "Japanese Wikipedia: 横浜アンパンマンこどもミュージアム",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yokohama_Anpanman_Children's_Museum_%26_Mall",
+        "title": "English Wikipedia: Yokohama Anpanman Children's Museum & Mall",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.yokohama-anpanman.jp/",
+          "title": "Yokohama Anpanman Children's Museum official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%E3%81%93%E3%81%A9%E3%82%82%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 横浜アンパンマンこどもミュージアム",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Anpanman_Children's_Museum_%26_Mall",
+          "title": "English Wikipedia: Yokohama Anpanman Children's Museum & Mall",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.yokohama-anpanman.jp/",
+          "title": "Yokohama Anpanman Children's Museum official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%E3%81%93%E3%81%A9%E3%82%82%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 横浜アンパンマンこどもミュージアム",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Anpanman_Children's_Museum_%26_Mall",
+          "title": "English Wikipedia: Yokohama Anpanman Children's Museum & Mall",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.yokohama-anpanman.jp/",
+          "title": "Yokohama Anpanman Children's Museum official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%E3%81%93%E3%81%A9%E3%82%82%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 横浜アンパンマンこどもミュージアム",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Anpanman_Children's_Museum_%26_Mall",
+          "title": "English Wikipedia: Yokohama Anpanman Children's Museum & Mall",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.yokohama-anpanman.jp/",
+          "title": "Yokohama Anpanman Children's Museum official website",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.yokohama-anpanman.jp/",
+          "title": "Yokohama Anpanman Children's Museum official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%E3%81%93%E3%81%A9%E3%82%82%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 横浜アンパンマンこどもミュージアム",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Anpanman_Children's_Museum_%26_Mall",
+          "title": "English Wikipedia: Yokohama Anpanman Children's Museum & Mall",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%E3%81%93%E3%81%A9%E3%82%82%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 横浜アンパンマンこどもミュージアム",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yokohama_Anpanman_Children's_Museum_%26_Mall",
+          "title": "English Wikipedia: Yokohama Anpanman Children's Museum & Mall",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

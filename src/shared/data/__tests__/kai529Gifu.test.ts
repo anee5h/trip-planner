@@ -105,7 +105,7 @@ describe("KAI-529 Gifu catalogue additions and existing-ID repairs", () => {
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
-    expect(destinations).toHaveLength(1299);
+    expect(destinations).toHaveLength(1343);
     for (const id of NEW_IDS) {
       expect(
         destinations.filter((destination) => destination.id === id),
