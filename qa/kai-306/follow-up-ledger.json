@@ -95731,7 +95731,7 @@
         "status": "Open",
         "url": null
       },
-      "reason": "A read-only audit that asked TypeSafe's Jev model to score seasonal fit from each place's text flagged these two records, and a manual check against sources confirmed the catalogue was wrong. Horikiri Iris Garden scored autumn 9.1 and winter 7.1 although the iris festival peaks in early to mid June, so the vector now peaks in summer with bestMonths [6]. Rakuten Mobile Park Miyagi scored winter 9.1 although professional baseball plays from late March to October with no games from November to January, so winter drops to 2 and bestMonths becomes April to October. Horikiri moves to in_review because its earlier review predates the new season values. Both vectors are marked manual with low confidence because off-season values remain editorial estimates. Only these two records were changed; other Jev flags were left alone as ambiguous or false positives.",
+      "reason": "A read-only audit that asked TypeSafe's Jev model to score seasonal fit from each place's text flagged these two records, and a manual check against sources confirmed the catalogue was wrong. Horikiri Iris Garden scored autumn 9.1 and winter 7.1 although the iris festival peaks in early to mid June, so the vector now peaks in summer with bestMonths [6]. Rakuten Mobile Park Miyagi scored winter 9.1 although professional baseball plays from late March to October with no games from November to January, so winter drops to 2 and bestMonths becomes April to October. Both vectors are marked manual with low confidence because off-season values remain editorial estimates. Only these two records were changed; other Jev flags were left alone as ambiguous or false positives.",
       "validation": {
         "automated": [
           "npm run sync-destination-details",
@@ -95756,7 +95756,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "9198d859def34bc95a0ceb00d130f033b000295250208b25f188753061772209",
-      "afterCanonicalSha256": "e41cd99cc943449f8a85af7e2659284142f38314bba5746ed9f2370c38bcc798",
+      "afterCanonicalSha256": "b9456d0526395da7af8835a96bdedb2619ad62f90e1688a951fdaaab94b41024",
       "records": [
         {
           "id": "horikiri-irish-garden",
@@ -95811,11 +95811,11 @@
               "after": "Iris festival peaks in early to mid June; the garden is free and open year-round but the draw is the June bloom. Replaces template-style foliage-led vector; low confidence for the off-season values."
             },
             {
-              "path": ["editorial", "lifecycle"],
+              "path": ["editorial", "checkedAt"],
               "beforePresent": true,
-              "before": "published",
+              "before": "2026-12-18",
               "afterPresent": true,
-              "after": "in_review",
+              "after": "2026-12-19",
               "beforeParentKeys": [
                 "lifecycle",
                 "reviewedAt",
@@ -95837,13 +95837,6 @@
                 "fieldSources",
                 "changes"
               ]
-            },
-            {
-              "path": ["editorial", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-12-18",
-              "afterPresent": true,
-              "after": "2026-12-19"
             },
             {
               "path": ["editorial", "sources"],

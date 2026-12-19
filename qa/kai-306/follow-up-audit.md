@@ -3884,9 +3884,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 48. Correct season vectors for Horikiri Iris Garden and Rakuten Mobile Park Miyagi
 
 - Date: 2026-12-19.
-- Reason: A read-only audit that asked TypeSafe's Jev model to score seasonal fit from each place's text flagged these two records, and a manual check against sources confirmed the catalogue was wrong. Horikiri Iris Garden scored autumn 9.1 and winter 7.1 although the iris festival peaks in early to mid June, so the vector now peaks in summer with bestMonths [6]. Rakuten Mobile Park Miyagi scored winter 9.1 although professional baseball plays from late March to October with no games from November to January, so winter drops to 2 and bestMonths becomes April to October. Horikiri moves to in_review because its earlier review predates the new season values. Both vectors are marked manual with low confidence because off-season values remain editorial estimates. Only these two records were changed; other Jev flags were left alone as ambiguous or false positives.
+- Reason: A read-only audit that asked TypeSafe's Jev model to score seasonal fit from each place's text flagged these two records, and a manual check against sources confirmed the catalogue was wrong. Horikiri Iris Garden scored autumn 9.1 and winter 7.1 although the iris festival peaks in early to mid June, so the vector now peaks in summer with bestMonths [6]. Rakuten Mobile Park Miyagi scored winter 9.1 although professional baseball plays from late March to October with no games from November to January, so winter drops to 2 and bestMonths becomes April to October. Both vectors are marked manual with low confidence because off-season values remain editorial estimates. Only these two records were changed; other Jev flags were left alone as ambiguous or false positives.
 - Related PR: Jev season-fit corrections (Open).
-- Canonical SHA-256: `9198d859def3` → `e41cd99cc943`.
+- Canonical SHA-256: `9198d859def3` → `b9456d052639`.
 - Revert: no.
 
 - Source (2026-12-19): [https://www.gotokyo.org/en/spot/860/](https://www.gotokyo.org/en/spot/860/).
@@ -3894,7 +3894,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### horikiri-irish-garden
 
-- Changed paths: `season.spring`, `season.summer`, `season.autumn`, `season.winter`, `bestMonths`, `bestSeason`, `seasonMetadata.basis`, `editorial.lifecycle`, `editorial.checkedAt`, `editorial.sources`, `editorial.changes`.
+- Changed paths: `season.spring`, `season.summer`, `season.autumn`, `season.winter`, `bestMonths`, `bestSeason`, `seasonMetadata.basis`, `editorial.checkedAt`, `editorial.sources`, `editorial.changes`.
 
 ### rakuten-mobile-park-miyagi
 
