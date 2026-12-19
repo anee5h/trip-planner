@@ -1,0 +1,273 @@
+{
+  "id": "hozenji-yokocho",
+  "name": "Hozenji Yokocho",
+  "nameJa": "法善寺横丁",
+  "aliases": ["法善寺横丁", "法善寺"],
+  "prefecture": "Osaka",
+  "region": "Kansai",
+  "kind": "street",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Osaka:osaka",
+  "coordinates": {
+    "lat": 34.66786111,
+    "lng": 135.50263889
+  },
+  "categories": ["Shopping", "Culture", "Food", "Walking"],
+  "tags": [
+    "Hozenji Yokocho",
+    "法善寺横丁",
+    "Osaka City",
+    "大阪市",
+    "Osaka",
+    "Shopping",
+    "Culture",
+    "Food",
+    "Walking"
+  ],
+  "description": "Hozenji Yokocho is a street in Osaka City, Osaka, Japan.",
+  "highlights": [
+    "Street atmosphere at Hozenji Yokocho",
+    "Local shops in Osaka City",
+    "Check individual shop hours before visiting"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hozenji Yokocho before planning a visit.",
+  "notesJa": "法善寺横丁の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.osaka.lg.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Hozenji Yokocho",
+      "description": "Hozenji Yokocho is a street in Osaka City, Osaka, Japan.",
+      "highlights": [
+        "Street atmosphere at Hozenji Yokocho",
+        "Local shops in Osaka City",
+        "Check individual shop hours before visiting"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hozenji Yokocho before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "法善寺横丁",
+      "description": "法善寺横丁は、大阪市中央区難波にある法善寺の門前から続く飲食店街である。 石畳の路地に老舗の飲食店が並び、水掛不動で知られる法善寺に隣接する。",
+      "highlights": [
+        "法善寺横丁の街並み",
+        "大阪市の店舗めぐり",
+        "各店舗の営業時間を確認"
+      ],
+      "notes": "法善寺横丁の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.osaka.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg/1280px-%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg/1280px-%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg",
+  "heroImageSubject": {
+    "en": "Hozenji Yokocho",
+    "ja": "法善寺横丁"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "＋－ from jawp, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Hozenji Yokocho; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Hozenji Yokocho and around its main sights."
+  },
+  "indoorPercent": 25,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 25% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Osaka City information presents Hozenji Yokocho as an open public street; shops, dining and temple worship offerings are separate.",
+    "sourceUrls": ["https://www.city.osaka.lg.jp/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "osaka-city",
+    "nearbyDestinationIds": [
+      "abeno-harukas-300-osaka",
+      "dotonbori",
+      "kuromon-market",
+      "osaka-aquarium-kaiyukan"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Hozenji Yokocho in Osaka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.osaka.lg.jp/",
+        "title": "Hozenji Yokocho official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA",
+        "title": "Japanese Wikipedia: 法善寺",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Hozenji Yokocho official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA",
+          "title": "Japanese Wikipedia: 法善寺",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Hozenji Yokocho official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA",
+          "title": "Japanese Wikipedia: 法善寺",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Hozenji Yokocho official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA",
+          "title": "Japanese Wikipedia: 法善寺",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Hozenji Yokocho official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Hozenji Yokocho official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA",
+          "title": "Japanese Wikipedia: 法善寺",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA",
+          "title": "Japanese Wikipedia: 法善寺",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.4,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

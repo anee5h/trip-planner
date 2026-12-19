@@ -1,0 +1,273 @@
+{
+  "id": "koriyama-fureai-science-museum-space-park",
+  "name": "Koriyama Fureai Science Museum Space Park",
+  "nameJa": "郡山市ふれあい科学館 スペースパーク",
+  "aliases": ["郡山市ふれあい科学館 スペースパーク", "郡山市ふれあい科学館"],
+  "prefecture": "Fukushima",
+  "region": "Tohoku",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Fukushima:koriyama",
+  "coordinates": {
+    "lat": 37.3997,
+    "lng": 140.3881
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Koriyama Fureai Science Museum Space Park",
+    "郡山市ふれあい科学館 スペースパーク",
+    "Koriyama City",
+    "郡山市",
+    "Fukushima",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Koriyama Fureai Science Museum Space Park is a museum in Koriyama City, Fukushima, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Koriyama Fureai Science Museum Space Park",
+    "Indoor visit option in Koriyama City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Koriyama Fureai Science Museum Space Park before planning a visit.",
+  "notesJa": "郡山駅西口隣のビッグアイ20階 - 23階に所在する。 地上からの高さは104. 25メートルで、地上から世界一高い場所にあるプラネタリウムとしてギネス・ワールド・レコーズの認定も受けている。 2001年10月のオープンから2021年6月末まで松本零士が名誉館長を務め、科学館キャラクターとして松本がデザインしたキャラクターが採用されている。 2022年10月からは福島県出身の渡部潤一が名誉館長に就任している。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://space-park.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Koriyama Fureai Science Museum Space Park",
+      "description": "Koriyama Fureai Science Museum Space Park is a museum in Koriyama City, Fukushima, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Koriyama Fureai Science Museum Space Park",
+        "Indoor visit option in Koriyama City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Koriyama Fureai Science Museum Space Park before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "郡山市ふれあい科学館 スペースパーク",
+      "description": "郡山市ふれあい科学館（こおりやましふれあいかがくかん、英: Koriyama City Fureai Science Center）は、福島県郡山市にある宇宙をテーマとした科学館。 愛称はスペースパーク。 直径23 mのドームに五藤光学研究所製のSuper-HELIOSが設置されており、プラネタリウム施設としては日本でも有数の規模である。",
+      "highlights": [
+        "郡山市ふれあい科学館 スペースパークの展示と地域文化",
+        "郡山市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "郡山駅西口隣のビッグアイ20階 - 23階に所在する。 地上からの高さは104. 25メートルで、地上から世界一高い場所にあるプラネタリウムとしてギネス・ワールド・レコーズの認定も受けている。 2001年10月のオープンから2021年6月末まで松本零士が名誉館長を務め、科学館キャラクターとして松本がデザインしたキャラクターが採用されている。 2022年10月からは福島県出身の渡部潤一が名誉館長に就任している。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://space-park.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8%E5%B1%95%E7%A4%BA%E3%82%BE%E3%83%BC%E3%83%B3.jpg/1280px-%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8%E5%B1%95%E7%A4%BA%E3%82%BE%E3%83%BC%E3%83%B3.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8%E5%B1%95%E7%A4%BA%E3%82%BE%E3%83%BC%E3%83%B3.jpg/1280px-%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8%E5%B1%95%E7%A4%BA%E3%82%BE%E3%83%BC%E3%83%B3.jpg",
+  "heroImageSubject": {
+    "en": "Koriyama Fureai Science Museum Space Park",
+    "ja": "郡山市ふれあい科学館 スペースパーク"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "藍原あおい, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8%E5%B1%95%E7%A4%BA%E3%82%BE%E3%83%BC%E3%83%B3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Koriyama Fureai Science Museum Space Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Koriyama Fureai Science Museum Space Park and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 400,
+      "max": 400
+    },
+    "scope": "general_entry",
+    "basis": "Official Koriyama Fureai Science Museum Space Park guide: 展示ゾーン 利用料金 一般（65歳未満）400円 (adult exhibition zone 400 yen; planetarium also 400 yen).",
+    "sourceUrls": ["https://space-park.jp/guide/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "koriyama-city",
+    "nearbyDestinationIds": [
+      "koriyama-city-museum-of-art",
+      "kaiseizan-park-and-kaiseizan-daijingu",
+      "nunobiki-windy-plateau"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Koriyama Fureai Science Museum Space Park in Koriyama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://space-park.jp/",
+        "title": "Koriyama Fureai Science Museum Space Park official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8",
+        "title": "Japanese Wikipedia: 郡山市ふれあい科学館",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://space-park.jp/",
+          "title": "Koriyama Fureai Science Museum Space Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 郡山市ふれあい科学館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://space-park.jp/",
+          "title": "Koriyama Fureai Science Museum Space Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 郡山市ふれあい科学館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://space-park.jp/",
+          "title": "Koriyama Fureai Science Museum Space Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 郡山市ふれあい科学館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://space-park.jp/",
+          "title": "Koriyama Fureai Science Museum Space Park official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://space-park.jp/",
+          "title": "Koriyama Fureai Science Museum Space Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 郡山市ふれあい科学館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 郡山市ふれあい科学館",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

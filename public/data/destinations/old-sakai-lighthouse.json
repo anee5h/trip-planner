@@ -1,0 +1,308 @@
+{
+  "id": "old-sakai-lighthouse",
+  "name": "Old Sakai Lighthouse",
+  "nameJa": "旧堺燈台",
+  "aliases": ["旧堺燈台"],
+  "prefecture": "Osaka",
+  "region": "Kansai",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Osaka:sakai",
+  "coordinates": {
+    "lat": 34.58348611,
+    "lng": 135.45899722
+  },
+  "categories": ["History", "Culture", "Walking"],
+  "tags": [
+    "Old Sakai Lighthouse",
+    "旧堺燈台",
+    "Sakai City",
+    "堺市",
+    "Osaka",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "Old Sakai Lighthouse is a historic site in Sakai City, Osaka, Japan.",
+  "highlights": [
+    "Historic site at Old Sakai Lighthouse",
+    "Local heritage in Sakai City",
+    "Check the official website for visiting information"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Old Sakai Lighthouse before planning a visit.",
+  "notesJa": "旧堺燈台の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.sakai.lg.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Old Sakai Lighthouse",
+      "description": "Old Sakai Lighthouse is a historic site in Sakai City, Osaka, Japan.",
+      "highlights": [
+        "Historic site at Old Sakai Lighthouse",
+        "Local heritage in Sakai City",
+        "Check the official website for visiting information"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Old Sakai Lighthouse before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "旧堺燈台",
+      "description": "旧堺燈台（きゅうさかいとうだい）は、大阪府堺市堺区大浜北町5丁にある木製洋式灯台跡である。 現存する最古の木製洋式灯台のひとつとして、国の史跡に指定されている。",
+      "highlights": [
+        "旧堺燈台の史跡",
+        "堺市の歴史と文化",
+        "公式サイトで見学情報を確認"
+      ],
+      "notes": "旧堺燈台の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.sakai.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1280px-Old_Sakai_Lighthouse.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1280px-Old_Sakai_Lighthouse.jpg",
+  "heroImageSubject": {
+    "en": "Old Sakai Lighthouse",
+    "ja": "旧堺燈台"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Sakai Yayoi, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Sakai_Lighthouse.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Old Sakai Lighthouse; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Old Sakai Lighthouse and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Sakai City information presents the Old Sakai Lighthouse as an open historic port landmark; no gate admission product is listed, while optional events and nearby facilities are separate.",
+    "sourceUrls": ["https://www.city.sakai.lg.jp/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "sakai-city",
+    "nearbyDestinationIds": [
+      "mozufuruichi-kofun-osaka",
+      "sakai-city-museum",
+      "daisen-park",
+      "mozu-hachimangu-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Old Sakai Lighthouse in Sakai City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.sakai.lg.jp/",
+        "title": "Old Sakai Lighthouse official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%A0%BA%E7%87%88%E5%8F%B0",
+        "title": "Japanese Wikipedia: 旧堺燈台",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Old_Sakai_Lighthouse",
+        "title": "English Wikipedia: Old Sakai Lighthouse",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Old Sakai Lighthouse official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%A0%BA%E7%87%88%E5%8F%B0",
+          "title": "Japanese Wikipedia: 旧堺燈台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Old_Sakai_Lighthouse",
+          "title": "English Wikipedia: Old Sakai Lighthouse",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Old Sakai Lighthouse official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%A0%BA%E7%87%88%E5%8F%B0",
+          "title": "Japanese Wikipedia: 旧堺燈台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Old_Sakai_Lighthouse",
+          "title": "English Wikipedia: Old Sakai Lighthouse",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Old Sakai Lighthouse official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%A0%BA%E7%87%88%E5%8F%B0",
+          "title": "Japanese Wikipedia: 旧堺燈台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Old_Sakai_Lighthouse",
+          "title": "English Wikipedia: Old Sakai Lighthouse",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Old Sakai Lighthouse official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Old Sakai Lighthouse official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%A0%BA%E7%87%88%E5%8F%B0",
+          "title": "Japanese Wikipedia: 旧堺燈台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Old_Sakai_Lighthouse",
+          "title": "English Wikipedia: Old Sakai Lighthouse",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%A0%BA%E7%87%88%E5%8F%B0",
+          "title": "Japanese Wikipedia: 旧堺燈台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Old_Sakai_Lighthouse",
+          "title": "English Wikipedia: Old Sakai Lighthouse",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

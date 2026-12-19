@@ -1,0 +1,273 @@
+{
+  "id": "kurashiki-ivy-square",
+  "name": "Kurashiki Ivy Square",
+  "nameJa": "倉敷アイビースクエア",
+  "aliases": ["倉敷アイビースクエア"],
+  "prefecture": "Okayama",
+  "region": "Chugoku",
+  "kind": "cultural",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Okayama:kurashiki",
+  "coordinates": {
+    "lat": 34.59463889,
+    "lng": 133.77363889
+  },
+  "categories": ["Culture", "Museum", "Indoor", "Family"],
+  "tags": [
+    "Kurashiki Ivy Square",
+    "倉敷アイビースクエア",
+    "Kurashiki City",
+    "倉敷市",
+    "Okayama",
+    "Culture",
+    "Museum",
+    "Indoor",
+    "Family"
+  ],
+  "description": "Kurashiki Ivy Square is a cultural facility in Kurashiki City, Okayama, Japan.",
+  "highlights": [
+    "Cultural facilities at Kurashiki Ivy Square",
+    "Events and exhibitions in Kurashiki City",
+    "Check the official website for current programs"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kurashiki Ivy Square before planning a visit.",
+  "notesJa": "倉敷アイビースクエアの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.ivysquare.co.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Kurashiki Ivy Square",
+      "description": "Kurashiki Ivy Square is a cultural facility in Kurashiki City, Okayama, Japan.",
+      "highlights": [
+        "Cultural facilities at Kurashiki Ivy Square",
+        "Events and exhibitions in Kurashiki City",
+        "Check the official website for current programs"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kurashiki Ivy Square before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "倉敷アイビースクエア",
+      "description": "倉敷アイビースクエア（くらしきアイビースクエア、英: KURASHIKI IVY SQUARE）は、岡山県倉敷市にあるホテルを中心にした複合観光施設。 設計は浦辺鎮太郎。",
+      "highlights": [
+        "倉敷アイビースクエアの文化施設",
+        "倉敷市の展示・催し",
+        "公式サイトで最新プログラムを確認"
+      ],
+      "notes": "倉敷アイビースクエアの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.ivysquare.co.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kurashiki_Ivy_Square23s.jpg/1280px-Kurashiki_Ivy_Square23s.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kurashiki_Ivy_Square23s.jpg/1280px-Kurashiki_Ivy_Square23s.jpg",
+  "heroImageSubject": {
+    "en": "Kurashiki Ivy Square",
+    "ja": "倉敷アイビースクエア"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "663highland, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurashiki_Ivy_Square23s.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kurashiki Ivy Square; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kurashiki Ivy Square and around its main sights."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 85% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Kurashiki Ivy Square site presents the complex as an open cultural/hotel/shop area; hotel, dining, shops, events and parking are separate.",
+    "sourceUrls": ["https://www.ivysquare.co.jp/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kurashiki-city",
+    "nearbyDestinationIds": [
+      "ohara-museum-of-art",
+      "bikan-historical-quarter",
+      "kojima-denim-street",
+      "kurashiki-museum-of-folkcraft"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Kurashiki Ivy Square in Kurashiki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.ivysquare.co.jp/",
+        "title": "Kurashiki Ivy Square official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+        "title": "Japanese Wikipedia: 倉敷アイビースクエア",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.ivysquare.co.jp/",
+          "title": "Kurashiki Ivy Square official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+          "title": "Japanese Wikipedia: 倉敷アイビースクエア",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.ivysquare.co.jp/",
+          "title": "Kurashiki Ivy Square official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+          "title": "Japanese Wikipedia: 倉敷アイビースクエア",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.ivysquare.co.jp/",
+          "title": "Kurashiki Ivy Square official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+          "title": "Japanese Wikipedia: 倉敷アイビースクエア",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.ivysquare.co.jp/",
+          "title": "Kurashiki Ivy Square official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.ivysquare.co.jp/",
+          "title": "Kurashiki Ivy Square official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+          "title": "Japanese Wikipedia: 倉敷アイビースクエア",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+          "title": "Japanese Wikipedia: 倉敷アイビースクエア",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

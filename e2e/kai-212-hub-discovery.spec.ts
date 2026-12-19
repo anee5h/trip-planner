@@ -1,8 +1,8 @@
 import { expect, test } from "./fixtures";
 
 const RICH_HUB = "kyoto-city";
-const SPARSE_HUB = "koriyama-city";
-const PARTIAL_HUB = "koriyama-city";
+const SPARSE_HUB = "odaiba-minato";
+const PARTIAL_HUB = "odaiba-minato";
 
 // KAI-439b: detail sections live in tabs; open one before asserting on it.
 async function openTab(
@@ -171,7 +171,7 @@ test.describe("KAI-206 detail-page information architecture", () => {
   }) => {
     await waitForHub(page, PARTIAL_HUB);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Koriyama City",
+      "Odaiba (Minato)",
     );
     await expect(
       page.locator('section[data-section="top-sights"]'),

@@ -1,0 +1,273 @@
+{
+  "id": "tegarayama-central-park",
+  "name": "Tegarayama Central Park",
+  "nameJa": "手柄山平和公園",
+  "aliases": ["手柄山平和公園"],
+  "prefecture": "Hyogo",
+  "region": "Kansai",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Hyogo:himeji",
+  "coordinates": {
+    "lat": 34.82166667,
+    "lng": 134.67555556
+  },
+  "categories": ["Park", "Nature", "Family", "Walking"],
+  "tags": [
+    "Tegarayama Central Park",
+    "手柄山平和公園",
+    "Himeji City",
+    "姫路市",
+    "Hyogo",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking"
+  ],
+  "description": "Tegarayama Central Park is a public park in Himeji City, Hyogo, Japan.",
+  "highlights": [
+    "Walking paths and greenery at Tegarayama Central Park",
+    "Outdoor space in Himeji City",
+    "Check the official website for seasonal hours"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tegarayama Central Park before planning a visit.",
+  "notesJa": "手柄山平和公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.himeji.lg.jp/kanko/0000002775.html"
+  },
+  "content": {
+    "en": {
+      "name": "Tegarayama Central Park",
+      "description": "Tegarayama Central Park is a public park in Himeji City, Hyogo, Japan.",
+      "highlights": [
+        "Walking paths and greenery at Tegarayama Central Park",
+        "Outdoor space in Himeji City",
+        "Check the official website for seasonal hours"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tegarayama Central Park before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "手柄山平和公園",
+      "description": "手柄山平和公園（てがらやまへいわこうえん）は、兵庫県姫路市にある総合公園。",
+      "highlights": [
+        "手柄山平和公園の園内を歩く",
+        "姫路市の自然と憩いの場",
+        "公式サイトで季節の開園情報を確認"
+      ],
+      "notes": "手柄山平和公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tegarayama_Central_Park_Himeji_Hyogo_pref_Japan01s3.jpg/1280px-Tegarayama_Central_Park_Himeji_Hyogo_pref_Japan01s3.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tegarayama_Central_Park_Himeji_Hyogo_pref_Japan01s3.jpg/1280px-Tegarayama_Central_Park_Himeji_Hyogo_pref_Japan01s3.jpg",
+  "heroImageSubject": {
+    "en": "Tegarayama Central Park",
+    "ja": "手柄山平和公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "663highland, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tegarayama_Central_Park_Himeji_Hyogo_pref_Japan01s3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Tegarayama Central Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Tegarayama Central Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Himeji City page describes Tegarayama Central Park as a public park with open grounds; optional paid pool, aquarium, botanical garden, sports facilities and parking are separate.",
+    "sourceUrls": ["https://www.city.himeji.lg.jp/kanko/0000002775.html"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "himeji-city",
+    "nearbyDestinationIds": [
+      "himeji-castle",
+      "koko-en-garden",
+      "engyo-ji-mount-shosha",
+      "himeji-city-museum-of-art"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Tegarayama Central Park in Himeji City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
+        "title": "Tegarayama Central Park official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E6%9F%84%E5%B1%B1%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 手柄山平和公園",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
+          "title": "Tegarayama Central Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E6%9F%84%E5%B1%B1%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 手柄山平和公園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
+          "title": "Tegarayama Central Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E6%9F%84%E5%B1%B1%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 手柄山平和公園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
+          "title": "Tegarayama Central Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E6%9F%84%E5%B1%B1%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 手柄山平和公園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
+          "title": "Tegarayama Central Park official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
+          "title": "Tegarayama Central Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E6%9F%84%E5%B1%B1%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 手柄山平和公園",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E6%9F%84%E5%B1%B1%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 手柄山平和公園",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

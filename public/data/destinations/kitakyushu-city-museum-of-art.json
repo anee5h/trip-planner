@@ -1,0 +1,310 @@
+{
+  "id": "kitakyushu-city-museum-of-art",
+  "name": "Kitakyushu City Museum of Art",
+  "nameJa": "北九州市立美術館",
+  "aliases": ["北九州市立美術館"],
+  "prefecture": "Fukuoka",
+  "region": "Kyushu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Fukuoka:kitakyushu",
+  "coordinates": {
+    "lat": 33.869861111,
+    "lng": 130.826527777
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Kitakyushu City Museum of Art",
+    "北九州市立美術館",
+    "Kitakyushu City",
+    "北九州市",
+    "Fukuoka",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Kitakyushu City Museum of Art is a museum in Kitakyushu City, Fukuoka, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Kitakyushu City Museum of Art",
+    "Indoor visit option in Kitakyushu City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kitakyushu City Museum of Art before planning a visit.",
+  "notesJa": "北九州市立美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://kmma.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Kitakyushu City Museum of Art",
+      "description": "Kitakyushu City Museum of Art is a museum in Kitakyushu City, Fukuoka, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Kitakyushu City Museum of Art",
+        "Indoor visit option in Kitakyushu City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kitakyushu City Museum of Art before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "北九州市立美術館",
+      "description": "北九州市立美術館（きたきゅうしゅうしりつびじゅつかん）は、北九州市にある美術館。 戸畑区に本館・アネックスを設置している。 小倉北区のリバーウォーク北九州内にある分館は現在休館中。",
+      "highlights": [
+        "北九州市立美術館の展示と地域文化",
+        "北九州市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "北九州市立美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://kmma.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kitakyushu_Municipal_Museum_of_Art_20090728.JPG/1280px-Kitakyushu_Municipal_Museum_of_Art_20090728.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kitakyushu_Municipal_Museum_of_Art_20090728.JPG/1280px-Kitakyushu_Municipal_Museum_of_Art_20090728.JPG",
+  "heroImageSubject": {
+    "en": "Kitakyushu City Museum of Art",
+    "ja": "北九州市立美術館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "attribution": "Wiki591801, CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitakyushu_Municipal_Museum_of_Art_20090728.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kitakyushu City Museum of Art; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kitakyushu City Museum of Art and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 300,
+      "max": 300
+    },
+    "scope": "general_entry",
+    "basis": "Official Kitakyushu City Museum of Art visitor guide: コレクション展（本館）一般 300円 (adult collection exhibition 300 yen; special exhibitions separate).",
+    "sourceUrls": ["https://kmma.jp/visitor/honkan/guide"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kitakyushu-city",
+    "nearbyDestinationIds": [
+      "mojiko-retro-district",
+      "kitakyushu-manga-museum",
+      "kawachi-wisteria-garden",
+      "toto-museum-kitakyushu"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Kitakyushu City Museum of Art in Kitakyushu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://kmma.jp/",
+        "title": "Kitakyushu City Museum of Art official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 北九州市立美術館",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kitakyushu_Municipal_Museum_of_Art",
+        "title": "English Wikipedia: Kitakyushu Municipal Museum of Art",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://kmma.jp/",
+          "title": "Kitakyushu City Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 北九州市立美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kitakyushu_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Kitakyushu Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://kmma.jp/",
+          "title": "Kitakyushu City Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 北九州市立美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kitakyushu_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Kitakyushu Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://kmma.jp/",
+          "title": "Kitakyushu City Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 北九州市立美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kitakyushu_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Kitakyushu Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://kmma.jp/",
+          "title": "Kitakyushu City Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://kmma.jp/",
+          "title": "Kitakyushu City Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 北九州市立美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kitakyushu_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Kitakyushu Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 北九州市立美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kitakyushu_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Kitakyushu Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -66,7 +66,8 @@
       "mitaki-dera",
       "orizuru-tower",
       "okonomimura",
-      "hondori"
+      "hondori",
+      "hiroshima-city-museum-of-contemporary-art"
     ],
     "nearbyDestinationIds": [
       "onomichi-city",
@@ -101,7 +102,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance major, 11 children, metro=true"
+    "basis": "hub exploration window: importance major, 12 children, metro=true"
   },
   "walkingMetadata": {
     "method": "model",

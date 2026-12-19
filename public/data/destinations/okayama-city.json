@@ -61,7 +61,9 @@
       "okayama-castle",
       "kibitsu-shrine",
       "hayashibara-museum-of-art",
-      "orient-museum"
+      "orient-museum",
+      "okayama-prefectural-museum",
+      "ikeda-zoo"
     ],
     "nearbyDestinationIds": [
       "hiroshima-city",
@@ -87,7 +89,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 6 children, metro=false"
+    "basis": "hub exploration window: importance notable, 8 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",

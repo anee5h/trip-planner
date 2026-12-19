@@ -1,0 +1,311 @@
+{
+  "id": "takino-suzuran-hillside-national-park",
+  "name": "Takino Suzuran Hillside National Park",
+  "nameJa": "滝野すずらん丘陵公園",
+  "aliases": ["滝野すずらん丘陵公園"],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Hokkaido:sapporo",
+  "coordinates": {
+    "lat": 42.9168,
+    "lng": 141.389
+  },
+  "categories": ["Park", "Nature", "Family", "Walking"],
+  "tags": [
+    "Takino Suzuran Hillside National Park",
+    "滝野すずらん丘陵公園",
+    "Sapporo City",
+    "札幌市",
+    "Hokkaido",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking"
+  ],
+  "description": "Takino Suzuran Hillside National Park is a public park in Sapporo City, Hokkaido, Japan.",
+  "highlights": [
+    "Walking paths and greenery at Takino Suzuran Hillside National Park",
+    "Outdoor space in Sapporo City",
+    "Check the official website for seasonal hours"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Takino Suzuran Hillside National Park before planning a visit.",
+  "notesJa": "滝野すずらん丘陵公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.takinopark.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Takino Suzuran Hillside National Park",
+      "description": "Takino Suzuran Hillside National Park is a public park in Sapporo City, Hokkaido, Japan.",
+      "highlights": [
+        "Walking paths and greenery at Takino Suzuran Hillside National Park",
+        "Outdoor space in Sapporo City",
+        "Check the official website for seasonal hours"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Takino Suzuran Hillside National Park before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "滝野すずらん丘陵公園",
+      "description": "滝野すずらん丘陵公園（たきのすずらんきゅうりょうこうえん）は、北海道札幌市南区にある公園。 正式名称は「国営滝野すずらん丘陵公園」で北海道唯一の国営公園である。",
+      "highlights": [
+        "滝野すずらん丘陵公園の園内を歩く",
+        "札幌市の自然と憩いの場",
+        "公式サイトで季節の開園情報を確認"
+      ],
+      "notes": "滝野すずらん丘陵公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.takinopark.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg/1280px-%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg/1280px-%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg",
+  "heroImageSubject": {
+    "en": "Takino Suzuran Hillside National Park",
+    "ja": "滝野すずらん丘陵公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "t-konno, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_(Takino_national_government_park)_-_panoramio_(16).jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Takino Suzuran Hillside National Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Takino Suzuran Hillside National Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "seasonal_pricing",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 450
+    },
+    "scope": "general_entry",
+    "basis": "Official Takino Suzuran Hillside National Park fee page: グリーンシーズン（4/20～11/10）大人（15歳以上）通常料金 450円; ホワイトシーズン（12/23～3/31）入園料無料（駐車料金別途）. Bounded 0–450 yen covers seasonal range; winter free.",
+    "sourceUrls": ["https://takinopark.com/guide/fee/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "sapporo-city",
+    "nearbyDestinationIds": [
+      "former-hokkaido-government-office",
+      "hokkaido-jingu",
+      "hokkaido-museum-of-modern-art",
+      "maruyama-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Takino Suzuran Hillside National Park in Sapporo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.takinopark.com/",
+        "title": "Takino Suzuran Hillside National Park official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 滝野すずらん丘陵公園",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takino_Suzuran_Hillside_National_Government_Park",
+        "title": "English Wikipedia: Takino Suzuran Hillside National Government Park",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.takinopark.com/",
+          "title": "Takino Suzuran Hillside National Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 滝野すずらん丘陵公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Takino_Suzuran_Hillside_National_Government_Park",
+          "title": "English Wikipedia: Takino Suzuran Hillside National Government Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.takinopark.com/",
+          "title": "Takino Suzuran Hillside National Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 滝野すずらん丘陵公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Takino_Suzuran_Hillside_National_Government_Park",
+          "title": "English Wikipedia: Takino Suzuran Hillside National Government Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.takinopark.com/",
+          "title": "Takino Suzuran Hillside National Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 滝野すずらん丘陵公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Takino_Suzuran_Hillside_National_Government_Park",
+          "title": "English Wikipedia: Takino Suzuran Hillside National Government Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.takinopark.com/",
+          "title": "Takino Suzuran Hillside National Park official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.takinopark.com/",
+          "title": "Takino Suzuran Hillside National Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 滝野すずらん丘陵公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Takino_Suzuran_Hillside_National_Government_Park",
+          "title": "English Wikipedia: Takino Suzuran Hillside National Government Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 滝野すずらん丘陵公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Takino_Suzuran_Hillside_National_Government_Park",
+          "title": "English Wikipedia: Takino Suzuran Hillside National Government Park",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

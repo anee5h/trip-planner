@@ -1,0 +1,274 @@
+{
+  "id": "shiroi-koibito-park",
+  "name": "Shiroi Koibito Park",
+  "nameJa": "白い恋人パーク",
+  "aliases": ["白い恋人パーク"],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "amusement_park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Hokkaido:sapporo",
+  "coordinates": {
+    "lat": 43.088611111,
+    "lng": 141.271666666
+  },
+  "categories": ["Amusement Park", "Family", "Entertainment", "Photography"],
+  "tags": [
+    "Shiroi Koibito Park",
+    "白い恋人パーク",
+    "Sapporo City",
+    "札幌市",
+    "Hokkaido",
+    "Amusement Park",
+    "Family",
+    "Entertainment",
+    "Photography"
+  ],
+  "description": "Shiroi Koibito Park is a amusement park in Sapporo City, Hokkaido, Japan.",
+  "highlights": [
+    "Rides and attractions at Shiroi Koibito Park",
+    "Family outing in Sapporo City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Shiroi Koibito Park before planning a visit.",
+  "notesJa": "「白い恋人」の製造ラインを見学することができるほか、菓子作り体験工房、アンティーク・コレクションやチョコレートの歴史に関する展示、ミニ鉄道や「ガリバータウン」などのアトラクション、ローズガーデン、ショップやカフェ・レストランがある。 また、「北海道コンサドーレ札幌」の専用練習場「宮の沢白い恋人サッカー場」、クラブ事務所やオフィシャルショップ「CONSA BASE」（コンサベース）が併設している。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "http://www.shiroikoibitopark.jp"
+  },
+  "content": {
+    "en": {
+      "name": "Shiroi Koibito Park",
+      "description": "Shiroi Koibito Park is a amusement park in Sapporo City, Hokkaido, Japan.",
+      "highlights": [
+        "Rides and attractions at Shiroi Koibito Park",
+        "Family outing in Sapporo City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Shiroi Koibito Park before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "白い恋人パーク",
+      "description": "白い恋人パーク（しろいこいびとパーク、英: SHIROI KOIBITO PARK）は、北海道札幌市西区にあるテーマパーク・工場。 「石屋製菓」の本社所在地。",
+      "highlights": [
+        "白い恋人パークのアトラクション",
+        "札幌市の家族向けスポット",
+        "公式サイトで時間・チケットを確認"
+      ],
+      "notes": "「白い恋人」の製造ラインを見学することができるほか、菓子作り体験工房、アンティーク・コレクションやチョコレートの歴史に関する展示、ミニ鉄道や「ガリバータウン」などのアトラクション、ローズガーデン、ショップやカフェ・レストランがある。 また、「北海道コンサドーレ札幌」の専用練習場「宮の沢白い恋人サッカー場」、クラブ事務所やオフィシャルショップ「CONSA BASE」（コンサベース）が併設している。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "http://www.shiroikoibitopark.jp",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Shiroi_Koibito_Park_20260703o.jpg/1280px-Shiroi_Koibito_Park_20260703o.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Shiroi_Koibito_Park_20260703o.jpg/1280px-Shiroi_Koibito_Park_20260703o.jpg",
+  "heroImageSubject": {
+    "en": "Shiroi Koibito Park",
+    "ja": "白い恋人パーク"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "掬茶, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiroi_Koibito_Park_20260703o.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Shiroi Koibito Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Shiroi Koibito Park and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1200,
+      "max": 1200
+    },
+    "scope": "general_entry",
+    "basis": "Official Shiroi Koibito Park fee page: 有料エリア入館料 おとな（高校生以上）1,200円 (adult paid area 1,200 yen; child 600 yen).",
+    "sourceUrls": ["http://www.shiroikoibitopark.jp/facility/counter.html"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "sapporo-city",
+    "nearbyDestinationIds": [
+      "former-hokkaido-government-office",
+      "hokkaido-jingu",
+      "hokkaido-museum-of-modern-art",
+      "maruyama-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Shiroi Koibito Park in Sapporo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://www.shiroikoibitopark.jp",
+        "title": "Shiroi Koibito Park official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E3%81%84%E6%81%8B%E4%BA%BA%E3%83%91%E3%83%BC%E3%82%AF",
+        "title": "Japanese Wikipedia: 白い恋人パーク",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://www.shiroikoibitopark.jp",
+          "title": "Shiroi Koibito Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E3%81%84%E6%81%8B%E4%BA%BA%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 白い恋人パーク",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://www.shiroikoibitopark.jp",
+          "title": "Shiroi Koibito Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E3%81%84%E6%81%8B%E4%BA%BA%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 白い恋人パーク",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://www.shiroikoibitopark.jp",
+          "title": "Shiroi Koibito Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E3%81%84%E6%81%8B%E4%BA%BA%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 白い恋人パーク",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://www.shiroikoibitopark.jp",
+          "title": "Shiroi Koibito Park official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://www.shiroikoibitopark.jp",
+          "title": "Shiroi Koibito Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E3%81%84%E6%81%8B%E4%BA%BA%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 白い恋人パーク",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E3%81%84%E6%81%8B%E4%BA%BA%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 白い恋人パーク",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

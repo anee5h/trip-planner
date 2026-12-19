@@ -1,0 +1,310 @@
+{
+  "id": "kokura-castle",
+  "name": "Kokura Castle",
+  "nameJa": "小倉城",
+  "aliases": ["小倉城"],
+  "prefecture": "Fukuoka",
+  "region": "Kyushu",
+  "kind": "castle",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Fukuoka:kitakyushu",
+  "coordinates": {
+    "lat": 33.88444444,
+    "lng": 130.87425556
+  },
+  "categories": ["Castle", "History", "Culture", "Walking"],
+  "tags": [
+    "Kokura Castle",
+    "小倉城",
+    "Kitakyushu City",
+    "北九州市",
+    "Fukuoka",
+    "Castle",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "Kokura Castle is a castle in Kitakyushu City, Fukuoka, Japan.",
+  "highlights": [
+    "Castle grounds and history at Kokura Castle",
+    "Historic landmark in Kitakyushu City",
+    "Check the official website for hours and admission"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kokura Castle before planning a visit.",
+  "notesJa": "小倉城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.kokura-castle.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Kokura Castle",
+      "description": "Kokura Castle is a castle in Kitakyushu City, Fukuoka, Japan.",
+      "highlights": [
+        "Castle grounds and history at Kokura Castle",
+        "Historic landmark in Kitakyushu City",
+        "Check the official website for hours and admission"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kokura Castle before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "小倉城",
+      "description": "小倉城（こくらじょう）は、福岡県北九州市小倉北区にある日本の城。 江戸時代には小倉藩の藩庁が置かれた。 別名として勝山城、勝野城、指月城、湧金城、鯉ノ城などがある。",
+      "highlights": [
+        "小倉城の城郭と歴史",
+        "北九州市の歴史的ランドマーク",
+        "公式サイトで開館時間・料金を確認"
+      ],
+      "notes": "小倉城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.kokura-castle.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kokura-jo-teien.jpg/1280px-Kokura-jo-teien.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kokura-jo-teien.jpg/1280px-Kokura-jo-teien.jpg",
+  "heroImageSubject": {
+    "en": "Kokura Castle",
+    "ja": "小倉城"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Keramahani, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kokura-jo-teien.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kokura Castle; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kokura Castle and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 500,
+      "max": 500
+    },
+    "scope": "general_entry",
+    "basis": "Official Kokura Castle information page: 入場料 小倉城（天守閣）個人 一般 500円 (adult 500 yen; city residents separate).",
+    "sourceUrls": ["https://www.kokura-castle.jp/information/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kitakyushu-city",
+    "nearbyDestinationIds": [
+      "mojiko-retro-district",
+      "kitakyushu-manga-museum",
+      "kawachi-wisteria-garden",
+      "toto-museum-kitakyushu"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Kokura Castle in Kitakyushu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.kokura-castle.jp/",
+        "title": "Kokura Castle official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E",
+        "title": "Japanese Wikipedia: 小倉城",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kokura_Castle",
+        "title": "English Wikipedia: Kokura Castle",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.kokura-castle.jp/",
+          "title": "Kokura Castle official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E",
+          "title": "Japanese Wikipedia: 小倉城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kokura_Castle",
+          "title": "English Wikipedia: Kokura Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.kokura-castle.jp/",
+          "title": "Kokura Castle official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E",
+          "title": "Japanese Wikipedia: 小倉城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kokura_Castle",
+          "title": "English Wikipedia: Kokura Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.kokura-castle.jp/",
+          "title": "Kokura Castle official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E",
+          "title": "Japanese Wikipedia: 小倉城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kokura_Castle",
+          "title": "English Wikipedia: Kokura Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.kokura-castle.jp/",
+          "title": "Kokura Castle official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.kokura-castle.jp/",
+          "title": "Kokura Castle official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E",
+          "title": "Japanese Wikipedia: 小倉城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kokura_Castle",
+          "title": "English Wikipedia: Kokura Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E",
+          "title": "Japanese Wikipedia: 小倉城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kokura_Castle",
+          "title": "English Wikipedia: Kokura Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

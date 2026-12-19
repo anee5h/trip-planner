@@ -1,0 +1,309 @@
+{
+  "id": "hitsujigaoka-observation-hill",
+  "name": "Hitsujigaoka Observation Hill",
+  "nameJa": "さっぽろ羊ヶ丘展望台",
+  "aliases": ["さっぽろ羊ヶ丘展望台"],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "viewpoint",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Hokkaido:sapporo",
+  "coordinates": {
+    "lat": 42.99916667,
+    "lng": 141.39472222
+  },
+  "categories": ["Viewpoint", "Photography", "Walking"],
+  "tags": [
+    "Hitsujigaoka Observation Hill",
+    "さっぽろ羊ヶ丘展望台",
+    "Sapporo City",
+    "札幌市",
+    "Hokkaido",
+    "Viewpoint",
+    "Photography",
+    "Walking"
+  ],
+  "description": "Hitsujigaoka Observation Hill is a viewpoint in Sapporo City, Hokkaido, Japan.",
+  "highlights": [
+    "Views at Hitsujigaoka Observation Hill",
+    "Photo stop in Sapporo City",
+    "Check the official website for hours and access"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hitsujigaoka Observation Hill before planning a visit.",
+  "notesJa": "南東方向から札幌市街を展望でき、それを背景として腕を伸ばしたウィリアム・スミス・クラーク博士の全身像が展望台内に置かれている風景は有名である。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.hitsujigaoka.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Hitsujigaoka Observation Hill",
+      "description": "Hitsujigaoka Observation Hill is a viewpoint in Sapporo City, Hokkaido, Japan.",
+      "highlights": [
+        "Views at Hitsujigaoka Observation Hill",
+        "Photo stop in Sapporo City",
+        "Check the official website for hours and access"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hitsujigaoka Observation Hill before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "さっぽろ羊ヶ丘展望台",
+      "description": "さっぽろ羊ヶ丘展望台（さっぽろひつじがおかてんぼうだい、略称: 「羊ヶ丘展望台」、英: \"Hitsujigaoka Observation Hill\"）は、北海道札幌市豊平区羊ケ丘にある北海道内でも屈指の観光名所である。",
+      "highlights": [
+        "さっぽろ羊ヶ丘展望台からの展望",
+        "札幌市の撮影スポット",
+        "公式サイトで時間・アクセスを確認"
+      ],
+      "notes": "南東方向から札幌市街を展望でき、それを背景として腕を伸ばしたウィリアム・スミス・クラーク博士の全身像が展望台内に置かれている風景は有名である。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.hitsujigaoka.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hitsujigaoka-sheep.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hitsujigaoka-sheep.jpg",
+  "heroImageSubject": {
+    "en": "Hitsujigaoka Observation Hill",
+    "ja": "さっぽろ羊ヶ丘展望台"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "ykso, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hitsujigaoka-sheep.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.8,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Hitsujigaoka Observation Hill; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Hitsujigaoka Observation Hill and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1000,
+      "max": 1000
+    },
+    "scope": "general_entry",
+    "basis": "Official Hitsujigaoka Observation Hill site: 入場料金 大人 1,000円 (adult 1,000 yen; elementary/junior-high 500 yen; Sapporo citizens discounted separately).",
+    "sourceUrls": ["https://www.hitsujigaoka.jp/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "sapporo-city",
+    "nearbyDestinationIds": [
+      "former-hokkaido-government-office",
+      "hokkaido-jingu",
+      "hokkaido-museum-of-modern-art",
+      "maruyama-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Hitsujigaoka Observation Hill in Sapporo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.hitsujigaoka.jp/",
+        "title": "Hitsujigaoka Observation Hill official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E7%BE%8A%E3%83%B6%E4%B8%98%E5%B1%95%E6%9C%9B%E5%8F%B0",
+        "title": "Japanese Wikipedia: さっぽろ羊ヶ丘展望台",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hitsujigaoka_Observation_Hill",
+        "title": "English Wikipedia: Hitsujigaoka Observation Hill",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.hitsujigaoka.jp/",
+          "title": "Hitsujigaoka Observation Hill official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E7%BE%8A%E3%83%B6%E4%B8%98%E5%B1%95%E6%9C%9B%E5%8F%B0",
+          "title": "Japanese Wikipedia: さっぽろ羊ヶ丘展望台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hitsujigaoka_Observation_Hill",
+          "title": "English Wikipedia: Hitsujigaoka Observation Hill",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.hitsujigaoka.jp/",
+          "title": "Hitsujigaoka Observation Hill official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E7%BE%8A%E3%83%B6%E4%B8%98%E5%B1%95%E6%9C%9B%E5%8F%B0",
+          "title": "Japanese Wikipedia: さっぽろ羊ヶ丘展望台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hitsujigaoka_Observation_Hill",
+          "title": "English Wikipedia: Hitsujigaoka Observation Hill",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.hitsujigaoka.jp/",
+          "title": "Hitsujigaoka Observation Hill official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E7%BE%8A%E3%83%B6%E4%B8%98%E5%B1%95%E6%9C%9B%E5%8F%B0",
+          "title": "Japanese Wikipedia: さっぽろ羊ヶ丘展望台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hitsujigaoka_Observation_Hill",
+          "title": "English Wikipedia: Hitsujigaoka Observation Hill",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.hitsujigaoka.jp/",
+          "title": "Hitsujigaoka Observation Hill official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.hitsujigaoka.jp/",
+          "title": "Hitsujigaoka Observation Hill official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E7%BE%8A%E3%83%B6%E4%B8%98%E5%B1%95%E6%9C%9B%E5%8F%B0",
+          "title": "Japanese Wikipedia: さっぽろ羊ヶ丘展望台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hitsujigaoka_Observation_Hill",
+          "title": "English Wikipedia: Hitsujigaoka Observation Hill",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E7%BE%8A%E3%83%B6%E4%B8%98%E5%B1%95%E6%9C%9B%E5%8F%B0",
+          "title": "Japanese Wikipedia: さっぽろ羊ヶ丘展望台",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hitsujigaoka_Observation_Hill",
+          "title": "English Wikipedia: Hitsujigaoka Observation Hill",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

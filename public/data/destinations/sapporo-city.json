@@ -67,7 +67,9 @@
       "sapporo-beer-museum",
       "sapporo-clock-tower",
       "hokkaido-jingu",
-      "susukino"
+      "susukino",
+      "shiroi-koibito-park",
+      "moerenuma-park"
     ],
     "nearbyDestinationIds": ["otaru-city", "hakodate-city", "asahikawa-city"]
   },
@@ -89,7 +91,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance major, 13 children, metro=true"
+    "basis": "hub exploration window: importance major, 20 children, metro=true"
   },
   "walkingMetadata": {
     "method": "model",

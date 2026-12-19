@@ -1,0 +1,310 @@
+{
+  "id": "hiroshima-city-museum-of-contemporary-art",
+  "name": "Hiroshima City Museum of Contemporary Art",
+  "nameJa": "広島市現代美術館",
+  "aliases": ["広島市現代美術館"],
+  "prefecture": "Hiroshima",
+  "region": "Chugoku",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Hiroshima:hiroshima",
+  "coordinates": {
+    "lat": 34.38638056,
+    "lng": 132.47336389
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Hiroshima City Museum of Contemporary Art",
+    "広島市現代美術館",
+    "Hiroshima City",
+    "広島市",
+    "Hiroshima",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Hiroshima City Museum of Contemporary Art is a museum in Hiroshima City, Hiroshima, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Hiroshima City Museum of Contemporary Art",
+    "Indoor visit option in Hiroshima City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hiroshima City Museum of Contemporary Art before planning a visit.",
+  "notesJa": "広島市現代美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.hiroshima-moca.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Hiroshima City Museum of Contemporary Art",
+      "description": "Hiroshima City Museum of Contemporary Art is a museum in Hiroshima City, Hiroshima, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Hiroshima City Museum of Contemporary Art",
+        "Indoor visit option in Hiroshima City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hiroshima City Museum of Contemporary Art before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "広島市現代美術館",
+      "description": "広島市現代美術館（ひろしましげんだいびじゅつかん）は、広島県広島市南区にある美術館。",
+      "highlights": [
+        "広島市現代美術館の展示と地域文化",
+        "広島市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "広島市現代美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.hiroshima-moca.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hiroshima_MOCA_20201002b.JPG/1280px-Hiroshima_MOCA_20201002b.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hiroshima_MOCA_20201002b.JPG/1280px-Hiroshima_MOCA_20201002b.JPG",
+  "heroImageSubject": {
+    "en": "Hiroshima City Museum of Contemporary Art",
+    "ja": "広島市現代美術館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "attribution": "Taisyo, CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiroshima_MOCA_20201002b.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Hiroshima City Museum of Contemporary Art; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Hiroshima City Museum of Contemporary Art and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 350,
+      "max": 350
+    },
+    "scope": "general_entry",
+    "basis": "Official Hiroshima MOCA guide: 観覧料 コレクション展 一般 350円 (adult collection exhibition 350 yen; special exhibitions vary).",
+    "sourceUrls": ["https://www.hiroshima-moca.jp/moca/guide/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "hiroshima-city",
+    "nearbyDestinationIds": [
+      "hiroshima-peace-memorial",
+      "hiroshima-castle",
+      "shukkeien",
+      "hiroshima-museum-art"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Hiroshima City Museum of Contemporary Art in Hiroshima City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.hiroshima-moca.jp/",
+        "title": "Hiroshima City Museum of Contemporary Art official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 広島市現代美術館",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiroshima_City_Museum_of_Contemporary_Art",
+        "title": "English Wikipedia: Hiroshima City Museum of Contemporary Art",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.hiroshima-moca.jp/",
+          "title": "Hiroshima City Museum of Contemporary Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 広島市現代美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hiroshima_City_Museum_of_Contemporary_Art",
+          "title": "English Wikipedia: Hiroshima City Museum of Contemporary Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.hiroshima-moca.jp/",
+          "title": "Hiroshima City Museum of Contemporary Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 広島市現代美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hiroshima_City_Museum_of_Contemporary_Art",
+          "title": "English Wikipedia: Hiroshima City Museum of Contemporary Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.hiroshima-moca.jp/",
+          "title": "Hiroshima City Museum of Contemporary Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 広島市現代美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hiroshima_City_Museum_of_Contemporary_Art",
+          "title": "English Wikipedia: Hiroshima City Museum of Contemporary Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.hiroshima-moca.jp/",
+          "title": "Hiroshima City Museum of Contemporary Art official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.hiroshima-moca.jp/",
+          "title": "Hiroshima City Museum of Contemporary Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 広島市現代美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hiroshima_City_Museum_of_Contemporary_Art",
+          "title": "English Wikipedia: Hiroshima City Museum of Contemporary Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 広島市現代美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hiroshima_City_Museum_of_Contemporary_Art",
+          "title": "English Wikipedia: Hiroshima City Museum of Contemporary Art",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

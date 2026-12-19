@@ -1,0 +1,308 @@
+{
+  "id": "kumamoto-city-zoo-botanical-gardens",
+  "name": "Kumamoto City Zoological and Botanical Gardens",
+  "nameJa": "熊本市動植物園",
+  "aliases": ["熊本市動植物園"],
+  "prefecture": "Kumamoto",
+  "region": "Kyushu",
+  "kind": "zoo",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kumamoto:kumamoto",
+  "coordinates": {
+    "lat": 32.77458333,
+    "lng": 130.74777778
+  },
+  "categories": ["Zoo", "Family", "Nature"],
+  "tags": [
+    "Kumamoto City Zoological and Botanical Gardens",
+    "熊本市動植物園",
+    "Kumamoto City",
+    "熊本市",
+    "Kumamoto",
+    "Zoo",
+    "Family",
+    "Nature"
+  ],
+  "description": "Kumamoto City Zoological and Botanical Gardens is a zoo in Kumamoto City, Kumamoto, Japan.",
+  "highlights": [
+    "Animal exhibits at Kumamoto City Zoological and Botanical Gardens",
+    "Family visit in Kumamoto City",
+    "Check the official website for hours and admission"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kumamoto City Zoological and Botanical Gardens before planning a visit.",
+  "notesJa": "熊本市動植物園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.ezooko.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Kumamoto City Zoological and Botanical Gardens",
+      "description": "Kumamoto City Zoological and Botanical Gardens is a zoo in Kumamoto City, Kumamoto, Japan.",
+      "highlights": [
+        "Animal exhibits at Kumamoto City Zoological and Botanical Gardens",
+        "Family visit in Kumamoto City",
+        "Check the official website for hours and admission"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kumamoto City Zoological and Botanical Gardens before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "熊本市動植物園",
+      "description": "熊本市動植物園 （くまもとしどうしょくぶつえん）は、熊本県熊本市東区健軍にある、熊本市営の動物園兼植物園。 遊園地を併設している。",
+      "highlights": [
+        "熊本市動植物園の動物展示",
+        "熊本市の家族向けスポット",
+        "公式サイトで開園時間・料金を確認"
+      ],
+      "notes": "熊本市動植物園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.ezooko.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ezooko_entrance_1.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ezooko_entrance_1.jpg",
+  "heroImageSubject": {
+    "en": "Kumamoto City Zoological and Botanical Gardens",
+    "ja": "熊本市動植物園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "MK Products, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezooko_entrance_1.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kumamoto City Zoological and Botanical Gardens; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 50,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kumamoto City Zoological and Botanical Gardens and around its main sights."
+  },
+  "indoorPercent": 25,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 25% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kumamoto-city",
+    "nearbyDestinationIds": [
+      "kumamoto-castle",
+      "suizenji-garden-kumamoto",
+      "kumamoto-prefectural-art-museum",
+      "kumamoto-city-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Kumamoto City Zoological and Botanical Gardens in Kumamoto City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.ezooko.jp/",
+        "title": "Kumamoto City Zoological and Botanical Gardens official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
+        "title": "Japanese Wikipedia: 熊本市動植物園",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kumamoto_City_Zoological_and_Botanical_Gardens",
+        "title": "English Wikipedia: Kumamoto City Zoological and Botanical Gardens",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.ezooko.jp/",
+          "title": "Kumamoto City Zoological and Botanical Gardens official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 熊本市動植物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kumamoto_City_Zoological_and_Botanical_Gardens",
+          "title": "English Wikipedia: Kumamoto City Zoological and Botanical Gardens",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.ezooko.jp/",
+          "title": "Kumamoto City Zoological and Botanical Gardens official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 熊本市動植物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kumamoto_City_Zoological_and_Botanical_Gardens",
+          "title": "English Wikipedia: Kumamoto City Zoological and Botanical Gardens",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.ezooko.jp/",
+          "title": "Kumamoto City Zoological and Botanical Gardens official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 熊本市動植物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kumamoto_City_Zoological_and_Botanical_Gardens",
+          "title": "English Wikipedia: Kumamoto City Zoological and Botanical Gardens",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.ezooko.jp/",
+          "title": "Kumamoto City Zoological and Botanical Gardens official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.ezooko.jp/",
+          "title": "Kumamoto City Zoological and Botanical Gardens official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 熊本市動植物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kumamoto_City_Zoological_and_Botanical_Gardens",
+          "title": "English Wikipedia: Kumamoto City Zoological and Botanical Gardens",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 熊本市動植物園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kumamoto_City_Zoological_and_Botanical_Gardens",
+          "title": "English Wikipedia: Kumamoto City Zoological and Botanical Gardens",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
