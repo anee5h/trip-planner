@@ -178,7 +178,17 @@ describe("KAI-564 city coverage PR 3", () => {
           ],
           id,
         ).toContain(p.admission?.reasonCode);
-        expect(p.admission?.sourceUrls, id).toContain(p.officialWebsite);
+        expect(p.admission?.sourceUrls?.length, id).toBeGreaterThan(0);
+        expect(
+          p.admission?.sourceUrls?.some((u) => {
+            try {
+              return new URL(u).pathname !== "/";
+            } catch {
+              return false;
+            }
+          }),
+          id,
+        ).toBe(true);
         expect(p.admission?.basis, id).toBeTruthy();
       } else {
         expect(["verified_paid", "verified_free"], id).toContain(

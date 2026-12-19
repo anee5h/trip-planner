@@ -179209,7 +179209,7 @@
         "status": "Local work",
         "url": null
       },
-      "reason": "Add 42 published places across eleven city hubs (Kisarazu, Funabashi, Matsudo, Gotemba, Toyota, Gifu, Hamamatsu, Okazaki, Shizuoka, Niigata and Nagoya) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; the remaining six stay unavailable/source_missing. Swaps: closed Nagoya City Museum replaced by Shikemichi; Gotemba Kogen Toki no Sumika replaced by Gotemba Premium Outlets; Funabashi Hachiman Shrine replaced by Nakayama Racecourse. Review fixes: remove template season/bestMonths/bestSeason vectors from all 128 records added on 2026-12-19 (explicit unknown-season metadata remains) and remove unverified rating vectors; align reservation copy with admission state (unknown admission points to official website, open area uses neutral reservation wording, general entry uses general-admission wording, entertainment venues use official-website check).",
+      "reason": "Add 42 published places across eleven city hubs (Kisarazu, Funabashi, Matsudo, Gotemba, Toyota, Gifu, Hamamatsu, Okazaki, Shizuoka, Niigata and Nagoya) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts or official area pages support no-single-admission context; the remaining six stay unavailable/source_missing. Swaps: closed Nagoya City Museum replaced by Shikemichi; Gotemba Kogen Toki no Sumika replaced by Gotemba Premium Outlets; Funabashi Hachiman Shrine replaced by Nakayama Racecourse. Review fixes: remove template season/bestMonths/bestSeason vectors from all 128 records added on 2026-12-19 (explicit unknown-season metadata remains) and remove unverified rating vectors; align reservation copy with admission state; replace municipal-root admission sources with facility-specific official pages and set Ryotanji/Daijuji paid admissions.",
       "validation": {
         "automated": [
           "npm run validate:catalog-fast passed with 0 errors after adding 42 records and updating admissions.",
@@ -179221,8 +179221,9 @@
           "Verified every PR 3 city now exceeds 1.0 place per 100,000 residents.",
           "Swapped unverifiable/wrong candidates for same-city alternatives: Gotemba Premium Outlets (for Gotemba Kogen Toki no Sumika), Nakayama Racecourse (for Funabashi Hachiman Shrine), Shikemichi (for closed Nagoya City Museum).",
           "Verified official admission facts for 36 of 42 places; 6 remain unavailable/source_missing.",
+          "Set Ryotanji (700 yen) and Daijuji (500 yen) paid admissions from official temple pages; verified Korankei free from official Toyota tourism page; updated open-area source URLs to facility-specific official pages.",
           "Removed template season/bestMonths/bestSeason vectors from all 128 records added on 2026-12-19; explicit unknown-season metadata remains.",
-          "Aligned reservation copy with admission evidence for all 128 recent additions; removed unsupported free-area claims for non-verified-free records.",
+          "Aligned reservation copy with admission evidence for all 128 recent additions.",
           "Added E2E smoke coverage for 10 representative PR 3 places."
         ]
       },
@@ -180730,7 +180731,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "70d0f3a7bb0e86fd42b9f6b620301e17d5383a7a878c6dfd8d47f730ad745d70",
-      "afterCanonicalSha256": "1350431f769972e24327c1f45b617c696b052645357844c527997128a0db1f4a",
+      "afterCanonicalSha256": "4da75e1a5786f0b9316b6b7ade532ecf8a3686317378a7cd040f265dd0d0be44",
       "records": [
         {
           "id": "atsuta-shrine-nagoya",
@@ -221057,8 +221058,8 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Umihotaru information describes this as an highway rest area with public observation and shopping areas; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.umihotaru.com/"],
+                  "basis": "Official Umihotaru guide lists 入場無料 (free admission) for its observation/theater facilities and 屋内無料休憩所; expressway tolls, parking, dining, shops and attractions are separate.",
+                  "sourceUrls": ["https://www.umihotaru.com/guide/"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -221913,8 +221914,10 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Funabashi Sanbanze Seaside Park information describes this as an public tidal flat and seaside park; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.city.funabashi.lg.jp/"],
+                  "basis": "Official Funabashi Sanbanze Seaside Park usage guide lists fees only for optional activities and parking (shell gathering, tennis, baseball, BBQ, parking); no gate admission fee is listed for park entry. Optional facilities and events are separate.",
+                  "sourceUrls": [
+                    "https://www.sambanze.jp/information/info_park.html"
+                  ],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -222197,8 +222200,8 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Funabashi Daijingu (Ofuhi Shrine) information describes this as an open Shinto shrine grounds; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.city.funabashi.lg.jp/"],
+                  "basis": "Official Funabashi Daijingu (Ofuhi Shrine) worship guide states 一般個人でご参拝の方は、ご予約は不要です (general individual worship requires no reservation) and describes open shrine grounds; optional prayers, talismans and paid parking nearby are separate.",
+                  "sourceUrls": ["http://www.oohijinja.jp/sanpai.html"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -222808,9 +222811,9 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official LaLaport Tokyo-Bay information describes this as an open shopping mall; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
+                  "basis": "Official LaLaport Tokyo-Bay access/guide presents the complex as an open shopping mall with no gate admission product; shops, dining, parking and events are separate.",
                   "sourceUrls": [
-                    "https://mitsui-shopping-park.com/lalaport/tokyo-bay/"
+                    "https://mitsui-shopping-park.com/lalaport/tokyo-bay/access/"
                   ],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
@@ -223709,9 +223712,9 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official 21st Century Forest and Square information describes this as an public park; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
+                  "basis": "Official Matsudo City park guide presents 21st Century Forest and Square as a public park; its fee page lists paid parking only, with no gate admission fee for park entry. Optional facilities and events are separate.",
                   "sourceUrls": [
-                    "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/index.html"
+                    "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/koutuu.html"
                   ],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
@@ -223995,8 +223998,8 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Matsudo Shrine information describes this as an open Shinto shrine grounds; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.matsudojinja.com/"],
+                  "basis": "Official Matsudo Shrine visitor guide describes worship procedures and open shrine grounds; no gate admission fee is listed, while optional prayers, amulets and events are separate.",
+                  "sourceUrls": ["https://www.matsudojinja.com/visitors"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -224279,8 +224282,8 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Gotemba Premium Outlets information describes this as an open shopping outlet center; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.premiumoutlets.co.jp/gotemba/"],
+                  "basis": "Official Gotemba Premium Outlets FAQ states parking is free (無料) and the complex is an open shopping center with no gate admission product; shops, dining, attractions and events are separate.",
+                  "sourceUrls": ["https://www.premiumoutlets.co.jp/faq/"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -224509,7 +224512,7 @@
                       "Check the official website for hours and access"
                     ],
                     "notes": "Check the official website for current opening hours, admission, access and temporary closures for Korankei Gorge before planning a visit.",
-                    "reservation": "No reservation required; this is an open public area.",
+                    "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
                     "parking": "Check the official website for parking and access information.",
                     "openingHours": "See the official website for current opening hours and closure days."
                   },
@@ -224522,7 +224525,7 @@
                       "公式サイトで時間・アクセスを確認"
                     ],
                     "notes": "香嵐渓の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-                    "reservation": "予約不要です。",
+                    "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
                     "parking": "駐車場・アクセスは公式サイトで確認してください。",
                     "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
                   }
@@ -224587,15 +224590,18 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
+                  "state": "verified_free",
                   "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "bounded",
+                    "min": 0,
+                    "max": 0
                   },
-                  "scope": "open_area",
-                  "basis": "Official Korankei Gorge information describes this as an open gorge and walking area; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.city.toyota.aichi.jp/"],
+                  "scope": "general_entry",
+                  "basis": "FREE_ENTRY: Official Toyota City Tourism page for Korankei lists 料金 無料 and 終日見学可 (admission free, open all day); parking is separately paid (香嵐渓駐車場).",
+                  "sourceUrls": [
+                    "https://www.tourismtoyota.jp/spots/detail/22/"
+                  ],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -227637,8 +227643,10 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Nakatajima Sand Dunes information describes this as an public coastal sand dune area; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.city.hamamatsu.shizuoka.jp/"],
+                  "basis": "Official Hamamatsu/Hamanako Tourism Bureau page presents Nakatajima Sand Dunes as an open coastal sightseeing area; there is no single gate admission product. Parking, optional facilities and events are separate.",
+                  "sourceUrls": [
+                    "https://hamamatsu-daisuki.net/keyword10/dune.html"
+                  ],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -227957,8 +227965,8 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Kanzanji Onsen information describes this as an open hot-spring district; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.city.hamamatsu.shizuoka.jp/"],
+                  "basis": "Official Kanzanji Onsen Tourism Association access guide lists free public parking for the onsen district; the district is a walkable hot-spring area with individual ryokan/bath fees separate and no single gate admission product.",
+                  "sourceUrls": ["https://www.kanzanji.gr.jp/access"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -228156,7 +228164,7 @@
                       "Check the official website for visiting information"
                     ],
                     "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ryotanji Temple before planning a visit.",
-                    "reservation": "No reservation required; this is an open public area.",
+                    "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
                     "parking": "Check the official website for parking and access information.",
                     "openingHours": "See the official website for current opening hours and closure days."
                   },
@@ -228169,7 +228177,7 @@
                       "公式サイトで見学情報を確認"
                     ],
                     "notes": "龍潭寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-                    "reservation": "予約不要です。",
+                    "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
                     "parking": "駐車場・アクセスは公式サイトで確認してください。",
                     "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
                   }
@@ -228234,15 +228242,16 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
+                  "state": "verified_paid",
                   "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "bounded",
+                    "min": 700,
+                    "max": 700
                   },
-                  "scope": "open_area",
-                  "basis": "Official Ryotanji Temple information describes this as an open temple grounds; there is no single gate admission product. Optional paid facilities, parking, tours or events are separate.",
-                  "sourceUrls": ["https://www.city.hamamatsu.shizuoka.jp/"],
+                  "scope": "general_entry",
+                  "basis": "Official Ryotanji 拝観案内: 拝観料金 一般 大人(高校生以上) 700円 (child 300 yen); optional set tickets/experiences separate.",
+                  "sourceUrls": ["https://www.ryotanji.com/annai/index.html"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -228440,7 +228449,7 @@
                       "Check the official website for visiting information"
                     ],
                     "notes": "Built by Matsudaira Chikatada (松平 親忠) in 1475, Daiju-ji was the family temple of the Matsudaira (松平氏) and Tokugawa clans (德川氏) which ruled Japan between 1600 and 1868.",
-                    "reservation": "No reservation required; this is an open public area.",
+                    "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
                     "parking": "Check the official website for parking and access information.",
                     "openingHours": "See the official website for current opening hours and closure days."
                   },
@@ -228453,7 +228462,7 @@
                       "公式サイトで見学情報を確認"
                     ],
                     "notes": "大樹寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-                    "reservation": "予約不要です。",
+                    "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
                     "parking": "駐車場・アクセスは公式サイトで確認してください。",
                     "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
                   }
@@ -228518,15 +228527,16 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
+                  "state": "verified_paid",
                   "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "bounded",
+                    "min": 500,
+                    "max": 500
                   },
-                  "scope": "open_area",
-                  "basis": "Official Daijuji Temple information describes this as an open temple grounds; there is no single gate admission product. Optional paid facilities, parking, tours or events are separate.",
-                  "sourceUrls": ["https://daijuji.jp/"],
+                  "scope": "general_entry",
+                  "basis": "Official Daijuji 拝観・アクセス案内: 宝物殿・大方丈拝観 大人 500円 (child 300 yen); grounds/optional parking separate.",
+                  "sourceUrls": ["https://daijuji.jp/access/"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -229733,8 +229743,8 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Nihondaira information describes this as an open scenic viewpoint area; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://nihondairakankou.jp/"],
+                  "basis": "Official Nihondaira tourism site presents the summit area as an open scenic viewpoint with no single gate admission product; ropeway, parking and attractions are separate paid options.",
+                  "sourceUrls": ["https://nihondairakankou.jp/about/"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -230053,8 +230063,8 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Shizuoka Sengen Shrine information describes this as an open Shinto shrine grounds; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["http://www.shizuokasengen.net/"],
+                  "basis": "Official Shizuoka Sengen Shrine guide describes the shrine grounds and worship halls; no gate admission fee is listed for general grounds visiting, while optional prayers, amulets and events are separate.",
+                  "sourceUrls": ["http://www.shizuokasengen.net/guide.html"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -230658,8 +230668,10 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Mariko-juku information describes this as an public historic post-town street; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.city.shizuoka.lg.jp/"],
+                  "basis": "Official Japan Heritage (Agency for Cultural Affairs) story describes Mariko-juku as a historic post-town streetscape; the streets are open to walk with no single gate admission product. Paid museums, experiences and parking are separate.",
+                  "sourceUrls": [
+                    "https://japan-heritage.bunka.go.jp/ja/stories/story094/index.html"
+                  ],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -231264,8 +231276,10 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Niigata Furusato Village information describes this as an open roadside market and cultural complex; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://www.city.niigata.lg.jp/"],
+                  "basis": "Official Niigata Furusato Village facility guide states 利用料金 無料 (use fee free; sales commissions separate) and presents the complex as a public roadside market/cultural facility; shops, meals, experiences and events are separate.",
+                  "sourceUrls": [
+                    "https://furusatomura.pref.niigata.jp/use/facility"
+                  ],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -232156,7 +232170,7 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Nagoya City information describes Shikemichi as a public historic street area; there is no single gate admission product. Optional shops, dining and paid facilities are separate.",
+                  "basis": "Official Nagoya City page presents Shikemichi as a historic street/district; the streets are open to walk with no single gate admission product. Shops, dining and paid facilities are separate.",
                   "sourceUrls": [
                     "https://www.city.nagoya.jp/kankobunkakoryu/page/0000080120.html"
                   ],
@@ -232443,8 +232457,8 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Tsuruma Park information describes this as an public park; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["https://tsurumapark.info/"],
+                  "basis": "Official Tsuruma Park page lists 入園時間 24時間自由 (park entry freely open 24 hours); paid parking, venue rentals and events are separate.",
+                  "sourceUrls": ["https://tsurumapark.info/access/"],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -232764,8 +232778,10 @@
                     "kind": "not_applicable"
                   },
                   "scope": "open_area",
-                  "basis": "Official Meijo Park information describes this as an public park; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-                  "sourceUrls": ["http://www.meijyo-fp.com/"],
+                  "basis": "Official Meijo Park guidance page lists 利用料金 入館料 無料 (admission free); optional facility rentals and events are separate.",
+                  "sourceUrls": [
+                    "https://www.meijyo-fp.com/guidance/usage_fee/index.html"
+                  ],
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },

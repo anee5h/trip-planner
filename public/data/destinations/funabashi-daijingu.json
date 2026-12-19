@@ -136,8 +136,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Funabashi Daijingu (Ofuhi Shrine) information describes this as an open Shinto shrine grounds; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["https://www.city.funabashi.lg.jp/"],
+    "basis": "Official Funabashi Daijingu (Ofuhi Shrine) worship guide states 一般個人でご参拝の方は、ご予約は不要です (general individual worship requires no reservation) and describes open shrine grounds; optional prayers, talismans and paid parking nearby are separate.",
+    "sourceUrls": ["http://www.oohijinja.jp/sanpai.html"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

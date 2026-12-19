@@ -136,8 +136,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Kanzanji Onsen information describes this as an open hot-spring district; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["https://www.city.hamamatsu.shizuoka.jp/"],
+    "basis": "Official Kanzanji Onsen Tourism Association access guide lists free public parking for the onsen district; the district is a walkable hot-spring area with individual ryokan/bath fees separate and no single gate admission product.",
+    "sourceUrls": ["https://www.kanzanji.gr.jp/access"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

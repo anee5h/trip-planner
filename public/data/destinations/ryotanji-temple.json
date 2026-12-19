@@ -51,7 +51,7 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ryotanji Temple before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
       "parking": "Check the official website for parking and access information.",
       "openingHours": "See the official website for current opening hours and closure days."
     },
@@ -64,7 +64,7 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "龍潭寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
       "parking": "駐車場・アクセスは公式サイトで確認してください。",
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
@@ -129,15 +129,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 700,
+      "max": 700
     },
-    "scope": "open_area",
-    "basis": "Official Ryotanji Temple information describes this as an open temple grounds; there is no single gate admission product. Optional paid facilities, parking, tours or events are separate.",
-    "sourceUrls": ["https://www.city.hamamatsu.shizuoka.jp/"],
+    "scope": "general_entry",
+    "basis": "Official Ryotanji 拝観案内: 拝観料金 一般 大人(高校生以上) 700円 (child 300 yen); optional set tickets/experiences separate.",
+    "sourceUrls": ["https://www.ryotanji.com/annai/index.html"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

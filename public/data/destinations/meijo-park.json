@@ -137,8 +137,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Meijo Park information describes this as an public park; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["http://www.meijyo-fp.com/"],
+    "basis": "Official Meijo Park guidance page lists 利用料金 入館料 無料 (admission free); optional facility rentals and events are separate.",
+    "sourceUrls": ["https://www.meijyo-fp.com/guidance/usage_fee/index.html"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

@@ -137,8 +137,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Funabashi Sanbanze Seaside Park information describes this as an public tidal flat and seaside park; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["https://www.city.funabashi.lg.jp/"],
+    "basis": "Official Funabashi Sanbanze Seaside Park usage guide lists fees only for optional activities and parking (shell gathering, tennis, baseball, BBQ, parking); no gate admission fee is listed for park entry. Optional facilities and events are separate.",
+    "sourceUrls": ["https://www.sambanze.jp/information/info_park.html"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

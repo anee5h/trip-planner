@@ -136,8 +136,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Umihotaru information describes this as an highway rest area with public observation and shopping areas; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["https://www.umihotaru.com/"],
+    "basis": "Official Umihotaru guide lists 入場無料 (free admission) for its observation/theater facilities and 屋内無料休憩所; expressway tolls, parking, dining, shops and attractions are separate.",
+    "sourceUrls": ["https://www.umihotaru.com/guide/"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

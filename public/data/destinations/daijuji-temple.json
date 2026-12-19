@@ -51,7 +51,7 @@
         "Check the official website for visiting information"
       ],
       "notes": "Built by Matsudaira Chikatada (松平 親忠) in 1475, Daiju-ji was the family temple of the Matsudaira (松平氏) and Tokugawa clans (德川氏) which ruled Japan between 1600 and 1868.",
-      "reservation": "No reservation required; this is an open public area.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
       "parking": "Check the official website for parking and access information.",
       "openingHours": "See the official website for current opening hours and closure days."
     },
@@ -64,7 +64,7 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "大樹寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
       "parking": "駐車場・アクセスは公式サイトで確認してください。",
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
@@ -129,15 +129,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 500,
+      "max": 500
     },
-    "scope": "open_area",
-    "basis": "Official Daijuji Temple information describes this as an open temple grounds; there is no single gate admission product. Optional paid facilities, parking, tours or events are separate.",
-    "sourceUrls": ["https://daijuji.jp/"],
+    "scope": "general_entry",
+    "basis": "Official Daijuji 拝観・アクセス案内: 宝物殿・大方丈拝観 大人 500円 (child 300 yen); grounds/optional parking separate.",
+    "sourceUrls": ["https://daijuji.jp/access/"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

@@ -136,8 +136,10 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official LaLaport Tokyo-Bay information describes this as an open shopping mall; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["https://mitsui-shopping-park.com/lalaport/tokyo-bay/"],
+    "basis": "Official LaLaport Tokyo-Bay access/guide presents the complex as an open shopping mall with no gate admission product; shops, dining, parking and events are separate.",
+    "sourceUrls": [
+      "https://mitsui-shopping-park.com/lalaport/tokyo-bay/access/"
+    ],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

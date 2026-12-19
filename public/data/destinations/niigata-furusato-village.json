@@ -136,8 +136,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Niigata Furusato Village information describes this as an open roadside market and cultural complex; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["https://www.city.niigata.lg.jp/"],
+    "basis": "Official Niigata Furusato Village facility guide states 利用料金 無料 (use fee free; sales commissions separate) and presents the complex as a public roadside market/cultural facility; shops, meals, experiences and events are separate.",
+    "sourceUrls": ["https://furusatomura.pref.niigata.jp/use/facility"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

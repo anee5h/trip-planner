@@ -136,8 +136,10 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Mariko-juku information describes this as an public historic post-town street; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["https://www.city.shizuoka.lg.jp/"],
+    "basis": "Official Japan Heritage (Agency for Cultural Affairs) story describes Mariko-juku as a historic post-town streetscape; the streets are open to walk with no single gate admission product. Paid museums, experiences and parking are separate.",
+    "sourceUrls": [
+      "https://japan-heritage.bunka.go.jp/ja/stories/story094/index.html"
+    ],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

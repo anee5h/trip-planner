@@ -136,8 +136,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Gotemba Premium Outlets information describes this as an open shopping outlet center; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["https://www.premiumoutlets.co.jp/gotemba/"],
+    "basis": "Official Gotemba Premium Outlets FAQ states parking is free (無料) and the complex is an open shopping center with no gate admission product; shops, dining, attractions and events are separate.",
+    "sourceUrls": ["https://www.premiumoutlets.co.jp/faq/"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

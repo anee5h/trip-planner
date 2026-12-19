@@ -137,8 +137,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Tsuruma Park information describes this as an public park; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
-    "sourceUrls": ["https://tsurumapark.info/"],
+    "basis": "Official Tsuruma Park page lists 入園時間 24時間自由 (park entry freely open 24 hours); paid parking, venue rentals and events are separate.",
+    "sourceUrls": ["https://tsurumapark.info/access/"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
