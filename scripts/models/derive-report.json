@@ -1926,8 +1926,8 @@
   },
   "modelClusterIds": [
     "visitDuration:3339bcb2ae09",
-    "visitDuration:c7f7bd9ca006",
     "visitDuration:a8d277c24598",
+    "visitDuration:c7f7bd9ca006",
     "visitDuration:0f753cf4bbb0",
     "visitDuration:4cd5ba30889e",
     "visitDuration:d59c365ae4c0",
@@ -1967,164 +1967,168 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-19T07:33",
+    "at": "2026-12-19T13:10",
     "changeCount": 63,
     "byModel": [
       [
-        "season-model-v1",
-        63
+        "score-rubric-v2",
+        47
+      ],
+      [
+        "hub-window-model-v1",
+        16
       ]
     ],
     "sample": [
       {
-        "id": "setagaya-literary-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "akita-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 3 children, metro=false"
       },
       {
-        "id": "nerima-art-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "asahikawa-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 4 children, metro=false"
       },
       {
-        "id": "ota-city-local-history-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "fukushima-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 3 children, metro=false"
       },
       {
-        "id": "ikegami-ume-garden",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "himeji-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 6 children, metro=false"
       },
       {
-        "id": "shinkawa-senbonzakura",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "hiroshima-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 12 children, metro=true"
       },
       {
-        "id": "adachi-city-local-history-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "kagoshima-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 6 children, metro=false"
       },
       {
-        "id": "itabashi-city-historical-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "kitakyushu-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 8 children, metro=false"
       },
       {
-        "id": "suginami-city-local-history-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "koriyama-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 4 children, metro=false"
       },
       {
-        "id": "yokohama-museum-of-art",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "kumamoto-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 8 children, metro=false"
       },
       {
-        "id": "motomachi-shopping-street",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "kurashiki-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 5 children, metro=false"
       },
       {
-        "id": "yokohama-tram-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "miyazaki-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 4 children, metro=false"
       },
       {
-        "id": "yokohama-history-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "okayama-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 8 children, metro=false"
       },
       {
-        "id": "yokohama-port-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "osaka-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 29 children, metro=true"
       },
       {
-        "id": "yokohama-anpanman-children-s-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "sakai-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 8 children, metro=false"
       },
       {
-        "id": "mitsubishi-minatomirai-industrial-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "sapporo-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 20 children, metro=true"
       },
       {
-        "id": "kanazawa-bunko",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "shimonoseki-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 3 children, metro=false"
       },
       {
-        "id": "yokohama-doll-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "daisen-park",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "yokohama-customs-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "mozu-hachimangu-shrine",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "southern-beach-chigasaki",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "nanshuji-temple",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "chigasaki-city-museum-of-art",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "myokokuji-temple",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "chigasaki-city-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "old-sakai-lighthouse",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "yokosuka-museum-of-art",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "hamadera-park",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "kanagawa-prefectural-museum-of-natural-history",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "himeji-city-museum-of-art",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "sagamihara-city-museum",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "himeji-central-park",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "sagamiko-resort-mori-mori",
-        "model": "season-model-v1",
-        "action": "neutralize",
-        "reason": "stale calculated season sources cleared after neutralization"
+        "id": "tegarayama-central-park",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
       }
     ]
   }

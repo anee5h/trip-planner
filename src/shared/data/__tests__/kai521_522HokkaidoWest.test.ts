@@ -44,7 +44,12 @@ const OTARU_IDS = [
   "otaru-music-box-museum-main-building",
 ] as const;
 
-const ASAHIKAWA_IDS = ["asahiyama-zoo", "ueno-farm"] as const;
+const ASAHIKAWA_IDS = [
+  "asahiyama-zoo",
+  "ueno-farm",
+  "asahikawa-city-museum",
+  "otokoyama-sake-museum",
+] as const;
 
 const BIEI_IDS = ["blue-pond", "shirahige-falls"] as const;
 
@@ -86,7 +91,7 @@ describe("KAI-521/522 Otaru and Asahikawa/Biei catalogue additions", () => {
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
-    expect(destinations).toHaveLength(1427);
+    expect(destinations).toHaveLength(1474);
     for (const id of NEW_IDS) {
       expect(
         destinations.filter((destination) => destination.id === id),
@@ -170,7 +175,7 @@ describe("KAI-521/522 Otaru and Asahikawa/Biei catalogue additions", () => {
     expect(asahikawaFeatured).toEqual(
       expect.arrayContaining([...ASAHIKAWA_IDS]),
     );
-    expect(asahikawaFeatured).toHaveLength(2);
+    expect(asahikawaFeatured).toHaveLength(4);
     expect(asahikawaFeatured).not.toContain("blue-pond");
     expect(asahikawaFeatured).not.toContain("shirahige-falls");
     expect(asahikawaFeatured).not.toContain("shikisai-no-oka");

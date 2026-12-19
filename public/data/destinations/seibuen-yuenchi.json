@@ -26,7 +26,7 @@
     "Entertainment",
     "Photography"
   ],
-  "description": "Seibuen Yuenchi is a amusement park in Tokorozawa City, Saitama, Japan.",
+  "description": "Seibuen Yuenchi is an amusement park in Tokorozawa City, Saitama, Japan.",
   "highlights": [
     "Rides and attractions at Seibuen Yuenchi",
     "Family outing in Tokorozawa City",
@@ -38,14 +38,10 @@
   "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
   "openingHours": "See the official website for current opening hours and closure days.",
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
-  "openingHoursMetadata": {
-    "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://www.seibuen-yuuenchi.jp/"
-  },
   "content": {
     "en": {
       "name": "Seibuen Yuenchi",
-      "description": "Seibuen Yuenchi is a amusement park in Tokorozawa City, Saitama, Japan.",
+      "description": "Seibuen Yuenchi is an amusement park in Tokorozawa City, Saitama, Japan.",
       "highlights": [
         "Rides and attractions at Seibuen Yuenchi",
         "Family outing in Tokorozawa City",

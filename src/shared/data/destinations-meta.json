@@ -383,7 +383,20 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": ["akita-city-red-brick-museum"]
+    }
+  },
+  {
+    "id": "akita-city-red-brick-museum",
+    "name": "Akita City Red Brick Museum (Akarenga-kan)",
+    "prefecture": "Akita",
+    "region": "Tohoku",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "akita-city",
+      "nearbyDestinationIds": ["akita-museum-of-art", "kubota-castle"]
     }
   },
   {
@@ -513,6 +526,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "takachiho-town"
+    }
+  },
+  {
+    "id": "america-mura",
+    "name": "America-mura",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "district",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
     }
   },
   {
@@ -818,13 +849,35 @@
     "kind": "city",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": ["asahiyama-zoo", "ueno-farm"],
+      "featuredDestinationIds": [
+        "asahiyama-zoo",
+        "ueno-farm",
+        "asahikawa-city-museum",
+        "otokoyama-sake-museum"
+      ],
       "nearbyDestinationIds": [
         "biei-town",
         "sapporo-city",
         "otaru-city",
         "asahiyama-zoo",
         "ueno-farm"
+      ]
+    }
+  },
+  {
+    "id": "asahikawa-city-museum",
+    "name": "Asahikawa City Museum",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "asahikawa-city",
+      "nearbyDestinationIds": [
+        "asahiyama-zoo",
+        "ueno-farm",
+        "otokoyama-sake-museum"
       ]
     }
   },
@@ -1982,6 +2035,24 @@
     }
   },
   {
+    "id": "daisen-park",
+    "name": "Daisen Park",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "mozu-hachimangu-shrine",
+        "nanshuji-temple"
+      ]
+    }
+  },
+  {
     "id": "daisetsuzan",
     "name": "Daisetsuzan National Park",
     "prefecture": "Hokkaido",
@@ -2482,6 +2553,24 @@
     "relationships": {}
   },
   {
+    "id": "ezu-lake-park",
+    "name": "Ezu Lake Park",
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-museum"
+      ]
+    }
+  },
+  {
     "id": "farm-tomita",
     "name": "Farm Tomita",
     "prefecture": "Hokkaido",
@@ -2912,7 +3001,7 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": ["hanamiyama-park"]
     }
   },
   {
@@ -3975,6 +4064,24 @@
     }
   },
   {
+    "id": "hamadera-park",
+    "name": "Hamadera Park",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "mozu-hachimangu-shrine"
+      ]
+    }
+  },
+  {
     "id": "hamamatsu-castle",
     "name": "Hamamatsu Castle",
     "prefecture": "Shizuoka",
@@ -4073,6 +4180,22 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "chuo-city"
+    }
+  },
+  {
+    "id": "hanamiyama-park",
+    "name": "Hanamiyama Park",
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "fukushima-city",
+      "nearbyDestinationIds": [
+        "iizaka-onsen",
+        "fukushima-prefectural-museum-of-art"
+      ]
     }
   },
   {
@@ -4477,6 +4600,24 @@
     }
   },
   {
+    "id": "himeji-central-park",
+    "name": "Himeji Central Park",
+    "prefecture": "Hyogo",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "amusement_park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "himeji-city",
+      "nearbyDestinationIds": [
+        "himeji-castle",
+        "koko-en-garden",
+        "engyo-ji-mount-shosha",
+        "himeji-city-museum-of-art"
+      ]
+    }
+  },
+  {
     "id": "himeji-city",
     "name": "Himeji City",
     "prefecture": "Hyogo",
@@ -4485,8 +4626,30 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": ["himeji-castle"],
+      "featuredDestinationIds": [
+        "himeji-castle",
+        "himeji-city-museum-of-art",
+        "tegarayama-central-park"
+      ],
       "nearbyDestinationIds": ["kyoto-city", "osaka-city", "uji-city"]
+    }
+  },
+  {
+    "id": "himeji-city-museum-of-art",
+    "name": "Himeji City Museum of Art",
+    "prefecture": "Hyogo",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "himeji-city",
+      "nearbyDestinationIds": [
+        "himeji-castle",
+        "koko-en-garden",
+        "engyo-ji-mount-shosha",
+        "himeji-central-park"
+      ]
     }
   },
   {
@@ -4584,6 +4747,24 @@
     "relationships": {}
   },
   {
+    "id": "hiraodai-karst-plateau",
+    "name": "Hiraodai Karst Plateau",
+    "prefecture": "Fukuoka",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kitakyushu-city",
+      "nearbyDestinationIds": [
+        "mojiko-retro-district",
+        "kitakyushu-manga-museum",
+        "kawachi-wisteria-garden",
+        "toto-museum-kitakyushu"
+      ]
+    }
+  },
+  {
     "id": "hirome-market-kochi",
     "name": "Hirome Ichiba",
     "prefecture": "Kochi",
@@ -4664,7 +4845,8 @@
         "mitaki-dera",
         "orizuru-tower",
         "okonomimura",
-        "hondori"
+        "hondori",
+        "hiroshima-city-museum-of-contemporary-art"
       ],
       "nearbyDestinationIds": [
         "onomichi-city",
@@ -4672,6 +4854,24 @@
         "yamato-museum",
         "jmsdf-kure-museum",
         "takehara-townscape-preservation-district"
+      ]
+    }
+  },
+  {
+    "id": "hiroshima-city-museum-of-contemporary-art",
+    "name": "Hiroshima City Museum of Contemporary Art",
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "hiroshima-city",
+      "nearbyDestinationIds": [
+        "hiroshima-peace-memorial",
+        "hiroshima-castle",
+        "shukkeien",
+        "hiroshima-museum-art"
       ]
     }
   },
@@ -4799,6 +4999,24 @@
     "kind": "castle",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "hitsujigaoka-observation-hill",
+    "name": "Hitsujigaoka Observation Hill",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    }
   },
   {
     "id": "hizen-nagoya-castle",
@@ -4931,6 +5149,24 @@
     }
   },
   {
+    "id": "honmyoji-temple",
+    "name": "Honmyoji Temple",
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-museum"
+      ]
+    }
+  },
+  {
     "id": "horikawa-canal-nichinan",
     "name": "Horikawa Canal",
     "prefecture": "Miyazaki",
@@ -4998,6 +5234,24 @@
         "himi-banya-gai",
         "shinminato-kittokito-market",
         "toyama-city"
+      ]
+    }
+  },
+  {
+    "id": "hozenji-yokocho",
+    "name": "Hozenji Yokocho",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "street",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
       ]
     }
   },
@@ -5213,6 +5467,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "toshima-city"
+    }
+  },
+  {
+    "id": "ikeda-zoo",
+    "name": "Ikeda Zoo",
+    "prefecture": "Okayama",
+    "region": "Chugoku",
+    "role": "poi",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "okayama-city",
+      "nearbyDestinationIds": [
+        "korakuen-okayama",
+        "okayama-castle",
+        "kibitsu-shrine",
+        "hayashibara-museum-of-art"
+      ]
     }
   },
   {
@@ -5549,6 +5821,24 @@
     "relationships": {
       "featuredDestinationIds": [],
       "nearbyDestinationIds": ["naha-city", "nago-city", "motobu-town"]
+    }
+  },
+  {
+    "id": "ishin-furusato-museum",
+    "name": "Ishin Furusato Museum",
+    "prefecture": "Kagoshima",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kagoshima-city",
+      "nearbyDestinationIds": [
+        "sakurajima-volcano-kagoshima",
+        "sengan-en-garden-kagoshima",
+        "kagoshima-city-aquarium",
+        "kagoshima-castle"
+      ]
     }
   },
   {
@@ -6071,6 +6361,24 @@
     }
   },
   {
+    "id": "jozankei-onsen",
+    "name": "Jozankei Onsen",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "district",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    }
+  },
+  {
     "id": "jozenji-dori",
     "name": "Jozenji-dori",
     "prefecture": "Miyagi",
@@ -6181,7 +6489,7 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["terukuni-shrine", "ishin-furusato-museum"],
       "nearbyDestinationIds": [
         "fukuoka-city",
         "kitakyushu-city",
@@ -6214,6 +6522,22 @@
     }
   },
   {
+    "id": "kaikyokan",
+    "name": "Kaikyokan (Shimonoseki Marine Science Museum)",
+    "prefecture": "Yamaguchi",
+    "region": "Chugoku",
+    "role": "poi",
+    "kind": "aquarium",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shimonoseki-city",
+      "nearbyDestinationIds": [
+        "tsunoshima-bridge-yamaguchi",
+        "karato-market-shimonoseki"
+      ]
+    }
+  },
+  {
     "id": "kairakuen-mito",
     "name": "Kairakuen Garden",
     "prefecture": "Ibaraki",
@@ -6223,6 +6547,23 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "mito-city"
+    }
+  },
+  {
+    "id": "kaiseizan-park-and-kaiseizan-daijingu",
+    "name": "Kaiseizan Park and Kaiseizan Daijingu",
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "koriyama-city",
+      "nearbyDestinationIds": [
+        "koriyama-city-museum-of-art",
+        "koriyama-fureai-science-museum-space-park",
+        "nunobiki-windy-plateau"
+      ]
     }
   },
   {
@@ -6736,6 +7077,24 @@
     "relationships": {}
   },
   {
+    "id": "kato-shrine",
+    "name": "Kato Shrine",
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-museum"
+      ]
+    }
+  },
+  {
     "id": "katori-city",
     "name": "Katori City",
     "prefecture": "Chiba",
@@ -7185,6 +7544,24 @@
     }
   },
   {
+    "id": "kids-plaza-osaka",
+    "name": "Kids Plaza Osaka",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    }
+  },
+  {
     "id": "kifune-jinja-kyoto",
     "name": "Kifune-jinja Shrine",
     "prefecture": "Kyoto",
@@ -7549,8 +7926,26 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["kokura-castle", "hiraodai-karst-plateau"],
       "nearbyDestinationIds": ["fukuoka-city", "dazaifu-city", "nagasaki-city"]
+    }
+  },
+  {
+    "id": "kitakyushu-city-museum-of-art",
+    "name": "Kitakyushu City Museum of Art",
+    "prefecture": "Fukuoka",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kitakyushu-city",
+      "nearbyDestinationIds": [
+        "mojiko-retro-district",
+        "kitakyushu-manga-museum",
+        "kawachi-wisteria-garden",
+        "toto-museum-kitakyushu"
+      ]
     }
   },
   {
@@ -7897,6 +8292,24 @@
     }
   },
   {
+    "id": "kokura-castle",
+    "name": "Kokura Castle",
+    "prefecture": "Fukuoka",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "castle",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kitakyushu-city",
+      "nearbyDestinationIds": [
+        "mojiko-retro-district",
+        "kitakyushu-manga-museum",
+        "kawachi-wisteria-garden",
+        "toto-museum-kitakyushu"
+      ]
+    }
+  },
+  {
     "id": "kokusai-dori-naha",
     "name": "Kokusai-dori & Makishi Public Market",
     "prefecture": "Okinawa",
@@ -8010,7 +8423,44 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": [
+        "koriyama-city-museum-of-art",
+        "kaiseizan-park-and-kaiseizan-daijingu"
+      ]
+    }
+  },
+  {
+    "id": "koriyama-city-museum-of-art",
+    "name": "Koriyama City Museum of Art",
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "koriyama-city",
+      "nearbyDestinationIds": [
+        "kaiseizan-park-and-kaiseizan-daijingu",
+        "koriyama-fureai-science-museum-space-park",
+        "nunobiki-windy-plateau"
+      ]
+    }
+  },
+  {
+    "id": "koriyama-fureai-science-museum-space-park",
+    "name": "Koriyama Fureai Science Museum Space Park",
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "koriyama-city",
+      "nearbyDestinationIds": [
+        "koriyama-city-museum-of-art",
+        "kaiseizan-park-and-kaiseizan-daijingu",
+        "nunobiki-windy-plateau"
+      ]
     }
   },
   {
@@ -8146,11 +8596,51 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": ["kumamoto-castle"],
+      "featuredDestinationIds": [
+        "kumamoto-castle",
+        "kumamoto-city-museum",
+        "kumamoto-city-zoo-botanical-gardens"
+      ],
       "nearbyDestinationIds": [
         "fukuoka-city",
         "kitakyushu-city",
         "dazaifu-city"
+      ]
+    }
+  },
+  {
+    "id": "kumamoto-city-museum",
+    "name": "Kumamoto City Museum",
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-zoo-botanical-gardens"
+      ]
+    }
+  },
+  {
+    "id": "kumamoto-city-zoo-botanical-gardens",
+    "name": "Kumamoto City Zoological and Botanical Gardens",
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-museum"
       ]
     }
   },
@@ -8287,12 +8777,31 @@
         "ohara-museum-of-art",
         "bikan-historical-quarter",
         "kojima-denim-street",
-        "kurashiki-museum-of-folkcraft"
+        "kurashiki-museum-of-folkcraft",
+        "kurashiki-ivy-square"
       ],
       "nearbyDestinationIds": [
         "hiroshima-city",
         "onomichi-city",
         "hatsukaichi-city"
+      ]
+    }
+  },
+  {
+    "id": "kurashiki-ivy-square",
+    "name": "Kurashiki Ivy Square",
+    "prefecture": "Okayama",
+    "region": "Chugoku",
+    "role": "poi",
+    "kind": "cultural",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kurashiki-city",
+      "nearbyDestinationIds": [
+        "ohara-museum-of-art",
+        "bikan-historical-quarter",
+        "kojima-denim-street",
+        "kurashiki-museum-of-folkcraft"
       ]
     }
   },
@@ -9966,11 +10475,28 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["miyazaki-city-phoenix-zoo"],
       "nearbyDestinationIds": [
         "fukuoka-city",
         "kitakyushu-city",
         "dazaifu-city"
+      ]
+    }
+  },
+  {
+    "id": "miyazaki-city-phoenix-zoo",
+    "name": "Miyazaki City Phoenix Zoo",
+    "prefecture": "Miyazaki",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "miyazaki-city",
+      "nearbyDestinationIds": [
+        "aoshima-island-miyazaki",
+        "heiwadai-park-miyazaki",
+        "miyazaki-jingu-shrine"
       ]
     }
   },
@@ -10063,6 +10589,24 @@
     "relationships": {
       "parentDestinationId": "atami-city",
       "nearbyDestinationIds": ["atami-city", "izu", "ito-city"]
+    }
+  },
+  {
+    "id": "moerenuma-park",
+    "name": "Moerenuma Park",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
     }
   },
   {
@@ -10333,6 +10877,24 @@
     }
   },
   {
+    "id": "mozu-hachimangu-shrine",
+    "name": "Mozu Hachimangu Shrine",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "nanshuji-temple"
+      ]
+    }
+  },
+  {
     "id": "mozufuruichi-kofun-osaka",
     "name": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan",
     "prefecture": "Osaka",
@@ -10561,6 +11123,24 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "myokokuji-temple",
+    "name": "Myokokuji Temple",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "mozu-hachimangu-shrine"
+      ]
+    }
   },
   {
     "id": "nabana-no-sato",
@@ -11164,6 +11744,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "kobe-city"
+    }
+  },
+  {
+    "id": "nanshuji-temple",
+    "name": "Nanshuji Temple",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "mozu-hachimangu-shrine"
+      ]
     }
   },
   {
@@ -12215,6 +12813,23 @@
     }
   },
   {
+    "id": "nunobiki-windy-plateau",
+    "name": "Nunobiki Windy Plateau",
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "koriyama-city",
+      "nearbyDestinationIds": [
+        "koriyama-city-museum-of-art",
+        "kaiseizan-park-and-kaiseizan-daijingu",
+        "koriyama-fureai-science-museum-space-park"
+      ]
+    }
+  },
+  {
     "id": "nyuto-onsen-akita",
     "name": "Nyuto Onsen",
     "prefecture": "Akita",
@@ -12600,12 +13215,32 @@
         "okayama-castle",
         "kibitsu-shrine",
         "hayashibara-museum-of-art",
-        "orient-museum"
+        "orient-museum",
+        "okayama-prefectural-museum",
+        "ikeda-zoo"
       ],
       "nearbyDestinationIds": [
         "hiroshima-city",
         "onomichi-city",
         "hatsukaichi-city"
+      ]
+    }
+  },
+  {
+    "id": "okayama-prefectural-museum",
+    "name": "Okayama Prefectural Museum",
+    "prefecture": "Okayama",
+    "region": "Chugoku",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "okayama-city",
+      "nearbyDestinationIds": [
+        "korakuen-okayama",
+        "okayama-castle",
+        "kibitsu-shrine",
+        "hayashibara-museum-of-art"
       ]
     }
   },
@@ -12734,6 +13369,42 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "koya-town"
+    }
+  },
+  {
+    "id": "okurayama-ski-jump-stadium-and-sapporo-winter-sports-museum",
+    "name": "Okurayama Ski Jump Stadium and Sapporo Winter Sports Museum",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    }
+  },
+  {
+    "id": "old-sakai-lighthouse",
+    "name": "Old Sakai Lighthouse",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "mozu-hachimangu-shrine"
+      ]
     }
   },
   {
@@ -13132,10 +13803,30 @@
         "tenjinbashi-suji-shopping-street",
         "osaka-station-city",
         "nakanoshima-museum-art-osaka",
-        "the-national-museum-of-art-osaka"
+        "the-national-museum-of-art-osaka",
+        "osaka-museum-of-history",
+        "osaka-science-museum"
       ],
       "nearbyDestinationIds": ["kyoto-city", "uji-city", "miyazu-city"],
       "relatedDestinationIds": ["fukuoka-city"]
+    }
+  },
+  {
+    "id": "osaka-museum-of-history",
+    "name": "Osaka Museum of History",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
     }
   },
   {
@@ -13148,6 +13839,42 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "osaka-city"
+    }
+  },
+  {
+    "id": "osaka-museum-of-natural-history",
+    "name": "Osaka Museum of Natural History",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    }
+  },
+  {
+    "id": "osaka-science-museum",
+    "name": "Osaka Science Museum",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
     }
   },
   {
@@ -13360,6 +14087,23 @@
     "relationships": {
       "parentDestinationId": "otaru-city",
       "nearbyDestinationIds": ["otaru-city", "sakaimachi-street", "otaru-canal"]
+    }
+  },
+  {
+    "id": "otokoyama-sake-museum",
+    "name": "Otokoyama Sake Brewery Museum",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "asahikawa-city",
+      "nearbyDestinationIds": [
+        "asahiyama-zoo",
+        "ueno-farm",
+        "asahikawa-city-museum"
+      ]
     }
   },
   {
@@ -14161,7 +14905,7 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["daisen-park", "hamadera-park"],
       "nearbyDestinationIds": ["osaka-city", "nara-city"]
     }
   },
@@ -14435,7 +15179,9 @@
         "sapporo-beer-museum",
         "sapporo-clock-tower",
         "hokkaido-jingu",
-        "susukino"
+        "susukino",
+        "shiroi-koibito-park",
+        "moerenuma-park"
       ],
       "nearbyDestinationIds": ["otaru-city", "hakodate-city", "asahikawa-city"]
     }
@@ -14450,6 +15196,24 @@
     "status": "beta",
     "relationships": {
       "parentDestinationId": "sapporo-city"
+    }
+  },
+  {
+    "id": "sapporo-maruyama-zoo",
+    "name": "Sapporo Maruyama Zoo",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
     }
   },
   {
@@ -15283,7 +16047,8 @@
     "relationships": {
       "featuredDestinationIds": [
         "karato-market-shimonoseki",
-        "tsunoshima-bridge-yamaguchi"
+        "tsunoshima-bridge-yamaguchi",
+        "kaikyokan"
       ],
       "nearbyDestinationIds": [
         "hiroshima-city",
@@ -15684,6 +16449,24 @@
     "status": "verified",
     "relationships": {
       "gatewayHubId": "abashiri-city"
+    }
+  },
+  {
+    "id": "shiroi-koibito-park",
+    "name": "Shiroi Koibito Park",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "amusement_park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
     }
   },
   {
@@ -16820,6 +17603,24 @@
     "relationships": {}
   },
   {
+    "id": "takino-suzuran-hillside-national-park",
+    "name": "Takino Suzuran Hillside National Park",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    }
+  },
+  {
     "id": "takkoku-no-iwa",
     "name": "Takkoku-no-Iwa",
     "prefecture": "Iwate",
@@ -17011,6 +17812,24 @@
     }
   },
   {
+    "id": "tegarayama-central-park",
+    "name": "Tegarayama Central Park",
+    "prefecture": "Hyogo",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "himeji-city",
+      "nearbyDestinationIds": [
+        "himeji-castle",
+        "koko-en-garden",
+        "engyo-ji-mount-shosha",
+        "himeji-city-museum-of-art"
+      ]
+    }
+  },
+  {
     "id": "tempozan-ferris-wheel",
     "name": "Tempozan Ferris Wheel",
     "prefecture": "Osaka",
@@ -17125,6 +17944,24 @@
     "status": "beta",
     "relationships": {
       "parentDestinationId": "uwajima-city"
+    }
+  },
+  {
+    "id": "terukuni-shrine",
+    "name": "Terukuni Shrine",
+    "prefecture": "Kagoshima",
+    "region": "Kyushu",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kagoshima-city",
+      "nearbyDestinationIds": [
+        "sakurajima-volcano-kagoshima",
+        "sengan-en-garden-kagoshima",
+        "kagoshima-city-aquarium",
+        "kagoshima-castle"
+      ]
     }
   },
   {
@@ -18239,6 +19076,24 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "tsuruhashi-korea-town",
+    "name": "Tsuruhashi Korea Town",
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "role": "poi",
+    "kind": "district",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    }
   },
   {
     "id": "tsuruma-park",

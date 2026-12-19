@@ -1,0 +1,267 @@
+{
+  "id": "nunobiki-windy-plateau",
+  "name": "Nunobiki Windy Plateau",
+  "nameJa": "布引高原",
+  "aliases": ["布引高原"],
+  "prefecture": "Fukushima",
+  "region": "Tohoku",
+  "kind": "viewpoint",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Fukushima:koriyama",
+  "coordinates": {
+    "lat": 37.334444444,
+    "lng": 140.046638888
+  },
+  "categories": ["Viewpoint", "Photography", "Walking"],
+  "tags": [
+    "Nunobiki Windy Plateau",
+    "布引高原",
+    "Koriyama City",
+    "郡山市",
+    "Fukushima",
+    "Viewpoint",
+    "Photography",
+    "Walking"
+  ],
+  "description": "Nunobiki Windy Plateau is a viewpoint in Koriyama City, Fukushima, Japan.",
+  "highlights": [
+    "Views at Nunobiki Windy Plateau",
+    "Photo stop in Koriyama City",
+    "Check the official website for hours and access"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nunobiki Windy Plateau before planning a visit.",
+  "notesJa": "布引高原の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "content": {
+    "en": {
+      "name": "Nunobiki Windy Plateau",
+      "description": "Nunobiki Windy Plateau is a viewpoint in Koriyama City, Fukushima, Japan.",
+      "highlights": [
+        "Views at Nunobiki Windy Plateau",
+        "Photo stop in Koriyama City",
+        "Check the official website for hours and access"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nunobiki Windy Plateau before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "布引高原",
+      "description": "布引高原（ぬのびきこうげん）とは、郡山市内の西部、猪苗代湖南側に広がる会津布引山（標高1081m）を中心とした標高約1080mの台地状の高原である。",
+      "highlights": [
+        "布引高原からの展望",
+        "郡山市の撮影スポット",
+        "公式サイトで時間・アクセスを確認"
+      ],
+      "notes": "布引高原の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.koriyama.lg.jp/soshiki/144/3089.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/37/NunobikiKogen.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/NunobikiKogen.jpg",
+  "heroImageSubject": {
+    "en": "Nunobiki Windy Plateau",
+    "ja": "布引高原"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "BehBeh, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NunobikiKogen.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.8,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nunobiki Windy Plateau; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nunobiki Windy Plateau and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Koriyama City page presents 郡山布引風の高原 (Nunobiki Windy Plateau) as an open public plateau/viewpoint area; optional parking and facilities are separate.",
+    "sourceUrls": ["https://www.city.koriyama.lg.jp/soshiki/144/3089.html"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "koriyama-city",
+    "nearbyDestinationIds": [
+      "koriyama-city-museum-of-art",
+      "kaiseizan-park-and-kaiseizan-daijingu",
+      "koriyama-fureai-science-museum-space-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Nunobiki Windy Plateau in Koriyama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.koriyama.lg.jp/",
+        "title": "Nunobiki Windy Plateau official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E9%AB%98%E5%8E%9F",
+        "title": "Japanese Wikipedia: 布引高原",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.koriyama.lg.jp/",
+          "title": "Nunobiki Windy Plateau official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E9%AB%98%E5%8E%9F",
+          "title": "Japanese Wikipedia: 布引高原",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.koriyama.lg.jp/",
+          "title": "Nunobiki Windy Plateau official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E9%AB%98%E5%8E%9F",
+          "title": "Japanese Wikipedia: 布引高原",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.koriyama.lg.jp/",
+          "title": "Nunobiki Windy Plateau official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E9%AB%98%E5%8E%9F",
+          "title": "Japanese Wikipedia: 布引高原",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.koriyama.lg.jp/",
+          "title": "Nunobiki Windy Plateau official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.koriyama.lg.jp/",
+          "title": "Nunobiki Windy Plateau official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E9%AB%98%E5%8E%9F",
+          "title": "Japanese Wikipedia: 布引高原",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E9%AB%98%E5%8E%9F",
+          "title": "Japanese Wikipedia: 布引高原",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

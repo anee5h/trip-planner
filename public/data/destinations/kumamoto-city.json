@@ -54,7 +54,11 @@
     }
   ],
   "relationships": {
-    "featuredDestinationIds": ["kumamoto-castle"],
+    "featuredDestinationIds": [
+      "kumamoto-castle",
+      "kumamoto-city-museum",
+      "kumamoto-city-zoo-botanical-gardens"
+    ],
     "nearbyDestinationIds": ["fukuoka-city", "kitakyushu-city", "dazaifu-city"]
   },
   "walkingIntensity": "high",
@@ -69,9 +73,9 @@
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-08-04",
-    "reviewedAt": "2026-08-04",
-    "reviewedBy": "Kyushu Regional Editorial Batch",
+    "checkedAt": "2026-12-19",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
     "sources": [
       {
         "type": "wikipedia",
@@ -85,7 +89,7 @@
         {
           "type": "calculated",
           "url": "catalogue-model://kai-89",
-          "title": "hub-window-model-v1; hub exploration window: importance major, 3 children, metro=false",
+          "title": "hub-window-model-v1; hub exploration window: importance major, 8 children, metro=false",
           "accessedAt": "2026-08-14"
         }
       ],
@@ -105,7 +109,8 @@
           "accessedAt": "2026-08-14"
         }
       ]
-    }
+    },
+    "changeSummary": "KAI-565: added city-coverage places and refreshed featured sights for Kumamoto City."
   },
   "openingHours": "No fixed opening hours (city area)",
   "openingHoursJa": "営業時間の設定なし（市内エリア）",
@@ -135,7 +140,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance major, 3 children, metro=false"
+    "basis": "hub exploration window: importance major, 8 children, metro=false"
   },
   "comfortMetadata": {
     "method": "model",

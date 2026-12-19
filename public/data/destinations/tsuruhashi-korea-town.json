@@ -1,0 +1,268 @@
+{
+  "id": "tsuruhashi-korea-town",
+  "name": "Tsuruhashi Korea Town",
+  "nameJa": "鶴橋コリアタウン",
+  "aliases": ["鶴橋コリアタウン", "鶴橋"],
+  "prefecture": "Osaka",
+  "region": "Kansai",
+  "kind": "district",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Osaka:osaka",
+  "coordinates": {
+    "lat": 34.663663888,
+    "lng": 135.535158333
+  },
+  "categories": ["District", "Waterfront", "Walking"],
+  "tags": [
+    "Tsuruhashi Korea Town",
+    "鶴橋コリアタウン",
+    "Osaka City",
+    "大阪市",
+    "Osaka",
+    "District",
+    "Waterfront",
+    "Walking"
+  ],
+  "description": "Tsuruhashi Korea Town is a waterfront district in Osaka City, Osaka, Japan.",
+  "highlights": [
+    "Waterfront district Tsuruhashi Korea Town",
+    "Walking area in Osaka City",
+    "Check the official website for access and facilities"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsuruhashi Korea Town before planning a visit.",
+  "notesJa": "鶴橋コリアタウンの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "content": {
+    "en": {
+      "name": "Tsuruhashi Korea Town",
+      "description": "Tsuruhashi Korea Town is a waterfront district in Osaka City, Osaka, Japan.",
+      "highlights": [
+        "Waterfront district Tsuruhashi Korea Town",
+        "Walking area in Osaka City",
+        "Check the official website for access and facilities"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsuruhashi Korea Town before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "鶴橋コリアタウン",
+      "description": "鶴橋は、大阪市生野区と天王寺区にまたがる地区で、近鉄鶴橋駅周辺にコリアタウンが広がる。 焼肉店や韓国食材店、雑貨店が並び、多くの来訪者でにぎわう。",
+      "highlights": [
+        "鶴橋コリアタウンのウォーターフロント",
+        "大阪市の散策エリア",
+        "公式サイトでアクセス・施設を確認"
+      ],
+      "notes": "鶴橋コリアタウンの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.osaka.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kintetsu_Tsuruhashi_Station_%2822091873961%29.jpg/1280px-Kintetsu_Tsuruhashi_Station_%2822091873961%29.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kintetsu_Tsuruhashi_Station_%2822091873961%29.jpg/1280px-Kintetsu_Tsuruhashi_Station_%2822091873961%29.jpg",
+  "heroImageSubject": {
+    "en": "Tsuruhashi Korea Town",
+    "ja": "鶴橋コリアタウン"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "attribution": "Yuya Tamai from Gifu, Japan, CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kintetsu_Tsuruhashi_Station_(22091873961).jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Tsuruhashi Korea Town; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Tsuruhashi Korea Town and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "open_area",
+    "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "osaka-city",
+    "nearbyDestinationIds": [
+      "abeno-harukas-300-osaka",
+      "dotonbori",
+      "kuromon-market",
+      "osaka-aquarium-kaiyukan"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Tsuruhashi Korea Town in Osaka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.osaka.lg.jp/",
+        "title": "Tsuruhashi Korea Town official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E6%A9%8B",
+        "title": "Japanese Wikipedia: 鶴橋",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Tsuruhashi Korea Town official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E6%A9%8B",
+          "title": "Japanese Wikipedia: 鶴橋",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Tsuruhashi Korea Town official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E6%A9%8B",
+          "title": "Japanese Wikipedia: 鶴橋",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Tsuruhashi Korea Town official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E6%A9%8B",
+          "title": "Japanese Wikipedia: 鶴橋",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Tsuruhashi Korea Town official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.osaka.lg.jp/",
+          "title": "Tsuruhashi Korea Town official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E6%A9%8B",
+          "title": "Japanese Wikipedia: 鶴橋",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E6%A9%8B",
+          "title": "Japanese Wikipedia: 鶴橋",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

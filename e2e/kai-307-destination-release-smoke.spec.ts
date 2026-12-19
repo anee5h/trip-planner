@@ -1393,6 +1393,66 @@ for (const [ticket, id, name, description] of [
     "Port of Nagoya Public Aquarium",
     /public aquarium in Minato-ku, Nagoya/,
   ],
+  [
+    "KAI-565",
+    "daisen-park",
+    "Daisen Park",
+    /Daisen Park is a public park in Sakai City/,
+  ],
+  [
+    "KAI-565",
+    "kaikyokan",
+    "Kaikyokan (Shimonoseki Marine Science Museum)",
+    /Kaikyokan .* is an aquarium in Shimonoseki City/,
+  ],
+  [
+    "KAI-565",
+    "himeji-central-park",
+    "Himeji Central Park",
+    /Himeji Central Park is an amusement park in Himeji City/,
+  ],
+  [
+    "KAI-565",
+    "kids-plaza-osaka",
+    "Kids Plaza Osaka",
+    /Kids Plaza Osaka is a museum in Osaka City/,
+  ],
+  [
+    "KAI-565",
+    "terukuni-shrine",
+    "Terukuni Shrine",
+    /Terukuni Shrine is a shrine in Kagoshima City/,
+  ],
+  [
+    "KAI-565",
+    "ishin-furusato-museum",
+    "Ishin Furusato Museum",
+    /Ishin Furusato Museum is a museum in Kagoshima City/,
+  ],
+  [
+    "KAI-565",
+    "moerenuma-park",
+    "Moerenuma Park",
+    /Moerenuma Park is a public park in Sapporo City/,
+  ],
+  [
+    "KAI-565",
+    "koriyama-fureai-science-museum-space-park",
+    "Koriyama Fureai Science Museum Space Park",
+    /Koriyama Fureai Science Museum Space Park is a museum in Koriyama City/,
+  ],
+  [
+    "KAI-565",
+    "akita-city-red-brick-museum",
+    "Akita City Red Brick Museum (Akarenga-kan)",
+    /Akita City Red Brick Museum .* is a museum in Akita City/,
+  ],
+  [
+    "KAI-565",
+    "hanamiyama-park",
+    "Hanamiyama Park",
+    /Hanamiyama Park is a public park in Fukushima City/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

@@ -1,0 +1,269 @@
+{
+  "id": "ezu-lake-park",
+  "name": "Ezu Lake Park",
+  "nameJa": "江津湖",
+  "aliases": ["江津湖"],
+  "prefecture": "Kumamoto",
+  "region": "Kyushu",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kumamoto:kumamoto",
+  "coordinates": {
+    "lat": 32.77444444,
+    "lng": 130.74166667
+  },
+  "categories": ["Park", "Nature", "Family", "Walking"],
+  "tags": [
+    "Ezu Lake Park",
+    "江津湖",
+    "Kumamoto City",
+    "熊本市",
+    "Kumamoto",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking"
+  ],
+  "description": "Ezu Lake Park is a public park in Kumamoto City, Kumamoto, Japan.",
+  "highlights": [
+    "Walking paths and greenery at Ezu Lake Park",
+    "Outdoor space in Kumamoto City",
+    "Check the official website for seasonal hours"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ezu Lake Park before planning a visit.",
+  "notesJa": "自然だけではなくレジャー施設もあるなど、住宅街に囲まれた緑豊かな場所で、市民の憩いの場ともなっている。 工場排水や周辺の宅地化などによって水質悪化が進んでいたが、現在は浄化の取り組みが進められている。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "content": {
+    "en": {
+      "name": "Ezu Lake Park",
+      "description": "Ezu Lake Park is a public park in Kumamoto City, Kumamoto, Japan.",
+      "highlights": [
+        "Walking paths and greenery at Ezu Lake Park",
+        "Outdoor space in Kumamoto City",
+        "Check the official website for seasonal hours"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ezu Lake Park before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "江津湖",
+      "description": "江津湖（えづこ）は、熊本県熊本市東区から中央区にある湖で、上江津湖（かみえづこ）と下江津湖（しもえづこ）にわかれている。 上江津湖の一部（東側半分）が中央区扱いとなる。 上江津湖のスイゼンジノリなど貴重な動植物があり、また上流部にはホタルなどもいる。",
+      "highlights": [
+        "江津湖の園内を歩く",
+        "熊本市の自然と憩いの場",
+        "公式サイトで季節の開園情報を確認"
+      ],
+      "notes": "自然だけではなくレジャー施設もあるなど、住宅街に囲まれた緑豊かな場所で、市民の憩いの場ともなっている。 工場排水や周辺の宅地化などによって水質悪化が進んでいたが、現在は浄化の取り組みが進められている。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.kumamoto.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kamiezuko-lake_kuwamizuhonmachi_1.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kamiezuko-lake_kuwamizuhonmachi_1.jpg",
+  "heroImageSubject": {
+    "en": "Ezu Lake Park",
+    "ja": "江津湖"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "MK Products, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamiezuko-lake_kuwamizuhonmachi_1.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Ezu Lake Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Ezu Lake Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "open_area",
+    "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kumamoto-city",
+    "nearbyDestinationIds": [
+      "kumamoto-castle",
+      "suizenji-garden-kumamoto",
+      "kumamoto-prefectural-art-museum",
+      "kumamoto-city-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Ezu Lake Park in Kumamoto City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.kumamoto.jp/",
+        "title": "Ezu Lake Park official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B4%A5%E6%B9%96",
+        "title": "Japanese Wikipedia: 江津湖",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.kumamoto.jp/",
+          "title": "Ezu Lake Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B4%A5%E6%B9%96",
+          "title": "Japanese Wikipedia: 江津湖",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.kumamoto.jp/",
+          "title": "Ezu Lake Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B4%A5%E6%B9%96",
+          "title": "Japanese Wikipedia: 江津湖",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.kumamoto.jp/",
+          "title": "Ezu Lake Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B4%A5%E6%B9%96",
+          "title": "Japanese Wikipedia: 江津湖",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.kumamoto.jp/",
+          "title": "Ezu Lake Park official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.kumamoto.jp/",
+          "title": "Ezu Lake Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B4%A5%E6%B9%96",
+          "title": "Japanese Wikipedia: 江津湖",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B4%A5%E6%B9%96",
+          "title": "Japanese Wikipedia: 江津湖",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

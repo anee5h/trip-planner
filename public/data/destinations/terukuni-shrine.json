@@ -1,0 +1,304 @@
+{
+  "id": "terukuni-shrine",
+  "name": "Terukuni Shrine",
+  "nameJa": "照国神社",
+  "aliases": ["照国神社"],
+  "prefecture": "Kagoshima",
+  "region": "Kyushu",
+  "kind": "shrine",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kagoshima:kagoshima",
+  "coordinates": {
+    "lat": 31.59480556,
+    "lng": 130.55008333
+  },
+  "categories": ["Shrine", "History", "Culture"],
+  "tags": [
+    "Terukuni Shrine",
+    "照国神社",
+    "Kagoshima City",
+    "鹿児島市",
+    "Kagoshima",
+    "Shrine",
+    "History",
+    "Culture"
+  ],
+  "description": "Terukuni Shrine is a shrine in Kagoshima City, Kagoshima, Japan.",
+  "highlights": [
+    "Shrine grounds and history at Terukuni Shrine",
+    "Quiet visit in Kagoshima City",
+    "Check the official website for seasonal events"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Terukuni Shrine before planning a visit.",
+  "notesJa": "照国神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "content": {
+    "en": {
+      "name": "Terukuni Shrine",
+      "description": "Terukuni Shrine is a shrine in Kagoshima City, Kagoshima, Japan.",
+      "highlights": [
+        "Shrine grounds and history at Terukuni Shrine",
+        "Quiet visit in Kagoshima City",
+        "Check the official website for seasonal events"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Terukuni Shrine before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "照国神社",
+      "description": "照国神社（てるくにじんじゃ）は、鹿児島県鹿児島市照国町にある神社。 旧社格は別格官幣社。 江戸時代後期から明治時代初期に流行した藩祖を祀った神社のひとつ。",
+      "highlights": [
+        "照国神社の社殿と由緒",
+        "鹿児島市の静かな参拝スポット",
+        "公式サイトで季節の行事を確認"
+      ],
+      "notes": "照国神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "http://www.terukunijinja.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/51/Terukuni_Shrine_Torii.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Terukuni_Shrine_Torii.jpg",
+  "heroImageSubject": {
+    "en": "Terukuni Shrine",
+    "ja": "照国神社"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "鹿児島市, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terukuni_Shrine_Torii.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Terukuni Shrine; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Terukuni Shrine and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Terukuni Shrine site describes the shrine precinct as open for worship; optional prayers, amulets and events are separate.",
+    "sourceUrls": ["http://www.terukunijinja.jp/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kagoshima-city",
+    "nearbyDestinationIds": [
+      "sakurajima-volcano-kagoshima",
+      "sengan-en-garden-kagoshima",
+      "kagoshima-city-aquarium",
+      "kagoshima-castle"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Terukuni Shrine in Kagoshima City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://www.terukunijinja.jp/",
+        "title": "Terukuni Shrine official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+        "title": "Japanese Wikipedia: 照国神社",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Terukuni_shrine",
+        "title": "English Wikipedia: Terukuni shrine",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://www.terukunijinja.jp/",
+          "title": "Terukuni Shrine official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 照国神社",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Terukuni_shrine",
+          "title": "English Wikipedia: Terukuni shrine",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://www.terukunijinja.jp/",
+          "title": "Terukuni Shrine official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 照国神社",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Terukuni_shrine",
+          "title": "English Wikipedia: Terukuni shrine",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://www.terukunijinja.jp/",
+          "title": "Terukuni Shrine official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 照国神社",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Terukuni_shrine",
+          "title": "English Wikipedia: Terukuni shrine",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://www.terukunijinja.jp/",
+          "title": "Terukuni Shrine official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://www.terukunijinja.jp/",
+          "title": "Terukuni Shrine official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 照国神社",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Terukuni_shrine",
+          "title": "English Wikipedia: Terukuni shrine",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 照国神社",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Terukuni_shrine",
+          "title": "English Wikipedia: Terukuni shrine",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

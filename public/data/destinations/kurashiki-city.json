@@ -53,7 +53,8 @@
       "ohara-museum-of-art",
       "bikan-historical-quarter",
       "kojima-denim-street",
-      "kurashiki-museum-of-folkcraft"
+      "kurashiki-museum-of-folkcraft",
+      "kurashiki-ivy-square"
     ],
     "nearbyDestinationIds": [
       "hiroshima-city",
@@ -86,7 +87,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance major, 4 children, metro=false"
+    "basis": "hub exploration window: importance major, 5 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",

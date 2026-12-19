@@ -1,0 +1,304 @@
+{
+  "id": "mozu-hachimangu-shrine",
+  "name": "Mozu Hachimangu Shrine",
+  "nameJa": "百舌鳥八幡宮",
+  "aliases": ["百舌鳥八幡宮"],
+  "prefecture": "Osaka",
+  "region": "Kansai",
+  "kind": "shrine",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Osaka:sakai",
+  "coordinates": {
+    "lat": 34.55413889,
+    "lng": 135.49472222
+  },
+  "categories": ["Shrine", "History", "Culture"],
+  "tags": [
+    "Mozu Hachimangu Shrine",
+    "百舌鳥八幡宮",
+    "Sakai City",
+    "堺市",
+    "Osaka",
+    "Shrine",
+    "History",
+    "Culture"
+  ],
+  "description": "Mozu Hachimangu Shrine is a shrine in Sakai City, Osaka, Japan.",
+  "highlights": [
+    "Shrine grounds and history at Mozu Hachimangu Shrine",
+    "Quiet visit in Sakai City",
+    "Check the official website for seasonal events"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Mozu Hachimangu Shrine before planning a visit.",
+  "notesJa": "百舌鳥八幡宮の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "content": {
+    "en": {
+      "name": "Mozu Hachimangu Shrine",
+      "description": "Mozu Hachimangu Shrine is a shrine in Sakai City, Osaka, Japan.",
+      "highlights": [
+        "Shrine grounds and history at Mozu Hachimangu Shrine",
+        "Quiet visit in Sakai City",
+        "Check the official website for seasonal events"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Mozu Hachimangu Shrine before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "百舌鳥八幡宮",
+      "description": "百舌鳥八幡宮（もずはちまんぐう）は、大阪府堺市北区百舌鳥赤畑町にある神社。 旧社格は府社。 約1万坪の境内の中には大阪府の天然記念物に指定されている樹齢約800年の巨大なクスが茂る。",
+      "highlights": [
+        "百舌鳥八幡宮の社殿と由緒",
+        "堺市の静かな参拝スポット",
+        "公式サイトで季節の行事を確認"
+      ],
+      "notes": "百舌鳥八幡宮の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.mozu8.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mozu-hachimangu1.jpg/1280px-Mozu-hachimangu1.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mozu-hachimangu1.jpg/1280px-Mozu-hachimangu1.jpg",
+  "heroImageSubject": {
+    "en": "Mozu Hachimangu Shrine",
+    "ja": "百舌鳥八幡宮"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "KENPEI, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mozu-hachimangu1.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Mozu Hachimangu Shrine; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Mozu Hachimangu Shrine and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Osaka Convention & Tourism Bureau page for Mozu Hachimangu states 参拝は24時間可能 (worship possible 24 hours) and describes the shrine precinct as open to worshippers; optional prayers, amulets and events are separate.",
+    "sourceUrls": ["https://osaka-info.jp/spot/mozuhachimangu/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "sakai-city",
+    "nearbyDestinationIds": [
+      "mozufuruichi-kofun-osaka",
+      "sakai-city-museum",
+      "daisen-park",
+      "nanshuji-temple"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Mozu Hachimangu Shrine in Sakai City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.sakai.lg.jp/",
+        "title": "Mozu Hachimangu Shrine official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E8%88%8C%E9%B3%A5%E5%85%AB%E5%B9%A1%E5%AE%AE",
+        "title": "Japanese Wikipedia: 百舌鳥八幡宮",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bicycle_museum",
+        "title": "English Wikipedia: Bicycle museum",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Mozu Hachimangu Shrine official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E8%88%8C%E9%B3%A5%E5%85%AB%E5%B9%A1%E5%AE%AE",
+          "title": "Japanese Wikipedia: 百舌鳥八幡宮",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bicycle_museum",
+          "title": "English Wikipedia: Bicycle museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Mozu Hachimangu Shrine official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E8%88%8C%E9%B3%A5%E5%85%AB%E5%B9%A1%E5%AE%AE",
+          "title": "Japanese Wikipedia: 百舌鳥八幡宮",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bicycle_museum",
+          "title": "English Wikipedia: Bicycle museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Mozu Hachimangu Shrine official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E8%88%8C%E9%B3%A5%E5%85%AB%E5%B9%A1%E5%AE%AE",
+          "title": "Japanese Wikipedia: 百舌鳥八幡宮",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bicycle_museum",
+          "title": "English Wikipedia: Bicycle museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Mozu Hachimangu Shrine official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/",
+          "title": "Mozu Hachimangu Shrine official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E8%88%8C%E9%B3%A5%E5%85%AB%E5%B9%A1%E5%AE%AE",
+          "title": "Japanese Wikipedia: 百舌鳥八幡宮",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bicycle_museum",
+          "title": "English Wikipedia: Bicycle museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E8%88%8C%E9%B3%A5%E5%85%AB%E5%B9%A1%E5%AE%AE",
+          "title": "Japanese Wikipedia: 百舌鳥八幡宮",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bicycle_museum",
+          "title": "English Wikipedia: Bicycle museum",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

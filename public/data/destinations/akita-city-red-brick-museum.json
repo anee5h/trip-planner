@@ -1,0 +1,267 @@
+{
+  "id": "akita-city-red-brick-museum",
+  "name": "Akita City Red Brick Museum (Akarenga-kan)",
+  "nameJa": "秋田市立赤れんが郷土館",
+  "aliases": ["秋田市立赤れんが郷土館"],
+  "prefecture": "Akita",
+  "region": "Tohoku",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Akita:akita",
+  "coordinates": {
+    "lat": 39.71668889,
+    "lng": 140.11564444
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Akita City Red Brick Museum (Akarenga-kan)",
+    "秋田市立赤れんが郷土館",
+    "Akita City",
+    "秋田市",
+    "Akita",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Akita City Red Brick Museum (Akarenga-kan) is a museum in Akita City, Akita, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Akita City Red Brick Museum (Akarenga-kan)",
+    "Indoor visit option in Akita City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Akita City Red Brick Museum (Akarenga-kan) before planning a visit.",
+  "notesJa": "秋田市立赤れんが郷土館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "content": {
+    "en": {
+      "name": "Akita City Red Brick Museum (Akarenga-kan)",
+      "description": "Akita City Red Brick Museum (Akarenga-kan) is a museum in Akita City, Akita, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Akita City Red Brick Museum (Akarenga-kan)",
+        "Indoor visit option in Akita City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Akita City Red Brick Museum (Akarenga-kan) before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "秋田市立赤れんが郷土館",
+      "description": "秋田市立赤れんが郷土館は、秋田県秋田市にある市立の郷土史料館・美術館である。 旧秋田銀行本店として1912年に完成した赤れんが館をメイン施設としている。",
+      "highlights": [
+        "秋田市立赤れんが郷土館の展示と地域文化",
+        "秋田市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "秋田市立赤れんが郷土館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.akita.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Akarenga-kan_Museum_in_Akita_20190707a.jpg/1280px-Akarenga-kan_Museum_in_Akita_20190707a.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Akarenga-kan_Museum_in_Akita_20190707a.jpg/1280px-Akarenga-kan_Museum_in_Akita_20190707a.jpg",
+  "heroImageSubject": {
+    "en": "Akita City Red Brick Museum (Akarenga-kan)",
+    "ja": "秋田市立赤れんが郷土館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "掬茶, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akarenga-kan_Museum_in_Akita_20190707a.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Akita City Red Brick Museum (Akarenga-kan); check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Akita City Red Brick Museum (Akarenga-kan) and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 310,
+      "max": 310
+    },
+    "scope": "general_entry",
+    "basis": "Official Akita City Akarenga-kan Museum guidance: 観覧料 310円 (adult 310 yen; high school and younger free; common ticket 370 yen).",
+    "sourceUrls": [
+      "https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003617/1002325.html"
+    ],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "akita-city",
+    "nearbyDestinationIds": ["akita-museum-of-art", "kubota-castle"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Akita City Red Brick Museum (Akarenga-kan) in Akita City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.akita.lg.jp/",
+        "title": "Akita City Red Brick Museum (Akarenga-kan) official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82%E7%AB%8B%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E9%83%B7%E5%9C%9F%E9%A4%A8",
+        "title": "Japanese Wikipedia: 秋田市立赤れんが郷土館",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.akita.lg.jp/",
+          "title": "Akita City Red Brick Museum (Akarenga-kan) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82%E7%AB%8B%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E9%83%B7%E5%9C%9F%E9%A4%A8",
+          "title": "Japanese Wikipedia: 秋田市立赤れんが郷土館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.akita.lg.jp/",
+          "title": "Akita City Red Brick Museum (Akarenga-kan) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82%E7%AB%8B%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E9%83%B7%E5%9C%9F%E9%A4%A8",
+          "title": "Japanese Wikipedia: 秋田市立赤れんが郷土館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.akita.lg.jp/",
+          "title": "Akita City Red Brick Museum (Akarenga-kan) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82%E7%AB%8B%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E9%83%B7%E5%9C%9F%E9%A4%A8",
+          "title": "Japanese Wikipedia: 秋田市立赤れんが郷土館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.akita.lg.jp/",
+          "title": "Akita City Red Brick Museum (Akarenga-kan) official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.akita.lg.jp/",
+          "title": "Akita City Red Brick Museum (Akarenga-kan) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82%E7%AB%8B%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E9%83%B7%E5%9C%9F%E9%A4%A8",
+          "title": "Japanese Wikipedia: 秋田市立赤れんが郷土館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82%E7%AB%8B%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E9%83%B7%E5%9C%9F%E9%A4%A8",
+          "title": "Japanese Wikipedia: 秋田市立赤れんが郷土館",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

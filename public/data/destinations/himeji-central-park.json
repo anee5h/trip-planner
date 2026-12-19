@@ -1,0 +1,307 @@
+{
+  "id": "himeji-central-park",
+  "name": "Himeji Central Park",
+  "nameJa": "姫路セントラルパーク",
+  "aliases": ["姫路セントラルパーク"],
+  "prefecture": "Hyogo",
+  "region": "Kansai",
+  "kind": "amusement_park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Hyogo:himeji",
+  "coordinates": {
+    "lat": 34.87125,
+    "lng": 134.76444444
+  },
+  "categories": ["Amusement Park", "Family", "Entertainment", "Photography"],
+  "tags": [
+    "Himeji Central Park",
+    "姫路セントラルパーク",
+    "Himeji City",
+    "姫路市",
+    "Hyogo",
+    "Amusement Park",
+    "Family",
+    "Entertainment",
+    "Photography"
+  ],
+  "description": "Himeji Central Park is an amusement park in Himeji City, Hyogo, Japan.",
+  "highlights": [
+    "Rides and attractions at Himeji Central Park",
+    "Family outing in Himeji City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Himeji Central Park before planning a visit.",
+  "notesJa": "姫路セントラルパークの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "content": {
+    "en": {
+      "name": "Himeji Central Park",
+      "description": "Himeji Central Park is an amusement park in Himeji City, Hyogo, Japan.",
+      "highlights": [
+        "Rides and attractions at Himeji Central Park",
+        "Family outing in Himeji City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Himeji Central Park before planning a visit.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "姫路セントラルパーク",
+      "description": "姫路セントラルパーク（ひめじセントラルパーク）は、兵庫県姫路市にあるサファリパーク形式の動物園と遊園地を併設した複合型レジャー施設。 近隣地域で放送されているCMや地元での愛称・略称は姫セン（ひめセン）。",
+      "highlights": [
+        "姫路セントラルパークのアトラクション",
+        "姫路市の家族向けスポット",
+        "公式サイトで時間・チケットを確認"
+      ],
+      "notes": "姫路セントラルパークの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.central-park.co.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Himeji_Central_Park_entrance.jpg/1280px-Himeji_Central_Park_entrance.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Himeji_Central_Park_entrance.jpg/1280px-Himeji_Central_Park_entrance.jpg",
+  "heroImageSubject": {
+    "en": "Himeji Central Park",
+    "ja": "姫路セントラルパーク"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "KishujiRapid, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himeji_Central_Park_entrance.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Himeji Central Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Himeji Central Park and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
+    "cost": {
+      "kind": "bounded",
+      "min": 4200,
+      "max": 4600
+    },
+    "scope": "general_entry",
+    "basis": "Official Himeji Central Park ticket page: adult park admission (park + safari) is priced by date at 4,200 / 4,400 / 4,600 yen; child and senior rates separate.",
+    "sourceUrls": ["https://www.central-park.co.jp/ticket/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "himeji-city",
+    "nearbyDestinationIds": [
+      "himeji-castle",
+      "koko-en-garden",
+      "engyo-ji-mount-shosha",
+      "himeji-city-museum-of-art"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Himeji Central Park in Himeji City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.central-park.co.jp/",
+        "title": "Himeji Central Park official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+        "title": "Japanese Wikipedia: 姫路セントラルパーク",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Himeji_Central_Park",
+        "title": "English Wikipedia: Himeji Central Park",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.central-park.co.jp/",
+          "title": "Himeji Central Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 姫路セントラルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Himeji_Central_Park",
+          "title": "English Wikipedia: Himeji Central Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.central-park.co.jp/",
+          "title": "Himeji Central Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 姫路セントラルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Himeji_Central_Park",
+          "title": "English Wikipedia: Himeji Central Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.central-park.co.jp/",
+          "title": "Himeji Central Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 姫路セントラルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Himeji_Central_Park",
+          "title": "English Wikipedia: Himeji Central Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.central-park.co.jp/",
+          "title": "Himeji Central Park official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.central-park.co.jp/",
+          "title": "Himeji Central Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 姫路セントラルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Himeji_Central_Park",
+          "title": "English Wikipedia: Himeji Central Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+          "title": "Japanese Wikipedia: 姫路セントラルパーク",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Himeji_Central_Park",
+          "title": "English Wikipedia: Himeji Central Park",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

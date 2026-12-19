@@ -1,0 +1,305 @@
+{
+  "id": "moerenuma-park",
+  "name": "Moerenuma Park",
+  "nameJa": "モエレ沼公園",
+  "aliases": ["モエレ沼公園"],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Hokkaido:sapporo",
+  "coordinates": {
+    "lat": 43.12447222,
+    "lng": 141.42991389
+  },
+  "categories": ["Park", "Nature", "Family", "Walking"],
+  "tags": [
+    "Moerenuma Park",
+    "モエレ沼公園",
+    "Sapporo City",
+    "札幌市",
+    "Hokkaido",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking"
+  ],
+  "description": "Moerenuma Park is a public park in Sapporo City, Hokkaido, Japan.",
+  "highlights": [
+    "Walking paths and greenery at Moerenuma Park",
+    "Outdoor space in Sapporo City",
+    "Check the official website for seasonal hours"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Moerenuma Park before planning a visit.",
+  "notesJa": "1982年（昭和57年）着工後、2005年（平成17年）にグランドオープン。 基本設計は彫刻家のイサム・ノグチが手がけ、「全体をひとつの彫刻作品とする」というコンセプトのもと造成が進められた。 広大な敷地に幾何学的形態を多用した施設が整然と配置されており、自然と芸術が融合した景観を楽しむことができる。 また、テニスコート、野球場、陸上競技場のスポーツ施設があり、冬には歩くスキーやモエレ山を利用したスキーやソリといったウィンタースポーツを楽しむこともできる。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "content": {
+    "en": {
+      "name": "Moerenuma Park",
+      "description": "Moerenuma Park is a public park in Sapporo City, Hokkaido, Japan.",
+      "highlights": [
+        "Walking paths and greenery at Moerenuma Park",
+        "Outdoor space in Sapporo City",
+        "Check the official website for seasonal hours"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Moerenuma Park before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "モエレ沼公園",
+      "description": "モエレ沼公園（モエレぬまこうえん）は、札幌市東区にある総合公園。 札幌市の市街地を公園や緑地の帯で包み込もうという「環状グリーンベルト構想」における北東部緑地ゾーンの拠点として計画された。 公園所在地の地名はかつては中沼町及び丘珠町の一部であったが、平成17年の町名整備により同名のモエレ沼公園となっている。",
+      "highlights": [
+        "モエレ沼公園の園内を歩く",
+        "札幌市の自然と憩いの場",
+        "公式サイトで季節の開園情報を確認"
+      ],
+      "notes": "1982年（昭和57年）着工後、2005年（平成17年）にグランドオープン。 基本設計は彫刻家のイサム・ノグチが手がけ、「全体をひとつの彫刻作品とする」というコンセプトのもと造成が進められた。 広大な敷地に幾何学的形態を多用した施設が整然と配置されており、自然と芸術が融合した景観を楽しむことができる。 また、テニスコート、野球場、陸上競技場のスポーツ施設があり、冬には歩くスキーやモエレ山を利用したスキーやソリといったウィンタースポーツを楽しむこともできる。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "http://moerenumapark.jp",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Moere02.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Moere02.jpg",
+  "heroImageSubject": {
+    "en": "Moerenuma Park",
+    "ja": "モエレ沼公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "もんもん at Japanese Wikipedia, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moere02.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Moerenuma Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Moerenuma Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Moerenuma Park site describes the park as public grounds open to visitors; optional rentals, programs and parking rules are separate.",
+    "sourceUrls": ["http://moerenumapark.jp"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "sapporo-city",
+    "nearbyDestinationIds": [
+      "former-hokkaido-government-office",
+      "hokkaido-jingu",
+      "hokkaido-museum-of-modern-art",
+      "maruyama-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-565: added Moerenuma Park in Sapporo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://moerenumapark.jp",
+        "title": "Moerenuma Park official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%A8%E3%83%AC%E6%B2%BC%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: モエレ沼公園",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moerenuma_Park",
+        "title": "English Wikipedia: Moerenuma Park",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://moerenumapark.jp",
+          "title": "Moerenuma Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%A8%E3%83%AC%E6%B2%BC%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: モエレ沼公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Moerenuma_Park",
+          "title": "English Wikipedia: Moerenuma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://moerenumapark.jp",
+          "title": "Moerenuma Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%A8%E3%83%AC%E6%B2%BC%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: モエレ沼公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Moerenuma_Park",
+          "title": "English Wikipedia: Moerenuma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://moerenumapark.jp",
+          "title": "Moerenuma Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%A8%E3%83%AC%E6%B2%BC%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: モエレ沼公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Moerenuma_Park",
+          "title": "English Wikipedia: Moerenuma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://moerenumapark.jp",
+          "title": "Moerenuma Park official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://moerenumapark.jp",
+          "title": "Moerenuma Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%A8%E3%83%AC%E6%B2%BC%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: モエレ沼公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Moerenuma_Park",
+          "title": "English Wikipedia: Moerenuma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%A8%E3%83%AC%E6%B2%BC%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: モエレ沼公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Moerenuma_Park",
+          "title": "English Wikipedia: Moerenuma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

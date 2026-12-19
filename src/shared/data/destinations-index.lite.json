@@ -805,7 +805,7 @@
     "walkingMin": 70,
     "indoorPercent": 35,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -864,7 +864,7 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": ["akita-city-red-brick-museum"]
     },
     "editorialLifecycle": "published"
   },
@@ -2211,7 +2211,7 @@
     "walkingMin": 360,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -2267,7 +2267,12 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": ["asahiyama-zoo", "ueno-farm"],
+      "featuredDestinationIds": [
+        "asahiyama-zoo",
+        "ueno-farm",
+        "asahikawa-city-museum",
+        "otokoyama-sake-museum"
+      ],
       "nearbyDestinationIds": [
         "biei-town",
         "sapporo-city",
@@ -9135,7 +9140,7 @@
     "walkingMin": 70,
     "indoorPercent": 35,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -9194,7 +9199,7 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": ["hanamiyama-park"]
     },
     "editorialLifecycle": "published"
   },
@@ -13829,7 +13834,11 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": ["himeji-castle"],
+      "featuredDestinationIds": [
+        "himeji-castle",
+        "himeji-city-museum-of-art",
+        "tegarayama-central-park"
+      ],
       "nearbyDestinationIds": ["kyoto-city", "osaka-city", "uji-city"]
     },
     "editorialLifecycle": "published"
@@ -14375,7 +14384,8 @@
         "mitaki-dera",
         "orizuru-tower",
         "okonomimura",
-        "hondori"
+        "hondori",
+        "hiroshima-city-museum-of-contemporary-art"
       ],
       "nearbyDestinationIds": [
         "onomichi-city",
@@ -18291,7 +18301,7 @@
     },
     "openingHours": "No fixed opening hours (city area)",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["terukuni-shrine", "ishin-furusato-museum"],
       "nearbyDestinationIds": [
         "fukuoka-city",
         "kitakyushu-city",
@@ -22317,7 +22327,7 @@
     },
     "openingHours": "No fixed opening hours (city area)",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["kokura-castle", "hiraodai-karst-plateau"],
       "nearbyDestinationIds": ["fukuoka-city", "dazaifu-city", "nagasaki-city"]
     },
     "editorialLifecycle": "published"
@@ -23797,7 +23807,7 @@
     "walkingMin": 70,
     "indoorPercent": 35,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -23856,7 +23866,10 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": [
+        "koriyama-city-museum-of-art",
+        "kaiseizan-park-and-kaiseizan-daijingu"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -24516,7 +24529,11 @@
     },
     "openingHours": "No fixed opening hours (city area)",
     "relationships": {
-      "featuredDestinationIds": ["kumamoto-castle"],
+      "featuredDestinationIds": [
+        "kumamoto-castle",
+        "kumamoto-city-museum",
+        "kumamoto-city-zoo-botanical-gardens"
+      ],
       "nearbyDestinationIds": [
         "fukuoka-city",
         "kitakyushu-city",
@@ -24735,7 +24752,8 @@
         "ohara-museum-of-art",
         "bikan-historical-quarter",
         "kojima-denim-street",
-        "kurashiki-museum-of-folkcraft"
+        "kurashiki-museum-of-folkcraft",
+        "kurashiki-ivy-square"
       ],
       "nearbyDestinationIds": [
         "hiroshima-city",
@@ -29528,7 +29546,7 @@
     },
     "openingHours": "No fixed opening hours (city area)",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["miyazaki-city-phoenix-zoo"],
       "nearbyDestinationIds": [
         "fukuoka-city",
         "kitakyushu-city",
@@ -37225,7 +37243,9 @@
         "okayama-castle",
         "kibitsu-shrine",
         "hayashibara-museum-of-art",
-        "orient-museum"
+        "orient-museum",
+        "okayama-prefectural-museum",
+        "ikeda-zoo"
       ],
       "nearbyDestinationIds": [
         "hiroshima-city",
@@ -38776,7 +38796,9 @@
         "tenjinbashi-suji-shopping-street",
         "osaka-station-city",
         "nakanoshima-museum-art-osaka",
-        "the-national-museum-of-art-osaka"
+        "the-national-museum-of-art-osaka",
+        "osaka-museum-of-history",
+        "osaka-science-museum"
       ],
       "nearbyDestinationIds": ["kyoto-city", "uji-city", "miyazu-city"],
       "relatedDestinationIds": ["fukuoka-city"]
@@ -41600,7 +41622,7 @@
     "walkingMin": 360,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [
@@ -41662,7 +41684,7 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["daisen-park", "hamadera-park"],
       "nearbyDestinationIds": ["osaka-city", "nara-city"]
     },
     "editorialLifecycle": "published"
@@ -42442,7 +42464,9 @@
         "sapporo-beer-museum",
         "sapporo-clock-tower",
         "hokkaido-jingu",
-        "susukino"
+        "susukino",
+        "shiroi-koibito-park",
+        "moerenuma-park"
       ],
       "nearbyDestinationIds": ["otaru-city", "hakodate-city", "asahikawa-city"]
     }
@@ -44042,7 +44066,7 @@
     "walkingMin": 360,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -44100,7 +44124,8 @@
     "relationships": {
       "featuredDestinationIds": [
         "karato-market-shimonoseki",
-        "tsunoshima-bridge-yamaguchi"
+        "tsunoshima-bridge-yamaguchi",
+        "kaikyokan"
       ],
       "nearbyDestinationIds": [
         "hiroshima-city",
@@ -154905,7 +154930,7 @@
       "ja": "川口オートレース場"
     },
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kawaguchi_auto1.jpg/1280px-Kawaguchi_auto1.jpg",
-    "description": "Kawaguchi Auto Racecourse is a entertainment venue in Kawaguchi City, Saitama, Japan.",
+    "description": "Kawaguchi Auto Racecourse is an entertainment venue in Kawaguchi City, Saitama, Japan.",
     "highlights": [
       "Visitor attractions at Kawaguchi Auto Racecourse",
       "Family outing in Kawaguchi City",
@@ -155230,7 +155255,7 @@
       "ja": "西武園ゆうえんち"
     },
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seibuen_Yuenchi_Entrance_2021.jpg/1280px-Seibuen_Yuenchi_Entrance_2021.jpg",
-    "description": "Seibuen Yuenchi is a amusement park in Tokorozawa City, Saitama, Japan.",
+    "description": "Seibuen Yuenchi is an amusement park in Tokorozawa City, Saitama, Japan.",
     "highlights": [
       "Rides and attractions at Seibuen Yuenchi",
       "Family outing in Tokorozawa City",
@@ -161064,6 +161089,5124 @@
         "higashiyama-sky-tower-nagoya",
         "honmaru-palace",
         "mirai-tower-nagoya"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "daisen-park",
+    "name": "Daisen Park",
+    "nameJa": "大仙公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:sakai",
+    "aliases": ["大仙公園"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Daisen Park",
+      "大仙公園",
+      "Sakai City",
+      "堺市",
+      "Osaka",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/The_Japanese_Garden_in_Daisen_Park.jpg/1280px-The_Japanese_Garden_in_Daisen_Park.jpg",
+    "heroImageSubject": {
+      "en": "Daisen Park",
+      "ja": "大仙公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/The_Japanese_Garden_in_Daisen_Park.jpg/1280px-The_Japanese_Garden_in_Daisen_Park.jpg",
+    "description": "Daisen Park is a public park in Sakai City, Osaka, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Daisen Park",
+      "Outdoor space in Sakai City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 34.55863889,
+      "lng": 135.48233333
+    },
+    "officialWebsite": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Sakai City Daisen Park page describes the park as a public park with free grounds and optional paid facilities (Japanese garden, museum, parking) separate.",
+      "sourceUrls": [
+        "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html"
+      ],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "mozu-hachimangu-shrine",
+        "nanshuji-temple"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "mozu-hachimangu-shrine",
+    "name": "Mozu Hachimangu Shrine",
+    "nameJa": "百舌鳥八幡宮",
+    "kind": "shrine",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:sakai",
+    "aliases": ["百舌鳥八幡宮"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["Shrine", "History", "Culture"],
+    "tags": [
+      "Mozu Hachimangu Shrine",
+      "百舌鳥八幡宮",
+      "Sakai City",
+      "堺市",
+      "Osaka",
+      "Shrine",
+      "History",
+      "Culture"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mozu-hachimangu1.jpg/1280px-Mozu-hachimangu1.jpg",
+    "heroImageSubject": {
+      "en": "Mozu Hachimangu Shrine",
+      "ja": "百舌鳥八幡宮"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mozu-hachimangu1.jpg/1280px-Mozu-hachimangu1.jpg",
+    "description": "Mozu Hachimangu Shrine is a shrine in Sakai City, Osaka, Japan.",
+    "highlights": [
+      "Shrine grounds and history at Mozu Hachimangu Shrine",
+      "Quiet visit in Sakai City",
+      "Check the official website for seasonal events"
+    ],
+    "coordinates": {
+      "lat": 34.55413889,
+      "lng": 135.49472222
+    },
+    "officialWebsite": "https://www.mozu8.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 30,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Osaka Convention & Tourism Bureau page for Mozu Hachimangu states 参拝は24時間可能 (worship possible 24 hours) and describes the shrine precinct as open to worshippers; optional prayers, amulets and events are separate.",
+      "sourceUrls": ["https://osaka-info.jp/spot/mozuhachimangu/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "nanshuji-temple"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "nanshuji-temple",
+    "name": "Nanshuji Temple",
+    "nameJa": "南宗寺",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:sakai",
+    "aliases": ["南宗寺"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Nanshuji Temple",
+      "南宗寺",
+      "Sakai City",
+      "堺市",
+      "Osaka",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/130202_Nanshuji_Sakai_Osaka_pref_Japan07n.jpg/1280px-130202_Nanshuji_Sakai_Osaka_pref_Japan07n.jpg",
+    "heroImageSubject": {
+      "en": "Nanshuji Temple",
+      "ja": "南宗寺"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/130202_Nanshuji_Sakai_Osaka_pref_Japan07n.jpg/1280px-130202_Nanshuji_Sakai_Osaka_pref_Japan07n.jpg",
+    "description": "Nanshuji Temple is a historic site in Sakai City, Osaka, Japan.",
+    "highlights": [
+      "Historic site at Nanshuji Temple",
+      "Local heritage in Sakai City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 34.56901944,
+      "lng": 135.46847778
+    },
+    "officialWebsite": "https://www.city.sakai.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "mozu-hachimangu-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "myokokuji-temple",
+    "name": "Myokokuji Temple",
+    "nameJa": "妙国寺",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:sakai",
+    "aliases": ["妙国寺"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Myokokuji Temple",
+      "妙国寺",
+      "Sakai City",
+      "堺市",
+      "Osaka",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Myokokuji_%28Sakai%2C_Osaka%29_hondo.jpg/1280px-Myokokuji_%28Sakai%2C_Osaka%29_hondo.jpg",
+    "heroImageSubject": {
+      "en": "Myokokuji Temple",
+      "ja": "妙国寺"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Myokokuji_%28Sakai%2C_Osaka%29_hondo.jpg/1280px-Myokokuji_%28Sakai%2C_Osaka%29_hondo.jpg",
+    "description": "Myokokuji Temple is a historic site in Sakai City, Osaka, Japan.",
+    "highlights": [
+      "Historic site at Myokokuji Temple",
+      "Local heritage in Sakai City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 34.58116667,
+      "lng": 135.48147222
+    },
+    "officialWebsite": "https://www.city.sakai.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "mozu-hachimangu-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "old-sakai-lighthouse",
+    "name": "Old Sakai Lighthouse",
+    "nameJa": "旧堺燈台",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:sakai",
+    "aliases": ["旧堺燈台"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Old Sakai Lighthouse",
+      "旧堺燈台",
+      "Sakai City",
+      "堺市",
+      "Osaka",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1280px-Old_Sakai_Lighthouse.jpg",
+    "heroImageSubject": {
+      "en": "Old Sakai Lighthouse",
+      "ja": "旧堺燈台"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1280px-Old_Sakai_Lighthouse.jpg",
+    "description": "Old Sakai Lighthouse is a historic site in Sakai City, Osaka, Japan.",
+    "highlights": [
+      "Historic site at Old Sakai Lighthouse",
+      "Local heritage in Sakai City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 34.58348611,
+      "lng": 135.45899722
+    },
+    "officialWebsite": "https://www.city.sakai.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "mozu-hachimangu-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "hamadera-park",
+    "name": "Hamadera Park",
+    "nameJa": "浜寺公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:sakai",
+    "aliases": ["浜寺公園"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Hamadera Park",
+      "浜寺公園",
+      "Sakai City",
+      "堺市",
+      "Osaka",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hamadera_koen3.jpg/1280px-Hamadera_koen3.jpg",
+    "heroImageSubject": {
+      "en": "Hamadera Park",
+      "ja": "浜寺公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hamadera_koen3.jpg/1280px-Hamadera_koen3.jpg",
+    "description": "Hamadera Park is a public park in Sakai City, Osaka, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Hamadera Park",
+      "Outdoor space in Sakai City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 34.54155556,
+      "lng": 135.44075
+    },
+    "officialWebsite": "https://hamadera.osaka-park.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Hamadera Park site describes the park as a public park with free grounds; optional paid parking, sports facilities, events and rides are separate.",
+      "sourceUrls": ["https://hamadera.osaka-park.or.jp/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sakai-city",
+      "nearbyDestinationIds": [
+        "mozufuruichi-kofun-osaka",
+        "sakai-city-museum",
+        "daisen-park",
+        "mozu-hachimangu-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "himeji-city-museum-of-art",
+    "name": "Himeji City Museum of Art",
+    "nameJa": "姫路市立美術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hyogo:himeji",
+    "aliases": ["姫路市立美術館"],
+    "prefecture": "Hyogo",
+    "region": "Kansai",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Himeji City Museum of Art",
+      "姫路市立美術館",
+      "Himeji City",
+      "姫路市",
+      "Hyogo",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Himeji_City_Museum_of_Art20bs4480.jpg/1280px-Himeji_City_Museum_of_Art20bs4480.jpg",
+    "heroImageSubject": {
+      "en": "Himeji City Museum of Art",
+      "ja": "姫路市立美術館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Himeji_City_Museum_of_Art20bs4480.jpg/1280px-Himeji_City_Museum_of_Art20bs4480.jpg",
+    "description": "Himeji City Museum of Art is a museum in Himeji City, Hyogo, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Himeji City Museum of Art",
+      "Indoor visit option in Himeji City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 34.839722,
+      "lng": 134.696667
+    },
+    "officialWebsite": "https://www.city.himeji.lg.jp/art/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 210,
+        "max": 210
+      },
+      "scope": "general_entry",
+      "basis": "Official Himeji City Museum of Art guidance: 國富奎三コレクション室 観覧料 一般 通常 210円 (collection gallery adult 210 yen; special exhibitions priced separately).",
+      "sourceUrls": ["https://www.city.himeji.lg.jp/art/0000007568.html"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "himeji-city",
+      "nearbyDestinationIds": [
+        "himeji-castle",
+        "koko-en-garden",
+        "engyo-ji-mount-shosha",
+        "himeji-central-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "himeji-central-park",
+    "name": "Himeji Central Park",
+    "nameJa": "姫路セントラルパーク",
+    "kind": "amusement_park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hyogo:himeji",
+    "aliases": ["姫路セントラルパーク"],
+    "prefecture": "Hyogo",
+    "region": "Kansai",
+    "categories": ["Amusement Park", "Family", "Entertainment", "Photography"],
+    "tags": [
+      "Himeji Central Park",
+      "姫路セントラルパーク",
+      "Himeji City",
+      "姫路市",
+      "Hyogo",
+      "Amusement Park",
+      "Family",
+      "Entertainment",
+      "Photography"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Himeji_Central_Park_entrance.jpg/1280px-Himeji_Central_Park_entrance.jpg",
+    "heroImageSubject": {
+      "en": "Himeji Central Park",
+      "ja": "姫路セントラルパーク"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Himeji_Central_Park_entrance.jpg/1280px-Himeji_Central_Park_entrance.jpg",
+    "description": "Himeji Central Park is an amusement park in Himeji City, Hyogo, Japan.",
+    "highlights": [
+      "Rides and attractions at Himeji Central Park",
+      "Family outing in Himeji City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 34.87125,
+      "lng": 134.76444444
+    },
+    "officialWebsite": "https://www.central-park.co.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 60,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
+      "cost": {
+        "kind": "bounded",
+        "min": 4200,
+        "max": 4600
+      },
+      "scope": "general_entry",
+      "basis": "Official Himeji Central Park ticket page: adult park admission (park + safari) is priced by date at 4,200 / 4,400 / 4,600 yen; child and senior rates separate.",
+      "sourceUrls": ["https://www.central-park.co.jp/ticket/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "himeji-city",
+      "nearbyDestinationIds": [
+        "himeji-castle",
+        "koko-en-garden",
+        "engyo-ji-mount-shosha",
+        "himeji-city-museum-of-art"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tegarayama-central-park",
+    "name": "Tegarayama Central Park",
+    "nameJa": "手柄山平和公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hyogo:himeji",
+    "aliases": ["手柄山平和公園"],
+    "prefecture": "Hyogo",
+    "region": "Kansai",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Tegarayama Central Park",
+      "手柄山平和公園",
+      "Himeji City",
+      "姫路市",
+      "Hyogo",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tegarayama_Central_Park_Himeji_Hyogo_pref_Japan01s3.jpg/1280px-Tegarayama_Central_Park_Himeji_Hyogo_pref_Japan01s3.jpg",
+    "heroImageSubject": {
+      "en": "Tegarayama Central Park",
+      "ja": "手柄山平和公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tegarayama_Central_Park_Himeji_Hyogo_pref_Japan01s3.jpg/1280px-Tegarayama_Central_Park_Himeji_Hyogo_pref_Japan01s3.jpg",
+    "description": "Tegarayama Central Park is a public park in Himeji City, Hyogo, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Tegarayama Central Park",
+      "Outdoor space in Himeji City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 34.82166667,
+      "lng": 134.67555556
+    },
+    "officialWebsite": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Himeji City page describes Tegarayama Central Park as a public park with open grounds; optional paid pool, aquarium, botanical garden, sports facilities and parking are separate.",
+      "sourceUrls": ["https://www.city.himeji.lg.jp/kanko/0000002775.html"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "himeji-city",
+      "nearbyDestinationIds": [
+        "himeji-castle",
+        "koko-en-garden",
+        "engyo-ji-mount-shosha",
+        "himeji-city-museum-of-art"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "osaka-museum-of-history",
+    "name": "Osaka Museum of History",
+    "nameJa": "大阪歴史博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:osaka",
+    "aliases": ["大阪歴史博物館"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Osaka Museum of History",
+      "大阪歴史博物館",
+      "Osaka City",
+      "大阪市",
+      "Osaka",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg/1280px-140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg",
+    "heroImageSubject": {
+      "en": "Osaka Museum of History",
+      "ja": "大阪歴史博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg/1280px-140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg",
+    "description": "Osaka Museum of History is a museum in Osaka City, Osaka, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Osaka Museum of History",
+      "Indoor visit option in Osaka City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 34.68272222,
+      "lng": 135.52080556
+    },
+    "officialWebsite": "http://www.mus-his.city.osaka.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "osaka-science-museum",
+    "name": "Osaka Science Museum",
+    "nameJa": "大阪市立科学館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:osaka",
+    "aliases": ["大阪市立科学館"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Osaka Science Museum",
+      "大阪市立科学館",
+      "Osaka City",
+      "大阪市",
+      "Osaka",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Osaka_Science_Museum_2020_January.jpg/1280px-Osaka_Science_Museum_2020_January.jpg",
+    "heroImageSubject": {
+      "en": "Osaka Science Museum",
+      "ja": "大阪市立科学館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Osaka_Science_Museum_2020_January.jpg/1280px-Osaka_Science_Museum_2020_January.jpg",
+    "description": "Osaka Science Museum is a museum in Osaka City, Osaka, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Osaka Science Museum",
+      "Indoor visit option in Osaka City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 34.69124,
+      "lng": 135.49152
+    },
+    "officialWebsite": "https://www.sci-museum.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "osaka-museum-of-natural-history",
+    "name": "Osaka Museum of Natural History",
+    "nameJa": "大阪市立自然史博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:osaka",
+    "aliases": ["大阪市立自然史博物館"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Osaka Museum of Natural History",
+      "大阪市立自然史博物館",
+      "Osaka City",
+      "大阪市",
+      "Osaka",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Osaka_Museum_of_Natural_History1.jpg/1280px-Osaka_Museum_of_Natural_History1.jpg",
+    "heroImageSubject": {
+      "en": "Osaka Museum of Natural History",
+      "ja": "大阪市立自然史博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Osaka_Museum_of_Natural_History1.jpg/1280px-Osaka_Museum_of_Natural_History1.jpg",
+    "description": "Osaka Museum of Natural History is a museum in Osaka City, Osaka, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Osaka Museum of Natural History",
+      "Indoor visit option in Osaka City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 34.610361,
+      "lng": 135.522611
+    },
+    "officialWebsite": "https://omnh.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 300,
+        "max": 300
+      },
+      "scope": "general_entry",
+      "basis": "Official Osaka Museum of Natural History guide: 入場料 大人 300円 (adult 300 yen; high-school/university 200 yen; junior high and younger free).",
+      "sourceUrls": ["https://omnh.jp/guide_top/guide"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kids-plaza-osaka",
+    "name": "Kids Plaza Osaka",
+    "nameJa": "キッズプラザ大阪",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:osaka",
+    "aliases": ["キッズプラザ大阪"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Kids Plaza Osaka",
+      "キッズプラザ大阪",
+      "Osaka City",
+      "大阪市",
+      "Osaka",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kansai_Telecasting_Corporation_headquarters_in_201909_001.jpg/1280px-Kansai_Telecasting_Corporation_headquarters_in_201909_001.jpg",
+    "heroImageSubject": {
+      "en": "Kids Plaza Osaka",
+      "ja": "キッズプラザ大阪"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kansai_Telecasting_Corporation_headquarters_in_201909_001.jpg/1280px-Kansai_Telecasting_Corporation_headquarters_in_201909_001.jpg",
+    "description": "Kids Plaza Osaka is a museum in Osaka City, Osaka, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Kids Plaza Osaka",
+      "Indoor visit option in Osaka City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 34.704697,
+      "lng": 135.510267
+    },
+    "officialWebsite": "https://www.kidsplaza.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1500,
+        "max": 1500
+      },
+      "scope": "general_entry",
+      "basis": "Official Kids Plaza Osaka information: 一般料金 大人（16歳以上）1,500円 (adult 1,500 yen; child 6-15 800 yen; toddler 500 yen).",
+      "sourceUrls": ["https://www.kidsplaza.or.jp/info/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "america-mura",
+    "name": "America-mura",
+    "nameJa": "アメリカ村",
+    "kind": "district",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:osaka",
+    "aliases": ["アメリカ村"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["District", "Waterfront", "Walking"],
+    "tags": [
+      "America-mura",
+      "アメリカ村",
+      "Osaka City",
+      "大阪市",
+      "Osaka",
+      "District",
+      "Waterfront",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Amerikamura_2014.jpg/1280px-Amerikamura_2014.jpg",
+    "heroImageSubject": {
+      "en": "America-mura",
+      "ja": "アメリカ村"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Amerikamura_2014.jpg/1280px-Amerikamura_2014.jpg",
+    "description": "America-mura is a waterfront district in Osaka City, Osaka, Japan.",
+    "highlights": [
+      "Waterfront district America-mura",
+      "Walking area in Osaka City",
+      "Check the official website for access and facilities"
+    ],
+    "coordinates": {
+      "lat": 34.672086,
+      "lng": 135.49796
+    },
+    "officialWebsite": "https://www.americamura.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 45,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official America-mura shopping association site presents America-mura as an open public shopping/street district; shops, dining, events and parking are separate.",
+      "sourceUrls": ["https://www.americamura.jp/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "hozenji-yokocho",
+    "name": "Hozenji Yokocho",
+    "nameJa": "法善寺横丁",
+    "kind": "street",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:osaka",
+    "aliases": ["法善寺横丁", "法善寺"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["Shopping", "Culture", "Food", "Walking"],
+    "tags": [
+      "Hozenji Yokocho",
+      "法善寺横丁",
+      "Osaka City",
+      "大阪市",
+      "Osaka",
+      "Shopping",
+      "Culture",
+      "Food",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg/1280px-%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg",
+    "heroImageSubject": {
+      "en": "Hozenji Yokocho",
+      "ja": "法善寺横丁"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg/1280px-%E6%B3%95%E5%96%84%E5%AF%BA_%E6%B0%B4%E6%8E%9B%E4%B8%8D%E5%8B%95.jpg",
+    "description": "Hozenji Yokocho is a street in Osaka City, Osaka, Japan.",
+    "highlights": [
+      "Street atmosphere at Hozenji Yokocho",
+      "Local shops in Osaka City",
+      "Check individual shop hours before visiting"
+    ],
+    "coordinates": {
+      "lat": 34.66786111,
+      "lng": 135.50263889
+    },
+    "officialWebsite": "https://osaka-info.jp/spot/hozenji-yokocho/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 45,
+    "indoorPercent": 25,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.4,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Osaka Convention & Tourism Bureau page presents Hozenji Yokocho as an open stone-paved alley of shops and dining; shops, meals, temple offerings and events are separate.",
+      "sourceUrls": ["https://osaka-info.jp/spot/hozenji-yokocho/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tsuruhashi-korea-town",
+    "name": "Tsuruhashi Korea Town",
+    "nameJa": "鶴橋コリアタウン",
+    "kind": "district",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Osaka:osaka",
+    "aliases": ["鶴橋コリアタウン", "鶴橋"],
+    "prefecture": "Osaka",
+    "region": "Kansai",
+    "categories": ["District", "Waterfront", "Walking"],
+    "tags": [
+      "Tsuruhashi Korea Town",
+      "鶴橋コリアタウン",
+      "Osaka City",
+      "大阪市",
+      "Osaka",
+      "District",
+      "Waterfront",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kintetsu_Tsuruhashi_Station_%2822091873961%29.jpg/1280px-Kintetsu_Tsuruhashi_Station_%2822091873961%29.jpg",
+    "heroImageSubject": {
+      "en": "Tsuruhashi Korea Town",
+      "ja": "鶴橋コリアタウン"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kintetsu_Tsuruhashi_Station_%2822091873961%29.jpg/1280px-Kintetsu_Tsuruhashi_Station_%2822091873961%29.jpg",
+    "description": "Tsuruhashi Korea Town is a waterfront district in Osaka City, Osaka, Japan.",
+    "highlights": [
+      "Waterfront district Tsuruhashi Korea Town",
+      "Walking area in Osaka City",
+      "Check the official website for access and facilities"
+    ],
+    "coordinates": {
+      "lat": 34.663663888,
+      "lng": 135.535158333
+    },
+    "officialWebsite": "https://www.city.osaka.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 45,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "osaka-city",
+      "nearbyDestinationIds": [
+        "abeno-harukas-300-osaka",
+        "dotonbori",
+        "kuromon-market",
+        "osaka-aquarium-kaiyukan"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "okayama-prefectural-museum",
+    "name": "Okayama Prefectural Museum",
+    "nameJa": "岡山県立博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Okayama:okayama",
+    "aliases": ["岡山県立博物館"],
+    "prefecture": "Okayama",
+    "region": "Chugoku",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Okayama Prefectural Museum",
+      "岡山県立博物館",
+      "Okayama City",
+      "岡山市",
+      "Okayama",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/160702_Okayama_Prefectural_Museum_Okayama_Japan01s3.jpg/1280px-160702_Okayama_Prefectural_Museum_Okayama_Japan01s3.jpg",
+    "heroImageSubject": {
+      "en": "Okayama Prefectural Museum",
+      "ja": "岡山県立博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/160702_Okayama_Prefectural_Museum_Okayama_Japan01s3.jpg/1280px-160702_Okayama_Prefectural_Museum_Okayama_Japan01s3.jpg",
+    "description": "Okayama Prefectural Museum is a museum in Okayama City, Okayama, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Okayama Prefectural Museum",
+      "Indoor visit option in Okayama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 34.66833333,
+      "lng": 133.93388889
+    },
+    "officialWebsite": "https://www.pref.okayama.jp/site/kenhaku/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "okayama-city",
+      "nearbyDestinationIds": [
+        "korakuen-okayama",
+        "okayama-castle",
+        "kibitsu-shrine",
+        "hayashibara-museum-of-art"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "ikeda-zoo",
+    "name": "Ikeda Zoo",
+    "nameJa": "池田動物園",
+    "kind": "zoo",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Okayama:okayama",
+    "aliases": ["池田動物園"],
+    "prefecture": "Okayama",
+    "region": "Chugoku",
+    "categories": ["Zoo", "Family", "Nature"],
+    "tags": [
+      "Ikeda Zoo",
+      "池田動物園",
+      "Okayama City",
+      "岡山市",
+      "Okayama",
+      "Zoo",
+      "Family",
+      "Nature"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E6%B1%A0%E7%94%B0%E5%8B%95%E7%89%A9%E5%9C%92.jpg",
+    "heroImageSubject": {
+      "en": "Ikeda Zoo",
+      "ja": "池田動物園"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E6%B1%A0%E7%94%B0%E5%8B%95%E7%89%A9%E5%9C%92.jpg",
+    "description": "Ikeda Zoo is a zoo in Okayama City, Okayama, Japan.",
+    "highlights": [
+      "Animal exhibits at Ikeda Zoo",
+      "Family visit in Okayama City",
+      "Check the official website for hours and admission"
+    ],
+    "coordinates": {
+      "lat": 34.67472222,
+      "lng": 133.90527778
+    },
+    "officialWebsite": "http://www.urban.ne.jp/home/ikedazoo/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 50,
+    "indoorPercent": 25,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1300,
+        "max": 1300
+      },
+      "scope": "general_entry",
+      "basis": "Official Ikeda Zoo guidance: 入園料（税込）大人（高校生以上）1,300円 (adult 1,300 yen; junior-high 800 yen; age 3+ 400 yen).",
+      "sourceUrls": ["http://www.urban.ne.jp/home/ikedazoo/annai.html"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "okayama-city",
+      "nearbyDestinationIds": [
+        "korakuen-okayama",
+        "okayama-castle",
+        "kibitsu-shrine",
+        "hayashibara-museum-of-art"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kaikyokan",
+    "name": "Kaikyokan (Shimonoseki Marine Science Museum)",
+    "nameJa": "海響館",
+    "kind": "aquarium",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Yamaguchi:shimonoseki",
+    "aliases": ["海響館", "下関市立しものせき水族館"],
+    "prefecture": "Yamaguchi",
+    "region": "Chugoku",
+    "categories": ["Aquarium", "Family", "Nature", "Indoor"],
+    "tags": [
+      "Kaikyokan (Shimonoseki Marine Science Museum)",
+      "海響館",
+      "Shimonoseki City",
+      "下関市",
+      "Yamaguchi",
+      "Aquarium",
+      "Family",
+      "Nature",
+      "Indoor"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f5/KAIKYOKAN_Aquarium_Front%28Shimonoseki%29.JPG",
+    "heroImageSubject": {
+      "en": "Kaikyokan (Shimonoseki Marine Science Museum)",
+      "ja": "海響館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/KAIKYOKAN_Aquarium_Front%28Shimonoseki%29.JPG",
+    "description": "Kaikyokan (Shimonoseki Marine Science Museum) is an aquarium in Shimonoseki City, Yamaguchi, Japan.",
+    "highlights": [
+      "Aquarium exhibits at Kaikyokan (Shimonoseki Marine Science Museum)",
+      "Family marine visit in Shimonoseki City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 33.95447222,
+      "lng": 130.94241667
+    },
+    "officialWebsite": "https://www.kaikyokan.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 50,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 2500,
+        "max": 2500
+      },
+      "scope": "general_entry",
+      "basis": "Official Kaikyokan price page: 通常料金 一般 大人（高校生含む）2,500円 (adult 2,500 yen; child 1,200 yen).",
+      "sourceUrls": ["https://www.kaikyokan.com/price.php"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "shimonoseki-city",
+      "nearbyDestinationIds": [
+        "tsunoshima-bridge-yamaguchi",
+        "karato-market-shimonoseki"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kurashiki-ivy-square",
+    "name": "Kurashiki Ivy Square",
+    "nameJa": "倉敷アイビースクエア",
+    "kind": "cultural",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Okayama:kurashiki",
+    "aliases": ["倉敷アイビースクエア"],
+    "prefecture": "Okayama",
+    "region": "Chugoku",
+    "categories": ["Culture", "Museum", "Indoor", "Family"],
+    "tags": [
+      "Kurashiki Ivy Square",
+      "倉敷アイビースクエア",
+      "Kurashiki City",
+      "倉敷市",
+      "Okayama",
+      "Culture",
+      "Museum",
+      "Indoor",
+      "Family"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kurashiki_Ivy_Square23s.jpg/1280px-Kurashiki_Ivy_Square23s.jpg",
+    "heroImageSubject": {
+      "en": "Kurashiki Ivy Square",
+      "ja": "倉敷アイビースクエア"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kurashiki_Ivy_Square23s.jpg/1280px-Kurashiki_Ivy_Square23s.jpg",
+    "description": "Kurashiki Ivy Square is a cultural facility in Kurashiki City, Okayama, Japan.",
+    "highlights": [
+      "Cultural facilities at Kurashiki Ivy Square",
+      "Events and exhibitions in Kurashiki City",
+      "Check the official website for current programs"
+    ],
+    "coordinates": {
+      "lat": 34.59463889,
+      "lng": 133.77363889
+    },
+    "officialWebsite": "https://www.ivysquare.co.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Kurashiki Ivy Square site presents the complex as an open cultural/hotel/shop area; hotel, dining, shops, events and parking are separate.",
+      "sourceUrls": ["https://www.ivysquare.co.jp/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kurashiki-city",
+      "nearbyDestinationIds": [
+        "ohara-museum-of-art",
+        "bikan-historical-quarter",
+        "kojima-denim-street",
+        "kurashiki-museum-of-folkcraft"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "hiroshima-city-museum-of-contemporary-art",
+    "name": "Hiroshima City Museum of Contemporary Art",
+    "nameJa": "広島市現代美術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hiroshima:hiroshima",
+    "aliases": ["広島市現代美術館"],
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Hiroshima City Museum of Contemporary Art",
+      "広島市現代美術館",
+      "Hiroshima City",
+      "広島市",
+      "Hiroshima",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hiroshima_MOCA_20201002b.JPG/1280px-Hiroshima_MOCA_20201002b.JPG",
+    "heroImageSubject": {
+      "en": "Hiroshima City Museum of Contemporary Art",
+      "ja": "広島市現代美術館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hiroshima_MOCA_20201002b.JPG/1280px-Hiroshima_MOCA_20201002b.JPG",
+    "description": "Hiroshima City Museum of Contemporary Art is a museum in Hiroshima City, Hiroshima, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Hiroshima City Museum of Contemporary Art",
+      "Indoor visit option in Hiroshima City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 34.38638056,
+      "lng": 132.47336389
+    },
+    "officialWebsite": "https://www.hiroshima-moca.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 350,
+        "max": 350
+      },
+      "scope": "general_entry",
+      "basis": "Official Hiroshima MOCA guide: 観覧料 コレクション展 一般 350円 (adult collection exhibition 350 yen; special exhibitions vary).",
+      "sourceUrls": ["https://www.hiroshima-moca.jp/moca/guide/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "hiroshima-city",
+      "nearbyDestinationIds": [
+        "hiroshima-peace-memorial",
+        "hiroshima-castle",
+        "shukkeien",
+        "hiroshima-museum-art"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kumamoto-city-museum",
+    "name": "Kumamoto City Museum",
+    "nameJa": "熊本博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kumamoto:kumamoto",
+    "aliases": ["熊本博物館"],
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Kumamoto City Museum",
+      "熊本博物館",
+      "Kumamoto City",
+      "熊本市",
+      "Kumamoto",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kumamoto_City_Museum.jpg/1280px-Kumamoto_City_Museum.jpg",
+    "heroImageSubject": {
+      "en": "Kumamoto City Museum",
+      "ja": "熊本博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kumamoto_City_Museum.jpg/1280px-Kumamoto_City_Museum.jpg",
+    "description": "Kumamoto City Museum is a museum in Kumamoto City, Kumamoto, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Kumamoto City Museum",
+      "Indoor visit option in Kumamoto City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 32.80858333,
+      "lng": 130.69913889
+    },
+    "officialWebsite": "https://www.city.kumamoto.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-zoo-botanical-gardens"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kumamoto-city-zoo-botanical-gardens",
+    "name": "Kumamoto City Zoological and Botanical Gardens",
+    "nameJa": "熊本市動植物園",
+    "kind": "zoo",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kumamoto:kumamoto",
+    "aliases": ["熊本市動植物園"],
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "categories": ["Zoo", "Family", "Nature"],
+    "tags": [
+      "Kumamoto City Zoological and Botanical Gardens",
+      "熊本市動植物園",
+      "Kumamoto City",
+      "熊本市",
+      "Kumamoto",
+      "Zoo",
+      "Family",
+      "Nature"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ezooko_entrance_1.jpg",
+    "heroImageSubject": {
+      "en": "Kumamoto City Zoological and Botanical Gardens",
+      "ja": "熊本市動植物園"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ezooko_entrance_1.jpg",
+    "description": "Kumamoto City Zoological and Botanical Gardens is a zoo in Kumamoto City, Kumamoto, Japan.",
+    "highlights": [
+      "Animal exhibits at Kumamoto City Zoological and Botanical Gardens",
+      "Family visit in Kumamoto City",
+      "Check the official website for hours and admission"
+    ],
+    "coordinates": {
+      "lat": 32.77458333,
+      "lng": 130.74777778
+    },
+    "officialWebsite": "https://www.ezooko.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 50,
+    "indoorPercent": 25,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "honmyoji-temple",
+    "name": "Honmyoji Temple",
+    "nameJa": "本妙寺",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kumamoto:kumamoto",
+    "aliases": ["本妙寺", "本妙寺 (熊本市)"],
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Honmyoji Temple",
+      "本妙寺",
+      "Kumamoto City",
+      "熊本市",
+      "Kumamoto",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Honmyoji_Temple_Jochibyo.jpg/1280px-Honmyoji_Temple_Jochibyo.jpg",
+    "heroImageSubject": {
+      "en": "Honmyoji Temple",
+      "ja": "本妙寺"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Honmyoji_Temple_Jochibyo.jpg/1280px-Honmyoji_Temple_Jochibyo.jpg",
+    "description": "Honmyoji Temple is a historic site in Kumamoto City, Kumamoto, Japan.",
+    "highlights": [
+      "Historic site at Honmyoji Temple",
+      "Local heritage in Kumamoto City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 32.81677778,
+      "lng": 130.68955556
+    },
+    "officialWebsite": "https://www.city.kumamoto.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Opening/admission was not verified against a specific source that states the temple admission policy; left unavailable rather than inferred from a temple precinct page.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kato-shrine",
+    "name": "Kato Shrine",
+    "nameJa": "加藤神社",
+    "kind": "shrine",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kumamoto:kumamoto",
+    "aliases": ["加藤神社"],
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "categories": ["Shrine", "History", "Culture"],
+    "tags": [
+      "Kato Shrine",
+      "加藤神社",
+      "Kumamoto City",
+      "熊本市",
+      "Kumamoto",
+      "Shrine",
+      "History",
+      "Culture"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Honden_katoshrine.jpg/1280px-Honden_katoshrine.jpg",
+    "heroImageSubject": {
+      "en": "Kato Shrine",
+      "ja": "加藤神社"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Honden_katoshrine.jpg/1280px-Honden_katoshrine.jpg",
+    "description": "Kato Shrine is a shrine in Kumamoto City, Kumamoto, Japan.",
+    "highlights": [
+      "Shrine grounds and history at Kato Shrine",
+      "Quiet visit in Kumamoto City",
+      "Check the official website for seasonal events"
+    ],
+    "coordinates": {
+      "lat": 32.80711111,
+      "lng": 130.70544444
+    },
+    "officialWebsite": "http://www.kato-jinja.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 30,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Kato Shrine site describes the shrine precinct as open for worship; optional prayers, amulets and events are separate.",
+      "sourceUrls": ["http://www.kato-jinja.or.jp/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "ezu-lake-park",
+    "name": "Ezu Lake Park",
+    "nameJa": "江津湖",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kumamoto:kumamoto",
+    "aliases": ["江津湖"],
+    "prefecture": "Kumamoto",
+    "region": "Kyushu",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Ezu Lake Park",
+      "江津湖",
+      "Kumamoto City",
+      "熊本市",
+      "Kumamoto",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kamiezuko-lake_kuwamizuhonmachi_1.jpg",
+    "heroImageSubject": {
+      "en": "Ezu Lake Park",
+      "ja": "江津湖"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kamiezuko-lake_kuwamizuhonmachi_1.jpg",
+    "description": "Ezu Lake Park is a public park in Kumamoto City, Kumamoto, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Ezu Lake Park",
+      "Outdoor space in Kumamoto City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 32.77444444,
+      "lng": 130.74166667
+    },
+    "officialWebsite": "https://www.city.kumamoto.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kumamoto-city",
+      "nearbyDestinationIds": [
+        "kumamoto-castle",
+        "suizenji-garden-kumamoto",
+        "kumamoto-prefectural-art-museum",
+        "kumamoto-city-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kokura-castle",
+    "name": "Kokura Castle",
+    "nameJa": "小倉城",
+    "kind": "castle",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Fukuoka:kitakyushu",
+    "aliases": ["小倉城"],
+    "prefecture": "Fukuoka",
+    "region": "Kyushu",
+    "categories": ["Castle", "History", "Culture", "Walking"],
+    "tags": [
+      "Kokura Castle",
+      "小倉城",
+      "Kitakyushu City",
+      "北九州市",
+      "Fukuoka",
+      "Castle",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kokura-jo-teien.jpg/1280px-Kokura-jo-teien.jpg",
+    "heroImageSubject": {
+      "en": "Kokura Castle",
+      "ja": "小倉城"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kokura-jo-teien.jpg/1280px-Kokura-jo-teien.jpg",
+    "description": "Kokura Castle is a castle in Kitakyushu City, Fukuoka, Japan.",
+    "highlights": [
+      "Castle grounds and history at Kokura Castle",
+      "Historic landmark in Kitakyushu City",
+      "Check the official website for hours and admission"
+    ],
+    "coordinates": {
+      "lat": 33.88444444,
+      "lng": 130.87425556
+    },
+    "officialWebsite": "https://www.kokura-castle.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 500,
+        "max": 500
+      },
+      "scope": "general_entry",
+      "basis": "Official Kokura Castle information page: 入場料 小倉城（天守閣）個人 一般 500円 (adult 500 yen; city residents separate).",
+      "sourceUrls": ["https://www.kokura-castle.jp/information/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kitakyushu-city",
+      "nearbyDestinationIds": [
+        "mojiko-retro-district",
+        "kitakyushu-manga-museum",
+        "kawachi-wisteria-garden",
+        "toto-museum-kitakyushu"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "hiraodai-karst-plateau",
+    "name": "Hiraodai Karst Plateau",
+    "nameJa": "平尾台",
+    "kind": "viewpoint",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Fukuoka:kitakyushu",
+    "aliases": ["平尾台"],
+    "prefecture": "Fukuoka",
+    "region": "Kyushu",
+    "categories": ["Viewpoint", "Photography", "Walking"],
+    "tags": [
+      "Hiraodai Karst Plateau",
+      "平尾台",
+      "Kitakyushu City",
+      "北九州市",
+      "Fukuoka",
+      "Viewpoint",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Hiraodai.jpg",
+    "heroImageSubject": {
+      "en": "Hiraodai Karst Plateau",
+      "ja": "平尾台"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Hiraodai.jpg",
+    "description": "Hiraodai Karst Plateau is a viewpoint in Kitakyushu City, Fukuoka, Japan.",
+    "highlights": [
+      "Views at Hiraodai Karst Plateau",
+      "Photo stop in Kitakyushu City",
+      "Check the official website for hours and access"
+    ],
+    "coordinates": {
+      "lat": 33.75833333,
+      "lng": 130.9
+    },
+    "officialWebsite": "http://www.hiraodai.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 35,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 0.8,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Hiraodai site describes the karst plateau as an open public landscape; optional caves, tours, parking and facilities are separate.",
+      "sourceUrls": ["http://www.hiraodai.jp/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kitakyushu-city",
+      "nearbyDestinationIds": [
+        "mojiko-retro-district",
+        "kitakyushu-manga-museum",
+        "kawachi-wisteria-garden",
+        "toto-museum-kitakyushu"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kitakyushu-city-museum-of-art",
+    "name": "Kitakyushu City Museum of Art",
+    "nameJa": "北九州市立美術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Fukuoka:kitakyushu",
+    "aliases": ["北九州市立美術館"],
+    "prefecture": "Fukuoka",
+    "region": "Kyushu",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Kitakyushu City Museum of Art",
+      "北九州市立美術館",
+      "Kitakyushu City",
+      "北九州市",
+      "Fukuoka",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kitakyushu_Municipal_Museum_of_Art_20090728.JPG/1280px-Kitakyushu_Municipal_Museum_of_Art_20090728.JPG",
+    "heroImageSubject": {
+      "en": "Kitakyushu City Museum of Art",
+      "ja": "北九州市立美術館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kitakyushu_Municipal_Museum_of_Art_20090728.JPG/1280px-Kitakyushu_Municipal_Museum_of_Art_20090728.JPG",
+    "description": "Kitakyushu City Museum of Art is a museum in Kitakyushu City, Fukuoka, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Kitakyushu City Museum of Art",
+      "Indoor visit option in Kitakyushu City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 33.869861111,
+      "lng": 130.826527777
+    },
+    "officialWebsite": "https://kmma.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 300,
+        "max": 300
+      },
+      "scope": "general_entry",
+      "basis": "Official Kitakyushu City Museum of Art visitor guide: コレクション展（本館）一般 300円 (adult collection exhibition 300 yen; special exhibitions separate).",
+      "sourceUrls": ["https://kmma.jp/visitor/honkan/guide"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kitakyushu-city",
+      "nearbyDestinationIds": [
+        "mojiko-retro-district",
+        "kitakyushu-manga-museum",
+        "kawachi-wisteria-garden",
+        "toto-museum-kitakyushu"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "terukuni-shrine",
+    "name": "Terukuni Shrine",
+    "nameJa": "照国神社",
+    "kind": "shrine",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kagoshima:kagoshima",
+    "aliases": ["照国神社"],
+    "prefecture": "Kagoshima",
+    "region": "Kyushu",
+    "categories": ["Shrine", "History", "Culture"],
+    "tags": [
+      "Terukuni Shrine",
+      "照国神社",
+      "Kagoshima City",
+      "鹿児島市",
+      "Kagoshima",
+      "Shrine",
+      "History",
+      "Culture"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/51/Terukuni_Shrine_Torii.jpg",
+    "heroImageSubject": {
+      "en": "Terukuni Shrine",
+      "ja": "照国神社"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Terukuni_Shrine_Torii.jpg",
+    "description": "Terukuni Shrine is a shrine in Kagoshima City, Kagoshima, Japan.",
+    "highlights": [
+      "Shrine grounds and history at Terukuni Shrine",
+      "Quiet visit in Kagoshima City",
+      "Check the official website for seasonal events"
+    ],
+    "coordinates": {
+      "lat": 31.59480556,
+      "lng": 130.55008333
+    },
+    "officialWebsite": "http://www.terukunijinja.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 30,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Terukuni Shrine site describes the shrine precinct as open for worship; optional prayers, amulets and events are separate.",
+      "sourceUrls": ["http://www.terukunijinja.jp/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kagoshima-city",
+      "nearbyDestinationIds": [
+        "sakurajima-volcano-kagoshima",
+        "sengan-en-garden-kagoshima",
+        "kagoshima-city-aquarium",
+        "kagoshima-castle"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "ishin-furusato-museum",
+    "name": "Ishin Furusato Museum",
+    "nameJa": "維新ふるさと館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kagoshima:kagoshima",
+    "aliases": ["維新ふるさと館"],
+    "prefecture": "Kagoshima",
+    "region": "Kyushu",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Ishin Furusato Museum",
+      "維新ふるさと館",
+      "Kagoshima City",
+      "鹿児島市",
+      "Kagoshima",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Museum_of_Meiji_Restoration_with_Kotsuki-River.jpg",
+    "heroImageSubject": {
+      "en": "Ishin Furusato Museum",
+      "ja": "維新ふるさと館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Museum_of_Meiji_Restoration_with_Kotsuki-River.jpg",
+    "description": "Ishin Furusato Museum is a museum in Kagoshima City, Kagoshima, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Ishin Furusato Museum",
+      "Indoor visit option in Kagoshima City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 31.58463889,
+      "lng": 130.54775
+    },
+    "officialWebsite": "https://www.city.kagoshima.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kagoshima-city",
+      "nearbyDestinationIds": [
+        "sakurajima-volcano-kagoshima",
+        "sengan-en-garden-kagoshima",
+        "kagoshima-city-aquarium",
+        "kagoshima-castle"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "miyazaki-city-phoenix-zoo",
+    "name": "Miyazaki City Phoenix Zoo",
+    "nameJa": "宮崎市フェニックス自然動物園",
+    "kind": "zoo",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Miyazaki:miyazaki",
+    "aliases": ["宮崎市フェニックス自然動物園"],
+    "prefecture": "Miyazaki",
+    "region": "Kyushu",
+    "categories": ["Zoo", "Family", "Nature"],
+    "tags": [
+      "Miyazaki City Phoenix Zoo",
+      "宮崎市フェニックス自然動物園",
+      "Miyazaki City",
+      "宮崎市",
+      "Miyazaki",
+      "Zoo",
+      "Family",
+      "Nature"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/38/Phoenix_zoological_garden.JPG",
+    "heroImageSubject": {
+      "en": "Miyazaki City Phoenix Zoo",
+      "ja": "宮崎市フェニックス自然動物園"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Phoenix_zoological_garden.JPG",
+    "description": "Miyazaki City Phoenix Zoo is a zoo in Miyazaki City, Miyazaki, Japan.",
+    "highlights": [
+      "Animal exhibits at Miyazaki City Phoenix Zoo",
+      "Family visit in Miyazaki City",
+      "Check the official website for hours and admission"
+    ],
+    "coordinates": {
+      "lat": 31.9825,
+      "lng": 131.47883333
+    },
+    "officialWebsite": "http://www.miyazaki-city-zoo.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 50,
+    "indoorPercent": 25,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "miyazaki-city",
+      "nearbyDestinationIds": [
+        "aoshima-island-miyazaki",
+        "heiwadai-park-miyazaki",
+        "miyazaki-jingu-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "otokoyama-sake-museum",
+    "name": "Otokoyama Sake Brewery Museum",
+    "nameJa": "男山酒造り資料館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hokkaido:asahikawa",
+    "aliases": ["男山酒造り資料館", "男山 (酒造メーカー)"],
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Otokoyama Sake Brewery Museum",
+      "男山酒造り資料館",
+      "Asahikawa City",
+      "旭川市",
+      "Hokkaido",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/00/Otokoyama%2C_Asahikawa.jpg",
+    "heroImageSubject": {
+      "en": "Otokoyama Sake Brewery Museum",
+      "ja": "男山酒造り資料館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Otokoyama%2C_Asahikawa.jpg",
+    "description": "Otokoyama Sake Brewery Museum is a museum in Asahikawa City, Hokkaido, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Otokoyama Sake Brewery Museum",
+      "Indoor visit option in Asahikawa City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 43.79583333,
+      "lng": 142.40916667
+    },
+    "officialWebsite": "https://www.otokoyama.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_free",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
+      },
+      "scope": "general_entry",
+      "basis": "FREE_ENTRY: Official Otokoyama site states the sake museum 入館料は無料 (admission free); tasting/shop purchases are separate.",
+      "sourceUrls": ["https://www.otokoyama.com/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "asahikawa-city",
+      "nearbyDestinationIds": [
+        "asahiyama-zoo",
+        "ueno-farm",
+        "asahikawa-city-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "asahikawa-city-museum",
+    "name": "Asahikawa City Museum",
+    "nameJa": "旭川市博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hokkaido:asahikawa",
+    "aliases": ["旭川市博物館"],
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Asahikawa City Museum",
+      "旭川市博物館",
+      "Asahikawa City",
+      "旭川市",
+      "Hokkaido",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/%E6%97%AD%E5%B7%9D%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg/1280px-%E6%97%AD%E5%B7%9D%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg",
+    "heroImageSubject": {
+      "en": "Asahikawa City Museum",
+      "ja": "旭川市博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/%E6%97%AD%E5%B7%9D%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg/1280px-%E6%97%AD%E5%B7%9D%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg",
+    "description": "Asahikawa City Museum is a museum in Asahikawa City, Hokkaido, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Asahikawa City Museum",
+      "Indoor visit option in Asahikawa City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 43.75944444,
+      "lng": 142.35055556
+    },
+    "officialWebsite": "https://www.city.asahikawa.hokkaido.jp/hakubutukan/index.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 440,
+        "max": 440
+      },
+      "scope": "general_entry",
+      "basis": "Official Asahikawa City Museum page: 常設展入館料 大人 440円, 高校生 290円, 小中学生以下無料 (adult 440 yen).",
+      "sourceUrls": [
+        "https://www.city.asahikawa.hokkaido.jp/hakubutukan/index.html"
+      ],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "asahikawa-city",
+      "nearbyDestinationIds": [
+        "asahiyama-zoo",
+        "ueno-farm",
+        "otokoyama-sake-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "shiroi-koibito-park",
+    "name": "Shiroi Koibito Park",
+    "nameJa": "白い恋人パーク",
+    "kind": "amusement_park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hokkaido:sapporo",
+    "aliases": ["白い恋人パーク"],
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "categories": ["Amusement Park", "Family", "Entertainment", "Photography"],
+    "tags": [
+      "Shiroi Koibito Park",
+      "白い恋人パーク",
+      "Sapporo City",
+      "札幌市",
+      "Hokkaido",
+      "Amusement Park",
+      "Family",
+      "Entertainment",
+      "Photography"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Shiroi_Koibito_Park_20260703o.jpg/1280px-Shiroi_Koibito_Park_20260703o.jpg",
+    "heroImageSubject": {
+      "en": "Shiroi Koibito Park",
+      "ja": "白い恋人パーク"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Shiroi_Koibito_Park_20260703o.jpg/1280px-Shiroi_Koibito_Park_20260703o.jpg",
+    "description": "Shiroi Koibito Park is an amusement park in Sapporo City, Hokkaido, Japan.",
+    "highlights": [
+      "Rides and attractions at Shiroi Koibito Park",
+      "Family outing in Sapporo City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 43.088611111,
+      "lng": 141.271666666
+    },
+    "officialWebsite": "http://www.shiroikoibitopark.jp",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 60,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1200,
+        "max": 1200
+      },
+      "scope": "general_entry",
+      "basis": "Official Shiroi Koibito Park fee page: 有料エリア入館料 おとな（高校生以上）1,200円 (adult paid area 1,200 yen; child 600 yen).",
+      "sourceUrls": ["http://www.shiroikoibitopark.jp/facility/counter.html"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "hitsujigaoka-observation-hill",
+    "name": "Hitsujigaoka Observation Hill",
+    "nameJa": "さっぽろ羊ヶ丘展望台",
+    "kind": "viewpoint",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hokkaido:sapporo",
+    "aliases": ["さっぽろ羊ヶ丘展望台"],
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "categories": ["Viewpoint", "Photography", "Walking"],
+    "tags": [
+      "Hitsujigaoka Observation Hill",
+      "さっぽろ羊ヶ丘展望台",
+      "Sapporo City",
+      "札幌市",
+      "Hokkaido",
+      "Viewpoint",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hitsujigaoka-sheep.jpg",
+    "heroImageSubject": {
+      "en": "Hitsujigaoka Observation Hill",
+      "ja": "さっぽろ羊ヶ丘展望台"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Hitsujigaoka-sheep.jpg",
+    "description": "Hitsujigaoka Observation Hill is a viewpoint in Sapporo City, Hokkaido, Japan.",
+    "highlights": [
+      "Views at Hitsujigaoka Observation Hill",
+      "Photo stop in Sapporo City",
+      "Check the official website for hours and access"
+    ],
+    "coordinates": {
+      "lat": 42.99916667,
+      "lng": 141.39472222
+    },
+    "officialWebsite": "https://www.hitsujigaoka.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 35,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 0.8,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1000,
+        "max": 1000
+      },
+      "scope": "general_entry",
+      "basis": "Official Hitsujigaoka Observation Hill site: 入場料金 大人 1,000円 (adult 1,000 yen; elementary/junior-high 500 yen; Sapporo citizens discounted separately).",
+      "sourceUrls": ["https://www.hitsujigaoka.jp/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "moerenuma-park",
+    "name": "Moerenuma Park",
+    "nameJa": "モエレ沼公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hokkaido:sapporo",
+    "aliases": ["モエレ沼公園"],
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Moerenuma Park",
+      "モエレ沼公園",
+      "Sapporo City",
+      "札幌市",
+      "Hokkaido",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Moere02.jpg",
+    "heroImageSubject": {
+      "en": "Moerenuma Park",
+      "ja": "モエレ沼公園"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Moere02.jpg",
+    "description": "Moerenuma Park is a public park in Sapporo City, Hokkaido, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Moerenuma Park",
+      "Outdoor space in Sapporo City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 43.12447222,
+      "lng": 141.42991389
+    },
+    "officialWebsite": "http://moerenumapark.jp",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Moerenuma Park site describes the park as public grounds open to visitors; optional rentals, programs and parking rules are separate.",
+      "sourceUrls": ["http://moerenumapark.jp"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "takino-suzuran-hillside-national-park",
+    "name": "Takino Suzuran Hillside National Park",
+    "nameJa": "滝野すずらん丘陵公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hokkaido:sapporo",
+    "aliases": ["滝野すずらん丘陵公園"],
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Takino Suzuran Hillside National Park",
+      "滝野すずらん丘陵公園",
+      "Sapporo City",
+      "札幌市",
+      "Hokkaido",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg/1280px-%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg",
+    "heroImageSubject": {
+      "en": "Takino Suzuran Hillside National Park",
+      "ja": "滝野すずらん丘陵公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg/1280px-%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg",
+    "description": "Takino Suzuran Hillside National Park is a public park in Sapporo City, Hokkaido, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Takino Suzuran Hillside National Park",
+      "Outdoor space in Sapporo City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 42.9168,
+      "lng": 141.389
+    },
+    "officialWebsite": "https://www.takinopark.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "seasonal_pricing",
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 450
+      },
+      "scope": "general_entry",
+      "basis": "Official Takino Suzuran Hillside National Park fee page: グリーンシーズン（4/20～11/10）大人（15歳以上）通常料金 450円; ホワイトシーズン（12/23～3/31）入園料無料（駐車料金別途）. Bounded 0–450 yen covers seasonal range; winter free.",
+      "sourceUrls": ["https://takinopark.com/guide/fee/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "jozankei-onsen",
+    "name": "Jozankei Onsen",
+    "nameJa": "定山渓温泉",
+    "kind": "district",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hokkaido:sapporo",
+    "aliases": ["定山渓温泉"],
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "categories": ["District", "Waterfront", "Walking"],
+    "tags": [
+      "Jozankei Onsen",
+      "定山渓温泉",
+      "Sapporo City",
+      "札幌市",
+      "Hokkaido",
+      "District",
+      "Waterfront",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
+    "heroImageSubject": {
+      "en": "Jozankei Onsen",
+      "ja": "定山渓温泉"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
+    "description": "Jozankei Onsen is a waterfront district in Sapporo City, Hokkaido, Japan.",
+    "highlights": [
+      "Waterfront district Jozankei Onsen",
+      "Walking area in Sapporo City",
+      "Check the official website for access and facilities"
+    ],
+    "coordinates": {
+      "lat": 42.965278,
+      "lng": 141.1625
+    },
+    "officialWebsite": "http://jozankei.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 45,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Jozankei Tourist Association site describes the Jozankei hot-spring town (温泉街) with accommodations, day-trip baths, sightseeing spots and dining; the district is an open area with individual bath/ryokan fees and activities separate.",
+      "sourceUrls": ["https://jozankei.jp/about/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sapporo-maruyama-zoo",
+    "name": "Sapporo Maruyama Zoo",
+    "nameJa": "札幌市円山動物園",
+    "kind": "zoo",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hokkaido:sapporo",
+    "aliases": ["札幌市円山動物園"],
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "categories": ["Zoo", "Family", "Nature"],
+    "tags": [
+      "Sapporo Maruyama Zoo",
+      "札幌市円山動物園",
+      "Sapporo City",
+      "札幌市",
+      "Hokkaido",
+      "Zoo",
+      "Family",
+      "Nature"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sapporo_Maruyama_Zoo_Main_Gate.JPG/1280px-Sapporo_Maruyama_Zoo_Main_Gate.JPG",
+    "heroImageSubject": {
+      "en": "Sapporo Maruyama Zoo",
+      "ja": "札幌市円山動物園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sapporo_Maruyama_Zoo_Main_Gate.JPG/1280px-Sapporo_Maruyama_Zoo_Main_Gate.JPG",
+    "description": "Sapporo Maruyama Zoo is a zoo in Sapporo City, Hokkaido, Japan.",
+    "highlights": [
+      "Animal exhibits at Sapporo Maruyama Zoo",
+      "Family visit in Sapporo City",
+      "Check the official website for hours and admission"
+    ],
+    "coordinates": {
+      "lat": 43.051438,
+      "lng": 141.307405
+    },
+    "officialWebsite": "https://www.city.sapporo.jp/zoo/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "walkingMin": 50,
+    "indoorPercent": 25,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 800,
+        "max": 800
+      },
+      "scope": "general_entry",
+      "basis": "Official Sapporo Maruyama Zoo admission page: 入園料 大人 800円 (adult 800 yen; high-school discount 400 yen; junior high and younger free).",
+      "sourceUrls": ["https://www.city.sapporo.jp/zoo/s077/76124.html"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "okurayama-ski-jump-stadium-and-sapporo-winter-sports-museum",
+    "name": "Okurayama Ski Jump Stadium and Sapporo Winter Sports Museum",
+    "nameJa": "大倉山ジャンプ競技場",
+    "kind": "viewpoint",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Hokkaido:sapporo",
+    "aliases": ["大倉山ジャンプ競技場"],
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "categories": ["Viewpoint", "Photography", "Walking"],
+    "tags": [
+      "Okurayama Ski Jump Stadium and Sapporo Winter Sports Museum",
+      "大倉山ジャンプ競技場",
+      "Sapporo City",
+      "札幌市",
+      "Hokkaido",
+      "Viewpoint",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Okurayama_August_2007.jpg/1280px-Okurayama_August_2007.jpg",
+    "heroImageSubject": {
+      "en": "Okurayama Ski Jump Stadium and Sapporo Winter Sports Museum",
+      "ja": "大倉山ジャンプ競技場"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Okurayama_August_2007.jpg/1280px-Okurayama_August_2007.jpg",
+    "description": "Okurayama Ski Jump Stadium and Sapporo Winter Sports Museum is a viewpoint in Sapporo City, Hokkaido, Japan.",
+    "highlights": [
+      "Views at Okurayama Ski Jump Stadium and Sapporo Winter Sports Museum",
+      "Photo stop in Sapporo City",
+      "Check the official website for hours and access"
+    ],
+    "coordinates": {
+      "lat": 43.05066667,
+      "lng": 141.28630556
+    },
+    "officialWebsite": "https://okurayama-jump.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 35,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 0.8,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 670,
+        "max": 670
+      },
+      "scope": "general_entry",
+      "basis": "Official Sapporo Olympic Museum site: 入場料（お1人様）大人 670円 (adult 670 yen; junior high and younger free; senior 500 yen).",
+      "sourceUrls": ["http://sapporo-olympicmuseum.jp/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sapporo-city",
+      "nearbyDestinationIds": [
+        "former-hokkaido-government-office",
+        "hokkaido-jingu",
+        "hokkaido-museum-of-modern-art",
+        "maruyama-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "koriyama-city-museum-of-art",
+    "name": "Koriyama City Museum of Art",
+    "nameJa": "郡山市立美術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Fukushima:koriyama",
+    "aliases": ["郡山市立美術館"],
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Koriyama City Museum of Art",
+      "郡山市立美術館",
+      "Koriyama City",
+      "郡山市",
+      "Fukushima",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Koriyama_City_Museum_of_Art.jpg/1280px-Koriyama_City_Museum_of_Art.jpg",
+    "heroImageSubject": {
+      "en": "Koriyama City Museum of Art",
+      "ja": "郡山市立美術館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Koriyama_City_Museum_of_Art.jpg/1280px-Koriyama_City_Museum_of_Art.jpg",
+    "description": "Koriyama City Museum of Art is a museum in Koriyama City, Fukushima, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Koriyama City Museum of Art",
+      "Indoor visit option in Koriyama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 37.392667,
+      "lng": 140.419861
+    },
+    "officialWebsite": "https://www.city.koriyama.lg.jp/site/artmuseum/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 200,
+        "max": 200
+      },
+      "scope": "general_entry",
+      "basis": "Official Koriyama City Museum of Art guidance: 常設展 観覧料 一般 200円 (permanent exhibition adult 200 yen; planned exhibitions vary).",
+      "sourceUrls": [
+        "https://www.city.koriyama.lg.jp/site/artmuseum/6872.html"
+      ],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "koriyama-city",
+      "nearbyDestinationIds": [
+        "kaiseizan-park-and-kaiseizan-daijingu",
+        "koriyama-fureai-science-museum-space-park",
+        "nunobiki-windy-plateau"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kaiseizan-park-and-kaiseizan-daijingu",
+    "name": "Kaiseizan Park and Kaiseizan Daijingu",
+    "nameJa": "開成山公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Fukushima:koriyama",
+    "aliases": ["開成山公園"],
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Kaiseizan Park and Kaiseizan Daijingu",
+      "開成山公園",
+      "Koriyama City",
+      "郡山市",
+      "Fukushima",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92_%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%81%B4%E5%85%A5%E5%8F%A3%E4%BB%98%E8%BF%91.jpg/1280px-%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92_%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%81%B4%E5%85%A5%E5%8F%A3%E4%BB%98%E8%BF%91.jpg",
+    "heroImageSubject": {
+      "en": "Kaiseizan Park and Kaiseizan Daijingu",
+      "ja": "開成山公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92_%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%81%B4%E5%85%A5%E5%8F%A3%E4%BB%98%E8%BF%91.jpg/1280px-%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92_%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%81%B4%E5%85%A5%E5%8F%A3%E4%BB%98%E8%BF%91.jpg",
+    "description": "Kaiseizan Park and Kaiseizan Daijingu is a public park in Koriyama City, Fukushima, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Kaiseizan Park and Kaiseizan Daijingu",
+      "Outdoor space in Koriyama City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 37.39805556,
+      "lng": 140.35805556
+    },
+    "officialWebsite": "https://www.city.koriyama.lg.jp/soshiki/132/3252.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Koriyama City page presents Kaiseizan Park and Kaiseizan Daijingu as open public park/shrine grounds; optional events, sports facilities and parking are separate.",
+      "sourceUrls": ["https://www.city.koriyama.lg.jp/soshiki/132/3252.html"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "koriyama-city",
+      "nearbyDestinationIds": [
+        "koriyama-city-museum-of-art",
+        "koriyama-fureai-science-museum-space-park",
+        "nunobiki-windy-plateau"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "koriyama-fureai-science-museum-space-park",
+    "name": "Koriyama Fureai Science Museum Space Park",
+    "nameJa": "郡山市ふれあい科学館 スペースパーク",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Fukushima:koriyama",
+    "aliases": ["郡山市ふれあい科学館 スペースパーク", "郡山市ふれあい科学館"],
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Koriyama Fureai Science Museum Space Park",
+      "郡山市ふれあい科学館 スペースパーク",
+      "Koriyama City",
+      "郡山市",
+      "Fukushima",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8%E5%B1%95%E7%A4%BA%E3%82%BE%E3%83%BC%E3%83%B3.jpg/1280px-%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8%E5%B1%95%E7%A4%BA%E3%82%BE%E3%83%BC%E3%83%B3.jpg",
+    "heroImageSubject": {
+      "en": "Koriyama Fureai Science Museum Space Park",
+      "ja": "郡山市ふれあい科学館 スペースパーク"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8%E5%B1%95%E7%A4%BA%E3%82%BE%E3%83%BC%E3%83%B3.jpg/1280px-%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8%E5%B1%95%E7%A4%BA%E3%82%BE%E3%83%BC%E3%83%B3.jpg",
+    "description": "Koriyama Fureai Science Museum Space Park is a museum in Koriyama City, Fukushima, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Koriyama Fureai Science Museum Space Park",
+      "Indoor visit option in Koriyama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 37.3997,
+      "lng": 140.3881
+    },
+    "officialWebsite": "https://space-park.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 400,
+        "max": 400
+      },
+      "scope": "general_entry",
+      "basis": "Official Koriyama Fureai Science Museum Space Park guide: 展示ゾーン 利用料金 一般（65歳未満）400円 (adult exhibition zone 400 yen; planetarium also 400 yen).",
+      "sourceUrls": ["https://space-park.jp/guide/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "koriyama-city",
+      "nearbyDestinationIds": [
+        "koriyama-city-museum-of-art",
+        "kaiseizan-park-and-kaiseizan-daijingu",
+        "nunobiki-windy-plateau"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "nunobiki-windy-plateau",
+    "name": "Nunobiki Windy Plateau",
+    "nameJa": "布引高原",
+    "kind": "viewpoint",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Fukushima:koriyama",
+    "aliases": ["布引高原"],
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "categories": ["Viewpoint", "Photography", "Walking"],
+    "tags": [
+      "Nunobiki Windy Plateau",
+      "布引高原",
+      "Koriyama City",
+      "郡山市",
+      "Fukushima",
+      "Viewpoint",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/37/NunobikiKogen.jpg",
+    "heroImageSubject": {
+      "en": "Nunobiki Windy Plateau",
+      "ja": "布引高原"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/NunobikiKogen.jpg",
+    "description": "Nunobiki Windy Plateau is a viewpoint in Koriyama City, Fukushima, Japan.",
+    "highlights": [
+      "Views at Nunobiki Windy Plateau",
+      "Photo stop in Koriyama City",
+      "Check the official website for hours and access"
+    ],
+    "coordinates": {
+      "lat": 37.334444444,
+      "lng": 140.046638888
+    },
+    "officialWebsite": "https://www.city.koriyama.lg.jp/soshiki/144/3089.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 35,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 0.8,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Koriyama City page presents 郡山布引風の高原 (Nunobiki Windy Plateau) as an open public plateau/viewpoint area; optional parking and facilities are separate.",
+      "sourceUrls": ["https://www.city.koriyama.lg.jp/soshiki/144/3089.html"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "koriyama-city",
+      "nearbyDestinationIds": [
+        "koriyama-city-museum-of-art",
+        "kaiseizan-park-and-kaiseizan-daijingu",
+        "koriyama-fureai-science-museum-space-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "akita-city-red-brick-museum",
+    "name": "Akita City Red Brick Museum (Akarenga-kan)",
+    "nameJa": "秋田市立赤れんが郷土館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Akita:akita",
+    "aliases": ["秋田市立赤れんが郷土館"],
+    "prefecture": "Akita",
+    "region": "Tohoku",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Akita City Red Brick Museum (Akarenga-kan)",
+      "秋田市立赤れんが郷土館",
+      "Akita City",
+      "秋田市",
+      "Akita",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Akarenga-kan_Museum_in_Akita_20190707a.jpg/1280px-Akarenga-kan_Museum_in_Akita_20190707a.jpg",
+    "heroImageSubject": {
+      "en": "Akita City Red Brick Museum (Akarenga-kan)",
+      "ja": "秋田市立赤れんが郷土館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Akarenga-kan_Museum_in_Akita_20190707a.jpg/1280px-Akarenga-kan_Museum_in_Akita_20190707a.jpg",
+    "description": "Akita City Red Brick Museum (Akarenga-kan) is a museum in Akita City, Akita, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Akita City Red Brick Museum (Akarenga-kan)",
+      "Indoor visit option in Akita City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 39.71668889,
+      "lng": 140.11564444
+    },
+    "officialWebsite": "https://www.city.akita.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 310,
+        "max": 310
+      },
+      "scope": "general_entry",
+      "basis": "Official Akita City Akarenga-kan Museum guidance: 観覧料 310円 (adult 310 yen; high school and younger free; common ticket 370 yen).",
+      "sourceUrls": [
+        "https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003617/1002325.html"
+      ],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "akita-city",
+      "nearbyDestinationIds": ["akita-museum-of-art", "kubota-castle"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "hanamiyama-park",
+    "name": "Hanamiyama Park",
+    "nameJa": "花見山公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Fukushima:fukushima",
+    "aliases": ["花見山公園"],
+    "prefecture": "Fukushima",
+    "region": "Tohoku",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Hanamiyama Park",
+      "花見山公園",
+      "Fukushima City",
+      "福島市",
+      "Fukushima",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/20100418%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92%E5%85%A8%E6%99%AF.jpg/1280px-20100418%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92%E5%85%A8%E6%99%AF.jpg",
+    "heroImageSubject": {
+      "en": "Hanamiyama Park",
+      "ja": "花見山公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/20100418%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92%E5%85%A8%E6%99%AF.jpg/1280px-20100418%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92%E5%85%A8%E6%99%AF.jpg",
+    "description": "Hanamiyama Park is a public park in Fukushima City, Fukushima, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Hanamiyama Park",
+      "Outdoor space in Fukushima City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 37.739833,
+      "lng": 140.4945
+    },
+    "officialWebsite": "http://www.hanamiyamakoen.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Hanamiyama Park site describes the park as a public flower-viewing area open to visitors; optional parking, shuttle fares and events are separate.",
+      "sourceUrls": ["http://www.hanamiyamakoen.jp/"],
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "fukushima-city",
+      "nearbyDestinationIds": [
+        "iizaka-onsen",
+        "fukushima-prefectural-museum-of-art"
       ]
     },
     "editorialLifecycle": "published"
