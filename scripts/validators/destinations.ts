@@ -325,33 +325,35 @@ export const destinationsValidator: ValidatorModule = {
             });
           }
         }
-        if (!dest.ratings || typeof dest.ratings !== "object") {
-          issues.push({
-            severity: "error",
-            code: "MISSING_RATINGS",
-            message: `Published destination '${dest.id}' has missing 'ratings' object.`,
-            targetId: dest.id,
-          });
-        } else {
-          for (const key of [
-            "overall",
-            "couple",
-            "summer",
-            "winter",
-            "rain",
-            "food",
-            "photography",
-            "relaxation",
-            "value",
-            "uniqueness",
-          ]) {
-            if (typeof dest.ratings[key] !== "number") {
-              issues.push({
-                severity: "error",
-                code: "MISSING_RATING_KEY",
-                message: `Published destination '${dest.id}' is missing required rating '${key}'.`,
-                targetId: dest.id,
-              });
+        if (dest.ratings !== undefined) {
+          if (!dest.ratings || typeof dest.ratings !== "object") {
+            issues.push({
+              severity: "error",
+              code: "MISSING_RATINGS",
+              message: `Published destination '${dest.id}' has malformed 'ratings' object.`,
+              targetId: dest.id,
+            });
+          } else {
+            for (const key of [
+              "overall",
+              "couple",
+              "summer",
+              "winter",
+              "rain",
+              "food",
+              "photography",
+              "relaxation",
+              "value",
+              "uniqueness",
+            ]) {
+              if (typeof dest.ratings[key] !== "number") {
+                issues.push({
+                  severity: "error",
+                  code: "MISSING_RATING_KEY",
+                  message: `Published destination '${dest.id}' is missing required rating '${key}'.`,
+                  targetId: dest.id,
+                });
+              }
             }
           }
         }

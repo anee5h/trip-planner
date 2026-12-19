@@ -718,7 +718,12 @@ export interface Destination {
      *  manufactured from a default when walkingMin is unknown). */
     walkingIntensity?: number;
   };
-  ratings: Ratings;
+  /**
+   * Unverified/unsourced rating vectors are omitted entirely (explicit
+   * unavailable), never filled with invented high scores. Consumers treat
+   * absent ratings as neutral unknown and gate rating claims.
+   */
+  ratings?: Ratings;
   ratingsSchemaVersion?: 2;
   matchScore?: number;
   matchReasons?: string[];

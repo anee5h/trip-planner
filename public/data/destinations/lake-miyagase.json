@@ -1,0 +1,281 @@
+{
+  "id": "lake-miyagase",
+  "name": "Lake Miyagase",
+  "nameJa": "宮ヶ瀬湖",
+  "aliases": ["宮ヶ瀬湖"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "lake",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:sagamihara",
+  "coordinates": {
+    "lat": 35.52944444,
+    "lng": 139.22916667
+  },
+  "categories": ["Nature", "Waterfront", "Photography", "Walking"],
+  "tags": [
+    "Lake Miyagase",
+    "宮ヶ瀬湖",
+    "Sagamihara City",
+    "相模原市",
+    "Kanagawa",
+    "Nature",
+    "Waterfront",
+    "Photography",
+    "Walking"
+  ],
+  "description": "Lake Miyagase is a lake in Sagamihara City, Kanagawa, Japan.",
+  "highlights": [
+    "Lakeside scenery at Lake Miyagase",
+    "Nature visit in Sagamihara City",
+    "Check the official website for access and facilities"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Lake Miyagase before planning a visit.",
+  "notesJa": "宮ヶ瀬湖の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.sagamihara.kanagawa.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Lake Miyagase",
+      "description": "Lake Miyagase is a lake in Sagamihara City, Kanagawa, Japan.",
+      "highlights": [
+        "Lakeside scenery at Lake Miyagase",
+        "Nature visit in Sagamihara City",
+        "Check the official website for access and facilities"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Lake Miyagase before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "宮ヶ瀬湖",
+      "description": "宮ヶ瀬湖（みやがせこ）は、神奈川県北西部の東丹沢にある宮ヶ瀬ダム建設によってできたダム湖である。 神奈川県愛甲郡愛川町、同郡清川村、相模原市緑区の3市町村にまたがる。 宮ヶ瀬ダムは中津川をせき止め2000年12月に完成したが、宮ヶ瀬湖自体は宮ヶ瀬ダム完成前の試験湛水によって1998年にできていた。",
+      "highlights": [
+        "宮ヶ瀬湖の湖畔景観",
+        "相模原市の自然スポット",
+        "公式サイトでアクセス・施設を確認"
+      ],
+      "notes": "宮ヶ瀬湖の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/MiyagaseKo.jpg/1280px-MiyagaseKo.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/MiyagaseKo.jpg/1280px-MiyagaseKo.jpg",
+  "heroImageSubject": {
+    "en": "Lake Miyagase",
+    "ja": "宮ヶ瀬湖"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "BehBeh at Japanese Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiyagaseKo.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Lake Miyagase; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Lake Miyagase and around its main sights."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 0% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "season": {
+    "spring": 8.7,
+    "summer": 8.3,
+    "autumn": 8.6,
+    "winter": 8
+  },
+  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "open_area",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "sagamihara-city",
+    "nearbyDestinationIds": [
+      "lake-sagami",
+      "sagamihara-city-museum",
+      "sagamihara-park",
+      "sagamihara-asamizo-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Lake Miyagase in Sagamihara City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.sagamihara.kanagawa.jp/",
+        "title": "Lake Miyagase official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
+        "title": "Japanese Wikipedia: 宮ヶ瀬湖",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.sagamihara.kanagawa.jp/",
+          "title": "Lake Miyagase official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
+          "title": "Japanese Wikipedia: 宮ヶ瀬湖",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.sagamihara.kanagawa.jp/",
+          "title": "Lake Miyagase official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
+          "title": "Japanese Wikipedia: 宮ヶ瀬湖",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.sagamihara.kanagawa.jp/",
+          "title": "Lake Miyagase official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
+          "title": "Japanese Wikipedia: 宮ヶ瀬湖",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.sagamihara.kanagawa.jp/",
+          "title": "Lake Miyagase official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.sagamihara.kanagawa.jp/",
+          "title": "Lake Miyagase official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
+          "title": "Japanese Wikipedia: 宮ヶ瀬湖",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
+          "title": "Japanese Wikipedia: 宮ヶ瀬湖",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

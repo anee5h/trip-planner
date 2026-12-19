@@ -1,0 +1,280 @@
+{
+  "id": "iwatsuki-castle",
+  "name": "Iwatsuki Castle Ruins",
+  "nameJa": "岩槻城",
+  "aliases": ["岩槻城"],
+  "prefecture": "Saitama",
+  "region": "Kanto",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Saitama:saitama",
+  "coordinates": {
+    "lat": 35.95134722,
+    "lng": 139.71023889
+  },
+  "categories": ["History", "Culture", "Walking"],
+  "tags": [
+    "Iwatsuki Castle Ruins",
+    "岩槻城",
+    "Saitama City",
+    "さいたま市",
+    "Saitama",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "Iwatsuki Castle Ruins is a historic site in Saitama City, Saitama, Japan.",
+  "highlights": [
+    "Historic site at Iwatsuki Castle Ruins",
+    "Local heritage in Saitama City",
+    "Check the official website for visiting information"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Iwatsuki Castle Ruins before planning a visit.",
+  "notesJa": "また、周囲の大構（おおがまえ）は市指定史跡となっている。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.saitama.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Iwatsuki Castle Ruins",
+      "description": "Iwatsuki Castle Ruins is a historic site in Saitama City, Saitama, Japan.",
+      "highlights": [
+        "Historic site at Iwatsuki Castle Ruins",
+        "Local heritage in Saitama City",
+        "Check the official website for visiting information"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Iwatsuki Castle Ruins before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "岩槻城",
+      "description": "岩槻城（いわつきじょう）は、埼玉県さいたま市岩槻区（武蔵国埼玉郡岩槻）にあった日本の城（平山城）。 岩槻藩の藩庁。 鎌倉時代以前に築かれ、大宮台地岩槻支台上に立地。 別称に岩付城、岩附城、浮城、白鶴城がある。 県指定史跡。",
+      "highlights": [
+        "岩槻城の史跡",
+        "さいたま市の歴史と文化",
+        "公式サイトで見学情報を確認"
+      ],
+      "notes": "また、周囲の大構（おおがまえ）は市指定史跡となっている。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.saitama.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Iwatsuki_Castle%2C_sekihi.jpg/1280px-Iwatsuki_Castle%2C_sekihi.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Iwatsuki_Castle%2C_sekihi.jpg/1280px-Iwatsuki_Castle%2C_sekihi.jpg",
+  "heroImageSubject": {
+    "en": "Iwatsuki Castle Ruins",
+    "ja": "岩槻城"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Saigen Jiro, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwatsuki_Castle%2C_sekihi.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Iwatsuki Castle Ruins; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Iwatsuki Castle Ruins and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "season": {
+    "spring": 9,
+    "summer": 7.7,
+    "autumn": 8.7,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "saitama-city",
+    "nearbyDestinationIds": [
+      "iwatsuki-ningyo-museum",
+      "musashi-ichinomiya-hikawa-shrine",
+      "omiya-bonsai-art-museum",
+      "omiya-bonsai-village"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Iwatsuki Castle Ruins in Saitama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.saitama.jp/",
+        "title": "Iwatsuki Castle Ruins official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%A7%BB%E5%9F%8E",
+        "title": "Japanese Wikipedia: 岩槻城",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Iwatsuki Castle Ruins official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%A7%BB%E5%9F%8E",
+          "title": "Japanese Wikipedia: 岩槻城",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Iwatsuki Castle Ruins official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%A7%BB%E5%9F%8E",
+          "title": "Japanese Wikipedia: 岩槻城",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Iwatsuki Castle Ruins official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%A7%BB%E5%9F%8E",
+          "title": "Japanese Wikipedia: 岩槻城",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Iwatsuki Castle Ruins official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Iwatsuki Castle Ruins official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%A7%BB%E5%9F%8E",
+          "title": "Japanese Wikipedia: 岩槻城",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%A7%BB%E5%9F%8E",
+          "title": "Japanese Wikipedia: 岩槻城",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

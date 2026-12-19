@@ -335,6 +335,24 @@
     }
   },
   {
+    "id": "akayama-castle",
+    "name": "Akayama Castle Ruins",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum",
+        "cupola-kawaguchi",
+        "kawaguchi-shrine"
+      ]
+    }
+  },
+  {
     "id": "akebonoyama-agricultural-park-kashiwa",
     "name": "Akebonoyama Agricultural Park",
     "prefecture": "Chiba",
@@ -1562,8 +1580,43 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "southern-beach-chigasaki",
+        "chigasaki-city-museum-of-art"
+      ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
+    }
+  },
+  {
+    "id": "chigasaki-city-museum",
+    "name": "Chigasaki City Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "chigasaki-city",
+      "nearbyDestinationIds": [
+        "southern-beach-chigasaki",
+        "chigasaki-city-museum-of-art"
+      ]
+    }
+  },
+  {
+    "id": "chigasaki-city-museum-of-art",
+    "name": "Chigasaki City Museum of Art",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "chigasaki-city",
+      "nearbyDestinationIds": [
+        "southern-beach-chigasaki",
+        "chigasaki-city-museum"
+      ]
     }
   },
   {
@@ -1818,6 +1871,24 @@
     }
   },
   {
+    "id": "cupola-kawaguchi",
+    "name": "Cupola Kawaguchi",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "cultural",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum",
+        "kawaguchi-shrine",
+        "akayama-castle"
+      ]
+    }
+  },
+  {
     "id": "daikanbo-viewpoint-aso",
     "name": "Daikanbo Viewpoint",
     "prefecture": "Kumamoto",
@@ -2021,6 +2092,23 @@
     "status": "verified",
     "relationships": {
       "parentDestinationId": "minakami-town"
+    }
+  },
+  {
+    "id": "dobuita-street",
+    "name": "Dobuita Street",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "street",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokosuka-city",
+      "nearbyDestinationIds": [
+        "yokosuka-museum-of-art",
+        "mikasa-park",
+        "verny-park"
+      ]
     }
   },
   {
@@ -3476,6 +3564,24 @@
     "kind": "castle",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "hachimanyama-park",
+    "name": "Hachimanyama Park",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine",
+        "utsunomiya-castle-ruins-park"
+      ]
+    }
   },
   {
     "id": "hachinohe-city",
@@ -5404,6 +5510,24 @@
     }
   },
   {
+    "id": "iwatsuki-castle",
+    "name": "Iwatsuki Castle Ruins",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "saitama-city",
+      "nearbyDestinationIds": [
+        "iwatsuki-ningyo-museum",
+        "musashi-ichinomiya-hikawa-shrine",
+        "omiya-bonsai-art-museum",
+        "omiya-bonsai-village"
+      ]
+    }
+  },
+  {
     "id": "iwatsuki-ningyo-museum",
     "name": "Iwatsuki Ningyo Museum",
     "prefecture": "Saitama",
@@ -5543,6 +5667,19 @@
         "meguro-sky-garden",
         "ryusenji-meguro-fudoson"
       ]
+    }
+  },
+  {
+    "id": "jaxa-tsukuba-space-center",
+    "name": "JAXA Tsukuba Space Center",
+    "prefecture": "Ibaraki",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "tsukuba-city",
+      "nearbyDestinationIds": ["ibaraki-mount-tsukuba", "tsukuba-expo-center"]
     }
   },
   {
@@ -5956,6 +6093,19 @@
     "kind": "aquarium",
     "status": "verified",
     "relationships": {}
+  },
+  {
+    "id": "kanagawa-prefectural-museum-of-natural-history",
+    "name": "Kanagawa Prefectural Museum of Natural History",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "odawara-city",
+      "nearbyDestinationIds": ["odawara-castle"]
+    }
   },
   {
     "id": "kanayama-castle",
@@ -6470,6 +6620,24 @@
     }
   },
   {
+    "id": "kawaguchi-auto-racecourse",
+    "name": "Kawaguchi Auto Racecourse",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "entertainment",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum",
+        "cupola-kawaguchi",
+        "kawaguchi-shrine"
+      ]
+    }
+  },
+  {
     "id": "kawaguchi-city",
     "name": "Kawaguchi City",
     "prefecture": "Saitama",
@@ -6478,8 +6646,83 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum"
+      ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
+    }
+  },
+  {
+    "id": "kawaguchi-city-green-center",
+    "name": "Kawaguchi City Green Center",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-science-museum",
+        "cupola-kawaguchi",
+        "kawaguchi-shrine",
+        "akayama-castle"
+      ]
+    }
+  },
+  {
+    "id": "kawaguchi-science-museum",
+    "name": "Kawaguchi Science Museum",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "cupola-kawaguchi",
+        "kawaguchi-shrine",
+        "akayama-castle"
+      ]
+    }
+  },
+  {
+    "id": "kawaguchi-shrine",
+    "name": "Kawaguchi Shrine",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum",
+        "cupola-kawaguchi",
+        "akayama-castle"
+      ]
+    }
+  },
+  {
+    "id": "kawasaki-art-center",
+    "name": "Kawasaki Art Center",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "cultural",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
     }
   },
   {
@@ -6499,7 +6742,9 @@
         "taro-okamoto-museum-of-art",
         "fujiko-f-fujio-museum",
         "lazona-kawasaki-plaza",
-        "todoroki-ryokuchi"
+        "todoroki-ryokuchi",
+        "kawasaki-marien",
+        "kawasaki-science-museum"
       ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
     }
@@ -6514,6 +6759,60 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "kawasaki-city"
+    }
+  },
+  {
+    "id": "kawasaki-marien",
+    "name": "Kawasaki Marien",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    }
+  },
+  {
+    "id": "kawasaki-racecourse",
+    "name": "Kawasaki Racecourse",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "entertainment",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    }
+  },
+  {
+    "id": "kawasaki-science-museum",
+    "name": "Kawasaki Science Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
     }
   },
   {
@@ -8144,6 +8443,24 @@
     }
   },
   {
+    "id": "lake-miyagase",
+    "name": "Lake Miyagase",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "lake",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "sagamihara-asamizo-park"
+      ]
+    }
+  },
+  {
     "id": "lake-okushima",
     "name": "Lake Okushima",
     "prefecture": "Gunma",
@@ -8829,6 +9146,23 @@
     }
   },
   {
+    "id": "mikasa-park",
+    "name": "Mikasa Park",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokosuka-city",
+      "nearbyDestinationIds": [
+        "yokosuka-museum-of-art",
+        "verny-park",
+        "dobuita-street"
+      ]
+    }
+  },
+  {
     "id": "mikawa-wan",
     "name": "Mikawa Wan Quasi-National Park",
     "prefecture": "Aichi",
@@ -8984,6 +9318,24 @@
     "kind": "castle",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "minuma-tsusenbori",
+    "name": "Minuma Tsusenbori",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "saitama-city",
+      "nearbyDestinationIds": [
+        "iwatsuki-ningyo-museum",
+        "musashi-ichinomiya-hikawa-shrine",
+        "omiya-bonsai-art-museum",
+        "omiya-bonsai-village"
+      ]
+    }
   },
   {
     "id": "mirai-tower-nagoya",
@@ -9740,6 +10092,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "narita-city"
+    }
+  },
+  {
+    "id": "muza-kawasaki-symphony-hall",
+    "name": "Muza Kawasaki Symphony Hall",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "cultural",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
     }
   },
   {
@@ -10837,6 +11207,24 @@
     }
   },
   {
+    "id": "nikaryo-canal",
+    "name": "Nikaryo Canal",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    }
+  },
+  {
     "id": "nikko-city",
     "name": "Nikko City",
     "prefecture": "Tochigi",
@@ -11392,7 +11780,9 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "kanagawa-prefectural-museum-of-natural-history"
+      ],
       "nearbyDestinationIds": ["hakone-town", "fujisawa-city", "yokohama-city"]
     }
   },
@@ -12873,6 +13263,24 @@
     "relationships": {}
   },
   {
+    "id": "sagamihara-asamizo-park",
+    "name": "Sagamihara Asamizo Park",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "lake-miyagase"
+      ]
+    }
+  },
+  {
     "id": "sagamihara-city",
     "name": "Sagamihara City",
     "prefecture": "Kanagawa",
@@ -12881,8 +13289,80 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["sagamihara-city-museum", "sagamihara-park"],
       "nearbyDestinationIds": ["hakone-town", "yokohama-city", "fujisawa-city"]
+    }
+  },
+  {
+    "id": "sagamihara-city-museum",
+    "name": "Sagamihara City Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-park",
+        "sagamihara-asamizo-park",
+        "lake-miyagase"
+      ]
+    }
+  },
+  {
+    "id": "sagamihara-hikawa-shrine",
+    "name": "Sagamihara Hikawa Shrine",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "sagamihara-asamizo-park"
+      ]
+    }
+  },
+  {
+    "id": "sagamihara-park",
+    "name": "Sagamihara Park",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-asamizo-park",
+        "lake-miyagase"
+      ]
+    }
+  },
+  {
+    "id": "sagamiko-resort-mori-mori",
+    "name": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "amusement_park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "sagamihara-asamizo-park"
+      ]
     }
   },
   {
@@ -12942,6 +13422,24 @@
     }
   },
   {
+    "id": "saitama-arts-theater",
+    "name": "Saitama Arts Theater",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "cultural",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "saitama-city",
+      "nearbyDestinationIds": [
+        "iwatsuki-ningyo-museum",
+        "musashi-ichinomiya-hikawa-shrine",
+        "omiya-bonsai-art-museum",
+        "omiya-bonsai-village"
+      ]
+    }
+  },
+  {
     "id": "saitama-city",
     "name": "Saitama City",
     "prefecture": "Saitama",
@@ -12960,7 +13458,9 @@
         "saitama-shintoshin",
         "iwatsuki-ningyo-museum",
         "omiya-park",
-        "musashi-ichinomiya-hikawa-shrine"
+        "musashi-ichinomiya-hikawa-shrine",
+        "saitama-prefectural-museum-of-history-and-folklore",
+        "saitama-arts-theater"
       ],
       "nearbyDestinationIds": ["kawagoe-city", "chichibu-city"]
     }
@@ -12975,6 +13475,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "chichibu-city"
+    }
+  },
+  {
+    "id": "saitama-prefectural-museum-of-history-and-folklore",
+    "name": "Saitama Prefectural Museum of History and Folklore",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "saitama-city",
+      "nearbyDestinationIds": [
+        "iwatsuki-ningyo-museum",
+        "musashi-ichinomiya-hikawa-shrine",
+        "omiya-bonsai-art-museum",
+        "omiya-bonsai-village"
+      ]
     }
   },
   {
@@ -13398,6 +13916,23 @@
     "status": "beta",
     "relationships": {
       "parentDestinationId": "nagoya-city"
+    }
+  },
+  {
+    "id": "seibuen-yuenchi",
+    "name": "Seibuen Yuenchi",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "amusement_park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "tokorozawa-city",
+      "nearbyDestinationIds": [
+        "tokorozawa-aviation-museum",
+        "tokorozawa-sakura-town",
+        "tokorozawa-shinmei-shrine"
+      ]
     }
   },
   {
@@ -14767,6 +15302,22 @@
     }
   },
   {
+    "id": "southern-beach-chigasaki",
+    "name": "Southern Beach Chigasaki",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "beach",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "chigasaki-city",
+      "nearbyDestinationIds": [
+        "chigasaki-city-museum-of-art",
+        "chigasaki-city-museum"
+      ]
+    }
+  },
+  {
     "id": "spa-metsa-ootaka-nagareyama",
     "name": "Spa Metsa Ootaka, Ryusenji-no-Yu",
     "prefecture": "Chiba",
@@ -15945,6 +16496,24 @@
     }
   },
   {
+    "id": "tochigi-prefectural-museum",
+    "name": "Tochigi Prefectural Museum",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine",
+        "utsunomiya-castle-ruins-park"
+      ]
+    }
+  },
+  {
     "id": "tochoji",
     "name": "Tochoji",
     "prefecture": "Fukuoka",
@@ -15954,6 +16523,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "fukuoka-city"
+    }
+  },
+  {
+    "id": "todoroki-athletics-stadium",
+    "name": "Todoroki Athletics Stadium",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "entertainment",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
     }
   },
   {
@@ -16089,6 +16676,23 @@
     }
   },
   {
+    "id": "tokorozawa-aviation-museum",
+    "name": "Tokorozawa Aviation Museum",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "tokorozawa-city",
+      "nearbyDestinationIds": [
+        "tokorozawa-sakura-town",
+        "seibuen-yuenchi",
+        "tokorozawa-shinmei-shrine"
+      ]
+    }
+  },
+  {
     "id": "tokorozawa-city",
     "name": "Tokorozawa City",
     "prefecture": "Saitama",
@@ -16097,8 +16701,45 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "tokorozawa-aviation-museum",
+        "tokorozawa-sakura-town"
+      ],
       "nearbyDestinationIds": ["kawagoe-city", "saitama-city", "chichibu-city"]
+    }
+  },
+  {
+    "id": "tokorozawa-sakura-town",
+    "name": "Tokorozawa Sakura Town",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "cultural",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "tokorozawa-city",
+      "nearbyDestinationIds": [
+        "tokorozawa-aviation-museum",
+        "seibuen-yuenchi",
+        "tokorozawa-shinmei-shrine"
+      ]
+    }
+  },
+  {
+    "id": "tokorozawa-shinmei-shrine",
+    "name": "Tokorozawa Shinmei Shrine",
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "tokorozawa-city",
+      "nearbyDestinationIds": [
+        "tokorozawa-aviation-museum",
+        "tokorozawa-sakura-town",
+        "seibuen-yuenchi"
+      ]
     }
   },
   {
@@ -16755,8 +17396,46 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": ["ibaraki-mount-tsukuba"],
+      "featuredDestinationIds": [
+        "ibaraki-mount-tsukuba",
+        "jaxa-tsukuba-space-center",
+        "tsukuba-expo-center"
+      ],
       "nearbyDestinationIds": ["mito-city", "ibaraki-hitachi-seaside-park"]
+    }
+  },
+  {
+    "id": "tsukuba-expo-center",
+    "name": "Tsukuba Expo Center",
+    "prefecture": "Ibaraki",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "tsukuba-city",
+      "nearbyDestinationIds": [
+        "ibaraki-mount-tsukuba",
+        "jaxa-tsukuba-space-center"
+      ]
+    }
+  },
+  {
+    "id": "tsukui-castle",
+    "name": "Tsukui Castle Ruins",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "sagamihara-asamizo-park"
+      ]
     }
   },
   {
@@ -17119,6 +17798,24 @@
     }
   },
   {
+    "id": "utsunomiya-castle-ruins-park",
+    "name": "Utsunomiya Castle Ruins Park",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine",
+        "hachimanyama-park"
+      ]
+    }
+  },
+  {
     "id": "utsunomiya-city",
     "name": "Utsunomiya City",
     "prefecture": "Tochigi",
@@ -17130,7 +17827,9 @@
       "featuredDestinationIds": [
         "utsunomiya-oya",
         "kirasse-gyoza-food-hall",
-        "utsunomiya-futaarayama-shrine"
+        "utsunomiya-futaarayama-shrine",
+        "utsunomiya-castle-ruins-park",
+        "hachimanyama-park"
       ],
       "nearbyDestinationIds": [
         "nikko-city",
@@ -17253,6 +17952,23 @@
     "status": "beta",
     "relationships": {
       "parentDestinationId": "naruto-city"
+    }
+  },
+  {
+    "id": "verny-park",
+    "name": "Verny Park",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokosuka-city",
+      "nearbyDestinationIds": [
+        "yokosuka-museum-of-art",
+        "mikasa-park",
+        "dobuita-street"
+      ]
     }
   },
   {
@@ -18043,12 +18759,25 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["yokosuka-museum-of-art", "mikasa-park"],
       "nearbyDestinationIds": [
         "yokohama-city",
         "fujisawa-city",
         "kamakura-city"
       ]
+    }
+  },
+  {
+    "id": "yokosuka-museum-of-art",
+    "name": "Yokosuka Museum of Art",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yokosuka-city",
+      "nearbyDestinationIds": ["mikasa-park", "verny-park", "dobuita-street"]
     }
   },
   {
@@ -18242,6 +18971,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "kamakura-city"
+    }
+  },
+  {
+    "id": "yumemigasaki-zoological-park",
+    "name": "Yumemigasaki Zoological Park",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
     }
   },
   {

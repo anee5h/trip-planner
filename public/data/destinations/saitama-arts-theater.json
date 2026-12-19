@@ -1,0 +1,281 @@
+{
+  "id": "saitama-arts-theater",
+  "name": "Saitama Arts Theater",
+  "nameJa": "彩の国さいたま芸術劇場",
+  "aliases": ["彩の国さいたま芸術劇場"],
+  "prefecture": "Saitama",
+  "region": "Kanto",
+  "kind": "cultural",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Saitama:saitama",
+  "coordinates": {
+    "lat": 35.87722222,
+    "lng": 139.62188889
+  },
+  "categories": ["Culture", "Museum", "Indoor", "Family"],
+  "tags": [
+    "Saitama Arts Theater",
+    "彩の国さいたま芸術劇場",
+    "Saitama City",
+    "さいたま市",
+    "Saitama",
+    "Culture",
+    "Museum",
+    "Indoor",
+    "Family"
+  ],
+  "description": "Saitama Arts Theater is a cultural facility in Saitama City, Saitama, Japan.",
+  "highlights": [
+    "Cultural facilities at Saitama Arts Theater",
+    "Events and exhibitions in Saitama City",
+    "Check the official website for current programs"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Saitama Arts Theater before planning a visit.",
+  "notesJa": "彩の国さいたま芸術劇場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.saf.or.jp/arthall/"
+  },
+  "content": {
+    "en": {
+      "name": "Saitama Arts Theater",
+      "description": "Saitama Arts Theater is a cultural facility in Saitama City, Saitama, Japan.",
+      "highlights": [
+        "Cultural facilities at Saitama Arts Theater",
+        "Events and exhibitions in Saitama City",
+        "Check the official website for current programs"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Saitama Arts Theater before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "彩の国さいたま芸術劇場",
+      "description": "彩の国さいたま芸術劇場（さいのくにさいたまげいじゅつげきじょう、Sai-no-Kuni Saitama Arts Theater）は、埼玉県さいたま市中央区に位置する、埼玉県立の複合舞台芸術施設である。 さいたま市内にある「さいたま」と名の付く施設であるが、さいたま市の成立前に完成し、管理者はさいたま市ではなく埼玉県である。",
+      "highlights": [
+        "彩の国さいたま芸術劇場の文化施設",
+        "さいたま市の展示・催し",
+        "公式サイトで最新プログラムを確認"
+      ],
+      "notes": "彩の国さいたま芸術劇場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.saf.or.jp/arthall/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg/1280px-Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg/1280px-Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg",
+  "heroImageSubject": {
+    "en": "Saitama Arts Theater",
+    "ja": "彩の国さいたま芸術劇場"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "PRiMENON, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Saitama Arts Theater; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Saitama Arts Theater and around its main sights."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 6,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 85% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "season": {
+    "spring": 8.5,
+    "summer": 8.5,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "saitama-city",
+    "nearbyDestinationIds": [
+      "iwatsuki-ningyo-museum",
+      "musashi-ichinomiya-hikawa-shrine",
+      "omiya-bonsai-art-museum",
+      "omiya-bonsai-village"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Saitama Arts Theater in Saitama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.saf.or.jp/arthall/",
+        "title": "Saitama Arts Theater official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E3%81%AE%E5%9B%BD%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+        "title": "Japanese Wikipedia: 彩の国さいたま芸術劇場",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.saf.or.jp/arthall/",
+          "title": "Saitama Arts Theater official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E3%81%AE%E5%9B%BD%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+          "title": "Japanese Wikipedia: 彩の国さいたま芸術劇場",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.saf.or.jp/arthall/",
+          "title": "Saitama Arts Theater official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E3%81%AE%E5%9B%BD%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+          "title": "Japanese Wikipedia: 彩の国さいたま芸術劇場",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.saf.or.jp/arthall/",
+          "title": "Saitama Arts Theater official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E3%81%AE%E5%9B%BD%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+          "title": "Japanese Wikipedia: 彩の国さいたま芸術劇場",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.saf.or.jp/arthall/",
+          "title": "Saitama Arts Theater official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.saf.or.jp/arthall/",
+          "title": "Saitama Arts Theater official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E3%81%AE%E5%9B%BD%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+          "title": "Japanese Wikipedia: 彩の国さいたま芸術劇場",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E3%81%AE%E5%9B%BD%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+          "title": "Japanese Wikipedia: 彩の国さいたま芸術劇場",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

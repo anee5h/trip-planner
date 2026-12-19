@@ -1,0 +1,280 @@
+{
+  "id": "nikaryo-canal",
+  "name": "Nikaryo Canal",
+  "nameJa": "二ヶ領用水",
+  "aliases": ["二ヶ領用水"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:kawasaki",
+  "coordinates": {
+    "lat": 35.6074577,
+    "lng": 139.6053408
+  },
+  "categories": ["History", "Culture", "Walking"],
+  "tags": [
+    "Nikaryo Canal",
+    "二ヶ領用水",
+    "Kawasaki City",
+    "川崎",
+    "Kanagawa",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "Nikaryo Canal is a historic site in Kawasaki City, Kanagawa, Japan.",
+  "highlights": [
+    "Historic site at Nikaryo Canal",
+    "Local heritage in Kawasaki City",
+    "Check the official website for visiting information"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nikaryo Canal before planning a visit.",
+  "notesJa": "2019年に後述する水害による所蔵品被害を受けた後に休館となり、取り壊しが決定した。 ミュージアムは多摩区の生田緑地に移転することが2023年に決まり、2029年以降にオープンする予定。 2024年時点で施設としては利用できないが、事務所は場所を移して存続している。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.kawasaki.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Nikaryo Canal",
+      "description": "Nikaryo Canal is a historic site in Kawasaki City, Kanagawa, Japan.",
+      "highlights": [
+        "Historic site at Nikaryo Canal",
+        "Local heritage in Kawasaki City",
+        "Check the official website for visiting information"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nikaryo Canal before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "二ヶ領用水",
+      "description": "川崎市市民ミュージアム（かわさきししみんミュージアム）は、神奈川県川崎市中原区の等々力緑地にあった公立博物館・美術館。 ミュージアムショップ、図書閲覧室などの施設もある、総合的な文化施設だった。 「TOP&カード提示割引」の加盟施設。",
+      "highlights": [
+        "二ヶ領用水の史跡",
+        "川崎の歴史と文化",
+        "公式サイトで見学情報を確認"
+      ],
+      "notes": "2019年に後述する水害による所蔵品被害を受けた後に休館となり、取り壊しが決定した。 ミュージアムは多摩区の生田緑地に移転することが2023年に決まり、2029年以降にオープンする予定。 2024年時点で施設としては利用できないが、事務所は場所を移して存続している。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.kawasaki.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nikaryo_Shukugawara_06a6995v.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nikaryo_Shukugawara_06a6995v.jpg",
+  "heroImageSubject": {
+    "en": "Nikaryo Canal",
+    "ja": "二ヶ領用水"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wikimedia Commons contributor, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikaryo_Shukugawara_06a6995v.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nikaryo Canal; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nikaryo Canal and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "season": {
+    "spring": 9,
+    "summer": 7.9,
+    "autumn": 8.7,
+    "winter": 7.9
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kawasaki-city",
+    "nearbyDestinationIds": [
+      "fujiko-f-fujio-museum",
+      "ikuta-ryokuchi",
+      "kanayama-shrine",
+      "kawasaki-daishi"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Nikaryo Canal in Kawasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.kawasaki.jp/",
+        "title": "Nikaryo Canal official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
+        "title": "Japanese Wikipedia: 二ヶ領用水",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.kawasaki.jp/",
+          "title": "Nikaryo Canal official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
+          "title": "Japanese Wikipedia: 二ヶ領用水",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.kawasaki.jp/",
+          "title": "Nikaryo Canal official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
+          "title": "Japanese Wikipedia: 二ヶ領用水",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.kawasaki.jp/",
+          "title": "Nikaryo Canal official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
+          "title": "Japanese Wikipedia: 二ヶ領用水",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.kawasaki.jp/",
+          "title": "Nikaryo Canal official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.kawasaki.jp/",
+          "title": "Nikaryo Canal official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
+          "title": "Japanese Wikipedia: 二ヶ領用水",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
+          "title": "Japanese Wikipedia: 二ヶ領用水",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -5418,7 +5418,7 @@
     "walkingMin": 40,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 5,
+      "min": 6,
       "max": 12
     },
     "collections": [],
@@ -5480,7 +5480,10 @@
     "businessHours": "Open access",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "southern-beach-chigasaki",
+        "chigasaki-city-museum-of-art"
+      ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
     },
     "editorialLifecycle": "published"
@@ -20673,7 +20676,7 @@
     "walkingMin": 40,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 5,
+      "min": 6,
       "max": 12
     },
     "collections": [],
@@ -20735,7 +20738,10 @@
     "businessHours": "Open access",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum"
+      ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
     },
     "editorialLifecycle": "published"
@@ -20852,7 +20858,9 @@
         "taro-okamoto-museum-of-art",
         "fujiko-f-fujio-museum",
         "lazona-kawasaki-plaza",
-        "todoroki-ryokuchi"
+        "todoroki-ryokuchi",
+        "kawasaki-marien",
+        "kawasaki-science-museum"
       ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
     },
@@ -36543,7 +36551,9 @@
     "businessHours": "Open access",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "kanagawa-prefectural-museum-of-natural-history"
+      ],
       "nearbyDestinationIds": ["hakone-town", "fujisawa-city", "yokohama-city"]
     },
     "editorialLifecycle": "published"
@@ -40898,7 +40908,7 @@
     "walkingMin": 40,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 5,
+      "min": 6,
       "max": 12
     },
     "collections": [
@@ -40966,7 +40976,7 @@
     "businessHours": "Open access",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["sagamihara-city-museum", "sagamihara-park"],
       "nearbyDestinationIds": ["hakone-town", "yokohama-city", "fujisawa-city"]
     },
     "editorialLifecycle": "published"
@@ -41089,7 +41099,9 @@
         "saitama-shintoshin",
         "iwatsuki-ningyo-museum",
         "omiya-park",
-        "musashi-ichinomiya-hikawa-shrine"
+        "musashi-ichinomiya-hikawa-shrine",
+        "saitama-prefectural-museum-of-history-and-folklore",
+        "saitama-arts-theater"
       ],
       "nearbyDestinationIds": ["kawagoe-city", "chichibu-city"]
     },
@@ -49630,7 +49642,7 @@
     "walkingMin": 40,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -49692,7 +49704,10 @@
     "businessHours": "Open access",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "tokorozawa-aviation-museum",
+        "tokorozawa-sakura-town"
+      ],
       "nearbyDestinationIds": ["kawagoe-city", "saitama-city", "chichibu-city"]
     },
     "editorialLifecycle": "published"
@@ -52073,7 +52088,7 @@
     "walkingMin": 40,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -52135,7 +52150,11 @@
     "businessHours": "Open access",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "featuredDestinationIds": ["ibaraki-mount-tsukuba"],
+      "featuredDestinationIds": [
+        "ibaraki-mount-tsukuba",
+        "jaxa-tsukuba-space-center",
+        "tsukuba-expo-center"
+      ],
       "nearbyDestinationIds": ["mito-city", "ibaraki-hitachi-seaside-park"]
     },
     "editorialLifecycle": "published"
@@ -53571,7 +53590,9 @@
       "featuredDestinationIds": [
         "utsunomiya-oya",
         "kirasse-gyoza-food-hall",
-        "utsunomiya-futaarayama-shrine"
+        "utsunomiya-futaarayama-shrine",
+        "utsunomiya-castle-ruins-park",
+        "hachimanyama-park"
       ],
       "nearbyDestinationIds": [
         "nikko-city",
@@ -55646,7 +55667,7 @@
     "walkingMin": 40,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -55708,7 +55729,7 @@
     "businessHours": "Open access",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["yokosuka-museum-of-art", "mikasa-park"],
       "nearbyDestinationIds": [
         "yokohama-city",
         "fujisawa-city",
@@ -147185,26 +147206,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.3,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 7.4,
-      "photography": 8.7,
-      "relaxation": 8.2,
-      "value": 8.6,
-      "uniqueness": 8.2,
-      "family": 8,
-      "historyAndCulture": 8.4,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -147322,26 +147323,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8,
-      "summer": 7.6,
-      "winter": 8.3,
-      "rain": 6.1,
-      "food": 7.4,
-      "photography": 9.1,
-      "relaxation": 8.2,
-      "value": 8.4,
-      "uniqueness": 8.4,
-      "family": 7.8,
-      "historyAndCulture": 8.2,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -147459,26 +147440,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 8.9,
-      "food": 6.6,
-      "photography": 8.6,
-      "relaxation": 8.4,
-      "value": 8.5,
-      "uniqueness": 8.4,
-      "family": 7.9,
-      "historyAndCulture": 7.8,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -147596,26 +147557,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.2,
-      "summer": 8,
-      "winter": 7.8,
-      "rain": 6.3,
-      "food": 6.6,
-      "photography": 8.8,
-      "relaxation": 8.3,
-      "value": 8.8,
-      "uniqueness": 8.2,
-      "family": 8.1,
-      "historyAndCulture": 8.2,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -147732,26 +147673,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8.1,
-      "summer": 7.9,
-      "winter": 8.2,
-      "rain": 6.5,
-      "food": 6.9,
-      "photography": 8.9,
-      "relaxation": 8.4,
-      "value": 8.5,
-      "uniqueness": 8.3,
-      "family": 8,
-      "historyAndCulture": 8,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -147869,26 +147790,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.1,
-      "summer": 7.9,
-      "winter": 8,
-      "rain": 8.8,
-      "food": 6.6,
-      "photography": 8.6,
-      "relaxation": 8.6,
-      "value": 8.9,
-      "uniqueness": 8.9,
-      "family": 8.1,
-      "historyAndCulture": 7.8,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148005,26 +147906,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 8,
-      "winter": 8.4,
-      "rain": 6.7,
-      "food": 6.8,
-      "photography": 8.9,
-      "relaxation": 8.5,
-      "value": 9,
-      "uniqueness": 8.3,
-      "family": 7.9,
-      "historyAndCulture": 7.8,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -148142,26 +148023,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.1,
-      "summer": 7.8,
-      "winter": 8.3,
-      "rain": 6.2,
-      "food": 7.5,
-      "photography": 8.9,
-      "relaxation": 8.1,
-      "value": 8.8,
-      "uniqueness": 8.1,
-      "family": 7.9,
-      "historyAndCulture": 7.8,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148279,26 +148140,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.1,
-      "summer": 8,
-      "winter": 7.8,
-      "rain": 8.4,
-      "food": 7.2,
-      "photography": 8.9,
-      "relaxation": 8.6,
-      "value": 8.9,
-      "uniqueness": 8.2,
-      "family": 7.8,
-      "historyAndCulture": 7.8,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148415,26 +148256,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.4,
-      "summer": 7.8,
-      "winter": 8.5,
-      "rain": 6.8,
-      "food": 7.4,
-      "photography": 8.6,
-      "relaxation": 8.5,
-      "value": 8.9,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 7.9,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -148552,26 +148373,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.3,
-      "summer": 7.9,
-      "winter": 8,
-      "rain": 6.6,
-      "food": 6.6,
-      "photography": 9.2,
-      "relaxation": 8.2,
-      "value": 9,
-      "uniqueness": 8.2,
-      "family": 7.8,
-      "historyAndCulture": 8.4,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148689,26 +148490,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8.2,
-      "summer": 8,
-      "winter": 7.9,
-      "rain": 6.5,
-      "food": 7.4,
-      "photography": 9.2,
-      "relaxation": 8.2,
-      "value": 8.6,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 8,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148826,26 +148607,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 7.9,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 6.9,
-      "photography": 9.2,
-      "relaxation": 8.3,
-      "value": 8.9,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 7.8,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148963,26 +148724,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.1,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 6.8,
-      "photography": 8.6,
-      "relaxation": 8.5,
-      "value": 8.4,
-      "uniqueness": 8.3,
-      "family": 7.9,
-      "historyAndCulture": 7.9,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149100,26 +148841,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.1,
-      "summer": 8,
-      "winter": 7.8,
-      "rain": 8.4,
-      "food": 7.1,
-      "photography": 9,
-      "relaxation": 8.3,
-      "value": 8.8,
-      "uniqueness": 8.8,
-      "family": 8.1,
-      "historyAndCulture": 7.9,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149236,26 +148957,6 @@
       "max": 1
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 7.9,
-      "summer": 7.6,
-      "winter": 8.4,
-      "rain": 6.1,
-      "food": 6.6,
-      "photography": 9,
-      "relaxation": 8.3,
-      "value": 9,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 8,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -149373,26 +149074,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.3,
-      "summer": 7.7,
-      "winter": 8.5,
-      "rain": 6.1,
-      "food": 7.1,
-      "photography": 8.9,
-      "relaxation": 8.7,
-      "value": 8.6,
-      "uniqueness": 8.8,
-      "family": 7.8,
-      "historyAndCulture": 8.4,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149510,26 +149191,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8,
-      "summer": 7.6,
-      "winter": 8,
-      "rain": 8.6,
-      "food": 7.5,
-      "photography": 9.2,
-      "relaxation": 8.7,
-      "value": 8.5,
-      "uniqueness": 8.7,
-      "family": 8.1,
-      "historyAndCulture": 8.5,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149647,26 +149308,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8,
-      "summer": 8.2,
-      "winter": 7.8,
-      "rain": 6.2,
-      "food": 7.1,
-      "photography": 8.8,
-      "relaxation": 8.3,
-      "value": 8.5,
-      "uniqueness": 8.3,
-      "family": 8.1,
-      "historyAndCulture": 8.5,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149784,26 +149425,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.1,
-      "summer": 8.2,
-      "winter": 7.9,
-      "rain": 8.9,
-      "food": 6.8,
-      "photography": 8.8,
-      "relaxation": 8.1,
-      "value": 8.7,
-      "uniqueness": 8.2,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149921,26 +149542,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.5,
-      "summer": 8.2,
-      "winter": 8.2,
-      "rain": 6.2,
-      "food": 7.4,
-      "photography": 9.1,
-      "relaxation": 8.4,
-      "value": 8.9,
-      "uniqueness": 8.1,
-      "family": 7.9,
-      "historyAndCulture": 8.3,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150058,26 +149659,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8,
-      "summer": 7.7,
-      "winter": 8,
-      "rain": 8.6,
-      "food": 6.6,
-      "photography": 8.8,
-      "relaxation": 8.5,
-      "value": 8.4,
-      "uniqueness": 8.3,
-      "family": 7.9,
-      "historyAndCulture": 8.2,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150194,26 +149775,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 7.9,
-      "summer": 8,
-      "winter": 8.2,
-      "rain": 6.9,
-      "food": 6.8,
-      "photography": 9.1,
-      "relaxation": 8.1,
-      "value": 8.5,
-      "uniqueness": 8.4,
-      "family": 8,
-      "historyAndCulture": 7.9,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -150331,26 +149892,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.4,
-      "summer": 8.1,
-      "winter": 8,
-      "rain": 6.4,
-      "food": 7.2,
-      "photography": 9.1,
-      "relaxation": 8.4,
-      "value": 8.8,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150468,26 +150009,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8,
-      "summer": 8.2,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 6.5,
-      "photography": 9.2,
-      "relaxation": 8.8,
-      "value": 9,
-      "uniqueness": 8.9,
-      "family": 7.8,
-      "historyAndCulture": 8.3,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150604,26 +150125,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.2,
-      "summer": 7.9,
-      "winter": 8,
-      "rain": 7.9,
-      "food": 6.5,
-      "photography": 8.7,
-      "relaxation": 8.3,
-      "value": 8.8,
-      "uniqueness": 8.9,
-      "family": 8.1,
-      "historyAndCulture": 8.2,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5,
@@ -150740,26 +150241,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.5,
-      "summer": 7.6,
-      "winter": 8,
-      "rain": 7,
-      "food": 6.5,
-      "photography": 8.6,
-      "relaxation": 8.1,
-      "value": 8.9,
-      "uniqueness": 8.9,
-      "family": 7.9,
-      "historyAndCulture": 8.3,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -150877,26 +150358,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8,
-      "summer": 7.7,
-      "winter": 8,
-      "rain": 8.9,
-      "food": 6.9,
-      "photography": 9.1,
-      "relaxation": 8.5,
-      "value": 8.6,
-      "uniqueness": 8.3,
-      "family": 8,
-      "historyAndCulture": 8.2,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151014,26 +150475,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8.1,
-      "summer": 7.9,
-      "winter": 8.5,
-      "rain": 8.8,
-      "food": 7.5,
-      "photography": 9.1,
-      "relaxation": 8.2,
-      "value": 8.8,
-      "uniqueness": 8.7,
-      "family": 8,
-      "historyAndCulture": 8,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151151,26 +150592,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.4,
-      "summer": 8.1,
-      "winter": 7.9,
-      "rain": 6.3,
-      "food": 6.9,
-      "photography": 8.7,
-      "relaxation": 8.3,
-      "value": 8.6,
-      "uniqueness": 8.2,
-      "family": 8.1,
-      "historyAndCulture": 7.8,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151288,26 +150709,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.2,
-      "summer": 7.9,
-      "winter": 8.4,
-      "rain": 8.3,
-      "food": 7.1,
-      "photography": 8.6,
-      "relaxation": 8.2,
-      "value": 8.5,
-      "uniqueness": 8.8,
-      "family": 8.1,
-      "historyAndCulture": 7.7,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151425,26 +150826,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.4,
-      "summer": 7.8,
-      "winter": 8,
-      "rain": 8.3,
-      "food": 6.5,
-      "photography": 8.8,
-      "relaxation": 8.6,
-      "value": 8.7,
-      "uniqueness": 8.8,
-      "family": 7.8,
-      "historyAndCulture": 7.9,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151562,26 +150943,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.1,
-      "summer": 7.8,
-      "winter": 8.2,
-      "rain": 8.3,
-      "food": 6.5,
-      "photography": 9,
-      "relaxation": 8.7,
-      "value": 8.7,
-      "uniqueness": 8.2,
-      "family": 8.1,
-      "historyAndCulture": 7.9,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151698,26 +151059,6 @@
       "max": 2.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 7.9,
-      "summer": 7.7,
-      "winter": 7.8,
-      "rain": 7,
-      "food": 7.1,
-      "photography": 9.2,
-      "relaxation": 8.4,
-      "value": 8.7,
-      "uniqueness": 8.4,
-      "family": 7.8,
-      "historyAndCulture": 8,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5,
@@ -151834,26 +151175,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8.5,
-      "summer": 8.2,
-      "winter": 8.3,
-      "rain": 6.3,
-      "food": 6.5,
-      "photography": 8.8,
-      "relaxation": 8.5,
-      "value": 8.8,
-      "uniqueness": 8.2,
-      "family": 8,
-      "historyAndCulture": 8.5,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -151971,26 +151292,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.3,
-      "summer": 7.6,
-      "winter": 8.4,
-      "rain": 8.3,
-      "food": 7.2,
-      "photography": 8.7,
-      "relaxation": 8.8,
-      "value": 8.6,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 8.3,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152108,26 +151409,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8,
-      "summer": 8.2,
-      "winter": 7.9,
-      "rain": 6.7,
-      "food": 6.9,
-      "photography": 8.9,
-      "relaxation": 8.3,
-      "value": 8.7,
-      "uniqueness": 8.4,
-      "family": 8,
-      "historyAndCulture": 8.5,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152245,26 +151526,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8.2,
-      "summer": 8.1,
-      "winter": 8.5,
-      "rain": 8.7,
-      "food": 6.6,
-      "photography": 8.9,
-      "relaxation": 8.7,
-      "value": 8.7,
-      "uniqueness": 8.3,
-      "family": 7.8,
-      "historyAndCulture": 8,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152382,26 +151643,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8.5,
-      "summer": 7.9,
-      "winter": 8.3,
-      "rain": 8.5,
-      "food": 6.5,
-      "photography": 9.1,
-      "relaxation": 8.5,
-      "value": 8.7,
-      "uniqueness": 8.1,
-      "family": 7.8,
-      "historyAndCulture": 8.5,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152518,26 +151759,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 7.9,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 6.5,
-      "photography": 8.8,
-      "relaxation": 8.6,
-      "value": 9,
-      "uniqueness": 8.6,
-      "family": 7.9,
-      "historyAndCulture": 7.9,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -152654,26 +151875,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 7.9,
-      "summer": 7.6,
-      "winter": 8.5,
-      "rain": 6.6,
-      "food": 7.4,
-      "photography": 9,
-      "relaxation": 8.6,
-      "value": 8.5,
-      "uniqueness": 8.2,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -152791,26 +151992,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.1,
-      "summer": 7.9,
-      "winter": 8.2,
-      "rain": 6.6,
-      "food": 7.4,
-      "photography": 8.6,
-      "relaxation": 8.5,
-      "value": 8.4,
-      "uniqueness": 8.9,
-      "family": 7.8,
-      "historyAndCulture": 7.8,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152927,26 +152108,6 @@
       "max": 1
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 7.9,
-      "summer": 8.1,
-      "winter": 8.3,
-      "rain": 6.6,
-      "food": 6.5,
-      "photography": 8.7,
-      "relaxation": 8.1,
-      "value": 8.8,
-      "uniqueness": 8.4,
-      "family": 7.9,
-      "historyAndCulture": 8,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -153063,26 +152224,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 8.2,
-      "winter": 7.8,
-      "rain": 6.7,
-      "food": 7.5,
-      "photography": 9.2,
-      "relaxation": 8.2,
-      "value": 8.6,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 8.3,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -153131,6 +152272,4879 @@
         "hakkeijima",
         "kannai-yokohama",
         "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "southern-beach-chigasaki",
+    "name": "Southern Beach Chigasaki",
+    "nameJa": "サザンビーチちがさき",
+    "kind": "beach",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:chigasaki",
+    "aliases": ["サザンビーチちがさき"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Nature", "Waterfront", "Photography", "Walking"],
+    "tags": [
+      "Southern Beach Chigasaki",
+      "サザンビーチちがさき",
+      "Chigasaki City",
+      "茅ヶ崎市",
+      "Kanagawa",
+      "Nature",
+      "Waterfront",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Southern_Beach_Chigasaki01.jpg",
+    "heroImageSubject": {
+      "en": "Southern Beach Chigasaki",
+      "ja": "サザンビーチちがさき"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Southern_Beach_Chigasaki01.jpg",
+    "description": "Southern Beach Chigasaki is a beach in Chigasaki City, Kanagawa, Japan.",
+    "highlights": [
+      "Coastal scenery at Southern Beach Chigasaki",
+      "Seaside visit in Chigasaki City",
+      "Check the official website for seasonal conditions"
+    ],
+    "coordinates": {
+      "lat": 35.31827778,
+      "lng": 139.40383333
+    },
+    "officialWebsite": "http://southernbeachchigasaki.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.3,
+      "autumn": 8.6,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 0,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "chigasaki-city",
+      "nearbyDestinationIds": [
+        "chigasaki-city-museum-of-art",
+        "chigasaki-city-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "chigasaki-city-museum-of-art",
+    "name": "Chigasaki City Museum of Art",
+    "nameJa": "茅ヶ崎市美術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:chigasaki",
+    "aliases": ["茅ヶ崎市美術館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Chigasaki City Museum of Art",
+      "茅ヶ崎市美術館",
+      "Chigasaki City",
+      "茅ヶ崎市",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Chigasaki_City_Art_museum.jpg/1280px-Chigasaki_City_Art_museum.jpg",
+    "heroImageSubject": {
+      "en": "Chigasaki City Museum of Art",
+      "ja": "茅ヶ崎市美術館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Chigasaki_City_Art_museum.jpg/1280px-Chigasaki_City_Art_museum.jpg",
+    "description": "Chigasaki City Museum of Art is a museum in Chigasaki City, Kanagawa, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Chigasaki City Museum of Art",
+      "Indoor visit option in Chigasaki City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.32619444,
+      "lng": 139.40627778
+    },
+    "officialWebsite": "https://www.chigasaki-museum.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.3,
+      "autumn": 8.8,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "chigasaki-city",
+      "nearbyDestinationIds": [
+        "southern-beach-chigasaki",
+        "chigasaki-city-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "chigasaki-city-museum",
+    "name": "Chigasaki City Museum",
+    "nameJa": "茅ヶ崎市博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:chigasaki",
+    "aliases": ["茅ヶ崎市博物館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Chigasaki City Museum",
+      "茅ヶ崎市博物館",
+      "Chigasaki City",
+      "茅ヶ崎市",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chigasaki_City_Museum_-_2024_May_3_various_22_11_10_018000.jpg/1280px-Chigasaki_City_Museum_-_2024_May_3_various_22_11_10_018000.jpg",
+    "heroImageSubject": {
+      "en": "Chigasaki City Museum",
+      "ja": "茅ヶ崎市博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chigasaki_City_Museum_-_2024_May_3_various_22_11_10_018000.jpg/1280px-Chigasaki_City_Museum_-_2024_May_3_various_22_11_10_018000.jpg",
+    "description": "Chigasaki City Museum is a museum in Chigasaki City, Kanagawa, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Chigasaki City Museum",
+      "Indoor visit option in Chigasaki City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.36330556,
+      "lng": 139.41205556
+    },
+    "officialWebsite": "https://www.city.chigasaki.kanagawa.jp/bunka_rekishi/1023599/index.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.2,
+      "autumn": 8.6,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 55,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "chigasaki-city",
+      "nearbyDestinationIds": [
+        "southern-beach-chigasaki",
+        "chigasaki-city-museum-of-art"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokosuka-museum-of-art",
+    "name": "Yokosuka Museum of Art",
+    "nameJa": "横須賀美術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokosuka",
+    "aliases": ["横須賀美術館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Yokosuka Museum of Art",
+      "横須賀美術館",
+      "Yokosuka City",
+      "横須賀市",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Yokosuka_Museum_of_Art_20100709-03.jpg/1280px-Yokosuka_Museum_of_Art_20100709-03.jpg",
+    "heroImageSubject": {
+      "en": "Yokosuka Museum of Art",
+      "ja": "横須賀美術館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Yokosuka_Museum_of_Art_20100709-03.jpg/1280px-Yokosuka_Museum_of_Art_20100709-03.jpg",
+    "description": "Yokosuka Museum of Art (横須賀美術館, Yokosuka bijutsukan) opened in Kannonzaki Park (観音崎公園), Yokosuka, Kanagawa Prefecture, Japan, in 2007.",
+    "highlights": [
+      "Exhibits and local culture at Yokosuka Museum of Art",
+      "Indoor visit option in Yokosuka City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.259442,
+      "lng": 139.737936
+    },
+    "officialWebsite": "https://www.yokosuka-moa.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.4,
+      "autumn": 8.6,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokosuka-city",
+      "nearbyDestinationIds": ["mikasa-park", "verny-park", "dobuita-street"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "mikasa-park",
+    "name": "Mikasa Park",
+    "nameJa": "三笠公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokosuka",
+    "aliases": ["三笠公園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Mikasa Park",
+      "三笠公園",
+      "Yokosuka City",
+      "横須賀市",
+      "Kanagawa",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Battleship_Mikasa_park.jpg/1280px-Battleship_Mikasa_park.jpg",
+    "heroImageSubject": {
+      "en": "Mikasa Park",
+      "ja": "三笠公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Battleship_Mikasa_park.jpg/1280px-Battleship_Mikasa_park.jpg",
+    "description": "Mikasa Park (三笠公園, Mikasa Kōen) is a park located in Yokosuka, Kanagawa, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Mikasa Park",
+      "Outdoor space in Yokosuka City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.28519444,
+      "lng": 139.67380556
+    },
+    "officialWebsite": "https://www.kanagawaparks.com/verny-mikasa/mikasa/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.8,
+      "autumn": 8.8,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokosuka-city",
+      "nearbyDestinationIds": [
+        "yokosuka-museum-of-art",
+        "verny-park",
+        "dobuita-street"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "verny-park",
+    "name": "Verny Park",
+    "nameJa": "ヴェルニー公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokosuka",
+    "aliases": ["ヴェルニー公園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Verny Park",
+      "ヴェルニー公園",
+      "Yokosuka City",
+      "横須賀市",
+      "Kanagawa",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Verny_Park_-_01.jpg/1280px-Verny_Park_-_01.jpg",
+    "heroImageSubject": {
+      "en": "Verny Park",
+      "ja": "ヴェルニー公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Verny_Park_-_01.jpg/1280px-Verny_Park_-_01.jpg",
+    "description": "Verny Park is a public park in Yokosuka City, Kanagawa, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Verny Park",
+      "Outdoor space in Yokosuka City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.28365,
+      "lng": 139.65868611
+    },
+    "officialWebsite": "https://www.kanagawaparks.com/verny-mikasa/verny/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.8,
+      "autumn": 8.8,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokosuka-city",
+      "nearbyDestinationIds": [
+        "yokosuka-museum-of-art",
+        "mikasa-park",
+        "dobuita-street"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "dobuita-street",
+    "name": "Dobuita Street",
+    "nameJa": "どぶ板通り",
+    "kind": "street",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokosuka",
+    "aliases": ["どぶ板通り"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Shopping", "Culture", "Food", "Walking"],
+    "tags": [
+      "Dobuita Street",
+      "どぶ板通り",
+      "Yokosuka City",
+      "横須賀市",
+      "Kanagawa",
+      "Shopping",
+      "Culture",
+      "Food",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dobuita_street.jpg/1280px-Dobuita_street.jpg",
+    "heroImageSubject": {
+      "en": "Dobuita Street",
+      "ja": "どぶ板通り"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dobuita_street.jpg/1280px-Dobuita_street.jpg",
+    "description": "Dobuita Street is a street in Yokosuka City, Kanagawa, Japan.",
+    "highlights": [
+      "Street atmosphere at Dobuita Street",
+      "Local shops in Yokosuka City",
+      "Check individual shop hours before visiting"
+    ],
+    "coordinates": {
+      "lat": 35.28187778,
+      "lng": 139.66561389
+    },
+    "officialWebsite": "https://dobuita-st.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 7.7,
+      "autumn": 8.6,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 45,
+    "indoorPercent": 25,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.4,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 4,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokosuka-city",
+      "nearbyDestinationIds": [
+        "yokosuka-museum-of-art",
+        "mikasa-park",
+        "verny-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kanagawa-prefectural-museum-of-natural-history",
+    "name": "Kanagawa Prefectural Museum of Natural History",
+    "nameJa": "神奈川県立生命の星・地球博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:odawara",
+    "aliases": ["神奈川県立生命の星・地球博物館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Kanagawa Prefectural Museum of Natural History",
+      "神奈川県立生命の星・地球博物館",
+      "Odawara City",
+      "小田原市",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kanagawa_Prefectural_Museum_of_Natural_History.JPG/1280px-Kanagawa_Prefectural_Museum_of_Natural_History.JPG",
+    "heroImageSubject": {
+      "en": "Kanagawa Prefectural Museum of Natural History",
+      "ja": "神奈川県立生命の星・地球博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kanagawa_Prefectural_Museum_of_Natural_History.JPG/1280px-Kanagawa_Prefectural_Museum_of_Natural_History.JPG",
+    "description": "The Kanagawa Prefectural Museum of Natural History (神奈川県立生命の星・地球博物館, Kanagawa kenritsu seimei no hoshi chikyū hakubutsukan) is a natural history museum in the city of Odawara in Kanagawa Prefecture, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Kanagawa Prefectural Museum of Natural History",
+      "Indoor visit option in Odawara City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.239222,
+      "lng": 139.12125
+    },
+    "officialWebsite": "https://nh.kanagawa-museum.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.4,
+      "autumn": 8.8,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "odawara-city",
+      "nearbyDestinationIds": ["odawara-castle"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sagamihara-city-museum",
+    "name": "Sagamihara City Museum",
+    "nameJa": "相模原市立博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:sagamihara",
+    "aliases": ["相模原市立博物館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Sagamihara City Museum",
+      "相模原市立博物館",
+      "Sagamihara City",
+      "相模原市",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Hayabusa-5.jpg/1280px-Hayabusa-5.jpg",
+    "heroImageSubject": {
+      "en": "Sagamihara City Museum",
+      "ja": "相模原市立博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Hayabusa-5.jpg/1280px-Hayabusa-5.jpg",
+    "description": "Sagamihara City Museum is a museum in Sagamihara City, Kanagawa, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Sagamihara City Museum",
+      "Indoor visit option in Sagamihara City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.55926944,
+      "lng": 139.39306111
+    },
+    "officialWebsite": "https://sagamiharacitymuseum.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.4,
+      "autumn": 8.6,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-park",
+        "sagamihara-asamizo-park",
+        "lake-miyagase"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sagamihara-park",
+    "name": "Sagamihara Park",
+    "nameJa": "神奈川県立相模原公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:sagamihara",
+    "aliases": ["神奈川県立相模原公園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Sagamihara Park",
+      "神奈川県立相模原公園",
+      "Sagamihara City",
+      "相模原市",
+      "Kanagawa",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Green_House_of_Sagamihara_park.jpg/1280px-Green_House_of_Sagamihara_park.jpg",
+    "heroImageSubject": {
+      "en": "Sagamihara Park",
+      "ja": "神奈川県立相模原公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Green_House_of_Sagamihara_park.jpg/1280px-Green_House_of_Sagamihara_park.jpg",
+    "description": "Sagamihara Park is a public park in Sagamihara City, Kanagawa, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Sagamihara Park",
+      "Outdoor space in Sagamihara City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.53197,
+      "lng": 139.38841
+    },
+    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.6,
+      "autumn": 8.8,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-asamizo-park",
+        "lake-miyagase"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sagamihara-asamizo-park",
+    "name": "Sagamihara Asamizo Park",
+    "nameJa": "相模原麻溝公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:sagamihara",
+    "aliases": ["相模原麻溝公園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Sagamihara Asamizo Park",
+      "相模原麻溝公園",
+      "Sagamihara City",
+      "相模原市",
+      "Kanagawa",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Stone_sign_of_Sagamihara_Asamizo_Park_in_2011.jpg/1280px-Stone_sign_of_Sagamihara_Asamizo_Park_in_2011.jpg",
+    "heroImageSubject": {
+      "en": "Sagamihara Asamizo Park",
+      "ja": "相模原麻溝公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Stone_sign_of_Sagamihara_Asamizo_Park_in_2011.jpg/1280px-Stone_sign_of_Sagamihara_Asamizo_Park_in_2011.jpg",
+    "description": "Sagamihara Asamizo Park is a public park in Sagamihara City, Kanagawa, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Sagamihara Asamizo Park",
+      "Outdoor space in Sagamihara City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.526806,
+      "lng": 139.392167
+    },
+    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.6,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "lake-miyagase"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "lake-miyagase",
+    "name": "Lake Miyagase",
+    "nameJa": "宮ヶ瀬湖",
+    "kind": "lake",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:sagamihara",
+    "aliases": ["宮ヶ瀬湖"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Nature", "Waterfront", "Photography", "Walking"],
+    "tags": [
+      "Lake Miyagase",
+      "宮ヶ瀬湖",
+      "Sagamihara City",
+      "相模原市",
+      "Kanagawa",
+      "Nature",
+      "Waterfront",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/MiyagaseKo.jpg/1280px-MiyagaseKo.jpg",
+    "heroImageSubject": {
+      "en": "Lake Miyagase",
+      "ja": "宮ヶ瀬湖"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/MiyagaseKo.jpg/1280px-MiyagaseKo.jpg",
+    "description": "Lake Miyagase is a lake in Sagamihara City, Kanagawa, Japan.",
+    "highlights": [
+      "Lakeside scenery at Lake Miyagase",
+      "Nature visit in Sagamihara City",
+      "Check the official website for access and facilities"
+    ],
+    "coordinates": {
+      "lat": 35.52944444,
+      "lng": 139.22916667
+    },
+    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.3,
+      "autumn": 8.6,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 45,
+    "indoorPercent": 0,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "sagamihara-asamizo-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tsukui-castle",
+    "name": "Tsukui Castle Ruins",
+    "nameJa": "津久井城",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:sagamihara",
+    "aliases": ["津久井城"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Tsukui Castle Ruins",
+      "津久井城",
+      "Sagamihara City",
+      "相模原市",
+      "Kanagawa",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tsukui-shiroyama.JPG/1280px-Tsukui-shiroyama.JPG",
+    "heroImageSubject": {
+      "en": "Tsukui Castle Ruins",
+      "ja": "津久井城"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tsukui-shiroyama.JPG/1280px-Tsukui-shiroyama.JPG",
+    "description": "Tsukui Castle Ruins is a historic site in Sagamihara City, Kanagawa, Japan.",
+    "highlights": [
+      "Historic site at Tsukui Castle Ruins",
+      "Local heritage in Sagamihara City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 35.5831474,
+      "lng": 139.2788219
+    },
+    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.9,
+      "autumn": 8.7,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "sagamihara-asamizo-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sagamihara-hikawa-shrine",
+    "name": "Sagamihara Hikawa Shrine",
+    "nameJa": "氷川神社",
+    "kind": "shrine",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:sagamihara",
+    "aliases": ["氷川神社", "氷川神社 (相模原市)"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Shrine", "History", "Culture"],
+    "tags": [
+      "Sagamihara Hikawa Shrine",
+      "氷川神社",
+      "Sagamihara City",
+      "相模原市",
+      "Kanagawa",
+      "Shrine",
+      "History",
+      "Culture"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Torii_hikawa-shrine_Sagamihara.jpg/1280px-Torii_hikawa-shrine_Sagamihara.jpg",
+    "heroImageSubject": {
+      "en": "Sagamihara Hikawa Shrine",
+      "ja": "氷川神社"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Torii_hikawa-shrine_Sagamihara.jpg/1280px-Torii_hikawa-shrine_Sagamihara.jpg",
+    "description": "Sagamihara Hikawa Shrine is a shrine in Sagamihara City, Kanagawa, Japan.",
+    "highlights": [
+      "Shrine grounds and history at Sagamihara Hikawa Shrine",
+      "Quiet visit in Sagamihara City",
+      "Check the official website for seasonal events"
+    ],
+    "coordinates": {
+      "lat": 35.581475,
+      "lng": 139.36081111
+    },
+    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.7,
+      "autumn": 8.7,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 30,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "sagamihara-asamizo-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sagamiko-resort-mori-mori",
+    "name": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+    "nameJa": "さがみ湖MORI MORI",
+    "kind": "amusement_park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:sagamihara",
+    "aliases": ["さがみ湖MORI MORI"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Amusement Park", "Family", "Entertainment", "Photography"],
+    "tags": [
+      "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+      "さがみ湖MORI MORI",
+      "Sagamihara City",
+      "相模原市",
+      "Kanagawa",
+      "Amusement Park",
+      "Family",
+      "Entertainment",
+      "Photography"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E3%82%AB%E3%83%A9%E3%82%AF%E3%83%AA%E7%A0%A6_%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88_%E3%83%97%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AC%E3%82%B9%E3%83%88_Jul_20%2C_2014.jpg",
+    "heroImageSubject": {
+      "en": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+      "ja": "さがみ湖MORI MORI"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E3%82%AB%E3%83%A9%E3%82%AF%E3%83%AA%E7%A0%A6_%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88_%E3%83%97%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AC%E3%82%B9%E3%83%88_Jul_20%2C_2014.jpg",
+    "description": "Lake Sagami Pleasure Forest or Sagamiko Resort Pleasure Forest (さがみ湖リゾート プレジャーフォレスト) formerly known as Sagamiko Picnic Land (さがみ湖ピクニックランドss) is an amusement park in Sagamihara, Japan.",
+    "highlights": [
+      "Rides and attractions at Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+      "Family outing in Sagamihara City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.6053966,
+      "lng": 139.207563
+    },
+    "officialWebsite": "https://www.sagamiko-resort.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.8,
+      "autumn": 8.8,
+      "winter": 7.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 60,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "sagamihara-city",
+      "nearbyDestinationIds": [
+        "lake-sagami",
+        "sagamihara-city-museum",
+        "sagamihara-park",
+        "sagamihara-asamizo-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yumemigasaki-zoological-park",
+    "name": "Yumemigasaki Zoological Park",
+    "nameJa": "夢見ヶ崎動物公園",
+    "kind": "zoo",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:kawasaki",
+    "aliases": ["夢見ヶ崎動物公園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Zoo", "Family", "Nature"],
+    "tags": [
+      "Yumemigasaki Zoological Park",
+      "夢見ヶ崎動物公園",
+      "Kawasaki City",
+      "川崎",
+      "Kanagawa",
+      "Zoo",
+      "Family",
+      "Nature"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Yumemigasaki-doubutukouen.jpg/1280px-Yumemigasaki-doubutukouen.jpg",
+    "heroImageSubject": {
+      "en": "Yumemigasaki Zoological Park",
+      "ja": "夢見ヶ崎動物公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Yumemigasaki-doubutukouen.jpg/1280px-Yumemigasaki-doubutukouen.jpg",
+    "description": "Yumemigasaki Zoological Park is a zoo in Kawasaki City, Kanagawa, Japan.",
+    "highlights": [
+      "Animal exhibits at Yumemigasaki Zoological Park",
+      "Family visit in Kawasaki City",
+      "Check the official website for hours and admission"
+    ],
+    "coordinates": {
+      "lat": 35.54913889,
+      "lng": 139.66519444
+    },
+    "officialWebsite": "https://www.yumemizoo.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.1,
+      "autumn": 8.6,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 50,
+    "indoorPercent": 25,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 4,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kawasaki-science-museum",
+    "name": "Kawasaki Science Museum",
+    "nameJa": "かわさき宙と緑の科学館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:kawasaki",
+    "aliases": ["かわさき宙と緑の科学館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Kawasaki Science Museum",
+      "かわさき宙と緑の科学館",
+      "Kawasaki City",
+      "川崎",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%E3%81%8B%E3%82%8F%E3%81%95%E3%81%8D%E5%AE%99%E3%81%A8%E7%B7%91%E3%81%AE%E7%A7%91%E5%AD%A6%E9%A4%A8_%28%E5%B7%9D%E5%B4%8E%E5%B8%82%E9%9D%92%E5%B0%91%E5%B9%B4%E7%A7%91%E5%AD%A6%E9%A4%A8%29_Aug_4%2C_2013.jpg/1280px-%E3%81%8B%E3%82%8F%E3%81%95%E3%81%8D%E5%AE%99%E3%81%A8%E7%B7%91%E3%81%AE%E7%A7%91%E5%AD%A6%E9%A4%A8_%28%E5%B7%9D%E5%B4%8E%E5%B8%82%E9%9D%92%E5%B0%91%E5%B9%B4%E7%A7%91%E5%AD%A6%E9%A4%A8%29_Aug_4%2C_2013.jpg",
+    "heroImageSubject": {
+      "en": "Kawasaki Science Museum",
+      "ja": "かわさき宙と緑の科学館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%E3%81%8B%E3%82%8F%E3%81%95%E3%81%8D%E5%AE%99%E3%81%A8%E7%B7%91%E3%81%AE%E7%A7%91%E5%AD%A6%E9%A4%A8_%28%E5%B7%9D%E5%B4%8E%E5%B8%82%E9%9D%92%E5%B0%91%E5%B9%B4%E7%A7%91%E5%AD%A6%E9%A4%A8%29_Aug_4%2C_2013.jpg/1280px-%E3%81%8B%E3%82%8F%E3%81%95%E3%81%8D%E5%AE%99%E3%81%A8%E7%B7%91%E3%81%AE%E7%A7%91%E5%AD%A6%E9%A4%A8_%28%E5%B7%9D%E5%B4%8E%E5%B8%82%E9%9D%92%E5%B0%91%E5%B9%B4%E7%A7%91%E5%AD%A6%E9%A4%A8%29_Aug_4%2C_2013.jpg",
+    "description": "Kawasaki Science Museum is a museum in Kawasaki City, Kanagawa, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Kawasaki Science Museum",
+      "Indoor visit option in Kawasaki City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.6085228,
+      "lng": 139.5614082
+    },
+    "officialWebsite": "https://www.city.kawasaki.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.5,
+      "autumn": 8.8,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kawasaki-racecourse",
+    "name": "Kawasaki Racecourse",
+    "nameJa": "川崎競馬場",
+    "kind": "entertainment",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:kawasaki",
+    "aliases": ["川崎競馬場"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Entertainment", "Family", "Photography", "Culture"],
+    "tags": [
+      "Kawasaki Racecourse",
+      "川崎競馬場",
+      "Kawasaki City",
+      "川崎",
+      "Kanagawa",
+      "Entertainment",
+      "Family",
+      "Photography",
+      "Culture"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kawasaki_Racecourse.JPG/1280px-Kawasaki_Racecourse.JPG",
+    "heroImageSubject": {
+      "en": "Kawasaki Racecourse",
+      "ja": "川崎競馬場"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kawasaki_Racecourse.JPG/1280px-Kawasaki_Racecourse.JPG",
+    "description": "Kawasaki Racecourse (川崎競馬場, Kawasaki Keiba-jō) is located in Kawasaki, Kanagawa, Japan.",
+    "highlights": [
+      "Visitor attractions at Kawasaki Racecourse",
+      "Family outing in Kawasaki City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.53236111,
+      "lng": 139.71066667
+    },
+    "officialWebsite": "http://www.kawasaki-keiba.jp",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 7.8,
+      "autumn": 8.6,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 45,
+    "indoorPercent": 20,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.4,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "muza-kawasaki-symphony-hall",
+    "name": "Muza Kawasaki Symphony Hall",
+    "nameJa": "ミューザ川崎シンフォニーホール",
+    "kind": "cultural",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:kawasaki",
+    "aliases": ["ミューザ川崎シンフォニーホール"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Culture", "Museum", "Indoor", "Family"],
+    "tags": [
+      "Muza Kawasaki Symphony Hall",
+      "ミューザ川崎シンフォニーホール",
+      "Kawasaki City",
+      "川崎",
+      "Kanagawa",
+      "Culture",
+      "Museum",
+      "Indoor",
+      "Family"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/32/Muza.jpg",
+    "heroImageSubject": {
+      "en": "Muza Kawasaki Symphony Hall",
+      "ja": "ミューザ川崎シンフォニーホール"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Muza.jpg",
+    "description": "Muza Kawasaki Symphony Hall (ミューザ川崎シンフォニーホール, Myūza Kawasaki Shinfonī Hōru) is a concert hall in Saiwai-ku, Kawasaki, Kanagawa, Japan.",
+    "highlights": [
+      "Cultural facilities at Muza Kawasaki Symphony Hall",
+      "Events and exhibitions in Kawasaki City",
+      "Check the official website for current programs"
+    ],
+    "coordinates": {
+      "lat": 35.53111111,
+      "lng": 139.69461111
+    },
+    "officialWebsite": "https://www.kawasaki-sym-hall.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.4,
+      "autumn": 8.8,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kawasaki-art-center",
+    "name": "Kawasaki Art Center",
+    "nameJa": "川崎市アートセンター",
+    "kind": "cultural",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:kawasaki",
+    "aliases": ["川崎市アートセンター"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Culture", "Museum", "Indoor", "Family"],
+    "tags": [
+      "Kawasaki Art Center",
+      "川崎市アートセンター",
+      "Kawasaki City",
+      "川崎",
+      "Kanagawa",
+      "Culture",
+      "Museum",
+      "Indoor",
+      "Family"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kawasaki_Art_Center.JPG/1280px-Kawasaki_Art_Center.JPG",
+    "heroImageSubject": {
+      "en": "Kawasaki Art Center",
+      "ja": "川崎市アートセンター"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kawasaki_Art_Center.JPG/1280px-Kawasaki_Art_Center.JPG",
+    "description": "Kawasaki Art Center is a cultural facility in Kawasaki City, Kanagawa, Japan.",
+    "highlights": [
+      "Cultural facilities at Kawasaki Art Center",
+      "Events and exhibitions in Kawasaki City",
+      "Check the official website for current programs"
+    ],
+    "coordinates": {
+      "lat": 35.60611111,
+      "lng": 139.50575
+    },
+    "officialWebsite": "http://kawasaki-ac.jp",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.3,
+      "autumn": 8.6,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "todoroki-athletics-stadium",
+    "name": "Todoroki Athletics Stadium",
+    "nameJa": "等々力陸上競技場",
+    "kind": "entertainment",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:kawasaki",
+    "aliases": ["等々力陸上競技場"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Entertainment", "Family", "Photography", "Culture"],
+    "tags": [
+      "Todoroki Athletics Stadium",
+      "等々力陸上競技場",
+      "Kawasaki City",
+      "川崎",
+      "Kanagawa",
+      "Entertainment",
+      "Family",
+      "Photography",
+      "Culture"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Todoroki_15031401.JPG/1280px-Todoroki_15031401.JPG",
+    "heroImageSubject": {
+      "en": "Todoroki Athletics Stadium",
+      "ja": "等々力陸上競技場"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Todoroki_15031401.JPG/1280px-Todoroki_15031401.JPG",
+    "description": "The Uvance Todoroki Stadium by Fujitsu (Uvanceとどろきスタジアム by Fujitsu, Yuvensu Todoroki Sutajiamu bai Fujitsu), officially Todoroki Athletics Stadium, a.",
+    "highlights": [
+      "Visitor attractions at Todoroki Athletics Stadium",
+      "Family outing in Kawasaki City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.58553611,
+      "lng": 139.65269722
+    },
+    "officialWebsite": "https://www.city.kawasaki.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 7.7,
+      "autumn": 8.7,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 45,
+    "indoorPercent": 20,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.4,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "nikaryo-canal",
+    "name": "Nikaryo Canal",
+    "nameJa": "二ヶ領用水",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:kawasaki",
+    "aliases": ["二ヶ領用水"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Nikaryo Canal",
+      "二ヶ領用水",
+      "Kawasaki City",
+      "川崎",
+      "Kanagawa",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nikaryo_Shukugawara_06a6995v.jpg",
+    "heroImageSubject": {
+      "en": "Nikaryo Canal",
+      "ja": "二ヶ領用水"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nikaryo_Shukugawara_06a6995v.jpg",
+    "description": "Nikaryo Canal is a historic site in Kawasaki City, Kanagawa, Japan.",
+    "highlights": [
+      "Historic site at Nikaryo Canal",
+      "Local heritage in Kawasaki City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 35.6074577,
+      "lng": 139.6053408
+    },
+    "officialWebsite": "https://www.city.kawasaki.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.9,
+      "autumn": 8.7,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kawaguchi-city-green-center",
+    "name": "Kawaguchi City Green Center",
+    "nameJa": "川口市立グリーンセンター",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:kawaguchi",
+    "aliases": ["川口市立グリーンセンター"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Kawaguchi City Green Center",
+      "川口市立グリーンセンター",
+      "Kawaguchi City",
+      "川口市",
+      "Saitama",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kawaguchi_Kawaguchi_Green_Center_Main_Gate_1.JPG/1280px-Kawaguchi_Kawaguchi_Green_Center_Main_Gate_1.JPG",
+    "heroImageSubject": {
+      "en": "Kawaguchi City Green Center",
+      "ja": "川口市立グリーンセンター"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kawaguchi_Kawaguchi_Green_Center_Main_Gate_1.JPG/1280px-Kawaguchi_Kawaguchi_Green_Center_Main_Gate_1.JPG",
+    "description": "The Kawaguchi Green Center (川口市立グリーンセンター, Kawaguchi Shiritsu Gurīnsentā), sometimes also called the Botanical Garden of Kawaguchi-City, is a city park and botanical garden located at Araijuku 700, Kawaguchi, Saitama, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Kawaguchi City Green Center",
+      "Outdoor space in Kawaguchi City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.84586111,
+      "lng": 139.72627778
+    },
+    "officialWebsite": "https://greencenter.1110city.com",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.8,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-science-museum",
+        "cupola-kawaguchi",
+        "kawaguchi-shrine",
+        "akayama-castle"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kawaguchi-science-museum",
+    "name": "Kawaguchi Science Museum",
+    "nameJa": "川口市立科学館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:kawaguchi",
+    "aliases": ["川口市立科学館"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Kawaguchi Science Museum",
+      "川口市立科学館",
+      "Kawaguchi City",
+      "川口市",
+      "Saitama",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Kawaguchi_Science_Museum.JPG/1280px-Kawaguchi_Science_Museum.JPG",
+    "heroImageSubject": {
+      "en": "Kawaguchi Science Museum",
+      "ja": "川口市立科学館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Kawaguchi_Science_Museum.JPG/1280px-Kawaguchi_Science_Museum.JPG",
+    "description": "Kawaguchi Science Museum is a museum in Kawaguchi City, Saitama, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Kawaguchi Science Museum",
+      "Indoor visit option in Kawaguchi City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.82733333,
+      "lng": 139.71991667
+    },
+    "officialWebsite": "http://www.kawaguchi.science.museum/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.5,
+      "autumn": 8.7,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "cupola-kawaguchi",
+        "kawaguchi-shrine",
+        "akayama-castle"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "cupola-kawaguchi",
+    "name": "Cupola Kawaguchi",
+    "nameJa": "キュポ・ラ",
+    "kind": "cultural",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:kawaguchi",
+    "aliases": ["キュポ・ラ"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Culture", "Museum", "Indoor", "Family"],
+    "tags": [
+      "Cupola Kawaguchi",
+      "キュポ・ラ",
+      "Kawaguchi City",
+      "川口市",
+      "Saitama",
+      "Culture",
+      "Museum",
+      "Indoor",
+      "Family"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Cupola_Kawaguchi_ac.jpg/1280px-Cupola_Kawaguchi_ac.jpg",
+    "heroImageSubject": {
+      "en": "Cupola Kawaguchi",
+      "ja": "キュポ・ラ"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Cupola_Kawaguchi_ac.jpg/1280px-Cupola_Kawaguchi_ac.jpg",
+    "description": "Cupola Kawaguchi is a cultural facility in Kawaguchi City, Saitama, Japan.",
+    "highlights": [
+      "Cultural facilities at Cupola Kawaguchi",
+      "Events and exhibitions in Kawaguchi City",
+      "Check the official website for current programs"
+    ],
+    "coordinates": {
+      "lat": 35.80097222,
+      "lng": 139.71847222
+    },
+    "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.4,
+      "autumn": 8.8,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum",
+        "kawaguchi-shrine",
+        "akayama-castle"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kawaguchi-shrine",
+    "name": "Kawaguchi Shrine",
+    "nameJa": "川口神社",
+    "kind": "shrine",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:kawaguchi",
+    "aliases": ["川口神社", "川口神社 (川口市)"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Shrine", "History", "Culture"],
+    "tags": [
+      "Kawaguchi Shrine",
+      "川口神社",
+      "Kawaguchi City",
+      "川口市",
+      "Saitama",
+      "Shrine",
+      "History",
+      "Culture"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kawaguchi_Jinja_%28Kawaguchi%29.JPG/1280px-Kawaguchi_Jinja_%28Kawaguchi%29.JPG",
+    "heroImageSubject": {
+      "en": "Kawaguchi Shrine",
+      "ja": "川口神社"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kawaguchi_Jinja_%28Kawaguchi%29.JPG/1280px-Kawaguchi_Jinja_%28Kawaguchi%29.JPG",
+    "description": "Kawaguchi Shrine is a shrine in Kawaguchi City, Saitama, Japan.",
+    "highlights": [
+      "Shrine grounds and history at Kawaguchi Shrine",
+      "Quiet visit in Kawaguchi City",
+      "Check the official website for seasonal events"
+    ],
+    "coordinates": {
+      "lat": 35.79819444,
+      "lng": 139.72269444
+    },
+    "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.9,
+      "autumn": 8.9,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 30,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum",
+        "cupola-kawaguchi",
+        "akayama-castle"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "akayama-castle",
+    "name": "Akayama Castle Ruins",
+    "nameJa": "赤山城",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:kawaguchi",
+    "aliases": ["赤山城"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Akayama Castle Ruins",
+      "赤山城",
+      "Kawaguchi City",
+      "川口市",
+      "Saitama",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ruins_of_Akayama_Castle_01.JPG/1280px-Ruins_of_Akayama_Castle_01.JPG",
+    "heroImageSubject": {
+      "en": "Akayama Castle Ruins",
+      "ja": "赤山城"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ruins_of_Akayama_Castle_01.JPG/1280px-Ruins_of_Akayama_Castle_01.JPG",
+    "description": "Akayama Castle Ruins is a historic site in Kawaguchi City, Saitama, Japan.",
+    "highlights": [
+      "Historic site at Akayama Castle Ruins",
+      "Local heritage in Kawaguchi City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 35.85030556,
+      "lng": 139.74691667
+    },
+    "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.8,
+      "autumn": 8.8,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum",
+        "cupola-kawaguchi",
+        "kawaguchi-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kawaguchi-auto-racecourse",
+    "name": "Kawaguchi Auto Racecourse",
+    "nameJa": "川口オートレース場",
+    "kind": "entertainment",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:kawaguchi",
+    "aliases": ["川口オートレース場"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Entertainment", "Family", "Photography", "Culture"],
+    "tags": [
+      "Kawaguchi Auto Racecourse",
+      "川口オートレース場",
+      "Kawaguchi City",
+      "川口市",
+      "Saitama",
+      "Entertainment",
+      "Family",
+      "Photography",
+      "Culture"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kawaguchi_auto1.jpg/1280px-Kawaguchi_auto1.jpg",
+    "heroImageSubject": {
+      "en": "Kawaguchi Auto Racecourse",
+      "ja": "川口オートレース場"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kawaguchi_auto1.jpg/1280px-Kawaguchi_auto1.jpg",
+    "description": "Kawaguchi Auto Racecourse is a entertainment venue in Kawaguchi City, Saitama, Japan.",
+    "highlights": [
+      "Visitor attractions at Kawaguchi Auto Racecourse",
+      "Family outing in Kawaguchi City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.81744444,
+      "lng": 139.72502778
+    },
+    "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 7.7,
+      "autumn": 8.7,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 45,
+    "indoorPercent": 20,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.4,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawaguchi-city",
+      "nearbyDestinationIds": [
+        "kawaguchi-city-green-center",
+        "kawaguchi-science-museum",
+        "cupola-kawaguchi",
+        "kawaguchi-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tokorozawa-aviation-museum",
+    "name": "Tokorozawa Aviation Museum",
+    "nameJa": "所沢航空発祥記念館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:tokorozawa",
+    "aliases": ["所沢航空発祥記念館"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Tokorozawa Aviation Museum",
+      "所沢航空発祥記念館",
+      "Tokorozawa City",
+      "所沢市",
+      "Saitama",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tokorozawa_Aviation_Museum.JPG",
+    "heroImageSubject": {
+      "en": "Tokorozawa Aviation Museum",
+      "ja": "所沢航空発祥記念館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tokorozawa_Aviation_Museum.JPG",
+    "description": "The Tokorozawa Aviation Museum (所沢航空発祥記念館, Tokorozawa Kōkū Hasshō Kinenkan) is a museum located in the city of Tokorozawa, Saitama, dedicated to the history of aviation in Japan.",
+    "highlights": [
+      "Exhibits and local culture at Tokorozawa Aviation Museum",
+      "Indoor visit option in Tokorozawa City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.799037,
+      "lng": 139.471806
+    },
+    "officialWebsite": "https://tam-web.jsf.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.5,
+      "autumn": 8.8,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "tokorozawa-city",
+      "nearbyDestinationIds": [
+        "tokorozawa-sakura-town",
+        "seibuen-yuenchi",
+        "tokorozawa-shinmei-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tokorozawa-sakura-town",
+    "name": "Tokorozawa Sakura Town",
+    "nameJa": "ところざわサクラタウン",
+    "kind": "cultural",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:tokorozawa",
+    "aliases": ["ところざわサクラタウン"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Culture", "Museum", "Indoor", "Family"],
+    "tags": [
+      "Tokorozawa Sakura Town",
+      "ところざわサクラタウン",
+      "Tokorozawa City",
+      "所沢市",
+      "Saitama",
+      "Culture",
+      "Museum",
+      "Indoor",
+      "Family"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/TOKOROZAWA_SAKURA_TOWN.2020-04-24.jpg/1280px-TOKOROZAWA_SAKURA_TOWN.2020-04-24.jpg",
+    "heroImageSubject": {
+      "en": "Tokorozawa Sakura Town",
+      "ja": "ところざわサクラタウン"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/TOKOROZAWA_SAKURA_TOWN.2020-04-24.jpg/1280px-TOKOROZAWA_SAKURA_TOWN.2020-04-24.jpg",
+    "description": "Tokorozawa Sakura Town (Japanese: ところざわサクラタウン, Hepburn: Tokorozawa Sakura Taun) is a pop cultural attraction complex in Tokorozawa, Saitama, Japan which opened in the fall of 2020.",
+    "highlights": [
+      "Cultural facilities at Tokorozawa Sakura Town",
+      "Events and exhibitions in Tokorozawa City",
+      "Check the official website for current programs"
+    ],
+    "coordinates": {
+      "lat": 35.7971734,
+      "lng": 139.5073314
+    },
+    "officialWebsite": "https://tokorozawa-sakuratown.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.5,
+      "autumn": 8.7,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "tokorozawa-city",
+      "nearbyDestinationIds": [
+        "tokorozawa-aviation-museum",
+        "seibuen-yuenchi",
+        "tokorozawa-shinmei-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "seibuen-yuenchi",
+    "name": "Seibuen Yuenchi",
+    "nameJa": "西武園ゆうえんち",
+    "kind": "amusement_park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:tokorozawa",
+    "aliases": ["西武園ゆうえんち"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Amusement Park", "Family", "Entertainment", "Photography"],
+    "tags": [
+      "Seibuen Yuenchi",
+      "西武園ゆうえんち",
+      "Tokorozawa City",
+      "所沢市",
+      "Saitama",
+      "Amusement Park",
+      "Family",
+      "Entertainment",
+      "Photography"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seibuen_Yuenchi_Entrance_2021.jpg/1280px-Seibuen_Yuenchi_Entrance_2021.jpg",
+    "heroImageSubject": {
+      "en": "Seibuen Yuenchi",
+      "ja": "西武園ゆうえんち"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seibuen_Yuenchi_Entrance_2021.jpg/1280px-Seibuen_Yuenchi_Entrance_2021.jpg",
+    "description": "Seibuen Yuenchi is a amusement park in Tokorozawa City, Saitama, Japan.",
+    "highlights": [
+      "Rides and attractions at Seibuen Yuenchi",
+      "Family outing in Tokorozawa City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.76830556,
+      "lng": 139.44219444
+    },
+    "officialWebsite": "https://www.seibuen-yuuenchi.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.7,
+      "autumn": 8.9,
+      "winter": 7.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 60,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "tokorozawa-city",
+      "nearbyDestinationIds": [
+        "tokorozawa-aviation-museum",
+        "tokorozawa-sakura-town",
+        "tokorozawa-shinmei-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tokorozawa-shinmei-shrine",
+    "name": "Tokorozawa Shinmei Shrine",
+    "nameJa": "所澤神明社",
+    "kind": "shrine",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:tokorozawa",
+    "aliases": ["所澤神明社"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Shrine", "History", "Culture"],
+    "tags": [
+      "Tokorozawa Shinmei Shrine",
+      "所澤神明社",
+      "Tokorozawa City",
+      "所沢市",
+      "Saitama",
+      "Shrine",
+      "History",
+      "Culture"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tokorosawa_Shinmei-sha_100117.jpg",
+    "heroImageSubject": {
+      "en": "Tokorozawa Shinmei Shrine",
+      "ja": "所澤神明社"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tokorosawa_Shinmei-sha_100117.jpg",
+    "description": "Tokorozawa Shimei Shrine (所澤神明社, Tokorosawa shinmei-sha) is a Shinto shrine in Tokorozawa, Saitama, Japan.",
+    "highlights": [
+      "Shrine grounds and history at Tokorozawa Shinmei Shrine",
+      "Quiet visit in Tokorozawa City",
+      "Check the official website for seasonal events"
+    ],
+    "coordinates": {
+      "lat": 35.79416667,
+      "lng": 139.46333333
+    },
+    "officialWebsite": "https://www.shinmeisha.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.9,
+      "summer": 7.8,
+      "autumn": 8.9,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 30,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "tokorozawa-city",
+      "nearbyDestinationIds": [
+        "tokorozawa-aviation-museum",
+        "tokorozawa-sakura-town",
+        "seibuen-yuenchi"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "saitama-prefectural-museum-of-history-and-folklore",
+    "name": "Saitama Prefectural Museum of History and Folklore",
+    "nameJa": "埼玉県立歴史と民俗の博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:saitama",
+    "aliases": ["埼玉県立歴史と民俗の博物館"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Saitama Prefectural Museum of History and Folklore",
+      "埼玉県立歴史と民俗の博物館",
+      "Saitama City",
+      "さいたま市",
+      "Saitama",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/12/Saitama-rekimin2006_0715.jpg",
+    "heroImageSubject": {
+      "en": "Saitama Prefectural Museum of History and Folklore",
+      "ja": "埼玉県立歴史と民俗の博物館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Saitama-rekimin2006_0715.jpg",
+    "description": "Saitama Prefectural Museum of History and Folklore (埼玉県立歴史と民俗の博物館, Saitama Kenritsu Rekishi to Minzoku no Hakubutsukan) is a prefectural museum in Saitama, Japan, dedicated to the history and folklore of Saitama Prefecture.",
+    "highlights": [
+      "Exhibits and local culture at Saitama Prefectural Museum of History and Folklore",
+      "Indoor visit option in Saitama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.92116667,
+      "lng": 139.63008333
+    },
+    "officialWebsite": "https://saitama-rekimin.spec.ed.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.3,
+      "autumn": 8.6,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "saitama-city",
+      "nearbyDestinationIds": [
+        "iwatsuki-ningyo-museum",
+        "musashi-ichinomiya-hikawa-shrine",
+        "omiya-bonsai-art-museum",
+        "omiya-bonsai-village"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "iwatsuki-castle",
+    "name": "Iwatsuki Castle Ruins",
+    "nameJa": "岩槻城",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:saitama",
+    "aliases": ["岩槻城"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Iwatsuki Castle Ruins",
+      "岩槻城",
+      "Saitama City",
+      "さいたま市",
+      "Saitama",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Iwatsuki_Castle%2C_sekihi.jpg/1280px-Iwatsuki_Castle%2C_sekihi.jpg",
+    "heroImageSubject": {
+      "en": "Iwatsuki Castle Ruins",
+      "ja": "岩槻城"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Iwatsuki_Castle%2C_sekihi.jpg/1280px-Iwatsuki_Castle%2C_sekihi.jpg",
+    "description": "Iwatsuki Castle Ruins is a historic site in Saitama City, Saitama, Japan.",
+    "highlights": [
+      "Historic site at Iwatsuki Castle Ruins",
+      "Local heritage in Saitama City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 35.95134722,
+      "lng": 139.71023889
+    },
+    "officialWebsite": "https://www.city.saitama.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.7,
+      "autumn": 8.7,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "saitama-city",
+      "nearbyDestinationIds": [
+        "iwatsuki-ningyo-museum",
+        "musashi-ichinomiya-hikawa-shrine",
+        "omiya-bonsai-art-museum",
+        "omiya-bonsai-village"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "minuma-tsusenbori",
+    "name": "Minuma Tsusenbori",
+    "nameJa": "見沼通船堀",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:saitama",
+    "aliases": ["見沼通船堀"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Minuma Tsusenbori",
+      "見沼通船堀",
+      "Saitama City",
+      "さいたま市",
+      "Saitama",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E8%A6%8B%E6%B2%BC%E4%BB%A3%E7%94%A8%E6%B0%B4.JPG",
+    "heroImageSubject": {
+      "en": "Minuma Tsusenbori",
+      "ja": "見沼通船堀"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E8%A6%8B%E6%B2%BC%E4%BB%A3%E7%94%A8%E6%B0%B4.JPG",
+    "description": "Minuma Tsusenbori is a historic site in Saitama City, Saitama, Japan.",
+    "highlights": [
+      "Historic site at Minuma Tsusenbori",
+      "Local heritage in Saitama City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 35.8622478,
+      "lng": 139.7102545
+    },
+    "officialWebsite": "https://www.city.saitama.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.9,
+      "autumn": 8.9,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "saitama-city",
+      "nearbyDestinationIds": [
+        "iwatsuki-ningyo-museum",
+        "musashi-ichinomiya-hikawa-shrine",
+        "omiya-bonsai-art-museum",
+        "omiya-bonsai-village"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "saitama-arts-theater",
+    "name": "Saitama Arts Theater",
+    "nameJa": "彩の国さいたま芸術劇場",
+    "kind": "cultural",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Saitama:saitama",
+    "aliases": ["彩の国さいたま芸術劇場"],
+    "prefecture": "Saitama",
+    "region": "Kanto",
+    "categories": ["Culture", "Museum", "Indoor", "Family"],
+    "tags": [
+      "Saitama Arts Theater",
+      "彩の国さいたま芸術劇場",
+      "Saitama City",
+      "さいたま市",
+      "Saitama",
+      "Culture",
+      "Museum",
+      "Indoor",
+      "Family"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg/1280px-Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg",
+    "heroImageSubject": {
+      "en": "Saitama Arts Theater",
+      "ja": "彩の国さいたま芸術劇場"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg/1280px-Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg",
+    "description": "Saitama Arts Theater is a cultural facility in Saitama City, Saitama, Japan.",
+    "highlights": [
+      "Cultural facilities at Saitama Arts Theater",
+      "Events and exhibitions in Saitama City",
+      "Check the official website for current programs"
+    ],
+    "coordinates": {
+      "lat": 35.87722222,
+      "lng": 139.62188889
+    },
+    "officialWebsite": "https://www.saf.or.jp/arthall/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.5,
+      "autumn": 8.6,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "saitama-city",
+      "nearbyDestinationIds": [
+        "iwatsuki-ningyo-museum",
+        "musashi-ichinomiya-hikawa-shrine",
+        "omiya-bonsai-art-museum",
+        "omiya-bonsai-village"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "jaxa-tsukuba-space-center",
+    "name": "JAXA Tsukuba Space Center",
+    "nameJa": "筑波宇宙センター",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Ibaraki:tsukuba",
+    "aliases": ["筑波宇宙センター"],
+    "prefecture": "Ibaraki",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "JAXA Tsukuba Space Center",
+      "筑波宇宙センター",
+      "Tsukuba City",
+      "つくば市",
+      "Ibaraki",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsukuba_Space_Center-01.jpg/1280px-Tsukuba_Space_Center-01.jpg",
+    "heroImageSubject": {
+      "en": "JAXA Tsukuba Space Center",
+      "ja": "筑波宇宙センター"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tsukuba_Space_Center-01.jpg/1280px-Tsukuba_Space_Center-01.jpg",
+    "description": "The Tsukuba Space Center (TKSC) also known by its radio callsign Tsukuba, is the operations facility and headquarters for the Japan Aerospace Exploration Agency (JAXA) located in Tsukuba Science City in Ibaraki Prefecture.",
+    "highlights": [
+      "Exhibits and local culture at JAXA Tsukuba Space Center",
+      "Indoor visit option in Tsukuba City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 36.06577778,
+      "lng": 140.12980556
+    },
+    "officialWebsite": "https://www.jaxa.jp/about/centers/tksc/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.4,
+      "autumn": 8.6,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "tsukuba-city",
+      "nearbyDestinationIds": ["ibaraki-mount-tsukuba", "tsukuba-expo-center"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tsukuba-expo-center",
+    "name": "Tsukuba Expo Center",
+    "nameJa": "つくばエキスポセンター",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Ibaraki:tsukuba",
+    "aliases": ["つくばエキスポセンター"],
+    "prefecture": "Ibaraki",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Tsukuba Expo Center",
+      "つくばエキスポセンター",
+      "Tsukuba City",
+      "つくば市",
+      "Ibaraki",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Tsukuba_%289975806953%29.jpg/1280px-Tsukuba_%289975806953%29.jpg",
+    "heroImageSubject": {
+      "en": "Tsukuba Expo Center",
+      "ja": "つくばエキスポセンター"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Tsukuba_%289975806953%29.jpg/1280px-Tsukuba_%289975806953%29.jpg",
+    "description": "Tsukuba Expo Center is a museum in Tsukuba City, Ibaraki, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Tsukuba Expo Center",
+      "Indoor visit option in Tsukuba City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 36.08669444,
+      "lng": 140.11061111
+    },
+    "officialWebsite": "http://www.expocenter.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.5,
+      "autumn": 8.6,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "tsukuba-city",
+      "nearbyDestinationIds": [
+        "ibaraki-mount-tsukuba",
+        "jaxa-tsukuba-space-center"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "utsunomiya-castle-ruins-park",
+    "name": "Utsunomiya Castle Ruins Park",
+    "nameJa": "宇都宮城址公園",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:utsunomiya",
+    "aliases": ["宇都宮城址公園"],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Utsunomiya Castle Ruins Park",
+      "宇都宮城址公園",
+      "Utsunomiya City",
+      "宇都宮市",
+      "Tochigi",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Utsunomiya_castle_ruins_Park_Panorama_2.jpg/1280px-Utsunomiya_castle_ruins_Park_Panorama_2.jpg",
+    "heroImageSubject": {
+      "en": "Utsunomiya Castle Ruins Park",
+      "ja": "宇都宮城址公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Utsunomiya_castle_ruins_Park_Panorama_2.jpg/1280px-Utsunomiya_castle_ruins_Park_Panorama_2.jpg",
+    "description": "Utsunomiya Castle Ruins Park is a historic site in Utsunomiya City, Tochigi, Japan.",
+    "highlights": [
+      "Historic site at Utsunomiya Castle Ruins Park",
+      "Local heritage in Utsunomiya City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 36.55444444,
+      "lng": 139.88583333
+    },
+    "officialWebsite": "https://www.city.utsunomiya.tochigi.jp/citypromotion/kanko/meisho/jyiousi/1007275.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.9,
+      "autumn": 8.8,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine",
+        "hachimanyama-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "hachimanyama-park",
+    "name": "Hachimanyama Park",
+    "nameJa": "八幡山公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:utsunomiya",
+    "aliases": ["八幡山公園"],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Hachimanyama Park",
+      "八幡山公園",
+      "Utsunomiya City",
+      "宇都宮市",
+      "Tochigi",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hachimanyama_Park_from_Tochigi_prefectural_office.jpg/1280px-Hachimanyama_Park_from_Tochigi_prefectural_office.jpg",
+    "heroImageSubject": {
+      "en": "Hachimanyama Park",
+      "ja": "八幡山公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hachimanyama_Park_from_Tochigi_prefectural_office.jpg/1280px-Hachimanyama_Park_from_Tochigi_prefectural_office.jpg",
+    "description": "Hachimanyama Park is a public park in Utsunomiya City, Tochigi, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Hachimanyama Park",
+      "Outdoor space in Utsunomiya City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 36.57072222,
+      "lng": 139.88508333
+    },
+    "officialWebsite": "https://hatimanyama.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.8,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine",
+        "utsunomiya-castle-ruins-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tochigi-prefectural-museum",
+    "name": "Tochigi Prefectural Museum",
+    "nameJa": "栃木県立博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:utsunomiya",
+    "aliases": ["栃木県立博物館"],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Tochigi Prefectural Museum",
+      "栃木県立博物館",
+      "Utsunomiya City",
+      "宇都宮市",
+      "Tochigi",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/15/Tochigi_prefectural_museum.jpg",
+    "heroImageSubject": {
+      "en": "Tochigi Prefectural Museum",
+      "ja": "栃木県立博物館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Tochigi_prefectural_museum.jpg",
+    "description": "Tochigi Prefectural Museum (栃木県立博物館, Tochigi Kenritsu Hakubutsukan) is a prefectural museum in the city of Utsunomiya, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Tochigi Prefectural Museum",
+      "Indoor visit option in Utsunomiya City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 36.559429,
+      "lng": 139.8604446
+    },
+    "officialWebsite": "http://www.muse.pref.tochigi.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.3,
+      "autumn": 8.7,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine",
+        "utsunomiya-castle-ruins-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kawasaki-marien",
+    "name": "Kawasaki Marien",
+    "nameJa": "川崎マリエン",
+    "kind": "viewpoint",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:kawasaki",
+    "aliases": ["川崎マリエン"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Viewpoint", "Photography", "Walking"],
+    "tags": [
+      "Kawasaki Marien",
+      "川崎マリエン",
+      "Kawasaki City",
+      "川崎市",
+      "Kanagawa",
+      "Viewpoint",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kawasaki_Marien_-_panoramio.jpg/1280px-Kawasaki_Marien_-_panoramio.jpg",
+    "heroImageSubject": {
+      "en": "Kawasaki Marien",
+      "ja": "川崎マリエン"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kawasaki_Marien_-_panoramio.jpg/1280px-Kawasaki_Marien_-_panoramio.jpg",
+    "description": "Kawasaki Marien is a viewpoint in Kawasaki City, Kanagawa, Japan.",
+    "highlights": [
+      "Views at Kawasaki Marien",
+      "Photo stop in Kawasaki City",
+      "Check the official website for hours and access"
+    ],
+    "coordinates": {
+      "lat": 35.49694444,
+      "lng": 139.76333333
+    },
+    "officialWebsite": "https://www.city.kawasaki.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.2,
+      "autumn": 8.8,
+      "winter": 7.8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 35,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 0.8,
+      "max": 1.5
+    },
+    "collections": [],
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "kawasaki-city",
+      "nearbyDestinationIds": [
+        "fujiko-f-fujio-museum",
+        "ikuta-ryokuchi",
+        "kanayama-shrine",
+        "kawasaki-daishi"
       ]
     },
     "editorialLifecycle": "published"

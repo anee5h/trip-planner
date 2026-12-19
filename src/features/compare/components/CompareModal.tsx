@@ -299,10 +299,10 @@ export default function CompareModal({
     );
   };
   const coupleValue = (idx: number) => {
-    const rating = compareDestinations[idx].ratings.couple;
+    const rating = compareDestinations[idx].ratings?.couple;
     return (
       <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">
-        {ratingVerified[idx] ? (
+        {ratingVerified[idx] && rating !== undefined ? (
           <>
             {t(`compare.coupleFit.${coupleFitFor(rating)}`)}{" "}
             <span className="font-normal text-slate-500 dark:text-slate-300">

@@ -97,7 +97,7 @@ export function SearchableDestinationPicker({
   const popularDestinations = useMemo(() => {
     return allDestinations
       .filter((d) => d.recommendationEligible !== false)
-      .filter((d) => (d.ratings?.overall ?? 4.5) >= 4.5)
+      .filter((d) => d.ratings !== undefined && d.ratings.overall >= 4.5)
       .slice(0, 5);
   }, [allDestinations]);
 

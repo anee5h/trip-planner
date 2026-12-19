@@ -1967,165 +1967,165 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-19T04:42",
+    "at": "2026-12-19T05:32",
     "changeCount": 52,
     "byModel": [
       [
         "score-rubric-v2",
-        44
+        42
       ],
       [
         "hub-window-model-v1",
-        8
+        10
       ]
     ],
     "sample": [
       {
-        "id": "adachi-city",
+        "id": "chigasaki-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance standard, 8 children, metro=true"
+        "reason": "hub exploration window: importance standard, 3 children, metro=false"
       },
       {
-        "id": "edogawa-city",
+        "id": "kawaguchi-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance standard, 8 children, metro=true"
+        "reason": "hub exploration window: importance standard, 6 children, metro=false"
       },
       {
-        "id": "itabashi-city",
+        "id": "kawasaki-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance standard, 7 children, metro=true"
+        "reason": "hub exploration window: importance notable, 16 children, metro=true"
       },
       {
-        "id": "nerima-city",
+        "id": "odawara-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance standard, 8 children, metro=true"
+        "reason": "hub exploration window: importance notable, 2 children, metro=false"
       },
       {
-        "id": "ota-city",
+        "id": "sagamihara-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance notable, 8 children, metro=true"
+        "reason": "hub exploration window: importance standard, 8 children, metro=false"
       },
       {
-        "id": "setagaya-city",
+        "id": "saitama-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance notable, 10 children, metro=true"
+        "reason": "hub exploration window: importance notable, 14 children, metro=true"
       },
       {
-        "id": "suginami-city",
+        "id": "tokorozawa-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance notable, 6 children, metro=true"
+        "reason": "hub exploration window: importance notable, 4 children, metro=false"
       },
       {
-        "id": "yokohama-city",
+        "id": "tsukuba-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance major, 38 children, metro=true"
+        "reason": "hub exploration window: importance notable, 3 children, metro=false"
       },
       {
-        "id": "komazawa-olympic-park",
+        "id": "utsunomiya-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 6 children, metro=false"
+      },
+      {
+        "id": "yokosuka-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 4 children, metro=false"
+      },
+      {
+        "id": "southern-beach-chigasaki",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "roka-koshun-en-garden",
+        "id": "chigasaki-city-museum-of-art",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "setagaya-literary-museum",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "tamagawadai-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "setagaya-hachimangu-shrine",
+        "id": "eboshi-iwa-ubajima",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "nerima-art-museum",
+        "id": "yokosuka-museum-of-art",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "shakujii-castle",
+        "id": "mikasa-park",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "verny-park",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "dobuita-street",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.4"
+      },
+      {
+        "id": "kanagawa-prefectural-museum-of-natural-history",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 6"
+      },
+      {
+        "id": "sagamihara-city-museum",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "sagamihara-park",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "sagamihara-asamizo-park",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "lake-miyagase",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "tsukui-castle",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "musashiseki-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "ota-city-local-history-museum",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "omori-shell-mounds",
+        "id": "sagamihara-hikawa-shrine",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "ikegami-ume-garden",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "ojima-komatsugawa-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "shinozaki-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "shinkawa-senbonzakura",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "adachi-city-local-history-museum",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "senju-ohashi-bridge",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 4.9"
-      },
-      {
-        "id": "shobunuma-park",
+        "id": "sagamiko-resort-mori-mori",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.3"

@@ -115,7 +115,7 @@ describe("KAI-526 Tottori catalogue additions", () => {
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
-    expect(destinations).toHaveLength(1343);
+    expect(destinations).toHaveLength(1385);
     for (const id of NEW_IDS) {
       expect(
         destinations.filter((destination) => destination.id === id),

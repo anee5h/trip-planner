@@ -1233,6 +1233,26 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-562 reviewed the low-confidence season cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
+    },
+    "season:1ab45d7d5659": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-563 reviewed the low-confidence season cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
+    },
+    "season:a51bef49d32a": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-563 reviewed the low-confidence season cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
+    },
+    "season:eb308e9efb43": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-563 reviewed the low-confidence season cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
+    },
+    "comfort:514b5baf746a": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-563 reviewed the low-confidence comfort cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
     }
   }
 }

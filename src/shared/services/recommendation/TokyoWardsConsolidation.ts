@@ -7,6 +7,7 @@ import {
   type TravelDurationEstimate,
 } from "@/shared/services/transport/OriginAwareTransportService";
 import { getContainedPlaces } from "./WeekendAreaPolicy";
+import { compareOptionalRatingDesc } from "@/shared/utils/ratingSort";
 
 /** Virtual result id for the Tokyo 23 Wards group card. */
 export const TOKYO_WARDS_GROUP_ID = "tokyo-23-wards";
@@ -304,7 +305,8 @@ export function buildExplorerWardGroup(
     gatewayEstimate,
   } = input;
   const topMember = members.reduce((best, member) =>
-    (member.ratings?.overall ?? 0) >= (best.ratings?.overall ?? 0)
+    compareOptionalRatingDesc(member.ratings?.overall, best.ratings?.overall) <=
+    0
       ? member
       : best,
   );

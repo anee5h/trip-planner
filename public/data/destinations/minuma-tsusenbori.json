@@ -1,0 +1,280 @@
+{
+  "id": "minuma-tsusenbori",
+  "name": "Minuma Tsusenbori",
+  "nameJa": "見沼通船堀",
+  "aliases": ["見沼通船堀"],
+  "prefecture": "Saitama",
+  "region": "Kanto",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Saitama:saitama",
+  "coordinates": {
+    "lat": 35.8622478,
+    "lng": 139.7102545
+  },
+  "categories": ["History", "Culture", "Walking"],
+  "tags": [
+    "Minuma Tsusenbori",
+    "見沼通船堀",
+    "Saitama City",
+    "さいたま市",
+    "Saitama",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "Minuma Tsusenbori is a historic site in Saitama City, Saitama, Japan.",
+  "highlights": [
+    "Historic site at Minuma Tsusenbori",
+    "Local heritage in Saitama City",
+    "Check the official website for visiting information"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Minuma Tsusenbori before planning a visit.",
+  "notesJa": "昭和初期以降から使用されておらず、現在はさいたま市緑区にその復元された遺構が残る。 1982年（昭和57年）、国の史跡に指定された。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.saitama.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Minuma Tsusenbori",
+      "description": "Minuma Tsusenbori is a historic site in Saitama City, Saitama, Japan.",
+      "highlights": [
+        "Historic site at Minuma Tsusenbori",
+        "Local heritage in Saitama City",
+        "Check the official website for visiting information"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Minuma Tsusenbori before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "見沼通船堀",
+      "description": "見沼通船堀（みぬまつうせんぼり）は、見沼代用水（東縁、西縁）と芝川とを結ぶ閘門式運河である。 1731年（享保16年）に作られた。 江戸時代から明治時代の内陸水運（見沼通船）で重要な役割を果たした。 堀全体で4つの関（閘門）を持ち、閘門式運河では日本最古の部類に入る。",
+      "highlights": [
+        "見沼通船堀の史跡",
+        "さいたま市の歴史と文化",
+        "公式サイトで見学情報を確認"
+      ],
+      "notes": "昭和初期以降から使用されておらず、現在はさいたま市緑区にその復元された遺構が残る。 1982年（昭和57年）、国の史跡に指定された。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.saitama.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E8%A6%8B%E6%B2%BC%E4%BB%A3%E7%94%A8%E6%B0%B4.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E8%A6%8B%E6%B2%BC%E4%BB%A3%E7%94%A8%E6%B0%B4.JPG",
+  "heroImageSubject": {
+    "en": "Minuma Tsusenbori",
+    "ja": "見沼通船堀"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "No machine-readable author provided. Uhock assumed (based on copyright claims)., Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%A6%8B%E6%B2%BC%E4%BB%A3%E7%94%A8%E6%B0%B4.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Minuma Tsusenbori; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Minuma Tsusenbori and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "season": {
+    "spring": 9.1,
+    "summer": 7.9,
+    "autumn": 8.9,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "saitama-city",
+    "nearbyDestinationIds": [
+      "iwatsuki-ningyo-museum",
+      "musashi-ichinomiya-hikawa-shrine",
+      "omiya-bonsai-art-museum",
+      "omiya-bonsai-village"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Minuma Tsusenbori in Saitama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.saitama.jp/",
+        "title": "Minuma Tsusenbori official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E9%80%9A%E8%88%B9%E5%A0%80",
+        "title": "Japanese Wikipedia: 見沼通船堀",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Minuma Tsusenbori official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E9%80%9A%E8%88%B9%E5%A0%80",
+          "title": "Japanese Wikipedia: 見沼通船堀",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Minuma Tsusenbori official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E9%80%9A%E8%88%B9%E5%A0%80",
+          "title": "Japanese Wikipedia: 見沼通船堀",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Minuma Tsusenbori official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E9%80%9A%E8%88%B9%E5%A0%80",
+          "title": "Japanese Wikipedia: 見沼通船堀",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Minuma Tsusenbori official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.saitama.jp/",
+          "title": "Minuma Tsusenbori official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E9%80%9A%E8%88%B9%E5%A0%80",
+          "title": "Japanese Wikipedia: 見沼通船堀",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E9%80%9A%E8%88%B9%E5%A0%80",
+          "title": "Japanese Wikipedia: 見沼通船堀",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "id": "sagamiko-resort-mori-mori",
+  "name": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+  "nameJa": "さがみ湖MORI MORI",
+  "aliases": ["さがみ湖MORI MORI"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "amusement_park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:sagamihara",
+  "coordinates": {
+    "lat": 35.6053966,
+    "lng": 139.207563
+  },
+  "categories": ["Amusement Park", "Family", "Entertainment", "Photography"],
+  "tags": [
+    "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+    "さがみ湖MORI MORI",
+    "Sagamihara City",
+    "相模原市",
+    "Kanagawa",
+    "Amusement Park",
+    "Family",
+    "Entertainment",
+    "Photography"
+  ],
+  "description": "Lake Sagami Pleasure Forest or Sagamiko Resort Pleasure Forest (さがみ湖リゾート プレジャーフォレスト) formerly known as Sagamiko Picnic Land (さがみ湖ピクニックランドss) is an amusement park in Sagamihara, Japan.",
+  "highlights": [
+    "Rides and attractions at Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+    "Family outing in Sagamihara City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) before planning a visit.",
+  "notesJa": "さがみ湖MORI MORIの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.sagamiko-resort.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+      "description": "Lake Sagami Pleasure Forest or Sagamiko Resort Pleasure Forest (さがみ湖リゾート プレジャーフォレスト) formerly known as Sagamiko Picnic Land (さがみ湖ピクニックランドss) is an amusement park in Sagamihara, Japan.",
+      "highlights": [
+        "Rides and attractions at Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+        "Family outing in Sagamihara City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "さがみ湖MORI MORI",
+      "description": "さがみ湖 MORI MORI（さがみこモリモリ）は、神奈川県相模原市緑区若柳にある自然に親しむことをコンセプトとした複合レジャー施設（アウトドアリゾート）。 遊園地（アトラクション・アスレチック）、キャンプ場（PICAさがみ湖）、日帰り温泉（さがみ湖温泉 うるり）が併設されている。",
+      "highlights": [
+        "さがみ湖MORI MORIのアトラクション",
+        "相模原市の家族向けスポット",
+        "公式サイトで時間・チケットを確認"
+      ],
+      "notes": "さがみ湖MORI MORIの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.sagamiko-resort.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E3%82%AB%E3%83%A9%E3%82%AF%E3%83%AA%E7%A0%A6_%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88_%E3%83%97%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AC%E3%82%B9%E3%83%88_Jul_20%2C_2014.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E3%82%AB%E3%83%A9%E3%82%AF%E3%83%AA%E7%A0%A6_%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88_%E3%83%97%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AC%E3%82%B9%E3%83%88_Jul_20%2C_2014.jpg",
+  "heroImageSubject": {
+    "en": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
+    "ja": "さがみ湖MORI MORI"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "attribution": "yosshi, CC BY-SA 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%AB%E3%83%A9%E3%82%AF%E3%83%AA%E7%A0%A6_%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88_%E3%83%97%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AC%E3%82%B9%E3%83%88_Jul_20%2C_2014.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI); check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "season": {
+    "spring": 9,
+    "summer": 7.8,
+    "autumn": 8.8,
+    "winter": 7.1
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "sagamihara-city",
+    "nearbyDestinationIds": [
+      "lake-sagami",
+      "sagamihara-city-museum",
+      "sagamihara-park",
+      "sagamihara-asamizo-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-563: added Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) in Sagamihara City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.sagamiko-resort.jp/",
+        "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI",
+        "title": "Japanese Wikipedia: さがみ湖MORI MORI",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lake_Sagami_Pleasure_Forest",
+        "title": "English Wikipedia: Lake Sagami Pleasure Forest",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.sagamiko-resort.jp/",
+          "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI",
+          "title": "Japanese Wikipedia: さがみ湖MORI MORI",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lake_Sagami_Pleasure_Forest",
+          "title": "English Wikipedia: Lake Sagami Pleasure Forest",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.sagamiko-resort.jp/",
+          "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI",
+          "title": "Japanese Wikipedia: さがみ湖MORI MORI",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lake_Sagami_Pleasure_Forest",
+          "title": "English Wikipedia: Lake Sagami Pleasure Forest",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.sagamiko-resort.jp/",
+          "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI",
+          "title": "Japanese Wikipedia: さがみ湖MORI MORI",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lake_Sagami_Pleasure_Forest",
+          "title": "English Wikipedia: Lake Sagami Pleasure Forest",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.sagamiko-resort.jp/",
+          "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.sagamiko-resort.jp/",
+          "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI",
+          "title": "Japanese Wikipedia: さがみ湖MORI MORI",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lake_Sagami_Pleasure_Forest",
+          "title": "English Wikipedia: Lake Sagami Pleasure Forest",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI",
+          "title": "Japanese Wikipedia: さがみ湖MORI MORI",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lake_Sagami_Pleasure_Forest",
+          "title": "English Wikipedia: Lake Sagami Pleasure Forest",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,4 +1,5 @@
 import type { Destination } from "@/shared/types/destination";
+import { compareOptionalRatingDesc } from "@/shared/utils/ratingSort";
 import {
   getOpeningHoursAssessment,
   isOpeningHoursClosedOnDate,
@@ -40,7 +41,7 @@ export function selectRainPlanBPlaces(
     .sort(
       (a, b) =>
         (b.indoorPercent ?? 0) - (a.indoorPercent ?? 0) ||
-        b.ratings.rain - a.ratings.rain,
+        compareOptionalRatingDesc(a.ratings?.rain, b.ratings?.rain),
     )
     .slice(0, 3);
 

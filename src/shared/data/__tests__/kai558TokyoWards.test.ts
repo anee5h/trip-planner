@@ -216,7 +216,7 @@ function searchIds(query: string, locale: "en" | "ja"): string[] {
 
 describe("KAI-558–561 Tokyo wards additions", () => {
   it("adds exactly 69 unique records and indexes them in the lite catalogue", () => {
-    expect(destinations).toHaveLength(1343);
+    expect(destinations).toHaveLength(1385);
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
