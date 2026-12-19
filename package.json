@@ -27,6 +27,7 @@
     "check:bundle-budget": "node scripts/check-bundle-budget.mjs",
     "check:no-public-sourcemaps": "node scripts/check-no-public-sourcemaps.mjs",
     "audit:catalog-integrity": "tsx scripts/audit-catalog-integrity.ts",
+    "audit:jev-season-fit": "tsx scripts/audit-jev-season-fit.ts",
     "audit:gtfs-topology": "tsx scripts/transit/audit-gtfs-topology.ts",
     "audit:gtfs-schedule": "tsx scripts/transit/audit-gtfs-schedule.ts",
     "audit:gtfs-transfers": "tsx scripts/transit/audit-gtfs-transfers.ts",
