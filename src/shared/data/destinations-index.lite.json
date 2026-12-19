@@ -40179,12 +40179,19 @@
     "officialWebsiteRequirement": "none",
     "status": "beta",
     "season": {
-      "spring": 8.4,
-      "summer": 8.1,
-      "autumn": 7.8,
-      "winter": 9.1
+      "spring": 7,
+      "summer": 9,
+      "autumn": 8,
+      "winter": 2
     },
-    "bestMonths": [3, 4, 5, 9, 10, 11],
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Stadium visits follow the NPB schedule: regular season roughly late March to early October, playoffs to late October, no professional baseball November to January. Replaces unsourced template vector; low confidence for exact values."
+    },
+    "bestMonths": [4, 5, 6, 7, 8, 9, 10],
+    "bestSeason": "Summer",
     "weatherDependence": "moderate",
     "totalTripHours": 6,
     "walkingMin": 190,
@@ -141522,19 +141529,19 @@
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
-      "spring": 9.1,
-      "summer": 7.9,
-      "autumn": 9.1,
-      "winter": 7.1
+      "spring": 5,
+      "summer": 10,
+      "autumn": 4,
+      "winter": 3
     },
     "seasonMetadata": {
       "method": "manual",
       "modelVersion": "season-model-v1",
       "confidence": "low",
-      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+      "basis": "Iris festival peaks in early to mid June; the garden is free and open year-round but the draw is the June bloom. Replaces template-style foliage-led vector; low confidence for the off-season values."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
+    "bestMonths": [6],
+    "bestSeason": "Summer",
     "weatherDependence": "high",
     "walkingMin": 30,
     "indoorPercent": 5,

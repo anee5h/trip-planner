@@ -77201,18 +77201,19 @@
     },
     "ratingsSchemaVersion": 2,
     "season": {
-      "spring": 8.4,
-      "summer": 8.1,
-      "autumn": 7.8,
-      "winter": 9.1
+      "spring": 7,
+      "summer": 9,
+      "autumn": 8,
+      "winter": 2
     },
     "bestMonths": [
-      3,
       4,
       5,
+      6,
+      7,
+      8,
       9,
-      10,
-      11
+      10
     ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
@@ -77239,6 +77240,12 @@
           "url": "https://www.rakuteneagles.jp/stadium/",
           "title": "Official website for Rakuten Mobile Park Miyagi",
           "accessedAt": "2026-07-29"
+        },
+        {
+          "type": "manual",
+          "url": "https://watabi.org/en/articles/japan-baseball-guide",
+          "title": "Japan baseball guide: NPB season dates and winter break",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-11",
@@ -77261,6 +77268,12 @@
           "changedAt": "2026-08-11",
           "changedBy": "Meguruto editorial",
           "summary": "KAI-57 existing-data audit correction",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Jev audit follow-up: winter score and bestMonths now reflect the NPB season; reviewer sign-off pending.",
           "method": "assisted"
         }
       ],
@@ -77348,6 +77361,13 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "bestSeason": "Summer",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Stadium visits follow the NPB schedule: regular season roughly late March to early October, playoffs to late October, no professional baseball November to January. Replaces unsourced template vector; low confidence for exact values."
     }
   },
   {
@@ -296197,24 +296217,20 @@
       "confidence": "low"
     },
     "season": {
-      "spring": 9.1,
-      "summer": 7.9,
-      "autumn": 9.1,
-      "winter": 7.1
+      "spring": 5,
+      "summer": 10,
+      "autumn": 4,
+      "winter": 3
     },
     "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
+      6
     ],
-    "bestSeason": "Spring & Autumn",
+    "bestSeason": "Summer",
     "seasonMetadata": {
       "method": "manual",
       "modelVersion": "season-model-v1",
       "confidence": "low",
-      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+      "basis": "Iris festival peaks in early to mid June; the garden is free and open year-round but the draw is the June bloom. Replaces template-style foliage-led vector; low confidence for the off-season values."
     },
     "status": "published",
     "addedAt": "2026-12-18",
@@ -296272,6 +296288,12 @@
           "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
           "title": "Japanese Wikipedia: 堀切菖蒲園",
           "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.gotokyo.org/en/spot/860/",
+          "title": "GO TOKYO: Horikiri Iris Garden (irises peak early to mid June, festival)",
+          "accessedAt": "2026-12-19"
         }
       ],
       "fieldSources": {
@@ -296343,7 +296365,15 @@
             "accessedAt": "2026-12-18"
           }
         ]
-      }
+      },
+      "changes": [
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Jev audit follow-up: season and bestMonths now follow the June iris peak instead of autumn foliage; reviewer sign-off pending.",
+          "method": "assisted"
+        }
+      ]
     },
     "scoreMetadata": {
       "state": "estimated",
