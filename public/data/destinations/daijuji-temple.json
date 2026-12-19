@@ -1,0 +1,315 @@
+{
+  "id": "daijuji-temple",
+  "name": "Daijuji Temple",
+  "nameJa": "大樹寺",
+  "aliases": ["大樹寺"],
+  "prefecture": "Aichi",
+  "region": "Chubu",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Aichi:okazaki",
+  "coordinates": {
+    "lat": 34.98440556,
+    "lng": 137.16530278
+  },
+  "categories": ["History", "Culture", "Walking"],
+  "tags": [
+    "Daijuji Temple",
+    "大樹寺",
+    "Okazaki City",
+    "岡崎市",
+    "Aichi",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "Daiju-ji (大樹寺 (だいじゅじ/だいじゅうじ)) is a Buddhist temple of the Jōdo-shū sect located in Okazaki, Aichi.",
+  "highlights": [
+    "Historic site at Daijuji Temple",
+    "Local heritage in Okazaki City",
+    "Check the official website for visiting information"
+  ],
+  "notes": "Built by Matsudaira Chikatada (松平 親忠) in 1475, Daiju-ji was the family temple of the Matsudaira (松平氏) and Tokugawa clans (德川氏) which ruled Japan between 1600 and 1868.",
+  "notesJa": "大樹寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://daijuji.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Daijuji Temple",
+      "description": "Daiju-ji (大樹寺 (だいじゅじ/だいじゅうじ)) is a Buddhist temple of the Jōdo-shū sect located in Okazaki, Aichi.",
+      "highlights": [
+        "Historic site at Daijuji Temple",
+        "Local heritage in Okazaki City",
+        "Check the official website for visiting information"
+      ],
+      "notes": "Built by Matsudaira Chikatada (松平 親忠) in 1475, Daiju-ji was the family temple of the Matsudaira (松平氏) and Tokugawa clans (德川氏) which ruled Japan between 1600 and 1868.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "大樹寺",
+      "description": "大樹寺（だいじゅじ / だいじゅうじ）は、愛知県岡崎市鴨田町にある浄土宗の寺院。 徳川氏（松平氏）の菩提寺。 正式には成道山松安院大樹寺（じょうどうさん しょうあんいん だいじゅじ）と称する。",
+      "highlights": [
+        "大樹寺の史跡",
+        "岡崎市の歴史と文化",
+        "公式サイトで見学情報を確認"
+      ],
+      "notes": "大樹寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://daijuji.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Daijuji_sanmon.jpg/1280px-Daijuji_sanmon.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Daijuji_sanmon.jpg/1280px-Daijuji_sanmon.jpg",
+  "heroImageSubject": {
+    "en": "Daijuji Temple",
+    "ja": "大樹寺"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Bariston, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daijuji_sanmon.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Daijuji Temple; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Daijuji Temple and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "season": {
+    "spring": 9,
+    "summer": 7.8,
+    "autumn": 8.8,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Daijuji Temple information describes this as an open temple grounds; there is no single gate admission product. Optional paid facilities, parking, tours or events are separate.",
+    "sourceUrls": ["https://daijuji.jp/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "okazaki-city",
+    "nearbyDestinationIds": [
+      "okazaki-castle",
+      "hatcho-miso-no-sato",
+      "okazaki-city-museum-of-art"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Daijuji Temple in Okazaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://daijuji.jp/",
+        "title": "Daijuji Temple official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%B9%E5%AF%BA",
+        "title": "Japanese Wikipedia: 大樹寺",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daiju-ji",
+        "title": "English Wikipedia: Daiju-ji",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://daijuji.jp/",
+          "title": "Daijuji Temple official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%B9%E5%AF%BA",
+          "title": "Japanese Wikipedia: 大樹寺",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daiju-ji",
+          "title": "English Wikipedia: Daiju-ji",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://daijuji.jp/",
+          "title": "Daijuji Temple official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%B9%E5%AF%BA",
+          "title": "Japanese Wikipedia: 大樹寺",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daiju-ji",
+          "title": "English Wikipedia: Daiju-ji",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://daijuji.jp/",
+          "title": "Daijuji Temple official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%B9%E5%AF%BA",
+          "title": "Japanese Wikipedia: 大樹寺",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daiju-ji",
+          "title": "English Wikipedia: Daiju-ji",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://daijuji.jp/",
+          "title": "Daijuji Temple official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://daijuji.jp/",
+          "title": "Daijuji Temple official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%B9%E5%AF%BA",
+          "title": "Japanese Wikipedia: 大樹寺",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daiju-ji",
+          "title": "English Wikipedia: Daiju-ji",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%B9%E5%AF%BA",
+          "title": "Japanese Wikipedia: 大樹寺",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daiju-ji",
+          "title": "English Wikipedia: Daiju-ji",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

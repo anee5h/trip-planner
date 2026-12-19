@@ -175,7 +175,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Meguro City page presents the Sky Garden as a free public park with no admission fee.",
+    "basis": "FREE_ENTRY: Meguro City page presents the Sky Garden as a free public park with no admission fee.",
     "sourceUrls": [
       "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html"
     ],

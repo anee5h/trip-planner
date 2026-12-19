@@ -195,7 +195,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Free admission (ledger LEDGER_VERIFIED)",
+    "basis": "FREE_ENTRY: Free admission (ledger LEDGER_VERIFIED)",
     "sourceUrls": ["https://tokyo-odaiba.net/"],
     "checkedAt": "2026-08-14"
   },

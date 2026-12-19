@@ -1931,8 +1931,8 @@
     "visitDuration:0f753cf4bbb0",
     "visitDuration:4cd5ba30889e",
     "visitDuration:d59c365ae4c0",
-    "visitDuration:480983978476",
     "visitDuration:b2a5eb034cbe",
+    "visitDuration:480983978476",
     "visitDuration:99843a89b1e2",
     "visitDuration:fe496e42c678",
     "season:248edaf45789",
@@ -1967,7 +1967,7 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-19T05:32",
+    "at": "2026-12-19T07:06",
     "changeCount": 52,
     "byModel": [
       [
@@ -1981,154 +1981,154 @@
     ],
     "sample": [
       {
-        "id": "chigasaki-city",
+        "id": "funabashi-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance standard, 3 children, metro=false"
+        "reason": "hub exploration window: importance standard, 7 children, metro=false"
       },
       {
-        "id": "kawaguchi-city",
+        "id": "gifu-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance standard, 6 children, metro=false"
+        "reason": "hub exploration window: importance notable, 4 children, metro=false"
       },
       {
-        "id": "kawasaki-city",
+        "id": "gotemba-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance notable, 16 children, metro=true"
+        "reason": "hub exploration window: importance notable, 1 children, metro=false"
       },
       {
-        "id": "odawara-city",
+        "id": "hamamatsu-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 8 children, metro=false"
+      },
+      {
+        "id": "kisarazu-city",
         "model": "hub-window-model-v1",
         "action": "set",
         "reason": "hub exploration window: importance notable, 2 children, metro=false"
       },
       {
-        "id": "sagamihara-city",
+        "id": "matsudo-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance standard, 8 children, metro=false"
+        "reason": "hub exploration window: importance standard, 5 children, metro=false"
       },
       {
-        "id": "saitama-city",
+        "id": "nagoya-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance notable, 14 children, metro=true"
+        "reason": "hub exploration window: importance major, 24 children, metro=true"
       },
       {
-        "id": "tokorozawa-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 4 children, metro=false"
-      },
-      {
-        "id": "tsukuba-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 3 children, metro=false"
-      },
-      {
-        "id": "utsunomiya-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 6 children, metro=false"
-      },
-      {
-        "id": "yokosuka-city",
+        "id": "okazaki-city",
         "model": "hub-window-model-v1",
         "action": "set",
         "reason": "hub exploration window: importance notable, 4 children, metro=false"
       },
       {
-        "id": "southern-beach-chigasaki",
+        "id": "shizuoka-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 7 children, metro=false"
+      },
+      {
+        "id": "toyota-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 4 children, metro=false"
+      },
+      {
+        "id": "umihotaru",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5"
+      },
+      {
+        "id": "kisarazu-city-museum",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "chigasaki-city-museum-of-art",
+        "id": "funabashi-city-museum",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "eboshi-iwa-ubajima",
+        "id": "funabashi-sanbanze-seaside-park",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "funabashi-daijingu",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "yokosuka-museum-of-art",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "mikasa-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "verny-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "dobuita-street",
+        "id": "funabashi-racecourse",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.4"
       },
       {
-        "id": "kanagawa-prefectural-museum-of-natural-history",
+        "id": "lalaport-tokyo-bay",
         "model": "score-rubric-v2",
         "action": "set",
-        "reason": "estimated rubric score 6"
+        "reason": "estimated rubric score 5"
       },
       {
-        "id": "sagamihara-city-museum",
+        "id": "nakayama-racecourse",
         "model": "score-rubric-v2",
         "action": "set",
-        "reason": "estimated rubric score 5.3"
+        "reason": "estimated rubric score 5.4"
       },
       {
-        "id": "sagamihara-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "sagamihara-asamizo-park",
+        "id": "matsudo-city-museum",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "lake-miyagase",
+        "id": "matsudo-21st-century-forest-and-square",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.3"
       },
       {
-        "id": "tsukui-castle",
+        "id": "matsudo-shrine",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "sagamihara-hikawa-shrine",
+        "id": "gotemba-premium-outlets",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5"
+      },
+      {
+        "id": "korankei-gorge",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 4.9"
       },
       {
-        "id": "sagamiko-resort-mori-mori",
+        "id": "toyota-municipal-museum-of-art",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "sanshu-asuke-yashiki",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 4.9"
       }
     ]
   }

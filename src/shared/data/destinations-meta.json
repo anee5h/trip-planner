@@ -740,6 +740,24 @@
     }
   },
   {
+    "id": "arimatsu-shibori-museum",
+    "name": "Arimatsu Shibori Museum",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nagoya-city",
+      "nearbyDestinationIds": [
+        "atsuta-shrine-nagoya",
+        "higashiyama-sky-tower-nagoya",
+        "honmaru-palace",
+        "mirai-tower-nagoya"
+      ]
+    }
+  },
+  {
     "id": "arita-porcelain-town",
     "name": "Arita Porcelain Town",
     "prefecture": "Saga",
@@ -1018,7 +1036,8 @@
       "nearbyDestinationIds": [
         "fukuoka-city",
         "kitakyushu-city",
-        "dazaifu-city"
+        "dazaifu-city",
+        "shikemichi"
       ],
       "parentDestinationId": "nagoya-city"
     }
@@ -1885,6 +1904,23 @@
         "kawaguchi-science-museum",
         "kawaguchi-shrine",
         "akayama-castle"
+      ]
+    }
+  },
+  {
+    "id": "daijuji-temple",
+    "name": "Daijuji Temple",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "okazaki-city",
+      "nearbyDestinationIds": [
+        "okazaki-castle",
+        "hatcho-miso-no-sato",
+        "okazaki-city-museum-of-art"
       ]
     }
   },
@@ -2952,8 +2988,88 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": ["funabashi-andersen-park"],
+      "featuredDestinationIds": [
+        "funabashi-andersen-park",
+        "funabashi-city-museum",
+        "funabashi-sanbanze-seaside-park",
+        "funabashi-daijingu",
+        "funabashi-racecourse",
+        "lalaport-tokyo-bay",
+        "nakayama-racecourse"
+      ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
+    }
+  },
+  {
+    "id": "funabashi-city-museum",
+    "name": "Funabashi City Museum of History and Folklore",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "funabashi-city",
+      "nearbyDestinationIds": [
+        "funabashi-andersen-park",
+        "funabashi-sanbanze-seaside-park",
+        "funabashi-daijingu",
+        "funabashi-racecourse"
+      ]
+    }
+  },
+  {
+    "id": "funabashi-daijingu",
+    "name": "Funabashi Daijingu (Ofuhi Shrine)",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "funabashi-city",
+      "nearbyDestinationIds": [
+        "funabashi-andersen-park",
+        "funabashi-city-museum",
+        "funabashi-sanbanze-seaside-park",
+        "funabashi-racecourse"
+      ]
+    }
+  },
+  {
+    "id": "funabashi-racecourse",
+    "name": "Funabashi Racecourse",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "entertainment",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "funabashi-city",
+      "nearbyDestinationIds": [
+        "funabashi-andersen-park",
+        "funabashi-city-museum",
+        "funabashi-sanbanze-seaside-park",
+        "funabashi-daijingu"
+      ]
+    }
+  },
+  {
+    "id": "funabashi-sanbanze-seaside-park",
+    "name": "Funabashi Sanbanze Seaside Park",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "beach",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "funabashi-city",
+      "nearbyDestinationIds": [
+        "funabashi-andersen-park",
+        "funabashi-city-museum",
+        "funabashi-daijingu",
+        "funabashi-racecourse"
+      ]
     }
   },
   {
@@ -3262,7 +3378,11 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": ["gifu-castle-gifu"],
+      "featuredDestinationIds": [
+        "gifu-castle-gifu",
+        "gifu-city-museum-of-history",
+        "gifu-great-buddha"
+      ],
       "nearbyDestinationIds": [
         "gifu-castle-gifu",
         "shirakawa-village",
@@ -3273,6 +3393,40 @@
         "gujo-sample-kobo",
         "gifu-magome-juku",
         "iwamura-castle"
+      ]
+    }
+  },
+  {
+    "id": "gifu-city-museum-of-history",
+    "name": "Gifu City Museum of History",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "gifu-city",
+      "nearbyDestinationIds": [
+        "gifu-castle-gifu",
+        "nagaragawa-ukai-museum",
+        "gifu-great-buddha"
+      ]
+    }
+  },
+  {
+    "id": "gifu-great-buddha",
+    "name": "Gifu Great Buddha (Shoho-ji)",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "gifu-city",
+      "nearbyDestinationIds": [
+        "gifu-castle-gifu",
+        "gifu-city-museum-of-history",
+        "nagaragawa-ukai-museum"
       ]
     }
   },
@@ -3449,12 +3603,25 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["gotemba-premium-outlets"],
       "nearbyDestinationIds": [
         "fujinomiya-city",
         "numazu-city",
         "mishima-skywalk"
       ]
+    }
+  },
+  {
+    "id": "gotemba-premium-outlets",
+    "name": "Gotemba Premium Outlets",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "gotemba-city",
+      "nearbyDestinationIds": []
     }
   },
   {
@@ -3808,6 +3975,24 @@
     }
   },
   {
+    "id": "hamamatsu-castle",
+    "name": "Hamamatsu Castle",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "castle",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "hamamatsu-city",
+      "nearbyDestinationIds": [
+        "lake-hamanako",
+        "hamamatsu-museum-of-musical-instruments",
+        "hamamatsu-flower-park",
+        "hamamatsu-city-zoo"
+      ]
+    }
+  },
+  {
     "id": "hamamatsu-city",
     "name": "Hamamatsu City",
     "prefecture": "Shizuoka",
@@ -3818,12 +4003,50 @@
     "relationships": {
       "featuredDestinationIds": [
         "hamamatsu-museum-of-musical-instruments",
-        "lake-hamanako"
+        "lake-hamanako",
+        "hamamatsu-castle",
+        "hamamatsu-flower-park"
       ],
       "nearbyDestinationIds": [
         "shizuoka-city",
         "numazu-city",
         "fujinomiya-city"
+      ]
+    }
+  },
+  {
+    "id": "hamamatsu-city-zoo",
+    "name": "Hamamatsu City Zoo",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "hamamatsu-city",
+      "nearbyDestinationIds": [
+        "lake-hamanako",
+        "hamamatsu-museum-of-musical-instruments",
+        "hamamatsu-castle",
+        "hamamatsu-flower-park"
+      ]
+    }
+  },
+  {
+    "id": "hamamatsu-flower-park",
+    "name": "Hamamatsu Flower Park",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "hamamatsu-city",
+      "nearbyDestinationIds": [
+        "lake-hamanako",
+        "hamamatsu-museum-of-musical-instruments",
+        "hamamatsu-castle",
+        "hamamatsu-city-zoo"
       ]
     }
   },
@@ -3970,6 +4193,23 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "kamakura-city"
+    }
+  },
+  {
+    "id": "hatcho-miso-no-sato",
+    "name": "Hatcho Miso no Sato",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "okazaki-city",
+      "nearbyDestinationIds": [
+        "okazaki-castle",
+        "daijuji-temple",
+        "okazaki-city-museum-of-art"
+      ]
     }
   },
   {
@@ -6300,6 +6540,24 @@
     }
   },
   {
+    "id": "kanzanji-onsen",
+    "name": "Kanzanji Onsen",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "district",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "hamamatsu-city",
+      "nearbyDestinationIds": [
+        "lake-hamanako",
+        "hamamatsu-museum-of-musical-instruments",
+        "hamamatsu-castle",
+        "hamamatsu-flower-park"
+      ]
+    }
+  },
+  {
     "id": "karato-market-shimonoseki",
     "name": "Karato Market",
     "prefecture": "Yamaguchi",
@@ -7116,8 +7374,21 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["umihotaru", "kisarazu-city-museum"],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
+    }
+  },
+  {
+    "id": "kisarazu-city-museum",
+    "name": "Kisarazu City Museum (Kanenosuzu)",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kisarazu-city",
+      "nearbyDestinationIds": ["umihotaru"]
     }
   },
   {
@@ -7713,6 +7984,24 @@
     }
   },
   {
+    "id": "korankei-gorge",
+    "name": "Korankei Gorge",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "toyota-city",
+      "nearbyDestinationIds": [
+        "aichi-kogen",
+        "toyota-municipal-museum-of-art",
+        "sanshu-asuke-yashiki",
+        "toyota-stadium"
+      ]
+    }
+  },
+  {
     "id": "koriyama-city",
     "name": "Koriyama City",
     "prefecture": "Fukushima",
@@ -7953,6 +8242,24 @@
     "status": "verified",
     "relationships": {
       "parentDestinationId": "karuizawa-town"
+    }
+  },
+  {
+    "id": "kunozan-toshogu-shrine",
+    "name": "Kunozan Toshogu Shrine",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shizuoka-city",
+      "nearbyDestinationIds": [
+        "sunpu-castle",
+        "miho-no-matsubara",
+        "nihondaira",
+        "shizuoka-sengen-shrine"
+      ]
     }
   },
   {
@@ -8534,6 +8841,24 @@
     }
   },
   {
+    "id": "lalaport-tokyo-bay",
+    "name": "LaLaport Tokyo-Bay",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "funabashi-city",
+      "nearbyDestinationIds": [
+        "funabashi-andersen-park",
+        "funabashi-city-museum",
+        "funabashi-sanbanze-seaside-park",
+        "funabashi-daijingu"
+      ]
+    }
+  },
+  {
     "id": "lazona-kawasaki-plaza",
     "name": "Lazona Kawasaki Plaza",
     "prefecture": "Kanagawa",
@@ -8666,6 +8991,24 @@
     "relationships": {}
   },
   {
+    "id": "mariko-juku",
+    "name": "Mariko-juku",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shizuoka-city",
+      "nearbyDestinationIds": [
+        "sunpu-castle",
+        "miho-no-matsubara",
+        "kunozan-toshogu-shrine",
+        "nihondaira"
+      ]
+    }
+  },
+  {
     "id": "marine-world-uminonakamichi",
     "name": "Marine World Uminonakamichi",
     "prefecture": "Fukuoka",
@@ -8748,6 +9091,24 @@
     }
   },
   {
+    "id": "matsudo-21st-century-forest-and-square",
+    "name": "21st Century Forest and Square",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "matsudo-city",
+      "nearbyDestinationIds": [
+        "tojo-tei-matsudo",
+        "yagiri-no-watashi-matsudo",
+        "matsudo-city-museum",
+        "matsudo-shrine"
+      ]
+    }
+  },
+  {
     "id": "matsudo-city",
     "name": "Matsudo City",
     "prefecture": "Chiba",
@@ -8758,9 +9119,48 @@
     "relationships": {
       "featuredDestinationIds": [
         "tojo-tei-matsudo",
-        "yagiri-no-watashi-matsudo"
+        "yagiri-no-watashi-matsudo",
+        "matsudo-city-museum",
+        "matsudo-21st-century-forest-and-square",
+        "matsudo-shrine"
       ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
+    }
+  },
+  {
+    "id": "matsudo-city-museum",
+    "name": "Matsudo City Museum",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "matsudo-city",
+      "nearbyDestinationIds": [
+        "tojo-tei-matsudo",
+        "yagiri-no-watashi-matsudo",
+        "matsudo-21st-century-forest-and-square",
+        "matsudo-shrine"
+      ]
+    }
+  },
+  {
+    "id": "matsudo-shrine",
+    "name": "Matsudo Shrine",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "matsudo-city",
+      "nearbyDestinationIds": [
+        "tojo-tei-matsudo",
+        "yagiri-no-watashi-matsudo",
+        "matsudo-city-museum",
+        "matsudo-21st-century-forest-and-square"
+      ]
     }
   },
   {
@@ -9072,6 +9472,24 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "meijo-park",
+    "name": "Meijo Park",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nagoya-city",
+      "nearbyDestinationIds": [
+        "atsuta-shrine-nagoya",
+        "higashiyama-sky-tower-nagoya",
+        "honmaru-palace",
+        "mirai-tower-nagoya"
+      ]
+    }
   },
   {
     "id": "meoto-iwa-wedded-rocks",
@@ -10281,6 +10699,23 @@
     }
   },
   {
+    "id": "nagaragawa-ukai-museum",
+    "name": "Nagaragawa Ukai Museum",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "gifu-city",
+      "nearbyDestinationIds": [
+        "gifu-castle-gifu",
+        "gifu-city-museum-of-history",
+        "gifu-great-buddha"
+      ]
+    }
+  },
+  {
     "id": "nagasaki-city",
     "name": "Nagasaki City",
     "prefecture": "Nagasaki",
@@ -10377,7 +10812,9 @@
         "legoland-japan-nagoya",
         "higashiyama-zoo-and-botanical-gardens",
         "noritake-garden",
-        "shirotori-garden"
+        "shirotori-garden",
+        "port-of-nagoya-public-aquarium",
+        "shikemichi"
       ],
       "nearbyDestinationIds": [
         "shirakawa-village",
@@ -10385,6 +10822,24 @@
         "inuyama-city"
       ],
       "relatedDestinationIds": ["kyoto-city", "osaka-city"]
+    }
+  },
+  {
+    "id": "nagoya-city-archives",
+    "name": "Nagoya City Archives",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nagoya-city",
+      "nearbyDestinationIds": [
+        "atsuta-shrine-nagoya",
+        "higashiyama-sky-tower-nagoya",
+        "honmaru-palace",
+        "mirai-tower-nagoya"
+      ]
     }
   },
   {
@@ -10578,6 +11033,24 @@
     }
   },
   {
+    "id": "nakatajima-sand-dunes",
+    "name": "Nakatajima Sand Dunes",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "beach",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "hamamatsu-city",
+      "nearbyDestinationIds": [
+        "lake-hamanako",
+        "hamamatsu-museum-of-musical-instruments",
+        "hamamatsu-castle",
+        "hamamatsu-flower-park"
+      ]
+    }
+  },
+  {
     "id": "nakatsu-gorge-kochi",
     "name": "Nakatsu Gorge",
     "prefecture": "Kochi",
@@ -10596,6 +11069,24 @@
     "kind": "temple",
     "status": "verified",
     "relationships": {}
+  },
+  {
+    "id": "nakayama-racecourse",
+    "name": "Nakayama Racecourse",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "entertainment",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "funabashi-city",
+      "nearbyDestinationIds": [
+        "funabashi-andersen-park",
+        "funabashi-city-museum",
+        "funabashi-sanbanze-seaside-park",
+        "funabashi-daijingu"
+      ]
+    }
   },
   {
     "id": "nakazu-banshoen-marugame",
@@ -11122,6 +11613,24 @@
     }
   },
   {
+    "id": "nihondaira",
+    "name": "Nihondaira",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shizuoka-city",
+      "nearbyDestinationIds": [
+        "sunpu-castle",
+        "miho-no-matsubara",
+        "kunozan-toshogu-shrine",
+        "shizuoka-sengen-shrine"
+      ]
+    }
+  },
+  {
     "id": "nihonmatsu-castle",
     "name": "Nihonmatsu Castle",
     "prefecture": "Fukushima",
@@ -11145,7 +11654,9 @@
         "northern-culture-museum",
         "pia-bandai",
         "minatopia-niigata-history-museum",
-        "furumachi-geigi-district"
+        "furumachi-geigi-district",
+        "niigata-city-aquarium-marinepia",
+        "niigata-city-art-museum"
       ],
       "nearbyDestinationIds": [
         "toki-messe-tower-niigata",
@@ -11155,6 +11666,60 @@
         "furumachi-geigi-district",
         "shibata-castle",
         "sado-island"
+      ]
+    }
+  },
+  {
+    "id": "niigata-city-aquarium-marinepia",
+    "name": "Niigata City Aquarium Marinepia Nihonkai",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "aquarium",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "toki-messe-tower-niigata",
+        "northern-culture-museum",
+        "pia-bandai",
+        "minatopia-niigata-history-museum"
+      ]
+    }
+  },
+  {
+    "id": "niigata-city-art-museum",
+    "name": "Niigata City Art Museum",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "toki-messe-tower-niigata",
+        "northern-culture-museum",
+        "pia-bandai",
+        "minatopia-niigata-history-museum"
+      ]
+    }
+  },
+  {
+    "id": "niigata-furusato-village",
+    "name": "Niigata Furusato Village",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "toki-messe-tower-niigata",
+        "northern-culture-museum",
+        "pia-bandai",
+        "minatopia-niigata-history-museum"
       ]
     }
   },
@@ -12065,8 +12630,28 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "okazaki-city-museum-of-art",
+        "daijuji-temple"
+      ],
       "nearbyDestinationIds": ["nagoya-city", "inuyama-city"]
+    }
+  },
+  {
+    "id": "okazaki-city-museum-of-art",
+    "name": "Okazaki City Museum of Art",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "okazaki-city",
+      "nearbyDestinationIds": [
+        "okazaki-castle",
+        "daijuji-temple",
+        "hatcho-miso-no-sato"
+      ]
     }
   },
   {
@@ -12946,6 +13531,24 @@
     }
   },
   {
+    "id": "port-of-nagoya-public-aquarium",
+    "name": "Port of Nagoya Public Aquarium",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "aquarium",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nagoya-city",
+      "nearbyDestinationIds": [
+        "atsuta-shrine-nagoya",
+        "higashiyama-sky-tower-nagoya",
+        "honmaru-palace",
+        "mirai-tower-nagoya"
+      ]
+    }
+  },
+  {
     "id": "raikyuji-temple",
     "name": "Raikyuji Temple",
     "prefecture": "Okayama",
@@ -13115,6 +13718,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "sumida-city"
+    }
+  },
+  {
+    "id": "ryotanji-temple",
+    "name": "Ryotanji Temple",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "hamamatsu-city",
+      "nearbyDestinationIds": [
+        "lake-hamanako",
+        "hamamatsu-museum-of-musical-instruments",
+        "hamamatsu-castle",
+        "hamamatsu-flower-park"
+      ]
     }
   },
   {
@@ -13738,6 +14359,24 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "sanshu-asuke-yashiki",
+    "name": "Sanshu Asuke Yashiki",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "toyota-city",
+      "nearbyDestinationIds": [
+        "aichi-kogen",
+        "korankei-gorge",
+        "toyota-municipal-museum-of-art",
+        "toyota-stadium"
+      ]
+    }
   },
   {
     "id": "sanzen-in-ohara",
@@ -14480,6 +15119,24 @@
     "relationships": {}
   },
   {
+    "id": "shikemichi",
+    "name": "Shikemichi",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nagoya-city",
+      "nearbyDestinationIds": [
+        "atsuta-shrine-nagoya",
+        "higashiyama-sky-tower-nagoya",
+        "honmaru-palace",
+        "mirai-tower-nagoya"
+      ]
+    }
+  },
+  {
     "id": "shikisai-no-oka",
     "name": "Shikisai-no-Oka",
     "prefecture": "Hokkaido",
@@ -15038,7 +15695,7 @@
     "kind": "garden",
     "status": "verified",
     "relationships": {
-      "nearbyDestinationIds": ["atsuta-shrine-nagoya"],
+      "nearbyDestinationIds": ["atsuta-shrine-nagoya", "shikemichi"],
       "parentDestinationId": "nagoya-city"
     }
   },
@@ -15073,12 +15730,53 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": ["sunpu-castle", "miho-no-matsubara"],
+      "featuredDestinationIds": [
+        "sunpu-castle",
+        "miho-no-matsubara",
+        "kunozan-toshogu-shrine",
+        "nihondaira"
+      ],
       "nearbyDestinationIds": [
         "fujinomiya-city",
         "atami-city",
         "ito-city",
         "izu"
+      ]
+    }
+  },
+  {
+    "id": "shizuoka-city-museum-of-art",
+    "name": "Shizuoka City Museum of Art",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shizuoka-city",
+      "nearbyDestinationIds": [
+        "sunpu-castle",
+        "miho-no-matsubara",
+        "kunozan-toshogu-shrine",
+        "nihondaira"
+      ]
+    }
+  },
+  {
+    "id": "shizuoka-sengen-shrine",
+    "name": "Shizuoka Sengen Shrine",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shizuoka-city",
+      "nearbyDestinationIds": [
+        "sunpu-castle",
+        "miho-no-matsubara",
+        "kunozan-toshogu-shrine",
+        "nihondaira"
       ]
     }
   },
@@ -17327,7 +18025,10 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "toyota-municipal-museum-of-art",
+        "korankei-gorge"
+      ],
       "nearbyDestinationIds": ["nagoya-city", "inuyama-city"]
     }
   },
@@ -17341,6 +18042,42 @@
     "status": "beta",
     "relationships": {
       "parentDestinationId": "nagoya-city"
+    }
+  },
+  {
+    "id": "toyota-municipal-museum-of-art",
+    "name": "Toyota Municipal Museum of Art",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "toyota-city",
+      "nearbyDestinationIds": [
+        "aichi-kogen",
+        "korankei-gorge",
+        "sanshu-asuke-yashiki",
+        "toyota-stadium"
+      ]
+    }
+  },
+  {
+    "id": "toyota-stadium",
+    "name": "Toyota Stadium",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "entertainment",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "toyota-city",
+      "nearbyDestinationIds": [
+        "aichi-kogen",
+        "korankei-gorge",
+        "toyota-municipal-museum-of-art",
+        "sanshu-asuke-yashiki"
+      ]
     }
   },
   {
@@ -17504,6 +18241,24 @@
     "relationships": {}
   },
   {
+    "id": "tsuruma-park",
+    "name": "Tsuruma Park",
+    "prefecture": "Aichi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nagoya-city",
+      "nearbyDestinationIds": [
+        "atsuta-shrine-nagoya",
+        "higashiyama-sky-tower-nagoya",
+        "honmaru-palace",
+        "mirai-tower-nagoya"
+      ]
+    }
+  },
+  {
     "id": "tsutenkaku",
     "name": "Tsutenkaku",
     "prefecture": "Osaka",
@@ -17658,6 +18413,19 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "sasebo-city"
+    }
+  },
+  {
+    "id": "umihotaru",
+    "name": "Umihotaru",
+    "prefecture": "Chiba",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kisarazu-city",
+      "nearbyDestinationIds": ["kisarazu-city-museum"]
     }
   },
   {

@@ -1253,6 +1253,36 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-563 reviewed the low-confidence comfort cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
+    },
+    "season:7bb54d7600cc": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 14 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
+    },
+    "season:6a6a398460bc": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 11 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
+    },
+    "season:4b5968140e28": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 7 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
+    },
+    "season:9f993109e4f1": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 5 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
+    },
+    "season:3c5dade92632": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 3 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
+    },
+    "comfort:537cbfd80cdd": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-564 reviewed the low-confidence comfort profile shared by 4 new city-coverage records; comfort values are editorial planning metadata, not verified measurement, and are marked low-confidence."
     }
   }
 }

@@ -132,7 +132,7 @@ function record(id: string): Destination {
 
 describe("KAI-562 city coverage PR 1", () => {
   it("adds 44 unique published records to the canonical and lite catalogue", () => {
-    expect(destinations).toHaveLength(1385);
+    expect(destinations).toHaveLength(1427);
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);

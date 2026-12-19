@@ -48,7 +48,12 @@
   "totalTripHours": 4,
   "relationships": {
     "featuredDestinationIds": [],
-    "nearbyDestinationIds": ["fukuoka-city", "kitakyushu-city", "dazaifu-city"],
+    "nearbyDestinationIds": [
+      "fukuoka-city",
+      "kitakyushu-city",
+      "dazaifu-city",
+      "shikemichi"
+    ],
     "parentDestinationId": "nagoya-city"
   },
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Atsuta_Shrine.jpg/3840px-Atsuta_Shrine.jpg",

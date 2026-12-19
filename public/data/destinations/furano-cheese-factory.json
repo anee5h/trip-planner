@@ -171,7 +171,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Official Furano Cheese Factory site states free admission (入館料 無料) and parking as free (about 120 spaces); hands-on workshops and café/shop purchases are separate optional extras.",
+    "basis": "FREE_ENTRY: Official Furano Cheese Factory site states free admission (入館料 無料) and parking as free (about 120 spaces); hands-on workshops and café/shop purchases are separate optional extras.",
     "sourceUrls": [
       "https://www.furano-cheese.jp/",
       "https://www.furano-cheese.jp/html/access.html",

@@ -1,0 +1,316 @@
+{
+  "id": "gifu-great-buddha",
+  "name": "Gifu Great Buddha (Shoho-ji)",
+  "nameJa": "岐阜大仏",
+  "aliases": ["岐阜大仏"],
+  "prefecture": "Gifu",
+  "region": "Chubu",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Gifu:gifu",
+  "coordinates": {
+    "lat": 35.432416,
+    "lng": 136.771903
+  },
+  "categories": ["History", "Culture", "Walking"],
+  "tags": [
+    "Gifu Great Buddha (Shoho-ji)",
+    "岐阜大仏",
+    "Gifu City",
+    "岐阜市",
+    "Gifu",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "The Gifu Great Buddha (岐阜大仏, Gifu Daibutsu) is a large Buddhist statue located in Shōhō-ji in Gifu City, Gifu Prefecture, Japan.",
+  "highlights": [
+    "Historic site at Gifu Great Buddha (Shoho-ji)",
+    "Local heritage in Gifu City",
+    "Check the official website for visiting information"
+  ],
+  "notes": "It was conceived by the 11th head priest of Kinpouzan Shōhō temple, Ichyuu, around 1790, in hopes of averting large earthquakes and famines.",
+  "notesJa": "岐阜大仏の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.gifu-daibutsu.com/wp/?page_id=148"
+  },
+  "content": {
+    "en": {
+      "name": "Gifu Great Buddha (Shoho-ji)",
+      "description": "The Gifu Great Buddha (岐阜大仏, Gifu Daibutsu) is a large Buddhist statue located in Shōhō-ji in Gifu City, Gifu Prefecture, Japan.",
+      "highlights": [
+        "Historic site at Gifu Great Buddha (Shoho-ji)",
+        "Local heritage in Gifu City",
+        "Check the official website for visiting information"
+      ],
+      "notes": "It was conceived by the 11th head priest of Kinpouzan Shōhō temple, Ichyuu, around 1790, in hopes of averting large earthquakes and famines.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "岐阜大仏",
+      "description": "岐阜大仏（ぎふだいぶつ）は、岐阜県岐阜市大仏町の黄檗宗金鳳山正法寺にある仏像（大仏）である。 岐阜県指定重要文化財（昭和49年3月6日指定）。 2015年（平成27年）4月24日、日本遺産「『信長公のおもてなし』が息づく戦国城下町・岐阜」の構成文化財に認定される。",
+      "highlights": [
+        "岐阜大仏の史跡",
+        "岐阜市の歴史と文化",
+        "公式サイトで見学情報を確認"
+      ],
+      "notes": "岐阜大仏の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.gifu-daibutsu.com/wp/?page_id=148",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F-%E6%AD%A3%E6%B3%95%E5%AF%BA_%28%E5%B2%90%E9%98%9C%E5%B8%82%29_Gifudaibutsu005.jpg/1280px-%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F-%E6%AD%A3%E6%B3%95%E5%AF%BA_%28%E5%B2%90%E9%98%9C%E5%B8%82%29_Gifudaibutsu005.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F-%E6%AD%A3%E6%B3%95%E5%AF%BA_%28%E5%B2%90%E9%98%9C%E5%B8%82%29_Gifudaibutsu005.jpg/1280px-%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F-%E6%AD%A3%E6%B3%95%E5%AF%BA_%28%E5%B2%90%E9%98%9C%E5%B8%82%29_Gifudaibutsu005.jpg",
+  "heroImageSubject": {
+    "en": "Gifu Great Buddha (Shoho-ji)",
+    "ja": "岐阜大仏"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "杉山宣嗣, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F-%E6%AD%A3%E6%B3%95%E5%AF%BA_(%E5%B2%90%E9%98%9C%E5%B8%82)_Gifudaibutsu005.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Gifu Great Buddha (Shoho-ji); check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Gifu Great Buddha (Shoho-ji) and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "season": {
+    "spring": 9,
+    "summer": 7.8,
+    "autumn": 8.8,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 300,
+      "max": 300
+    },
+    "scope": "general_entry",
+    "basis": "Official Shoho-ji notice: 拝観料 大人（高校生以上）300円 (from 2026-04-01; child 150 yen).",
+    "sourceUrls": ["https://www.gifu-daibutsu.com/wp/?p=420"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "gifu-city",
+    "nearbyDestinationIds": [
+      "gifu-castle-gifu",
+      "gifu-city-museum-of-history",
+      "nagaragawa-ukai-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Gifu Great Buddha (Shoho-ji) in Gifu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.gifu-daibutsu.com/wp/?page_id=148",
+        "title": "Gifu Great Buddha (Shoho-ji) official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F",
+        "title": "Japanese Wikipedia: 岐阜大仏",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gifu_Great_Buddha",
+        "title": "English Wikipedia: Gifu Great Buddha",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.gifu-daibutsu.com/wp/?page_id=148",
+          "title": "Gifu Great Buddha (Shoho-ji) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F",
+          "title": "Japanese Wikipedia: 岐阜大仏",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gifu_Great_Buddha",
+          "title": "English Wikipedia: Gifu Great Buddha",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.gifu-daibutsu.com/wp/?page_id=148",
+          "title": "Gifu Great Buddha (Shoho-ji) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F",
+          "title": "Japanese Wikipedia: 岐阜大仏",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gifu_Great_Buddha",
+          "title": "English Wikipedia: Gifu Great Buddha",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.gifu-daibutsu.com/wp/?page_id=148",
+          "title": "Gifu Great Buddha (Shoho-ji) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F",
+          "title": "Japanese Wikipedia: 岐阜大仏",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gifu_Great_Buddha",
+          "title": "English Wikipedia: Gifu Great Buddha",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.gifu-daibutsu.com/wp/?page_id=148",
+          "title": "Gifu Great Buddha (Shoho-ji) official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.gifu-daibutsu.com/wp/?page_id=148",
+          "title": "Gifu Great Buddha (Shoho-ji) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F",
+          "title": "Japanese Wikipedia: 岐阜大仏",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gifu_Great_Buddha",
+          "title": "English Wikipedia: Gifu Great Buddha",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%A4%A7%E4%BB%8F",
+          "title": "Japanese Wikipedia: 岐阜大仏",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gifu_Great_Buddha",
+          "title": "English Wikipedia: Gifu Great Buddha",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

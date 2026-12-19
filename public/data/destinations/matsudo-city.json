@@ -52,13 +52,19 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": ["tojo-tei-matsudo", "yagiri-no-watashi-matsudo"],
+    "featuredDestinationIds": [
+      "tojo-tei-matsudo",
+      "yagiri-no-watashi-matsudo",
+      "matsudo-city-museum",
+      "matsudo-21st-century-forest-and-square",
+      "matsudo-shrine"
+    ],
     "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
   },
   "walkingIntensity": "low",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 5,
+    "min": 6,
     "max": 12
   },
   "businessHours": "Open access",
@@ -73,10 +79,10 @@
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
-    "reviewedAt": "2026-08-02",
-    "reviewedBy": "Meguruto Editorial Reviewer",
-    "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
+    "checkedAt": "2026-12-19",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "changeSummary": "KAI-564: added city-coverage places and refreshed featured sights for Matsudo City.",
     "fieldSources": {
       "comfort": [
         {
@@ -90,7 +96,7 @@
         {
           "type": "calculated",
           "url": "catalogue-model://kai-89",
-          "title": "hub-window-model-v1; hub exploration window: importance standard, 2 children, metro=false",
+          "title": "hub-window-model-v1; hub exploration window: importance standard, 5 children, metro=false",
           "accessedAt": "2026-08-14"
         }
       ],
@@ -159,7 +165,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance standard, 2 children, metro=false"
+    "basis": "hub exploration window: importance standard, 5 children, metro=false"
   },
   "comfortMetadata": {
     "method": "model",

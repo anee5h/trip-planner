@@ -52,7 +52,7 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": [],
+    "featuredDestinationIds": ["umihotaru", "kisarazu-city-museum"],
     "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
   },
   "walkingIntensity": "low",
@@ -73,16 +73,16 @@
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
-    "reviewedAt": "2026-08-02",
-    "reviewedBy": "Meguruto Editorial Reviewer",
-    "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
+    "checkedAt": "2026-12-19",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "changeSummary": "KAI-564: added city-coverage places and refreshed featured sights for Kisarazu City.",
     "fieldSources": {
       "recommendedVisitHours": [
         {
           "type": "calculated",
           "url": "catalogue-model://kai-89",
-          "title": "hub-window-model-v1; hub exploration window: importance notable, 0 children, metro=false",
+          "title": "hub-window-model-v1; hub exploration window: importance notable, 2 children, metro=false",
           "accessedAt": "2026-08-14"
         }
       ],
@@ -155,7 +155,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 0 children, metro=false"
+    "basis": "hub exploration window: importance notable, 2 children, metro=false"
   },
   "comfortMetadata": {
     "method": "model",

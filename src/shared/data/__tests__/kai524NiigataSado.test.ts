@@ -45,6 +45,8 @@ const NIIGATA_CITY_IDS = [
   "pia-bandai",
   "minatopia-niigata-history-museum",
   "furumachi-geigi-district",
+  "niigata-city-aquarium-marinepia",
+  "niigata-city-art-museum",
 ] as const;
 const SADO_IDS = [
   "sado-kinzan-gold-mine",
@@ -121,7 +123,7 @@ describe("KAI-524 Niigata and Sado catalogue additions", () => {
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
-    expect(destinations).toHaveLength(1385);
+    expect(destinations).toHaveLength(1427);
     for (const id of NEW_IDS) {
       expect(
         destinations.filter((destination) => destination.id === id),

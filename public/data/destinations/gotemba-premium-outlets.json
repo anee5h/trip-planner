@@ -1,0 +1,311 @@
+{
+  "id": "gotemba-premium-outlets",
+  "name": "Gotemba Premium Outlets",
+  "nameJa": "御殿場プレミアム・アウトレット",
+  "aliases": ["御殿場プレミアム・アウトレット"],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "shopping",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Shizuoka:gotemba",
+  "coordinates": {
+    "lat": 35.30833333,
+    "lng": 138.96388889
+  },
+  "categories": ["Shopping", "Food", "Culture"],
+  "tags": [
+    "Gotemba Premium Outlets",
+    "御殿場プレミアム・アウトレット",
+    "Gotemba City",
+    "御殿場市",
+    "Shizuoka",
+    "Shopping",
+    "Food",
+    "Culture"
+  ],
+  "description": "The Gotemba Premium Outlets (Japanese: 御殿場プレミアム・アウトレット, Hepburn: Gotemba Puremiamu Autoretto) is an outlet mall located in Gotemba, Shizuoka, Japan, near Mount Fuji.",
+  "highlights": [
+    "Shops and cafes at Gotemba Premium Outlets",
+    "Local shopping in Gotemba City",
+    "Check individual shop hours before visiting"
+  ],
+  "notes": "It was opened on July 13, 2000, and contains over 200 stores. The mall is managed by Mitsubishi Estate Simon Co. , Ltd. , a joint venture between Mitsubishi Estate and Simon Property Group.",
+  "notesJa": "三菱地所グループの三菱地所・サイモンが運営する。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.premiumoutlets.co.jp/gotemba/"
+  },
+  "content": {
+    "en": {
+      "name": "Gotemba Premium Outlets",
+      "description": "The Gotemba Premium Outlets (Japanese: 御殿場プレミアム・アウトレット, Hepburn: Gotemba Puremiamu Autoretto) is an outlet mall located in Gotemba, Shizuoka, Japan, near Mount Fuji.",
+      "highlights": [
+        "Shops and cafes at Gotemba Premium Outlets",
+        "Local shopping in Gotemba City",
+        "Check individual shop hours before visiting"
+      ],
+      "notes": "It was opened on July 13, 2000, and contains over 200 stores. The mall is managed by Mitsubishi Estate Simon Co. , Ltd. , a joint venture between Mitsubishi Estate and Simon Property Group.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "御殿場プレミアム・アウトレット",
+      "description": "御殿場プレミアム・アウトレット（ごてんばプレミアム・アウトレット、英文名称：Gotemba Premium Outlets）は、静岡県御殿場市に所在する、日本国内最大規模のアウトレットモールである。 2000年7月開業。",
+      "highlights": [
+        "御殿場プレミアム・アウトレットのショッピング",
+        "御殿場市の地元店舗",
+        "各店舗の営業時間を確認"
+      ],
+      "notes": "三菱地所グループの三菱地所・サイモンが運営する。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.premiumoutlets.co.jp/gotemba/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Gotemba_premium_outlets1.jpg/1280px-Gotemba_premium_outlets1.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Gotemba_premium_outlets1.jpg/1280px-Gotemba_premium_outlets1.jpg",
+  "heroImageSubject": {
+    "en": "Gotemba Premium Outlets",
+    "ja": "御殿場プレミアム・アウトレット"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "myself, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gotemba_premium_outlets1.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Gotemba Premium Outlets; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Gotemba Premium Outlets and around its main sights."
+  },
+  "indoorPercent": 60,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 5,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 60% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "season": {
+    "spring": 8.6,
+    "summer": 7.8,
+    "autumn": 8.6,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Gotemba Premium Outlets information describes this as an open shopping outlet center; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
+    "sourceUrls": ["https://www.premiumoutlets.co.jp/gotemba/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "gotemba-city",
+    "nearbyDestinationIds": []
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Gotemba Premium Outlets in Gotemba City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.premiumoutlets.co.jp/gotemba/",
+        "title": "Gotemba Premium Outlets official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88",
+        "title": "Japanese Wikipedia: 御殿場プレミアム・アウトレット",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gotemba_Premium_Outlets",
+        "title": "English Wikipedia: Gotemba Premium Outlets",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.premiumoutlets.co.jp/gotemba/",
+          "title": "Gotemba Premium Outlets official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88",
+          "title": "Japanese Wikipedia: 御殿場プレミアム・アウトレット",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gotemba_Premium_Outlets",
+          "title": "English Wikipedia: Gotemba Premium Outlets",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.premiumoutlets.co.jp/gotemba/",
+          "title": "Gotemba Premium Outlets official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88",
+          "title": "Japanese Wikipedia: 御殿場プレミアム・アウトレット",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gotemba_Premium_Outlets",
+          "title": "English Wikipedia: Gotemba Premium Outlets",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.premiumoutlets.co.jp/gotemba/",
+          "title": "Gotemba Premium Outlets official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88",
+          "title": "Japanese Wikipedia: 御殿場プレミアム・アウトレット",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gotemba_Premium_Outlets",
+          "title": "English Wikipedia: Gotemba Premium Outlets",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.premiumoutlets.co.jp/gotemba/",
+          "title": "Gotemba Premium Outlets official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.premiumoutlets.co.jp/gotemba/",
+          "title": "Gotemba Premium Outlets official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88",
+          "title": "Japanese Wikipedia: 御殿場プレミアム・アウトレット",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gotemba_Premium_Outlets",
+          "title": "English Wikipedia: Gotemba Premium Outlets",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%BB%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88",
+          "title": "Japanese Wikipedia: 御殿場プレミアム・アウトレット",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gotemba_Premium_Outlets",
+          "title": "English Wikipedia: Gotemba Premium Outlets",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

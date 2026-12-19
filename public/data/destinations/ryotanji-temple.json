@@ -1,0 +1,280 @@
+{
+  "id": "ryotanji-temple",
+  "name": "Ryotanji Temple",
+  "nameJa": "龍潭寺",
+  "aliases": ["龍潭寺", "龍潭寺 (浜松市)"],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Shizuoka:hamamatsu",
+  "coordinates": {
+    "lat": 34.82863889,
+    "lng": 137.66813889
+  },
+  "categories": ["History", "Culture", "Walking"],
+  "tags": [
+    "Ryotanji Temple",
+    "龍潭寺",
+    "Hamamatsu City",
+    "浜松市",
+    "Shizuoka",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "Ryotanji Temple is a historic site in Hamamatsu City, Shizuoka, Japan.",
+  "highlights": [
+    "Historic site at Ryotanji Temple",
+    "Local heritage in Hamamatsu City",
+    "Check the official website for visiting information"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ryotanji Temple before planning a visit.",
+  "notesJa": "龍潭寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.hamamatsu.shizuoka.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Ryotanji Temple",
+      "description": "Ryotanji Temple is a historic site in Hamamatsu City, Shizuoka, Japan.",
+      "highlights": [
+        "Historic site at Ryotanji Temple",
+        "Local heritage in Hamamatsu City",
+        "Check the official website for visiting information"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ryotanji Temple before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "龍潭寺",
+      "description": "龍潭寺（りょうたんじ）は、静岡県浜松市浜名区にある臨済宗妙心寺派の寺院。 山号は万松山。 本尊は虚空蔵菩薩。",
+      "highlights": [
+        "龍潭寺の史跡",
+        "浜松市の歴史と文化",
+        "公式サイトで見学情報を確認"
+      ],
+      "notes": "龍潭寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ryotan_Temple_Gate.JPG/1280px-Ryotan_Temple_Gate.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ryotan_Temple_Gate.JPG/1280px-Ryotan_Temple_Gate.JPG",
+  "heroImageSubject": {
+    "en": "Ryotanji Temple",
+    "ja": "龍潭寺"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Yanajin33, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryotan_Temple_Gate.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Ryotanji Temple; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Ryotanji Temple and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "season": {
+    "spring": 9,
+    "summer": 7.8,
+    "autumn": 8.8,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Ryotanji Temple information describes this as an open temple grounds; there is no single gate admission product. Optional paid facilities, parking, tours or events are separate.",
+    "sourceUrls": ["https://www.city.hamamatsu.shizuoka.jp/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "hamamatsu-city",
+    "nearbyDestinationIds": [
+      "lake-hamanako",
+      "hamamatsu-museum-of-musical-instruments",
+      "hamamatsu-castle",
+      "hamamatsu-flower-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Ryotanji Temple in Hamamatsu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.hamamatsu.shizuoka.jp/",
+        "title": "Ryotanji Temple official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%BD%AD%E5%AF%BA_(%E6%B5%9C%E6%9D%BE%E5%B8%82)",
+        "title": "Japanese Wikipedia: 龍潭寺 (浜松市)",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.hamamatsu.shizuoka.jp/",
+          "title": "Ryotanji Temple official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%BD%AD%E5%AF%BA_(%E6%B5%9C%E6%9D%BE%E5%B8%82)",
+          "title": "Japanese Wikipedia: 龍潭寺 (浜松市)",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.hamamatsu.shizuoka.jp/",
+          "title": "Ryotanji Temple official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%BD%AD%E5%AF%BA_(%E6%B5%9C%E6%9D%BE%E5%B8%82)",
+          "title": "Japanese Wikipedia: 龍潭寺 (浜松市)",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.hamamatsu.shizuoka.jp/",
+          "title": "Ryotanji Temple official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%BD%AD%E5%AF%BA_(%E6%B5%9C%E6%9D%BE%E5%B8%82)",
+          "title": "Japanese Wikipedia: 龍潭寺 (浜松市)",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.hamamatsu.shizuoka.jp/",
+          "title": "Ryotanji Temple official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.hamamatsu.shizuoka.jp/",
+          "title": "Ryotanji Temple official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%BD%AD%E5%AF%BA_(%E6%B5%9C%E6%9D%BE%E5%B8%82)",
+          "title": "Japanese Wikipedia: 龍潭寺 (浜松市)",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%BD%AD%E5%AF%BA_(%E6%B5%9C%E6%9D%BE%E5%B8%82)",
+          "title": "Japanese Wikipedia: 龍潭寺 (浜松市)",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

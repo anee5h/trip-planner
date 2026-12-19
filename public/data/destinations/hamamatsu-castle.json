@@ -1,0 +1,317 @@
+{
+  "id": "hamamatsu-castle",
+  "name": "Hamamatsu Castle",
+  "nameJa": "浜松城",
+  "aliases": ["浜松城"],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "castle",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Shizuoka:hamamatsu",
+  "coordinates": {
+    "lat": 34.7118,
+    "lng": 137.725
+  },
+  "categories": ["Castle", "History", "Culture", "Walking"],
+  "tags": [
+    "Hamamatsu Castle",
+    "浜松城",
+    "Hamamatsu City",
+    "浜松市",
+    "Shizuoka",
+    "Castle",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "Hamamatsu Castle (浜松城, Hamamatsu-jō) is a hirayama-style Japanese castle ruin, with some replica castle buildings.",
+  "highlights": [
+    "Castle grounds and history at Hamamatsu Castle",
+    "Historic landmark in Hamamatsu City",
+    "Check the official website for hours and admission"
+  ],
+  "notes": "It was the seat of various fudai daimyō who ruled over Hamamatsu Domain, Tōtōmi Province, in what is now central Hamamatsu, Shizuoka Prefecture, Japan under the Edo period Tokugawa shogunate.",
+  "notesJa": "浜松城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.entetsuassist-dms.com/hamamatsu-jyo/"
+  },
+  "content": {
+    "en": {
+      "name": "Hamamatsu Castle",
+      "description": "Hamamatsu Castle (浜松城, Hamamatsu-jō) is a hirayama-style Japanese castle ruin, with some replica castle buildings.",
+      "highlights": [
+        "Castle grounds and history at Hamamatsu Castle",
+        "Historic landmark in Hamamatsu City",
+        "Check the official website for hours and admission"
+      ],
+      "notes": "It was the seat of various fudai daimyō who ruled over Hamamatsu Domain, Tōtōmi Province, in what is now central Hamamatsu, Shizuoka Prefecture, Japan under the Edo period Tokugawa shogunate.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "浜松城",
+      "description": "浜松城（はままつじょう。 旧字体: 濱松󠄁城󠄀）は、静岡県浜松市中央区にある日本の城跡。 野面積みの石垣で有名。 歴代城主の多くが後に江戸幕府の重鎮に出世したことから「出世城」といわれた。",
+      "highlights": [
+        "浜松城の城郭と歴史",
+        "浜松市の歴史的ランドマーク",
+        "公式サイトで開館時間・料金を確認"
+      ],
+      "notes": "浜松城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1280px-Hamamatsu_Castle%2C_enkei-3.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1280px-Hamamatsu_Castle%2C_enkei-3.jpg",
+  "heroImageSubject": {
+    "en": "Hamamatsu Castle",
+    "ja": "浜松城"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Saigen Jiro, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Castle%2C_enkei-3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Hamamatsu Castle; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Hamamatsu Castle and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "season": {
+    "spring": 9,
+    "summer": 7.8,
+    "autumn": 8.8,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "hamamatsu-city",
+    "nearbyDestinationIds": [
+      "lake-hamanako",
+      "hamamatsu-museum-of-musical-instruments",
+      "hamamatsu-flower-park",
+      "hamamatsu-city-zoo"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Hamamatsu Castle in Hamamatsu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
+        "title": "Hamamatsu Castle official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E5%9F%8E",
+        "title": "Japanese Wikipedia: 浜松城",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hamamatsu_Castle",
+        "title": "English Wikipedia: Hamamatsu Castle",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
+          "title": "Hamamatsu Castle official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E5%9F%8E",
+          "title": "Japanese Wikipedia: 浜松城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hamamatsu_Castle",
+          "title": "English Wikipedia: Hamamatsu Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
+          "title": "Hamamatsu Castle official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E5%9F%8E",
+          "title": "Japanese Wikipedia: 浜松城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hamamatsu_Castle",
+          "title": "English Wikipedia: Hamamatsu Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
+          "title": "Hamamatsu Castle official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E5%9F%8E",
+          "title": "Japanese Wikipedia: 浜松城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hamamatsu_Castle",
+          "title": "English Wikipedia: Hamamatsu Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
+          "title": "Hamamatsu Castle official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
+          "title": "Hamamatsu Castle official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E5%9F%8E",
+          "title": "Japanese Wikipedia: 浜松城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hamamatsu_Castle",
+          "title": "English Wikipedia: Hamamatsu Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E5%9F%8E",
+          "title": "Japanese Wikipedia: 浜松城",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hamamatsu_Castle",
+          "title": "English Wikipedia: Hamamatsu Castle",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": "lalaport-tokyo-bay",
+  "name": "LaLaport Tokyo-Bay",
+  "nameJa": "ららぽーとTOKYO-BAY",
+  "aliases": ["ららぽーとTOKYO-BAY"],
+  "prefecture": "Chiba",
+  "region": "Kanto",
+  "kind": "shopping",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Chiba:funabashi",
+  "coordinates": {
+    "lat": 35.68638889,
+    "lng": 139.99027778
+  },
+  "categories": ["Shopping", "Food", "Culture"],
+  "tags": [
+    "LaLaport Tokyo-Bay",
+    "ららぽーとTOKYO-BAY",
+    "Funabashi City",
+    "船橋市",
+    "Chiba",
+    "Shopping",
+    "Food",
+    "Culture"
+  ],
+  "description": "LaLaport Tokyo-Bay is a large outlet shopping mall in Funabashi City, Chiba, Japan.",
+  "highlights": [
+    "Shops and cafes at LaLaport Tokyo-Bay",
+    "Local shopping in Funabashi City",
+    "Check individual shop hours before visiting"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for LaLaport Tokyo-Bay before planning a visit.",
+  "notesJa": "店舗数は約440店舗で、国内最大規模であり、年間約630億円の売上と約2,500万人の来客がある。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/"
+  },
+  "content": {
+    "en": {
+      "name": "LaLaport Tokyo-Bay",
+      "description": "LaLaport Tokyo-Bay is a large outlet shopping mall in Funabashi City, Chiba, Japan.",
+      "highlights": [
+        "Shops and cafes at LaLaport Tokyo-Bay",
+        "Local shopping in Funabashi City",
+        "Check individual shop hours before visiting"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for LaLaport Tokyo-Bay before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "ららぽーとTOKYO-BAY",
+      "description": "ららぽーとTOKYO-BAY（ららぽーとトーキョー-ベイ）は、千葉県船橋市浜町二丁目にある、三井不動産傘下の三井不動産商業マネジメントが経営するモール型ショッピングセンター。 ららぽーと第一号店であり、なおかつ、フラグシップ（旗艦店）に位置付けられている。",
+      "highlights": [
+        "ららぽーとTOKYO-BAYのショッピング",
+        "船橋市の地元店舗",
+        "各店舗の営業時間を確認"
+      ],
+      "notes": "店舗数は約440店舗で、国内最大規模であり、年間約630億円の売上と約2,500万人の来客がある。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/LaLaport_TOKYO-BAY.jpg/1280px-LaLaport_TOKYO-BAY.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/LaLaport_TOKYO-BAY.jpg/1280px-LaLaport_TOKYO-BAY.jpg",
+  "heroImageSubject": {
+    "en": "LaLaport Tokyo-Bay",
+    "ja": "ららぽーとTOKYO-BAY"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Mayuno, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LaLaport_TOKYO-BAY.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting LaLaport Tokyo-Bay; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within LaLaport Tokyo-Bay and around its main sights."
+  },
+  "indoorPercent": 60,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 5,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 60% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "season": {
+    "spring": 8.6,
+    "summer": 7.8,
+    "autumn": 8.6,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official LaLaport Tokyo-Bay information describes this as an open shopping mall; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
+    "sourceUrls": ["https://mitsui-shopping-park.com/lalaport/tokyo-bay/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "funabashi-city",
+    "nearbyDestinationIds": [
+      "funabashi-andersen-park",
+      "funabashi-city-museum",
+      "funabashi-sanbanze-seaside-park",
+      "funabashi-daijingu"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added LaLaport Tokyo-Bay in Funabashi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
+        "title": "LaLaport Tokyo-Bay official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY",
+        "title": "Japanese Wikipedia: ららぽーとTOKYO-BAY",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
+          "title": "LaLaport Tokyo-Bay official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY",
+          "title": "Japanese Wikipedia: ららぽーとTOKYO-BAY",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
+          "title": "LaLaport Tokyo-Bay official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY",
+          "title": "Japanese Wikipedia: ららぽーとTOKYO-BAY",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
+          "title": "LaLaport Tokyo-Bay official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY",
+          "title": "Japanese Wikipedia: ららぽーとTOKYO-BAY",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
+          "title": "LaLaport Tokyo-Bay official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
+          "title": "LaLaport Tokyo-Bay official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY",
+          "title": "Japanese Wikipedia: ららぽーとTOKYO-BAY",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY",
+          "title": "Japanese Wikipedia: ららぽーとTOKYO-BAY",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

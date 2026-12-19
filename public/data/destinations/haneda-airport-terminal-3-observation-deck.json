@@ -178,7 +178,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Terminal operator presents the Terminal 3 observation deck as a free facility open to the public. Free admission (FREE_ENTRY) for general entry.",
+    "basis": "FREE_ENTRY: Terminal operator presents the Terminal 3 observation deck as a free facility open to the public. Free admission (FREE_ENTRY) for general entry.",
     "sourceUrls": ["https://www.tokyo-airport-bldg.co.jp/en/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12

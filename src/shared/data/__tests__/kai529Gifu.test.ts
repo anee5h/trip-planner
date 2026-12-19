@@ -105,7 +105,7 @@ describe("KAI-529 Gifu catalogue additions and existing-ID repairs", () => {
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
-    expect(destinations).toHaveLength(1385);
+    expect(destinations).toHaveLength(1427);
     for (const id of NEW_IDS) {
       expect(
         destinations.filter((destination) => destination.id === id),
@@ -208,6 +208,8 @@ describe("KAI-529 Gifu catalogue additions and existing-ID repairs", () => {
     expect(gifu.municipalityId).toBe("Gifu:gifu");
     expect(gifu.relationships?.featuredDestinationIds).toEqual([
       "gifu-castle-gifu",
+      "gifu-city-museum-of-history",
+      "gifu-great-buddha",
     ]);
     expect(record("gifu-castle-gifu").relationships?.parentDestinationId).toBe(
       "gifu-city",

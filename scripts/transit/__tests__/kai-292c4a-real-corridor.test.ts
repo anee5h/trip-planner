@@ -903,8 +903,8 @@ describe("KAI-292C4A real Meguruto corridor audit", () => {
     expect(result.schemaVersion).toBe("kai-292c4a-v4");
     expect(result.status).toBe("real_corridor_evidenced");
     expect(result.catalogue).toMatchObject({
-      destinationCount: 1385,
-      uniqueDestinationIdCount: 1385,
+      destinationCount: 1427,
+      uniqueDestinationIdCount: 1427,
       destinationMappings: [
         "kai-292c4g-destination-hamarikyu-gardens-shiodome",
       ],

@@ -1,0 +1,317 @@
+{
+  "id": "tsuruma-park",
+  "name": "Tsuruma Park",
+  "nameJa": "鶴舞公園",
+  "aliases": ["鶴舞公園"],
+  "prefecture": "Aichi",
+  "region": "Chubu",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Aichi:nagoya",
+  "coordinates": {
+    "lat": 35.15566667,
+    "lng": 136.91847222
+  },
+  "categories": ["Park", "Nature", "Family", "Walking"],
+  "tags": [
+    "Tsuruma Park",
+    "鶴舞公園",
+    "Nagoya City",
+    "名古屋市",
+    "Aichi",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking"
+  ],
+  "description": "Tsuruma Park (鶴舞公園) is a park located in Shōwa-ku, Nagoya city, Aichi Prefecture, Japan.",
+  "highlights": [
+    "Walking paths and greenery at Tsuruma Park",
+    "Outdoor space in Nagoya City",
+    "Check the official website for seasonal hours"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsuruma Park before planning a visit.",
+  "notesJa": "鶴舞公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://tsurumapark.info/"
+  },
+  "content": {
+    "en": {
+      "name": "Tsuruma Park",
+      "description": "Tsuruma Park (鶴舞公園) is a park located in Shōwa-ku, Nagoya city, Aichi Prefecture, Japan.",
+      "highlights": [
+        "Walking paths and greenery at Tsuruma Park",
+        "Outdoor space in Nagoya City",
+        "Check the official website for seasonal hours"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsuruma Park before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "鶴舞公園",
+      "description": "鶴舞公園（つるまこうえん）は、愛知県名古屋市昭和区鶴舞（つるまい）一丁目にある、名古屋市が管理する都市公園。 名古屋市が最初に設置した公園である。 国の登録記念物（名勝地関係）に登録されている。 春は桜の名所として知られ、日本さくら名所100選にも選定されている。",
+      "highlights": [
+        "鶴舞公園の園内を歩く",
+        "名古屋市の自然と憩いの場",
+        "公式サイトで季節の開園情報を確認"
+      ],
+      "notes": "鶴舞公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://tsurumapark.info/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tsuruma_Park_Main_Gate%2C_Tsurumai_Showa_Ward_Nagoya_2021.jpg/1280px-Tsuruma_Park_Main_Gate%2C_Tsurumai_Showa_Ward_Nagoya_2021.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tsuruma_Park_Main_Gate%2C_Tsurumai_Showa_Ward_Nagoya_2021.jpg/1280px-Tsuruma_Park_Main_Gate%2C_Tsurumai_Showa_Ward_Nagoya_2021.jpg",
+  "heroImageSubject": {
+    "en": "Tsuruma Park",
+    "ja": "鶴舞公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Tomio344456, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuruma_Park_Main_Gate%2C_Tsurumai_Showa_Ward_Nagoya_2021.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Tsuruma Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Tsuruma Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "season": {
+    "spring": 9.1,
+    "summer": 7.7,
+    "autumn": 8.8,
+    "winter": 7.1
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Tsuruma Park information describes this as an public park; there is no single gate admission product. Optional paid facilities, parking, rides, shops, dining or events are separate.",
+    "sourceUrls": ["https://tsurumapark.info/"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "nagoya-city",
+    "nearbyDestinationIds": [
+      "atsuta-shrine-nagoya",
+      "higashiyama-sky-tower-nagoya",
+      "honmaru-palace",
+      "mirai-tower-nagoya"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Tsuruma Park in Nagoya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://tsurumapark.info/",
+        "title": "Tsuruma Park official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%88%9E%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 鶴舞公園",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tsuruma_Park",
+        "title": "English Wikipedia: Tsuruma Park",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://tsurumapark.info/",
+          "title": "Tsuruma Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%88%9E%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 鶴舞公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsuruma_Park",
+          "title": "English Wikipedia: Tsuruma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://tsurumapark.info/",
+          "title": "Tsuruma Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%88%9E%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 鶴舞公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsuruma_Park",
+          "title": "English Wikipedia: Tsuruma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://tsurumapark.info/",
+          "title": "Tsuruma Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%88%9E%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 鶴舞公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsuruma_Park",
+          "title": "English Wikipedia: Tsuruma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://tsurumapark.info/",
+          "title": "Tsuruma Park official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://tsurumapark.info/",
+          "title": "Tsuruma Park official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%88%9E%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 鶴舞公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsuruma_Park",
+          "title": "English Wikipedia: Tsuruma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%88%9E%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 鶴舞公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tsuruma_Park",
+          "title": "English Wikipedia: Tsuruma Park",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

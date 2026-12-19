@@ -175,7 +175,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Suginami City page presents Otaguro Park as a free public garden with no admission fee.",
+    "basis": "FREE_ENTRY: Suginami City page presents Otaguro Park as a free public garden with no admission fee.",
     "sourceUrls": [
       "https://www.city.suginami.tokyo.jp/shisetsu/kouen/02/ogikubo/1007133.html"
     ],

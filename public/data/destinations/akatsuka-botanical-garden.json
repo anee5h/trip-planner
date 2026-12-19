@@ -174,7 +174,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Itabashi City presents Akatsuka Botanical Garden as a free public garden with no admission fee.",
+    "basis": "FREE_ENTRY: Itabashi City presents Akatsuka Botanical Garden as a free public garden with no admission fee.",
     "sourceUrls": ["https://www.city.itabashi.tokyo.jp/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12

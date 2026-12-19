@@ -175,7 +175,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Edogawa City park guidance lists Gyosen Park and the attached Edogawa Natural Zoo as free admission.",
+    "basis": "FREE_ENTRY: Edogawa City park guidance lists Gyosen Park and the attached Edogawa Natural Zoo as free admission.",
     "sourceUrls": ["https://www.edogawa-kankyozaidan.jp/zoo/gyousen/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12

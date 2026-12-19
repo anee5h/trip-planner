@@ -75,7 +75,9 @@
       "legoland-japan-nagoya",
       "higashiyama-zoo-and-botanical-gardens",
       "noritake-garden",
-      "shirotori-garden"
+      "shirotori-garden",
+      "port-of-nagoya-public-aquarium",
+      "shikemichi"
     ],
     "nearbyDestinationIds": [
       "shirakawa-village",
@@ -108,7 +110,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance major, 18 children, metro=true"
+    "basis": "hub exploration window: importance major, 24 children, metro=true"
   },
   "walkingMetadata": {
     "method": "model",
