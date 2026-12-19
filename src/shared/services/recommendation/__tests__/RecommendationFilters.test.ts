@@ -4,6 +4,7 @@ import {
   isFamilyFriendly,
   isSoloFriendly,
   isAccessible,
+  matchesSuitabilities,
 } from "../RecommendationFilters";
 import type { Destination } from "@/shared/types/destination";
 
@@ -69,14 +70,17 @@ describe("RecommendationFilters Unit Tests", () => {
     expect(isSoloFriendly(baseDest)).toBe(true);
   });
 
-  it("does not exclude ratings-less destinations with a fabricated zero", () => {
+  it("does not treat ratings-less destinations as suitability matches", () => {
     const unrated = {
       ...baseDest,
       ratings: undefined,
     };
-    expect(isCoupleFriendly(unrated)).toBe(true);
-    expect(isFamilyFriendly(unrated)).toBe(true);
-    expect(isSoloFriendly(unrated)).toBe(true);
+    expect(isCoupleFriendly(unrated)).toBe(false);
+    expect(isFamilyFriendly(unrated)).toBe(false);
+    expect(isSoloFriendly(unrated)).toBe(false);
+    expect(matchesSuitabilities(unrated, ["couple"])).toBe(false);
+    expect(matchesSuitabilities(unrated, ["solo"])).toBe(false);
+    expect(matchesSuitabilities(unrated, ["family"])).toBe(false);
   });
 
   it("determines accessibility based on walkingIntensity", () => {

@@ -11,11 +11,15 @@ export function matchesWeatherFilter(
 ): boolean {
   if (weather === "any") return true;
   if (weather === "rainy") {
-    if ((destination.indoorPercent ?? 0) >= 50) return true;
+    if (
+      destination.indoorPercent !== undefined &&
+      destination.indoorPercent >= 50
+    )
+      return true;
     const rain = destination.ratings?.rain;
-    return rain === undefined || rain >= 7;
+    return rain !== undefined && rain >= 7;
   }
   const seasonal =
     destination.ratings?.[weather === "hot" ? "summer" : "winter"];
-  return seasonal === undefined || seasonal >= 7;
+  return seasonal !== undefined && seasonal >= 7;
 }

@@ -351,6 +351,35 @@ describe("buildExplorerWardGroup", () => {
     expect(meta?.duration).toBe("2d1n");
   });
 
+  it("picks the highest-rated member and prefers rated over unrated members", () => {
+    const lowRated = dest({
+      id: "low-ward",
+      role: "hub",
+      kind: "ward",
+      ratings: { overall: 6 } as never,
+    });
+    const highRated = dest({
+      id: "high-ward",
+      role: "hub",
+      kind: "ward",
+      ratings: { overall: 9 } as never,
+    });
+    const unrated = dest({
+      id: "unrated-ward",
+      role: "hub",
+      kind: "ward",
+      ratings: undefined,
+    });
+    const group = buildExplorerWardGroup({
+      members: [lowRated, highRated, unrated],
+      wardCount: 3,
+      wardHubIds: ["low-ward", "high-ward", "unrated-ward"],
+      placeCount: 9,
+      duration: "2d1n",
+    });
+    expect(group.ratings?.overall).toBe(9);
+  });
+
   it("returns undefined metadata for ordinary destinations", () => {
     const plain = dest({ id: "edogawa-city", role: "hub", kind: "ward" });
     expect(getWardGroup(plain)).toBeUndefined();

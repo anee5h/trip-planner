@@ -135,10 +135,7 @@ import {
   matchesDestination,
 } from "@/shared/services/recommendation/DestinationSearch";
 import {
-  isCoupleFriendly,
-  isFamilyFriendly,
-  isSoloFriendly,
-  isAccessible,
+  matchesSuitabilities,
   matchesThemeParkInterest,
 } from "@/shared/services/recommendation/RecommendationFilters";
 
@@ -1264,15 +1261,9 @@ export default function Destinations() {
 
     // 3. Suitability filters
     if (suitabilities.length > 0) {
-      result = result.filter((dest) => {
-        return suitabilities.every((suit) => {
-          if (suit === "solo") return isSoloFriendly(dest);
-          if (suit === "couple") return isCoupleFriendly(dest);
-          if (suit === "family") return isFamilyFriendly(dest);
-          if (suit === "accessible") return isAccessible(dest);
-          return true;
-        });
-      });
+      result = result.filter((dest) =>
+        matchesSuitabilities(dest, suitabilities),
+      );
     }
 
     // 4. Interests filters

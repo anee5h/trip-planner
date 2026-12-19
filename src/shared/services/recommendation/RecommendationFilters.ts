@@ -16,27 +16,36 @@ function numericWalkingIntensity(destination: Destination): number {
 export const SUITABILITY_THRESHOLD = 8;
 
 export function isCoupleFriendly(destination: Destination): boolean {
-  // A missing rating is unknown, not zero: do not exclude unrated places by
-  // claiming a fabricated score below the threshold.
+  // Unknown is not zero and unknown is not a pass: a missing rating cannot
+  // support a suitability claim, so unrated places stay out of this filter.
   const couple = destination.ratings?.couple;
-  return couple === undefined || couple >= SUITABILITY_THRESHOLD;
+  return couple !== undefined && couple >= SUITABILITY_THRESHOLD;
 }
 
 export function isFamilyFriendly(destination: Destination): boolean {
-  // Family friendly if relaxation rating is high and walking intensity is not extreme.
-  // Unknown relaxation is not zero; only a known low score rules it out.
+  // Family friendly requires verified high relaxation and non-extreme walking.
   const relaxation = destination.ratings?.relaxation;
   const walkingIntensity = numericWalkingIntensity(destination);
-  return (
-    (relaxation === undefined || relaxation >= 7.5) && walkingIntensity <= 7
-  );
+  return relaxation !== undefined && relaxation >= 7.5 && walkingIntensity <= 7;
 }
 
 export function isSoloFriendly(destination: Destination): boolean {
-  // Solo friendly if overall popularity or uniqueness is good; unrated places
-  // stay included rather than being excluded by a fabricated zero.
+  // Solo friendly requires a verified overall rating; absent evidence fails.
   const overall = destination.ratings?.overall;
-  return overall === undefined || overall >= SUITABILITY_THRESHOLD;
+  return overall !== undefined && overall >= SUITABILITY_THRESHOLD;
+}
+
+export function matchesSuitabilities(
+  destination: Destination,
+  suitabilities: readonly string[],
+): boolean {
+  return suitabilities.every((suit) => {
+    if (suit === "solo") return isSoloFriendly(destination);
+    if (suit === "couple") return isCoupleFriendly(destination);
+    if (suit === "family") return isFamilyFriendly(destination);
+    if (suit === "accessible") return isAccessible(destination);
+    return true;
+  });
 }
 
 export function isAccessible(destination: Destination): boolean {

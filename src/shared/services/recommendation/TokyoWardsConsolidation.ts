@@ -305,7 +305,7 @@ export function buildExplorerWardGroup(
     gatewayEstimate,
   } = input;
   const topMember = members.reduce((best, member) =>
-    compareOptionalRatingDesc(member.ratings?.overall, best.ratings?.overall) >=
+    compareOptionalRatingDesc(member.ratings?.overall, best.ratings?.overall) <=
     0
       ? member
       : best,
