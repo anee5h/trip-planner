@@ -37,10 +37,6 @@
   "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
   "openingHours": "See the official website for current opening hours and closure days.",
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
-  "openingHoursMetadata": {
-    "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://www.city.kumamoto.jp/"
-  },
   "content": {
     "en": {
       "name": "Honmyoji Temple",
@@ -142,8 +138,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Kumamoto City information presents Honmyoji Temple grounds as an open temple precinct; optional temple halls, events and parking are separate.",
-    "sourceUrls": ["https://www.city.kumamoto.jp/"],
+    "basis": "Official Honmyoji temple precinct guide describes the temple grounds and halls as a place for visitors; no gate admission product is listed for general grounds visiting. Optional prayers, amulets and events are separate.",
+    "sourceUrls": ["http://www.honmyouji.jp/annai.html"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

@@ -38,10 +38,6 @@
   "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
   "openingHours": "See the official website for current opening hours and closure days.",
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
-  "openingHoursMetadata": {
-    "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://www.city.kumamoto.jp/"
-  },
   "content": {
     "en": {
       "name": "Ezu Lake Park",
@@ -52,7 +48,7 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ezu Lake Park before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
+      "reservation": "Check the official website for admission and reservation requirements.",
       "parking": "Check the official website for parking and access information.",
       "openingHours": "See the official website for current opening hours and closure days."
     },
@@ -65,7 +61,7 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "自然だけではなくレジャー施設もあるなど、住宅街に囲まれた緑豊かな場所で、市民の憩いの場ともなっている。 工場排水や周辺の宅地化などによって水質悪化が進んでいたが、現在は浄化の取り組みが進められている。",
-      "reservation": "予約不要です。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
       "parking": "駐車場・アクセスは公式サイトで確認してください。",
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
@@ -136,15 +132,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
-    "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "open_area",
-    "basis": "Official Kumamoto City information presents Ezu Lake and its park area as open public grounds; optional boats, facilities and parking are separate.",
-    "sourceUrls": ["https://www.city.kumamoto.jp/"],
+    "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

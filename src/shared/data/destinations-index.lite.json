@@ -161284,8 +161284,8 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Sakai City information describes Mozu Hachimangu Shrine as an open shrine precinct; optional prayers, amulets and events are separate.",
-      "sourceUrls": ["https://www.city.sakai.lg.jp/"],
+      "basis": "Official Osaka Convention & Tourism Bureau page for Mozu Hachimangu states 参拝は24時間可能 (worship possible 24 hours) and describes the shrine precinct as open to worshippers; optional prayers, amulets and events are separate.",
+      "sourceUrls": ["https://osaka-info.jp/spot/mozuhachimangu/"],
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -161601,15 +161601,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "Official Sakai City information presents the Old Sakai Lighthouse as an open historic port landmark; no gate admission product is listed, while optional events and nearby facilities are separate.",
-      "sourceUrls": ["https://www.city.sakai.lg.jp/"],
+      "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -162593,8 +162593,8 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Osaka City information presents America-mura as an open public district/street area; shops, dining, events and parking are separate.",
-      "sourceUrls": ["https://www.city.osaka.lg.jp/"],
+      "basis": "Official America-mura shopping association site presents America-mura as an open public shopping/street district; shops, dining, events and parking are separate.",
+      "sourceUrls": ["https://www.americamura.jp/"],
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -162702,8 +162702,8 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Osaka City information presents Hozenji Yokocho as an open public street; shops, dining and temple worship offerings are separate.",
-      "sourceUrls": ["https://www.city.osaka.lg.jp/"],
+      "basis": "Official Osaka Convention & Tourism Bureau page presents Hozenji Yokocho as an open stone-paved alley of shops and dining; shops, meals, temple offerings and events are separate.",
+      "sourceUrls": ["https://osaka-info.jp/spot/hozenji-yokocho/"],
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -162803,15 +162803,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "Official Osaka City information presents Tsuruhashi/Korea Town as an open public district; shops, dining, event facilities and parking are separate.",
-      "sourceUrls": ["https://www.city.osaka.lg.jp/"],
+      "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -163680,8 +163680,8 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Kumamoto City information presents Honmyoji Temple grounds as an open temple precinct; optional temple halls, events and parking are separate.",
-      "sourceUrls": ["https://www.city.kumamoto.jp/"],
+      "basis": "Official Honmyoji temple precinct guide describes the temple grounds and halls as a place for visitors; no gate admission product is listed for general grounds visiting. Optional prayers, amulets and events are separate.",
+      "sourceUrls": ["http://www.honmyouji.jp/annai.html"],
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -163890,15 +163890,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
-      "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "unavailable",
+        "reason": "source_missing"
       },
       "scope": "open_area",
-      "basis": "Official Kumamoto City information presents Ezu Lake and its park area as open public grounds; optional boats, facilities and parking are separate.",
-      "sourceUrls": ["https://www.city.kumamoto.jp/"],
+      "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -165526,15 +165526,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 670,
+        "max": 670
       },
-      "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "scope": "general_entry",
+      "basis": "Official Sapporo Olympic Museum site: 入場料（お1人様）大人 670円 (adult 670 yen; junior high and younger free; senior 500 yen).",
+      "sourceUrls": ["http://sapporo-olympicmuseum.jp/"],
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },
@@ -165969,8 +165970,8 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Koriyama City information presents Nunobiki Windy Plateau as an open public viewpoint/landscape area; optional facilities and parking are separate.",
-      "sourceUrls": ["https://www.city.koriyama.lg.jp/"],
+      "basis": "Official Koriyama City page presents 郡山布引風の高原 (Nunobiki Windy Plateau) as an open public plateau/viewpoint area; optional parking and facilities are separate.",
+      "sourceUrls": ["https://www.city.koriyama.lg.jp/soshiki/144/3089.html"],
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
     },

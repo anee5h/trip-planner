@@ -171,6 +171,8 @@ describe("KAI-565 city coverage PR 4", () => {
       expect(p.ratingMetadata, id).toBeUndefined();
       expect(p.ratingsSchemaVersion, id).toBeUndefined();
       expect(p.imageMetadata?.sourceUrl, id).toContain("commons.wikimedia.org");
+      // No verifiedAt claim for placeholder opening-hours copy.
+      expect(p.openingHoursMetadata, id).toBeUndefined();
       expect(p.content?.en?.description, id).toBeTruthy();
       expect(p.content?.ja?.description?.length, id).toBeGreaterThan(10);
       const a = p.admission!;
@@ -190,6 +192,15 @@ describe("KAI-565 city coverage PR 4", () => {
         expect(a.sourceUrls?.length, id).toBeGreaterThan(0);
         expect(
           a.sourceUrls?.every((u) => u.startsWith("http")),
+          id,
+        ).toBe(true);
+        expect(
+          a.sourceUrls?.some((u) => {
+            const parsed = new URL(u);
+            return (
+              parsed.pathname !== "/" || !/\.lg\.jp$/i.test(parsed.hostname)
+            );
+          }),
           id,
         ).toBe(true);
         expect(a.basis, id).toBeTruthy();

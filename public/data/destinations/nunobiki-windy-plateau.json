@@ -37,10 +37,6 @@
   "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
   "openingHours": "See the official website for current opening hours and closure days.",
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
-  "openingHoursMetadata": {
-    "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://www.city.koriyama.lg.jp/"
-  },
   "content": {
     "en": {
       "name": "Nunobiki Windy Plateau",
@@ -142,8 +138,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Koriyama City information presents Nunobiki Windy Plateau as an open public viewpoint/landscape area; optional facilities and parking are separate.",
-    "sourceUrls": ["https://www.city.koriyama.lg.jp/"],
+    "basis": "Official Koriyama City page presents 郡山布引風の高原 (Nunobiki Windy Plateau) as an open public plateau/viewpoint area; optional parking and facilities are separate.",
+    "sourceUrls": ["https://www.city.koriyama.lg.jp/soshiki/144/3089.html"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

@@ -37,10 +37,6 @@
   "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
   "openingHours": "See the official website for current opening hours and closure days.",
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
-  "openingHoursMetadata": {
-    "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://okurayama-jump.jp/"
-  },
   "content": {
     "en": {
       "name": "Okurayama Ski Jump Stadium and Sapporo Winter Sports Museum",
@@ -51,7 +47,7 @@
         "Check the official website for hours and access"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Okurayama Ski Jump Stadium and Sapporo Winter Sports Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
       "parking": "Check the official website for parking and access information.",
       "openingHours": "See the official website for current opening hours and closure days."
     },
@@ -64,7 +60,7 @@
         "公式サイトで時間・アクセスを確認"
       ],
       "notes": "大倉山ジャンプ競技場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
       "parking": "駐車場・アクセスは公式サイトで確認してください。",
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
@@ -135,15 +131,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 670,
+      "max": 670
     },
-    "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "scope": "general_entry",
+    "basis": "Official Sapporo Olympic Museum site: 入場料（お1人様）大人 670円 (adult 670 yen; junior high and younger free; senior 500 yen).",
+    "sourceUrls": ["http://sapporo-olympicmuseum.jp/"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },

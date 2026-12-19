@@ -37,10 +37,6 @@
   "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
   "openingHours": "See the official website for current opening hours and closure days.",
   "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
-  "openingHoursMetadata": {
-    "verifiedAt": "2026-12-19",
-    "sourceUrl": "https://www.city.sakai.lg.jp/"
-  },
   "content": {
     "en": {
       "name": "Mozu Hachimangu Shrine",
@@ -142,8 +138,8 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Sakai City information describes Mozu Hachimangu Shrine as an open shrine precinct; optional prayers, amulets and events are separate.",
-    "sourceUrls": ["https://www.city.sakai.lg.jp/"],
+    "basis": "Official Osaka Convention & Tourism Bureau page for Mozu Hachimangu states 参拝は24時間可能 (worship possible 24 hours) and describes the shrine precinct as open to worshippers; optional prayers, amulets and events are separate.",
+    "sourceUrls": ["https://osaka-info.jp/spot/mozuhachimangu/"],
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
