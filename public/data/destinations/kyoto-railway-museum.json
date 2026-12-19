@@ -73,13 +73,6 @@
     "accessibility": 8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.1,
-    "summer": 6.2,
-    "autumn": 8.7,
-    "winter": 6.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -229,5 +222,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyoto_Railway_Museum",
   "wikipediaPageId": 24151944,
-  "wikidataId": "Q24014029"
+  "wikidataId": "Q24014029",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

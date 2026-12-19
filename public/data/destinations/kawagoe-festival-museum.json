@@ -79,13 +79,6 @@
     "accessibility": 6.6
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9.3,
-    "summer": 7,
-    "autumn": 6.3,
-    "winter": 7.4
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -222,5 +215,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kawagoe_Festival_Museum",
   "wikipediaPageId": 57065846,
-  "wikidataId": "Q11479196"
+  "wikidataId": "Q11479196",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

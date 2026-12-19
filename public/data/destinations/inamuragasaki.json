@@ -78,13 +78,6 @@
     "accessibility": 7.2
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.3,
-    "summer": 9,
-    "autumn": 9.1,
-    "winter": 9.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -230,5 +223,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Inamuragasaki",
   "wikipediaPageId": 18821511,
-  "wikidataId": "Q11596647"
+  "wikidataId": "Q11596647",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

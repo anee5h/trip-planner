@@ -80,13 +80,6 @@
     "accessibility": 6.3
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.6,
-    "summer": 7.5,
-    "autumn": 8,
-    "winter": 6.9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Park admission requires a ticket; date-specific Studio Pass and Express Pass options are sold through the official web ticket store. Park hours and timed-entry requirements for themed areas change by date — check the official site before visiting.",
   "parking": "Dedicated paid parking is available on site (fee varies by date; see the official parking calendar). Hours vary by date; public transport (JR Universal City Station) is the recommended access.",
@@ -294,5 +287,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Universal_Studios_Japan",
   "wikipediaPageId": 2316044,
-  "wikidataId": "Q1375103"
+  "wikidataId": "Q1375103",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

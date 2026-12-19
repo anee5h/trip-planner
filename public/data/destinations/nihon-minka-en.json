@@ -79,13 +79,6 @@
     "accessibility": 9.5
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.8,
-    "summer": 6.5,
-    "autumn": 9.2,
-    "winter": 6.9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -223,5 +216,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nihon_Minka-en",
   "wikipediaPageId": 5402751,
-  "wikidataId": "Q1989934"
+  "wikidataId": "Q1989934",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

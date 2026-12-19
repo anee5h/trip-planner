@@ -79,13 +79,6 @@
     "accessibility": 7.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.1,
-    "summer": 8.4,
-    "autumn": 6.9,
-    "winter": 7.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No reservation required for general temple ground visits.",
   "parking": "Temple visitor parking available on site.",
@@ -255,5 +248,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Enoshima_Shrine",
   "wikipediaPageId": 39410995,
-  "wikidataId": "Q11259219"
+  "wikidataId": "Q11259219",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

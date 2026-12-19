@@ -79,13 +79,6 @@
     "accessibility": 9.4
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.1,
-    "summer": 6.4,
-    "autumn": 9.1,
-    "winter": 6.8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -220,5 +213,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Modern_Art,_Saitama",
   "wikipediaPageId": 75536320,
-  "wikidataId": "Q11426772"
+  "wikidataId": "Q11426772",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

@@ -88,13 +88,6 @@
     "accessibility": 6.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9.5,
-    "summer": 7,
-    "autumn": 6.3,
-    "winter": 7.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Advance booking recommended during peak spring cherry blossom season.",
   "parking": "Paid public parking available near Shinjuku Gate.",
@@ -242,5 +235,11 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.env.go.jp/garden/shinjukugyoen/",
     "verifiedAt": "2026-09-05"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

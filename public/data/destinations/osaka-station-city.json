@@ -72,13 +72,6 @@
     "accessibility": 6.3
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9.4,
-    "summer": 9.1,
-    "autumn": 7.2,
-    "winter": 6.9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -233,5 +226,11 @@
     "basis": "Shin-Osaka → Osaka on JR West is ¥180 ordinary adult one-way; Osaka Station City is at the Osaka Station endpoint shown by its official rail-access map.",
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

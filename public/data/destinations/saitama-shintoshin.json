@@ -78,13 +78,6 @@
     "accessibility": 9.3
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9,
-    "summer": 8.7,
-    "autumn": 8.4,
-    "winter": 8.1
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No advance reservation required; tickets available on arrival.",
   "parking": "Paid public parking options available nearby.",
@@ -215,5 +208,11 @@
     "kind": "unavailable",
     "reason": "fare_not_found"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

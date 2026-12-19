@@ -84,13 +84,6 @@
     "accessibility": 7.5
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.4,
-    "summer": 7.7,
-    "autumn": 8.6,
-    "winter": 7.9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No booking is needed to walk the public district; individual venues may require reservations.",
   "parking": "Check local parking and public transport guidance.",
@@ -200,5 +193,11 @@
   "wikipediaUrl": "https://en.wikipedia.org/wiki/D%C5%8Dtonbori",
   "wikipediaPageId": 998084,
   "wikidataId": "Q964876",
-  "openingHours": "Public streets are open access; shops and venues have separate hours."
+  "openingHours": "Public streets are open access; shops and venues have separate hours.",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

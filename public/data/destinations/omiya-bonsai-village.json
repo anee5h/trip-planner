@@ -79,13 +79,6 @@
     "accessibility": 7.9
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9.2,
-    "summer": 8.9,
-    "autumn": 6.8,
-    "winter": 8.1
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -216,5 +209,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/%C5%8Cmiya_Bonsai_Village",
   "wikipediaPageId": 5026324,
-  "wikidataId": "Q8081624"
+  "wikidataId": "Q8081624",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

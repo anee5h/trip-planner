@@ -72,14 +72,6 @@
     "autumn": 9.4
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9,
-    "summer": 8.4,
-    "autumn": 9.2,
-    "winter": 8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "moderate",
   "reservation": "No reservation required",
   "parking": "Pay parking near the station and waterfront",
@@ -247,5 +239,11 @@
   "heroImageSubject": {
     "en": "Godaido",
     "ja": "五大堂"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

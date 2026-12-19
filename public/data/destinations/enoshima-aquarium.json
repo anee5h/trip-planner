@@ -78,13 +78,6 @@
     "accessibility": 7.6
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.7,
-    "summer": 8.2,
-    "autumn": 9.3,
-    "winter": 7
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "No advance reservation required; tickets available on arrival.",
   "parking": "Paid public parking options available nearby.",
@@ -251,5 +244,11 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.enosui.com/",
     "verifiedAt": "2026-09-05"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

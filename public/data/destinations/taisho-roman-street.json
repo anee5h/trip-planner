@@ -78,13 +78,6 @@
     "accessibility": 8.3
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.6,
-    "summer": 6.9,
-    "autumn": 6.2,
-    "winter": 7.1
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No advance reservation required; tickets available on arrival.",
   "parking": "Paid public parking options available nearby.",
@@ -220,5 +213,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Taisho-roman_Street",
   "wikipediaPageId": 56028774,
-  "wikidataId": "Q11436715"
+  "wikidataId": "Q11436715",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

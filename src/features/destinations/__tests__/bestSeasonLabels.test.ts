@@ -48,6 +48,9 @@ describe("Best Season Japanese localization", () => {
     },
   );
 
+  // Season cleanup removes template vectors, so a label may outlive its last
+  // canonical value (e.g. "Autumn / Spring"). What must never happen is a
+  // canonical value without an explicit Japanese label.
   it("covers every distinct canonical Best Season value explicitly", () => {
     const canonicalValues = new Set(
       canonicalRecords
@@ -55,7 +58,10 @@ describe("Best Season Japanese localization", () => {
         .filter((value): value is string => Boolean(value)),
     );
 
-    expect(canonicalValues).toEqual(new Set(Object.keys(EXPECTED_JA_BY_EN)));
+    const unlabeled = [...canonicalValues].filter(
+      (value) => !(value in EXPECTED_JA_BY_EN),
+    );
+    expect(unlabeled).toEqual([]);
   });
 
   it("keeps every canonical Best Season value available in JA", () => {

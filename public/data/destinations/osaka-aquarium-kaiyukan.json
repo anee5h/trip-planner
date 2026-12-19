@@ -75,13 +75,6 @@
     "accessibility": 7.6
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.7,
-    "summer": 8,
-    "autumn": 9.1,
-    "winter": 8.4
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -237,5 +230,11 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.kaiyukan.com/info/hours/",
     "verifiedAt": "2026-09-05"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

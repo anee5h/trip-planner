@@ -75,13 +75,6 @@
     "accessibility": 6.6
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 6.3,
-    "summer": 9.4,
-    "autumn": 7.5,
-    "winter": 7.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -260,5 +253,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukuoka_Art_Museum",
   "wikipediaPageId": 29625409,
-  "wikidataId": "Q3073273"
+  "wikidataId": "Q3073273",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

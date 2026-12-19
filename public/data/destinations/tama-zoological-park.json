@@ -21,13 +21,6 @@
     "value": 9.4,
     "uniqueness": 9
   },
-  "season": {
-    "spring": 9.5,
-    "summer": 6.5,
-    "autumn": 9.5,
-    "winter": 7.5
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "tags": ["Animals", "Monorail", "Lion Bus", "Insectarium"],
   "coordinates": {
     "lat": 35.6481,
@@ -62,7 +55,6 @@
   },
   "kind": "zoo",
   "role": "poi",
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "high",
   "walkingIntensity": "medium",
   "ratingsSchemaVersion": 2,
@@ -211,5 +203,11 @@
       "sourceUrl": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

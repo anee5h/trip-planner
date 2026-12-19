@@ -79,13 +79,6 @@
     "accessibility": 8.3
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.2,
-    "summer": 9.5,
-    "autumn": 8.4,
-    "winter": 7.3
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -223,5 +216,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Nature_and_Science",
   "wikipediaPageId": 2646870,
-  "wikidataId": "Q74940"
+  "wikidataId": "Q74940",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }
