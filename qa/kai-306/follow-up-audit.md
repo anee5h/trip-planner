@@ -6902,9 +6902,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 55. KAI-565 — Add 47 city-coverage places in Kansai, Chugoku, Kyushu, Hokkaido and Tohoku
 
 - Date: 2026-12-19.
-- Reason: Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; the remaining ten stay unavailable/source_missing. Swaps: Sakai Plaza of Rikyu and Akiko replaced by Mozu Hachimangu Shrine; Shiroyama Observatory replaced by Terukuni Shrine; Otokoyama Sake Brewery Museum uses Otokoyama brewery museum facts; closed/invalid data corrected for Akita (Akita City Red Brick Museum), Kaikyokan and Ishin Furusato Museum. Review fix: correct English indefinite articles for vowel-initial kinds (an aquarium/an amusement park/an entertainment venue) on new and earlier affected records.
+- Reason: Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; the remaining ten stay unavailable/source_missing. Review fixes: correct English a/an articles; restore strict kai564 reservation assertions, use strict general-admission reservation wording on known KAI-565 general-entry records while using neutral check copy for area/park and unavailable records.
 - Related PR: KAI-565 (Local work).
-- Canonical SHA-256: `4da75e1a5786` → `c10fa07a009c`.
+- Canonical SHA-256: `4da75e1a5786` → `e9ee0562e9d9`.
 - Revert: no.
 
 - Source (2026-12-19): [https://en.wikipedia.org/wiki/Amerikamura](https://en.wikipedia.org/wiki/Amerikamura).

@@ -221,9 +221,15 @@ describe("KAI-565 city coverage PR 4", () => {
       if (p.admission?.state === "not_applicable") {
         expect(en, id).toContain("open public area");
         expect(ja, id).toContain("予約不要");
-      } else {
+      } else if (p.admission?.state === "unavailable" || p.kind === "park") {
         expect(en, id).toContain("Check the official website");
         expect(ja, id).toContain("公式サイト");
+      } else {
+        expect(en, id).toContain(
+          "No advance reservation required for general admission",
+        );
+        expect(ja, id).toContain("一般入場は事前予約不要");
+        expect(ja, id).not.toContain("無料の公共エリア");
       }
       if (ja.includes("無料"))
         expect(p.admission?.state, id).toBe("verified_free");

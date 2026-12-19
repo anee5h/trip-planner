@@ -52,7 +52,7 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Asahikawa City Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
       "parking": "Check the official website for parking and access information.",
       "openingHours": "See the official website for current opening hours and closure days."
     },
@@ -65,7 +65,7 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "旭川市博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
       "parking": "駐車場・アクセスは公式サイトで確認してください。",
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
