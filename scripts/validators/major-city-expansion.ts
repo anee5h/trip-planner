@@ -228,19 +228,21 @@ export const majorCityExpansionValidator: ValidatorModule = {
             targetId: child.id,
           });
         }
-        const vector = child.ratings
-          ? REQUIRED_RATING_KEYS.map((key) => child.ratings![key]).join(",")
-          : "";
-        const duplicate = ratingVectors.get(vector);
-        if (duplicate) {
-          issues.push({
-            severity: "warning",
-            code: "DUPLICATE_CITY_RATING_VECTOR",
-            message: `${child.id} duplicates the rating vector of ${duplicate}.`,
-            targetId: child.id,
-          });
-        } else {
-          ratingVectors.set(vector, child.id);
+        if (child.ratings) {
+          const vector = REQUIRED_RATING_KEYS.map(
+            (key) => child.ratings![key],
+          ).join(",");
+          const duplicate = ratingVectors.get(vector);
+          if (duplicate) {
+            issues.push({
+              severity: "warning",
+              code: "DUPLICATE_CITY_RATING_VECTOR",
+              message: `${child.id} duplicates the rating vector of ${duplicate}.`,
+              targetId: child.id,
+            });
+          } else {
+            ratingVectors.set(vector, child.id);
+          }
         }
       }
 
