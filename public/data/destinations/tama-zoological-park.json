@@ -26,6 +26,10 @@
     "lat": 35.6481,
     "lng": 139.4002
   },
+  "location": {
+    "address": "7-1-1 Hodokubo, Hino, Tokyo 191-0042",
+    "addressJa": "〒191-0042 東京都日野市程久保7-1-1"
+  },
   "comfort": {
     "heatTolerance": 6,
     "rainFriendly": 5,
@@ -72,6 +76,12 @@
         "url": "https://www.tokyo-zoo.net/zoo/tama/",
         "title": "Tama Zoological Park official website",
         "accessedAt": "2026-08-02"
+      },
+      {
+        "type": "official",
+        "url": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+        "title": "Tama Zoological Park official visitor information (tickets and access)",
+        "accessedAt": "2026-12-19"
       }
     ],
     "freshness": "current",
@@ -87,8 +97,24 @@
           "title": "duration-model-v1; kind band 'zoo'",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "location": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+          "title": "Tama Zoological Park official visitor information (tickets and access)",
+          "accessedAt": "2026-12-19"
+        }
       ]
-    }
+    },
+    "changes": [
+      {
+        "changedAt": "2026-12-19",
+        "changedBy": "Meguruto editorial",
+        "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
+        "method": "assisted"
+      }
+    ]
   },
   "nameJa": "多摩動物公園",
   "content": {

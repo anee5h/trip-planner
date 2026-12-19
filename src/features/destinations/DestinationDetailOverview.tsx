@@ -65,179 +65,184 @@ export function DestinationDetailOverview({
         data-section="overview"
         data-testid="destination-at-a-glance-section"
         id="overview"
-        className="py-1 sm:py-2"
+        className="grid min-w-0 grid-cols-1 items-start py-1 sm:py-2 lg:grid-cols-[1.15fr_1fr] lg:gap-x-12"
       >
-        <div className="flex items-center justify-between gap-3">
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
-            {copy.atAGlance}
-          </h2>
-          {wikiSummary && !localizedDestination?.description && (
-            <a
-              href={wikiSummary.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-emerald-700 dark:text-slate-300 dark:hover:text-emerald-400 transition-colors bg-slate-100 dark:bg-slate-800 px-2.5 py-1 rounded-full font-medium"
-              title={t("destination.wikipediaAttributionTooltip", {
-                source: "Wikipedia",
-                license: "CC BY-SA 4.0",
-              })}
-            >
-              <ExternalLink className="w-3 h-3" /> Wikipedia (CC BY-SA)
-            </a>
+        <div className="min-w-0">
+          <div className="flex items-center justify-between gap-3">
+            <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+              {copy.atAGlance}
+            </h2>
+            {wikiSummary && !localizedDestination?.description && (
+              <a
+                href={wikiSummary.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-emerald-700 dark:text-slate-300 dark:hover:text-emerald-400 transition-colors bg-slate-100 dark:bg-slate-800 px-2.5 py-1 rounded-full font-medium"
+                title={t("destination.wikipediaAttributionTooltip", {
+                  source: "Wikipedia",
+                  license: "CC BY-SA 4.0",
+                })}
+              >
+                <ExternalLink className="w-3 h-3" /> Wikipedia (CC BY-SA)
+              </a>
+            )}
+          </div>
+
+          {/* Primary Description */}
+          {(localizedDestination?.description ||
+            (locale === "en" ? destination.notes : destination.notesJa)) && (
+            <p className="my-4 max-w-3xl text-base leading-relaxed text-slate-600 dark:text-slate-300">
+              {localizedDestination?.description ||
+                (locale === "en" ? destination.notes : destination.notesJa)}
+            </p>
           )}
         </div>
-
-        {/* Primary Description */}
-        {(localizedDestination?.description ||
-          (locale === "en" ? destination.notes : destination.notesJa)) && (
-          <p className="my-4 max-w-3xl text-base leading-relaxed text-slate-600 dark:text-slate-300">
-            {localizedDestination?.description ||
-              (locale === "en" ? destination.notes : destination.notesJa)}
-          </p>
-        )}
-        <DestinationAtAGlance
-          locale={locale}
-          travelTime={glanceTravelTime}
-          visitDuration={glanceVisitDuration}
-          openingHours={glanceOpeningHours}
-          openingHoursUnverified={openingHoursUnverified}
-          directionsHref={directionsHref}
-          directionsLabel={directionsLabel}
-          officialWebsite={glanceOfficialWebsite}
-          parentLabel={
-            parentDestination
-              ? getLocalizedPlace(parentDestination, locale).name
-              : undefined
-          }
-          headerExposesLocation={Boolean(parentDestination)}
-          seasonLabel={
-            destination.bestSeason
-              ? localizeBestSeason(destination.bestSeason, locale)
-              : undefined
-          }
-          labels={{
-            travelTime: copy.travelTime,
-            visitDuration: copy.visitDuration,
-            openingHours: copy.openingHours,
-            officialWebsite: copy.officialWebsite,
-            onSiteCost: copy.onSiteCost,
-            transportExcluded: copy.transportExcludedShort,
-            free: copy.free,
-            locatedIn: copy.locatedIn,
-            bestSeason: copy.bestSeason,
-          }}
-        />
-
-        {/* Wikipedia is a secondary disclosure, separate from the fact stack. */}
-        {(!wikiFetched ||
-          wikiSummary ||
-          wikiPanelState === "error" ||
-          wikiPanelState === "unavailable") && (
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-x-4 border-t border-slate-200 pt-4 dark:border-slate-800">
-            <h3 className="text-xl font-semibold leading-tight">
-              {t("destination.discovery.about", {
-                name: localizedDestination?.name || destination.name,
-              })}
-            </h3>
-            <button
-              type="button"
-              onClick={handleToggleWikipedia}
-              aria-expanded={isWikiExpanded}
-              data-testid="wikipedia-toggle"
-              className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-1.5 py-1 text-sm font-semibold text-emerald-700 transition-colors hover:bg-emerald-50/70 hover:text-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:text-emerald-300 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-200"
-            >
-              <BookOpen className="w-3.5 h-3.5" />
-              <span>
-                {wikiPanelState === "error"
-                  ? locale === "ja"
-                    ? "再試行"
-                    : "Retry"
-                  : isWikiExpanded
-                    ? locale === "ja"
-                      ? "閉じる"
-                      : "Show less"
-                    : locale === "ja"
-                      ? "続きを読む"
-                      : "Read more"}
-              </span>
-              {isWikiExpanded ? (
-                <ChevronUp className="w-3.5 h-3.5" />
-              ) : (
-                <ChevronDown className="w-3.5 h-3.5" />
-              )}
-            </button>
-          </div>
-        )}
-
-        {/* Wikipedia Reference Box */}
-        {(isWikiExpanded || isWikiLoading || wikiSummary) && (
-          <div
-            className={`grid transition-[grid-template-rows,opacity,margin-bottom] duration-200 ease-out motion-reduce:transition-none ${
-              isWikiExpanded
-                ? "grid-rows-[1fr] opacity-100 mb-6"
-                : "grid-rows-[0fr] opacity-0 mb-0 pointer-events-none"
-            }`}
-            aria-hidden={!isWikiExpanded}
-            inert={!isWikiExpanded}
-          >
-            <div className="min-h-0 overflow-hidden">
-              {isWikiLoading ? (
-                <div className="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-4 border border-slate-200/80 dark:border-slate-700/60 text-xs text-slate-500 dark:text-slate-300 flex items-center gap-2 animate-in fade-in duration-150 motion-reduce:animate-none">
-                  <BookOpen className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                  <span>{t("destination.wikipediaLoading")}</span>
-                </div>
-              ) : wikiSummary ? (
-                <div className="max-w-prose space-y-3 py-3">
-                  <div className="flex items-center justify-between font-semibold text-xs text-slate-500 dark:text-slate-300 border-b border-slate-200/60 dark:border-slate-700/60 pb-2">
-                    <div className="flex items-center gap-1.5 font-bold text-slate-700 dark:text-slate-300">
-                      <BookOpen className="w-3.5 h-3.5 text-emerald-500" />
-                      <span>{t("destination.wikipediaSummary")}</span>
-                    </div>
-                    <a
-                      href={wikiSummary.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-sm text-slate-500 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors"
-                      title={t("destination.wikipediaAttributionTooltip", {
-                        source: "Wikipedia",
-                        license: "CC BY-SA 4.0",
-                      })}
-                    >
-                      <ExternalLink className="w-3 h-3" /> Wikipedia (CC BY-SA
-                      4.0)
-                    </a>
-                  </div>
-                  <p className="text-base text-slate-600 dark:text-slate-300 leading-7">
-                    {wikiSummary.extract}
-                  </p>
-                </div>
-              ) : wikiPanelState === "unavailable" ? (
-                <div
-                  role="status"
-                  className="inline-flex w-full items-center rounded-lg border-l-2 border-slate-300 bg-slate-50 px-3 py-2 text-xs leading-snug text-slate-500 dark:border-slate-600 dark:bg-slate-800/40 dark:text-slate-300"
-                >
-                  {locale === "ja"
-                    ? "信頼できるWikipedia記事は見つかりませんでした。"
-                    : "No trusted Wikipedia article was found for this destination."}
-                </div>
-              ) : wikiPanelState === "error" ? (
-                <div
-                  role="alert"
-                  className="bg-amber-50 dark:bg-amber-950/30 rounded-xl p-4 border border-amber-200 dark:border-amber-800/60 text-xs text-amber-800 dark:text-amber-200"
-                >
-                  {locale === "ja"
-                    ? "Wikipediaを読み込めませんでした。再試行してください。"
-                    : "Wikipedia could not be loaded. Please retry."}
-                </div>
-              ) : null}
-            </div>
-          </div>
-        )}
-        <div className="border-t border-slate-100 pt-4 dark:border-slate-800">
-          <RecommendationFeedbackControl
-            destinationId={destination.id}
-            compact
+        <div className="min-w-0 lg:col-start-2 lg:row-start-1 lg:row-span-2">
+          <DestinationAtAGlance
+            locale={locale}
+            travelTime={glanceTravelTime}
+            visitDuration={glanceVisitDuration}
+            openingHours={glanceOpeningHours}
+            openingHoursUnverified={openingHoursUnverified}
+            directionsHref={directionsHref}
+            directionsLabel={directionsLabel}
+            officialWebsite={glanceOfficialWebsite}
+            parentLabel={
+              parentDestination
+                ? getLocalizedPlace(parentDestination, locale).name
+                : undefined
+            }
+            headerExposesLocation={Boolean(parentDestination)}
+            seasonLabel={
+              destination.bestSeason
+                ? localizeBestSeason(destination.bestSeason, locale)
+                : undefined
+            }
+            labels={{
+              travelTime: copy.travelTime,
+              visitDuration: copy.visitDuration,
+              openingHours: copy.openingHours,
+              officialWebsite: copy.officialWebsite,
+              onSiteCost: copy.onSiteCost,
+              transportExcluded: copy.transportExcludedShort,
+              free: copy.free,
+              locatedIn: copy.locatedIn,
+              bestSeason: copy.bestSeason,
+            }}
           />
+        </div>
+        <div className="min-w-0">
+          {/* Wikipedia is a secondary disclosure, separate from the fact stack. */}
+          {(!wikiFetched ||
+            wikiSummary ||
+            wikiPanelState === "error" ||
+            wikiPanelState === "unavailable") && (
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-x-4 border-t border-slate-200 pt-4 dark:border-slate-800">
+              <h3 className="text-xl font-semibold leading-tight">
+                {t("destination.discovery.about", {
+                  name: localizedDestination?.name || destination.name,
+                })}
+              </h3>
+              <button
+                type="button"
+                onClick={handleToggleWikipedia}
+                aria-expanded={isWikiExpanded}
+                data-testid="wikipedia-toggle"
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-1.5 py-1 text-sm font-semibold text-emerald-700 transition-colors hover:bg-emerald-50/70 hover:text-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:text-emerald-300 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-200"
+              >
+                <BookOpen className="w-3.5 h-3.5" />
+                <span>
+                  {wikiPanelState === "error"
+                    ? locale === "ja"
+                      ? "再試行"
+                      : "Retry"
+                    : isWikiExpanded
+                      ? locale === "ja"
+                        ? "閉じる"
+                        : "Show less"
+                      : locale === "ja"
+                        ? "続きを読む"
+                        : "Read more"}
+                </span>
+                {isWikiExpanded ? (
+                  <ChevronUp className="w-3.5 h-3.5" />
+                ) : (
+                  <ChevronDown className="w-3.5 h-3.5" />
+                )}
+              </button>
+            </div>
+          )}
+
+          {/* Wikipedia Reference Box */}
+          {(isWikiExpanded || isWikiLoading || wikiSummary) && (
+            <div
+              className={`grid transition-[grid-template-rows,opacity,margin-bottom] duration-200 ease-out motion-reduce:transition-none ${
+                isWikiExpanded
+                  ? "grid-rows-[1fr] opacity-100 mb-6"
+                  : "grid-rows-[0fr] opacity-0 mb-0 pointer-events-none"
+              }`}
+              aria-hidden={!isWikiExpanded}
+              inert={!isWikiExpanded}
+            >
+              <div className="min-h-0 overflow-hidden">
+                {isWikiLoading ? (
+                  <div className="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-4 border border-slate-200/80 dark:border-slate-700/60 text-xs text-slate-500 dark:text-slate-300 flex items-center gap-2 animate-in fade-in duration-150 motion-reduce:animate-none">
+                    <BookOpen className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
+                    <span>{t("destination.wikipediaLoading")}</span>
+                  </div>
+                ) : wikiSummary ? (
+                  <div className="max-w-prose space-y-3 py-3">
+                    <div className="flex items-center justify-between font-semibold text-xs text-slate-500 dark:text-slate-300 border-b border-slate-200/60 dark:border-slate-700/60 pb-2">
+                      <div className="flex items-center gap-1.5 font-bold text-slate-700 dark:text-slate-300">
+                        <BookOpen className="w-3.5 h-3.5 text-emerald-500" />
+                        <span>{t("destination.wikipediaSummary")}</span>
+                      </div>
+                      <a
+                        href={wikiSummary.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-sm text-slate-500 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors"
+                        title={t("destination.wikipediaAttributionTooltip", {
+                          source: "Wikipedia",
+                          license: "CC BY-SA 4.0",
+                        })}
+                      >
+                        <ExternalLink className="w-3 h-3" /> Wikipedia (CC BY-SA
+                        4.0)
+                      </a>
+                    </div>
+                    <p className="text-base text-slate-600 dark:text-slate-300 leading-7">
+                      {wikiSummary.extract}
+                    </p>
+                  </div>
+                ) : wikiPanelState === "unavailable" ? (
+                  <div
+                    role="status"
+                    className="inline-flex w-full items-center rounded-lg border-l-2 border-slate-300 bg-slate-50 px-3 py-2 text-xs leading-snug text-slate-500 dark:border-slate-600 dark:bg-slate-800/40 dark:text-slate-300"
+                  >
+                    {locale === "ja"
+                      ? "信頼できるWikipedia記事は見つかりませんでした。"
+                      : "No trusted Wikipedia article was found for this destination."}
+                  </div>
+                ) : wikiPanelState === "error" ? (
+                  <div
+                    role="alert"
+                    className="bg-amber-50 dark:bg-amber-950/30 rounded-xl p-4 border border-amber-200 dark:border-amber-800/60 text-xs text-amber-800 dark:text-amber-200"
+                  >
+                    {locale === "ja"
+                      ? "Wikipediaを読み込めませんでした。再試行してください。"
+                      : "Wikipedia could not be loaded. Please retry."}
+                  </div>
+                ) : null}
+              </div>
+            </div>
+          )}
+          <div className="border-t border-slate-100 pt-4 dark:border-slate-800">
+            <RecommendationFeedbackControl
+              destinationId={destination.id}
+              compact
+            />
+          </div>
         </div>
       </section>
     </>

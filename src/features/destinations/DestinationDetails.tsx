@@ -1,3 +1,5 @@
+import { HubStopPicker } from "./components/HubStopPicker";
+import { DestinationAddress } from "./components/DestinationAddress";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { areaLinks, OverviewDiscovery } from "./OverviewDiscovery";
 import {
@@ -1648,6 +1650,11 @@ export default function DestinationDetails() {
     setPendingSave({ type: "destination_pair", group: comboGroup });
   };
 
+  const [stopSelection, setStopSelection] = useState<{
+    hub: string;
+    ids: string[];
+  } | null>(null);
+  const [budgetHost, setBudgetHost] = useState<HTMLDivElement | null>(null);
   const [activeTab, setActiveTab] = useState<DetailTabId>("overview");
   const hubMapPlaces = useMemo(() => {
     if (
@@ -1684,6 +1691,7 @@ export default function DestinationDetails() {
   // a rail link goes from one destination to another.
   useEffect(() => {
     setActiveTab("overview");
+    setStopSelection(null);
   }, [id]);
   // Old section anchors (#before-you-go, ...) open the tab that holds them,
   // once the destination has loaded and the section exists.
@@ -1861,16 +1869,54 @@ export default function DestinationDetails() {
       return cost?.completeness !== "unavailable" && cost?.tollsExcluded;
     })(),
   );
+  function openDetailTab(tab: "cost" | "plan") {
+    setSecondaryActionsOpen(false);
+    setActiveTab(tab);
+    requestAnimationFrame(() =>
+      document.getElementById(`detail-tab-${tab}`)?.focus(),
+    );
+  }
+  const selectedStopIds =
+    isHub && stopSelection?.hub === destination.id && stopSelection.ids.length
+      ? stopSelection.ids
+      : undefined;
+  const minStops = Math.max(2, getTripDays(duration));
+  const stopSummary = selectedStopIds && (
+    <div className="space-y-2 border-l-2 border-emerald-500 pl-4 text-sm">
+      <h3 className="font-semibold">
+        {t("destination.stops.selected")} · {selectedStopIds.length}
+      </h3>
+      <p>
+        {childDestinations
+          .filter((place) => selectedStopIds.includes(place.id))
+          .map((place) => getLocalizedPlace(place, locale).name)
+          .join(" · ")}
+      </p>
+      <button
+        type="button"
+        className="min-h-11 font-semibold text-emerald-800 dark:text-emerald-300"
+        onClick={() => {
+          setActiveTab("overview");
+          requestAnimationFrame(() => {
+            const picker =
+              document.querySelector<HTMLDetailsElement>("#hub-stop-picker");
+            if (picker) {
+              picker.open = true;
+              picker.querySelector("summary")?.focus();
+              picker.scrollIntoView({ block: "center" });
+            }
+          });
+        }}
+      >
+        {t("destination.stops.change")}
+      </button>
+    </div>
+  );
   const planLink = (
     <button
       type="button"
       className="inline-flex min-h-11 items-center justify-center rounded-control bg-emerald-700 px-6 font-semibold text-white hover:bg-emerald-800"
-      onClick={() => {
-        setActiveTab("plan");
-        requestAnimationFrame(() =>
-          document.getElementById("detail-tab-plan")?.focus(),
-        );
-      }}
+      onClick={() => openDetailTab("plan")}
     >
       {t("destination.tabs.openPlan")}
     </button>
@@ -2023,39 +2069,40 @@ export default function DestinationDetails() {
           onClose={() => setShareDialog(null)}
         />
       )}
+      {/* Top Header Bar for Back & Action Buttons */}
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-1 text-emerald-800 dark:text-emerald-300">
+        <Link
+          to={{ pathname: "/destinations", search: exploreSearch }}
+          className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold hover:underline"
+        >
+          <ArrowLeft className="w-3.5 h-3.5 mr-1" />
+          {locale === "ja" ? "戻る" : "Back"}
+        </Link>
+        <button
+          type="button"
+          onClick={(event) =>
+            setShareDialog({
+              routeKey: location.key,
+              destinationId: destination.id,
+              opener: event.currentTarget,
+            })
+          }
+          aria-label={t("ui.shareDestination")}
+          aria-haspopup="dialog"
+          title={t("ui.shareDestination")}
+          className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold hover:underline"
+        >
+          <Share2 aria-hidden className="size-4" />
+          {t("ui.shareDestination")}
+        </button>
+      </div>
+
       {/* Hero Image Header */}
       <div
         ref={setHeroElement}
-        className="mx-auto grid w-full max-w-6xl items-center gap-5 pb-6 lg:grid-cols-2 lg:gap-10 lg:px-4 lg:pt-8"
+        className="mx-auto grid w-full max-w-6xl items-center gap-5 pb-6 grid-cols-1 px-4 lg:grid-cols-[1.2fr_1fr] lg:gap-10"
       >
-        <div className="relative h-[clamp(210px,60vw,360px)] overflow-hidden lg:order-last lg:w-full lg:h-auto lg:aspect-[8/5] lg:rounded-image">
-          {/* Top Header Bar for Back & Action Buttons */}
-          <div className="absolute top-0 left-0 right-0 p-4 z-20 flex items-center justify-between pointer-events-none">
-            <Link
-              to={{ pathname: "/destinations", search: exploreSearch }}
-              className="hidden md:inline-flex pointer-events-auto items-center text-xs font-semibold px-3 py-1.5 rounded-full bg-black/50 hover:bg-black/70 text-slate-100 backdrop-blur-md border border-white/20 transition-colors duration-fast motion-safe:active:scale-95 shadow-md"
-            >
-              <ArrowLeft className="w-3.5 h-3.5 mr-1" />
-              {locale === "ja" ? "戻る" : "Back"}
-            </Link>
-            <button
-              type="button"
-              onClick={(event) =>
-                setShareDialog({
-                  routeKey: location.key,
-                  destinationId: destination.id,
-                  opener: event.currentTarget,
-                })
-              }
-              aria-label={t("ui.shareDestination")}
-              aria-haspopup="dialog"
-              title={t("ui.shareDestination")}
-              className="pointer-events-auto ml-auto inline-flex size-11 items-center justify-center rounded-full bg-black/50 text-slate-100 backdrop-blur-md border border-white/20 transition-colors duration-fast motion-safe:active:scale-95 shadow-md hover:bg-black/70"
-            >
-              <Share2 className="size-4" />
-            </button>
-          </div>
-
+        <div className="relative aspect-[2/1] w-full overflow-hidden rounded-image lg:aspect-[8/5]">
           {heroFallbackFor === destination.heroImage ? (
             <ImageFallback region={destination.region} />
           ) : (
@@ -2109,7 +2156,7 @@ export default function DestinationDetails() {
           </div>
         </div>
 
-        <div className="min-w-0 px-4 text-foreground lg:px-0">
+        <div className="min-w-0 text-foreground">
           {/* 1. Destination Title & Japanese Kanji */}
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold break-words tracking-tight mb-2 flex flex-wrap items-baseline gap-2.5">
             <span>
@@ -2185,6 +2232,11 @@ export default function DestinationDetails() {
               )}
             </div>
           </div>
+          <DestinationAddress
+            destination={destination}
+            locale={locale}
+            municipality={areas.city?.label ?? placeParent?.name}
+          />
           <DestinationHeroFacts
             travelTime={heroTravelTime}
             travelMode={
@@ -2313,27 +2365,13 @@ export default function DestinationDetails() {
                 aria-label={t("ui.moreActions")}
                 title={t("ui.moreActions")}
                 onClick={() => setSecondaryActionsOpen((open) => !open)}
-                className="relative inline-flex size-11 shrink-0 items-center justify-center rounded-control border border-input bg-background text-foreground transition-colors hover:bg-muted sm:hidden"
+                className="relative inline-flex size-11 shrink-0 items-center justify-center rounded-control border border-input bg-background text-foreground transition-colors hover:bg-muted"
               >
                 <Ellipsis className="size-5" aria-hidden="true" />
-                {/* Visited and compared are hidden while More is closed. */}
-                {(isVisited(destination.id) || isComparing(destination.id)) && (
-                  <span
-                    data-testid="detail-more-state-dot"
-                    aria-hidden="true"
-                    className="absolute right-1.5 top-1.5 size-2.5 rounded-full bg-emerald-400 ring-2 ring-slate-900/60"
-                  />
-                )}
               </button>
             </div>
 
-            {/* Secondary actions: Visited / Compare. Behind the More
-                button on phones; inline from sm up. */}
-            <div
-              id="detail-secondary-actions"
-              data-open={secondaryActionsOpen}
-              className={`${secondaryActionsOpen ? "grid" : "hidden"} w-full grid-cols-2 gap-2 sm:flex sm:w-auto sm:items-center sm:gap-2`}
-            >
+            <div className="flex flex-wrap items-center gap-2">
               {/* Visited Toggle */}
               <button
                 type="button"
@@ -2410,6 +2448,22 @@ export default function DestinationDetails() {
                 <span>{locale === "ja" ? "比較" : "Compare"}</span>
               </button>
             </div>
+            <div
+              id="detail-secondary-actions"
+              data-open={secondaryActionsOpen}
+              className={`${secondaryActionsOpen ? "grid" : "hidden"} w-full grid-cols-2 gap-2 rounded-control bg-muted p-1`}
+            >
+              {(["cost", "plan"] as const).map((tab) => (
+                <button
+                  key={tab}
+                  type="button"
+                  className="min-h-11 rounded-control px-2 text-sm font-semibold hover:bg-background"
+                  onClick={() => openDetailTab(tab)}
+                >
+                  {t(`destination.tabs.${tab}`)}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
       </div>
@@ -2469,7 +2523,25 @@ export default function DestinationDetails() {
               isWikiExpanded={isWikiExpanded}
               isWikiLoading={isWikiLoading}
             />
-            <div className="flex flex-col sm:items-start">{planLink}</div>
+            {isHub && childDestinations.length >= minStops && (
+              <HubStopPicker
+                places={childDestinations}
+                locale={locale}
+                ids={selectedStopIds ?? []}
+                minimum={minStops}
+                change={(ids) => setStopSelection({ hub: destination.id, ids })}
+              />
+            )}
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+              {planLink}
+              <button
+                type="button"
+                onClick={() => openDetailTab("cost")}
+                className="min-h-11 px-3 font-semibold text-emerald-800 dark:text-emerald-300"
+              >
+                {t("destination.tabs.cost")} →
+              </button>
+            </div>
             <DestinationDetailHubDiscovery
               hasHubDiscovery={hasHubDiscovery}
               locale={locale}
@@ -2527,23 +2599,13 @@ export default function DestinationDetails() {
             className={`space-y-6 sm:space-y-8 ${currentTab === "cost" ? "animate-tab-panel" : ""}`}
           >
             <DestinationDetailBeforeYouGo
+              originLabel={
+                homeStationCoords ? (homeStation ?? undefined) : undefined
+              }
               tripSummary={
-                <div className="flex min-w-0 flex-col gap-4 self-start rounded-card bg-slate-100 p-5 dark:bg-slate-900 sm:p-7">
-                  {!isPlace && heroCostLabel && (
-                    <div>
-                      <p className="text-sm font-semibold">
-                        {t("destination.tabs.estimate", { count: partySize })}
-                      </p>
-                      <p className="mt-2 text-2xl font-bold tracking-tight tabular-nums">
-                        {heroCostLabel}
-                      </p>
-                      {heroCostPartial && (
-                        <p className="mt-1 font-semibold text-amber-800 dark:text-amber-200">
-                          {t("destination.heroFacts.partial")}
-                        </p>
-                      )}
-                    </div>
-                  )}
+                <div className="flex min-w-0 flex-col gap-4">
+                  {stopSummary}
+                  <div ref={setBudgetHost} className="min-w-0 space-y-4" />
                   {planLink}
                 </div>
               }
@@ -2587,7 +2649,11 @@ export default function DestinationDetails() {
             aria-labelledby="detail-tab-plan"
             className={`space-y-6 sm:space-y-8 ${currentTab === "plan" ? "animate-tab-panel" : ""}`}
           >
+            {stopSummary}
             <DestinationDetailPlanTrip
+              selectedStopIds={selectedStopIds}
+              budgetHost={currentTab === "cost" ? budgetHost : null}
+              onReviewTravel={() => openDetailTab("cost")}
               isHub={isHub}
               locale={locale}
               destination={destination}

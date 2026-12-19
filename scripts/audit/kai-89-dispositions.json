@@ -1223,6 +1223,16 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 8, rainFriendly 6, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
+    },
+    "season:ef97a234ed70": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-562 reviewed the low-confidence season cluster shared by 4 new city-coverage records; it is editorial planning metadata, not verified measurement."
+    },
+    "season:96c741f532f6": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-562 reviewed the low-confidence season cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
     }
   }
 }
