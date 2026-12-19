@@ -165,18 +165,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "variable_price",
-    "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "variable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "general_entry",
-    "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-    "sourceUrls": [
-      "https://www.shiden.yokohama/",
-      "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%9B%BB%E4%BF%9D%E5%AD%98%E9%A4%A8"
-    ],
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -263,20 +260,6 @@
           "type": "official",
           "url": "https://www.shiden.yokohama/",
           "title": "Yokohama Tram Museum official website",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "official",
-          "url": "https://www.shiden.yokohama/",
-          "title": "Yokohama Tram Museum official website",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%9B%BB%E4%BF%9D%E5%AD%98%E9%A4%A8",
-          "title": "Japanese Wikipedia: 横浜市電保存館",
           "accessedAt": "2026-12-19"
         }
       ],

@@ -165,18 +165,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "variable_price",
-    "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "variable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "general_entry",
-    "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-    "sourceUrls": [
-      "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
-      "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8"
-    ],
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -263,20 +260,6 @@
           "type": "official",
           "url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
           "title": "Ota City Local History Museum official website",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "official",
-          "url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
-          "title": "Ota City Local History Museum official website",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
-          "title": "Japanese Wikipedia: 大田区立郷土博物館",
           "accessedAt": "2026-12-19"
         }
       ],

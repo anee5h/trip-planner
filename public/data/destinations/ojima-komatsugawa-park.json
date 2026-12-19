@@ -165,18 +165,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
-    "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "open_area",
-    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-    "sourceUrls": [
-      "https://tokyo-eastpark.com/ohjima/",
-      "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E5%B0%8F%E6%9D%BE%E5%B7%9D%E5%85%AC%E5%9C%92"
-    ],
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -287,26 +284,6 @@
           "type": "official",
           "url": "https://tokyo-eastpark.com/ohjima/",
           "title": "Ojima Komatsugawa Park official website",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "official",
-          "url": "https://tokyo-eastpark.com/ohjima/",
-          "title": "Ojima Komatsugawa Park official website",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E5%B0%8F%E6%9D%BE%E5%B7%9D%E5%85%AC%E5%9C%92",
-          "title": "Japanese Wikipedia: 大島小松川公園",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://en.wikipedia.org/wiki/%C5%8Cjima_Komatsugawa_Park",
-          "title": "English Wikipedia: Ōjima Komatsugawa Park",
           "accessedAt": "2026-12-19"
         }
       ],

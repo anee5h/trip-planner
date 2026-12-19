@@ -164,18 +164,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
-    "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "open_area",
-    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-    "sourceUrls": [
-      "http://www.ybmarina.com/",
-      "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A"
-    ],
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -262,20 +259,6 @@
           "type": "official",
           "url": "http://www.ybmarina.com/",
           "title": "Yokohama Bay Side Marina official website",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "official",
-          "url": "http://www.ybmarina.com/",
-          "title": "Yokohama Bay Side Marina official website",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A",
-          "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
           "accessedAt": "2026-12-19"
         }
       ],

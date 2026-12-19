@@ -165,18 +165,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
-    "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "open_area",
-    "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-    "sourceUrls": [
-      "https://sancho-yokohamaueki.com/",
-      "https://ja.wikipedia.org/wiki/%E6%9C%AC%E7%89%A7%E5%B1%B1%E9%A0%82%E5%85%AC%E5%9C%92"
-    ],
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -263,20 +260,6 @@
           "type": "official",
           "url": "https://sancho-yokohamaueki.com/",
           "title": "Honmoku Sancho Park official website",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "official",
-          "url": "https://sancho-yokohamaueki.com/",
-          "title": "Honmoku Sancho Park official website",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E7%89%A7%E5%B1%B1%E9%A0%82%E5%85%AC%E5%9C%92",
-          "title": "Japanese Wikipedia: 本牧山頂公園",
           "accessedAt": "2026-12-19"
         }
       ],

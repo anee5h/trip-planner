@@ -164,18 +164,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "variable_price",
-    "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "variable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "general_entry",
-    "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-    "sourceUrls": [
-      "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
-      "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92"
-    ],
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -286,26 +283,6 @@
           "type": "official",
           "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
           "title": "Nogeyama Zoo official website",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "official",
-          "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
-          "title": "Nogeyama Zoo official website",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
-          "title": "Japanese Wikipedia: 野毛山動物園",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Nogeyama_Zoo",
-          "title": "English Wikipedia: Nogeyama Zoo",
           "accessedAt": "2026-12-19"
         }
       ],

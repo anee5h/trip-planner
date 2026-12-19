@@ -3939,7 +3939,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-19.
 - Reason: Add 44 published places across eight city hubs (Setagaya, Nerima, Ota, Edogawa, Adachi, Itabashi, Suginami and Yokohama) so each exceeds 1.0 place per 100,000 residents, using sourced official/Wikipedia visitor information, licensed Wikimedia Commons images, manual low-confidence planning metadata, refreshed hub featured sights and regenerated outputs.
 - Related PR: KAI-562 (Local work).
-- Canonical SHA-256: `351a7035a675` → `c7c1cf98847a`.
+- Canonical SHA-256: `351a7035a675` → `c3368237f4fe`.
 - Revert: no.
 
 - Source (2026-12-19): [https://80000.or.jp/](https://80000.or.jp/).

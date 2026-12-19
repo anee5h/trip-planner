@@ -97303,7 +97303,7 @@
           "Verified every PR 1 city now exceeds 1.0 place per 100,000 residents.",
           "Checked candidate substitutions for missing local pages: Shakujii Castle Ruins, Omori Shell Mounds, Ojima Komatsugawa Park, Shinkawa Senbonzakura, Senju Ohashi Bridge, Akatsuka Park, Berrick Hall, Motomachi Shopping Street and Mitsubishi Minatomirai Industrial Museum.",
           "Corrected Yokohama Tram Museum, Yokohama History Museum and Kishamichi Promenade coordinates to surveyed OSM points.",
-          "Replaced seven Wikipedia fallback officialWebsite links with municipal/operator pages and set admission unavailable where no primary admission source existed."
+          "Replaced seven Wikipedia fallback officialWebsite links with municipal/operator pages and set all PR1 admission facts unavailable/source_missing where no primary admission evidence existed."
         ]
       },
       "sources": [
@@ -97742,7 +97742,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "351a7035a675abb2fbf90d2ec7997002a01b67785082896aabbf85e6f7a58030",
-      "afterCanonicalSha256": "c7c1cf98847ae0afb595ecda0a0647d9bfd2eeaaf224f0c4e9304e5806f97580",
+      "afterCanonicalSha256": "c3368237f4fe3cf1e8b9f3f35ba3738cfa0a95b953ab92b6ef478685e0e771e7",
       "records": [
         {
           "id": "adachi-city",
@@ -98977,18 +98977,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.tef.or.jp/kopgp/",
-                    "https://ja.wikipedia.org/wiki/%E9%A7%92%E6%B2%A2%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -99099,26 +99096,6 @@
                         "type": "official",
                         "url": "https://www.tef.or.jp/kopgp/",
                         "title": "Komazawa Olympic Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.tef.or.jp/kopgp/",
-                        "title": "Komazawa Olympic Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E6%B2%A2%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: 駒沢オリンピック公園",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Komazawa_Olympic_Park",
-                        "title": "English Wikipedia: Komazawa Olympic Park",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -99350,18 +99327,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.tokyo-park.or.jp/park/format/index007.html",
-                    "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -99448,20 +99422,6 @@
                         "type": "official",
                         "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
                         "title": "Roka Koshun-en Garden official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
-                        "title": "Roka Koshun-en Garden official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92",
-                        "title": "Japanese Wikipedia: 蘆花恒春園",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -99681,18 +99641,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.setabun.or.jp/",
-                    "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -99803,26 +99760,6 @@
                         "type": "official",
                         "url": "https://www.setabun.or.jp/",
                         "title": "Setagaya Literary Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.setabun.or.jp/",
-                        "title": "Setagaya Literary Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 世田谷文学館",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Setagaya_Literary_Museum",
-                        "title": "English Wikipedia: Setagaya Literary Museum",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -100054,18 +99991,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html",
-                    "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%91%A9%E5%B7%9D%E5%8F%B0%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -100176,26 +100110,6 @@
                         "type": "official",
                         "url": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html",
                         "title": "Tamagawadai Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html",
-                        "title": "Tamagawadai Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%91%A9%E5%B7%9D%E5%8F%B0%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: 多摩川台公園",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Tamagawadai_Park",
-                        "title": "English Wikipedia: Tamagawadai Park",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -100426,18 +100340,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://80000.or.jp/",
-                    "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -100524,20 +100435,6 @@
                         "type": "official",
                         "url": "https://80000.or.jp/",
                         "title": "Setagaya Hachimangu Shrine official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://80000.or.jp/",
-                        "title": "Setagaya Hachimangu Shrine official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE",
-                        "title": "Japanese Wikipedia: 世田谷八幡宮",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -100757,18 +100654,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.neribun.or.jp/eng/museum.html",
-                    "https://ja.wikipedia.org/wiki/%E7%B7%B4%E9%A6%AC%E5%8C%BA%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -100855,20 +100749,6 @@
                         "type": "official",
                         "url": "https://www.neribun.or.jp/eng/museum.html",
                         "title": "Nerima Art Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.neribun.or.jp/eng/museum.html",
-                        "title": "Nerima Art Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E7%B7%B4%E9%A6%AC%E5%8C%BA%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 練馬区立美術館",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -101095,7 +100975,7 @@
                     "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -101431,18 +101311,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/kunai/omonakoen/musashiseki.html",
-                    "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%94%B5%E9%96%A2%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -101553,26 +101430,6 @@
                         "type": "official",
                         "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/kunai/omonakoen/musashiseki.html",
                         "title": "Musashiseki Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/kunai/omonakoen/musashiseki.html",
-                        "title": "Musashiseki Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%94%B5%E9%96%A2%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: 武蔵関公園",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Musashi-Seki_Park",
-                        "title": "English Wikipedia: Musashi-Seki Park",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -101804,18 +101661,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
-                    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -101902,20 +101756,6 @@
                         "type": "official",
                         "url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
                         "title": "Ota City Local History Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
-                        "title": "Ota City Local History Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 大田区立郷土博物館",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -102142,7 +101982,7 @@
                     "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -102478,18 +102318,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html",
-                    "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%A2%85%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -102576,20 +102413,6 @@
                         "type": "official",
                         "url": "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html",
                         "title": "Ikegami Ume Garden official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html",
-                        "title": "Ikegami Ume Garden official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%A2%85%E5%9C%92",
-                        "title": "Japanese Wikipedia: 池上梅園",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -102809,18 +102632,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://tokyo-eastpark.com/ohjima/",
-                    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E5%B0%8F%E6%9D%BE%E5%B7%9D%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -102931,26 +102751,6 @@
                         "type": "official",
                         "url": "https://tokyo-eastpark.com/ohjima/",
                         "title": "Ojima Komatsugawa Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://tokyo-eastpark.com/ohjima/",
-                        "title": "Ojima Komatsugawa Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E5%B0%8F%E6%9D%BE%E5%B7%9D%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: 大島小松川公園",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/%C5%8Cjima_Komatsugawa_Park",
-                        "title": "English Wikipedia: Ōjima Komatsugawa Park",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -103182,18 +102982,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.tokyo-park.or.jp/park/format/index025.html",
-                    "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B4%8E%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -103280,20 +103077,6 @@
                         "type": "official",
                         "url": "https://www.tokyo-park.or.jp/park/format/index025.html",
                         "title": "Shinozaki Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.tokyo-park.or.jp/park/format/index025.html",
-                        "title": "Shinozaki Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B4%8E%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: 篠崎公園",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -103521,7 +103304,7 @@
                     "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -103821,18 +103604,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.city.adachi.tokyo.jp/hakubutsukan/index.html",
-                    "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -103919,20 +103699,6 @@
                         "type": "official",
                         "url": "https://www.city.adachi.tokyo.jp/hakubutsukan/index.html",
                         "title": "Adachi City Local History Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.adachi.tokyo.jp/hakubutsukan/index.html",
-                        "title": "Adachi City Local History Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 足立区立郷土博物館",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -104159,7 +103925,7 @@
                     "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -104459,18 +104225,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.city.adachi.tokyo.jp/t-iji/shisetsu/koen/010.html",
-                    "https://ja.wikipedia.org/wiki/%E3%81%97%E3%82%87%E3%81%86%E3%81%B6%E6%B2%BC%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -104557,20 +104320,6 @@
                         "type": "official",
                         "url": "https://www.city.adachi.tokyo.jp/t-iji/shisetsu/koen/010.html",
                         "title": "Shobunuma Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.adachi.tokyo.jp/t-iji/shisetsu/koen/010.html",
-                        "title": "Shobunuma Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%82%87%E3%81%86%E3%81%B6%E6%B2%BC%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: しょうぶ沼公園",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -104790,18 +104539,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/",
-                    "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -104888,20 +104634,6 @@
                         "type": "official",
                         "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/",
                         "title": "Itabashi City Historical Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/",
-                        "title": "Itabashi City Historical Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 板橋区立郷土資料館",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -105121,18 +104853,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.tokyo-park.or.jp/park/format/index005.html",
-                    "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AB%8B%E8%B5%A4%E5%A1%9A%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -105243,26 +104972,6 @@
                         "type": "official",
                         "url": "https://www.tokyo-park.or.jp/park/format/index005.html",
                         "title": "Akatsuka Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.tokyo-park.or.jp/park/format/index005.html",
-                        "title": "Akatsuka Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AB%8B%E8%B5%A4%E5%A1%9A%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: 東京都立赤塚公園",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Akatsuka_Park",
-                        "title": "English Wikipedia: Akatsuka Park",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -105494,18 +105203,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.city.suginami.tokyo.jp/histmus/",
-                    "https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -105592,20 +105298,6 @@
                         "type": "official",
                         "url": "https://www.city.suginami.tokyo.jp/histmus/",
                         "title": "Suginami City Local History Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.suginami.tokyo.jp/histmus/",
-                        "title": "Suginami City Local History Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 杉並区立郷土博物館",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -105825,18 +105517,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.sankeien.or.jp/",
-                    "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%BA%AA%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -105947,26 +105636,6 @@
                         "type": "official",
                         "url": "https://www.sankeien.or.jp/",
                         "title": "Sankeien Garden official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.sankeien.or.jp/",
-                        "title": "Sankeien Garden official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%BA%AA%E5%9C%92",
-                        "title": "Japanese Wikipedia: 三溪園",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Sankei-en",
-                        "title": "English Wikipedia: Sankei-en",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -106198,18 +105867,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://yokohama.art.museum/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E7%BE%8E%E8%A1%93%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -106320,26 +105986,6 @@
                         "type": "official",
                         "url": "https://yokohama.art.museum/",
                         "title": "Yokohama Museum of Art official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://yokohama.art.museum/",
-                        "title": "Yokohama Museum of Art official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E7%BE%8E%E8%A1%93%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 横浜美術館",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Yokohama_Museum_of_Art",
-                        "title": "English Wikipedia: Yokohama Museum of Art",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -106570,18 +106216,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://osanbashi.jp/",
-                    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E3%81%95%E3%82%93%E6%A9%8B"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -106692,26 +106335,6 @@
                         "type": "official",
                         "url": "https://osanbashi.jp/",
                         "title": "Osanbashi Yokohama International Passenger Terminal official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://osanbashi.jp/",
-                        "title": "Osanbashi Yokohama International Passenger Terminal official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E3%81%95%E3%82%93%E6%A9%8B",
-                        "title": "Japanese Wikipedia: 大さん橋",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/%C5%8Csanbashi_Pier",
-                        "title": "English Wikipedia: Ōsanbashi Pier",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -106943,18 +106566,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen012.html",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -107041,20 +106661,6 @@
                         "type": "official",
                         "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen012.html",
                         "title": "Yokohama Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen012.html",
-                        "title": "Yokohama Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: 横浜公園",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -107274,18 +106880,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen007.html",
-                    "https://ja.wikipedia.org/wiki/%E6%B8%AF%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -107396,26 +106999,6 @@
                         "type": "official",
                         "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen007.html",
                         "title": "Harbor View Park (Minato-no-Mieru-Oka Park) official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen007.html",
-                        "title": "Harbor View Park (Minato-no-Mieru-Oka Park) official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: 港の見える丘公園",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Harbor_View_Park_(Yokohama)",
-                        "title": "English Wikipedia: Harbor View Park (Yokohama)",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -107654,7 +107237,7 @@
                     "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -107953,18 +107536,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "http://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
-                    "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%BC%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -108051,20 +107631,6 @@
                         "type": "official",
                         "url": "http://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
                         "title": "Berrick Hall official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "http://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
-                        "title": "Berrick Hall official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%BC%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB",
-                        "title": "Japanese Wikipedia: ベーリック・ホール",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -108284,18 +107850,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.shiden.yokohama/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%9B%BB%E4%BF%9D%E5%AD%98%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -108382,20 +107945,6 @@
                         "type": "official",
                         "url": "https://www.shiden.yokohama/",
                         "title": "Yokohama Tram Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.shiden.yokohama/",
-                        "title": "Yokohama Tram Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%9B%BB%E4%BF%9D%E5%AD%98%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 横浜市電保存館",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -108615,18 +108164,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.rekihaku.city.yokohama.jp/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -108737,26 +108283,6 @@
                         "type": "official",
                         "url": "https://www.rekihaku.city.yokohama.jp/",
                         "title": "Yokohama History Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.rekihaku.city.yokohama.jp/",
-                        "title": "Yokohama History Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 横浜市歴史博物館",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Yokohama_History_Museum",
-                        "title": "English Wikipedia: Yokohama History Museum",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -108988,18 +108514,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.nippon-maru.or.jp/",
-                    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -109110,26 +108633,6 @@
                         "type": "official",
                         "url": "https://www.nippon-maru.or.jp/",
                         "title": "Nippon Maru Memorial Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.nippon-maru.or.jp/",
-                        "title": "Nippon Maru Memorial Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%B8%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
-                        "title": "Japanese Wikipedia: 日本丸メモリアルパーク",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Nippon_Maru_Memorial_Park",
-                        "title": "English Wikipedia: Nippon Maru Memorial Park",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -109361,18 +108864,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.nippon-maru.or.jp/port-museum/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%81%BF%E3%81%AA%E3%81%A8%E5%8D%9A%E7%89%A9%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -109483,26 +108983,6 @@
                         "type": "official",
                         "url": "https://www.nippon-maru.or.jp/port-museum/",
                         "title": "Yokohama Port Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.nippon-maru.or.jp/port-museum/",
-                        "title": "Yokohama Port Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%81%BF%E3%81%AA%E3%81%A8%E5%8D%9A%E7%89%A9%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 横浜みなと博物館",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Yokohama_Port_Museum",
-                        "title": "English Wikipedia: Yokohama Port Museum",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -109734,18 +109214,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.yokohama-anpanman.jp/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%E3%81%93%E3%81%A9%E3%82%82%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -109856,26 +109333,6 @@
                         "type": "official",
                         "url": "https://www.yokohama-anpanman.jp/",
                         "title": "Yokohama Anpanman Children's Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.yokohama-anpanman.jp/",
-                        "title": "Yokohama Anpanman Children's Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%82%A2%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3%E3%81%93%E3%81%A9%E3%82%82%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
-                        "title": "Japanese Wikipedia: 横浜アンパンマンこどもミュージアム",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Yokohama_Anpanman_Children's_Museum_%26_Mall",
-                        "title": "English Wikipedia: Yokohama Anpanman Children's Museum & Mall",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -110107,18 +109564,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.mhi.com/expertise/museum/minatomirai",
-                    "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84%E6%8A%80%E8%A1%93%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -110229,26 +109683,6 @@
                         "type": "official",
                         "url": "https://www.mhi.com/expertise/museum/minatomirai",
                         "title": "Mitsubishi Minatomirai Industrial Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.mhi.com/expertise/museum/minatomirai",
-                        "title": "Mitsubishi Minatomirai Industrial Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84%E6%8A%80%E8%A1%93%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 三菱みなとみらい技術館",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Mitsubishi_Minatomirai_Industrial_Museum",
-                        "title": "English Wikipedia: Mitsubishi Minatomirai Industrial Museum",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -110479,18 +109913,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
-                    "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -110601,26 +110032,6 @@
                         "type": "official",
                         "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
                         "title": "Nogeyama Zoo official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
-                        "title": "Nogeyama Zoo official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%AF%9B%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
-                        "title": "Japanese Wikipedia: 野毛山動物園",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Nogeyama_Zoo",
-                        "title": "English Wikipedia: Nogeyama Zoo",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -110859,7 +110270,7 @@
                     "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -111159,18 +110570,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.pen-kanagawa.ed.jp/kanazawabunko/kanazawa.htm",
-                    "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E6%96%87%E5%BA%AB"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -111281,26 +110689,6 @@
                         "type": "official",
                         "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/kanazawa.htm",
                         "title": "Kanazawa Bunko official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/kanazawa.htm",
-                        "title": "Kanazawa Bunko official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E6%96%87%E5%BA%AB",
-                        "title": "Japanese Wikipedia: 金沢文庫",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Kanazawa_Bunko",
-                        "title": "English Wikipedia: Kanazawa Bunko",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -111532,18 +110920,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://sancho-yokohamaueki.com/",
-                    "https://ja.wikipedia.org/wiki/%E6%9C%AC%E7%89%A7%E5%B1%B1%E9%A0%82%E5%85%AC%E5%9C%92"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -111630,20 +111015,6 @@
                         "type": "official",
                         "url": "https://sancho-yokohamaueki.com/",
                         "title": "Honmoku Sancho Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://sancho-yokohamaueki.com/",
-                        "title": "Honmoku Sancho Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E7%89%A7%E5%B1%B1%E9%A0%82%E5%85%AC%E5%9C%92",
-                        "title": "Japanese Wikipedia: 本牧山頂公園",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -111863,18 +111234,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.doll-museum.jp/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E4%BA%BA%E5%BD%A2%E3%81%AE%E5%AE%B6"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -111961,20 +111329,6 @@
                         "type": "official",
                         "url": "https://www.doll-museum.jp/",
                         "title": "Yokohama Doll Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.doll-museum.jp/",
-                        "title": "Yokohama Doll Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E4%BA%BA%E5%BD%A2%E3%81%AE%E5%AE%B6",
-                        "title": "Japanese Wikipedia: 横浜人形の家",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -112194,18 +111548,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.customs.go.jp/yokohama/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E7%A8%8E%E9%96%A2"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -112292,20 +111643,6 @@
                         "type": "official",
                         "url": "https://www.customs.go.jp/yokohama/",
                         "title": "Yokohama Customs Museum official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.customs.go.jp/yokohama/",
-                        "title": "Yokohama Customs Museum official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E7%A8%8E%E9%96%A2",
-                        "title": "Japanese Wikipedia: 横浜税関",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -112524,18 +111861,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "variable_price",
-                  "provenance": "verified_source",
-                  "reasonCode": "price_variable_by_product",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "variable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "general_entry",
-                  "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-                  "sourceUrls": [
-                    "https://www.city.yokohama.lg.jp/naka/madoguchi-shisetsu/riyoshisetsu/kaikokinenkaikan/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%96%8B%E6%B8%AF%E8%A8%98%E5%BF%B5%E4%BC%9A%E9%A4%A8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -112622,20 +111956,6 @@
                         "type": "official",
                         "url": "https://www.city.yokohama.lg.jp/naka/madoguchi-shisetsu/riyoshisetsu/kaikokinenkaikan/",
                         "title": "Yokohama Port Opening Memorial Hall official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.city.yokohama.lg.jp/naka/madoguchi-shisetsu/riyoshisetsu/kaikokinenkaikan/",
-                        "title": "Yokohama Port Opening Memorial Hall official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%96%8B%E6%B8%AF%E8%A8%98%E5%BF%B5%E4%BC%9A%E9%A4%A8",
-                        "title": "Japanese Wikipedia: 横浜市開港記念会館",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -112862,7 +112182,7 @@
                     "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "No primary source verifying admission was found for this place; admission is left unavailable rather than inferred from a Wikipedia page or assumption.",
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -113162,18 +112482,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.pacifico.co.jp/english/floorguide/outdoor/tabid/513/Default.aspx",
-                    "https://ja.wikipedia.org/wiki/%E8%87%A8%E6%B8%AF%E3%83%91%E3%83%BC%E3%82%AF"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -113260,20 +112577,6 @@
                         "type": "official",
                         "url": "https://www.pacifico.co.jp/english/floorguide/outdoor/tabid/513/Default.aspx",
                         "title": "Rinko Park official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.pacifico.co.jp/english/floorguide/outdoor/tabid/513/Default.aspx",
-                        "title": "Rinko Park official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E8%87%A8%E6%B8%AF%E3%83%91%E3%83%BC%E3%82%AF",
-                        "title": "Japanese Wikipedia: 臨港パーク",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -113492,18 +112795,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "https://www.shutoko.jp/fun/lightup/baybridge/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -113614,26 +112914,6 @@
                         "type": "official",
                         "url": "https://www.shutoko.jp/fun/lightup/baybridge/",
                         "title": "Yokohama Bay Bridge official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "https://www.shutoko.jp/fun/lightup/baybridge/",
-                        "title": "Yokohama Bay Bridge official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
-                        "title": "Japanese Wikipedia: 横浜ベイブリッジ",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://en.wikipedia.org/wiki/Yokohama_Bay_Bridge",
-                        "title": "English Wikipedia: Yokohama Bay Bridge",
                         "accessedAt": "2026-12-19"
                       }
                     ],
@@ -113864,18 +113144,15 @@
                 "status": "published",
                 "addedAt": "2026-12-19",
                 "admission": {
-                  "state": "not_applicable",
-                  "provenance": "verified_source",
-                  "reasonCode": "free_area_with_optional_paid_components",
+                  "state": "unavailable",
+                  "provenance": "none",
+                  "reasonCode": "source_missing",
                   "cost": {
-                    "kind": "not_applicable"
+                    "kind": "unavailable",
+                    "reason": "source_missing"
                   },
                   "scope": "open_area",
-                  "basis": "This is an open public area with no single required admission ticket; optional facilities, activities or events may be charged separately. Check the official website for current details.",
-                  "sourceUrls": [
-                    "http://www.ybmarina.com/",
-                    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A"
-                  ],
+                  "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
                   "checkedAt": "2026-12-19",
                   "reviewIntervalMonths": 12
                 },
@@ -113962,20 +113239,6 @@
                         "type": "official",
                         "url": "http://www.ybmarina.com/",
                         "title": "Yokohama Bay Side Marina official website",
-                        "accessedAt": "2026-12-19"
-                      }
-                    ],
-                    "admission": [
-                      {
-                        "type": "official",
-                        "url": "http://www.ybmarina.com/",
-                        "title": "Yokohama Bay Side Marina official website",
-                        "accessedAt": "2026-12-19"
-                      },
-                      {
-                        "type": "wikipedia",
-                        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A",
-                        "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
                         "accessedAt": "2026-12-19"
                       }
                     ],

@@ -165,18 +165,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "variable_price",
-    "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
     "cost": {
-      "kind": "variable"
+      "kind": "unavailable",
+      "reason": "source_missing"
     },
     "scope": "general_entry",
-    "basis": "Admission and program prices vary by facility, exhibition, season or activity; check the official website for current prices before visiting.",
-    "sourceUrls": [
-      "https://www.mhi.com/expertise/museum/minatomirai",
-      "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84%E6%8A%80%E8%A1%93%E9%A4%A8"
-    ],
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
     "checkedAt": "2026-12-19",
     "reviewIntervalMonths": 12
   },
@@ -287,26 +284,6 @@
           "type": "official",
           "url": "https://www.mhi.com/expertise/museum/minatomirai",
           "title": "Mitsubishi Minatomirai Industrial Museum official website",
-          "accessedAt": "2026-12-19"
-        }
-      ],
-      "admission": [
-        {
-          "type": "official",
-          "url": "https://www.mhi.com/expertise/museum/minatomirai",
-          "title": "Mitsubishi Minatomirai Industrial Museum official website",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84%E6%8A%80%E8%A1%93%E9%A4%A8",
-          "title": "Japanese Wikipedia: 三菱みなとみらい技術館",
-          "accessedAt": "2026-12-19"
-        },
-        {
-          "type": "wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Mitsubishi_Minatomirai_Industrial_Museum",
-          "title": "English Wikipedia: Mitsubishi Minatomirai Industrial Museum",
           "accessedAt": "2026-12-19"
         }
       ],
