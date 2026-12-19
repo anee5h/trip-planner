@@ -96853,6 +96853,431 @@
           ]
         }
       ]
+    },
+    {
+      "id": "jev-season-fit-horikiri-rakuten",
+      "sequence": 49,
+      "date": "2026-12-19",
+      "title": "Correct season vectors for Horikiri Iris Garden and Rakuten Mobile Park Miyagi",
+      "baseCommit": "87e4d9f12099be1bd798717201f903b7d38812b9",
+      "pr": {
+        "label": "Jev season-fit corrections",
+        "status": "Open",
+        "url": null
+      },
+      "reason": "A read-only audit that asked TypeSafe's Jev model to score seasonal fit from each place's text flagged these two records, and a manual check against sources confirmed the catalogue was wrong. Horikiri Iris Garden scored autumn 9.1 and winter 7.1 although the iris festival peaks in early to mid June, so the vector now peaks in summer with bestMonths [6]. Rakuten Mobile Park Miyagi scored winter 9.1 although professional baseball plays from late March to October with no games from November to January, so winter drops to 2 and bestMonths becomes April to October. Both vectors are marked manual with low confidence because off-season values remain editorial estimates. Only these two records were changed; other Jev flags were left alone as ambiguous or false positives. checkedAt is left at each record's last full check (Horikiri 2026-12-18, Rakuten 2026-08-11) because only the season fields were re-checked, and the source access dates are recorded on the sources.",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details",
+          "npm run derive:destination-models -- --check",
+          "npm run check:catalog-ci",
+          "npm run audit:kai-306"
+        ],
+        "manual": [
+          "Read the GO TOKYO Horikiri Iris Garden page on 2026-12-19: irises peak in early to mid June, festival held then, garden free.",
+          "Read a third-party Japan baseball guide on 2026-12-19: 2027 regular season opens 26 March, PL ends 30 September, playoffs run to late October, no professional baseball November to January. An NPB or club schedule page was not fetched, so the exact months are an approximation."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gotokyo.org/en/spot/860/",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "url": "https://watabi.org/en/articles/japan-baseball-guide",
+          "checkedOn": "2026-12-19"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "14fe9011d9829344c54abad5807bff0ab22aa17c9c1c56728f05bc23dcc39448",
+      "afterCanonicalSha256": "351a7035a675abb2fbf90d2ec7997002a01b67785082896aabbf85e6f7a58030",
+      "records": [
+        {
+          "id": "horikiri-irish-garden",
+          "changes": [
+            {
+              "path": ["season", "spring"],
+              "beforePresent": true,
+              "before": 9.1,
+              "afterPresent": true,
+              "after": 5
+            },
+            {
+              "path": ["season", "summer"],
+              "beforePresent": true,
+              "before": 7.9,
+              "afterPresent": true,
+              "after": 10
+            },
+            {
+              "path": ["season", "autumn"],
+              "beforePresent": true,
+              "before": 9.1,
+              "afterPresent": true,
+              "after": 4
+            },
+            {
+              "path": ["season", "winter"],
+              "beforePresent": true,
+              "before": 7.1,
+              "afterPresent": true,
+              "after": 3
+            },
+            {
+              "path": ["bestMonths"],
+              "beforePresent": true,
+              "before": [3, 4, 5, 10, 11],
+              "afterPresent": true,
+              "after": [6]
+            },
+            {
+              "path": ["bestSeason"],
+              "beforePresent": true,
+              "before": "Spring & Autumn",
+              "afterPresent": true,
+              "after": "Summer"
+            },
+            {
+              "path": ["seasonMetadata", "basis"],
+              "beforePresent": true,
+              "before": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits.",
+              "afterPresent": true,
+              "after": "Iris festival peaks in early to mid June; the garden is free and open year-round but the draw is the June bloom. Replaces template-style foliage-led vector; low confidence for the off-season values."
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+                  "title": "Horikiri Iris Garden official website",
+                  "accessedAt": "2026-12-18"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
+                  "title": "Japanese Wikipedia: 堀切菖蒲園",
+                  "accessedAt": "2026-12-18"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+                  "title": "Horikiri Iris Garden official website",
+                  "accessedAt": "2026-12-18"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
+                  "title": "Japanese Wikipedia: 堀切菖蒲園",
+                  "accessedAt": "2026-12-18"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.gotokyo.org/en/spot/860/",
+                  "title": "GO TOKYO: Horikiri Iris Garden (irises peak early to mid June, festival)",
+                  "accessedAt": "2026-12-19"
+                }
+              ],
+              "beforeParentKeys": [
+                "lifecycle",
+                "reviewedAt",
+                "reviewedBy",
+                "checkedAt",
+                "freshness",
+                "changeSummary",
+                "sources",
+                "fieldSources"
+              ],
+              "afterParentKeys": [
+                "lifecycle",
+                "reviewedAt",
+                "reviewedBy",
+                "checkedAt",
+                "freshness",
+                "changeSummary",
+                "sources",
+                "fieldSources",
+                "changes"
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-12-19",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Jev audit follow-up: season and bestMonths now follow the June iris peak instead of autumn foliage; reviewer sign-off pending.",
+                  "method": "assisted"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rakuten-mobile-park-miyagi",
+          "changes": [
+            {
+              "path": ["season", "spring"],
+              "beforePresent": true,
+              "before": 8.4,
+              "afterPresent": true,
+              "after": 7
+            },
+            {
+              "path": ["season", "summer"],
+              "beforePresent": true,
+              "before": 8.1,
+              "afterPresent": true,
+              "after": 9
+            },
+            {
+              "path": ["season", "autumn"],
+              "beforePresent": true,
+              "before": 7.8,
+              "afterPresent": true,
+              "after": 8
+            },
+            {
+              "path": ["season", "winter"],
+              "beforePresent": true,
+              "before": 9.1,
+              "afterPresent": true,
+              "after": 2
+            },
+            {
+              "path": ["bestMonths"],
+              "beforePresent": true,
+              "before": [3, 4, 5, 9, 10, 11],
+              "afterPresent": true,
+              "after": [4, 5, 6, 7, 8, 9, 10],
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "areaId",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "businessHours",
+                "municipalityId",
+                "durationMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "areaId",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "businessHours",
+                "municipalityId",
+                "durationMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "bestSeason",
+                "seasonMetadata"
+              ]
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Rakuten_Mobile_Saikyo_Park_Miyagi",
+                  "title": "Rakuten Mobile Saikyo Park Miyagi",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.rakuteneagles.jp/stadium/",
+                  "title": "Official website for Rakuten Mobile Park Miyagi",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Rakuten_Mobile_Saikyo_Park_Miyagi",
+                  "title": "Rakuten Mobile Saikyo Park Miyagi",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.rakuteneagles.jp/stadium/",
+                  "title": "Official website for Rakuten Mobile Park Miyagi",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "manual",
+                  "url": "https://watabi.org/en/articles/japan-baseball-guide",
+                  "title": "Japan baseball guide: NPB season dates and winter break",
+                  "accessedAt": "2026-12-19"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "changedAt": "2026-07-29",
+                  "changedBy": "TabiMap editorial",
+                  "summary": "Added bilingual source-backed city POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-07-29",
+                  "changedBy": "TabiMap data audit",
+                  "summary": "Canonicalized type, localized categories, budgets, ratings, and transport semantics",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-08-11",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "KAI-57 existing-data audit correction",
+                  "method": "assisted"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-07-29",
+                  "changedBy": "TabiMap editorial",
+                  "summary": "Added bilingual source-backed city POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-07-29",
+                  "changedBy": "TabiMap data audit",
+                  "summary": "Canonicalized type, localized categories, budgets, ratings, and transport semantics",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-08-11",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "KAI-57 existing-data audit correction",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-12-19",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Jev audit follow-up: winter score and bestMonths now reflect the NPB season; reviewer sign-off pending.",
+                  "method": "assisted"
+                }
+              ]
+            },
+            {
+              "path": ["bestSeason"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "Summer"
+            },
+            {
+              "path": ["seasonMetadata"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "method": "manual",
+                "modelVersion": "season-model-v1",
+                "confidence": "low",
+                "basis": "Stadium visits follow the NPB schedule: regular season roughly late March to early October, playoffs to late October, no professional baseball November to January. Replaces unsourced template vector; low confidence for exact values."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }
