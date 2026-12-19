@@ -80,14 +80,6 @@
     "weekend": 7,
     "holiday": 7
   },
-  "season": {
-    "spring": 8.6,
-    "summer": 8.4,
-    "autumn": 8.2,
-    "winter": 5
-  },
-  "bestMonths": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-  "bestSeason": "Spring & Summer",
   "weatherDependence": "moderate",
   "reservation": "No reservation required",
   "parking": "Free parking near the wharf",
@@ -210,5 +202,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

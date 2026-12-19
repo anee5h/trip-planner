@@ -60,14 +60,6 @@
     "uniqueness": 8.4
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9,
-    "summer": 7.8,
-    "autumn": 8.8,
-    "winter": 7.6
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "moderate",
   "reservation": "None required",
   "parking": "Parking available; the city listing links to the garden's official website",
@@ -197,5 +189,11 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.city.marugame.lg.jp/page/3065.html",
     "verifiedAt": "2026-09-05"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

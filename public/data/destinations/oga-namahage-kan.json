@@ -75,14 +75,6 @@
     "autumn": 8.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.4,
-    "summer": 8,
-    "autumn": 8.6,
-    "winter": 9
-  },
-  "bestMonths": [1, 2, 3, 5, 8, 10, 11, 12],
-  "bestSeason": "Winter & Autumn",
   "weatherDependence": "low",
   "reservation": "Reservations advised on holidays",
   "parking": "Free parking on site",
@@ -206,5 +198,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

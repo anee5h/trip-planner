@@ -75,14 +75,6 @@
     "autumn": 8.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.4,
-    "summer": 8,
-    "autumn": 8.6,
-    "winter": 8.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
-  "bestSeason": "All Year",
   "weatherDependence": "low",
   "reservation": "No reservation required",
   "parking": "Pay parking nearby",
@@ -220,5 +212,11 @@
       "sourceUrl": "https://www.gakushubunka.jp/bunsyokan/access/",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

@@ -2752,20 +2752,6 @@
       "accessibility": 7.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 8.7,
-      "autumn": 7.6,
-      "winter": 8.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -2891,6 +2877,12 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -15341,20 +15333,6 @@
       "accessibility": 7.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8,
-      "summer": 6.9,
-      "autumn": 9.2,
-      "winter": 8.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -15496,6 +15474,12 @@
       ],
       "walkingEvidence": "Official Sapporo tourism access page: JR Sapporo Station to the Former Hokkaido Government Office, approximately 8 minutes on foot.",
       "walkingMinutes": 8
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -27921,20 +27905,6 @@
       "accessibility": 6.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.9,
-      "summer": 7,
-      "autumn": 7.1,
-      "winter": 7.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -28093,6 +28063,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -28183,20 +28159,6 @@
       "accessibility": 8.1
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 6.5,
-      "autumn": 7.4,
-      "winter": 8.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -28325,6 +28287,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -28698,20 +28666,6 @@
       "accessibility": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.3,
-      "summer": 9.2,
-      "autumn": 7.7,
-      "winter": 6.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -28840,6 +28794,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -34487,17 +34447,6 @@
       "accessibility": 7.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.6,
-      "summer": 9.1,
-      "autumn": 6.4,
-      "winter": 8.9
-    },
-    "bestMonths": [
-      6,
-      7,
-      8
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -34603,6 +34552,12 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -52655,20 +52610,6 @@
       "accessibility": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.7,
-      "summer": 9.4,
-      "autumn": 7.7,
-      "winter": 9.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -52811,6 +52752,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -58669,20 +58616,6 @@
       "accessibility": 6.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.4,
-      "summer": 8.5,
-      "autumn": 6.2,
-      "winter": 9.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -58840,6 +58773,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -61825,20 +61764,6 @@
       "accessibility": 8.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 9.1,
-      "autumn": 9.2,
-      "winter": 9.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -61968,6 +61893,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -62059,20 +61990,6 @@
       "accessibility": 7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.1,
-      "summer": 7.6,
-      "autumn": 8.7,
-      "winter": 6.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -62202,6 +62119,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -66825,20 +66748,6 @@
       "accessibility": 9.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7,
-      "summer": 8.1,
-      "autumn": 9.2,
-      "winter": 8.7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -66979,6 +66888,12 @@
       ],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -70218,20 +70133,6 @@
       "accessibility": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.1,
-      "summer": 8.8,
-      "autumn": 8.5,
-      "winter": 8.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -70374,6 +70275,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -75082,20 +74989,6 @@
       "accessibility": 8.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 9.3,
-      "autumn": 8.6,
-      "winter": 6.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -75223,6 +75116,12 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -75313,20 +75212,6 @@
       "accessibility": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.7,
-      "summer": 6.6,
-      "autumn": 9.5,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -75464,6 +75349,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -75560,20 +75451,6 @@
       "accessibility": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.9,
-      "summer": 8.6,
-      "autumn": 6.9,
-      "winter": 8.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -75703,6 +75580,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -81390,20 +81273,6 @@
       "accessibility": 7.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 6.3,
-      "autumn": 7.4,
-      "winter": 6.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -81539,6 +81408,12 @@
       "detail": "Official access was reviewed and establishes the required Sapporo Station → Sapporo Beer Garden bus or Sapporo Station → Naebo rail topology, but a current route-specific ordinary-adult fare was not retained. This is a fare evidence gap, not a retrieval failure.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -81786,20 +81661,6 @@
       "accessibility": 8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.5,
-      "summer": 8.6,
-      "autumn": 6.3,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Check the official website before visiting.",
     "parking": "Check local parking and public transport guidance.",
@@ -81940,6 +81801,12 @@
       ],
       "walkingEvidence": "Official Sapporo Clock Tower access page: JR Sapporo Station via the underground pedestrian walkway toward Odori, approximately 10 minutes to Exit 9.",
       "walkingMinutes": 10
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -82030,20 +81897,6 @@
       "accessibility": 8.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.9,
-      "summer": 7.8,
-      "autumn": 8.5,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Check the official website before visiting.",
     "parking": "Check local parking and public transport guidance.",
@@ -82177,6 +82030,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.tv-tower.co.jp/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -82520,20 +82379,6 @@
       "accessibility": 7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.1,
-      "summer": 7.4,
-      "autumn": 6.7,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -82678,6 +82523,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -82948,20 +82799,6 @@
       "accessibility": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.3,
-      "summer": 8.2,
-      "autumn": 7.1,
-      "winter": 9.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -83097,6 +82934,12 @@
       ],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -83597,20 +83440,6 @@
       "accessibility": 7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.7,
-      "summer": 6.4,
-      "autumn": 9.5,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -83741,6 +83570,12 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -83835,20 +83670,6 @@
       "accessibility": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.1,
-      "summer": 8.8,
-      "autumn": 8.5,
-      "winter": 6.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -83960,6 +83781,12 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -84052,20 +83879,6 @@
       "accessibility": 6.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.5,
-      "summer": 7,
-      "autumn": 8.1,
-      "winter": 9.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -84197,6 +84010,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.uminomori.jp/umino/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -89818,20 +89637,6 @@
       "accessibility": 8.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 7.9,
-      "autumn": 8.6,
-      "winter": 7.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -89968,6 +89773,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -92542,20 +92353,6 @@
       "accessibility": 6.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.3,
-      "summer": 7,
-      "autumn": 9.1,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -92684,6 +92481,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -96378,20 +96181,6 @@
       "accessibility": 6.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.2,
-      "summer": 7.3,
-      "autumn": 8.4,
-      "winter": 9.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -96521,6 +96310,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -96612,20 +96407,6 @@
       "accessibility": 8.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.3,
-      "summer": 8.4,
-      "autumn": 8.5,
-      "winter": 8.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -96769,6 +96550,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -100377,20 +100164,6 @@
       "accessibility": 7.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 9.5,
-      "autumn": 8.6,
-      "winter": 9.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -100532,6 +100305,12 @@
       "basis": "Meitetsu Nagoya → Sako is ¥180 ordinary adult one-way; the museum's official access page places the museum three minutes on foot from Sako Station.",
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -109434,20 +109213,6 @@
       "accessibility": 7.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.9,
-      "summer": 7.8,
-      "autumn": 7.1,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -109573,6 +109338,12 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -147804,21 +147575,6 @@
       "uniqueness": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.4,
-      "summer": 7.6,
-      "autumn": 9.2,
-      "winter": 8.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Paid parking available near the garden",
@@ -147960,6 +147716,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -148041,21 +147803,6 @@
       "uniqueness": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 7.4,
-      "autumn": 8.6,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Paid parking available at the east gate area",
@@ -148187,7 +147934,13 @@
         "sourceUrl": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "yashima-takamatsu",
@@ -148264,21 +148017,6 @@
       "uniqueness": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8.2,
-      "autumn": 9.2,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "reservation": "None required",
     "parking": "Paid parking near the summit shuttle bus stops",
@@ -148413,6 +148151,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -148490,21 +148234,6 @@
       "uniqueness": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 7.6,
-      "autumn": 9,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Free parking available",
@@ -148648,6 +148377,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -148725,21 +148460,6 @@
       "uniqueness": 8.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 7.6,
-      "autumn": 8.6,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "Check local parking guidance",
@@ -148883,7 +148603,13 @@
         "sourceUrl": "https://www.city.takamatsu.kagawa.jp/museum/takamatsu/index.html?site=pcz",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "ishite-ji-ehime",
@@ -148960,21 +148686,6 @@
       "uniqueness": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 7.6,
-      "autumn": 8.8,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Check local parking guidance",
@@ -149103,6 +148814,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -149180,21 +148897,6 @@
       "uniqueness": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 7.8,
-      "autumn": 8.4,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "About 20 parking spaces; public transport recommended",
@@ -149324,6 +149026,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -149400,21 +149108,6 @@
       "uniqueness": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8.2,
-      "autumn": 8.4,
-      "winter": 8.8
-    },
-    "bestMonths": [
-      10,
-      11,
-      12,
-      1,
-      2,
-      3
-    ],
-    "bestSeason": "Winter",
     "weatherDependence": "low",
     "reservation": "Not required for first-floor bath; private rooms reserve in advance",
     "parking": "Check local parking guidance",
@@ -149530,6 +149223,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -149607,21 +149306,6 @@
       "uniqueness": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8,
-      "autumn": 8.4,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "Not required (no reservations; capacity 36)",
     "parking": "Public transport recommended",
@@ -149750,6 +149434,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -149827,21 +149517,6 @@
       "uniqueness": 7.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 7.8,
-      "autumn": 8.2,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "Public transport recommended",
@@ -149970,6 +149645,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -150052,21 +149733,6 @@
       "uniqueness": 8.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 7.6,
-      "autumn": 8.6,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Check local parking guidance",
@@ -150201,6 +149867,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -150278,21 +149950,6 @@
       "uniqueness": 8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 7.6,
-      "autumn": 8.4,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "No parking at the museum; Kencho Nishi parking offers two hours free, with nearby paid lots",
@@ -150430,7 +150087,13 @@
         "sourceUrl": "https://www.ehime-art.jp/guide/",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "awa-odori-kaikan",
@@ -150507,21 +150170,6 @@
       "uniqueness": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8.8,
-      "autumn": 8.4,
-      "winter": 8
-    },
-    "bestMonths": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Summer",
     "weatherDependence": "low",
     "reservation": "Advance booking recommended for performance seats; day and evening schedules vary",
     "parking": "Paid parking available in the area",
@@ -150660,7 +150308,13 @@
         "sourceUrl": "https://www.awaodori-kaikan.jp/",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "bizan-ropeway-tokushima",
@@ -150737,21 +150391,6 @@
       "uniqueness": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8.6,
-      "autumn": 9,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Check local parking guidance",
@@ -150892,6 +150531,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.city.tokushima.tokushima.jp/multilingual/english_portal/tourism_culture/mt_bizan/ropeway.html",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -150969,21 +150614,6 @@
       "uniqueness": 8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 7.6,
-      "autumn": 8.2,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "Free parking at the cultural forest park",
@@ -151121,7 +150751,13 @@
         "sourceUrl": "https://art.bunmori.tokushima.jp/info/index_en.html",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "uzu-no-michi-naruto",
@@ -151198,21 +150834,6 @@
       "uniqueness": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8.2,
-      "autumn": 9,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Paid parking at Naruto Park",
@@ -151346,6 +150967,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.uzunomichi.jp/usage-guide-uzu-no-michi/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -151423,21 +151050,6 @@
       "uniqueness": 9.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8.4,
-      "autumn": 9,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "reservation": "WONDER NARUTO requires no reservation; AQUA EDDY requires advance reservation",
     "parking": "Paid parking at Naruto Park Kameura port",
@@ -151553,6 +151165,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -151879,21 +151497,6 @@
       "uniqueness": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 7.8,
-      "autumn": 8.2,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "Free parking shared with Roadside Station Dai-san no Sato; about 100 spaces",
@@ -152037,7 +151640,13 @@
         "sourceUrl": "https://doitsukan.com/",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "ryozen-ji-naruto",
@@ -152114,21 +151723,6 @@
       "uniqueness": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Check local parking guidance",
@@ -152262,6 +151856,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -152339,21 +151939,6 @@
       "uniqueness": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8.4,
-      "autumn": 9,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Paid parking available",
@@ -152482,6 +152067,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -152559,27 +152150,6 @@
       "uniqueness": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 8.6,
-      "autumn": 8.6,
-      "winter": 8.4
-    },
-    "bestMonths": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "Check local parking guidance",
@@ -152698,6 +152268,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.hirome.co.jp/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -152775,21 +152351,6 @@
       "uniqueness": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8,
-      "autumn": 8.4,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "Free on-site parking for 42 cars; bus parking is prioritized by advance reservation; fallback Katsurahama parking is paid",
@@ -152906,6 +152467,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -152983,21 +152550,6 @@
       "uniqueness": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Check local parking guidance",
@@ -153133,6 +152685,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -153210,21 +152768,6 @@
       "uniqueness": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.2,
-      "summer": 8.6,
-      "autumn": 8.8,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Paid parking available; admission is normally 850 yen but special exhibitions can change the fee",
@@ -153372,6 +152915,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.makino.or.jp/multilingual/?lang=en",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -153449,21 +152998,6 @@
       "uniqueness": 7.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 7.8,
-      "autumn": 8.2,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "Public transport recommended",
@@ -153578,6 +153112,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -153655,21 +153195,6 @@
       "uniqueness": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Parking available; the city listing links to the garden's official website",
@@ -153809,6 +153334,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.city.marugame.lg.jp/page/3065.html",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -153886,21 +153417,6 @@
       "uniqueness": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 7.8,
-      "autumn": 8.2,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "Museum admission is free; fan-making experience has a separate fee—check current availability",
     "parking": "15 parking spaces; large buses should contact the museum in advance",
@@ -154030,6 +153546,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -154107,21 +153629,6 @@
       "uniqueness": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8.6,
-      "autumn": 9.2,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "reservation": "Check current operation before travel; weather can suspend the boat",
     "parking": "Paid parking near the boat dock",
@@ -154250,6 +153757,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -154327,21 +153840,6 @@
       "uniqueness": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8,
-      "autumn": 9.4,
-      "winter": 7.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "reservation": "None required",
     "parking": "Limited roadside parking; drive carefully",
@@ -154462,6 +153960,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -154539,20 +154043,6 @@
       "uniqueness": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8.8,
-      "autumn": 8.6,
-      "winter": 5.4
-    },
-    "bestMonths": [
-      6,
-      7,
-      8,
-      9,
-      10
-    ],
-    "bestSeason": "Summer",
     "weatherDependence": "high",
     "reservation": "None required",
     "parking": "Paid parking at Minokoshi trailhead",
@@ -154687,6 +154177,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -154764,21 +154260,6 @@
       "uniqueness": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 7.8,
-      "autumn": 8.4,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "None required",
     "parking": "Parking for about 15 cars and four buses is available; check current access guidance",
@@ -154916,7 +154397,13 @@
         "sourceUrl": "https://www.city.uwajima.ehime.jp/site/datehaku-top/datehaku-riyou.html",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "warei-taisha-shrine",
@@ -154993,21 +154480,6 @@
       "uniqueness": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8,
-      "autumn": 8.8,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Parking for about 60 cars is listed by the Ehime Shrine Association",
@@ -155136,6 +154608,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -155213,22 +154691,6 @@
       "uniqueness": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8
-    },
-    "bestMonths": [
-      2,
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Limited on-site parking; check the official access guidance",
@@ -155376,7 +154838,13 @@
         "sourceUrl": "https://www.iyokannet.jp/spot/662",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "miyoshi-city",
@@ -162874,20 +162342,6 @@
       "autumn": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8,
-      "autumn": 9.2,
-      "winter": 8.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "No private parking; use Matsushima-Kaigan Station (10 min walk)",
@@ -162999,6 +162453,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -163085,20 +162545,6 @@
       "autumn": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8.4,
-      "autumn": 9,
-      "winter": 8.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "No parking; 7 min walk from Matsushima-Kaigan Station",
@@ -163215,6 +162661,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -163301,20 +162753,6 @@
       "autumn": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8,
-      "autumn": 9,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "No parking; across from Godaido on Route 45",
@@ -163432,6 +162870,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -163515,20 +162959,6 @@
       "autumn": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8,
-      "autumn": 9.2,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "No parking; 10 min walk from Matsushima-Kaigan Station past the cruise pier",
@@ -163654,6 +163084,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -163739,20 +163175,6 @@
       "autumn": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8,
-      "autumn": 9,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "No parking; 6 min walk from Matsushima-Kaigan Station near Namiuchihama",
@@ -163884,6 +163306,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -163970,20 +163398,6 @@
       "autumn": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 7.8,
-      "autumn": 9.2,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "No parking; 5 min walk west of Zuigan-ji",
@@ -164095,6 +163509,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -164181,21 +163601,6 @@
       "autumn": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8.6,
-      "autumn": 9,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "reservation": "No reservation needed (online discount available)",
     "parking": "Departs Chuo Pier; pay parking nearby",
@@ -164306,6 +163711,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -164391,20 +163802,6 @@
       "autumn": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.2,
-      "summer": 7.8,
-      "autumn": 9,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Spring",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Roadside parking available; 5 min by car from the station area",
@@ -164536,6 +163933,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -164891,21 +164294,6 @@
       "autumn": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8,
-      "summer": 8.2,
-      "autumn": 9,
-      "winter": 8.6
-    },
-    "bestMonths": [
-      2,
-      3,
-      7,
-      8,
-      9,
-      10
-    ],
-    "bestSeason": "Autumn & Winter",
     "weatherDependence": "high",
     "reservation": "No reservation required",
     "parking": "Free parking at the base station",
@@ -165045,6 +164433,12 @@
       "detail": "Canonical arrival Shin-Aomori Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -165129,21 +164523,6 @@
       "autumn": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8,
-      "summer": 8.4,
-      "autumn": 8.4,
-      "winter": 8.2
-    },
-    "bestMonths": [
-      4,
-      5,
-      6,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "moderate",
     "reservation": "No reservation required for the district",
     "parking": "Pay parking in the town",
@@ -165268,6 +164647,12 @@
       "detail": "Canonical arrival Shin-Aomori Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -165354,22 +164739,6 @@
       "autumn": 8.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8,
-      "autumn": 8,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      9,
-      10
-    ],
-    "bestSeason": "Spring",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Parking near the island approach",
@@ -165519,6 +164888,12 @@
       "method": "calculated",
       "confidence": "medium",
       "basis": "Official access evidence verifies the destination gateway/mode; the listed value is a deterministic regional fallback duration, not a personalized origin estimate or fare."
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -165610,25 +164985,6 @@
       "weekend": 7,
       "holiday": 7
     },
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.2,
-      "winter": 5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-    ],
-    "bestSeason": "Spring & Summer",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Free parking near the wharf",
@@ -165753,6 +165109,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -166139,24 +165501,6 @@
       "autumn": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 8.8,
-      "autumn": 8.4,
-      "winter": 8
-    },
-    "bestMonths": [
-      2,
-      3,
-      4,
-      5,
-      7,
-      8,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "No reservation required",
     "parking": "Free parking on site",
@@ -166288,6 +165632,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -166375,21 +165725,6 @@
       "autumn": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 9.2,
-      "winter": 6.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "No dedicated parking; use castle-area parking",
@@ -166507,6 +165842,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -166593,20 +165934,6 @@
       "autumn": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 7.8,
-      "autumn": 9,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Street parking nearby",
@@ -166751,6 +166078,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -166842,20 +166175,6 @@
       "autumn": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 9,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Parking nearby (paid)",
@@ -166980,6 +166299,12 @@
       "detail": "Canonical arrival Morioka Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -167067,21 +166392,6 @@
       "autumn": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8,
-      "autumn": 8.6,
-      "winter": 8.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "No reservation required",
     "parking": "No dedicated parking; use city-centre parking",
@@ -167207,6 +166517,12 @@
       "detail": "Canonical arrival Morioka Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -167294,21 +166610,6 @@
       "autumn": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 8,
-      "autumn": 8.4,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "moderate",
     "reservation": "No reservation required for entry; some workshops need booking",
     "parking": "Free parking on site",
@@ -167442,7 +166743,13 @@
         "sourceUrl": "https://tezukurimura.com/qanda/",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "koiwai-farm",
@@ -167530,22 +166837,6 @@
       "autumn": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8.6,
-      "autumn": 8.4,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10
-    ],
-    "bestSeason": "Spring & Summer",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Free parking on site",
@@ -167685,6 +166976,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -167779,21 +167076,6 @@
       "autumn": 9.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8,
-      "autumn": 9.4,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Pay parking near the temple",
@@ -167919,6 +167201,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -168005,21 +167293,6 @@
       "autumn": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 8,
-      "autumn": 9.2,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Pay parking at the site",
@@ -168159,6 +167432,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -168243,22 +167522,6 @@
       "autumn": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.8,
-      "winter": 8.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11,
-      12
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "moderate",
     "reservation": "No reservation required for communal baths",
     "parking": "Pay parking in the town",
@@ -168382,6 +167645,12 @@
       "detail": "Canonical arrival Fukushima Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -168469,21 +167738,6 @@
       "autumn": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8,
-      "summer": 7.8,
-      "autumn": 8.2,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "No reservation required",
     "parking": "Free parking (unavailable during large special exhibitions)",
@@ -168615,6 +167869,12 @@
       "detail": "Canonical arrival Fukushima Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -168701,23 +167961,6 @@
       "autumn": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8,
-      "autumn": 8.6,
-      "winter": 9
-    },
-    "bestMonths": [
-      1,
-      2,
-      3,
-      5,
-      8,
-      10,
-      11,
-      12
-    ],
-    "bestSeason": "Winter & Autumn",
     "weatherDependence": "low",
     "reservation": "Reservations advised on holidays",
     "parking": "Free parking on site",
@@ -168843,6 +168086,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -168930,21 +168179,6 @@
       "autumn": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 7.8,
-      "autumn": 8.4,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "No reservation required",
     "parking": "No dedicated parking; use city-centre parking",
@@ -169076,6 +168310,12 @@
       ],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -169162,21 +168402,6 @@
       "autumn": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8.2,
-      "autumn": 8.8,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Pay parking at the park",
@@ -169302,6 +168527,12 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -169388,24 +168619,6 @@
       "autumn": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8.8,
-      "autumn": 8.4,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "No dedicated parking; use downtown parking",
@@ -169516,6 +168729,12 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -169602,21 +168821,6 @@
       "autumn": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 8,
-      "autumn": 8.4,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "No reservation required",
     "parking": "Pay parking on site",
@@ -169742,6 +168946,12 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -169829,21 +169039,6 @@
       "autumn": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8,
-      "autumn": 8.6,
-      "winter": 8.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "low",
     "reservation": "No reservation required",
     "parking": "Pay parking nearby",
@@ -169983,7 +169178,13 @@
         "sourceUrl": "https://www.gakushubunka.jp/bunsyokan/access/",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kaminoyama-castle-town",
@@ -170069,22 +169270,6 @@
       "autumn": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 8,
-      "autumn": 8.8,
-      "winter": 8.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11,
-      12
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Pay parking in the town",
@@ -170242,7 +169427,13 @@
         "sourceUrl": "https://www.kaminoyama-castle.info/Original-HP/contact.html",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "aizu-bukeyashiki",
@@ -170842,21 +170033,6 @@
       "autumn": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 8,
-      "autumn": 8.6,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Parking at the base of Iimoriyama",
@@ -170996,6 +170172,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -171083,21 +170265,6 @@
       "autumn": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 8.2,
-      "autumn": 8.8,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "All Year",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Pay parking at Kura no Sato",
@@ -171236,6 +170403,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {

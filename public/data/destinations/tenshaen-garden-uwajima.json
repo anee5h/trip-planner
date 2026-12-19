@@ -60,14 +60,6 @@
     "uniqueness": 8.6
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.8,
-    "summer": 7.8,
-    "autumn": 8.6,
-    "winter": 8
-  },
-  "bestMonths": [2, 3, 4, 5, 9, 10, 11],
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "moderate",
   "reservation": "None required",
   "parking": "Limited on-site parking; check the official access guidance",
@@ -207,5 +199,11 @@
       "sourceUrl": "https://www.iyokannet.jp/spot/662",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

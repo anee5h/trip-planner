@@ -72,13 +72,6 @@
     "accessibility": 7.3
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8,
-    "summer": 6.9,
-    "autumn": 9.2,
-    "winter": 8.1
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -218,5 +211,11 @@
     "sourceUrls": ["http://www.sapporo.travel/spot/facility/akarenga/"],
     "walkingEvidence": "Official Sapporo tourism access page: JR Sapporo Station to the Former Hokkaido Government Office, approximately 8 minutes on foot.",
     "walkingMinutes": 8
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

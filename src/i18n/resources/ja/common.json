@@ -1117,6 +1117,7 @@
     }
   },
   "ui": {
+    "seasonUnknown": "季節の情報なし",
     "language": "言語を選択",
     "theme": "テーマ切替",
     "openUserMenu": "ユーザーメニュー",

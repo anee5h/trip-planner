@@ -72,13 +72,6 @@
     "accessibility": 8.2
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.9,
-    "summer": 7.8,
-    "autumn": 8.5,
-    "winter": 7.4
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Check the official website before visiting.",
   "parking": "Check local parking and public transport guidance.",
@@ -210,5 +203,11 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.tv-tower.co.jp/",
     "verifiedAt": "2026-09-05"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

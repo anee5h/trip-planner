@@ -12,6 +12,7 @@ import { useTranslation } from "react-i18next";
 
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import type { Destination } from "@/shared/types/destination";
+import { isSeasonUnknown, matchesSeasonFilter } from "./seasonFilter";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { useAuth } from "@/shared/hooks/useAuth";
 import DestinationCard from "@/features/destinations/components/DestinationCard";
@@ -726,10 +727,7 @@ export default function Destinations() {
     }
 
     if (season !== "any") {
-      result = result.filter(
-        (dest) =>
-          (dest.season?.[season as keyof Destination["season"]] ?? 0) >= 7,
-      );
+      result = result.filter((dest) => matchesSeasonFilter(dest, season));
     }
 
     // 1. Search
@@ -1960,6 +1958,9 @@ export default function Destinations() {
                                   locale,
                                 )
                               : undefined
+                          }
+                          seasonUnknown={
+                            season !== "any" && isSeasonUnknown(dest, season)
                           }
                           ferryTemporal={ferryTemporal}
                           // KAI-275: the RESOLVED transport universe. Personal-Car-only

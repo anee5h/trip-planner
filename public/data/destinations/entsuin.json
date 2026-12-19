@@ -75,14 +75,6 @@
     "autumn": 9.4
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.8,
-    "summer": 7.8,
-    "autumn": 9.2,
-    "winter": 7.8
-  },
-  "bestMonths": [3, 4, 5, 10, 11],
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "moderate",
   "reservation": "No reservation required",
   "parking": "No parking; 5 min walk west of Zuigan-ji",
@@ -192,5 +184,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

@@ -147,6 +147,8 @@ interface DestinationCardProps {
   overnightSummary?: OvernightCardSummary;
   /** One-line forecast/seasonal condition label for the planned date. */
   conditionLabel?: string;
+  /** The active season filter has no season data for this place. */
+  seasonUnknown?: boolean;
   /** Selected travel date for date-aware transport metadata. */
   ferryTemporal?: FerryTemporalContext;
   /** Selected calendar date for admission pricing. */
@@ -186,6 +188,7 @@ function DestinationCard({
   availableTimeHours,
   overnightSummary,
   conditionLabel,
+  seasonUnknown,
   ferryTemporal,
   visitDate,
   childCount,
@@ -1272,6 +1275,14 @@ function DestinationCard({
                         className="mb-1.5 break-words text-[10px] font-semibold leading-snug text-emerald-700 dark:text-emerald-300"
                       >
                         {conditionLabel}
+                      </p>
+                    )}
+                    {seasonUnknown && (
+                      <p
+                        data-testid="destination-card-season-unknown"
+                        className="mb-1.5 text-[10px] font-semibold leading-snug text-slate-500 dark:text-slate-400"
+                      >
+                        {t("ui.seasonUnknown")}
                       </p>
                     )}
                     {!virtualGroup && !wardGroup && explicitTravelDate && (

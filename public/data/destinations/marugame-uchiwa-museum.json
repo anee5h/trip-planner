@@ -60,14 +60,6 @@
     "uniqueness": 8.4
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.2,
-    "summer": 7.8,
-    "autumn": 8.2,
-    "winter": 7.8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
-  "bestSeason": "All Year",
   "weatherDependence": "low",
   "reservation": "Museum admission is free; fan-making experience has a separate fee—check current availability",
   "parking": "15 parking spaces; large buses should contact the museum in advance",
@@ -187,5 +179,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

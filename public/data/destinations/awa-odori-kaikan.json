@@ -60,14 +60,6 @@
     "uniqueness": 9.2
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.4,
-    "summer": 8.8,
-    "autumn": 8.4,
-    "winter": 8
-  },
-  "bestMonths": [6, 7, 8, 9, 10, 11],
-  "bestSeason": "Summer",
   "weatherDependence": "low",
   "reservation": "Advance booking recommended for performance seats; day and evening schedules vary",
   "parking": "Paid parking available in the area",
@@ -196,5 +188,11 @@
       "sourceUrl": "https://www.awaodori-kaikan.jp/",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

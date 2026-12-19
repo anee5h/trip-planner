@@ -65,14 +65,6 @@
     "uniqueness": 8.6
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.8,
-    "summer": 7.4,
-    "autumn": 8.6,
-    "winter": 7.8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "moderate",
   "reservation": "None required",
   "parking": "Paid parking available at the east gate area",
@@ -196,5 +188,11 @@
       "sourceUrl": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

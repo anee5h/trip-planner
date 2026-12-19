@@ -4258,3 +4258,389 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yokohama-bay-side-marina
 
 - Changed paths: `(whole destination record)`.
+
+## 51. Remove hash-era template season vectors from 94 in_review records (batch 1)
+
+- Date: 2026-12-19.
+- Reason: These 94 in_review records carried fractional season values with no seasonMetadata and the default bestMonths, the signature of the hash-era template that season-model-v1 was meant to neutralize. They had no source, and a Jev season-fit audit showed they disagree with place text. Their season, bestMonths and bestSeason are removed and seasonMetadata is set to method unknown, so ranking treats season as neutral and the Explore season filter lists them as season unknown. The remaining 132 template records (published and verified) are left for later batches.
+- Related PR: [PR #810](https://github.com/anee5h/trip-planner/pull/810) (Open).
+- Canonical SHA-256: `c3368237f4fe` → `a931730a0052`.
+- Revert: no.
+
+- Sources: none.
+
+### akita-museum-of-art
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### aoba-castle-museum
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### asamushi-onsen
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### awa-odori-kaikan
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### bank-of-iwate-red-brick
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### bansuiso-matsuyama
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### bizan-ropeway-tokushima
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### botchan-train-matsuyama
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### chikurin-ji-kochi
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### dogo-haikara-dori
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### dogo-onsen-annex-asuka-no-yu
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### ehime-art-museum
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### entsuin
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### former-hokkaido-government-office
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### fujita-memorial-garden
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### fukushima-prefectural-museum-of-art
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### fukuurajima
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### godaido
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### harimaya-bridge-kochi
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### hirome-market-kochi
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### hirosaki-neputa-mura
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### hokkaido-jingu
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### hokkaido-museum-of-modern-art
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### honmaru-palace
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### iizaka-onsen
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### ishite-ji-ehime
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### iwate-park-morioka-castle-ruins
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### jozenji-dori
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### kabushima-shrine
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### kaminoyama-castle-town
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### kanrantei
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### katsurahama-beach
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### kitakata-kura-district
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### koiwai-farm
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### makino-botanical-garden
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### marugame-uchiwa-museum
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### maruyama-park
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### matsushima-bay-cruise
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### morioka-handiworks-square
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### motsu-ji
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### mount-hakkoda-ropeway
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### mount-moiwa
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### mount-tsurugi-miyoshi
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### nagoya-city-art-museum
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### nagoya-city-science-museum
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### nakazu-banshoen-marugame
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### naruto-german-house
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### nijo-market
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### oboke-koboke-gorge
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### ochiai-folk-village
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### odori-park
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### oga-namahage-kan
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### osaki-hachimangu
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### oshima
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### osu-kannon
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### osu-shopping-district
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### ritsurin-garden
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### ryozen-ji-naruto
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### saigyo-modoshi-no-matsu
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### saisho-in
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### sakamoto-ryoma-memorial-museum
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### sapporo-beer-museum
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### sapporo-clock-tower
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### sapporo-tv-tower
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### sazae-do
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### scmaglev-and-railway-park
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### sendai-asaichi-morning-market
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### sendai-city-museum
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### sendai-daikannon
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### sendai-ichibancho
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### sendai-mediatheque
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### sendai-umino-mori-aquarium
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### sendai-yagiyama-zoo
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### shikoku-mura
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### susukino
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### takamatsu-art-museum
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### takamatsu-castle-tamamo
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### takkoku-no-iwa
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### tanukikoji-shopping-street
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### tatehana-wharf-morning-market
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### tenshaen-garden-uwajima
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### tokugawa-art-museum
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### tokugawa-garden
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### tokushima-modern-art-museum
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### toyota-commemorative-museum-of-industry-and-technology
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
+
+### uwajima-date-museum
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### uzu-no-michi-naruto
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### uzushio-cruise-naruto
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### warei-taisha-shrine
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### yamagata-bunshokan
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### yashima-takamatsu
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### yuzuki-castle-ruins-matsuyama
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### zuigan-ji
+
+- Changed paths: `season`, `bestMonths`, `bestSeason`, `seasonMetadata`.
+
+### zuihoden
+
+- Changed paths: `season`, `bestMonths`, `seasonMetadata`.
