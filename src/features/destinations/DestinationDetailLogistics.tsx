@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
   type AdmissionPriceSelection,
@@ -60,6 +61,9 @@ function WeatherIcon({ type }: { type: string }) {
 }
 
 interface DestinationDetailPlanTripProps {
+  selectedStopIds?: readonly string[];
+  budgetHost?: HTMLDivElement | null;
+  onReviewTravel?: () => void;
   isHub: boolean;
   locale: AppLocale;
   destination: Destination;
@@ -93,6 +97,9 @@ interface DestinationDetailPlanTripProps {
 }
 
 export function DestinationDetailPlanTrip({
+  selectedStopIds,
+  budgetHost,
+  onReviewTravel,
   isHub,
   locale,
   destination,
@@ -147,6 +154,9 @@ export function DestinationDetailPlanTrip({
 
           {/* Progressive Planning Section */}
           <DestinationPlanningSection
+            selectedStopIds={selectedStopIds}
+            budgetHost={budgetHost}
+            onReviewTravel={onReviewTravel}
             destination={destination}
             locale={locale}
             partySize={partySize}
@@ -220,6 +230,7 @@ export function DestinationDetailPlanTrip({
 }
 
 interface DestinationDetailBeforeYouGoProps {
+  originLabel?: string;
   tripSummary: React.ReactNode;
   locale: AppLocale;
   copy: DetailCopy;
@@ -255,6 +266,7 @@ interface DestinationDetailBeforeYouGoProps {
 }
 
 export function DestinationDetailBeforeYouGo({
+  originLabel,
   tripSummary,
   locale,
   copy,
@@ -288,6 +300,9 @@ export function DestinationDetailBeforeYouGo({
   forecast,
   activeTravelDate,
 }: DestinationDetailBeforeYouGoProps) {
+  const [compareRoutes, setCompareRoutes] = useState(false);
+  const comparing =
+    compareRoutes && availableModes.length > 1 && !sameOriginAnchorDestination;
   const carSelected =
     selectedTransport === "car" || selectedTransport === "my_car";
   const activeRowMode =
@@ -295,7 +310,7 @@ export function DestinationDetailBeforeYouGo({
       ? selectedTransport
       : null;
   const showModeRow = (mode: string) =>
-    isModeVisible(mode) && activeRowMode === mode;
+    isModeVisible(mode) && (activeRowMode === mode || comparing);
   const hasVisibleSelectedMode =
     (activeRowMode === "flight" &&
       showModeRow("flight") &&
@@ -314,8 +329,10 @@ export function DestinationDetailBeforeYouGo({
         })
       : null;
   const modeRowClass = (mode: string) =>
-    `flex items-center justify-between gap-3 rounded-control px-3 py-4 text-sm transition-colors ${
-      selectedTransport === mode ? "bg-emerald-50 dark:bg-emerald-950/60" : ""
+    `flex items-center justify-between gap-3 rounded-control border-l-[3px] px-3 py-4 text-sm transition-colors ${
+      selectedTransport === mode
+        ? "border-l-emerald-500 bg-emerald-50 dark:bg-slate-900"
+        : "border-l-transparent"
     }`;
   const reservationText =
     locale === "ja"
@@ -343,7 +360,7 @@ export function DestinationDetailBeforeYouGo({
           </h2>
         </div>
         <div className="space-y-6">
-          <div className="grid items-start gap-7 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
+          <div className="grid items-start gap-7 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:gap-10">
             <div className="min-w-0">
               <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
@@ -359,7 +376,7 @@ export function DestinationDetailBeforeYouGo({
                     availableModes.some(
                       (mode) => mode === "car" || mode === "my_car",
                     )) && (
-                    <div className="inline-flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/80">
+                    <div className="inline-flex flex-wrap gap-1 rounded-control bg-slate-100 p-1 dark:bg-slate-800/80">
                       {availableModes.map((mode) => {
                         const names: Record<string, string> = {
                           train: locale === "ja" ? "電車" : "Train",
@@ -392,7 +409,30 @@ export function DestinationDetailBeforeYouGo({
                     </div>
                   )}
               </div>
-              <div className="flex-grow divide-y divide-slate-100 dark:divide-slate-800/80">
+              {originLabel && !sameOriginAnchorDestination && (
+                <p className="mb-3 break-words text-sm text-muted-foreground">
+                  {t("destination.stops.from", { origin: originLabel })}
+                </p>
+              )}
+              {!sameOriginAnchorDestination && availableModes.length > 1 && (
+                <button
+                  type="button"
+                  aria-expanded={comparing}
+                  aria-controls="destination-route-options"
+                  onClick={() => setCompareRoutes((value) => !value)}
+                  className="mb-2 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-emerald-800 dark:text-emerald-300"
+                >
+                  {t("destination.stops.compare")}
+                  <ChevronDown
+                    aria-hidden
+                    className={comparing ? "size-4 rotate-180" : "size-4"}
+                  />
+                </button>
+              )}
+              <div
+                id="destination-route-options"
+                className="flex-grow divide-y divide-slate-100 dark:divide-slate-800"
+              >
                 {sameOriginAnchorDestination ? (
                   <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
                     <span className="font-semibold text-slate-700 dark:text-slate-300">
@@ -449,11 +489,11 @@ export function DestinationDetailBeforeYouGo({
                     {showModeRow("train") &&
                       groundMinutesFor("train") !== undefined && (
                         <div className={modeRowClass("train")}>
-                          <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                          <span className="flex shrink-0 items-center font-medium text-slate-600 dark:text-slate-300">
                             <Train className="mr-2 h-4 w-4 text-slate-400" />{" "}
                             {locale === "ja" ? "電車" : "Train"}
                           </span>
-                          <div className="text-right tabular-nums">
+                          <div className="min-w-0 text-right tabular-nums">
                             <div className="font-semibold text-slate-900 dark:text-slate-100">
                               {formatGroundTime("train")}
                             </div>
@@ -466,11 +506,11 @@ export function DestinationDetailBeforeYouGo({
                     {showModeRow("shinkansen") &&
                       groundMinutesFor("shinkansen") !== undefined && (
                         <div className={modeRowClass("shinkansen")}>
-                          <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                          <span className="flex shrink-0 items-center font-medium text-slate-600 dark:text-slate-300">
                             <TrainFront className="mr-2 h-4 w-4 text-slate-400" />{" "}
                             {locale === "ja" ? "新幹線" : "Shinkansen"}
                           </span>
-                          <div className="text-right tabular-nums">
+                          <div className="min-w-0 text-right tabular-nums">
                             <div className="font-semibold text-slate-900 dark:text-slate-100">
                               {formatGroundTime("shinkansen")}
                             </div>
@@ -483,11 +523,11 @@ export function DestinationDetailBeforeYouGo({
                     {showModeRow("bus") &&
                       groundMinutesFor("bus") !== undefined && (
                         <div className={modeRowClass("bus")}>
-                          <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                          <span className="flex shrink-0 items-center font-medium text-slate-600 dark:text-slate-300">
                             <Bus className="mr-2 h-4 w-4 text-slate-400" />{" "}
                             {locale === "ja" ? "バス" : "Bus"}
                           </span>
-                          <div className="text-right tabular-nums">
+                          <div className="min-w-0 text-right tabular-nums">
                             <div className="font-semibold text-slate-900 dark:text-slate-100">
                               {formatGroundTime("bus")}
                             </div>
@@ -496,6 +536,26 @@ export function DestinationDetailBeforeYouGo({
                             </div>
                           </div>
                         </div>
+                      )}
+                    {comparing &&
+                      availableModes.map((mode) =>
+                        (mode === "car" || mode === "my_car") &&
+                        mode !== selectedTransport &&
+                        isModeVisible(mode) ? (
+                          <button
+                            type="button"
+                            key={mode}
+                            className="flex min-h-11 w-full items-center justify-between gap-2 px-3 py-3 text-sm font-semibold text-emerald-800 dark:text-emerald-300"
+                            onClick={() => setSelectedTransport(mode)}
+                          >
+                            <span>
+                              {mode === "car"
+                                ? t("destination.stops.rental")
+                                : t("destination.stops.personal")}
+                            </span>
+                            <span>{t("destination.stops.checkDrive")} →</span>
+                          </button>
+                        ) : null,
                       )}
                     {carSelected &&
                       showModeRow(selectedTransport) &&
@@ -566,11 +626,11 @@ export function DestinationDetailBeforeYouGo({
                       })()}
                     {ferryEstimate && showModeRow("ferry") && (
                       <div className={modeRowClass("ferry")}>
-                        <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                        <span className="flex shrink-0 items-center font-medium text-slate-600 dark:text-slate-300">
                           <Ship className="mr-2 h-4 w-4 text-sky-500" />{" "}
                           {locale === "ja" ? "フェリー" : "Ferry"}
                         </span>
-                        <div className="text-right tabular-nums">
+                        <div className="min-w-0 text-right tabular-nums">
                           <div className="font-semibold text-slate-900 dark:text-slate-100">
                             <span className="truncate">
                               {formatTravelEstimateLabel(
@@ -590,11 +650,11 @@ export function DestinationDetailBeforeYouGo({
                     )}
                     {flightEstimate && showModeRow("flight") && (
                       <div className={modeRowClass("flight")}>
-                        <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                        <span className="flex shrink-0 items-center font-medium text-slate-600 dark:text-slate-300">
                           <Plane className="mr-2 h-4 w-4 text-sky-500" />{" "}
                           {locale === "ja" ? "飛行機" : "Flight"}
                         </span>
-                        <div className="text-right tabular-nums">
+                        <div className="min-w-0 text-right tabular-nums">
                           <div className="font-semibold text-slate-900 dark:text-slate-100">
                             {formatTravelEstimateLabel(
                               {

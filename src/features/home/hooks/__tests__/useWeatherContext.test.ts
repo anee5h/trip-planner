@@ -236,6 +236,8 @@ describe("useWeatherContext", () => {
 
   it("keeps custom date selection working after a weather fetch failure while hiding stale forecasts", async () => {
     vi.useFakeTimers();
+    // Keep December 20 outside the Today and Tomorrow presets.
+    vi.setSystemTime(new Date(2026, 11, 16, 12));
     vi.spyOn(window, "requestAnimationFrame").mockImplementation((cb) => {
       cb(0);
       return 1;
