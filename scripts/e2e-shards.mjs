@@ -31,7 +31,7 @@ const WEIGHTS = {
   "kai-537-postal-origin": 10,
   "kai-89-score-surfaces": 196,
   "kai-68-seo": 155,
-  "kai-307-destination-release-smoke": 151,
+  "kai-307-destination-release-smoke": 159,
   "kai-63-bus-eligibility": 142,
   "kai-74-homepage-rails": 106,
   "kai-94-beta-version-email": 81,

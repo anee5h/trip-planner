@@ -1,0 +1,331 @@
+{
+  "id": "omori-shell-mounds",
+  "name": "Omori Shell Mounds",
+  "nameJa": "大森貝塚",
+  "aliases": ["大森貝塚"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:ota",
+  "coordinates": {
+    "lat": 35.59077778,
+    "lng": 139.72916667
+  },
+  "categories": ["History", "Culture", "Walking"],
+  "tags": [
+    "Omori Shell Mounds",
+    "大森貝塚",
+    "Ota City",
+    "大田区",
+    "Tokyo",
+    "History",
+    "Culture",
+    "Walking"
+  ],
+  "description": "Omori Shell Mounds is a historic site in Ota City, Tokyo, Japan.",
+  "highlights": [
+    "Historic site at Omori Shell Mounds",
+    "Local heritage in Ota City",
+    "Check the official website for visiting information"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Omori Shell Mounds before planning a visit.",
+  "notesJa": "大森貝塚の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html"
+  },
+  "content": {
+    "en": {
+      "name": "Omori Shell Mounds",
+      "description": "Omori Shell Mounds is a historic site in Ota City, Tokyo, Japan.",
+      "highlights": [
+        "Historic site at Omori Shell Mounds",
+        "Local heritage in Ota City",
+        "Check the official website for visiting information"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Omori Shell Mounds before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "大森貝塚",
+      "description": "大森貝塚（おおもりかいづか）は、東京都品川区・大田区にある縄文時代後期から末期の貝塚である。 発見者のエドワード・S・モースの名を冠してモース貝塚（モースかいづか）とも言われている。",
+      "highlights": [
+        "大森貝塚の史跡",
+        "大田区の歴史と文化",
+        "公式サイトで見学情報を確認"
+      ],
+      "notes": "大森貝塚の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Omori_Shell_Mound%2C_sekihi-3.jpg/1280px-Omori_Shell_Mound%2C_sekihi-3.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Omori_Shell_Mound%2C_sekihi-3.jpg/1280px-Omori_Shell_Mound%2C_sekihi-3.jpg",
+  "heroImageSubject": {
+    "en": "Omori Shell Mounds",
+    "ja": "大森貝塚"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Saigen Jiro, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omori_Shell_Mound%2C_sekihi-3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Omori Shell Mounds; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Omori Shell Mounds and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.4,
+    "summer": 7.8,
+    "winter": 8.5,
+    "rain": 6.8,
+    "food": 7.4,
+    "photography": 8.6,
+    "relaxation": 8.5,
+    "value": 8.9,
+    "uniqueness": 8.4,
+    "family": 8.1,
+    "historyAndCulture": 7.9,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.9,
+    "autumn": 8.7,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "ota-city",
+    "nearbyDestinationIds": [
+      "ikegami-honmonji",
+      "haneda-airport-terminal-3-observation-deck",
+      "senzokuike-park",
+      "anamori-inari-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Omori Shell Mounds in Ota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+        "title": "Omori Shell Mounds municipal information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+        "title": "Japanese Wikipedia: 大森貝塚",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Omori_Shell_Mounds",
+        "title": "English Wikipedia: Omori Shell Mounds",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+          "title": "Japanese Wikipedia: 大森貝塚",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omori_Shell_Mounds",
+          "title": "English Wikipedia: Omori Shell Mounds",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+          "title": "Japanese Wikipedia: 大森貝塚",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omori_Shell_Mounds",
+          "title": "English Wikipedia: Omori Shell Mounds",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds municipal information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+          "title": "Japanese Wikipedia: 大森貝塚",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omori_Shell_Mounds",
+          "title": "English Wikipedia: Omori Shell Mounds",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds municipal information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+          "title": "Japanese Wikipedia: 大森貝塚",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omori_Shell_Mounds",
+          "title": "English Wikipedia: Omori Shell Mounds",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+          "title": "Japanese Wikipedia: 大森貝塚",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omori_Shell_Mounds",
+          "title": "English Wikipedia: Omori Shell Mounds",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

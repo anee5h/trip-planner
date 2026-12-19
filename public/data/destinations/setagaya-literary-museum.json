@@ -1,0 +1,338 @@
+{
+  "id": "setagaya-literary-museum",
+  "name": "Setagaya Literary Museum",
+  "nameJa": "世田谷文学館",
+  "aliases": ["世田谷文学館"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:setagaya",
+  "coordinates": {
+    "lat": 35.66705556,
+    "lng": 139.60891667
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Setagaya Literary Museum",
+    "世田谷文学館",
+    "Setagaya City",
+    "世田谷区",
+    "Tokyo",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "The Setagaya Literary Museum (世田谷文学館, Setagaya Bungakukan) is an art museum in Minami-Karasuyama, Setagaya, Tokyo.",
+  "highlights": [
+    "Exhibits and local culture at Setagaya Literary Museum",
+    "Indoor visit option in Setagaya City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "It is owned by Setagaya City and operated by Setagaya Cultural Foundation (Setagaya Bunka Zaidan). The museum was founded in April 1995 as a comprehensive museum of modern literature originated from Setagaya.",
+  "notesJa": "世田谷文学館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.setabun.or.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Setagaya Literary Museum",
+      "description": "The Setagaya Literary Museum (世田谷文学館, Setagaya Bungakukan) is an art museum in Minami-Karasuyama, Setagaya, Tokyo.",
+      "highlights": [
+        "Exhibits and local culture at Setagaya Literary Museum",
+        "Indoor visit option in Setagaya City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "It is owned by Setagaya City and operated by Setagaya Cultural Foundation (Setagaya Bunka Zaidan). The museum was founded in April 1995 as a comprehensive museum of modern literature originated from Setagaya.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "世田谷文学館",
+      "description": "世田谷文学館（せたがやぶんがくかん）は、東京都世田谷区南烏山にある博物館施設である。 1995年に東京23区初の近代総合文学館として開館した。 運営は、公益財団法人せたがや文化財団。 東京都道311号環状八号線（環八通り）と蘆花恒春園の近くに位置し、ウテナの創設者である久保政吉の旧邸宅に隣接して建てられた。",
+      "highlights": [
+        "世田谷文学館の展示と地域文化",
+        "世田谷区で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "世田谷文学館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.setabun.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Setagaya_bungakukan_230113a.jpg/1280px-Setagaya_bungakukan_230113a.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Setagaya_bungakukan_230113a.jpg/1280px-Setagaya_bungakukan_230113a.jpg",
+  "heroImageSubject": {
+    "en": "Setagaya Literary Museum",
+    "ja": "世田谷文学館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "江戸村のとくぞう, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Setagaya_bungakukan_230113a.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Setagaya Literary Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Setagaya Literary Museum and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.2,
+    "summer": 8.3,
+    "winter": 8,
+    "rain": 8.9,
+    "food": 6.6,
+    "photography": 8.6,
+    "relaxation": 8.4,
+    "value": 8.5,
+    "uniqueness": 8.4,
+    "family": 7.9,
+    "historyAndCulture": 7.8,
+    "walkability": 9.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.4,
+    "autumn": 8.8,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "setagaya-city",
+    "nearbyDestinationIds": [
+      "gotoku-ji",
+      "shimokitazawa-vintage-shopping-district",
+      "kinuta-park",
+      "setagaya-art-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Setagaya Literary Museum in Setagaya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.setabun.or.jp/",
+        "title": "Setagaya Literary Museum official website",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8",
+        "title": "Japanese Wikipedia: 世田谷文学館",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Setagaya_Literary_Museum",
+        "title": "English Wikipedia: Setagaya Literary Museum",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.setabun.or.jp/",
+          "title": "Setagaya Literary Museum official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 世田谷文学館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Setagaya_Literary_Museum",
+          "title": "English Wikipedia: Setagaya Literary Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.setabun.or.jp/",
+          "title": "Setagaya Literary Museum official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 世田谷文学館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Setagaya_Literary_Museum",
+          "title": "English Wikipedia: Setagaya Literary Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.setabun.or.jp/",
+          "title": "Setagaya Literary Museum official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 世田谷文学館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Setagaya_Literary_Museum",
+          "title": "English Wikipedia: Setagaya Literary Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.setabun.or.jp/",
+          "title": "Setagaya Literary Museum official website",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.setabun.or.jp/",
+          "title": "Setagaya Literary Museum official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 世田谷文学館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Setagaya_Literary_Museum",
+          "title": "English Wikipedia: Setagaya Literary Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 世田谷文学館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Setagaya_Literary_Museum",
+          "title": "English Wikipedia: Setagaya Literary Museum",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -25,13 +25,14 @@ describe("DestinationRelationshipService", () => {
       yokohama!,
     );
 
-    expect(places).toHaveLength(14);
+    expect(places).toHaveLength(17);
     expect(
       places.every(
         (place) => place.relationships?.parentDestinationId === "yokohama-city",
       ),
     ).toBe(true);
     expect(places.map((place) => place.id)).toContain("yokohama-cosmo-world");
+    expect(places.map((place) => place.id)).toContain("sankeien-garden");
     expect(places.map((place) => place.id)).toContain(
       "kirin-beer-yokohama-factory",
     );

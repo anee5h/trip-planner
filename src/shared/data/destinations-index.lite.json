@@ -447,7 +447,9 @@
         "toneri-park",
         "adachi-park-of-living-things",
         "galaxcity",
-        "senju-shrine"
+        "senju-shrine",
+        "adachi-city-local-history-museum",
+        "senju-ohashi-bridge"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
@@ -7021,7 +7023,9 @@
         "tokyo-sea-life-park",
         "shunkaen-bonsai-museum",
         "subway-museum",
-        "gyosen-park"
+        "gyosen-park",
+        "ojima-komatsugawa-park",
+        "shinozaki-park"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
@@ -16689,7 +16693,9 @@
         "akatsuka-botanical-garden",
         "itabashi-art-museum",
         "itabashi-tropical-environment-greenhouse-dome",
-        "itabashi-science-education-museum"
+        "itabashi-science-education-museum",
+        "itabashi-city-historical-museum",
+        "akatsuka-park"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
@@ -34568,7 +34574,9 @@
         "shakujii-park",
         "toei-animation-museum",
         "chihiro-art-museum-tokyo",
-        "hikarigaoka-park"
+        "hikarigaoka-park",
+        "nerima-art-museum",
+        "shakujii-castle"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
@@ -39493,7 +39501,9 @@
         "anamori-inari-shrine",
         "senzokuike-park",
         "omori-nori-museum",
-        "haneda-airport-terminal-3-observation-deck"
+        "haneda-airport-terminal-3-observation-deck",
+        "ota-city-local-history-museum",
+        "omori-shell-mounds"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
@@ -43829,7 +43839,9 @@
         "shimokitazawa-vintage-shopping-district",
         "setagaya-art-museum",
         "kinuta-park",
-        "shoin-shrine"
+        "shoin-shrine",
+        "komazawa-olympic-park",
+        "setagaya-literary-museum"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
@@ -46047,7 +46059,8 @@
         "zenpukuji-park",
         "suginami-animation-museum",
         "koenji-pal-shopping-street",
-        "asagaya-pearl-center"
+        "asagaya-pearl-center",
+        "suginami-city-local-history-museum"
       ],
       "nearbyDestinationIds": [
         "shibuya-city",
@@ -55157,7 +55170,10 @@
         "yamashita-park-yokohama",
         "soji-ji-yokohama",
         "yokohama-red-brick-warehouse",
-        "kirin-beer-yokohama-factory"
+        "kirin-beer-yokohama-factory",
+        "sankeien-garden",
+        "yokohama-museum-of-art",
+        "osanbashi-terminal"
       ],
       "nearbyDestinationIds": [
         "hakone-town",
@@ -147394,6 +147410,6021 @@
         "edo-castle-tokyo",
         "imperial-palace-chiyoda",
         "tokyo-station-chiyoda"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "komazawa-olympic-park",
+    "name": "Komazawa Olympic Park",
+    "nameJa": "駒沢オリンピック公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:setagaya",
+    "aliases": ["駒沢オリンピック公園"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Komazawa Olympic Park",
+      "駒沢オリンピック公園",
+      "Setagaya City",
+      "世田谷区",
+      "Tokyo",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Komazawa_Gymnasium_%26_Control_Tower_2009.jpg/1280px-Komazawa_Gymnasium_%26_Control_Tower_2009.jpg",
+    "heroImageSubject": {
+      "en": "Komazawa Olympic Park",
+      "ja": "駒沢オリンピック公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Komazawa_Gymnasium_%26_Control_Tower_2009.jpg/1280px-Komazawa_Gymnasium_%26_Control_Tower_2009.jpg",
+    "description": "Komazawa Olympic Park (駒沢オリンピック公園) is a sports facility that was constructed for the 1964 Summer Olympics.",
+    "highlights": [
+      "Walking paths and greenery at Komazawa Olympic Park",
+      "Outdoor space in Setagaya City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.6252,
+      "lng": 139.6619
+    },
+    "officialWebsite": "https://www.tef.or.jp/kopgp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.8,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.3,
+      "summer": 8.3,
+      "winter": 8,
+      "rain": 6.5,
+      "food": 7.4,
+      "photography": 8.7,
+      "relaxation": 8.2,
+      "value": 8.6,
+      "uniqueness": 8.2,
+      "family": 8,
+      "historyAndCulture": 8.4,
+      "walkability": 9.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "roka-koshun-en-garden",
+    "name": "Roka Koshun-en Garden",
+    "nameJa": "蘆花恒春園",
+    "kind": "garden",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:setagaya",
+    "aliases": ["蘆花恒春園"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Garden", "Nature", "Walking", "Photography"],
+    "tags": [
+      "Roka Koshun-en Garden",
+      "蘆花恒春園",
+      "Setagaya City",
+      "世田谷区",
+      "Tokyo",
+      "Garden",
+      "Nature",
+      "Walking",
+      "Photography"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rokakosyunen.jpg",
+    "heroImageSubject": {
+      "en": "Roka Koshun-en Garden",
+      "ja": "蘆花恒春園"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rokakosyunen.jpg",
+    "description": "Roka Koshun-en Garden is a garden in Setagaya City, Tokyo, Japan.",
+    "highlights": [
+      "Garden scenery at Roka Koshun-en Garden",
+      "Seasonal plantings in Setagaya City",
+      "Check the official website for opening days and admission"
+    ],
+    "coordinates": {
+      "lat": 35.66222222,
+      "lng": 139.61138889
+    },
+    "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index007.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.7,
+      "autumn": 8.9,
+      "winter": 7.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 8,
+      "summer": 7.6,
+      "winter": 8.3,
+      "rain": 6.1,
+      "food": 7.4,
+      "photography": 9.1,
+      "relaxation": 8.2,
+      "value": 8.4,
+      "uniqueness": 8.4,
+      "family": 7.8,
+      "historyAndCulture": 8.2,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "setagaya-literary-museum",
+    "name": "Setagaya Literary Museum",
+    "nameJa": "世田谷文学館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:setagaya",
+    "aliases": ["世田谷文学館"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Setagaya Literary Museum",
+      "世田谷文学館",
+      "Setagaya City",
+      "世田谷区",
+      "Tokyo",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Setagaya_bungakukan_230113a.jpg/1280px-Setagaya_bungakukan_230113a.jpg",
+    "heroImageSubject": {
+      "en": "Setagaya Literary Museum",
+      "ja": "世田谷文学館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Setagaya_bungakukan_230113a.jpg/1280px-Setagaya_bungakukan_230113a.jpg",
+    "description": "The Setagaya Literary Museum (世田谷文学館, Setagaya Bungakukan) is an art museum in Minami-Karasuyama, Setagaya, Tokyo.",
+    "highlights": [
+      "Exhibits and local culture at Setagaya Literary Museum",
+      "Indoor visit option in Setagaya City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.66705556,
+      "lng": 139.60891667
+    },
+    "officialWebsite": "https://www.setabun.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.4,
+      "autumn": 8.8,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8.2,
+      "summer": 8.3,
+      "winter": 8,
+      "rain": 8.9,
+      "food": 6.6,
+      "photography": 8.6,
+      "relaxation": 8.4,
+      "value": 8.5,
+      "uniqueness": 8.4,
+      "family": 7.9,
+      "historyAndCulture": 7.8,
+      "walkability": 9.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tamagawadai-park",
+    "name": "Tamagawadai Park",
+    "nameJa": "多摩川台公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:setagaya",
+    "aliases": ["多摩川台公園"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Tamagawadai Park",
+      "多摩川台公園",
+      "Setagaya City",
+      "世田谷区",
+      "Tokyo",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tamagawadai_park_plaza_0075.jpg/1280px-Tamagawadai_park_plaza_0075.jpg",
+    "heroImageSubject": {
+      "en": "Tamagawadai Park",
+      "ja": "多摩川台公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tamagawadai_park_plaza_0075.jpg/1280px-Tamagawadai_park_plaza_0075.jpg",
+    "description": "Tamagawadai Park (多摩川台公園, Tamagawadai Kōen) is a public park located in Ota ward, Tokyo, Japan. It contains two ancient kofun burial mounds.",
+    "highlights": [
+      "Walking paths and greenery at Tamagawadai Park",
+      "Outdoor space in Setagaya City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.59013889,
+      "lng": 139.66691667
+    },
+    "officialWebsite": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.7,
+      "autumn": 8.8,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 8.2,
+      "summer": 8,
+      "winter": 7.8,
+      "rain": 6.3,
+      "food": 6.6,
+      "photography": 8.8,
+      "relaxation": 8.3,
+      "value": 8.8,
+      "uniqueness": 8.2,
+      "family": 8.1,
+      "historyAndCulture": 8.2,
+      "walkability": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "setagaya-hachimangu-shrine",
+    "name": "Setagaya Hachimangu Shrine",
+    "nameJa": "世田谷八幡宮",
+    "kind": "shrine",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:setagaya",
+    "aliases": ["世田谷八幡宮"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Shrine", "History", "Culture"],
+    "tags": [
+      "Setagaya Hachimangu Shrine",
+      "世田谷八幡宮",
+      "Setagaya City",
+      "世田谷区",
+      "Tokyo",
+      "Shrine",
+      "History",
+      "Culture"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/95/Setagaya_hachimangu.JPG",
+    "heroImageSubject": {
+      "en": "Setagaya Hachimangu Shrine",
+      "ja": "世田谷八幡宮"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Setagaya_hachimangu.JPG",
+    "description": "Setagaya Hachimangu Shrine is a shrine in Setagaya City, Tokyo, Japan.",
+    "highlights": [
+      "Shrine grounds and history at Setagaya Hachimangu Shrine",
+      "Quiet visit in Setagaya City",
+      "Check the official website for seasonal events"
+    ],
+    "coordinates": {
+      "lat": 35.64888889,
+      "lng": 139.64444444
+    },
+    "officialWebsite": "https://80000.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.7,
+      "autumn": 8.8,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 30,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.1,
+      "summer": 7.9,
+      "winter": 8.2,
+      "rain": 6.5,
+      "food": 6.9,
+      "photography": 8.9,
+      "relaxation": 8.4,
+      "value": 8.5,
+      "uniqueness": 8.3,
+      "family": 8,
+      "historyAndCulture": 8,
+      "walkability": 9.1
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "nerima-art-museum",
+    "name": "Nerima Art Museum",
+    "nameJa": "練馬区立美術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:nerima",
+    "aliases": ["練馬区立美術館"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Nerima Art Museum",
+      "練馬区立美術館",
+      "Nerima City",
+      "練馬区",
+      "Tokyo",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Nerima_art_museum.JPG/1280px-Nerima_art_museum.JPG",
+    "heroImageSubject": {
+      "en": "Nerima Art Museum",
+      "ja": "練馬区立美術館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Nerima_art_museum.JPG/1280px-Nerima_art_museum.JPG",
+    "description": "Nerima Art Museum is a museum in Nerima City, Tokyo, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Nerima Art Museum",
+      "Indoor visit option in Nerima City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.73711,
+      "lng": 139.63611
+    },
+    "officialWebsite": "https://www.neribun.or.jp/eng/museum.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.3,
+      "autumn": 8.7,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8.1,
+      "summer": 7.9,
+      "winter": 8,
+      "rain": 8.8,
+      "food": 6.6,
+      "photography": 8.6,
+      "relaxation": 8.6,
+      "value": 8.9,
+      "uniqueness": 8.9,
+      "family": 8.1,
+      "historyAndCulture": 7.8,
+      "walkability": 9.1
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "toei-animation-museum",
+        "chihiro-art-museum-tokyo"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "shakujii-castle",
+    "name": "Shakujii Castle Ruins",
+    "nameJa": "石神井城跡",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:nerima",
+    "aliases": ["石神井城跡", "石神井城"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Shakujii Castle Ruins",
+      "石神井城跡",
+      "Nerima City",
+      "練馬区",
+      "Tokyo",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Shakujii_Castle.jpg/1280px-Shakujii_Castle.jpg",
+    "heroImageSubject": {
+      "en": "Shakujii Castle Ruins",
+      "ja": "石神井城跡"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Shakujii_Castle.jpg/1280px-Shakujii_Castle.jpg",
+    "description": "Shakujii castle (石神井城, -jō) was a Japanese castle along the Shakujii River, in what is now Shakujii Park, in Tokyo's Nerima.",
+    "highlights": [
+      "Historic site at Shakujii Castle Ruins",
+      "Local heritage in Nerima City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 35.73726111,
+      "lng": 139.59679167
+    },
+    "officialWebsite": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.9,
+      "summer": 7.8,
+      "autumn": 8.8,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8.2,
+      "summer": 8,
+      "winter": 8.4,
+      "rain": 6.7,
+      "food": 6.8,
+      "photography": 8.9,
+      "relaxation": 8.5,
+      "value": 9,
+      "uniqueness": 8.3,
+      "family": 7.9,
+      "historyAndCulture": 7.8,
+      "walkability": 8.9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "toei-animation-museum",
+        "chihiro-art-museum-tokyo"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "musashiseki-park",
+    "name": "Musashiseki Park",
+    "nameJa": "武蔵関公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:nerima",
+    "aliases": ["武蔵関公園"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Musashiseki Park",
+      "武蔵関公園",
+      "Nerima City",
+      "練馬区",
+      "Tokyo",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E6%AD%A6%E8%94%B5%E9%96%A2%E5%85%AC%E5%9C%92%E3%80%8C%E5%AF%8C%E5%A3%AB%E8%A6%8B%E6%B1%A0%E3%80%8D%EF%BC%88%E4%B8%AD%E4%B9%8B%E6%A9%8B%E3%81%8B%E3%82%89%E5%8C%97%E6%9D%B1%E3%83%9C%E3%83%BC%E3%83%88%E4%B9%97%E3%82%8A%E5%A0%B4%E6%96%B9%E9%9D%A2%EF%BC%89%E7%B7%B4%E9%A6%AC%E5%8C%BA.jpg/1280px-%E6%AD%A6%E8%94%B5%E9%96%A2%E5%85%AC%E5%9C%92%E3%80%8C%E5%AF%8C%E5%A3%AB%E8%A6%8B%E6%B1%A0%E3%80%8D%EF%BC%88%E4%B8%AD%E4%B9%8B%E6%A9%8B%E3%81%8B%E3%82%89%E5%8C%97%E6%9D%B1%E3%83%9C%E3%83%BC%E3%83%88%E4%B9%97%E3%82%8A%E5%A0%B4%E6%96%B9%E9%9D%A2%EF%BC%89%E7%B7%B4%E9%A6%AC%E5%8C%BA.jpg",
+    "heroImageSubject": {
+      "en": "Musashiseki Park",
+      "ja": "武蔵関公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E6%AD%A6%E8%94%B5%E9%96%A2%E5%85%AC%E5%9C%92%E3%80%8C%E5%AF%8C%E5%A3%AB%E8%A6%8B%E6%B1%A0%E3%80%8D%EF%BC%88%E4%B8%AD%E4%B9%8B%E6%A9%8B%E3%81%8B%E3%82%89%E5%8C%97%E6%9D%B1%E3%83%9C%E3%83%BC%E3%83%88%E4%B9%97%E3%82%8A%E5%A0%B4%E6%96%B9%E9%9D%A2%EF%BC%89%E7%B7%B4%E9%A6%AC%E5%8C%BA.jpg/1280px-%E6%AD%A6%E8%94%B5%E9%96%A2%E5%85%AC%E5%9C%92%E3%80%8C%E5%AF%8C%E5%A3%AB%E8%A6%8B%E6%B1%A0%E3%80%8D%EF%BC%88%E4%B8%AD%E4%B9%8B%E6%A9%8B%E3%81%8B%E3%82%89%E5%8C%97%E6%9D%B1%E3%83%9C%E3%83%BC%E3%83%88%E4%B9%97%E3%82%8A%E5%A0%B4%E6%96%B9%E9%9D%A2%EF%BC%89%E7%B7%B4%E9%A6%AC%E5%8C%BA.jpg",
+    "description": "Musashi-Seki Park (武蔵関公園, Musashi-seki-kōen) is a public park administered by Nerima Ward in Tokyo, Japan. It is located in Sekimachi-Kita 3-chōme.",
+    "highlights": [
+      "Walking paths and greenery at Musashiseki Park",
+      "Outdoor space in Nerima City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.72777778,
+      "lng": 139.56805556
+    },
+    "officialWebsite": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/kunai/omonakoen/musashiseki.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.6,
+      "autumn": 8.7,
+      "winter": 7.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8.1,
+      "summer": 7.8,
+      "winter": 8.3,
+      "rain": 6.2,
+      "food": 7.5,
+      "photography": 8.9,
+      "relaxation": 8.1,
+      "value": 8.8,
+      "uniqueness": 8.1,
+      "family": 7.9,
+      "historyAndCulture": 7.8,
+      "walkability": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "toei-animation-museum",
+        "chihiro-art-museum-tokyo"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "ota-city-local-history-museum",
+    "name": "Ota City Local History Museum",
+    "nameJa": "大田区立郷土博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:ota",
+    "aliases": ["大田区立郷土博物館"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Ota City Local History Museum",
+      "大田区立郷土博物館",
+      "Ota City",
+      "大田区",
+      "Tokyo",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Folk_Museum_of_Ota_City_20250713.jpg/1280px-Folk_Museum_of_Ota_City_20250713.jpg",
+    "heroImageSubject": {
+      "en": "Ota City Local History Museum",
+      "ja": "大田区立郷土博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Folk_Museum_of_Ota_City_20250713.jpg/1280px-Folk_Museum_of_Ota_City_20250713.jpg",
+    "description": "Ota City Local History Museum is a museum in Ota City, Tokyo, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Ota City Local History Museum",
+      "Indoor visit option in Ota City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.58883333,
+      "lng": 139.7105
+    },
+    "officialWebsite": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.3,
+      "autumn": 8.7,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.1,
+      "summer": 8,
+      "winter": 7.8,
+      "rain": 8.4,
+      "food": 7.2,
+      "photography": 8.9,
+      "relaxation": 8.6,
+      "value": 8.9,
+      "uniqueness": 8.2,
+      "family": 7.8,
+      "historyAndCulture": 7.8,
+      "walkability": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "haneda-airport-terminal-3-observation-deck",
+        "senzokuike-park",
+        "anamori-inari-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "omori-shell-mounds",
+    "name": "Omori Shell Mounds",
+    "nameJa": "大森貝塚",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:ota",
+    "aliases": ["大森貝塚"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Omori Shell Mounds",
+      "大森貝塚",
+      "Ota City",
+      "大田区",
+      "Tokyo",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Omori_Shell_Mound%2C_sekihi-3.jpg/1280px-Omori_Shell_Mound%2C_sekihi-3.jpg",
+    "heroImageSubject": {
+      "en": "Omori Shell Mounds",
+      "ja": "大森貝塚"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Omori_Shell_Mound%2C_sekihi-3.jpg/1280px-Omori_Shell_Mound%2C_sekihi-3.jpg",
+    "description": "Omori Shell Mounds is a historic site in Ota City, Tokyo, Japan.",
+    "highlights": [
+      "Historic site at Omori Shell Mounds",
+      "Local heritage in Ota City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 35.59077778,
+      "lng": 139.72916667
+    },
+    "officialWebsite": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.9,
+      "autumn": 8.7,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.4,
+      "summer": 7.8,
+      "winter": 8.5,
+      "rain": 6.8,
+      "food": 7.4,
+      "photography": 8.6,
+      "relaxation": 8.5,
+      "value": 8.9,
+      "uniqueness": 8.4,
+      "family": 8.1,
+      "historyAndCulture": 7.9,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "haneda-airport-terminal-3-observation-deck",
+        "senzokuike-park",
+        "anamori-inari-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "ikegami-ume-garden",
+    "name": "Ikegami Ume Garden",
+    "nameJa": "池上梅園",
+    "kind": "garden",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:ota",
+    "aliases": ["池上梅園"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Garden", "Nature", "Walking", "Photography"],
+    "tags": [
+      "Ikegami Ume Garden",
+      "池上梅園",
+      "Ota City",
+      "大田区",
+      "Tokyo",
+      "Garden",
+      "Nature",
+      "Walking",
+      "Photography"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ikegami_Baien_plum_garden_-_2024_Feb_27_various_23_12_48_386000.jpeg/1280px-Ikegami_Baien_plum_garden_-_2024_Feb_27_various_23_12_48_386000.jpeg",
+    "heroImageSubject": {
+      "en": "Ikegami Ume Garden",
+      "ja": "池上梅園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ikegami_Baien_plum_garden_-_2024_Feb_27_various_23_12_48_386000.jpeg/1280px-Ikegami_Baien_plum_garden_-_2024_Feb_27_various_23_12_48_386000.jpeg",
+    "description": "Ikegami Ume Garden is a garden in Ota City, Tokyo, Japan.",
+    "highlights": [
+      "Garden scenery at Ikegami Ume Garden",
+      "Seasonal plantings in Ota City",
+      "Check the official website for opening days and admission"
+    ],
+    "coordinates": {
+      "lat": 35.58127778,
+      "lng": 139.70280556
+    },
+    "officialWebsite": "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.9,
+      "autumn": 9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.3,
+      "summer": 7.9,
+      "winter": 8,
+      "rain": 6.6,
+      "food": 6.6,
+      "photography": 9.2,
+      "relaxation": 8.2,
+      "value": 9,
+      "uniqueness": 8.2,
+      "family": 7.8,
+      "historyAndCulture": 8.4,
+      "walkability": 9.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "haneda-airport-terminal-3-observation-deck",
+        "senzokuike-park",
+        "anamori-inari-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "ojima-komatsugawa-park",
+    "name": "Ojima Komatsugawa Park",
+    "nameJa": "大島小松川公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:edogawa",
+    "aliases": ["大島小松川公園"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Ojima Komatsugawa Park",
+      "大島小松川公園",
+      "Edogawa City",
+      "江戸川区",
+      "Tokyo",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ojima_komatsugawa_park_2009.JPG/1280px-Ojima_komatsugawa_park_2009.JPG",
+    "heroImageSubject": {
+      "en": "Ojima Komatsugawa Park",
+      "ja": "大島小松川公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ojima_komatsugawa_park_2009.JPG/1280px-Ojima_komatsugawa_park_2009.JPG",
+    "description": "Ōjima Komatsugawa Park (大島小松川公園, Ōjima Komatsugawa Kōen) is a public park in Edogawa Ward and Kōtō Ward, Ojima, Tokyo, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Ojima Komatsugawa Park",
+      "Outdoor space in Edogawa City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.69241667,
+      "lng": 139.84688889
+    },
+    "officialWebsite": "https://tokyo-eastpark.com/ohjima/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.7,
+      "autumn": 8.8,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.2,
+      "summer": 8,
+      "winter": 7.9,
+      "rain": 6.5,
+      "food": 7.4,
+      "photography": 9.2,
+      "relaxation": 8.2,
+      "value": 8.6,
+      "uniqueness": 8.6,
+      "family": 7.8,
+      "historyAndCulture": 8,
+      "walkability": 8.9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "subway-museum",
+        "gyosen-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "shinozaki-park",
+    "name": "Shinozaki Park",
+    "nameJa": "篠崎公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:edogawa",
+    "aliases": ["篠崎公園"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Shinozaki Park",
+      "篠崎公園",
+      "Edogawa City",
+      "江戸川区",
+      "Tokyo",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Shinozaki_park_a_area_entrance.JPG/1280px-Shinozaki_park_a_area_entrance.JPG",
+    "heroImageSubject": {
+      "en": "Shinozaki Park",
+      "ja": "篠崎公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Shinozaki_park_a_area_entrance.JPG/1280px-Shinozaki_park_a_area_entrance.JPG",
+    "description": "Shinozaki Park is a public park in Edogawa City, Tokyo, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Shinozaki Park",
+      "Outdoor space in Edogawa City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.71586111,
+      "lng": 139.89908333
+    },
+    "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index025.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.6,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.3,
+      "couple": 7.9,
+      "summer": 8.3,
+      "winter": 8,
+      "rain": 6.5,
+      "food": 6.9,
+      "photography": 9.2,
+      "relaxation": 8.3,
+      "value": 8.9,
+      "uniqueness": 8.4,
+      "family": 8.1,
+      "historyAndCulture": 7.8,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "subway-museum",
+        "gyosen-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "shinkawa-senbonzakura",
+    "name": "Shinkawa Senbonzakura",
+    "nameJa": "新川千本桜",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:edogawa",
+    "aliases": ["新川千本桜"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Shinkawa Senbonzakura",
+      "新川千本桜",
+      "Edogawa City",
+      "江戸川区",
+      "Tokyo",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Shinkawa_Edogawa_City.jpg/1280px-Shinkawa_Edogawa_City.jpg",
+    "heroImageSubject": {
+      "en": "Shinkawa Senbonzakura",
+      "ja": "新川千本桜"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Shinkawa_Edogawa_City.jpg/1280px-Shinkawa_Edogawa_City.jpg",
+    "description": "Shinkawa Senbonzakura is a public park in Edogawa City, Tokyo, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Shinkawa Senbonzakura",
+      "Outdoor space in Edogawa City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.6734062,
+      "lng": 139.8771539
+    },
+    "officialWebsite": "https://www.city.edogawa.tokyo.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.6,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.1,
+      "summer": 8.3,
+      "winter": 8,
+      "rain": 6.5,
+      "food": 6.8,
+      "photography": 8.6,
+      "relaxation": 8.5,
+      "value": 8.4,
+      "uniqueness": 8.3,
+      "family": 7.9,
+      "historyAndCulture": 7.9,
+      "walkability": 9.1
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "subway-museum",
+        "gyosen-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "adachi-city-local-history-museum",
+    "name": "Adachi City Local History Museum",
+    "nameJa": "足立区立郷土博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:adachi",
+    "aliases": ["足立区立郷土博物館"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Adachi City Local History Museum",
+      "足立区立郷土博物館",
+      "Adachi City",
+      "足立区",
+      "Tokyo",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Adachi_Museum.JPG/1280px-Adachi_Museum.JPG",
+    "heroImageSubject": {
+      "en": "Adachi City Local History Museum",
+      "ja": "足立区立郷土博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Adachi_Museum.JPG/1280px-Adachi_Museum.JPG",
+    "description": "Adachi City Local History Museum is a museum in Adachi City, Tokyo, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Adachi City Local History Museum",
+      "Indoor visit option in Adachi City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.78452778,
+      "lng": 139.84161111
+    },
+    "officialWebsite": "https://www.city.adachi.tokyo.jp/hakubutsukan/index.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.3,
+      "autumn": 8.7,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.1,
+      "summer": 8,
+      "winter": 7.8,
+      "rain": 8.4,
+      "food": 7.1,
+      "photography": 9,
+      "relaxation": 8.3,
+      "value": 8.8,
+      "uniqueness": 8.8,
+      "family": 8.1,
+      "historyAndCulture": 7.9,
+      "walkability": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "galaxcity"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "senju-ohashi-bridge",
+    "name": "Senju Ohashi Bridge",
+    "nameJa": "千住大橋",
+    "kind": "bridge",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:adachi",
+    "aliases": ["千住大橋"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Landmark", "Photography", "Walking"],
+    "tags": [
+      "Senju Ohashi Bridge",
+      "千住大橋",
+      "Adachi City",
+      "足立区",
+      "Tokyo",
+      "Landmark",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Senju%C5%8Dhashi_-01.jpg/1280px-Senju%C5%8Dhashi_-01.jpg",
+    "heroImageSubject": {
+      "en": "Senju Ohashi Bridge",
+      "ja": "千住大橋"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Senju%C5%8Dhashi_-01.jpg/1280px-Senju%C5%8Dhashi_-01.jpg",
+    "description": "Senju Ohashi Bridge is a bridge in Adachi City, Tokyo, Japan.",
+    "highlights": [
+      "Views from Senju Ohashi Bridge",
+      "Landmark crossing in Adachi City",
+      "Check the official website for access notes"
+    ],
+    "coordinates": {
+      "lat": 35.73944444,
+      "lng": 139.7975
+    },
+    "officialWebsite": "https://www.city.adachi.tokyo.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.9,
+      "summer": 8.1,
+      "autumn": 8.6,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 30,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 0.5,
+      "max": 1
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 7.9,
+      "summer": 7.6,
+      "winter": 8.4,
+      "rain": 6.1,
+      "food": 6.6,
+      "photography": 9,
+      "relaxation": 8.3,
+      "value": 9,
+      "uniqueness": 8.6,
+      "family": 7.8,
+      "historyAndCulture": 8,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "galaxcity"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "shobunuma-park",
+    "name": "Shobunuma Park",
+    "nameJa": "しょうぶ沼公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:adachi",
+    "aliases": ["しょうぶ沼公園"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Shobunuma Park",
+      "しょうぶ沼公園",
+      "Adachi City",
+      "足立区",
+      "Tokyo",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Shoubunuma_Park.jpg/1280px-Shoubunuma_Park.jpg",
+    "heroImageSubject": {
+      "en": "Shobunuma Park",
+      "ja": "しょうぶ沼公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Shoubunuma_Park.jpg/1280px-Shoubunuma_Park.jpg",
+    "description": "Shobunuma Park is a public park in Adachi City, Tokyo, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Shobunuma Park",
+      "Outdoor space in Adachi City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.77588,
+      "lng": 139.83108
+    },
+    "officialWebsite": "https://www.city.adachi.tokyo.jp/t-iji/shisetsu/koen/010.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.8,
+      "autumn": 8.7,
+      "winter": 7.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.3,
+      "summer": 7.7,
+      "winter": 8.5,
+      "rain": 6.1,
+      "food": 7.1,
+      "photography": 8.9,
+      "relaxation": 8.7,
+      "value": 8.6,
+      "uniqueness": 8.8,
+      "family": 7.8,
+      "historyAndCulture": 8.4,
+      "walkability": 9.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "galaxcity"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "itabashi-city-historical-museum",
+    "name": "Itabashi City Historical Museum",
+    "nameJa": "板橋区立郷土資料館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:itabashi",
+    "aliases": ["板橋区立郷土資料館"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Itabashi City Historical Museum",
+      "板橋区立郷土資料館",
+      "Itabashi City",
+      "板橋区",
+      "Tokyo",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Itabashi_Historical_Museum_2025-04-29.jpg/1280px-Itabashi_Historical_Museum_2025-04-29.jpg",
+    "heroImageSubject": {
+      "en": "Itabashi City Historical Museum",
+      "ja": "板橋区立郷土資料館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Itabashi_Historical_Museum_2025-04-29.jpg/1280px-Itabashi_Historical_Museum_2025-04-29.jpg",
+    "description": "Itabashi City Historical Museum is a museum in Itabashi City, Tokyo, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Itabashi City Historical Museum",
+      "Indoor visit option in Itabashi City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.7855,
+      "lng": 139.64322222
+    },
+    "officialWebsite": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.3,
+      "autumn": 8.6,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8,
+      "summer": 7.6,
+      "winter": 8,
+      "rain": 8.6,
+      "food": 7.5,
+      "photography": 9.2,
+      "relaxation": 8.7,
+      "value": 8.5,
+      "uniqueness": 8.7,
+      "family": 8.1,
+      "historyAndCulture": 8.5,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "itabashi-city",
+      "nearbyDestinationIds": [
+        "tokyo-daibutsu-jorenji",
+        "akatsuka-botanical-garden",
+        "itabashi-art-museum",
+        "itabashi-science-education-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "akatsuka-park",
+    "name": "Akatsuka Park",
+    "nameJa": "東京都立赤塚公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:itabashi",
+    "aliases": ["東京都立赤塚公園"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Akatsuka Park",
+      "東京都立赤塚公園",
+      "Itabashi City",
+      "板橋区",
+      "Tokyo",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Akatsuka_Park%2Cpedestrian_bridge.jpg/1280px-Akatsuka_Park%2Cpedestrian_bridge.jpg",
+    "heroImageSubject": {
+      "en": "Akatsuka Park",
+      "ja": "東京都立赤塚公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Akatsuka_Park%2Cpedestrian_bridge.jpg/1280px-Akatsuka_Park%2Cpedestrian_bridge.jpg",
+    "description": "Akatsuka Park (東京都立赤塚公園, Tōkyō Toritsu Akatsuka Kōen) is a public park in Itabashi Ward, Tokyo, Japan. The ruins of Akatsuka Castle can be found at the west end of the park.",
+    "highlights": [
+      "Walking paths and greenery at Akatsuka Park",
+      "Outdoor space in Itabashi City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.78491667,
+      "lng": 139.6565
+    },
+    "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index005.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.6,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8,
+      "summer": 8.2,
+      "winter": 7.8,
+      "rain": 6.2,
+      "food": 7.1,
+      "photography": 8.8,
+      "relaxation": 8.3,
+      "value": 8.5,
+      "uniqueness": 8.3,
+      "family": 8.1,
+      "historyAndCulture": 8.5,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "itabashi-city",
+      "nearbyDestinationIds": [
+        "tokyo-daibutsu-jorenji",
+        "akatsuka-botanical-garden",
+        "itabashi-art-museum",
+        "itabashi-science-education-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "suginami-city-local-history-museum",
+    "name": "Suginami City Local History Museum",
+    "nameJa": "杉並区立郷土博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Tokyo:suginami",
+    "aliases": ["杉並区立郷土博物館"],
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Suginami City Local History Museum",
+      "杉並区立郷土博物館",
+      "Suginami City",
+      "杉並区",
+      "Tokyo",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Suginami_Historical_Museum_2024-12-22.jpg/1280px-Suginami_Historical_Museum_2024-12-22.jpg",
+    "heroImageSubject": {
+      "en": "Suginami City Local History Museum",
+      "ja": "杉並区立郷土博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Suginami_Historical_Museum_2024-12-22.jpg/1280px-Suginami_Historical_Museum_2024-12-22.jpg",
+    "description": "Suginami City Local History Museum is a museum in Suginami City, Tokyo, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Suginami City Local History Museum",
+      "Indoor visit option in Suginami City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.68591667,
+      "lng": 139.64541667
+    },
+    "officialWebsite": "https://www.city.suginami.tokyo.jp/histmus/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.3,
+      "autumn": 8.8,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 8.1,
+      "summer": 8.2,
+      "winter": 7.9,
+      "rain": 8.9,
+      "food": 6.8,
+      "photography": 8.8,
+      "relaxation": 8.1,
+      "value": 8.7,
+      "uniqueness": 8.2,
+      "family": 7.8,
+      "historyAndCulture": 7.7,
+      "walkability": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "suginami-city",
+      "nearbyDestinationIds": [
+        "suginami-animation-museum",
+        "otaguro-park",
+        "koenji-pal-shopping-street",
+        "zenpukuji-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sankeien-garden",
+    "name": "Sankeien Garden",
+    "nameJa": "三溪園",
+    "kind": "garden",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["三溪園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Garden", "Nature", "Walking", "Photography"],
+    "tags": [
+      "Sankeien Garden",
+      "三溪園",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Garden",
+      "Nature",
+      "Walking",
+      "Photography"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Sangkaien_Garden.jpg/1280px-Sangkaien_Garden.jpg",
+    "heroImageSubject": {
+      "en": "Sankeien Garden",
+      "ja": "三溪園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Sangkaien_Garden.jpg/1280px-Sangkaien_Garden.jpg",
+    "description": "Sankei-en (三溪園, Three Creeks Garden) is a traditional Japanese-style garden in Naka Ward, Yokohama, Japan, which opened in 1906.",
+    "highlights": [
+      "Garden scenery at Sankeien Garden",
+      "Seasonal plantings in Yokohama City",
+      "Check the official website for opening days and admission"
+    ],
+    "coordinates": {
+      "lat": 35.41694444,
+      "lng": 139.65888889
+    },
+    "officialWebsite": "https://www.sankeien.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.9,
+      "autumn": 9.1,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.5,
+      "summer": 8.2,
+      "winter": 8.2,
+      "rain": 6.2,
+      "food": 7.4,
+      "photography": 9.1,
+      "relaxation": 8.4,
+      "value": 8.9,
+      "uniqueness": 8.1,
+      "family": 7.9,
+      "historyAndCulture": 8.3,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-museum-of-art",
+    "name": "Yokohama Museum of Art",
+    "nameJa": "横浜美術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜美術館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Yokohama Museum of Art",
+      "横浜美術館",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Yokohama_Museum_of_Art_2009.jpg/1280px-Yokohama_Museum_of_Art_2009.jpg",
+    "heroImageSubject": {
+      "en": "Yokohama Museum of Art",
+      "ja": "横浜美術館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Yokohama_Museum_of_Art_2009.jpg/1280px-Yokohama_Museum_of_Art_2009.jpg",
+    "description": "Yokohama Museum of Art (横浜美術館, Yokohama Bijutsukan), founded in 1989, is located in the futuristic Minato Mirai 21 district of the Japanese city Yokohama, next to the Yokohama Landmark Tower.",
+    "highlights": [
+      "Exhibits and local culture at Yokohama Museum of Art",
+      "Indoor visit option in Yokohama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.45711667,
+      "lng": 139.63067222
+    },
+    "officialWebsite": "https://yokohama.art.museum/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.3,
+      "autumn": 8.6,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 8,
+      "summer": 7.7,
+      "winter": 8,
+      "rain": 8.6,
+      "food": 6.6,
+      "photography": 8.8,
+      "relaxation": 8.5,
+      "value": 8.4,
+      "uniqueness": 8.3,
+      "family": 7.9,
+      "historyAndCulture": 8.2,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "osanbashi-terminal",
+    "name": "Osanbashi Yokohama International Passenger Terminal",
+    "nameJa": "大さん橋",
+    "kind": "viewpoint",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["大さん橋"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Viewpoint", "Photography", "Walking"],
+    "tags": [
+      "Osanbashi Yokohama International Passenger Terminal",
+      "大さん橋",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Viewpoint",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Osanbashi_Pier.jpg/1280px-Osanbashi_Pier.jpg",
+    "heroImageSubject": {
+      "en": "Osanbashi Yokohama International Passenger Terminal",
+      "ja": "大さん橋"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Osanbashi_Pier.jpg/1280px-Osanbashi_Pier.jpg",
+    "description": "Ōsanbashi Pier (大さん橋, ōsanbashi; pronounced [oːsambaɕi]) is the main international passenger pier at the Port of Yokohama, located in Naka Ward, Yokohama, Japan.",
+    "highlights": [
+      "Panoramic views at Osanbashi Yokohama International Passenger Terminal",
+      "Photo stop in Yokohama City",
+      "Check the official website for hours and access"
+    ],
+    "coordinates": {
+      "lat": 35.45166667,
+      "lng": 139.64777778
+    },
+    "officialWebsite": "https://osanbashi.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.1,
+      "autumn": 8.7,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 35,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 0.8,
+      "max": 1.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 7.9,
+      "summer": 8,
+      "winter": 8.2,
+      "rain": 6.9,
+      "food": 6.8,
+      "photography": 9.1,
+      "relaxation": 8.1,
+      "value": 8.5,
+      "uniqueness": 8.4,
+      "family": 8,
+      "historyAndCulture": 7.9,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-park",
+    "name": "Yokohama Park",
+    "nameJa": "横浜公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜公園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Yokohama Park",
+      "横浜公園",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/b2/%E6%A8%AA%E6%B5%9C%E5%85%AC%E5%9C%92.JPG",
+    "heroImageSubject": {
+      "en": "Yokohama Park",
+      "ja": "横浜公園"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/%E6%A8%AA%E6%B5%9C%E5%85%AC%E5%9C%92.JPG",
+    "description": "Yokohama Park is a public park in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Yokohama Park",
+      "Outdoor space in Yokohama City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.444294,
+      "lng": 139.640397
+    },
+    "officialWebsite": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen012.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.8,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 8.4,
+      "summer": 8.1,
+      "winter": 8,
+      "rain": 6.4,
+      "food": 7.2,
+      "photography": 9.1,
+      "relaxation": 8.4,
+      "value": 8.8,
+      "uniqueness": 8.6,
+      "family": 7.8,
+      "historyAndCulture": 7.7,
+      "walkability": 9.3
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "harbor-view-park",
+    "name": "Harbor View Park (Minato-no-Mieru-Oka Park)",
+    "nameJa": "港の見える丘公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["港の見える丘公園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Harbor View Park (Minato-no-Mieru-Oka Park)",
+      "港の見える丘公園",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Harbor_View_Park_%28Yokohama%29_Observation_deck.jpg/1280px-Harbor_View_Park_%28Yokohama%29_Observation_deck.jpg",
+    "heroImageSubject": {
+      "en": "Harbor View Park (Minato-no-Mieru-Oka Park)",
+      "ja": "港の見える丘公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Harbor_View_Park_%28Yokohama%29_Observation_deck.jpg/1280px-Harbor_View_Park_%28Yokohama%29_Observation_deck.jpg",
+    "description": "Harbor View Hill Park (Japanese: 港の見える丘公園 = Minato no mieru oka koen), or Harbor View Park as it is usually called in English, is a public park on the Bluff, Naka-ku, Yokohama, Japan, looking over the Port of Yokohama.",
+    "highlights": [
+      "Walking paths and greenery at Harbor View Park (Minato-no-Mieru-Oka Park)",
+      "Outdoor space in Yokohama City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.43988889,
+      "lng": 139.655
+    },
+    "officialWebsite": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen007.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.6,
+      "autumn": 8.9,
+      "winter": 7.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8,
+      "summer": 8.2,
+      "winter": 8,
+      "rain": 6.5,
+      "food": 6.5,
+      "photography": 9.2,
+      "relaxation": 8.8,
+      "value": 9,
+      "uniqueness": 8.9,
+      "family": 7.8,
+      "historyAndCulture": 8.3,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "motomachi-shopping-street",
+    "name": "Motomachi Shopping Street",
+    "nameJa": "元町商店街",
+    "kind": "shopping",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["元町商店街"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Shopping", "Food", "Culture"],
+    "tags": [
+      "Motomachi Shopping Street",
+      "元町商店街",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Shopping",
+      "Food",
+      "Culture"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/20250103_Motomachi%2C_Yokohama_122408.jpg/1280px-20250103_Motomachi%2C_Yokohama_122408.jpg",
+    "heroImageSubject": {
+      "en": "Motomachi Shopping Street",
+      "ja": "元町商店街"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/20250103_Motomachi%2C_Yokohama_122408.jpg/1280px-20250103_Motomachi%2C_Yokohama_122408.jpg",
+    "description": "Motomachi Shopping Street is a shopping in Yokohama City, Kanagawa, Japan, highlighted in the city's local catalogue.",
+    "highlights": [
+      "Shops and cafes at Motomachi Shopping Street",
+      "Local shopping in Yokohama City",
+      "Check individual shop hours before visiting"
+    ],
+    "coordinates": {
+      "lat": 35.4398466,
+      "lng": 139.6472137
+    },
+    "officialWebsite": "https://www.motomachi.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 7.8,
+      "autumn": 8.6,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 45,
+    "indoorPercent": 60,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 8.2,
+      "summer": 7.9,
+      "winter": 8,
+      "rain": 7.9,
+      "food": 6.5,
+      "photography": 8.7,
+      "relaxation": 8.3,
+      "value": 8.8,
+      "uniqueness": 8.9,
+      "family": 8.1,
+      "historyAndCulture": 8.2,
+      "walkability": 9.1
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "berrick-hall",
+    "name": "Berrick Hall",
+    "nameJa": "ベーリック・ホール",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["ベーリック・ホール"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Berrick Hall",
+      "ベーリック・ホール",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Berrick_hall_2024.jpg/1280px-Berrick_hall_2024.jpg",
+    "heroImageSubject": {
+      "en": "Berrick Hall",
+      "ja": "ベーリック・ホール"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Berrick_hall_2024.jpg/1280px-Berrick_hall_2024.jpg",
+    "description": "Berrick Hall is a historic site in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Historic site at Berrick Hall",
+      "Local heritage in Yokohama City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 35.43763889,
+      "lng": 139.65072222
+    },
+    "officialWebsite": "http://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.9,
+      "autumn": 8.7,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.5,
+      "summer": 7.6,
+      "winter": 8,
+      "rain": 7,
+      "food": 6.5,
+      "photography": 8.6,
+      "relaxation": 8.1,
+      "value": 8.9,
+      "uniqueness": 8.9,
+      "family": 7.9,
+      "historyAndCulture": 8.3,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-tram-museum",
+    "name": "Yokohama Tram Museum",
+    "nameJa": "横浜市電保存館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜市電保存館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Yokohama Tram Museum",
+      "横浜市電保存館",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/90/Yokohama-Tramport-00.jpg",
+    "heroImageSubject": {
+      "en": "Yokohama Tram Museum",
+      "ja": "横浜市電保存館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Yokohama-Tramport-00.jpg",
+    "description": "Yokohama Tram Museum is a museum in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Yokohama Tram Museum",
+      "Indoor visit option in Yokohama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.4204024,
+      "lng": 139.624495
+    },
+    "officialWebsite": "https://www.shiden.yokohama/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.3,
+      "autumn": 8.6,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 8,
+      "summer": 7.7,
+      "winter": 8,
+      "rain": 8.9,
+      "food": 6.9,
+      "photography": 9.1,
+      "relaxation": 8.5,
+      "value": 8.6,
+      "uniqueness": 8.3,
+      "family": 8,
+      "historyAndCulture": 8.2,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-history-museum",
+    "name": "Yokohama History Museum",
+    "nameJa": "横浜市歴史博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜市歴史博物館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Yokohama History Museum",
+      "横浜市歴史博物館",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Yokohama_History_Museum_20150201.jpg/1280px-Yokohama_History_Museum_20150201.jpg",
+    "heroImageSubject": {
+      "en": "Yokohama History Museum",
+      "ja": "横浜市歴史博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Yokohama_History_Museum_20150201.jpg/1280px-Yokohama_History_Museum_20150201.jpg",
+    "description": "Yokohama History Museum (横浜市歴史博物館, Yokohama-shi Rekishi Hakubutsukan) is a history museum in Tsuzuki-ku, Yokohama, Kanagawa, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Yokohama History Museum",
+      "Indoor visit option in Yokohama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.550086,
+      "lng": 139.578179
+    },
+    "officialWebsite": "https://www.rekihaku.city.yokohama.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.3,
+      "autumn": 8.7,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.1,
+      "summer": 7.9,
+      "winter": 8.5,
+      "rain": 8.8,
+      "food": 7.5,
+      "photography": 9.1,
+      "relaxation": 8.2,
+      "value": 8.8,
+      "uniqueness": 8.7,
+      "family": 8,
+      "historyAndCulture": 8,
+      "walkability": 9.1
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "nippon-maru-memorial-park",
+    "name": "Nippon Maru Memorial Park",
+    "nameJa": "日本丸メモリアルパーク",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["日本丸メモリアルパーク"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Nippon Maru Memorial Park",
+      "日本丸メモリアルパーク",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/53/Kremlin.ru._Yokohama.jpeg",
+    "heroImageSubject": {
+      "en": "Nippon Maru Memorial Park",
+      "ja": "日本丸メモリアルパーク"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Kremlin.ru._Yokohama.jpeg",
+    "description": "Nippon Maru Memorial Park (日本丸メモリアルパーク, Nippon Maru Memoriaru Pāku) is a park in Yokohama, Kanagawa Prefecture, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Nippon Maru Memorial Park",
+      "Outdoor space in Yokohama City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.453667,
+      "lng": 139.633
+    },
+    "officialWebsite": "https://www.nippon-maru.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.8,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.4,
+      "summer": 8.1,
+      "winter": 7.9,
+      "rain": 6.3,
+      "food": 6.9,
+      "photography": 8.7,
+      "relaxation": 8.3,
+      "value": 8.6,
+      "uniqueness": 8.2,
+      "family": 8.1,
+      "historyAndCulture": 7.8,
+      "walkability": 9.3
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-port-museum",
+    "name": "Yokohama Port Museum",
+    "nameJa": "横浜みなと博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜みなと博物館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Yokohama Port Museum",
+      "横浜みなと博物館",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Yokohama_Port_Museum_2022_-_01.jpg/1280px-Yokohama_Port_Museum_2022_-_01.jpg",
+    "heroImageSubject": {
+      "en": "Yokohama Port Museum",
+      "ja": "横浜みなと博物館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Yokohama_Port_Museum_2022_-_01.jpg/1280px-Yokohama_Port_Museum_2022_-_01.jpg",
+    "description": "Yokohama Port Museum (横浜みなと博物館, Yokohama Minato Myūjiamu), formerly known as Yokohama Maritime Museum is a museum in Yokohama, Kanagawa Prefecture, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Yokohama Port Museum",
+      "Indoor visit option in Yokohama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.4545,
+      "lng": 139.6342
+    },
+    "officialWebsite": "https://www.nippon-maru.or.jp/port-museum/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.4,
+      "autumn": 8.7,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 8.2,
+      "summer": 7.9,
+      "winter": 8.4,
+      "rain": 8.3,
+      "food": 7.1,
+      "photography": 8.6,
+      "relaxation": 8.2,
+      "value": 8.5,
+      "uniqueness": 8.8,
+      "family": 8.1,
+      "historyAndCulture": 7.7,
+      "walkability": 9.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-anpanman-children-s-museum",
+    "name": "Yokohama Anpanman Children's Museum",
+    "nameJa": "横浜アンパンマンこどもミュージアム",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜アンパンマンこどもミュージアム"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Yokohama Anpanman Children's Museum",
+      "横浜アンパンマンこどもミュージアム",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Yokohama_Anpanman_Children%27s_Museum_2019_-_03.jpg/1280px-Yokohama_Anpanman_Children%27s_Museum_2019_-_03.jpg",
+    "heroImageSubject": {
+      "en": "Yokohama Anpanman Children's Museum",
+      "ja": "横浜アンパンマンこどもミュージアム"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Yokohama_Anpanman_Children%27s_Museum_2019_-_03.jpg/1280px-Yokohama_Anpanman_Children%27s_Museum_2019_-_03.jpg",
+    "description": "Yokohama Anpanman Children's Museum (横浜アンパンマンこどもミュージアム, Yokohama Anpanman Kodomo Myūjiamu) is a complex in Minato Mirai 21, Yokohama, Kanagawa Prefecture, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Yokohama Anpanman Children's Museum",
+      "Indoor visit option in Yokohama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.46305556,
+      "lng": 139.62872222
+    },
+    "officialWebsite": "https://www.yokohama-anpanman.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.5,
+      "autumn": 8.6,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.4,
+      "summer": 7.8,
+      "winter": 8,
+      "rain": 8.3,
+      "food": 6.5,
+      "photography": 8.8,
+      "relaxation": 8.6,
+      "value": 8.7,
+      "uniqueness": 8.8,
+      "family": 7.8,
+      "historyAndCulture": 7.9,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "mitsubishi-minatomirai-industrial-museum",
+    "name": "Mitsubishi Minatomirai Industrial Museum",
+    "nameJa": "三菱みなとみらい技術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["三菱みなとみらい技術館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Mitsubishi Minatomirai Industrial Museum",
+      "三菱みなとみらい技術館",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mitsubishi_Minatomirai_Industrial_Museum_%40_Yokohama_%289052286583%29.jpg/1280px-Mitsubishi_Minatomirai_Industrial_Museum_%40_Yokohama_%289052286583%29.jpg",
+    "heroImageSubject": {
+      "en": "Mitsubishi Minatomirai Industrial Museum",
+      "ja": "三菱みなとみらい技術館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mitsubishi_Minatomirai_Industrial_Museum_%40_Yokohama_%289052286583%29.jpg/1280px-Mitsubishi_Minatomirai_Industrial_Museum_%40_Yokohama_%289052286583%29.jpg",
+    "description": "The Mitsubishi Minatomirai Industrial Museum (in Japanese, 三菱みなとみらい技術館) in a museum located in Yokohama, Kanagawa.",
+    "highlights": [
+      "Exhibits and local culture at Mitsubishi Minatomirai Industrial Museum",
+      "Indoor visit option in Yokohama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.455861,
+      "lng": 139.629889
+    },
+    "officialWebsite": "https://www.mhi.com/expertise/museum/minatomirai",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.3,
+      "autumn": 8.6,
+      "winter": 8.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.1,
+      "summer": 7.8,
+      "winter": 8.2,
+      "rain": 8.3,
+      "food": 6.5,
+      "photography": 9,
+      "relaxation": 8.7,
+      "value": 8.7,
+      "uniqueness": 8.2,
+      "family": 8.1,
+      "historyAndCulture": 7.9,
+      "walkability": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "nogeyama-zoo",
+    "name": "Nogeyama Zoo",
+    "nameJa": "野毛山動物園",
+    "kind": "zoo",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["野毛山動物園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Zoo", "Family", "Nature"],
+    "tags": [
+      "Nogeyama Zoo",
+      "野毛山動物園",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Zoo",
+      "Family",
+      "Nature"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nogeyama_Zoo.JPG/1280px-Nogeyama_Zoo.JPG",
+    "heroImageSubject": {
+      "en": "Nogeyama Zoo",
+      "ja": "野毛山動物園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nogeyama_Zoo.JPG/1280px-Nogeyama_Zoo.JPG",
+    "description": "Nogeyama Zoological Gardens (野毛山動物園, Nogeyama Dōbutsuen) is a free zoo opened in April 1951 and located in Nogeyama Park, in Nishi-ku, Yokohama, Japan.",
+    "highlights": [
+      "Animal exhibits at Nogeyama Zoo",
+      "Family visit in Yokohama City",
+      "Check the official website for hours and admission"
+    ],
+    "coordinates": {
+      "lat": 35.4475,
+      "lng": 139.62258333
+    },
+    "officialWebsite": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 8.1,
+      "autumn": 8.6,
+      "winter": 7.8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 50,
+    "indoorPercent": 25,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 7.9,
+      "summer": 7.7,
+      "winter": 7.8,
+      "rain": 7,
+      "food": 7.1,
+      "photography": 9.2,
+      "relaxation": 8.4,
+      "value": 8.7,
+      "uniqueness": 8.4,
+      "family": 7.8,
+      "historyAndCulture": 8,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "iseyama-kotaijingu",
+    "name": "Iseyama Kotaijingu",
+    "nameJa": "伊勢山皇大神宮",
+    "kind": "shrine",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["伊勢山皇大神宮"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Shrine", "History", "Culture"],
+    "tags": [
+      "Iseyama Kotaijingu",
+      "伊勢山皇大神宮",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Shrine",
+      "History",
+      "Culture"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Iseyama_koutai-jingu_Torii.jpg/1280px-Iseyama_koutai-jingu_Torii.jpg",
+    "heroImageSubject": {
+      "en": "Iseyama Kotaijingu",
+      "ja": "伊勢山皇大神宮"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Iseyama_koutai-jingu_Torii.jpg/1280px-Iseyama_koutai-jingu_Torii.jpg",
+    "description": "Iseyama Kotaijingu is a shrine in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Shrine grounds and history at Iseyama Kotaijingu",
+      "Quiet visit in Yokohama City",
+      "Check the official website for seasonal events"
+    ],
+    "coordinates": {
+      "lat": 35.45027778,
+      "lng": 139.62611111
+    },
+    "officialWebsite": "https://www.iseyama.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.9,
+      "autumn": 8.9,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 30,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.5,
+      "summer": 8.2,
+      "winter": 8.3,
+      "rain": 6.3,
+      "food": 6.5,
+      "photography": 8.8,
+      "relaxation": 8.5,
+      "value": 8.8,
+      "uniqueness": 8.2,
+      "family": 8,
+      "historyAndCulture": 8.5,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kanazawa-bunko",
+    "name": "Kanazawa Bunko",
+    "nameJa": "金沢文庫",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["金沢文庫"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Kanazawa Bunko",
+      "金沢文庫",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kanazawabunko_museum.jpg",
+    "heroImageSubject": {
+      "en": "Kanazawa Bunko",
+      "ja": "金沢文庫"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kanazawabunko_museum.jpg",
+    "description": "Kanazawa Bunko (金沢文庫), formally titled the Kanagawa Prefectural Kanazawa-Bunko Museum, is a museum located in Kanazawa Ward, Yokohama, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Kanazawa Bunko",
+      "Indoor visit option in Yokohama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.34394444,
+      "lng": 139.62869444
+    },
+    "officialWebsite": "https://www.pen-kanagawa.ed.jp/kanazawabunko/kanazawa.htm",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.5,
+      "autumn": 8.6,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.3,
+      "summer": 7.6,
+      "winter": 8.4,
+      "rain": 8.3,
+      "food": 7.2,
+      "photography": 8.7,
+      "relaxation": 8.8,
+      "value": 8.6,
+      "uniqueness": 8.6,
+      "family": 7.8,
+      "historyAndCulture": 8.3,
+      "walkability": 8.9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "honmoku-sancho-park",
+    "name": "Honmoku Sancho Park",
+    "nameJa": "本牧山頂公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["本牧山頂公園"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Honmoku Sancho Park",
+      "本牧山頂公園",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Yokohamahizakura_at_Mt_Honmoku_park_2018_%2802%29.jpg/1280px-Yokohamahizakura_at_Mt_Honmoku_park_2018_%2802%29.jpg",
+    "heroImageSubject": {
+      "en": "Honmoku Sancho Park",
+      "ja": "本牧山頂公園"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Yokohamahizakura_at_Mt_Honmoku_park_2018_%2802%29.jpg/1280px-Yokohamahizakura_at_Mt_Honmoku_park_2018_%2802%29.jpg",
+    "description": "Honmoku Sancho Park is a public park in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Honmoku Sancho Park",
+      "Outdoor space in Yokohama City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.42547222,
+      "lng": 139.66063889
+    },
+    "officialWebsite": "https://sancho-yokohamaueki.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.6,
+      "autumn": 8.9,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8,
+      "summer": 8.2,
+      "winter": 7.9,
+      "rain": 6.7,
+      "food": 6.9,
+      "photography": 8.9,
+      "relaxation": 8.3,
+      "value": 8.7,
+      "uniqueness": 8.4,
+      "family": 8,
+      "historyAndCulture": 8.5,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-doll-museum",
+    "name": "Yokohama Doll Museum",
+    "nameJa": "横浜人形の家",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜人形の家"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Yokohama Doll Museum",
+      "横浜人形の家",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YokohamaDollHouse.JPG",
+    "heroImageSubject": {
+      "en": "Yokohama Doll Museum",
+      "ja": "横浜人形の家"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/YokohamaDollHouse.JPG",
+    "description": "Yokohama Doll Museum is a museum in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Yokohama Doll Museum",
+      "Indoor visit option in Yokohama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.44316667,
+      "lng": 139.65211111
+    },
+    "officialWebsite": "https://www.doll-museum.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.4,
+      "autumn": 8.8,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.2,
+      "summer": 8.1,
+      "winter": 8.5,
+      "rain": 8.7,
+      "food": 6.6,
+      "photography": 8.9,
+      "relaxation": 8.7,
+      "value": 8.7,
+      "uniqueness": 8.3,
+      "family": 7.8,
+      "historyAndCulture": 8,
+      "walkability": 9.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-customs-museum",
+    "name": "Yokohama Customs Museum",
+    "nameJa": "横浜税関資料展示室",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜税関資料展示室", "横浜税関"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Museum", "Culture", "History", "Indoor"],
+    "tags": [
+      "Yokohama Customs Museum",
+      "横浜税関資料展示室",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2024_Yokohama_Customs_Headquarters_%281%29.jpg/1280px-2024_Yokohama_Customs_Headquarters_%281%29.jpg",
+    "heroImageSubject": {
+      "en": "Yokohama Customs Museum",
+      "ja": "横浜税関資料展示室"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2024_Yokohama_Customs_Headquarters_%281%29.jpg/1280px-2024_Yokohama_Customs_Headquarters_%281%29.jpg",
+    "description": "Yokohama Customs Museum is a museum in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Exhibits and local culture at Yokohama Customs Museum",
+      "Indoor visit option in Yokohama City",
+      "Check the official website for hours and tickets"
+    ],
+    "coordinates": {
+      "lat": 35.44916667,
+      "lng": 139.64244444
+    },
+    "officialWebsite": "https://www.customs.go.jp/yokohama/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.5,
+      "autumn": 8.7,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.5,
+      "summer": 7.9,
+      "winter": 8.3,
+      "rain": 8.5,
+      "food": 6.5,
+      "photography": 9.1,
+      "relaxation": 8.5,
+      "value": 8.7,
+      "uniqueness": 8.1,
+      "family": 7.8,
+      "historyAndCulture": 8.5,
+      "walkability": 9.3
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-port-opening-memorial-hall",
+    "name": "Yokohama Port Opening Memorial Hall",
+    "nameJa": "横浜市開港記念会館",
+    "kind": "historic",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜市開港記念会館"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["History", "Culture", "Walking"],
+    "tags": [
+      "Yokohama Port Opening Memorial Hall",
+      "横浜市開港記念会館",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "History",
+      "Culture",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Yokohama_Port_Opening_Memorial_Hall_2009.jpg/1280px-Yokohama_Port_Opening_Memorial_Hall_2009.jpg",
+    "heroImageSubject": {
+      "en": "Yokohama Port Opening Memorial Hall",
+      "ja": "横浜市開港記念会館"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Yokohama_Port_Opening_Memorial_Hall_2009.jpg/1280px-Yokohama_Port_Opening_Memorial_Hall_2009.jpg",
+    "description": "Yokohama Port Opening Memorial Hall is a historic site in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Historic site at Yokohama Port Opening Memorial Hall",
+      "Local heritage in Yokohama City",
+      "Check the official website for visiting information"
+    ],
+    "coordinates": {
+      "lat": 35.447648,
+      "lng": 139.641359
+    },
+    "officialWebsite": "https://www.city.yokohama.lg.jp/naka/madoguchi-shisetsu/riyoshisetsu/kaikokinenkaikan/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.7,
+      "autumn": 8.9,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    },
+    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 7.9,
+      "summer": 8.3,
+      "winter": 8,
+      "rain": 6.5,
+      "food": 6.5,
+      "photography": 8.8,
+      "relaxation": 8.6,
+      "value": 9,
+      "uniqueness": 8.6,
+      "family": 7.9,
+      "historyAndCulture": 7.9,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "general_entry",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kishamichi-promenade",
+    "name": "Kishamichi Promenade",
+    "nameJa": "汽車道",
+    "kind": "viewpoint",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["汽車道"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Viewpoint", "Photography", "Walking"],
+    "tags": [
+      "Kishamichi Promenade",
+      "汽車道",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Viewpoint",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Kisyamichi.jpg/1280px-Kisyamichi.jpg",
+    "heroImageSubject": {
+      "en": "Kishamichi Promenade",
+      "ja": "汽車道"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Kisyamichi.jpg/1280px-Kisyamichi.jpg",
+    "description": "Kishamichi Promenade is a viewpoint in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Panoramic views at Kishamichi Promenade",
+      "Photo stop in Yokohama City",
+      "Check the official website for hours and access"
+    ],
+    "coordinates": {
+      "lat": 35.4529248,
+      "lng": 139.6347003
+    },
+    "officialWebsite": "https://www.city.yokohama.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.1,
+      "autumn": 8.6,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 35,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 0.8,
+      "max": 1.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 7.9,
+      "summer": 7.6,
+      "winter": 8.5,
+      "rain": 6.6,
+      "food": 7.4,
+      "photography": 9,
+      "relaxation": 8.6,
+      "value": 8.5,
+      "uniqueness": 8.2,
+      "family": 7.8,
+      "historyAndCulture": 7.7,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "rinko-park",
+    "name": "Rinko Park",
+    "nameJa": "臨港パーク",
+    "kind": "park",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["臨港パーク"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Park", "Nature", "Family", "Walking"],
+    "tags": [
+      "Rinko Park",
+      "臨港パーク",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Park",
+      "Nature",
+      "Family",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Rinkoh_Park_01.jpg/1280px-Rinkoh_Park_01.jpg",
+    "heroImageSubject": {
+      "en": "Rinko Park",
+      "ja": "臨港パーク"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Rinkoh_Park_01.jpg/1280px-Rinkoh_Park_01.jpg",
+    "description": "Rinko Park is a public park in Yokohama City, Kanagawa, Japan.",
+    "highlights": [
+      "Walking paths and greenery at Rinko Park",
+      "Outdoor space in Yokohama City",
+      "Check the official website for seasonal hours"
+    ],
+    "coordinates": {
+      "lat": 35.46102778,
+      "lng": 139.63738889
+    },
+    "officialWebsite": "https://www.pacifico.co.jp/english/floorguide/outdoor/tabid/513/Default.aspx",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.1,
+      "summer": 7.6,
+      "autumn": 8.8,
+      "winter": 7.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 40,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.1,
+      "summer": 7.9,
+      "winter": 8.2,
+      "rain": 6.6,
+      "food": 7.4,
+      "photography": 8.6,
+      "relaxation": 8.5,
+      "value": 8.4,
+      "uniqueness": 8.9,
+      "family": 7.8,
+      "historyAndCulture": 7.8,
+      "walkability": 9.1
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-bay-bridge",
+    "name": "Yokohama Bay Bridge",
+    "nameJa": "横浜ベイブリッジ",
+    "kind": "bridge",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜ベイブリッジ"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["Landmark", "Photography", "Walking"],
+    "tags": [
+      "Yokohama Bay Bridge",
+      "横浜ベイブリッジ",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "Landmark",
+      "Photography",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Yokohama_Bay_Bridge.jpg/1280px-Yokohama_Bay_Bridge.jpg",
+    "heroImageSubject": {
+      "en": "Yokohama Bay Bridge",
+      "ja": "横浜ベイブリッジ"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Yokohama_Bay_Bridge.jpg/1280px-Yokohama_Bay_Bridge.jpg",
+    "description": "The Yokohama Bay Bridge (横浜ベイブリッジ, Yokohama Bei Buridji) is an 860 metres (2,820 ft) cable stayed bridge in Yokohama, Japan.",
+    "highlights": [
+      "Views from Yokohama Bay Bridge",
+      "Landmark crossing in Yokohama City",
+      "Check the official website for access notes"
+    ],
+    "coordinates": {
+      "lat": 35.454378,
+      "lng": 139.673907
+    },
+    "officialWebsite": "https://www.shutoko.jp/fun/lightup/baybridge/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.9,
+      "summer": 8.1,
+      "autumn": 8.8,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 30,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 0.5,
+      "max": 1
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 7.9,
+      "summer": 8.1,
+      "winter": 8.3,
+      "rain": 6.6,
+      "food": 6.5,
+      "photography": 8.7,
+      "relaxation": 8.1,
+      "value": 8.8,
+      "uniqueness": 8.4,
+      "family": 7.9,
+      "historyAndCulture": 8,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokohama-bay-side-marina",
+    "name": "Yokohama Bay Side Marina",
+    "nameJa": "横浜ベイサイドマリーナ",
+    "kind": "district",
+    "role": "poi",
+    "importance": "standard",
+    "placeType": "destination",
+    "municipalityId": "Kanagawa:yokohama",
+    "aliases": ["横浜ベイサイドマリーナ"],
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "categories": ["District", "Waterfront", "Walking"],
+    "tags": [
+      "Yokohama Bay Side Marina",
+      "横浜ベイサイドマリーナ",
+      "Yokohama City",
+      "横浜",
+      "Kanagawa",
+      "District",
+      "Waterfront",
+      "Walking"
+    ],
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yokohama_Bay_Side_Marina_01.JPG/1280px-Yokohama_Bay_Side_Marina_01.JPG",
+    "heroImageSubject": {
+      "en": "Yokohama Bay Side Marina",
+      "ja": "横浜ベイサイドマリーナ"
+    },
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yokohama_Bay_Side_Marina_01.JPG/1280px-Yokohama_Bay_Side_Marina_01.JPG",
+    "description": "Yokohama Bay Side Marina is a district in Yokohama City, Kanagawa, Japan, highlighted in the city's local catalogue.",
+    "highlights": [
+      "Waterfront district Yokohama Bay Side Marina",
+      "Walking area in Yokohama City",
+      "Check the official website for access and facilities"
+    ],
+    "coordinates": {
+      "lat": 35.38027778,
+      "lng": 139.64777778
+    },
+    "officialWebsite": "http://www.ybmarina.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.2,
+      "autumn": 8.8,
+      "winter": 7.8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+    },
+    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 45,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8.2,
+      "summer": 8.2,
+      "winter": 7.8,
+      "rain": 6.7,
+      "food": 7.5,
+      "photography": 9.2,
+      "relaxation": 8.2,
+      "value": 8.6,
+      "uniqueness": 8.4,
+      "family": 8.1,
+      "historyAndCulture": 8.3,
+      "walkability": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 4.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "source_missing",
+      "cost": {
+        "kind": "unavailable",
+        "reason": "source_missing"
+      },
+      "scope": "open_area",
+      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+      "checkedAt": "2026-12-19",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "See the official website for current opening hours and closure days.",
+    "relationships": {
+      "parentDestinationId": "yokohama-city",
+      "nearbyDestinationIds": [
+        "cup-noodles-museum-yokohama",
+        "hakkeijima",
+        "kannai-yokohama",
+        "kirin-beer-yokohama-factory"
       ]
     },
     "editorialLifecycle": "published"
