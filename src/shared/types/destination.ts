@@ -550,7 +550,12 @@ export interface DestinationRelationships {
 export interface Destination {
   id: string;
   /** Published display address, independent of routing coordinates. */
-  location?: { address?: string; latitude?: number; longitude?: number };
+  location?: {
+    address?: string;
+    addressJa?: string;
+    latitude?: number;
+    longitude?: number;
+  };
   /** Optional annual dates when a destination is closed to visitors. */
   closurePeriods?: DestinationClosurePeriod[];
   /** Canonical official visitor information or booking website. */

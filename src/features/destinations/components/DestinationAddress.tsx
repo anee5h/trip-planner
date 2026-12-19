@@ -5,52 +5,6 @@ import type { Destination } from "@/shared/types/destination";
 import { formatPrefecture } from "@/shared/utils/placeLabels";
 import { getMunicipalityName } from "@/shared/utils/placeLocality";
 
-// Visitor entrances, not parking or administrative offices. Checked 2026-12-19.
-// Keep postal codes as text, including any leading zero.
-const visitorAddresses = new Map([
-  [
-    "takahata-fudoson",
-    {
-      en: "733 Takahata, Hino, Tokyo 191-0031",
-      ja: "〒191-0031 東京都日野市高幡733",
-      source: "https://www.takahatafudoson.or.jp/?page_id=28",
-    },
-  ],
-  [
-    "tama-zoological-park",
-    {
-      en: "7-1-1 Hodokubo, Hino, Tokyo 191-0042",
-      ja: "〒191-0042 東京都日野市程久保7-1-1",
-      source: "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
-    },
-  ],
-  [
-    "keio-rail-land",
-    {
-      en: "3-36-39 Hodokubo, Hino, Tokyo 191-0042",
-      ja: "〒191-0042 東京都日野市程久保3-36-39",
-      source: "https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html",
-    },
-  ],
-  [
-    "hijikata-toshizo-museum",
-    {
-      en: "2-1-3 Ishida, Hino, Tokyo 191-0021",
-      ja: "〒191-0021 東京都日野市石田2-1-3",
-      source:
-        "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
-    },
-  ],
-  [
-    "keio-mogusaen",
-    {
-      en: "560 Mogusa, Hino, Tokyo",
-      ja: "東京都日野市百草560",
-      source: "https://www.keio-mogusaen.jp/guide/",
-    },
-  ],
-]);
-
 export function DestinationAddress({
   destination,
   locale,
@@ -67,8 +21,10 @@ export function DestinationAddress({
       ? getMunicipalityName(destination, locale)
       : municipality;
   const street =
-    visitorAddresses.get(destination.id)?.[locale] ||
-    destination.location?.address?.trim();
+    locale === "ja"
+      ? destination.location?.addressJa?.trim() ||
+        destination.location?.address?.trim()
+      : destination.location?.address?.trim();
   const parts = [...new Set([locality, prefecture].filter(Boolean))];
   const text =
     street ||

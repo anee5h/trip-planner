@@ -44,6 +44,10 @@
     "lat": 35.6704,
     "lng": 139.4242
   },
+  "location": {
+    "address": "2-1-3 Ishida, Hino, Tokyo 191-0021",
+    "addressJa": "〒191-0021 東京都日野市石田2-1-3"
+  },
   "description": "A private museum built on the ancestral home site of Shinsengumi commander Hijikata Toshizo in Hino. It displays his personal Izumi no Kami Kanesada sword, armor, and handwritten letters to fans and history enthusiasts.",
   "highlights": ["Museum", "History", "Culture"],
   "transportOptions": {
@@ -101,9 +105,15 @@
         "url": "https://www.city.hino.lg.jp/",
         "title": "Hino City official visitor guide",
         "accessedAt": "2026-08-02"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
+        "title": "Hino City: Hijikata Toshizo Museum facility information",
+        "accessedAt": "2026-12-19"
       }
     ],
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-19",
     "freshness": "current",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
     "changes": [
@@ -112,10 +122,16 @@
         "changedBy": "Meguruto editorial",
         "summary": "Added itinerary-ready hub POI",
         "method": "assisted"
+      },
+      {
+        "changedAt": "2026-12-19",
+        "changedBy": "Meguruto editorial",
+        "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
+        "method": "assisted"
       }
     ],
-    "reviewedAt": "2026-08-02",
-    "reviewedBy": "Meguruto Editorial Reviewer",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
     "fieldSources": {
       "comfort": [
         {
@@ -139,6 +155,14 @@
           "url": "catalogue-model://kai-89",
           "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "location": [
+        {
+          "type": "government",
+          "url": "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
+          "title": "Hino City: Hijikata Toshizo Museum facility information",
+          "accessedAt": "2026-12-19"
         }
       ]
     }

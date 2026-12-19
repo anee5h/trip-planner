@@ -233,6 +233,14 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
   it.each([
     ["takahata-fudoson", "en", "733 Takahata, Hino, Tokyo 191-0031"],
     ["takahata-fudoson", "ja", "〒191-0031 東京都日野市高幡733"],
+    ["tama-zoological-park", "en", "7-1-1 Hodokubo, Hino, Tokyo 191-0042"],
+    ["tama-zoological-park", "ja", "〒191-0042 東京都日野市程久保7-1-1"],
+    ["keio-rail-land", "en", "3-36-39 Hodokubo, Hino, Tokyo 191-0042"],
+    ["keio-rail-land", "ja", "〒191-0042 東京都日野市程久保3-36-39"],
+    ["hijikata-toshizo-museum", "en", "2-1-3 Ishida, Hino, Tokyo 191-0021"],
+    ["hijikata-toshizo-museum", "ja", "〒191-0021 東京都日野市石田2-1-3"],
+    ["keio-mogusaen", "en", "560 Mogusa, Hino, Tokyo"],
+    ["keio-mogusaen", "ja", "東京都日野市百草560"],
     ["shuri-castle-okinawa", "en", "1-2 Shurijo-mae, Naha, Okinawa 903-0815"],
     ["hino-city", "en", "Hino, Tokyo, Japan"],
   ] as const)(
