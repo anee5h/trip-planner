@@ -207,6 +207,28 @@ describe("KAI-564 city coverage PR 3", () => {
       expect(p.content?.ja?.description?.length, id).toBeGreaterThan(10);
     }
   });
+  it("keeps reservation copy consistent with the admission evidence for recent additions", () => {
+    const recent = destinations.filter((d) => d.addedAt === "2026-12-19");
+    expect(recent.length).toBeGreaterThanOrEqual(128);
+    for (const destination of recent) {
+      const en = destination.content?.en?.reservation ?? "";
+      const ja = destination.content?.ja?.reservation ?? "";
+      if (destination.admission?.state === "unavailable") {
+        expect(en, destination.id).toContain("Check the official website");
+        expect(ja, destination.id).toContain("公式サイト");
+        expect(ja, destination.id).not.toContain("無料");
+      } else if (destination.admission?.state === "not_applicable") {
+        expect(en, destination.id).toContain("open public area");
+        expect(ja, destination.id).toContain("公共エリア");
+      } else {
+        expect(en, destination.id).toContain(
+          "No advance reservation required for general admission",
+        );
+        expect(ja, destination.id).toContain("一般入場は事前予約不要");
+        expect(ja, destination.id).not.toContain("無料の公共エリア");
+      }
+    }
+  });
   it("does not publish unsupported rating or template season vectors for recent additions", () => {
     const recent = destinations.filter((d) => d.addedAt === "2026-12-19");
     expect(recent.length).toBeGreaterThanOrEqual(128);
