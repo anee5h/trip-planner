@@ -8,7 +8,11 @@
  * needs a human to check the source before any catalogue change.
  *
  *   npm run audit:jev-season-fit                        dry run: token and cost estimate, no network
- *   TYPESAFE_API_KEY=... npm run audit:jev-season-fit -- --run [--limit 50] [--threshold 4] [--output path.json]
+ *   TYPESAFE_API_KEY=... npm run audit:jev-season-fit -- --run [--limit 50] [--threshold 4] [--min-confidence 0.6] [--output reports/jev.json]
+ *
+ * Skips places with curated (manual, high confidence) season scores and places
+ * at or above --max-indoor (default 50) percent indoor; --include-all keeps them.
+ * `reports/` is gitignored. With --output, every flag is written to the file.
  *
  * Cost guard: the dry run prints an estimate, and `--run` refuses to start if
  * the estimate exceeds `--max-usd` (default 0.25). The run also stops once
@@ -42,6 +46,22 @@ export interface Place {
   categories?: string[];
   tags?: string[];
   season?: Partial<Record<Season, number>>;
+  indoorPercent?: number | null;
+  seasonMetadata?: { method?: string; confidence?: string } | null;
+}
+
+/**
+ * The rubric asks "how good is this season for the place itself", so indoor
+ * places (the catalogue rewards them in heat and cold) and places whose season
+ * scores were hand-curated with high confidence are expected to disagree. Skip
+ * them by default to keep the review queue short.
+ */
+export function skipReason(p: Place, maxIndoor: number): string | null {
+  const m = p.seasonMetadata;
+  if (m?.method === "manual" && m.confidence === "high") return "curated";
+  if (typeof p.indoorPercent === "number" && p.indoorPercent >= maxIndoor)
+    return "indoor";
+  return null;
 }
 
 export interface Flag {
@@ -176,7 +196,22 @@ async function main() {
   const limit = parsePositive("limit", arg("limit"), all.length);
   const threshold = parsePositive("threshold", arg("threshold"), 4);
   const maxUsd = parsePositive("max-usd", arg("max-usd"), 0.25);
-  const places = all.filter((p) => p.season).slice(0, limit);
+  const minConfidence = Number(arg("min-confidence") ?? 0);
+  if (
+    !Number.isFinite(minConfidence) ||
+    minConfidence < 0 ||
+    minConfidence > 1
+  ) {
+    throw new Error("--min-confidence must be between 0 and 1.");
+  }
+  // --include-all turns off the curated/indoor skips.
+  const includeAll = process.argv.includes("--include-all");
+  const maxIndoor = parsePositive("max-indoor", arg("max-indoor"), 50);
+  const places = all
+    .filter(
+      (p) => p.season && (includeAll || skipReason(p, maxIndoor) === null),
+    )
+    .slice(0, limit);
   const estimate = estimateUsd(places);
   console.log(
     `${places.length} places, estimated input cost $${estimate.toFixed(4)} (cap $${maxUsd}).`,
@@ -207,7 +242,11 @@ async function main() {
       const { answers, usage } = await ask(place, apiKey);
       spent +=
         (usage?.input_tokens ?? estimateTokens(place)) * USD_PER_INPUT_TOKEN;
-      flags.push(...compare(place, answers ?? {}, threshold));
+      flags.push(
+        ...compare(place, answers ?? {}, threshold).filter(
+          (f) => f.confidence === null || f.confidence >= minConfidence,
+        ),
+      );
     } catch (err) {
       failed += 1;
       console.error((err as Error).message);
@@ -222,6 +261,7 @@ async function main() {
       `${f.id} ${f.season}: catalogue ${f.catalogue} vs Jev ${f.jev} (conf ${f.confidence ?? "n/a"})`,
     );
   }
+  // Console shows the top 25; --output writes every flag, so nothing needs pasting.
   const out = arg("output");
   if (out) writeFileSync(out, JSON.stringify({ threshold, flags }, null, 2));
 }

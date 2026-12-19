@@ -5,6 +5,7 @@ import {
   compare,
   estimateUsd,
   parsePositive,
+  skipReason,
   toTenScale,
   type Place,
 } from "../audit-jev-season-fit";
@@ -61,5 +62,33 @@ describe("audit-jev-season-fit", () => {
         /positive number/,
       );
     }
+  });
+
+  it("skips curated and indoor places by default but keeps unknown indoor share", () => {
+    const curated: Place = {
+      id: "c",
+      name: "C",
+      seasonMetadata: { method: "manual", confidence: "high" },
+    };
+    expect(skipReason(curated, 50)).toBe("curated");
+    expect(skipReason({ id: "i", name: "I", indoorPercent: 90 }, 50)).toBe(
+      "indoor",
+    );
+    expect(
+      skipReason({ id: "o", name: "O", indoorPercent: 20 }, 50),
+    ).toBeNull();
+    expect(
+      skipReason({ id: "u", name: "U", indoorPercent: null }, 50),
+    ).toBeNull();
+    expect(
+      skipReason(
+        {
+          id: "l",
+          name: "L",
+          seasonMetadata: { method: "manual", confidence: "low" },
+        },
+        50,
+      ),
+    ).toBeNull();
   });
 });
