@@ -32,7 +32,9 @@ describe("audit-jev-season-fit", () => {
   });
 
   it("never treats a missing side as zero", () => {
-    expect(compare({ id: "y", name: "Y" }, { winter: { score: 0 } }, 1)).toEqual([]);
+    expect(
+      compare({ id: "y", name: "Y" }, { winter: { score: 0 } }, 1),
+    ).toEqual([]);
     expect(compare(place, {}, 1)).toEqual([]);
   });
 
@@ -55,7 +57,9 @@ describe("audit-jev-season-fit", () => {
     expect(parsePositive("max-usd", undefined, 0.25)).toBe(0.25);
     expect(parsePositive("max-usd", "0.5", 0.25)).toBe(0.5);
     for (const bad of ["abc", "0,25", "0", "-1", "Infinity", ""]) {
-      expect(() => parsePositive("max-usd", bad, 0.25)).toThrow(/positive number/);
+      expect(() => parsePositive("max-usd", bad, 0.25)).toThrow(
+        /positive number/,
+      );
     }
   });
 });

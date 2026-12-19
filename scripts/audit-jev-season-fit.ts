@@ -78,7 +78,9 @@ export const buildQuestions = () =>
 /** Rough upper-bound token count (about 3 chars per token for mixed EN/JA). */
 export const estimateTokens = (p: Place): number =>
   Math.ceil(
-    (JSON.stringify(buildState(p)).length + JSON.stringify(buildQuestions()).length) / 3,
+    (JSON.stringify(buildState(p)).length +
+      JSON.stringify(buildQuestions()).length) /
+      3,
   );
 
 export const estimateUsd = (places: Place[]): number =>
@@ -104,7 +106,12 @@ export function compare(
     const catalogue = place.season?.[season];
     const answer = answers[season];
     if (typeof catalogue !== "number" || !Number.isFinite(catalogue)) continue;
-    if (!answer || typeof answer.score !== "number" || !Number.isFinite(answer.score)) continue;
+    if (
+      !answer ||
+      typeof answer.score !== "number" ||
+      !Number.isFinite(answer.score)
+    )
+      continue;
     const jev = toTenScale(answer.score);
     const delta = jev - catalogue;
     if (Math.abs(delta) >= threshold) {
@@ -125,7 +132,10 @@ export function compare(
 async function ask(place: Place, apiKey: string) {
   const res = await fetch(ENDPOINT, {
     method: "POST",
-    headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      "Content-Type": "application/json",
+    },
     body: JSON.stringify({
       model: MODEL,
       state: buildState(place),
@@ -146,7 +156,11 @@ const arg = (name: string) => {
 };
 
 /** Fails closed: a non-numeric value must never disable the cost cap. */
-export function parsePositive(name: string, raw: string | undefined, fallback: number): number {
+export function parsePositive(
+  name: string,
+  raw: string | undefined,
+  fallback: number,
+): number {
   if (raw === undefined) return fallback;
   const value = Number(raw);
   if (!Number.isFinite(value) || value <= 0) {
@@ -168,13 +182,17 @@ async function main() {
     `${places.length} places, estimated input cost $${estimate.toFixed(4)} (cap $${maxUsd}).`,
   );
   if (!process.argv.includes("--run")) {
-    console.log("Dry run: no network call made. Pass --run with TYPESAFE_API_KEY to call Jev.");
+    console.log(
+      "Dry run: no network call made. Pass --run with TYPESAFE_API_KEY to call Jev.",
+    );
     return;
   }
   const apiKey = process.env.TYPESAFE_API_KEY;
   if (!apiKey) throw new Error("TYPESAFE_API_KEY is not set.");
   if (estimate > maxUsd) {
-    throw new Error(`Estimate $${estimate.toFixed(4)} exceeds --max-usd ${maxUsd}.`);
+    throw new Error(
+      `Estimate $${estimate.toFixed(4)} exceeds --max-usd ${maxUsd}.`,
+    );
   }
 
   const flags: Flag[] = [];
@@ -187,7 +205,8 @@ async function main() {
     }
     try {
       const { answers, usage } = await ask(place, apiKey);
-      spent += (usage?.input_tokens ?? estimateTokens(place)) * USD_PER_INPUT_TOKEN;
+      spent +=
+        (usage?.input_tokens ?? estimateTokens(place)) * USD_PER_INPUT_TOKEN;
       flags.push(...compare(place, answers ?? {}, threshold));
     } catch (err) {
       failed += 1;
