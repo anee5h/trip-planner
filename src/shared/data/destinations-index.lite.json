@@ -147500,26 +147500,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.3,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 7.4,
-      "photography": 8.7,
-      "relaxation": 8.2,
-      "value": 8.6,
-      "uniqueness": 8.2,
-      "family": 8,
-      "historyAndCulture": 8.4,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -147637,26 +147617,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8,
-      "summer": 7.6,
-      "winter": 8.3,
-      "rain": 6.1,
-      "food": 7.4,
-      "photography": 9.1,
-      "relaxation": 8.2,
-      "value": 8.4,
-      "uniqueness": 8.4,
-      "family": 7.8,
-      "historyAndCulture": 8.2,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -147774,26 +147734,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 8.9,
-      "food": 6.6,
-      "photography": 8.6,
-      "relaxation": 8.4,
-      "value": 8.5,
-      "uniqueness": 8.4,
-      "family": 7.9,
-      "historyAndCulture": 7.8,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -147911,26 +147851,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.2,
-      "summer": 8,
-      "winter": 7.8,
-      "rain": 6.3,
-      "food": 6.6,
-      "photography": 8.8,
-      "relaxation": 8.3,
-      "value": 8.8,
-      "uniqueness": 8.2,
-      "family": 8.1,
-      "historyAndCulture": 8.2,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148047,26 +147967,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8.1,
-      "summer": 7.9,
-      "winter": 8.2,
-      "rain": 6.5,
-      "food": 6.9,
-      "photography": 8.9,
-      "relaxation": 8.4,
-      "value": 8.5,
-      "uniqueness": 8.3,
-      "family": 8,
-      "historyAndCulture": 8,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -148184,26 +148084,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.1,
-      "summer": 7.9,
-      "winter": 8,
-      "rain": 8.8,
-      "food": 6.6,
-      "photography": 8.6,
-      "relaxation": 8.6,
-      "value": 8.9,
-      "uniqueness": 8.9,
-      "family": 8.1,
-      "historyAndCulture": 7.8,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148320,26 +148200,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 8,
-      "winter": 8.4,
-      "rain": 6.7,
-      "food": 6.8,
-      "photography": 8.9,
-      "relaxation": 8.5,
-      "value": 9,
-      "uniqueness": 8.3,
-      "family": 7.9,
-      "historyAndCulture": 7.8,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -148457,26 +148317,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.1,
-      "summer": 7.8,
-      "winter": 8.3,
-      "rain": 6.2,
-      "food": 7.5,
-      "photography": 8.9,
-      "relaxation": 8.1,
-      "value": 8.8,
-      "uniqueness": 8.1,
-      "family": 7.9,
-      "historyAndCulture": 7.8,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148594,26 +148434,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.1,
-      "summer": 8,
-      "winter": 7.8,
-      "rain": 8.4,
-      "food": 7.2,
-      "photography": 8.9,
-      "relaxation": 8.6,
-      "value": 8.9,
-      "uniqueness": 8.2,
-      "family": 7.8,
-      "historyAndCulture": 7.8,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -148730,26 +148550,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.4,
-      "summer": 7.8,
-      "winter": 8.5,
-      "rain": 6.8,
-      "food": 7.4,
-      "photography": 8.6,
-      "relaxation": 8.5,
-      "value": 8.9,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 7.9,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -148867,26 +148667,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.3,
-      "summer": 7.9,
-      "winter": 8,
-      "rain": 6.6,
-      "food": 6.6,
-      "photography": 9.2,
-      "relaxation": 8.2,
-      "value": 9,
-      "uniqueness": 8.2,
-      "family": 7.8,
-      "historyAndCulture": 8.4,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149004,26 +148784,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8.2,
-      "summer": 8,
-      "winter": 7.9,
-      "rain": 6.5,
-      "food": 7.4,
-      "photography": 9.2,
-      "relaxation": 8.2,
-      "value": 8.6,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 8,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149141,26 +148901,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 7.9,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 6.9,
-      "photography": 9.2,
-      "relaxation": 8.3,
-      "value": 8.9,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 7.8,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149278,26 +149018,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.1,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 6.8,
-      "photography": 8.6,
-      "relaxation": 8.5,
-      "value": 8.4,
-      "uniqueness": 8.3,
-      "family": 7.9,
-      "historyAndCulture": 7.9,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149415,26 +149135,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.1,
-      "summer": 8,
-      "winter": 7.8,
-      "rain": 8.4,
-      "food": 7.1,
-      "photography": 9,
-      "relaxation": 8.3,
-      "value": 8.8,
-      "uniqueness": 8.8,
-      "family": 8.1,
-      "historyAndCulture": 7.9,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149551,26 +149251,6 @@
       "max": 1
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 7.9,
-      "summer": 7.6,
-      "winter": 8.4,
-      "rain": 6.1,
-      "food": 6.6,
-      "photography": 9,
-      "relaxation": 8.3,
-      "value": 9,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 8,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -149688,26 +149368,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.3,
-      "summer": 7.7,
-      "winter": 8.5,
-      "rain": 6.1,
-      "food": 7.1,
-      "photography": 8.9,
-      "relaxation": 8.7,
-      "value": 8.6,
-      "uniqueness": 8.8,
-      "family": 7.8,
-      "historyAndCulture": 8.4,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149825,26 +149485,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8,
-      "summer": 7.6,
-      "winter": 8,
-      "rain": 8.6,
-      "food": 7.5,
-      "photography": 9.2,
-      "relaxation": 8.7,
-      "value": 8.5,
-      "uniqueness": 8.7,
-      "family": 8.1,
-      "historyAndCulture": 8.5,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -149962,26 +149602,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8,
-      "summer": 8.2,
-      "winter": 7.8,
-      "rain": 6.2,
-      "food": 7.1,
-      "photography": 8.8,
-      "relaxation": 8.3,
-      "value": 8.5,
-      "uniqueness": 8.3,
-      "family": 8.1,
-      "historyAndCulture": 8.5,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150099,26 +149719,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.1,
-      "summer": 8.2,
-      "winter": 7.9,
-      "rain": 8.9,
-      "food": 6.8,
-      "photography": 8.8,
-      "relaxation": 8.1,
-      "value": 8.7,
-      "uniqueness": 8.2,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150236,26 +149836,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.5,
-      "summer": 8.2,
-      "winter": 8.2,
-      "rain": 6.2,
-      "food": 7.4,
-      "photography": 9.1,
-      "relaxation": 8.4,
-      "value": 8.9,
-      "uniqueness": 8.1,
-      "family": 7.9,
-      "historyAndCulture": 8.3,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150373,26 +149953,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8,
-      "summer": 7.7,
-      "winter": 8,
-      "rain": 8.6,
-      "food": 6.6,
-      "photography": 8.8,
-      "relaxation": 8.5,
-      "value": 8.4,
-      "uniqueness": 8.3,
-      "family": 7.9,
-      "historyAndCulture": 8.2,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150509,26 +150069,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 7.9,
-      "summer": 8,
-      "winter": 8.2,
-      "rain": 6.9,
-      "food": 6.8,
-      "photography": 9.1,
-      "relaxation": 8.1,
-      "value": 8.5,
-      "uniqueness": 8.4,
-      "family": 8,
-      "historyAndCulture": 7.9,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -150646,26 +150186,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.4,
-      "summer": 8.1,
-      "winter": 8,
-      "rain": 6.4,
-      "food": 7.2,
-      "photography": 9.1,
-      "relaxation": 8.4,
-      "value": 8.8,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150783,26 +150303,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8,
-      "summer": 8.2,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 6.5,
-      "photography": 9.2,
-      "relaxation": 8.8,
-      "value": 9,
-      "uniqueness": 8.9,
-      "family": 7.8,
-      "historyAndCulture": 8.3,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -150919,26 +150419,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.2,
-      "summer": 7.9,
-      "winter": 8,
-      "rain": 7.9,
-      "food": 6.5,
-      "photography": 8.7,
-      "relaxation": 8.3,
-      "value": 8.8,
-      "uniqueness": 8.9,
-      "family": 8.1,
-      "historyAndCulture": 8.2,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5,
@@ -151055,26 +150535,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.5,
-      "summer": 7.6,
-      "winter": 8,
-      "rain": 7,
-      "food": 6.5,
-      "photography": 8.6,
-      "relaxation": 8.1,
-      "value": 8.9,
-      "uniqueness": 8.9,
-      "family": 7.9,
-      "historyAndCulture": 8.3,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -151192,26 +150652,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8,
-      "summer": 7.7,
-      "winter": 8,
-      "rain": 8.9,
-      "food": 6.9,
-      "photography": 9.1,
-      "relaxation": 8.5,
-      "value": 8.6,
-      "uniqueness": 8.3,
-      "family": 8,
-      "historyAndCulture": 8.2,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151329,26 +150769,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8.1,
-      "summer": 7.9,
-      "winter": 8.5,
-      "rain": 8.8,
-      "food": 7.5,
-      "photography": 9.1,
-      "relaxation": 8.2,
-      "value": 8.8,
-      "uniqueness": 8.7,
-      "family": 8,
-      "historyAndCulture": 8,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151466,26 +150886,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.4,
-      "summer": 8.1,
-      "winter": 7.9,
-      "rain": 6.3,
-      "food": 6.9,
-      "photography": 8.7,
-      "relaxation": 8.3,
-      "value": 8.6,
-      "uniqueness": 8.2,
-      "family": 8.1,
-      "historyAndCulture": 7.8,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151603,26 +151003,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.2,
-      "summer": 7.9,
-      "winter": 8.4,
-      "rain": 8.3,
-      "food": 7.1,
-      "photography": 8.6,
-      "relaxation": 8.2,
-      "value": 8.5,
-      "uniqueness": 8.8,
-      "family": 8.1,
-      "historyAndCulture": 7.7,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151740,26 +151120,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.4,
-      "summer": 7.8,
-      "winter": 8,
-      "rain": 8.3,
-      "food": 6.5,
-      "photography": 8.8,
-      "relaxation": 8.6,
-      "value": 8.7,
-      "uniqueness": 8.8,
-      "family": 7.8,
-      "historyAndCulture": 7.9,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -151877,26 +151237,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.1,
-      "summer": 7.8,
-      "winter": 8.2,
-      "rain": 8.3,
-      "food": 6.5,
-      "photography": 9,
-      "relaxation": 8.7,
-      "value": 8.7,
-      "uniqueness": 8.2,
-      "family": 8.1,
-      "historyAndCulture": 7.9,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152013,26 +151353,6 @@
       "max": 2.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 7.9,
-      "summer": 7.7,
-      "winter": 7.8,
-      "rain": 7,
-      "food": 7.1,
-      "photography": 9.2,
-      "relaxation": 8.4,
-      "value": 8.7,
-      "uniqueness": 8.4,
-      "family": 7.8,
-      "historyAndCulture": 8,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5,
@@ -152149,26 +151469,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8.5,
-      "summer": 8.2,
-      "winter": 8.3,
-      "rain": 6.3,
-      "food": 6.5,
-      "photography": 8.8,
-      "relaxation": 8.5,
-      "value": 8.8,
-      "uniqueness": 8.2,
-      "family": 8,
-      "historyAndCulture": 8.5,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -152286,26 +151586,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.3,
-      "summer": 7.6,
-      "winter": 8.4,
-      "rain": 8.3,
-      "food": 7.2,
-      "photography": 8.7,
-      "relaxation": 8.8,
-      "value": 8.6,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 8.3,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152423,26 +151703,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8,
-      "summer": 8.2,
-      "winter": 7.9,
-      "rain": 6.7,
-      "food": 6.9,
-      "photography": 8.9,
-      "relaxation": 8.3,
-      "value": 8.7,
-      "uniqueness": 8.4,
-      "family": 8,
-      "historyAndCulture": 8.5,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152560,26 +151820,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8.2,
-      "summer": 8.1,
-      "winter": 8.5,
-      "rain": 8.7,
-      "food": 6.6,
-      "photography": 8.9,
-      "relaxation": 8.7,
-      "value": 8.7,
-      "uniqueness": 8.3,
-      "family": 7.8,
-      "historyAndCulture": 8,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152697,26 +151937,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8.5,
-      "summer": 7.9,
-      "winter": 8.3,
-      "rain": 8.5,
-      "food": 6.5,
-      "photography": 9.1,
-      "relaxation": 8.5,
-      "value": 8.7,
-      "uniqueness": 8.1,
-      "family": 7.8,
-      "historyAndCulture": 8.5,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -152833,26 +152053,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 7.9,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 6.5,
-      "photography": 8.8,
-      "relaxation": 8.6,
-      "value": 9,
-      "uniqueness": 8.6,
-      "family": 7.9,
-      "historyAndCulture": 7.9,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -152969,26 +152169,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 7.9,
-      "summer": 7.6,
-      "winter": 8.5,
-      "rain": 6.6,
-      "food": 7.4,
-      "photography": 9,
-      "relaxation": 8.6,
-      "value": 8.5,
-      "uniqueness": 8.2,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -153106,26 +152286,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.1,
-      "summer": 7.9,
-      "winter": 8.2,
-      "rain": 6.6,
-      "food": 7.4,
-      "photography": 8.6,
-      "relaxation": 8.5,
-      "value": 8.4,
-      "uniqueness": 8.9,
-      "family": 7.8,
-      "historyAndCulture": 7.8,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -153242,26 +152402,6 @@
       "max": 1
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 7.9,
-      "summer": 8.1,
-      "winter": 8.3,
-      "rain": 6.6,
-      "food": 6.5,
-      "photography": 8.7,
-      "relaxation": 8.1,
-      "value": 8.8,
-      "uniqueness": 8.4,
-      "family": 7.9,
-      "historyAndCulture": 8,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -153378,26 +152518,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 8.2,
-      "winter": 7.8,
-      "rain": 6.7,
-      "food": 7.5,
-      "photography": 9.2,
-      "relaxation": 8.2,
-      "value": 8.6,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 8.3,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -153515,26 +152635,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.4,
-      "summer": 7.8,
-      "winter": 8,
-      "rain": 6,
-      "food": 6.5,
-      "photography": 8.6,
-      "relaxation": 8.2,
-      "value": 8.4,
-      "uniqueness": 8.4,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -153580,7 +152680,7 @@
       "parentDestinationId": "chigasaki-city",
       "nearbyDestinationIds": [
         "chigasaki-city-museum-of-art",
-        "eboshi-iwa-ubajima"
+        "chigasaki-city-museum"
       ]
     },
     "editorialLifecycle": "published"
@@ -153650,26 +152750,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8,
-      "summer": 8.1,
-      "winter": 8,
-      "rain": 8.3,
-      "food": 6.6,
-      "photography": 8.9,
-      "relaxation": 8.7,
-      "value": 8.6,
-      "uniqueness": 8.3,
-      "family": 8,
-      "historyAndCulture": 8.2,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -153713,103 +152793,87 @@
     "openingHours": "See the official website for current opening hours and closure days.",
     "relationships": {
       "parentDestinationId": "chigasaki-city",
-      "nearbyDestinationIds": ["southern-beach-chigasaki", "eboshi-iwa-ubajima"]
+      "nearbyDestinationIds": [
+        "southern-beach-chigasaki",
+        "chigasaki-city-museum"
+      ]
     },
     "editorialLifecycle": "published"
   },
   {
-    "id": "eboshi-iwa-ubajima",
-    "name": "Eboshi-iwa (Ubajima)",
-    "nameJa": "姥島",
-    "kind": "viewpoint",
+    "id": "chigasaki-city-museum",
+    "name": "Chigasaki City Museum",
+    "nameJa": "茅ヶ崎市博物館",
+    "kind": "museum",
     "role": "poi",
     "importance": "standard",
     "placeType": "destination",
     "municipalityId": "Kanagawa:chigasaki",
-    "aliases": ["姥島"],
+    "aliases": ["茅ヶ崎市博物館"],
     "prefecture": "Kanagawa",
     "region": "Kanto",
-    "categories": ["Viewpoint", "Photography", "Walking"],
+    "categories": ["Museum", "Culture", "History", "Indoor"],
     "tags": [
-      "Eboshi-iwa (Ubajima)",
-      "姥島",
+      "Chigasaki City Museum",
+      "茅ヶ崎市博物館",
       "Chigasaki City",
       "茅ヶ崎市",
       "Kanagawa",
-      "Viewpoint",
-      "Photography",
-      "Walking"
+      "Museum",
+      "Culture",
+      "History",
+      "Indoor"
     ],
-    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ebosiiwa01.jpg/1280px-Ebosiiwa01.jpg",
+    "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chigasaki_City_Museum_-_2024_May_3_various_22_11_10_018000.jpg/1280px-Chigasaki_City_Museum_-_2024_May_3_various_22_11_10_018000.jpg",
     "heroImageSubject": {
-      "en": "Eboshi-iwa (Ubajima)",
-      "ja": "姥島"
+      "en": "Chigasaki City Museum",
+      "ja": "茅ヶ崎市博物館"
     },
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ebosiiwa01.jpg/1280px-Ebosiiwa01.jpg",
-    "description": "Eboshi-iwa (Ubajima) is a viewpoint in Chigasaki City, Kanagawa, Japan.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chigasaki_City_Museum_-_2024_May_3_various_22_11_10_018000.jpg/1280px-Chigasaki_City_Museum_-_2024_May_3_various_22_11_10_018000.jpg",
+    "description": "Chigasaki City Museum is a museum in Chigasaki City, Kanagawa, Japan.",
     "highlights": [
-      "Views at Eboshi-iwa (Ubajima)",
-      "Photo stop in Chigasaki City",
-      "Check the official website for hours and access"
+      "Exhibits and local culture at Chigasaki City Museum",
+      "Indoor visit option in Chigasaki City",
+      "Check the official website for hours and tickets"
     ],
     "coordinates": {
-      "lat": 35.30216667,
-      "lng": 139.41511111
+      "lat": 35.36330556,
+      "lng": 139.41205556
     },
-    "officialWebsite": "https://www.city.chigasaki.kanagawa.jp/",
+    "officialWebsite": "https://www.city.chigasaki.kanagawa.jp/bunka_rekishi/1023599/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
-      "spring": 8.9,
-      "summer": 8.1,
-      "autumn": 8.8,
-      "winter": 8
+      "spring": 8.5,
+      "summer": 8.2,
+      "autumn": 8.6,
+      "winter": 8.3
     },
     "seasonMetadata": {
       "method": "manual",
       "modelVersion": "season-model-v1",
       "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
-    "weatherDependence": "high",
-    "walkingMin": 35,
-    "indoorPercent": 10,
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 55,
+    "indoorPercent": 90,
     "recommendedVisitHours": {
-      "min": 0.8,
-      "max": 1.5
+      "min": 1,
+      "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 7.9,
-      "summer": 8.2,
-      "winter": 8.5,
-      "rain": 6.7,
-      "food": 7.2,
-      "photography": 8.6,
-      "relaxation": 8.5,
-      "value": 8.5,
-      "uniqueness": 8.7,
-      "family": 8,
-      "historyAndCulture": 7.9,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
-      "value": 4.9,
+      "value": 5.3,
       "rubricVersion": "kai-89-overall-v2",
       "confidence": "low",
       "coverage": 0.9,
       "provenance": {
         "sourceClass": "model",
-        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
     },
@@ -153825,7 +152889,7 @@
         "kind": "unavailable",
         "reason": "source_missing"
       },
-      "scope": "open_area",
+      "scope": "general_entry",
       "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
       "checkedAt": "2026-12-19",
       "reviewIntervalMonths": 12
@@ -153837,8 +152901,8 @@
     },
     "walkingIntensity": "low",
     "comfort": {
-      "heatTolerance": 4,
-      "rainFriendly": 3,
+      "heatTolerance": 7,
+      "rainFriendly": 7,
       "walkingIntensity": 2
     },
     "openingHours": "See the official website for current opening hours and closure days.",
@@ -153916,26 +152980,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.2,
-      "summer": 7.8,
-      "winter": 8,
-      "rain": 8.6,
-      "food": 7.1,
-      "photography": 8.6,
-      "relaxation": 8.4,
-      "value": 8.9,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -154048,26 +153092,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.3,
-      "summer": 8,
-      "winter": 8,
-      "rain": 6.6,
-      "food": 6.8,
-      "photography": 8.6,
-      "relaxation": 8.3,
-      "value": 8.5,
-      "uniqueness": 8.2,
-      "family": 7.9,
-      "historyAndCulture": 8.3,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -154184,26 +153208,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 8.4,
-      "summer": 7.9,
-      "winter": 8,
-      "rain": 6.6,
-      "food": 7.2,
-      "photography": 8.9,
-      "relaxation": 8.6,
-      "value": 8.7,
-      "uniqueness": 8.6,
-      "family": 8.1,
-      "historyAndCulture": 8,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -154320,26 +153324,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8,
-      "summer": 7.9,
-      "winter": 8.5,
-      "rain": 7.1,
-      "food": 7.5,
-      "photography": 8.9,
-      "relaxation": 8.1,
-      "value": 8.5,
-      "uniqueness": 8.9,
-      "family": 7.9,
-      "historyAndCulture": 8.2,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.4,
@@ -154456,26 +153440,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 8.3,
-      "winter": 7.8,
-      "rain": 8.4,
-      "food": 7.1,
-      "photography": 9.1,
-      "relaxation": 8.1,
-      "value": 8.9,
-      "uniqueness": 8.7,
-      "family": 8,
-      "historyAndCulture": 7.8,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 6,
@@ -154588,26 +153552,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 7.7,
-      "winter": 8,
-      "rain": 8.3,
-      "food": 7.2,
-      "photography": 8.8,
-      "relaxation": 8.5,
-      "value": 8.8,
-      "uniqueness": 8.6,
-      "family": 8,
-      "historyAndCulture": 8.3,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -154725,26 +153669,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.1,
-      "summer": 7.9,
-      "winter": 7.8,
-      "rain": 6.1,
-      "food": 6.5,
-      "photography": 9.2,
-      "relaxation": 8.8,
-      "value": 8.7,
-      "uniqueness": 8.4,
-      "family": 7.9,
-      "historyAndCulture": 7.9,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -154862,26 +153786,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.1,
-      "summer": 8.2,
-      "winter": 7.8,
-      "rain": 6.7,
-      "food": 7.5,
-      "photography": 9.2,
-      "relaxation": 8.5,
-      "value": 8.4,
-      "uniqueness": 8.7,
-      "family": 7.8,
-      "historyAndCulture": 7.9,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -154999,26 +153903,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.5,
-      "summer": 7.6,
-      "winter": 8.5,
-      "rain": 6.3,
-      "food": 7.5,
-      "photography": 8.8,
-      "relaxation": 8.8,
-      "value": 8.6,
-      "uniqueness": 8.7,
-      "family": 7.8,
-      "historyAndCulture": 8.2,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -155135,26 +154019,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.3,
-      "summer": 7.6,
-      "winter": 7.9,
-      "rain": 6.6,
-      "food": 6.9,
-      "photography": 8.7,
-      "relaxation": 8.8,
-      "value": 8.5,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 8.4,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -155271,26 +154135,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.1,
-      "summer": 7.8,
-      "winter": 8.2,
-      "rain": 6.9,
-      "food": 7.2,
-      "photography": 9.2,
-      "relaxation": 8.5,
-      "value": 8.7,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 7.9,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -155408,26 +154252,6 @@
       "max": 3
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.4,
-      "summer": 7.9,
-      "winter": 8,
-      "rain": 6.9,
-      "food": 6.5,
-      "photography": 8.6,
-      "relaxation": 8.4,
-      "value": 8.9,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 7.7,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -155544,26 +154368,6 @@
       "max": 2.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.1,
-      "summer": 7.8,
-      "winter": 8,
-      "rain": 6.9,
-      "food": 7.1,
-      "photography": 8.8,
-      "relaxation": 8.8,
-      "value": 8.8,
-      "uniqueness": 8.8,
-      "family": 8,
-      "historyAndCulture": 7.7,
-      "walkability": 8.5
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5,
@@ -155681,26 +154485,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.4,
-      "summer": 8.1,
-      "winter": 8,
-      "rain": 8.6,
-      "food": 7.4,
-      "photography": 8.9,
-      "relaxation": 8.3,
-      "value": 8.9,
-      "uniqueness": 8.8,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -155818,26 +154602,6 @@
       "max": 2.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.2,
-      "summer": 8,
-      "winter": 8,
-      "rain": 7.1,
-      "food": 6.8,
-      "photography": 9.2,
-      "relaxation": 8.3,
-      "value": 8.9,
-      "uniqueness": 8.6,
-      "family": 8.1,
-      "historyAndCulture": 8.4,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.4,
@@ -155955,26 +154719,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.2,
-      "summer": 8.2,
-      "winter": 8.2,
-      "rain": 8.4,
-      "food": 7.4,
-      "photography": 9.1,
-      "relaxation": 8.3,
-      "value": 9,
-      "uniqueness": 8.9,
-      "family": 7.8,
-      "historyAndCulture": 7.8,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -156092,26 +154836,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 7.9,
-      "summer": 7.7,
-      "winter": 8.4,
-      "rain": 8.3,
-      "food": 7.5,
-      "photography": 8.6,
-      "relaxation": 8.1,
-      "value": 8.9,
-      "uniqueness": 8.6,
-      "family": 7.9,
-      "historyAndCulture": 7.9,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -156229,26 +154953,6 @@
       "max": 2.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8,
-      "summer": 8.1,
-      "winter": 8,
-      "rain": 6.5,
-      "food": 6.8,
-      "photography": 8.7,
-      "relaxation": 8.5,
-      "value": 8.7,
-      "uniqueness": 8.1,
-      "family": 7.9,
-      "historyAndCulture": 8.2,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.4,
@@ -156365,26 +155069,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.5,
-      "summer": 7.6,
-      "winter": 7.8,
-      "rain": 6.9,
-      "food": 6.6,
-      "photography": 9,
-      "relaxation": 8.6,
-      "value": 8.7,
-      "uniqueness": 8.7,
-      "family": 8.1,
-      "historyAndCulture": 8.4,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -156502,26 +155186,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.3,
-      "summer": 8.2,
-      "winter": 8,
-      "rain": 6.6,
-      "food": 7.1,
-      "photography": 8.9,
-      "relaxation": 8.1,
-      "value": 8.6,
-      "uniqueness": 8.8,
-      "family": 7.9,
-      "historyAndCulture": 8.4,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -156639,26 +155303,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.4,
-      "summer": 7.9,
-      "winter": 8.5,
-      "rain": 8.4,
-      "food": 7.5,
-      "photography": 8.6,
-      "relaxation": 8.6,
-      "value": 8.4,
-      "uniqueness": 8.6,
-      "family": 7.8,
-      "historyAndCulture": 7.9,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -156776,26 +155420,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.2,
-      "summer": 8.3,
-      "winter": 8,
-      "rain": 8.1,
-      "food": 6.5,
-      "photography": 8.9,
-      "relaxation": 8.7,
-      "value": 8.9,
-      "uniqueness": 8.7,
-      "family": 7.9,
-      "historyAndCulture": 7.9,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -156912,26 +155536,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8.3,
-      "summer": 8.3,
-      "winter": 7.9,
-      "rain": 6.4,
-      "food": 6.9,
-      "photography": 8.7,
-      "relaxation": 8.7,
-      "value": 8.6,
-      "uniqueness": 8.7,
-      "family": 8.1,
-      "historyAndCulture": 8.5,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -157048,26 +155652,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8.2,
-      "summer": 8,
-      "winter": 8.4,
-      "rain": 6.5,
-      "food": 7.4,
-      "photography": 8.8,
-      "relaxation": 8.1,
-      "value": 8.9,
-      "uniqueness": 8.7,
-      "family": 7.8,
-      "historyAndCulture": 8.5,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -157185,26 +155769,6 @@
       "max": 2.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.6,
-      "couple": 7.9,
-      "summer": 8.3,
-      "winter": 8.2,
-      "rain": 6.7,
-      "food": 7.4,
-      "photography": 8.8,
-      "relaxation": 8.2,
-      "value": 8.5,
-      "uniqueness": 8.7,
-      "family": 8.1,
-      "historyAndCulture": 8,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.4,
@@ -157322,26 +155886,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.4,
-      "summer": 8.1,
-      "winter": 8.2,
-      "rain": 8.3,
-      "food": 7.5,
-      "photography": 8.9,
-      "relaxation": 8.1,
-      "value": 9,
-      "uniqueness": 8.4,
-      "family": 8.1,
-      "historyAndCulture": 7.8,
-      "walkability": 9.3
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -157458,26 +156002,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.3,
-      "summer": 8,
-      "winter": 8.5,
-      "rain": 8.2,
-      "food": 6.6,
-      "photography": 8.8,
-      "relaxation": 8.7,
-      "value": 8.7,
-      "uniqueness": 8.3,
-      "family": 7.9,
-      "historyAndCulture": 8.4,
-      "walkability": 8.9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -157594,26 +156118,6 @@
       "max": 3
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 8.1,
-      "winter": 8.3,
-      "rain": 6.5,
-      "food": 6.9,
-      "photography": 8.7,
-      "relaxation": 8.7,
-      "value": 8.5,
-      "uniqueness": 8.3,
-      "family": 7.8,
-      "historyAndCulture": 8.3,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -157729,26 +156233,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.2,
-      "summer": 8.3,
-      "winter": 7.9,
-      "rain": 6.3,
-      "food": 6.6,
-      "photography": 8.8,
-      "relaxation": 8.6,
-      "value": 8.9,
-      "uniqueness": 8.4,
-      "family": 7.8,
-      "historyAndCulture": 7.7,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -157865,26 +156349,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.1,
-      "summer": 7.8,
-      "winter": 8,
-      "rain": 8.6,
-      "food": 7.5,
-      "photography": 8.9,
-      "relaxation": 8.4,
-      "value": 8.8,
-      "uniqueness": 8.3,
-      "family": 8,
-      "historyAndCulture": 7.9,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 6,
@@ -158001,26 +156465,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.4,
-      "couple": 8.1,
-      "summer": 7.7,
-      "winter": 8.3,
-      "rain": 7,
-      "food": 6.8,
-      "photography": 9.2,
-      "relaxation": 8.5,
-      "value": 8.5,
-      "uniqueness": 8.2,
-      "family": 8,
-      "historyAndCulture": 7.8,
-      "walkability": 9.1
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -158137,26 +156581,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8.4,
-      "summer": 8.2,
-      "winter": 8.5,
-      "rain": 6.4,
-      "food": 6.5,
-      "photography": 9.1,
-      "relaxation": 8.1,
-      "value": 8.8,
-      "uniqueness": 8.1,
-      "family": 8.1,
-      "historyAndCulture": 8,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -158274,26 +156698,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.3,
-      "summer": 7.7,
-      "winter": 8,
-      "rain": 8.3,
-      "food": 6.6,
-      "photography": 9,
-      "relaxation": 8.6,
-      "value": 8.9,
-      "uniqueness": 8.9,
-      "family": 8.1,
-      "historyAndCulture": 8.3,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -158411,26 +156815,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.3,
-      "couple": 8.2,
-      "summer": 7.8,
-      "winter": 8.4,
-      "rain": 8.6,
-      "food": 6.5,
-      "photography": 8.7,
-      "relaxation": 8.8,
-      "value": 8.8,
-      "uniqueness": 8.9,
-      "family": 8.1,
-      "historyAndCulture": 8.3,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -158543,26 +156927,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 8.4,
-      "summer": 7.8,
-      "winter": 8.2,
-      "rain": 8.6,
-      "food": 7.4,
-      "photography": 8.8,
-      "relaxation": 8.5,
-      "value": 8.9,
-      "uniqueness": 8.4,
-      "family": 7.9,
-      "historyAndCulture": 7.9,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -158677,26 +157041,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8.3,
-      "summer": 7.9,
-      "winter": 8.4,
-      "rain": 6.6,
-      "food": 6.9,
-      "photography": 8.9,
-      "relaxation": 8.5,
-      "value": 8.6,
-      "uniqueness": 8.4,
-      "family": 7.8,
-      "historyAndCulture": 8.5,
-      "walkability": 9.2
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,
@@ -158814,26 +157158,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.7,
-      "couple": 8.5,
-      "summer": 8.2,
-      "winter": 7.8,
-      "rain": 6.5,
-      "food": 7.2,
-      "photography": 9.2,
-      "relaxation": 8.1,
-      "value": 8.5,
-      "uniqueness": 8.2,
-      "family": 8.1,
-      "historyAndCulture": 8.5,
-      "walkability": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 5.3,
@@ -158951,26 +157275,6 @@
       "max": 2
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.5,
-      "couple": 7.9,
-      "summer": 8,
-      "winter": 8.5,
-      "rain": 8.7,
-      "food": 7.4,
-      "photography": 9.1,
-      "relaxation": 8.5,
-      "value": 8.4,
-      "uniqueness": 8.9,
-      "family": 7.9,
-      "historyAndCulture": 7.9,
-      "walkability": 8.7
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 6,
@@ -159087,26 +157391,6 @@
       "max": 1.5
     },
     "collections": [],
-    "ratings": {
-      "overall": 8.2,
-      "couple": 8.2,
-      "summer": 8.2,
-      "winter": 7.9,
-      "rain": 6.4,
-      "food": 6.5,
-      "photography": 8.8,
-      "relaxation": 8.4,
-      "value": 8.7,
-      "uniqueness": 8.9,
-      "family": 7.9,
-      "historyAndCulture": 8.2,
-      "walkability": 8.8
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "low"
-    },
     "scoreMetadata": {
       "state": "estimated",
       "value": 4.9,

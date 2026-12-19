@@ -302,7 +302,7 @@ describe("DestinationCard responsive content", () => {
     expect(host.textContent).not.toContain("total for 2");
 
     expect(host.textContent).not.toContain(
-      `Couple ${destination.ratings.couple}/10`,
+      `Couple ${destination.ratings!.couple}/10`,
     );
     expect(host.querySelector('[data-testid="feedback-control"]')).toBeNull();
     expect(

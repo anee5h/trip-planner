@@ -120,15 +120,15 @@ describe("RecommendationScorer Unit Tests", () => {
       visitedIds: [],
     };
     const five = calculateScore(
-      { ...mockDest, ratings: { ...mockDest.ratings, overall: 5 } },
+      { ...mockDest, ratings: { ...mockDest.ratings!, overall: 5 } },
       context,
     ).score;
     const zero = calculateScore(
-      { ...mockDest, ratings: { ...mockDest.ratings, overall: 0 } },
+      { ...mockDest, ratings: { ...mockDest.ratings!, overall: 0 } },
       context,
     ).score;
     const ten = calculateScore(
-      { ...mockDest, ratings: { ...mockDest.ratings, overall: 10 } },
+      { ...mockDest, ratings: { ...mockDest.ratings!, overall: 10 } },
       context,
     ).score;
 
@@ -146,17 +146,17 @@ describe("RecommendationScorer Unit Tests", () => {
       visitedIds: [],
     };
     const reviewed = calculateScore(
-      { ...mockDest, ratings: { ...mockDest.ratings, overall: 10 } },
+      { ...mockDest, ratings: { ...mockDest.ratings!, overall: 10 } },
       context,
     ).score;
     const reviewedNeutral = calculateScore(
-      { ...mockDest, ratings: { ...mockDest.ratings, overall: 5 } },
+      { ...mockDest, ratings: { ...mockDest.ratings!, overall: 5 } },
       context,
     ).score;
     const assisted = calculateScore(
       {
         ...mockDest,
-        ratings: { ...mockDest.ratings, overall: 10 },
+        ratings: { ...mockDest.ratings!, overall: 10 },
         ratingMetadata: {
           rubricVersion: 1,
           method: "assisted",
@@ -168,7 +168,7 @@ describe("RecommendationScorer Unit Tests", () => {
     const assistedNeutral = calculateScore(
       {
         ...mockDest,
-        ratings: { ...mockDest.ratings, overall: 5 },
+        ratings: { ...mockDest.ratings!, overall: 5 },
         ratingMetadata: {
           rubricVersion: 1,
           method: "assisted",
@@ -218,7 +218,7 @@ describe("RecommendationScorer Unit Tests", () => {
       {
         ...mockDest,
         ratings: {
-          ...mockDest.ratings,
+          ...mockDest.ratings!,
           overall: 5,
           food: 5,
           photography: 5,
@@ -474,7 +474,7 @@ describe("RecommendationScorer Unit Tests", () => {
   it("scores actual temperature without a preferred temperature", () => {
     const destination = {
       ...mockDest,
-      ratings: { ...mockDest.ratings, summer: 8 },
+      ratings: { ...mockDest.ratings!, summer: 8 },
     };
     const context = {
       tripType: "any",
@@ -517,7 +517,7 @@ describe("RecommendationScorer Unit Tests", () => {
     const highConf = calculateScore(
       {
         ...mockDest,
-        ratings: { ...mockDest.ratings, overall: 10 },
+        ratings: { ...mockDest.ratings!, overall: 10 },
         ratingMetadata: {
           rubricVersion: 1,
           method: "assisted" as const,
@@ -529,7 +529,7 @@ describe("RecommendationScorer Unit Tests", () => {
     const highNeutral = calculateScore(
       {
         ...mockDest,
-        ratings: { ...mockDest.ratings, overall: 5 },
+        ratings: { ...mockDest.ratings!, overall: 5 },
         ratingMetadata: {
           rubricVersion: 1,
           method: "assisted" as const,
@@ -541,7 +541,7 @@ describe("RecommendationScorer Unit Tests", () => {
     const medConf = calculateScore(
       {
         ...mockDest,
-        ratings: { ...mockDest.ratings, overall: 10 },
+        ratings: { ...mockDest.ratings!, overall: 10 },
         ratingMetadata: {
           rubricVersion: 1,
           method: "assisted" as const,
@@ -553,7 +553,7 @@ describe("RecommendationScorer Unit Tests", () => {
     const medNeutral = calculateScore(
       {
         ...mockDest,
-        ratings: { ...mockDest.ratings, overall: 5 },
+        ratings: { ...mockDest.ratings!, overall: 5 },
         ratingMetadata: {
           rubricVersion: 1,
           method: "assisted" as const,
@@ -842,7 +842,7 @@ describe("RecommendationScorer Unit Tests", () => {
     const second = {
       ...mockDest,
       id: "second-dest",
-      ratings: { ...mockDest.ratings, overall: 6 },
+      ratings: { ...mockDest.ratings!, overall: 6 },
     } as Destination;
     const orderWith = (scoreMetadata: Destination["scoreMetadata"]) => {
       const a = calculateScore(
@@ -1218,11 +1218,11 @@ describe("getValidModes topology authorization", () => {
 
     const scenicDest = {
       ...mockDest,
-      ratings: { ...mockDest.ratings, photography: 9.5 },
+      ratings: { ...mockDest.ratings!, photography: 9.5 },
     };
     const plainDest = {
       ...mockDest,
-      ratings: { ...mockDest.ratings, photography: 5.0 },
+      ratings: { ...mockDest.ratings!, photography: 5.0 },
     };
     const scenicScore = calculateScore(scenicDest, {
       ...baseContext,

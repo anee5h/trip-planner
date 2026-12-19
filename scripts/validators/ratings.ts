@@ -23,19 +23,19 @@ export const ratingsValidator: ValidatorModule = {
     "At most one decimal place",
     "Legacy five-point records are flagged",
   ],
-  doesNotValidate: ["Editorial quality of individual scores"],
+  doesNotValidate: [
+    "Absent ratings (explicit unavailable state)",
+    "Editorial quality of individual scores",
+  ],
   async validate({ catalog }) {
     const issues = [];
     for (const destination of catalog.destinations) {
       const ratings = destination.ratings as unknown as
         Record<string, unknown> | undefined;
       if (!ratings) {
-        issues.push({
-          severity: "error" as const,
-          code: "MISSING_RATINGS",
-          message: `Destination '${destination.id}' has no ratings object.`,
-          targetId: destination.id,
-        });
+        // Absent ratings are the explicit "unavailable" state: unverified
+        // scores must not be invented. Runtime scoring uses a neutral 5 and
+        // display gates rating claims; present vectors are validated below.
         continue;
       }
       for (const key of REQUIRED_RATING_KEYS) {

@@ -895,7 +895,7 @@ export default function DestinationDetails() {
     () =>
       childDestinations
         .filter((place) => (place.indoorPercent ?? 0) >= 70)
-        .sort((a, b) => b.ratings.rain - a.ratings.rain),
+        .sort((a, b) => (b.ratings?.rain ?? 0) - (a.ratings?.rain ?? 0)),
     [childDestinations],
   );
 
@@ -907,7 +907,7 @@ export default function DestinationDetails() {
             /food|market|night|evening|shopping/i.test(label),
           ),
         )
-        .sort((a, b) => b.ratings.food - a.ratings.food),
+        .sort((a, b) => (b.ratings?.food ?? 0) - (a.ratings?.food ?? 0)),
     [childDestinations],
   );
 

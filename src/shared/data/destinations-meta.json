@@ -1588,6 +1588,22 @@
     }
   },
   {
+    "id": "chigasaki-city-museum",
+    "name": "Chigasaki City Museum",
+    "prefecture": "Kanagawa",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "chigasaki-city",
+      "nearbyDestinationIds": [
+        "southern-beach-chigasaki",
+        "chigasaki-city-museum-of-art"
+      ]
+    }
+  },
+  {
     "id": "chigasaki-city-museum-of-art",
     "name": "Chigasaki City Museum of Art",
     "prefecture": "Kanagawa",
@@ -1597,7 +1613,10 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "chigasaki-city",
-      "nearbyDestinationIds": ["southern-beach-chigasaki", "eboshi-iwa-ubajima"]
+      "nearbyDestinationIds": [
+        "southern-beach-chigasaki",
+        "chigasaki-city-museum"
+      ]
     }
   },
   {
@@ -2168,22 +2187,6 @@
         "kenroku-en",
         "kanazawa-21",
         "national-crafts-museum-kanazawa"
-      ]
-    }
-  },
-  {
-    "id": "eboshi-iwa-ubajima",
-    "name": "Eboshi-iwa (Ubajima)",
-    "prefecture": "Kanagawa",
-    "region": "Kanto",
-    "role": "poi",
-    "kind": "viewpoint",
-    "status": "published",
-    "relationships": {
-      "parentDestinationId": "chigasaki-city",
-      "nearbyDestinationIds": [
-        "southern-beach-chigasaki",
-        "chigasaki-city-museum-of-art"
       ]
     }
   },
@@ -15310,7 +15313,7 @@
       "parentDestinationId": "chigasaki-city",
       "nearbyDestinationIds": [
         "chigasaki-city-museum-of-art",
-        "eboshi-iwa-ubajima"
+        "chigasaki-city-museum"
       ]
     }
   },

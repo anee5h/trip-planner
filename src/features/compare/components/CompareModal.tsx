@@ -299,7 +299,7 @@ export default function CompareModal({
     );
   };
   const coupleValue = (idx: number) => {
-    const rating = compareDestinations[idx].ratings.couple;
+    const rating = compareDestinations[idx].ratings?.couple ?? 0;
     return (
       <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">
         {ratingVerified[idx] ? (

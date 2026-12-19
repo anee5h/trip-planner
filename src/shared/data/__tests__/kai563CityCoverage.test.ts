@@ -12,7 +12,7 @@ const lite = destinationIndexLite as unknown as { id: string }[];
 const NEW_IDS = [
   "southern-beach-chigasaki",
   "chigasaki-city-museum-of-art",
-  "eboshi-iwa-ubajima",
+  "chigasaki-city-museum",
   "yokosuka-museum-of-art",
   "mikasa-park",
   "verny-park",
@@ -57,7 +57,7 @@ const EXPECTED_BY_CITY = {
   "chigasaki-city": [
     "southern-beach-chigasaki",
     "chigasaki-city-museum-of-art",
-    "eboshi-iwa-ubajima",
+    "chigasaki-city-museum",
   ],
   "yokosuka-city": [
     "yokosuka-museum-of-art",
@@ -143,7 +143,7 @@ describe("KAI-563 city coverage PR 2", () => {
       ).toBe(true);
     }
   });
-  it("uses valid, honestly unavailable admission facts and local transport facts", () => {
+  it("uses valid, honestly unavailable admission facts and does not publish unverified ratings", () => {
     for (const id of NEW_IDS) {
       const p = record(id);
       expect(validateAdmissionFact(p.admission!), id).toEqual({ valid: true });
@@ -162,9 +162,21 @@ describe("KAI-563 city coverage PR 2", () => {
         cost: { kind: "unavailable", reason: "source_missing" },
       });
       expect(p.editorial?.fieldSources?.admission, id).toBeUndefined();
+      expect(p.ratings, id).toBeUndefined();
+      expect(p.ratingMetadata, id).toBeUndefined();
+      expect(p.ratingsSchemaVersion, id).toBeUndefined();
       expect(p.imageMetadata?.sourceUrl, id).toContain("commons.wikimedia.org");
       expect(p.content?.en?.description, id).toBeTruthy();
       expect(p.content?.ja?.description?.length, id).toBeGreaterThan(10);
+    }
+  });
+  it("does not publish unsupported rating vectors for recent additions", () => {
+    const recent = destinations.filter((d) => d.addedAt === "2026-12-19");
+    expect(recent.length).toBeGreaterThanOrEqual(86);
+    for (const destination of recent) {
+      expect(destination.ratings, destination.id).toBeUndefined();
+      expect(destination.ratingMetadata, destination.id).toBeUndefined();
+      expect(destination.ratingsSchemaVersion, destination.id).toBeUndefined();
     }
   });
   it("links new places to city hubs and raises each city above 1 place per 100k", () => {

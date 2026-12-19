@@ -127,27 +127,6 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "low",
-  "ratings": {
-    "overall": 8.2,
-    "couple": 8,
-    "summer": 8.1,
-    "winter": 8,
-    "rain": 8.3,
-    "food": 6.6,
-    "photography": 8.9,
-    "relaxation": 8.7,
-    "value": 8.6,
-    "uniqueness": 8.3,
-    "family": 8,
-    "historyAndCulture": 8.2,
-    "walkability": 9
-  },
-  "ratingsSchemaVersion": 2,
-  "ratingMetadata": {
-    "rubricVersion": 2,
-    "method": "manual",
-    "confidence": "low"
-  },
   "season": {
     "spring": 8.5,
     "summer": 8.3,
@@ -184,7 +163,10 @@
   },
   "relationships": {
     "parentDestinationId": "chigasaki-city",
-    "nearbyDestinationIds": ["southern-beach-chigasaki", "eboshi-iwa-ubajima"]
+    "nearbyDestinationIds": [
+      "southern-beach-chigasaki",
+      "chigasaki-city-museum"
+    ]
   },
   "editorial": {
     "lifecycle": "published",

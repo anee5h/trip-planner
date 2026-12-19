@@ -40,7 +40,7 @@ export function selectRainPlanBPlaces(
     .sort(
       (a, b) =>
         (b.indoorPercent ?? 0) - (a.indoorPercent ?? 0) ||
-        b.ratings.rain - a.ratings.rain,
+        (b.ratings?.rain ?? 0) - (a.ratings?.rain ?? 0),
     )
     .slice(0, 3);
 

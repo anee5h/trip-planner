@@ -126,27 +126,6 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "moderate",
-  "ratings": {
-    "overall": 8.7,
-    "couple": 8.4,
-    "summer": 8.2,
-    "winter": 8.5,
-    "rain": 6.4,
-    "food": 6.5,
-    "photography": 9.1,
-    "relaxation": 8.1,
-    "value": 8.8,
-    "uniqueness": 8.1,
-    "family": 8.1,
-    "historyAndCulture": 8,
-    "walkability": 9
-  },
-  "ratingsSchemaVersion": 2,
-  "ratingMetadata": {
-    "rubricVersion": 2,
-    "method": "manual",
-    "confidence": "low"
-  },
   "season": {
     "spring": 9.1,
     "summer": 7.9,

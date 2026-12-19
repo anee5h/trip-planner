@@ -368,7 +368,7 @@ describe("RecommendationExplainability Unit Tests", () => {
     const match = createRecommendationMatch(
       {
         ...baseDest,
-        ratings: { ...baseDest.ratings, overall: 9.5, food: 9.6 },
+        ratings: { ...baseDest.ratings!, overall: 9.5, food: 9.6 },
       },
       minimalContext,
       85,
@@ -391,7 +391,7 @@ describe("RecommendationExplainability Unit Tests", () => {
   it("keeps rating-derived reasons for verified (high/medium-confidence) ratings", () => {
     const verifiedDest = {
       ...baseDest,
-      ratings: { ...baseDest.ratings, overall: 9.5, food: 9.6 },
+      ratings: { ...baseDest.ratings!, overall: 9.5, food: 9.6 },
       ratingMetadata: {
         rubricVersion: 2,
         method: "manual" as const,
@@ -426,7 +426,7 @@ describe("RecommendationExplainability Unit Tests", () => {
       visitedIds: [],
     };
     const unverified = createRecommendationMatch(
-      { ...baseDest, ratings: { ...baseDest.ratings, overall: 9.5 } },
+      { ...baseDest, ratings: { ...baseDest.ratings!, overall: 9.5 } },
       minimalContext,
       85,
     );
@@ -440,7 +440,7 @@ describe("RecommendationExplainability Unit Tests", () => {
     const verified = createRecommendationMatch(
       {
         ...baseDest,
-        ratings: { ...baseDest.ratings, overall: 9.5 },
+        ratings: { ...baseDest.ratings!, overall: 9.5 },
         ratingMetadata: {
           rubricVersion: 2,
           method: "manual",

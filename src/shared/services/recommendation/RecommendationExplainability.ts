@@ -357,6 +357,7 @@ export function createRecommendationMatch(
     photography: 5,
     summer: 5,
     winter: 5,
+    rain: 5,
     overall: 5,
   };
   // Rating-derived claims ("Top-tier Food Scene", "Highly rated for rainy-day

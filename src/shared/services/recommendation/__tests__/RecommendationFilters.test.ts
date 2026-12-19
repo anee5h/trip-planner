@@ -51,7 +51,7 @@ describe("RecommendationFilters Unit Tests", () => {
     expect(isCoupleFriendly(baseDest)).toBe(true);
     const poorCouple = {
       ...baseDest,
-      ratings: { ...baseDest.ratings, couple: 5 },
+      ratings: { ...baseDest.ratings!, couple: 5 },
     };
     expect(isCoupleFriendly(poorCouple)).toBe(false);
   });

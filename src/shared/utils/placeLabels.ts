@@ -1495,6 +1495,7 @@ const japaneseLabels: Record<string, string> = {
   "Hachimanyama Park": "八幡山公園",
   "Tochigi Prefectural Museum": "栃木県立博物館",
   "Kawasaki Marien": "川崎マリエン",
+  "Chigasaki City Museum": "茅ヶ崎市博物館",
 };
 
 export function formatPrefecture(prefecture: string, locale: "en" | "ja") {

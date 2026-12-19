@@ -524,7 +524,9 @@ export default function Compare() {
               {compareDestinations.map((dest, idx) => (
                 <TableCell key={dest.id}>
                   <span>
-                    {ratingVerified[idx] ? `${dest.ratings.couple}/10` : "—"}
+                    {ratingVerified[idx] && dest.ratings
+                      ? `${dest.ratings.couple}/10`
+                      : "—"}
                   </span>
                 </TableCell>
               ))}
@@ -536,7 +538,9 @@ export default function Compare() {
               {compareDestinations.map((dest, idx) => (
                 <TableCell key={dest.id}>
                   <span>
-                    {ratingVerified[idx] ? `${dest.ratings.summer}/10` : "—"}
+                    {ratingVerified[idx] && dest.ratings
+                      ? `${dest.ratings.summer}/10`
+                      : "—"}
                   </span>
                 </TableCell>
               ))}

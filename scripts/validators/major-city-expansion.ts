@@ -127,8 +127,9 @@ export const majorCityExpansionValidator: ValidatorModule = {
           });
         }
         if (
-          child.ratingMetadata?.method !== "assisted" ||
-          child.ratingMetadata.confidence !== "low"
+          child.ratings &&
+          (child.ratingMetadata?.method !== "assisted" ||
+            child.ratingMetadata.confidence !== "low")
         ) {
           issues.push({
             severity: "error",
@@ -138,6 +139,7 @@ export const majorCityExpansionValidator: ValidatorModule = {
           });
         }
         if (
+          child.ratings &&
           child.ratings.rain >= 8 &&
           ((child.comfort?.rainFriendly ?? 5) <= 3 || child.indoorPercent <= 20)
         ) {
@@ -213,9 +215,11 @@ export const majorCityExpansionValidator: ValidatorModule = {
             targetId: child.id,
           });
         }
-        const missingRating = REQUIRED_RATING_KEYS.find(
-          (key) => typeof child.ratings?.[key] !== "number",
-        );
+        const missingRating =
+          child.ratings &&
+          REQUIRED_RATING_KEYS.find(
+            (key) => typeof child.ratings?.[key] !== "number",
+          );
         if (missingRating) {
           issues.push({
             severity: "error",
@@ -224,9 +228,9 @@ export const majorCityExpansionValidator: ValidatorModule = {
             targetId: child.id,
           });
         }
-        const vector = REQUIRED_RATING_KEYS.map(
-          (key) => child.ratings[key],
-        ).join(",");
+        const vector = child.ratings
+          ? REQUIRED_RATING_KEYS.map((key) => child.ratings![key]).join(",")
+          : "";
         const duplicate = ratingVectors.get(vector);
         if (duplicate) {
           issues.push({
