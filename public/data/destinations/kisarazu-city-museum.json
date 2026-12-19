@@ -1,0 +1,271 @@
+{
+  "id": "kisarazu-city-museum",
+  "name": "Kisarazu City Museum (Kanenosuzu)",
+  "nameJa": "木更津市郷土博物館金のすず",
+  "aliases": ["木更津市郷土博物館金のすず"],
+  "prefecture": "Chiba",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Chiba:kisarazu",
+  "coordinates": {
+    "lat": 35.3795,
+    "lng": 139.93816667
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Kisarazu City Museum (Kanenosuzu)",
+    "木更津市郷土博物館金のすず",
+    "Kisarazu City",
+    "木更津市",
+    "Chiba",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Kisarazu City Museum (Kanenosuzu) is a museum in Kisarazu City, Chiba, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Kisarazu City Museum (Kanenosuzu)",
+    "Indoor visit option in Kisarazu City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kisarazu City Museum (Kanenosuzu) before planning a visit.",
+  "notesJa": "木更津市郷土博物館金のすずの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html"
+  },
+  "content": {
+    "en": {
+      "name": "Kisarazu City Museum (Kanenosuzu)",
+      "description": "Kisarazu City Museum (Kanenosuzu) is a museum in Kisarazu City, Chiba, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Kisarazu City Museum (Kanenosuzu)",
+        "Indoor visit option in Kisarazu City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kisarazu City Museum (Kanenosuzu) before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "木更津市郷土博物館金のすず",
+      "description": "木更津市郷土博物館金のすず（きさらづしきょうどはくぶつかんきんのすず）は、千葉県木更津市太田の太田山公園に所在する市営歴史博物館。 館名の「金のすず」とは、千葉県指定史跡・金鈴塚古墳から出土した5点の純金製の鈴のことである。",
+      "highlights": [
+        "木更津市郷土博物館金のすずの展示と地域文化",
+        "木更津市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "木更津市郷土博物館金のすずの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kisarazu_city_folk_museum_Kin_no_Suzu.jpg/1280px-Kisarazu_city_folk_museum_Kin_no_Suzu.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kisarazu_city_folk_museum_Kin_no_Suzu.jpg/1280px-Kisarazu_city_folk_museum_Kin_no_Suzu.jpg",
+  "heroImageSubject": {
+    "en": "Kisarazu City Museum (Kanenosuzu)",
+    "ja": "木更津市郷土博物館金のすず"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Miyuki Meinaka, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kisarazu_city_folk_museum_Kin_no_Suzu.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kisarazu City Museum (Kanenosuzu); check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kisarazu City Museum (Kanenosuzu) and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "FREE_ENTRY: Official Kisarazu City page: 令和6年(2024年)4月から常設展示の観覧料が無料 (permanent exhibition admission free since April 2024).",
+    "sourceUrls": [
+      "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html"
+    ],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "kisarazu-city",
+    "nearbyDestinationIds": ["umihotaru"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Kisarazu City Museum (Kanenosuzu) in Kisarazu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
+        "title": "Kisarazu City Museum (Kanenosuzu) official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%87%91%E3%81%AE%E3%81%99%E3%81%9A",
+        "title": "Japanese Wikipedia: 木更津市郷土博物館金のすず",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
+          "title": "Kisarazu City Museum (Kanenosuzu) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%87%91%E3%81%AE%E3%81%99%E3%81%9A",
+          "title": "Japanese Wikipedia: 木更津市郷土博物館金のすず",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
+          "title": "Kisarazu City Museum (Kanenosuzu) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%87%91%E3%81%AE%E3%81%99%E3%81%9A",
+          "title": "Japanese Wikipedia: 木更津市郷土博物館金のすず",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
+          "title": "Kisarazu City Museum (Kanenosuzu) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%87%91%E3%81%AE%E3%81%99%E3%81%9A",
+          "title": "Japanese Wikipedia: 木更津市郷土博物館金のすず",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
+          "title": "Kisarazu City Museum (Kanenosuzu) official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
+          "title": "Kisarazu City Museum (Kanenosuzu) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%87%91%E3%81%AE%E3%81%99%E3%81%9A",
+          "title": "Japanese Wikipedia: 木更津市郷土博物館金のすず",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%87%91%E3%81%AE%E3%81%99%E3%81%9A",
+          "title": "Japanese Wikipedia: 木更津市郷土博物館金のすず",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  }
+}

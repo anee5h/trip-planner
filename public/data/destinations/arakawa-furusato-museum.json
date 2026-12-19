@@ -179,7 +179,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Arakawa City museum information lists general admission as free (入館無料), with special exhibitions potentially charged separately. Free admission (FREE_ENTRY) for general entry.",
+    "basis": "FREE_ENTRY: Arakawa City museum information lists general admission as free (入館無料), with special exhibitions potentially charged separately. Free admission (FREE_ENTRY) for general entry.",
     "sourceUrls": [
       "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html"
     ],

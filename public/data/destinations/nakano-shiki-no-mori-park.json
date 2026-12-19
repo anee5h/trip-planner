@@ -174,7 +174,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Nakano City presents the park as a free public park with no admission fee.",
+    "basis": "FREE_ENTRY: Nakano City presents the park as a free public park with no admission fee.",
     "sourceUrls": ["https://www.city.tokyo-nakano.lg.jp/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12

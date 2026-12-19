@@ -1,0 +1,274 @@
+{
+  "id": "matsudo-city-museum",
+  "name": "Matsudo City Museum",
+  "nameJa": "松戸市立博物館",
+  "aliases": ["松戸市立博物館"],
+  "prefecture": "Chiba",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Chiba:matsudo",
+  "coordinates": {
+    "lat": 35.80094444,
+    "lng": 139.9395
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Matsudo City Museum",
+    "松戸市立博物館",
+    "Matsudo City",
+    "松戸",
+    "Chiba",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Matsudo City Museum is a museum in Matsudo City, Chiba, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Matsudo City Museum",
+    "Indoor visit option in Matsudo City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Matsudo City Museum before planning a visit.",
+  "notesJa": "2026年1月より、館内空調工事のため8月まで閉館する。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "http://www.city.matsudo.chiba.jp/m_muse/"
+  },
+  "content": {
+    "en": {
+      "name": "Matsudo City Museum",
+      "description": "Matsudo City Museum is a museum in Matsudo City, Chiba, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Matsudo City Museum",
+        "Indoor visit option in Matsudo City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Matsudo City Museum before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "松戸市立博物館",
+      "description": "松戸市立博物館（まつどしりつはくぶつかん）は、千葉県松戸市にある市営の博物館。 1993年、松戸市制50周年記念事業の一環として造成された自然尊重型都市公園・21世紀の森と広場の中につくられた。 近隣には森のホール21がほぼ同時に建設された。",
+      "highlights": [
+        "松戸市立博物館の展示と地域文化",
+        "松戸で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "2026年1月より、館内空調工事のため8月まで閉館する。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "http://www.city.matsudo.chiba.jp/m_muse/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Matsudo_museum_01.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Matsudo_museum_01.jpg",
+  "heroImageSubject": {
+    "en": "Matsudo City Museum",
+    "ja": "松戸市立博物館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Snp, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsudo_museum_01.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Matsudo City Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Matsudo City Museum and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 310,
+      "max": 310
+    },
+    "scope": "general_entry",
+    "basis": "Official Matsudo City Museum guide page: 観覧料 一般 310円 (adult 310 yen; junior high and younger free).",
+    "sourceUrls": ["http://www.city.matsudo.chiba.jp/m_muse/guide/index.html"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "matsudo-city",
+    "nearbyDestinationIds": [
+      "tojo-tei-matsudo",
+      "yagiri-no-watashi-matsudo",
+      "matsudo-21st-century-forest-and-square",
+      "matsudo-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Matsudo City Museum in Matsudo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://www.city.matsudo.chiba.jp/m_muse/",
+        "title": "Matsudo City Museum official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%88%B8%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 松戸市立博物館",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://www.city.matsudo.chiba.jp/m_muse/",
+          "title": "Matsudo City Museum official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%88%B8%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 松戸市立博物館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://www.city.matsudo.chiba.jp/m_muse/",
+          "title": "Matsudo City Museum official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%88%B8%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 松戸市立博物館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://www.city.matsudo.chiba.jp/m_muse/",
+          "title": "Matsudo City Museum official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%88%B8%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 松戸市立博物館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://www.city.matsudo.chiba.jp/m_muse/",
+          "title": "Matsudo City Museum official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://www.city.matsudo.chiba.jp/m_muse/",
+          "title": "Matsudo City Museum official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%88%B8%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 松戸市立博物館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%88%B8%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 松戸市立博物館",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  }
+}

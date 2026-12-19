@@ -1,0 +1,310 @@
+{
+  "id": "toyota-municipal-museum-of-art",
+  "name": "Toyota Municipal Museum of Art",
+  "nameJa": "豊田市美術館",
+  "aliases": ["豊田市美術館"],
+  "prefecture": "Aichi",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Aichi:toyota",
+  "coordinates": {
+    "lat": 35.0802,
+    "lng": 137.152
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Toyota Municipal Museum of Art",
+    "豊田市美術館",
+    "Toyota City",
+    "豊田市",
+    "Aichi",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "The Toyota Municipal Museum of Art (豊田市美術館, Toyota-shi Bijutsukan) is an art museum located in the city of Toyota, Aichi Prefecture, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Toyota Municipal Museum of Art",
+    "Indoor visit option in Toyota City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Toyota Municipal Museum of Art before planning a visit.",
+  "notesJa": "豊田市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.museum.toyota.aichi.jp"
+  },
+  "content": {
+    "en": {
+      "name": "Toyota Municipal Museum of Art",
+      "description": "The Toyota Municipal Museum of Art (豊田市美術館, Toyota-shi Bijutsukan) is an art museum located in the city of Toyota, Aichi Prefecture, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Toyota Municipal Museum of Art",
+        "Indoor visit option in Toyota City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Toyota Municipal Museum of Art before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "豊田市美術館",
+      "description": "豊田市美術館（とよたしびじゅつかん、英語：Toyota Municipal Museum of Art）は、愛知県豊田市にある公立美術館。",
+      "highlights": [
+        "豊田市美術館の展示と地域文化",
+        "豊田市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "豊田市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.museum.toyota.aichi.jp",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG/1280px-Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG/1280px-Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG",
+  "heroImageSubject": {
+    "en": "Toyota Municipal Museum of Art",
+    "ja": "豊田市美術館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Tomio344456, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Toyota Municipal Museum of Art; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Toyota Municipal Museum of Art and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 300,
+      "max": 300
+    },
+    "scope": "general_entry",
+    "basis": "Official Toyota Municipal Museum of Art admission page: 常設展 一般 300円 (permanent exhibition adult 300 yen; high school/university 200 yen).",
+    "sourceUrls": ["https://www.museum.toyota.aichi.jp/visit/admission.html"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "toyota-city",
+    "nearbyDestinationIds": [
+      "aichi-kogen",
+      "korankei-gorge",
+      "sanshu-asuke-yashiki",
+      "toyota-stadium"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Toyota Municipal Museum of Art in Toyota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.museum.toyota.aichi.jp",
+        "title": "Toyota Municipal Museum of Art official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 豊田市美術館",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toyota_Municipal_Museum_of_Art",
+        "title": "English Wikipedia: Toyota Municipal Museum of Art",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.museum.toyota.aichi.jp",
+          "title": "Toyota Municipal Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 豊田市美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Toyota_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Toyota Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.museum.toyota.aichi.jp",
+          "title": "Toyota Municipal Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 豊田市美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Toyota_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Toyota Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.museum.toyota.aichi.jp",
+          "title": "Toyota Municipal Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 豊田市美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Toyota_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Toyota Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.museum.toyota.aichi.jp",
+          "title": "Toyota Municipal Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.museum.toyota.aichi.jp",
+          "title": "Toyota Municipal Museum of Art official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 豊田市美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Toyota_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Toyota Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 豊田市美術館",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Toyota_Municipal_Museum_of_Art",
+          "title": "English Wikipedia: Toyota Municipal Museum of Art",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  }
+}

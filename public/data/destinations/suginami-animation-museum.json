@@ -178,7 +178,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Official museum information lists admission as free (入館無料). Free admission (FREE_ENTRY) for general entry.",
+    "basis": "FREE_ENTRY: Official museum information lists admission as free (入館無料). Free admission (FREE_ENTRY) for general entry.",
     "sourceUrls": ["https://sam.or.jp/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12

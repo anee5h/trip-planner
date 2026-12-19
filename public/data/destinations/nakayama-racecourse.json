@@ -1,0 +1,309 @@
+{
+  "id": "nakayama-racecourse",
+  "name": "Nakayama Racecourse",
+  "nameJa": "中山競馬場",
+  "aliases": ["中山競馬場"],
+  "prefecture": "Chiba",
+  "region": "Kanto",
+  "kind": "entertainment",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Chiba:funabashi",
+  "coordinates": {
+    "lat": 35.72591667,
+    "lng": 139.96241667
+  },
+  "categories": ["Entertainment", "Family", "Photography", "Culture"],
+  "tags": [
+    "Nakayama Racecourse",
+    "中山競馬場",
+    "Funabashi City",
+    "船橋市",
+    "Chiba",
+    "Entertainment",
+    "Family",
+    "Photography",
+    "Culture"
+  ],
+  "description": "Nakayama Racecourse (中山競馬場, Nakayama-keibajō) is a horse-racing venue for Japan's central horse-racing circuit, located in Funabashi, Chiba Prefecture, with part of the grounds extending into Ichikawa.",
+  "highlights": [
+    "Visitor attractions at Nakayama Racecourse",
+    "Family outing in Funabashi City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "It is operated and administered by the Japan Racing Association, and is considered one of Japan's four major racecourses. Among the Grade 1 races held at Nakayama are the Satsuki Shō, Sprinters Stakes, and the Arima Kinen.",
+  "notesJa": "1996年の有馬記念の馬券売上約875億円は1レースの売上過去最高額であり、ギネス世界記録に登録されている。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.jra.go.jp/facilities/race/nakayama/"
+  },
+  "content": {
+    "en": {
+      "name": "Nakayama Racecourse",
+      "description": "Nakayama Racecourse (中山競馬場, Nakayama-keibajō) is a horse-racing venue for Japan's central horse-racing circuit, located in Funabashi, Chiba Prefecture, with part of the grounds extending into Ichikawa.",
+      "highlights": [
+        "Visitor attractions at Nakayama Racecourse",
+        "Family outing in Funabashi City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "It is operated and administered by the Japan Racing Association, and is considered one of Japan's four major racecourses. Among the Grade 1 races held at Nakayama are the Satsuki Shō, Sprinters Stakes, and the Arima Kinen.",
+      "reservation": "Check the official website for admission and reservation requirements.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "中山競馬場",
+      "description": "中山競馬場（なかやまけいばじょう、英：Nakayama Racecourse）は、千葉県船橋市（一部市川市）にある中央競馬の競馬場。 日本の4大競馬主場の一つ。 施行者ならびに管理者は日本中央競馬会。 GI競走としては、皐月賞、スプリンターズステークス、有馬記念、ホープフルステークスが開催される他、中山大障害と中山グランドジャンプの開催地としても知られている。",
+      "highlights": [
+        "中山競馬場のレジャー",
+        "船橋市の家族向けスポット",
+        "公式サイトで時間・チケットを確認"
+      ],
+      "notes": "1996年の有馬記念の馬券売上約875億円は1レースの売上過去最高額であり、ギネス世界記録に登録されている。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.jra.go.jp/facilities/race/nakayama/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B420240914-IMG_2264.jpg/1280px-%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B420240914-IMG_2264.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B420240914-IMG_2264.jpg/1280px-%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B420240914-IMG_2264.jpg",
+  "heroImageSubject": {
+    "en": "Nakayama Racecourse",
+    "ja": "中山競馬場"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "くろふね, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B420240914-IMG_2264.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nakayama Racecourse; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nakayama Racecourse and around its main sights."
+  },
+  "indoorPercent": 20,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 20% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "general_entry",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "funabashi-city",
+    "nearbyDestinationIds": [
+      "funabashi-andersen-park",
+      "funabashi-city-museum",
+      "funabashi-sanbanze-seaside-park",
+      "funabashi-daijingu"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Nakayama Racecourse in Funabashi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.jra.go.jp/facilities/race/nakayama/",
+        "title": "Nakayama Racecourse official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B4",
+        "title": "Japanese Wikipedia: 中山競馬場",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nakayama_Racecourse",
+        "title": "English Wikipedia: Nakayama Racecourse",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.jra.go.jp/facilities/race/nakayama/",
+          "title": "Nakayama Racecourse official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B4",
+          "title": "Japanese Wikipedia: 中山競馬場",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nakayama_Racecourse",
+          "title": "English Wikipedia: Nakayama Racecourse",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.jra.go.jp/facilities/race/nakayama/",
+          "title": "Nakayama Racecourse official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B4",
+          "title": "Japanese Wikipedia: 中山競馬場",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nakayama_Racecourse",
+          "title": "English Wikipedia: Nakayama Racecourse",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.jra.go.jp/facilities/race/nakayama/",
+          "title": "Nakayama Racecourse official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B4",
+          "title": "Japanese Wikipedia: 中山競馬場",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nakayama_Racecourse",
+          "title": "English Wikipedia: Nakayama Racecourse",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.jra.go.jp/facilities/race/nakayama/",
+          "title": "Nakayama Racecourse official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.jra.go.jp/facilities/race/nakayama/",
+          "title": "Nakayama Racecourse official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B4",
+          "title": "Japanese Wikipedia: 中山競馬場",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nakayama_Racecourse",
+          "title": "English Wikipedia: Nakayama Racecourse",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B4",
+          "title": "Japanese Wikipedia: 中山競馬場",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nakayama_Racecourse",
+          "title": "English Wikipedia: Nakayama Racecourse",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.4,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  }
+}

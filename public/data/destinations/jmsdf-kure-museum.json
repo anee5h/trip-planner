@@ -195,7 +195,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Official JMSDF Kure Museum guide lists admission as free (入場料 無料) for the exhibition halls; the museum is free admission with no general ticket, and the shop, cafe and any special events are separate. FREE_ENTRY confirmed by the official guide and Kure City tourism listing.",
+    "basis": "FREE_ENTRY: Official JMSDF Kure Museum guide lists admission as free (入場料 無料) for the exhibition halls; the museum is free admission with no general ticket, and the shop, cafe and any special events are separate. FREE_ENTRY confirmed by the official guide and Kure City tourism listing.",
     "sourceUrls": [
       "https://www.jmsdf-kure-museum.go.jp/guide",
       "https://www.jmsdf-kure-museum.go.jp/en",

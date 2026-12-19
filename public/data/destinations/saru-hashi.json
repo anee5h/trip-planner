@@ -152,7 +152,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Saruhashi bridge: free to cross (Otsuki city official) (no admission fee)",
+    "basis": "FREE_ENTRY: Saruhashi bridge: free to cross (Otsuki city official) (no admission fee)",
     "sourceUrls": ["https://www.city.otsuki.yamanashi.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12

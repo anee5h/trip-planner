@@ -292,7 +292,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Kikkoman’s current official Noda factory/Monoshiri Shoyu-kan visitor page explicitly lists admission as free (入館料 無料). No admission fee is charged. The page’s advance reservation requirement and closure calendar are visitor logistics, not admission charges; factory tours, optional activities, parking, and purchases are excluded.",
+    "basis": "FREE_ENTRY: Kikkoman’s current official Noda factory/Monoshiri Shoyu-kan visitor page explicitly lists admission as free (入館料 無料). No admission fee is charged. The page’s advance reservation requirement and closure calendar are visitor logistics, not admission charges; factory tours, optional activities, parking, and purchases are excluded.",
     "sourceUrls": [
       "https://www.kikkoman.com/jp/shokuiku/factory/noda/",
       "https://www.kikkoman.com/jp/shokuiku/factory/noda/tour.html"

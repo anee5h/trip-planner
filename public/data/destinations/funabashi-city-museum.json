@@ -1,0 +1,276 @@
+{
+  "id": "funabashi-city-museum",
+  "name": "Funabashi City Museum of History and Folklore",
+  "nameJa": "船橋市郷土資料館",
+  "aliases": ["船橋市郷土資料館"],
+  "prefecture": "Chiba",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Chiba:funabashi",
+  "coordinates": {
+    "lat": 35.71152778,
+    "lng": 140.04958333
+  },
+  "categories": ["Museum", "Culture", "History", "Indoor"],
+  "tags": [
+    "Funabashi City Museum of History and Folklore",
+    "船橋市郷土資料館",
+    "Funabashi City",
+    "船橋市",
+    "Chiba",
+    "Museum",
+    "Culture",
+    "History",
+    "Indoor"
+  ],
+  "description": "Funabashi City Museum of History and Folklore is a museum in Funabashi City, Chiba, Japan.",
+  "highlights": [
+    "Exhibits and local culture at Funabashi City Museum of History and Folklore",
+    "Indoor visit option in Funabashi City",
+    "Check the official website for hours and tickets"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi City Museum of History and Folklore before planning a visit.",
+  "notesJa": "船橋市郷土資料館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html"
+  },
+  "content": {
+    "en": {
+      "name": "Funabashi City Museum of History and Folklore",
+      "description": "Funabashi City Museum of History and Folklore is a museum in Funabashi City, Chiba, Japan.",
+      "highlights": [
+        "Exhibits and local culture at Funabashi City Museum of History and Folklore",
+        "Indoor visit option in Funabashi City",
+        "Check the official website for hours and tickets"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi City Museum of History and Folklore before planning a visit.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "船橋市郷土資料館",
+      "description": "船橋市郷土資料館（ふなばししきょうどしりょうかん）は、千葉県船橋市薬円台4丁目の薬円台公園内にある郷土博物館。 なお、名称については船橋市博物館条例第2条第1項の規定で、船橋市郷土資料館とされている。 1972年（昭和47年）6月10日、船橋市で初めての博物館として開館した。",
+      "highlights": [
+        "船橋市郷土資料館の展示と地域文化",
+        "船橋市で楽しむ屋内施設",
+        "公式サイトで開館時間・チケットを確認"
+      ],
+      "notes": "船橋市郷土資料館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/39/Kyoudosiryoukan.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Kyoudosiryoukan.jpg",
+  "heroImageSubject": {
+    "en": "Funabashi City Museum of History and Folklore",
+    "ja": "船橋市郷土資料館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Daidouji, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyoudosiryoukan.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Funabashi City Museum of History and Folklore; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Funabashi City Museum of History and Folklore and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "FREE_ENTRY: Official Funabashi City page for the museum: 入館料 無料 (admission free).",
+    "sourceUrls": [
+      "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html"
+    ],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "funabashi-city",
+    "nearbyDestinationIds": [
+      "funabashi-andersen-park",
+      "funabashi-sanbanze-seaside-park",
+      "funabashi-daijingu",
+      "funabashi-racecourse"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Funabashi City Museum of History and Folklore in Funabashi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html",
+        "title": "Funabashi City Museum of History and Folklore official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%A9%8B%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
+        "title": "Japanese Wikipedia: 船橋市郷土資料館",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html",
+          "title": "Funabashi City Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%A9%8B%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
+          "title": "Japanese Wikipedia: 船橋市郷土資料館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html",
+          "title": "Funabashi City Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%A9%8B%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
+          "title": "Japanese Wikipedia: 船橋市郷土資料館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html",
+          "title": "Funabashi City Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%A9%8B%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
+          "title": "Japanese Wikipedia: 船橋市郷土資料館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html",
+          "title": "Funabashi City Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html",
+          "title": "Funabashi City Museum of History and Folklore official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%A9%8B%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
+          "title": "Japanese Wikipedia: 船橋市郷土資料館",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%A9%8B%E5%B8%82%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8",
+          "title": "Japanese Wikipedia: 船橋市郷土資料館",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  }
+}

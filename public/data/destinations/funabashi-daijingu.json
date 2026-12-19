@@ -1,0 +1,272 @@
+{
+  "id": "funabashi-daijingu",
+  "name": "Funabashi Daijingu (Ofuhi Shrine)",
+  "nameJa": "意富比神社",
+  "aliases": ["意富比神社"],
+  "prefecture": "Chiba",
+  "region": "Kanto",
+  "kind": "shrine",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Chiba:funabashi",
+  "coordinates": {
+    "lat": 35.69622222,
+    "lng": 139.99297222
+  },
+  "categories": ["Shrine", "History", "Culture"],
+  "tags": [
+    "Funabashi Daijingu (Ofuhi Shrine)",
+    "意富比神社",
+    "Funabashi City",
+    "船橋市",
+    "Chiba",
+    "Shrine",
+    "History",
+    "Culture"
+  ],
+  "description": "Funabashi Daijingu (Ofuhi Shrine) is a historic Shinto shrine in Funabashi City, Chiba, Japan.",
+  "highlights": [
+    "Shrine grounds and history at Funabashi Daijingu (Ofuhi Shrine)",
+    "Quiet visit in Funabashi City",
+    "Check the official website for seasonal events"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi Daijingu (Ofuhi Shrine) before planning a visit.",
+  "notesJa": "意富比神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.funabashi.lg.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Funabashi Daijingu (Ofuhi Shrine)",
+      "description": "Funabashi Daijingu (Ofuhi Shrine) is a historic Shinto shrine in Funabashi City, Chiba, Japan.",
+      "highlights": [
+        "Shrine grounds and history at Funabashi Daijingu (Ofuhi Shrine)",
+        "Quiet visit in Funabashi City",
+        "Check the official website for seasonal events"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi Daijingu (Ofuhi Shrine) before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "意富比神社",
+      "description": "意富比神社（おおひじんじゃ）は、千葉県船橋市にある神社。 式内社で、旧社格は県社。 通称は船橋大神宮（ふなばしだいじんぐう）。 延喜式では葛餝郡意富比神社の名称で登場する。",
+      "highlights": [
+        "意富比神社の社殿と由緒",
+        "船橋市の静かな参拝スポット",
+        "公式サイトで季節の行事を確認"
+      ],
+      "notes": "意富比神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.funabashi.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Oohijinjya3.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Oohijinjya3.jpg",
+  "heroImageSubject": {
+    "en": "Funabashi Daijingu (Ofuhi Shrine)",
+    "ja": "意富比神社"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Daidouji at Japanese Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oohijinjya3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Funabashi Daijingu (Ofuhi Shrine); check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Funabashi Daijingu (Ofuhi Shrine) and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Funabashi Daijingu (Ofuhi Shrine) worship guide states 一般個人でご参拝の方は、ご予約は不要です (general individual worship requires no reservation) and describes open shrine grounds; optional prayers, talismans and paid parking nearby are separate.",
+    "sourceUrls": ["http://www.oohijinja.jp/sanpai.html"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "funabashi-city",
+    "nearbyDestinationIds": [
+      "funabashi-andersen-park",
+      "funabashi-city-museum",
+      "funabashi-sanbanze-seaside-park",
+      "funabashi-racecourse"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Funabashi Daijingu (Ofuhi Shrine) in Funabashi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.funabashi.lg.jp/",
+        "title": "Funabashi Daijingu (Ofuhi Shrine) official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E5%AF%8C%E6%AF%94%E7%A5%9E%E7%A4%BE",
+        "title": "Japanese Wikipedia: 意富比神社",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/",
+          "title": "Funabashi Daijingu (Ofuhi Shrine) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E5%AF%8C%E6%AF%94%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 意富比神社",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/",
+          "title": "Funabashi Daijingu (Ofuhi Shrine) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E5%AF%8C%E6%AF%94%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 意富比神社",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/",
+          "title": "Funabashi Daijingu (Ofuhi Shrine) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E5%AF%8C%E6%AF%94%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 意富比神社",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/",
+          "title": "Funabashi Daijingu (Ofuhi Shrine) official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.funabashi.lg.jp/",
+          "title": "Funabashi Daijingu (Ofuhi Shrine) official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E5%AF%8C%E6%AF%94%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 意富比神社",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E5%AF%8C%E6%AF%94%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 意富比神社",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  }
+}

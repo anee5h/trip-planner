@@ -1333,6 +1333,66 @@ for (const [ticket, id, name, description] of [
     "Utsunomiya Castle Ruins Park",
     /Utsunomiya Castle Ruins Park is a historic site in Utsunomiya City/,
   ],
+  [
+    "KAI-564",
+    "umihotaru",
+    "Umihotaru",
+    /highway rest area and observation facility/,
+  ],
+  [
+    "KAI-564",
+    "lalaport-tokyo-bay",
+    "LaLaport Tokyo-Bay",
+    /large outlet shopping mall in Funabashi/,
+  ],
+  [
+    "KAI-564",
+    "matsudo-city-museum",
+    "Matsudo City Museum",
+    /Matsudo City Museum is a museum in Matsudo City/,
+  ],
+  [
+    "KAI-564",
+    "gotemba-premium-outlets",
+    "Gotemba Premium Outlets",
+    /outlet mall located in Gotemba/,
+  ],
+  [
+    "KAI-564",
+    "toyota-municipal-museum-of-art",
+    "Toyota Municipal Museum of Art",
+    /art museum located in the city of Toyota/,
+  ],
+  [
+    "KAI-564",
+    "gifu-city-museum-of-history",
+    "Gifu City Museum of History",
+    /city-supported history museum located in the city of Gifu/,
+  ],
+  [
+    "KAI-564",
+    "hamamatsu-castle",
+    "Hamamatsu Castle",
+    /hirayama-style Japanese castle ruin/,
+  ],
+  [
+    "KAI-564",
+    "kunozan-toshogu-shrine",
+    "Kunozan Toshogu Shrine",
+    /Shintō shrine in Suruga-ku/,
+  ],
+  [
+    "KAI-564",
+    "niigata-city-aquarium-marinepia",
+    "Niigata City Aquarium Marinepia Nihonkai",
+    /is an aquarium in Niigata City/,
+  ],
+  [
+    "KAI-564",
+    "port-of-nagoya-public-aquarium",
+    "Port of Nagoya Public Aquarium",
+    /public aquarium in Minato-ku, Nagoya/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

@@ -161,8 +161,22 @@ describe("KAI-146 hub-child visibility", () => {
   it("surfaces structural children and curated featured children for reviewed hubs", () => {
     DestinationRelationshipService.clearIndex();
     const expected = {
-      "funabashi-city": ["funabashi-andersen-park"],
-      "matsudo-city": ["tojo-tei-matsudo", "yagiri-no-watashi-matsudo"],
+      "funabashi-city": [
+        "funabashi-andersen-park",
+        "funabashi-city-museum",
+        "funabashi-sanbanze-seaside-park",
+        "funabashi-daijingu",
+        "funabashi-racecourse",
+        "lalaport-tokyo-bay",
+        "nakayama-racecourse",
+      ],
+      "matsudo-city": [
+        "tojo-tei-matsudo",
+        "yagiri-no-watashi-matsudo",
+        "matsudo-city-museum",
+        "matsudo-21st-century-forest-and-square",
+        "matsudo-shrine",
+      ],
       "choshi-city": ["inubosaki-lighthouse-choshi", "byobugaura-choshi"],
     };
 

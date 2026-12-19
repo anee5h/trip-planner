@@ -175,7 +175,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Arakawa City presents Arakawa Nature Park as a free public park with no admission fee.",
+    "basis": "FREE_ENTRY: Arakawa City presents Arakawa Nature Park as a free public park with no admission fee.",
     "sourceUrls": ["http://arakawasizen-koen.com/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12

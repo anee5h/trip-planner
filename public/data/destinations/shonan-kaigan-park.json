@@ -218,7 +218,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Prefectural Shonan Kaigan Park: open free park (official S-N-P site); parking paid (no admission fee)",
+    "basis": "FREE_ENTRY: Prefectural Shonan Kaigan Park: open free park (official S-N-P site); parking paid (no admission fee)",
     "sourceUrls": ["https://www.s-n-p.jp/shonankaigan_park/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12

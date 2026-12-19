@@ -121,7 +121,7 @@
   },
   "collections": [],
   "relationships": {
-    "nearbyDestinationIds": ["atsuta-shrine-nagoya"],
+    "nearbyDestinationIds": ["atsuta-shrine-nagoya", "shikemichi"],
     "parentDestinationId": "nagoya-city"
   },
   "editorial": {

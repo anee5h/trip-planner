@@ -1,0 +1,272 @@
+{
+  "id": "niigata-furusato-village",
+  "name": "Niigata Furusato Village",
+  "nameJa": "新潟ふるさと村",
+  "aliases": ["新潟ふるさと村", "道の駅新潟ふるさと村"],
+  "prefecture": "Niigata",
+  "region": "Chubu",
+  "kind": "shopping",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Niigata:niigata",
+  "coordinates": {
+    "lat": 37.86636111,
+    "lng": 139.02016667
+  },
+  "categories": ["Shopping", "Food", "Culture"],
+  "tags": [
+    "Niigata Furusato Village",
+    "新潟ふるさと村",
+    "Niigata City",
+    "新潟市",
+    "Niigata",
+    "Shopping",
+    "Food",
+    "Culture"
+  ],
+  "description": "Niigata Furusato Village is a shopping street in Niigata City, Niigata, Japan.",
+  "highlights": [
+    "Shops and cafes at Niigata Furusato Village",
+    "Local shopping in Niigata City",
+    "Check individual shop hours before visiting"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Niigata Furusato Village before planning a visit.",
+  "notesJa": "「新潟ふるさと村」の名称は、施設の総称として開業当初から使用しているが、1993年（平成5年）4月22日付で道の駅に登録する際の正式名称は、当時の町名から「道の駅黒埼」として登録した。 その後2001年1月1日に黒埼町が新潟市に編入合併されたことに伴い、施設の総称「新潟ふるさと村」を道の駅の正式名称として採用した。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.city.niigata.lg.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Niigata Furusato Village",
+      "description": "Niigata Furusato Village is a shopping street in Niigata City, Niigata, Japan.",
+      "highlights": [
+        "Shops and cafes at Niigata Furusato Village",
+        "Local shopping in Niigata City",
+        "Check individual shop hours before visiting"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Niigata Furusato Village before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "新潟ふるさと村",
+      "description": "道の駅新潟ふるさと村（みちのえき にいがたふるさとむら）は、新潟県新潟市西区山田にある国道8号・国道17号の道の駅である。 1991年（平成3年）7月、当時の西蒲原郡黒埼町大字山田地内の旧新潟県運転免許試験場跡地に「新潟ふるさと村」として開業した。",
+      "highlights": [
+        "新潟ふるさと村のショッピング",
+        "新潟市の地元店舗",
+        "各店舗の営業時間を確認"
+      ],
+      "notes": "「新潟ふるさと村」の名称は、施設の総称として開業当初から使用しているが、1993年（平成5年）4月22日付で道の駅に登録する際の正式名称は、当時の町名から「道の駅黒埼」として登録した。 その後2001年1月1日に黒埼町が新潟市に編入合併されたことに伴い、施設の総称「新潟ふるさと村」を道の駅の正式名称として採用した。",
+      "reservation": "予約不要です。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.niigata.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/R008_2-509.jpg/1280px-R008_2-509.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/R008_2-509.jpg/1280px-R008_2-509.jpg",
+  "heroImageSubject": {
+    "en": "Niigata Furusato Village",
+    "ja": "新潟ふるさと村"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Puchi-masashi, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R008_2-509.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Niigata Furusato Village; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Niigata Furusato Village and around its main sights."
+  },
+  "indoorPercent": 60,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 5,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 60% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Niigata Furusato Village facility guide states 利用料金 無料 (use fee free; sales commissions separate) and presents the complex as a public roadside market/cultural facility; shops, meals, experiences and events are separate.",
+    "sourceUrls": ["https://furusatomura.pref.niigata.jp/use/facility"],
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "niigata-city",
+    "nearbyDestinationIds": [
+      "toki-messe-tower-niigata",
+      "northern-culture-museum",
+      "pia-bandai",
+      "minatopia-niigata-history-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-564: added Niigata Furusato Village in Niigata City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.niigata.lg.jp/",
+        "title": "Niigata Furusato Village official information",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%96%B0%E6%BD%9F%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%9D%91",
+        "title": "Japanese Wikipedia: 道の駅新潟ふるさと村",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.niigata.lg.jp/",
+          "title": "Niigata Furusato Village official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%96%B0%E6%BD%9F%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%9D%91",
+          "title": "Japanese Wikipedia: 道の駅新潟ふるさと村",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.niigata.lg.jp/",
+          "title": "Niigata Furusato Village official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%96%B0%E6%BD%9F%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%9D%91",
+          "title": "Japanese Wikipedia: 道の駅新潟ふるさと村",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.niigata.lg.jp/",
+          "title": "Niigata Furusato Village official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%96%B0%E6%BD%9F%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%9D%91",
+          "title": "Japanese Wikipedia: 道の駅新潟ふるさと村",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.niigata.lg.jp/",
+          "title": "Niigata Furusato Village official information",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.niigata.lg.jp/",
+          "title": "Niigata Furusato Village official information",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%96%B0%E6%BD%9F%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%9D%91",
+          "title": "Japanese Wikipedia: 道の駅新潟ふるさと村",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%96%B0%E6%BD%9F%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%9D%91",
+          "title": "Japanese Wikipedia: 道の駅新潟ふるさと村",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  }
+}

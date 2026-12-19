@@ -52,7 +52,7 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Seibuen Yuenchi before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "reservation": "Check the official website for admission and reservation requirements.",
       "parking": "Check the official website for parking and access information.",
       "openingHours": "See the official website for current opening hours and closure days."
     },
@@ -65,7 +65,7 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "西武鉄道が所有し、グループ会社の西武レクリエーションが運営していたが、2020年（令和2年）10月1日から2023年（令和5年）3月31日までとしまえんを運営していた株式会社豊島園が商号を「株式会社西武園ゆうえんち」と変更して運営を引き継ぎ、2023年（令和5年）4月1日以降は、土地建物の所有を株式会社西武リアルティソリューションズ（現在の株式会社西武不動産）に移管したうえで、同社から運営の委託を受ける形で運営主体が株式会社横浜八景島に変更された。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
       "parking": "駐車場・アクセスは公式サイトで確認してください。",
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
@@ -127,19 +127,11 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "high",
-  "season": {
-    "spring": 9,
-    "summer": 7.7,
-    "autumn": 8.9,
-    "winter": 7.2
-  },
-  "bestMonths": [3, 4, 5, 10, 11],
-  "bestSeason": "Spring & Autumn",
   "seasonMetadata": {
-    "method": "manual",
+    "method": "unknown",
     "modelVersion": "season-model-v1",
-    "confidence": "low",
-    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
   },
   "status": "published",
   "addedAt": "2026-12-19",

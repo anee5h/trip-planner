@@ -179,7 +179,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Official museum page lists admission as free (入館料 無料). Free admission (FREE_ENTRY) for general entry.",
+    "basis": "FREE_ENTRY: Official museum page lists admission as free (入館料 無料). Free admission (FREE_ENTRY) for general entry.",
     "sourceUrls": ["https://www.norimuseum.com/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12

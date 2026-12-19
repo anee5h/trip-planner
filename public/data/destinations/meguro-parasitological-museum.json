@@ -174,7 +174,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Official museum page lists admission as free (入館料 無料); donations are invited and the shop is optional. Free admission (FREE_ENTRY) for general entry.",
+    "basis": "FREE_ENTRY: Official museum page lists admission as free (入館料 無料); donations are invited and the shop is optional. Free admission (FREE_ENTRY) for general entry.",
     "sourceUrls": ["https://www.kiseichu.org/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12

@@ -175,7 +175,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Nakano City presents Tetsugakudo Park as a free public park with no admission fee.",
+    "basis": "FREE_ENTRY: Nakano City presents Tetsugakudo Park as a free public park with no admission fee.",
     "sourceUrls": ["https://www.tetsugakudo.jp/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12

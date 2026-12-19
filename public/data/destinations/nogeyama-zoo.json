@@ -51,7 +51,7 @@
         "Check the official website for hours and admission"
       ],
       "notes": "It covers 9. 6 hectares (24 acres) and houses about 1400 animals of 100 different species. It is open from 9:30 am to 4:00 pm and is closed on Mondays.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "reservation": "Check the official website for admission and reservation requirements.",
       "parking": "Check the official website for parking and access information.",
       "openingHours": "See the official website for current opening hours and closure days."
     },
@@ -64,7 +64,7 @@
         "公式サイトで開園時間・料金を確認"
       ],
       "notes": "野毛山動物園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "reservation": "入館・予約の要否は公式サイトで確認してください。",
       "parking": "駐車場・アクセスは公式サイトで確認してください。",
       "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
     }
@@ -126,19 +126,11 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "moderate",
-  "season": {
-    "spring": 9,
-    "summer": 8.1,
-    "autumn": 8.6,
-    "winter": 7.8
-  },
-  "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
-  "bestSeason": "Spring & Autumn",
   "seasonMetadata": {
-    "method": "manual",
+    "method": "unknown",
     "modelVersion": "season-model-v1",
-    "confidence": "low",
-    "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
   },
   "status": "published",
   "addedAt": "2026-12-19",

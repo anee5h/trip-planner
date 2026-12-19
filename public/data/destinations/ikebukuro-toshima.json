@@ -153,7 +153,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Free admission (ledger LEDGER_VERIFIED)",
+    "basis": "FREE_ENTRY: Free admission (ledger LEDGER_VERIFIED)",
     "sourceUrls": ["https://www.toshima-kanko.jp/"],
     "checkedAt": "2026-08-14"
   },

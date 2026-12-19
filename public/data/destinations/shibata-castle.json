@@ -154,7 +154,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "The current official Shibata City visitor page explicitly states Shibata Castle admission is free (入場料 無料、事前予約不要). No admission fee is charged. The page notes seasonal winter closure from December to late March; that operating restriction does not change the core admission classification. Optional nearby facilities and transport are excluded.",
+    "basis": "FREE_ENTRY: The current official Shibata City visitor page explicitly states Shibata Castle admission is free (入場料 無料、事前予約不要). No admission fee is charged. The page notes seasonal winter closure from December to late March; that operating restriction does not change the core admission classification. Optional nearby facilities and transport are excluded.",
     "sourceUrls": [
       "https://www.city.shibata.lg.jp/shisetsu/kanko/kanko/1005061.html"
     ],

@@ -174,7 +174,7 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "Official Shinagawa City museum page presents admission as free (入館無料). Free admission (FREE_ENTRY) for general entry.",
+    "basis": "FREE_ENTRY: Official Shinagawa City museum page presents admission as free (入館無料). Free admission (FREE_ENTRY) for general entry.",
     "sourceUrls": ["https://www.city.shinagawa.tokyo.jp/historyhp/index.html"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12
