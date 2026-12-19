@@ -82,13 +82,6 @@
     "accessibility": 7.5
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 6.6,
-    "summer": 9.1,
-    "autumn": 6.4,
-    "winter": 8.9
-  },
-  "bestMonths": [6, 7, 8],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -192,5 +185,11 @@
     "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

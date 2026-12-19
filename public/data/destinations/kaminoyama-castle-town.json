@@ -75,14 +75,6 @@
     "autumn": 9
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.6,
-    "summer": 8,
-    "autumn": 8.8,
-    "winter": 8.4
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11, 12],
-  "bestSeason": "All Year",
   "weatherDependence": "moderate",
   "reservation": "No reservation required",
   "parking": "Pay parking in the town",
@@ -238,5 +230,11 @@
       "sourceUrl": "https://www.kaminoyama-castle.info/Original-HP/contact.html",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

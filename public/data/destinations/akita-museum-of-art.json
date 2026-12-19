@@ -75,14 +75,6 @@
     "autumn": 8.6
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.2,
-    "summer": 7.8,
-    "autumn": 8.4,
-    "winter": 8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
-  "bestSeason": "All Year",
   "weatherDependence": "low",
   "reservation": "No reservation required",
   "parking": "No dedicated parking; use city-centre parking",
@@ -210,5 +202,11 @@
     "sourceUrls": ["https://www.japan.travel/en/spot/1828/"],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

@@ -60,14 +60,6 @@
     "uniqueness": 8.2
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.4,
-    "summer": 7.6,
-    "autumn": 8.6,
-    "winter": 7.8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
-  "bestSeason": "All Year",
   "weatherDependence": "low",
   "reservation": "None required",
   "parking": "Check local parking guidance",
@@ -203,5 +195,11 @@
       "sourceUrl": "https://www.city.takamatsu.kagawa.jp/museum/takamatsu/index.html?site=pcz",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

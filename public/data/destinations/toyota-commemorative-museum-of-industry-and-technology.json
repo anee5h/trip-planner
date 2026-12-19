@@ -76,13 +76,6 @@
     "accessibility": 7.7
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.6,
-    "summer": 9.5,
-    "autumn": 8.6,
-    "winter": 9.5
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -219,5 +212,11 @@
     "basis": "Meitetsu Nagoya → Sako is ¥180 ordinary adult one-way; the museum's official access page places the museum three minutes on foot from Sako Station.",
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }
