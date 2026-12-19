@@ -11,8 +11,8 @@
   "importance": "standard",
   "municipalityId": "Kanagawa:yokohama",
   "coordinates": {
-    "lat": 35.55,
-    "lng": 139.58
+    "lat": 35.550086,
+    "lng": 139.578179
   },
   "categories": ["Museum", "Culture", "History", "Indoor"],
   "tags": [

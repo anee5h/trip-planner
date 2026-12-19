@@ -96876,7 +96876,8 @@
         ],
         "manual": [
           "Verified every PR 1 city now exceeds 1.0 place per 100,000 residents.",
-          "Checked candidate substitutions for missing local pages: Shakujii Castle Ruins, Omori Shell Mounds, Ojima Komatsugawa Park, Shinkawa Senbonzakura, Senju Ohashi Bridge, Akatsuka Park, Berrick Hall, Motomachi Shopping Street and Mitsubishi Minatomirai Industrial Museum."
+          "Checked candidate substitutions for missing local pages: Shakujii Castle Ruins, Omori Shell Mounds, Ojima Komatsugawa Park, Shinkawa Senbonzakura, Senju Ohashi Bridge, Akatsuka Park, Berrick Hall, Motomachi Shopping Street and Mitsubishi Minatomirai Industrial Museum.",
+          "Corrected Yokohama Tram Museum and Yokohama History Museum coordinates to surveyed OSM points."
         ]
       },
       "sources": [
@@ -97287,7 +97288,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "14fe9011d9829344c54abad5807bff0ab22aa17c9c1c56728f05bc23dcc39448",
-      "afterCanonicalSha256": "8afc66ee2d9b9b66d819bcab89e081c071b0ef0d96a1153c2a0f61ed37e73016",
+      "afterCanonicalSha256": "5b91fb56d52673deef28ccd8fdc85e1d08e0264daf9facc9f359d9cebd86ca99",
       "records": [
         {
           "id": "adachi-city",
@@ -107617,8 +107618,8 @@
                 "importance": "standard",
                 "municipalityId": "Kanagawa:yokohama",
                 "coordinates": {
-                  "lat": 35.42,
-                  "lng": 139.62
+                  "lat": 35.4204024,
+                  "lng": 139.624495
                 },
                 "categories": ["Museum", "Culture", "History", "Indoor"],
                 "tags": [
@@ -107948,8 +107949,8 @@
                 "importance": "standard",
                 "municipalityId": "Kanagawa:yokohama",
                 "coordinates": {
-                  "lat": 35.55,
-                  "lng": 139.58
+                  "lat": 35.550086,
+                  "lng": 139.578179
                 },
                 "categories": ["Museum", "Culture", "History", "Indoor"],
                 "tags": [
