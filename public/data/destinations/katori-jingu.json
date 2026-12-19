@@ -76,13 +76,6 @@
     "accessibility": 8.7
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.2,
-    "summer": 9.3,
-    "autumn": 7,
-    "winter": 8.1
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No reservation required for general temple ground visits.",
   "parking": "Temple visitor parking available on site.",
@@ -224,5 +217,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Katori_Shrine",
   "wikipediaPageId": 13305284,
-  "wikidataId": "Q372380"
+  "wikidataId": "Q372380",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

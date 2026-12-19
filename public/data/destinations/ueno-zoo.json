@@ -21,13 +21,6 @@
     "value": 9.5,
     "uniqueness": 8.6
   },
-  "season": {
-    "spring": 9.5,
-    "summer": 7,
-    "autumn": 9,
-    "winter": 7.5
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "tags": ["Panda", "Historic Zoo", "Ueno Park", "Family Friendly"],
   "coordinates": {
     "lat": 35.7164,
@@ -62,7 +55,6 @@
   },
   "kind": "zoo",
   "role": "poi",
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "moderate",
   "walkingIntensity": "medium",
   "ratingsSchemaVersion": 2,
@@ -211,5 +203,11 @@
       "sourceUrl": "https://www.tokyo-zoo.net/ueno/visitor-info/tickets/",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

@@ -81,13 +81,6 @@
     "accessibility": 8.4
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9.1,
-    "summer": 8.2,
-    "autumn": 8.9,
-    "winter": 8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No reservation required for general temple ground visits.",
   "parking": "Temple visitor parking available on site.",
@@ -249,5 +242,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chiba_Shrine",
   "wikipediaPageId": 65800638,
-  "wikidataId": "Q11406700"
+  "wikidataId": "Q11406700",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

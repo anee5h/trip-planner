@@ -72,13 +72,6 @@
     "accessibility": 7.9
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.6,
-    "summer": 7.3,
-    "autumn": 7,
-    "winter": 6.7
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -228,5 +221,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Shinsaibashi",
   "wikipediaPageId": 1034505,
-  "wikidataId": "Q1049109"
+  "wikidataId": "Q1049109",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

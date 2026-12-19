@@ -80,13 +80,6 @@
     "accessibility": 9.4
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.5,
-    "summer": 7.6,
-    "autumn": 6.7,
-    "winter": 7.6
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Open access; no entrance reservation required.",
   "parking": "Park parking lot available on site.",
@@ -238,5 +231,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Samuel_Cocking_Garden",
   "wikipediaPageId": 13121342,
-  "wikidataId": "Q10749928"
+  "wikidataId": "Q10749928",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

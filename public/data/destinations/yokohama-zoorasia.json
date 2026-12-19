@@ -20,13 +20,6 @@
     "value": 9.2,
     "uniqueness": 8.8
   },
-  "season": {
-    "spring": 9.5,
-    "summer": 7,
-    "autumn": 9.5,
-    "winter": 7.5
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "tags": ["Animals", "Family Friendly", "Spacious Park", "Wildlife"],
   "coordinates": {
     "lat": 35.4965,
@@ -62,7 +55,6 @@
   },
   "kind": "zoo",
   "role": "poi",
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "high",
   "walkingIntensity": "medium",
   "ratingsSchemaVersion": 2,
@@ -211,5 +203,11 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/fee.php",
     "verifiedAt": "2026-09-05"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

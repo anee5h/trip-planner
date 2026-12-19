@@ -88,13 +88,6 @@
     "accessibility": 8.1
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.4,
-    "summer": 8.3,
-    "autumn": 7.6,
-    "winter": 6.9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Open access; no entrance reservation required.",
   "parking": "Park parking lot available on site.",
@@ -252,5 +245,11 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-10-07",
     "sourceUrl": "https://www.tokyo-park.or.jp/park/ueno/index.html"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

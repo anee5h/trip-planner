@@ -30,14 +30,6 @@
     "value": 9.5,
     "uniqueness": 9.3
   },
-  "season": {
-    "spring": 9.5,
-    "summer": 8,
-    "autumn": 9.8,
-    "winter": 8.5
-  },
-  "bestMonths": [3, 4, 10, 11],
-  "bestSeason": "Autumn",
   "weatherDependence": "high",
   "tags": ["Hachioji Castle", "Japan's Top Castles", "Tokyo History"],
   "status": "published",
@@ -196,5 +188,11 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html",
     "verifiedAt": "2026-09-05"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

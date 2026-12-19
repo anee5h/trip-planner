@@ -73,13 +73,6 @@
     "accessibility": 6.3
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.8,
-    "summer": 7.9,
-    "autumn": 8.8,
-    "winter": 7.9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -226,5 +219,11 @@
     "basis": "Shin-Osaka → Nipponbashi on Osaka Metro is ¥290 ordinary adult one-way; the market's official access page names Nipponbashi Exit 10 followed by a free walk.",
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

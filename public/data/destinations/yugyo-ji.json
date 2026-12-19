@@ -80,13 +80,6 @@
     "accessibility": 6.7
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8,
-    "summer": 7.5,
-    "autumn": 8.8,
-    "winter": 8.3
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No reservation required for general temple ground visits.",
   "parking": "Temple visitor parking available on site.",
@@ -224,5 +217,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sh%C5%8Dj%C5%8Dk%C5%8D-ji",
   "wikipediaPageId": 39719731,
-  "wikidataId": "Q11561284"
+  "wikidataId": "Q11561284",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

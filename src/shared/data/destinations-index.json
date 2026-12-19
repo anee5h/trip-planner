@@ -2501,20 +2501,6 @@
       "accessibility": 7.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8.3,
-      "autumn": 9.4,
-      "winter": 7.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Commercial district paid parking garages available nearby.",
@@ -2658,7 +2644,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ameya-Yokoch%C5%8D",
     "wikipediaPageId": 35728733,
-    "wikidataId": "Q864815"
+    "wikidataId": "Q864815",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "aoba-castle-museum",
@@ -7305,20 +7297,6 @@
       "accessibility": 6.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.7,
-      "summer": 9.2,
-      "autumn": 6.3,
-      "winter": 8.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -7495,7 +7473,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_City_Hakata",
     "wikipediaPageId": 20389034,
-    "wikidataId": "Q1050353"
+    "wikidataId": "Q1050353",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "chiba-city",
@@ -7821,20 +7805,6 @@
       "accessibility": 8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.1,
-      "summer": 8.2,
-      "autumn": 8.3,
-      "winter": 6.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -7993,6 +7963,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -8091,20 +8067,6 @@
       "accessibility": 6.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.2,
-      "summer": 7.5,
-      "autumn": 7.8,
-      "winter": 8.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -8262,6 +8224,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -8574,20 +8542,6 @@
       "accessibility": 6.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.4,
-      "summer": 8.1,
-      "autumn": 8,
-      "winter": 6.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -8766,6 +8720,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -8865,20 +8825,6 @@
       "accessibility": 7.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7,
-      "summer": 6.3,
-      "autumn": 7.2,
-      "winter": 6.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -9021,6 +8967,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -9562,20 +9514,6 @@
       "accessibility": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.1,
-      "summer": 8.2,
-      "autumn": 8.9,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -9739,7 +9677,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Chiba_Shrine",
     "wikipediaPageId": 65800638,
-    "wikidataId": "Q11406700"
+    "wikidataId": "Q11406700",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "chiba-yoro-valley",
@@ -10044,20 +9988,6 @@
       "accessibility": 8.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.2,
-      "summer": 8.9,
-      "autumn": 7.2,
-      "winter": 8.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -10254,7 +10184,13 @@
         "sourceUrl": "https://www.city.chiba.jp/zoo/guide/index.html",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "chichibu-city",
@@ -13076,20 +13012,6 @@
       "accessibility": 7.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 7.7,
-      "autumn": 8.6,
-      "winter": 7.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No booking is needed to walk the public district; individual venues may require reservations.",
     "parking": "Check local parking and public transport guidance.",
@@ -13203,7 +13125,13 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/D%C5%8Dtonbori",
     "wikipediaPageId": 998084,
     "wikidataId": "Q964876",
-    "openingHours": "Public streets are open access; shops and venues have separate hours."
+    "openingHours": "Public streets are open access; shops and venues have separate hours.",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "edo-castle-tokyo",
@@ -13716,20 +13644,6 @@
       "accessibility": 7.1
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.4,
-      "summer": 7.9,
-      "autumn": 9.2,
-      "winter": 8.7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "No on-site parking; use nearby paid coin parking.",
@@ -13904,6 +13818,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "http://www.engakuji.or.jp",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -14000,20 +13920,6 @@
       "accessibility": 7.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.7,
-      "summer": 8.2,
-      "autumn": 9.3,
-      "winter": 7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Paid public parking options available nearby.",
@@ -14182,6 +14088,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.enosui.com/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -14498,20 +14410,6 @@
       "accessibility": 9.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 8.7,
-      "autumn": 7.6,
-      "winter": 6.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -14676,7 +14574,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Enoshima",
     "wikipediaPageId": 309686,
-    "wikidataId": "Q989803"
+    "wikidataId": "Q989803",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "enoshima-sea-candle",
@@ -14772,20 +14676,6 @@
       "accessibility": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.1,
-      "summer": 9.4,
-      "autumn": 7.3,
-      "winter": 7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Paid public parking options available nearby.",
@@ -14958,6 +14848,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://enoshima-seacandle.com/opening-hours/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -15055,20 +14951,6 @@
       "accessibility": 7.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.1,
-      "summer": 8.4,
-      "autumn": 6.9,
-      "winter": 7.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -15240,7 +15122,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Enoshima_Shrine",
     "wikipediaPageId": 39410995,
-    "wikidataId": "Q11259219"
+    "wikidataId": "Q11259219",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "former-hokkaido-government-office",
@@ -15875,20 +15763,6 @@
       "accessibility": 7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.5,
-      "summer": 8.6,
-      "autumn": 7.7,
-      "winter": 6.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -16047,6 +15921,12 @@
       "detail": "Canonical arrival Shinagawa Station / Shin-Yokohama Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -16814,20 +16694,6 @@
       "accessibility": 6.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.3,
-      "summer": 9.4,
-      "autumn": 7.5,
-      "winter": 7.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -17011,7 +16877,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukuoka_Art_Museum",
     "wikipediaPageId": 29625409,
-    "wikidataId": "Q3073273"
+    "wikidataId": "Q3073273",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "fukuoka-castle-ruins",
@@ -17104,20 +16976,6 @@
       "accessibility": 7.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.7,
-      "summer": 7.8,
-      "autumn": 6.9,
-      "winter": 9.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -17258,6 +17116,12 @@
       "detail": "Canonical arrival Hakata Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -17570,20 +17434,6 @@
       "accessibility": 7.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.4,
-      "summer": 7.5,
-      "autumn": 7.4,
-      "winter": 8.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Check the official website before visiting.",
     "parking": "Check local parking and public transport guidance.",
@@ -17754,7 +17604,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukuoka_Tower",
     "wikipediaPageId": 3647511,
-    "wikidataId": "Q847033"
+    "wikidataId": "Q847033",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "fukuoka-yatai",
@@ -17850,20 +17706,6 @@
       "accessibility": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.1,
-      "summer": 8.6,
-      "autumn": 8.5,
-      "winter": 6.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -18029,6 +17871,12 @@
       "detail": "Canonical arrival Hakata Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -18691,20 +18539,6 @@
       "accessibility": 7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.1,
-      "summer": 9.2,
-      "autumn": 8.7,
-      "winter": 6.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Check the shrine's official guidance for booking requirements for services or special visits.",
     "parking": "Check local parking and public transport guidance.",
@@ -18870,7 +18704,13 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
     "wikipediaPageId": 1659910,
     "wikidataId": "Q714828",
-    "openingHours": "No visiting hours are listed for the shrine grounds. Shrine offices and services keep separate schedules; check current access information before visiting."
+    "openingHours": "No visiting hours are listed for the shrine grounds. Shrine offices and services keep separate schedules; check current access information before visiting.",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "gala-yuzawa",
@@ -20471,20 +20311,6 @@
       "accessibility": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.3,
-      "summer": 8,
-      "autumn": 6.9,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -20639,7 +20465,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ginkaku-ji",
     "wikipediaPageId": 626698,
-    "wikidataId": "Q257473"
+    "wikidataId": "Q257473",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "ginza-urban",
@@ -21200,20 +21032,6 @@
       "accessibility": 6.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.9,
-      "summer": 9,
-      "autumn": 8.5,
-      "winter": 6.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Paid public parking options available nearby.",
@@ -21351,7 +21169,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Shinjuku_Golden_Gai",
     "wikipediaPageId": 12143513,
-    "wikidataId": "Q5363705"
+    "wikidataId": "Q5363705",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "goshikinuma-ponds-fukushima",
@@ -21804,20 +21628,6 @@
       "accessibility": 7.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.1,
-      "summer": 6.8,
-      "autumn": 6.5,
-      "winter": 6.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -21952,6 +21762,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -23002,19 +22818,6 @@
       "value": 9.5,
       "uniqueness": 9.3
     },
-    "season": {
-      "spring": 9.5,
-      "summer": 8,
-      "autumn": 9.8,
-      "winter": 8.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      10,
-      11
-    ],
-    "bestSeason": "Autumn",
     "weatherDependence": "high",
     "tags": [
       "Hachioji Castle",
@@ -23177,6 +22980,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -23477,20 +23286,6 @@
       "accessibility": 6.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 7.3,
-      "autumn": 9.4,
-      "winter": 8.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -23631,6 +23426,12 @@
       ],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -24987,20 +24788,6 @@
       "accessibility": 8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.3,
-      "summer": 8.8,
-      "autumn": 6.7,
-      "winter": 6.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -25165,7 +24952,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Hase-dera_(Kamakura)",
     "wikipediaPageId": 2828615,
-    "wikidataId": "Q1034293"
+    "wikidataId": "Q1034293",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "hatsukaichi-city",
@@ -25412,20 +25205,6 @@
       "accessibility": 7.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.2,
-      "summer": 8.7,
-      "autumn": 6.6,
-      "winter": 9.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -25586,7 +25365,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Heian_Shrine",
     "wikipediaPageId": 626681,
-    "wikidataId": "Q385141"
+    "wikidataId": "Q385141",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "higashiyama-sky-tower-nagoya",
@@ -28391,20 +28176,6 @@
       "accessibility": 6.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.2,
-      "summer": 7.5,
-      "autumn": 7,
-      "winter": 8.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -28575,7 +28346,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/H%C5%8Dkoku-ji",
     "wikipediaPageId": 35280342,
-    "wikidataId": "Q3146363"
+    "wikidataId": "Q3146363",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "honmaru-palace",
@@ -30133,20 +29910,6 @@
       "accessibility": 9.1
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.8,
-      "summer": 9.5,
-      "autumn": 7.2,
-      "winter": 6.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -30285,7 +30048,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ikuta_Ryokuchi_Park",
     "wikipediaPageId": 51363214,
-    "wikidataId": "Q11574811"
+    "wikidataId": "Q11574811",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "imperial-palace-chiyoda",
@@ -30599,20 +30368,6 @@
       "accessibility": 7.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.6,
-      "summer": 7.9,
-      "autumn": 8.2,
-      "winter": 8.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -30749,6 +30504,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -30845,20 +30606,6 @@
       "accessibility": 7.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.3,
-      "summer": 9,
-      "autumn": 9.1,
-      "winter": 9.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -31006,7 +30753,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Inamuragasaki",
     "wikipediaPageId": 18821511,
-    "wikidataId": "Q11596647"
+    "wikidataId": "Q11596647",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "inuyama-castle-aichi",
@@ -32719,20 +32472,6 @@
       "accessibility": 6.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 7.9,
-      "autumn": 7,
-      "winter": 9.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -32861,6 +32600,12 @@
       "detail": "Canonical arrival Omiya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -33547,20 +33292,6 @@
       "accessibility": 7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.3,
-      "summer": 7.8,
-      "autumn": 9.1,
-      "winter": 8.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -33695,6 +33426,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -34661,20 +34398,6 @@
       "accessibility": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.9,
-      "summer": 8.6,
-      "autumn": 8.3,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Paid public parking options available nearby.",
@@ -34812,7 +34535,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabukich%C5%8D",
     "wikipediaPageId": 667914,
-    "wikidataId": "Q665216"
+    "wikidataId": "Q665216",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kagoshima-city",
@@ -36153,20 +35882,6 @@
       "accessibility": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.1,
-      "summer": 6.4,
-      "autumn": 7.5,
-      "winter": 6.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -36300,6 +36015,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -36397,20 +36118,6 @@
       "accessibility": 8.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 8.9,
-      "autumn": 9.2,
-      "winter": 9.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -36559,7 +36266,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanamara_Matsuri",
     "wikipediaPageId": 3744413,
-    "wikidataId": "Q584642"
+    "wikidataId": "Q584642",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kanazawa",
@@ -37370,20 +37083,6 @@
       "accessibility": 7.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.5,
-      "summer": 7.8,
-      "autumn": 8.9,
-      "winter": 8.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -37561,7 +37260,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kashiya_Yokocho",
     "wikipediaPageId": 57074326,
-    "wikidataId": "Q11619944"
+    "wikidataId": "Q11619944",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kasori-shell-mounds",
@@ -37661,20 +37366,6 @@
       "accessibility": 7.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.1,
-      "summer": 8.6,
-      "autumn": 9.1,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -37807,7 +37498,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasori_Shell_Mound",
     "wikipediaPageId": 67562750,
-    "wikidataId": "Q11398640"
+    "wikidataId": "Q11398640",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "katase-higashihama-beach",
@@ -38381,20 +38078,6 @@
       "accessibility": 8.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 9.3,
-      "autumn": 7,
-      "winter": 8.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -38538,7 +38221,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Katori_Shrine",
     "wikipediaPageId": 13305284,
-    "wikidataId": "Q372380"
+    "wikidataId": "Q372380",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "katsushika-city",
@@ -39313,20 +39002,6 @@
       "accessibility": 6.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.3,
-      "summer": 7,
-      "autumn": 6.3,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -39465,7 +39140,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kawagoe_Festival_Museum",
     "wikipediaPageId": 57065846,
-    "wikidataId": "Q11479196"
+    "wikidataId": "Q11479196",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kawagoe-hikawa-shrine",
@@ -39563,20 +39244,6 @@
       "accessibility": 6.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.9,
-      "summer": 6.2,
-      "autumn": 7.9,
-      "winter": 6.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -39746,7 +39413,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Hikawa_Shrine_(Kawagoe)",
     "wikipediaPageId": 56028845,
-    "wikidataId": "Q11549607"
+    "wikidataId": "Q11549607",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kawaguchi-city",
@@ -40280,20 +39953,6 @@
       "accessibility": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.7,
-      "summer": 6.2,
-      "autumn": 8.9,
-      "winter": 8.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -40462,7 +40121,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kawasaki_Daishi",
     "wikipediaPageId": 15042715,
-    "wikidataId": "Q1504465"
+    "wikidataId": "Q1504465",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kegon-falls-nikko",
@@ -40768,20 +40433,6 @@
       "accessibility": 7.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 7.9,
-      "autumn": 8.8,
-      "winter": 8.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -40933,6 +40584,12 @@
       "detail": "Canonical arrival Kyoto Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -41031,20 +40688,6 @@
       "accessibility": 7.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.6,
-      "summer": 9.3,
-      "autumn": 9.2,
-      "winter": 7.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -41255,7 +40898,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kinkaku-ji",
     "wikipediaPageId": 246341,
-    "wikidataId": "Q270983"
+    "wikidataId": "Q270983",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kinosaki-onsen",
@@ -42688,20 +42337,6 @@
       "accessibility": 8.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.3,
-      "summer": 8.8,
-      "autumn": 8.3,
-      "winter": 9.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -42871,7 +42506,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kita-in",
     "wikipediaPageId": 14466570,
-    "wikidataId": "Q3080561"
+    "wikidataId": "Q3080561",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kitakyushu-city",
@@ -43169,20 +42810,6 @@
       "accessibility": 8.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.3,
-      "summer": 8.8,
-      "autumn": 6.5,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -43336,6 +42963,12 @@
       "detail": "Canonical arrival Shin-Kobe Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -43581,20 +43214,6 @@
       "accessibility": 9.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 6.7,
-      "autumn": 7.8,
-      "winter": 8.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -43748,7 +43367,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kobe_Animal_Kingdom",
     "wikipediaPageId": 24466263,
-    "wikidataId": "Q6424313"
+    "wikidataId": "Q6424313",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kobe-city",
@@ -44072,20 +43697,6 @@
       "accessibility": 6.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.7,
-      "summer": 7,
-      "autumn": 7.9,
-      "winter": 7.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -44244,7 +43855,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Harborland",
     "wikipediaPageId": 10050167,
-    "wikidataId": "Q5364704"
+    "wikidataId": "Q5364704",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kobe-maritime-museum",
@@ -44334,20 +43951,6 @@
       "accessibility": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.9,
-      "summer": 8.8,
-      "autumn": 7.9,
-      "winter": 7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -44495,7 +44098,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kobe_Maritime_Museum",
     "wikipediaPageId": 16715452,
-    "wikidataId": "Q5364119"
+    "wikidataId": "Q5364119",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kobe-maya-night-view",
@@ -44789,20 +44398,6 @@
       "accessibility": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.5,
-      "summer": 8.8,
-      "autumn": 6.3,
-      "winter": 9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Check the official website before visiting.",
     "parking": "Check local parking and public transport guidance.",
@@ -44962,7 +44557,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kobe_Port_Tower",
     "wikipediaPageId": 1648676,
-    "wikidataId": "Q798766"
+    "wikidataId": "Q798766",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kochi-castle",
@@ -45529,20 +45130,6 @@
       "accessibility": 9.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 6.5,
-      "autumn": 9.2,
-      "winter": 6.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Paid public parking options available nearby.",
@@ -45675,6 +45262,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -46335,20 +45928,6 @@
       "accessibility": 7.1
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.6,
-      "summer": 9.5,
-      "autumn": 7.4,
-      "winter": 6.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -46493,7 +46072,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/K%C5%8Dtoku-in",
     "wikipediaPageId": 730217,
-    "wikidataId": "Q672056"
+    "wikidataId": "Q672056",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kouri-island-okinawa",
@@ -47961,20 +47546,6 @@
       "accessibility": 6.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 7.9,
-      "autumn": 8.8,
-      "winter": 7.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -48128,6 +47699,12 @@
       "basis": "Shin-Osaka → Nipponbashi on Osaka Metro is ¥290 ordinary adult one-way; the market's official access page names Nipponbashi Exit 10 followed by a free walk.",
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -48437,20 +48014,6 @@
       "accessibility": 6.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.6,
-      "summer": 6.7,
-      "autumn": 8.4,
-      "winter": 8.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -48600,7 +48163,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kushida_Shrine",
     "wikipediaPageId": 29526749,
-    "wikidataId": "Q865839"
+    "wikidataId": "Q865839",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kushiro-city",
@@ -49366,20 +48935,6 @@
       "accessibility": 6.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.9,
-      "summer": 6.2,
-      "autumn": 7.9,
-      "winter": 6.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -49534,7 +49089,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyoto_Imperial_Palace",
     "wikipediaPageId": 1559855,
-    "wikidataId": "Q1202239"
+    "wikidataId": "Q1202239",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kyoto-international-manga-museum",
@@ -49625,20 +49186,6 @@
       "accessibility": 7.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.5,
-      "summer": 7.6,
-      "autumn": 6.9,
-      "winter": 6.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -49792,7 +49339,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyoto_International_Manga_Museum",
     "wikipediaPageId": 14845316,
-    "wikidataId": "Q783923"
+    "wikidataId": "Q783923",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kyoto-national-museum",
@@ -49883,20 +49436,6 @@
       "accessibility": 8.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.8,
-      "summer": 8.5,
-      "autumn": 6.8,
-      "winter": 8.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -50050,7 +49589,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyoto_National_Museum",
     "wikipediaPageId": 3173195,
-    "wikidataId": "Q147286"
+    "wikidataId": "Q147286",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "kyoto-railway-museum",
@@ -50141,20 +49686,6 @@
       "accessibility": 8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.1,
-      "summer": 6.2,
-      "autumn": 8.7,
-      "winter": 6.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -50308,7 +49839,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyoto_Railway_Museum",
     "wikipediaPageId": 24151944,
-    "wikidataId": "Q24014029"
+    "wikidataId": "Q24014029",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "lake-hamanako",
@@ -51173,20 +50710,6 @@
       "accessibility": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.7,
-      "summer": 8.4,
-      "autumn": 8.5,
-      "winter": 6.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -51325,7 +50848,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Lazona_Kawasaki_Plaza",
     "wikipediaPageId": 10279749,
-    "wikidataId": "Q6506052"
+    "wikidataId": "Q6506052",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "machida-tokyo",
@@ -51641,20 +51170,6 @@
       "accessibility": 6.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.3,
-      "summer": 6.4,
-      "autumn": 8.9,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -51804,6 +51319,12 @@
       "detail": "Canonical arrival Hakata Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -51903,20 +51424,6 @@
       "accessibility": 8.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.4,
-      "summer": 9.1,
-      "autumn": 8.4,
-      "winter": 7.7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -52053,6 +51560,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -54419,20 +53932,6 @@
       "accessibility": 7.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8.5,
-      "autumn": 6.4,
-      "winter": 9.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -54594,7 +54093,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Meriken_Park",
     "wikipediaPageId": 16715271,
-    "wikidataId": "Q5365128"
+    "wikidataId": "Q5365128",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "minakami-town",
@@ -55670,20 +55175,6 @@
       "accessibility": 6.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8,
-      "summer": 9.5,
-      "autumn": 9.4,
-      "winter": 7.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -55823,7 +55314,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Miraikan",
     "wikipediaPageId": 9616780,
-    "wikidataId": "Q656957"
+    "wikidataId": "Q656957",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "mito-castle-ibaraki",
@@ -59456,20 +58953,6 @@
       "accessibility": 9.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 8.3,
-      "autumn": 7.8,
-      "winter": 8.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -59609,7 +59092,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Hikawa_Shrine_(Saitama)",
     "wikipediaPageId": 3663036,
-    "wikidataId": "Q703633"
+    "wikidataId": "Q703633",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "museum-of-aeronautical-sciences",
@@ -59706,20 +59195,6 @@
       "accessibility": 8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.1,
-      "summer": 6.8,
-      "autumn": 9.5,
-      "winter": 7.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -59854,6 +59329,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -62803,20 +62284,6 @@
       "accessibility": 7.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.4,
-      "summer": 8.3,
-      "autumn": 6.8,
-      "winter": 8.7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -62962,7 +62429,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nakasu",
     "wikipediaPageId": 2186108,
-    "wikidataId": "Q6960335"
+    "wikidataId": "Q6960335",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "nankinmachi-chinatown",
@@ -63055,20 +62528,6 @@
       "accessibility": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.3,
-      "summer": 7.4,
-      "autumn": 6.9,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -63220,7 +62679,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nankin-machi",
     "wikipediaPageId": 10194862,
-    "wikidataId": "Q912392"
+    "wikidataId": "Q912392",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "nanzen-ji",
@@ -63311,20 +62776,6 @@
       "accessibility": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.3,
-      "summer": 9.2,
-      "autumn": 8.5,
-      "winter": 9.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -63477,7 +62928,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanzen-in",
     "wikipediaPageId": 79508868,
-    "wikidataId": "Q11408325"
+    "wikidataId": "Q11408325",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "naoshima-art-island-kagawa",
@@ -64350,20 +63807,6 @@
       "accessibility": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.7,
-      "summer": 8.8,
-      "autumn": 8.1,
-      "winter": 7.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -64490,6 +63933,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -64814,20 +64263,6 @@
       "accessibility": 8.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.2,
-      "summer": 9.1,
-      "autumn": 7.6,
-      "winter": 9.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -64981,6 +64416,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -65230,20 +64671,6 @@
       "accessibility": 8.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.2,
-      "summer": 9.5,
-      "autumn": 8.4,
-      "winter": 7.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -65383,7 +64810,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Nature_and_Science",
     "wikipediaPageId": 2646870,
-    "wikidataId": "Q74940"
+    "wikidataId": "Q74940",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "national-museum-western-art-tokyo",
@@ -66110,20 +65543,6 @@
       "accessibility": 9.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 6.5,
-      "autumn": 9.2,
-      "winter": 6.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -66263,7 +65682,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nihon_Minka-en",
     "wikipediaPageId": 5402751,
-    "wikidataId": "Q1989934"
+    "wikidataId": "Q1989934",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "niigata-city",
@@ -67154,20 +66579,6 @@
       "value": 9.6,
       "uniqueness": 9.9
     },
-    "season": {
-      "spring": 9.5,
-      "summer": 8.8,
-      "autumn": 9.9,
-      "winter": 8.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
-    ],
-    "bestSeason": "Autumn / Spring",
     "weatherDependence": "medium",
     "tags": [
       "UNESCO World Heritage",
@@ -67354,6 +66765,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -67445,20 +66862,6 @@
       "accessibility": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.9,
-      "summer": 8.8,
-      "autumn": 7.3,
-      "winter": 9.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -67612,7 +67015,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ninna-ji",
     "wikipediaPageId": 2517053,
-    "wikidataId": "Q1202871"
+    "wikidataId": "Q1202871",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "niseko-town",
@@ -67854,20 +67263,6 @@
       "accessibility": 6.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.7,
-      "summer": 7.8,
-      "autumn": 6.9,
-      "winter": 7.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -68032,7 +67427,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nishiki_Market",
     "wikipediaPageId": 14538385,
-    "wikidataId": "Q11650434"
+    "wikidataId": "Q11650434",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "noto",
@@ -68492,20 +67893,6 @@
       "accessibility": 7.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 6.7,
-      "autumn": 6.2,
-      "winter": 7.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -68673,7 +68060,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nunobiki_Falls",
     "wikipediaPageId": 4709077,
-    "wikidataId": "Q3695449"
+    "wikidataId": "Q3695449",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "nunobiki-herb-gardens",
@@ -68763,20 +68156,6 @@
       "accessibility": 7.1
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.2,
-      "summer": 9.3,
-      "autumn": 8.8,
-      "winter": 6.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -68944,7 +68323,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nunobiki_Herb_Garden",
     "wikipediaPageId": 13526886,
-    "wikidataId": "Q7069905"
+    "wikidataId": "Q7069905",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "nunobiki-ropeway",
@@ -69034,20 +68419,6 @@
       "accessibility": 7.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.3,
-      "summer": 7.6,
-      "autumn": 9.3,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Check the official website before visiting.",
     "parking": "Check local parking and public transport guidance.",
@@ -69195,7 +68566,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kobe_Nunobiki_Ropeway",
     "wikipediaPageId": 13788149,
-    "wikidataId": "Q7497110"
+    "wikidataId": "Q7497110",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "nyuto-onsen-akita",
@@ -70574,20 +69951,6 @@
       "accessibility": 8.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.1,
-      "summer": 7.8,
-      "autumn": 7.5,
-      "winter": 9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -70742,7 +70105,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/%C5%8Chori_Park",
     "wikipediaPageId": 33341538,
-    "wikidataId": "Q846710"
+    "wikidataId": "Q846710",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "oirase-gorge-aomori",
@@ -72035,20 +71404,6 @@
       "accessibility": 7.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.2,
-      "summer": 8.7,
-      "autumn": 6.6,
-      "winter": 9.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -72177,6 +71532,12 @@
       "detail": "Canonical arrival Omiya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -72276,20 +71637,6 @@
       "accessibility": 7.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.2,
-      "summer": 8.9,
-      "autumn": 6.8,
-      "winter": 8.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -72422,7 +71769,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/%C5%8Cmiya_Bonsai_Village",
     "wikipediaPageId": 5026324,
-    "wikidataId": "Q8081624"
+    "wikidataId": "Q8081624",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "omiya-park",
@@ -72520,20 +71873,6 @@
       "accessibility": 9.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.9,
-      "summer": 8.6,
-      "autumn": 8.3,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -72687,7 +72026,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/%C5%8Cmiya_Park",
     "wikipediaPageId": 19191708,
-    "wikidataId": "Q5356064"
+    "wikidataId": "Q5356064",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "omiya-railway",
@@ -73002,20 +72347,6 @@
       "accessibility": 8.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.4,
-      "summer": 9.1,
-      "autumn": 6.8,
-      "winter": 9.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -73149,6 +72480,12 @@
       "detail": "Canonical arrival Tokyo Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -73388,20 +72725,6 @@
       "accessibility": 7.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.7,
-      "summer": 8,
-      "autumn": 9.1,
-      "winter": 8.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -73561,6 +72884,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.kaiyukan.com/info/hours/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -73940,20 +73269,6 @@
       "accessibility": 7.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.3,
-      "summer": 8.6,
-      "autumn": 8.1,
-      "winter": 9.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -74114,7 +73429,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Osaka_Castle_Park",
     "wikipediaPageId": 22407363,
-    "wikidataId": "Q150118"
+    "wikidataId": "Q150118",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "osaka-city",
@@ -74471,20 +73792,6 @@
       "accessibility": 7.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.4,
-      "summer": 8.5,
-      "autumn": 7.2,
-      "winter": 9.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -74632,7 +73939,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Osaka",
     "wikipediaPageId": 52230,
-    "wikidataId": "Q35765"
+    "wikidataId": "Q35765",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "osaka-station-city",
@@ -74722,20 +74035,6 @@
       "accessibility": 6.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.4,
-      "summer": 9.1,
-      "autumn": 7.2,
-      "winter": 6.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -74897,6 +74196,12 @@
       "basis": "Shin-Osaka → Osaka on JR West is ¥180 ordinary adult one-way; Osaka Station City is at the Osaka Station endpoint shown by its official rail-access map.",
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -76830,20 +76135,6 @@
       "accessibility": 6.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7,
-      "summer": 7.3,
-      "autumn": 7.6,
-      "winter": 7.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -76990,7 +76281,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Philosopher%27s_Walk",
     "wikipediaPageId": 625778,
-    "wikidataId": "Q1510488"
+    "wikidataId": "Q1510488",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "rakuten-mobile-park-miyagi",
@@ -77346,20 +76643,6 @@
       "accessibility": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.9,
-      "summer": 6.8,
-      "autumn": 7.5,
-      "winter": 6.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -77495,6 +76778,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -77814,20 +77103,6 @@
       "accessibility": 8.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7,
-      "summer": 8.9,
-      "autumn": 7.4,
-      "winter": 9.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -77977,6 +77252,12 @@
       "detail": "Canonical arrival Kyoto Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -79237,20 +78518,6 @@
       "accessibility": 9.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8.7,
-      "autumn": 8.4,
-      "winter": 8.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Paid public parking options available nearby.",
@@ -79383,7 +78650,13 @@
       "kind": "unavailable",
       "reason": "fare_not_found"
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Japanese_Saitama_Shintoshin_west_building.jpg",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "saitama-stadium-2002",
@@ -79482,20 +78755,6 @@
       "accessibility": 8.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.3,
-      "summer": 6.4,
-      "autumn": 8.9,
-      "winter": 6.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -79628,7 +78887,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002",
     "wikipediaPageId": 1664996,
-    "wikidataId": "Q482446"
+    "wikidataId": "Q482446",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "saitama-super-arena",
@@ -79727,20 +78992,6 @@
       "accessibility": 7.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.8,
-      "summer": 6.5,
-      "autumn": 7.6,
-      "winter": 7.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -79873,7 +79124,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Saitama_Super_Arena",
     "wikipediaPageId": 1673812,
-    "wikidataId": "Q1052149"
+    "wikidataId": "Q1052149",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "sakai-city",
@@ -80571,20 +79828,6 @@
       "accessibility": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.5,
-      "summer": 7.6,
-      "autumn": 6.7,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -80738,7 +79981,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Samuel_Cocking_Garden",
     "wikipediaPageId": 13121342,
-    "wikidataId": "Q10749928"
+    "wikidataId": "Q10749928",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "sanjusangen-do",
@@ -80828,20 +80077,6 @@
       "accessibility": 8.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.4,
-      "summer": 6.5,
-      "autumn": 7.4,
-      "winter": 6.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -80996,7 +80231,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanj%C5%ABsangen-d%C5%8D",
     "wikipediaPageId": 3400176,
-    "wikidataId": "Q653319"
+    "wikidataId": "Q653319",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "sannai-maruyama-jomon-aomori",
@@ -82134,20 +81375,6 @@
       "accessibility": 6.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.6,
-      "summer": 7.3,
-      "autumn": 8.6,
-      "winter": 6.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -82289,7 +81516,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Sasuke_Inari_Shrine",
     "wikipediaPageId": 28265587,
-    "wikidataId": "Q45470"
+    "wikidataId": "Q45470",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "scmaglev-and-railway-park",
@@ -85392,20 +84625,6 @@
       "accessibility": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.7,
-      "summer": 9.4,
-      "autumn": 7.1,
-      "winter": 6.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -85552,7 +84771,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Shingashi_River",
     "wikipediaPageId": 56584654,
-    "wikidataId": "Q11502669"
+    "wikidataId": "Q11502669",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "shinjuku-city",
@@ -85871,20 +85096,6 @@
       "accessibility": 6.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.5,
-      "summer": 7,
-      "autumn": 6.3,
-      "winter": 7.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Advance booking recommended during peak spring cherry blossom season.",
     "parking": "Paid public parking available near Shinjuku Gate.",
@@ -86032,6 +85243,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.env.go.jp/garden/shinjukugyoen/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -86122,20 +85339,6 @@
       "accessibility": 7.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.6,
-      "summer": 7.3,
-      "autumn": 7,
-      "winter": 6.7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -86289,7 +85492,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Shinsaibashi",
     "wikipediaPageId": 1034505,
-    "wikidataId": "Q1049109"
+    "wikidataId": "Q1049109",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "shinsekai",
@@ -86380,20 +85589,6 @@
       "accessibility": 6.2
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.9,
-      "summer": 8.2,
-      "autumn": 9.1,
-      "winter": 8.4
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -86540,7 +85735,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Shinsekai",
     "wikipediaPageId": 1029590,
-    "wikidataId": "Q1049117"
+    "wikidataId": "Q1049117",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "shinsho-ji",
@@ -86638,20 +85839,6 @@
       "accessibility": 7.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.8,
-      "summer": 8.1,
-      "autumn": 7.6,
-      "winter": 8.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -86781,6 +85968,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -87725,20 +86918,6 @@
       "accessibility": 7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.3,
-      "summer": 7.2,
-      "autumn": 6.5,
-      "winter": 9.2
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -87888,6 +87067,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -89137,20 +88322,6 @@
       "accessibility": 6.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.1,
-      "summer": 7.6,
-      "autumn": 6.5,
-      "winter": 7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Paid public parking options available nearby.",
@@ -89294,6 +88465,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://sunshinecity.jp/aquarium/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -89396,20 +88573,6 @@
       "accessibility": 8.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.1,
-      "summer": 8.8,
-      "autumn": 7.1,
-      "winter": 8.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -89548,7 +88711,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Sunshine_City,_Tokyo",
     "wikipediaPageId": 5550757,
-    "wikidataId": "Q1186018"
+    "wikidataId": "Q1186018",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "susukino",
@@ -90098,20 +89267,6 @@
       "accessibility": 8.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.6,
-      "summer": 6.9,
-      "autumn": 6.2,
-      "winter": 7.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Paid public parking options available nearby.",
@@ -90249,7 +89404,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Taisho-roman_Street",
     "wikipediaPageId": 56028774,
-    "wikidataId": "Q11436715"
+    "wikidataId": "Q11436715",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "taito-city",
@@ -92033,20 +91194,6 @@
       "value": 9.4,
       "uniqueness": 9
     },
-    "season": {
-      "spring": 9.5,
-      "summer": 6.5,
-      "autumn": 9.5,
-      "winter": 7.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "tags": [
       "Animals",
       "Monorail",
@@ -92090,7 +91237,6 @@
     },
     "kind": "zoo",
     "role": "poi",
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingIntensity": "medium",
     "ratingsSchemaVersion": 2,
@@ -92261,7 +91407,13 @@
         "sourceUrl": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "tanukikoji-shopping-street",
@@ -92584,20 +91736,6 @@
       "accessibility": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.5,
-      "summer": 6.4,
-      "autumn": 8.7,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -92732,7 +91870,13 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Taro_Okamoto_Museum_of_Art",
     "wikipediaPageId": 25923905,
     "wikidataId": "Q7686506",
-    "recommendationEligible": false
+    "recommendationEligible": false,
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "teamlab-borderless-azabudai",
@@ -93296,20 +92440,6 @@
       "accessibility": 8.1
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.4,
-      "summer": 6.7,
-      "autumn": 9.4,
-      "winter": 8.7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -93462,7 +92592,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tempozan_Ferris_Wheel",
     "wikipediaPageId": 2072609,
-    "wikidataId": "Q548263"
+    "wikidataId": "Q548263",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "tenjin",
@@ -93554,20 +92690,6 @@
       "accessibility": 9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9.1,
-      "summer": 7.6,
-      "autumn": 9.5,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -93718,6 +92840,12 @@
       "detail": "Canonical arrival Hakata Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -93811,20 +92939,6 @@
       "accessibility": 8.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 8.3,
-      "autumn": 8,
-      "winter": 7.7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -93991,7 +93105,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tenn%C5%8Dji_Park",
     "wikipediaPageId": 13132571,
-    "wikidataId": "Q5364342"
+    "wikidataId": "Q5364342",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "teshima-island-kagawa",
@@ -94230,20 +93350,6 @@
       "accessibility": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.1,
-      "summer": 6.4,
-      "autumn": 9.1,
-      "winter": 6.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -94378,7 +93484,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Modern_Art,_Saitama",
     "wikipediaPageId": 75536320,
-    "wikidataId": "Q11426772"
+    "wikidataId": "Q11426772",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "the-national-museum-of-art-osaka",
@@ -94469,20 +93581,6 @@
       "accessibility": 8.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.9,
-      "summer": 7.2,
-      "autumn": 8.3,
-      "winter": 7.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -94631,7 +93729,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Art,_Osaka",
     "wikipediaPageId": 7738587,
-    "wikidataId": "Q1055037"
+    "wikidataId": "Q1055037",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "tochoji",
@@ -94724,20 +93828,6 @@
       "accessibility": 6.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.5,
-      "summer": 6.8,
-      "autumn": 7.7,
-      "winter": 7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -94878,7 +93968,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/T%C5%8Dch%C5%8D-ji",
     "wikipediaPageId": 30245795,
-    "wikidataId": "Q3547067"
+    "wikidataId": "Q3547067",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "todoroki-ryokuchi",
@@ -95721,20 +94817,6 @@
       "accessibility": 7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.9,
-      "summer": 7,
-      "autumn": 9.5,
-      "winter": 8.6
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -95882,7 +94964,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Time_Bell_Tower",
     "wikipediaPageId": 56028822,
-    "wikidataId": "Q17221309"
+    "wikidataId": "Q17221309",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "tokorozawa-city",
@@ -97457,20 +96545,6 @@
       "accessibility": 8.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.8,
-      "summer": 8.7,
-      "autumn": 8,
-      "winter": 7.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "low",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -97615,7 +96689,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokyo_National_Museum",
     "wikipediaPageId": 1743486,
-    "wikidataId": "Q653433"
+    "wikidataId": "Q653433",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "tokyo-okutama",
@@ -99782,20 +98862,6 @@
       "accessibility": 9.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8.7,
-      "autumn": 8.4,
-      "winter": 8.1
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No advance reservation required; tickets available on arrival.",
     "parking": "Commercial district paid parking garages available nearby.",
@@ -99934,7 +99000,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Toyosu_Market",
     "wikipediaPageId": 58650701,
-    "wikidataId": "Q11633916"
+    "wikidataId": "Q11633916",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "toyota-city",
@@ -100409,20 +99481,6 @@
       "accessibility": 6.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.9,
-      "summer": 9.2,
-      "autumn": 8.1,
-      "winter": 7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -100576,7 +99634,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsujido_Seaside_Park",
     "wikipediaPageId": 67979396,
-    "wikidataId": "Q11638181"
+    "wikidataId": "Q11638181",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "tsukuba-city",
@@ -101223,20 +100287,6 @@
       "accessibility": 9.5
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 7.7,
-      "autumn": 6.8,
-      "winter": 9.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -101384,6 +100434,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.hachimangu.or.jp/sightseeing/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -101475,20 +100531,6 @@
       "accessibility": 7.8
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.5,
-      "summer": 7.4,
-      "autumn": 8.1,
-      "winter": 7
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -101652,6 +100694,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.tsutenkaku.co.jp/",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -101916,20 +100964,6 @@
       "accessibility": 8.1
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.4,
-      "summer": 8.3,
-      "autumn": 7.6,
-      "winter": 6.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Open access; no entrance reservation required.",
     "parking": "Park parking lot available on site.",
@@ -102091,6 +101125,12 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-10-07",
       "sourceUrl": "https://www.tokyo-park.or.jp/park/ueno/index.html"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -102123,20 +101163,6 @@
       "value": 9.5,
       "uniqueness": 8.6
     },
-    "season": {
-      "spring": 9.5,
-      "summer": 7,
-      "autumn": 9,
-      "winter": 7.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "tags": [
       "Panda",
       "Historic Zoo",
@@ -102176,7 +101202,6 @@
     },
     "kind": "zoo",
     "role": "poi",
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingIntensity": "medium",
     "ratingsSchemaVersion": 2,
@@ -102325,7 +101350,13 @@
         "sourceUrl": "https://www.tokyo-zoo.net/ueno/visitor-info/tickets/",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "uji-city",
@@ -102618,20 +101649,6 @@
       "accessibility": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7.9,
-      "summer": 8.2,
-      "autumn": 8.5,
-      "winter": 8.8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -102790,7 +101807,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Umeda_Sky_Building",
     "wikipediaPageId": 1026313,
-    "wikidataId": "Q1151808"
+    "wikidataId": "Q1151808",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "universal-studios-japan",
@@ -102889,20 +101912,6 @@
       "accessibility": 6.3
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8.6,
-      "summer": 7.5,
-      "autumn": 8,
-      "winter": 6.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Park admission requires a ticket; date-specific Studio Pass and Express Pass options are sold through the official web ticket store. Park hours and timed-entry requirements for themed areas change by date — check the official site before visiting.",
     "parking": "Dedicated paid parking is available on site (fee varies by date; see the official parking calendar). Hours vary by date; public transport (JR Universal City Station) is the recommended access.",
@@ -103114,7 +102123,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Universal_Studios_Japan",
     "wikipediaPageId": 2316044,
-    "wikidataId": "Q1375103"
+    "wikidataId": "Q1375103",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "urayasu-city",
@@ -105481,20 +104496,6 @@
       "accessibility": 7.6
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 6.7,
-      "summer": 9.2,
-      "autumn": 6.5,
-      "winter": 9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -105642,7 +104643,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Yanaka,_Tokyo",
     "wikipediaPageId": 44431039,
-    "wikidataId": "Q11632597"
+    "wikidataId": "Q11632597",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "yasaka-shrine",
@@ -105732,20 +104739,6 @@
       "accessibility": 8.9
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7,
-      "summer": 8.5,
-      "autumn": 8.4,
-      "winter": 6.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
     "parking": "Check local parking and public transport guidance.",
@@ -105888,6 +104881,12 @@
       "detail": "Canonical arrival Kyoto Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -107381,20 +106380,6 @@
       "value": 9.2,
       "uniqueness": 8.8
     },
-    "season": {
-      "spring": 9.5,
-      "summer": 7,
-      "autumn": 9.5,
-      "winter": 7.5
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "tags": [
       "Animals",
       "Family Friendly",
@@ -107435,7 +106420,6 @@
     },
     "kind": "zoo",
     "role": "poi",
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingIntensity": "medium",
     "ratingsSchemaVersion": 2,
@@ -107584,6 +106568,12 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/fee.php",
       "verifiedAt": "2026-09-05"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {
@@ -108284,20 +107274,6 @@
       "accessibility": 6.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 8,
-      "summer": 7.5,
-      "autumn": 8.8,
-      "winter": 8.3
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "No reservation required for general temple ground visits.",
     "parking": "Temple visitor parking available on site.",
@@ -108437,7 +107413,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Sh%C5%8Dj%C5%8Dk%C5%8D-ji",
     "wikipediaPageId": 39719731,
-    "wikidataId": "Q11561284"
+    "wikidataId": "Q11561284",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "yuigahama-beach",
@@ -108958,20 +107940,6 @@
       "accessibility": 6.7
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 7,
-      "summer": 7.3,
-      "autumn": 7.6,
-      "winter": 7.9
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
     "weatherDependence": "moderate",
     "reservation": "Online advance ticket reservation recommended on weekends.",
     "parking": "Facility parking structure available.",
@@ -109119,7 +108087,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Zeniarai_Benzaiten_Ugafuku_Shrine",
     "wikipediaPageId": 15853363,
-    "wikidataId": "Q642681"
+    "wikidataId": "Q642681",
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+    }
   },
   {
     "id": "zuihoden",
@@ -162072,21 +161046,6 @@
       "autumn": 9.4
     },
     "ratingsSchemaVersion": 2,
-    "season": {
-      "spring": 9,
-      "summer": 8.4,
-      "autumn": 9.2,
-      "winter": 8
-    },
-    "bestMonths": [
-      3,
-      4,
-      5,
-      9,
-      10,
-      11
-    ],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "reservation": "No reservation required",
     "parking": "Pay parking near the station and waterfront",
@@ -162256,6 +161215,12 @@
     "heroImageSubject": {
       "en": "Godaido",
       "ja": "五大堂"
+    },
+    "seasonMetadata": {
+      "method": "unknown",
+      "modelVersion": "season-model-v1",
+      "confidence": "unknown",
+      "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
     }
   },
   {

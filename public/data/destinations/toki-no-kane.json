@@ -78,13 +78,6 @@
     "accessibility": 7
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.9,
-    "summer": 7,
-    "autumn": 9.5,
-    "winter": 8.6
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -230,5 +223,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Time_Bell_Tower",
   "wikipediaPageId": 56028822,
-  "wikidataId": "Q17221309"
+  "wikidataId": "Q17221309",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }
