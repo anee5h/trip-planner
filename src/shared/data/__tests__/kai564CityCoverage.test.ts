@@ -216,16 +216,23 @@ describe("KAI-564 city coverage PR 3", () => {
       if (destination.admission?.state === "unavailable") {
         expect(en, destination.id).toContain("Check the official website");
         expect(ja, destination.id).toContain("公式サイト");
-        expect(ja, destination.id).not.toContain("無料");
       } else if (destination.admission?.state === "not_applicable") {
         expect(en, destination.id).toContain("open public area");
-        expect(ja, destination.id).toContain("公共エリア");
+        expect(ja, destination.id).toContain("予約不要");
+      } else if (destination.kind === "entertainment") {
+        expect(en, destination.id).toContain("Check the official website");
+        expect(ja, destination.id).toContain("公式サイト");
       } else {
         expect(en, destination.id).toContain(
           "No advance reservation required for general admission",
         );
         expect(ja, destination.id).toContain("一般入場は事前予約不要");
         expect(ja, destination.id).not.toContain("無料の公共エリア");
+      }
+      if (ja.includes("無料")) {
+        expect(destination.admission?.state, destination.id).toBe(
+          "verified_free",
+        );
       }
     }
   });
