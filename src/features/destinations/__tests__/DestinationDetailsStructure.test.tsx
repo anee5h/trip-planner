@@ -230,7 +230,46 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     },
   );
 
-  it("keeps secondary actions behind an accessible More button and shows up to three tags on phones", async () => {
+  it.each([
+    ["takahata-fudoson", "en", "733 Takahata, Hino, Tokyo 191-0031"],
+    ["takahata-fudoson", "ja", "〒191-0031 東京都日野市高幡733"],
+    ["shuri-castle-okinawa", "en", "1-2 Shurijo-mae, Naha, Okinawa 903-0815"],
+    ["hino-city", "en", "Hino, Tokyo, Japan"],
+  ] as const)(
+    "copies the page address for %s in %s",
+    async (id, locale, address) => {
+      localeState.locale = locale;
+      render("/destinations/" + id);
+      await act(async () => {
+        await flush(120);
+      });
+      const addresses = host.querySelectorAll("address");
+      expect(addresses).toHaveLength(1);
+      expect(addresses[0].textContent).toBe(address);
+      expect(host.querySelector('a[href*="maps/search"]')).toBeNull();
+      const writeText = vi.fn().mockResolvedValue(undefined);
+      const original = Object.getOwnPropertyDescriptor(navigator, "clipboard");
+      Object.defineProperty(navigator, "clipboard", {
+        configurable: true,
+        value: { writeText },
+      });
+      try {
+        await act(async () => {
+          host
+            .querySelector<HTMLButtonElement>(
+              'button[aria-label="destination.address.copyLabel"]',
+            )
+            ?.click();
+        });
+        expect(writeText).toHaveBeenCalledWith(address);
+      } finally {
+        if (original) Object.defineProperty(navigator, "clipboard", original);
+        else Reflect.deleteProperty(navigator, "clipboard");
+      }
+    },
+  );
+
+  it("keeps Compare and Visited outside More and shows up to three tags on phones", async () => {
     render("/destinations/kamakura-city");
     await act(async () => {
       await flush(120);
@@ -242,6 +281,11 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     expect(more?.getAttribute("aria-expanded")).toBe("false");
     expect(group?.getAttribute("data-open")).toBe("false");
     expect(group?.className).toContain("hidden");
+    for (const label of ["Add to Compare", "ui.markVisited"]) {
+      const button = host.querySelector('button[aria-label="' + label + '"]');
+      expect(button).not.toBeNull();
+      expect(group?.contains(button)).toBe(false);
+    }
 
     act(() => more?.click());
     expect(more?.getAttribute("aria-expanded")).toBe("true");
