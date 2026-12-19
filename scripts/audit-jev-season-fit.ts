@@ -19,7 +19,8 @@
  * reported usage passes the same cap. Price: $0.042 per 1M input tokens,
  * output free (TypeSafe pricing, verify before relying on it).
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
 import { pathToFileURL } from "node:url";
 
 export const ENDPOINT = "https://api.typesafe.ai/v1/systemone";
@@ -230,6 +231,12 @@ async function main() {
     );
   }
 
+  // Create the output path before any paid call so a bad path cannot lose a finished run.
+  const out = arg("output");
+  if (out) {
+    mkdirSync(dirname(out), { recursive: true });
+    writeFileSync(out, "");
+  }
   const flags: Flag[] = [];
   let spent = 0;
   let failed = 0;
@@ -262,7 +269,6 @@ async function main() {
     );
   }
   // Console shows the top 25; --output writes every flag, so nothing needs pasting.
-  const out = arg("output");
   if (out) writeFileSync(out, JSON.stringify({ threshold, flags }, null, 2));
 }
 
