@@ -6,7 +6,7 @@
   "totalRecords": 1427,
   "summary": {
     "categoryCount": 8,
-    "clusterCount": 242,
+    "clusterCount": 232,
     "affectedRecordCount": 1424,
     "affectedIds": [
       "abashiri",
@@ -1933,7 +1933,7 @@
       "missingBudgetRecords": 919,
       "missingSeasonRecords": 0,
       "explicitlyUnknownBudget": 0,
-      "explicitlyUnknownSeason": 475
+      "explicitlyUnknownSeason": 603
     },
     "publishedScoreStates": {
       "verified": 17,
@@ -1941,13 +1941,13 @@
       "unavailable": 27
     },
     "dispositionCounts": {
-      "confidence-gated": 84,
+      "confidence-gated": 74,
       "corrected": 9,
       "legitimate": 17,
       "manual-review": 92,
       "model-estimate": 40
     },
-    "categoryCounts": { "C": 83, "D": 6, "B": 107, "A": 15, "E": 31 }
+    "categoryCounts": { "C": 83, "D": 6, "B": 97, "A": 15, "E": 31 }
   },
   "categories": [
     {
@@ -10312,19 +10312,17 @@
     {
       "category": "season",
       "severity": "review",
-      "clusterCount": 19,
-      "affectedRecordCount": 224,
+      "clusterCount": 9,
+      "affectedRecordCount": 167,
       "affectedIds": [
         "abeno-harukas-300-osaka",
         "adachi-museum-of-art",
         "aizu-bukeyashiki",
         "akasaka-minato",
         "akashi-kaikyo-bridge",
-        "akatsuka-park",
         "akihabara-chiyoda",
         "amanoiwato-shrine",
         "aomori-museum-of-art",
-        "arimatsu-shibori-museum",
         "art-tower-mito",
         "ashizuri-uwakai",
         "aso-volcanic-museum",
@@ -10340,7 +10338,6 @@
         "churaumi-aquarium-motobu",
         "cup-noodles-museum-yokohama",
         "cupnoodles-museum-osaka-ikeda",
-        "daijuji-temple",
         "dejima-nagasaki",
         "dmm-kariyushi-aquarium",
         "echizen-kaga-kaigan",
@@ -10348,29 +10345,19 @@
         "fukagawa-edo-museum",
         "fukuoka-city-museum",
         "fukuoka-paypay-dome",
-        "funabashi-city-museum",
-        "funabashi-daijingu",
-        "funabashi-racecourse",
-        "funabashi-sanbanze-seaside-park",
         "funai-castle",
         "genkai",
         "ghibli-museum",
         "gifu-castle-gifu",
-        "gifu-city-museum-of-history",
-        "gifu-great-buddha",
         "ginza-itoya",
         "goryokaku",
-        "gotemba-premium-outlets",
         "gyokudo-art-museum",
-        "hachimanyama-park",
         "hagi-castle",
         "hakata-station-area",
         "hakkeijima",
         "hakone-open-air-museum",
-        "hamamatsu-castle",
         "hamamatsu-museum-of-musical-instruments",
         "harry-potter-studio",
-        "hatcho-miso-no-sato",
         "higashiyama-sky-tower-nagoya",
         "hijikata-toshizo-museum",
         "hikarigaoka-park",
@@ -10381,14 +10368,11 @@
         "hitachinokuni-soshagu-shrine",
         "hokusai-museum-obuse",
         "hondori",
-        "honmoku-sancho-park",
         "ikuno-silver-mine",
         "inubosaki-lighthouse-choshi",
         "irabu-bridge-irabujima-miyako",
-        "itabashi-city-historical-museum",
         "iwamura-castle",
         "izu",
-        "japan-folk-crafts-museum",
         "jindai-zakura",
         "jogashima",
         "joypolis",
@@ -10398,43 +10382,29 @@
         "kakunodate-samurai-district-akita",
         "kanazawa-21",
         "kannai-yokohama",
-        "kanzanji-onsen",
         "kataonami-beach-wakanoura",
         "katase-higashihama-beach",
         "kawagoe-castle-saitama",
-        "kawaguchi-city-green-center",
-        "kawaguchi-science-museum",
         "keio-rail-land",
         "kikkoman-soy-sauce-museum-noda",
         "kimii-dera-temple",
         "kintai-bridge-yamaguchi",
         "kinuta-park",
-        "kisarazu-city-museum",
         "kita-nagato-kaigan",
         "kitakyushu-manga-museum",
         "kitaro-chaya",
         "kofu-castle",
-        "komazawa-olympic-park",
-        "korankei-gorge",
         "kujukushima-pearl-sea-resort",
         "kumamoto-prefectural-art-museum",
-        "kunozan-toshogu-shrine",
         "kurashiki-museum-of-folkcraft",
         "kuroshio-market-marina-city",
         "kyushu-national-museum",
         "lafcadio-hearn-memorial-museum",
         "lake-biwa-shiga",
-        "lalaport-tokyo-bay",
         "machida-graphic-arts-museum",
-        "mariko-juku",
         "maruoka-castle-fukui",
-        "matsudo-21st-century-forest-and-square",
-        "matsudo-city-museum",
-        "matsudo-shrine",
         "matsumae-castle",
         "matsusaka-castle",
-        "meguro-sky-garden",
-        "meijo-park",
         "miharu-takizakura",
         "miho-museum-koka",
         "minato-mirai-yokohama",
@@ -10442,20 +10412,12 @@
         "mt-fuji-world-heritage-centre-shizuoka",
         "muroto-anan-kaigan",
         "museum-contemporary-art-tokyo",
-        "nagaragawa-ukai-museum",
         "nago-pineapple-park",
-        "nagoya-city-archives",
         "nakano-shiki-no-mori-park",
         "nakanoshima-museum-art-osaka",
-        "nakatajima-sand-dunes",
-        "nakayama-racecourse",
         "national-museum-japanese-history-sakura",
         "nichinan-kaigan",
         "nichinan-kaigan-drive",
-        "nihondaira",
-        "niigata-city-aquarium-marinepia",
-        "niigata-city-art-museum",
-        "niigata-furusato-village",
         "nippo-kaigan",
         "niseko-shakotan-otaru-kaigan",
         "nisshinkan",
@@ -10465,7 +10427,6 @@
         "odaiba-minato",
         "ohara-museum-of-art",
         "okazaki-castle",
-        "okazaki-city-museum-of-art",
         "okinawa-kaigan",
         "ome-railway-park",
         "omiya-railway",
@@ -10475,32 +10436,21 @@
         "otsuka-museum-of-art-naruto",
         "play-museum-tachikawa",
         "polar-science-museum",
-        "port-of-nagoya-public-aquarium",
         "ritsuunkyo-viewpoint",
         "roppongi-hills-tokyo-city-view",
         "ryogoku-kokugikan-sumo-museum",
-        "ryotanji-temple",
-        "sagamihara-asamizo-park",
-        "sagamihara-city-museum",
         "saikai",
         "sakai-city-museum",
         "sanin-kaigan",
-        "sanshu-asuke-yashiki",
         "seiko-museum-ginza",
         "serigaya-park",
         "setonaikai",
         "shibuya-sky-shibuya",
-        "shikemichi",
         "shin-yokohama-ramen-museum",
-        "shinagawa-aquarium",
-        "shinkawa-senbonzakura",
         "shirahama-beach-adventure-world",
         "shirahige-shrine-lake-biwa",
         "shiroyama-park-tateyama",
-        "shizuoka-city-museum-of-art",
-        "shizuoka-sengen-shrine",
         "soji-ji-yokohama",
-        "subway-museum",
         "sumida-hokusai-museum",
         "sunshine-60-observatory-ikebukuro",
         "tachikawa-manga-park",
@@ -10513,30 +10463,23 @@
         "teamlab-planets",
         "todoroki-ryokuchi",
         "tokiwaso-manga-museum",
-        "tokorozawa-sakura-town",
         "tokyo-metropolitan-government-building-shinjuku",
         "tokyo-skytree-sumida",
         "tokyo-station-chiyoda",
         "tokyo-tower-minato",
         "towada-art-center",
-        "toyota-municipal-museum-of-art",
-        "toyota-stadium",
         "tsukiji-outer-market",
-        "tsuruma-park",
         "tsuyama-castle",
         "ueda-castle-nagano",
-        "umihotaru",
         "usui-pass-railway-heritage-park",
         "usuzumi-zakura",
         "wajima-morning-market",
         "yamashita-park-yokohama",
         "yokohama-chinatown",
         "yokohama-cosmo-world",
-        "yokohama-customs-museum",
         "yokohama-landmark-tower-sky-garden",
         "yokohama-marine-tower",
         "yokohama-red-brick-warehouse",
-        "yokosuka-museum-of-art",
         "yuigahama-beach",
         "zushi"
       ],
@@ -10705,40 +10648,6 @@
           }
         },
         {
-          "id": "7bb54d7600cc",
-          "severity": "review",
-          "count": 13,
-          "ids": [
-            "arimatsu-shibori-museum",
-            "funabashi-city-museum",
-            "gifu-city-museum-of-history",
-            "hatcho-miso-no-sato",
-            "kisarazu-city-museum",
-            "matsudo-city-museum",
-            "nagaragawa-ukai-museum",
-            "niigata-city-aquarium-marinepia",
-            "niigata-city-art-museum",
-            "okazaki-city-museum-of-art",
-            "port-of-nagoya-public-aquarium",
-            "shizuoka-city-museum-of-art",
-            "toyota-municipal-museum-of-art"
-          ],
-          "value": {
-            "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-            "season": {
-              "autumn": 8.7,
-              "spring": 8.6,
-              "summer": 8.4,
-              "winter": 8.3
-            }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 14 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
-          }
-        },
-        {
           "id": "4b797ae33900",
           "severity": "review",
           "count": 12,
@@ -10767,62 +10676,6 @@
           }
         },
         {
-          "id": "6a6a398460bc",
-          "severity": "review",
-          "count": 12,
-          "ids": [
-            "daijuji-temple",
-            "funabashi-daijingu",
-            "gifu-great-buddha",
-            "hamamatsu-castle",
-            "kunozan-toshogu-shrine",
-            "mariko-juku",
-            "matsudo-shrine",
-            "nagoya-city-archives",
-            "ryotanji-temple",
-            "sanshu-asuke-yashiki",
-            "shikemichi",
-            "shizuoka-sengen-shrine"
-          ],
-          "value": {
-            "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-            "season": { "autumn": 8.8, "spring": 9, "summer": 7.8, "winter": 8 }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 11 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
-          }
-        },
-        {
-          "id": "4b5968140e28",
-          "severity": "review",
-          "count": 7,
-          "ids": [
-            "funabashi-racecourse",
-            "gotemba-premium-outlets",
-            "lalaport-tokyo-bay",
-            "nakayama-racecourse",
-            "niigata-furusato-village",
-            "toyota-stadium",
-            "umihotaru"
-          ],
-          "value": {
-            "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-            "season": {
-              "autumn": 8.6,
-              "spring": 8.6,
-              "summer": 7.8,
-              "winter": 8.1
-            }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 7 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
-          }
-        },
-        {
           "id": "6b05ba8b5e86",
           "severity": "review",
           "count": 7,
@@ -10843,58 +10696,6 @@
             "category": "C",
             "action": "model-estimate",
             "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
-          }
-        },
-        {
-          "id": "9f993109e4f1",
-          "severity": "review",
-          "count": 5,
-          "ids": [
-            "funabashi-sanbanze-seaside-park",
-            "kanzanji-onsen",
-            "korankei-gorge",
-            "nakatajima-sand-dunes",
-            "nihondaira"
-          ],
-          "value": {
-            "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-            "season": {
-              "autumn": 8.7,
-              "spring": 8.8,
-              "summer": 8.2,
-              "winter": 7.9
-            }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 5 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
-          }
-        },
-        {
-          "id": "ef97a234ed70",
-          "severity": "review",
-          "count": 5,
-          "ids": [
-            "akatsuka-park",
-            "honmoku-sancho-park",
-            "meguro-sky-garden",
-            "sagamihara-asamizo-park",
-            "shinkawa-senbonzakura"
-          ],
-          "value": {
-            "bestMonths": [3, 4, 5, 10, 11],
-            "season": {
-              "autumn": 8.9,
-              "spring": 9.2,
-              "summer": 7.6,
-              "winter": 7
-            }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-562 reviewed the low-confidence season cluster shared by 4 new city-coverage records; it is editorial planning metadata, not verified measurement."
           }
         },
         {
@@ -10957,102 +10758,6 @@
           }
         },
         {
-          "id": "1ab45d7d5659",
-          "severity": "review",
-          "count": 3,
-          "ids": [
-            "sagamihara-city-museum",
-            "shinagawa-aquarium",
-            "yokosuka-museum-of-art"
-          ],
-          "value": {
-            "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-            "season": {
-              "autumn": 8.6,
-              "spring": 8.5,
-              "summer": 8.4,
-              "winter": 8.3
-            }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-563 reviewed the low-confidence season cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
-          }
-        },
-        {
-          "id": "3c5dade92632",
-          "severity": "review",
-          "count": 3,
-          "ids": [
-            "matsudo-21st-century-forest-and-square",
-            "meijo-park",
-            "tsuruma-park"
-          ],
-          "value": {
-            "bestMonths": [3, 4, 5, 10, 11],
-            "season": {
-              "autumn": 8.8,
-              "spring": 9.1,
-              "summer": 7.7,
-              "winter": 7.1
-            }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-564 reviewed the low-confidence seasonal planning profile shared by 3 new city-coverage records; spring/autumn preference is editorial planning metadata, not a verified measurement, and is marked low-confidence."
-          }
-        },
-        {
-          "id": "96c741f532f6",
-          "severity": "review",
-          "count": 3,
-          "ids": [
-            "itabashi-city-historical-museum",
-            "japan-folk-crafts-museum",
-            "subway-museum"
-          ],
-          "value": {
-            "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-            "season": {
-              "autumn": 8.6,
-              "spring": 8.7,
-              "summer": 8.3,
-              "winter": 8.3
-            }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-562 reviewed the low-confidence season cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
-          }
-        },
-        {
-          "id": "a51bef49d32a",
-          "severity": "review",
-          "count": 3,
-          "ids": [
-            "kawaguchi-science-museum",
-            "tokorozawa-sakura-town",
-            "yokohama-customs-museum"
-          ],
-          "value": {
-            "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-            "season": {
-              "autumn": 8.7,
-              "spring": 8.7,
-              "summer": 8.5,
-              "winter": 8.4
-            }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-563 reviewed the low-confidence season cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
-          }
-        },
-        {
           "id": "cf719c225387",
           "severity": "review",
           "count": 3,
@@ -11069,30 +10774,6 @@
             "category": "C",
             "action": "model-estimate",
             "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
-          }
-        },
-        {
-          "id": "eb308e9efb43",
-          "severity": "review",
-          "count": 3,
-          "ids": [
-            "hachimanyama-park",
-            "kawaguchi-city-green-center",
-            "komazawa-olympic-park"
-          ],
-          "value": {
-            "bestMonths": [3, 4, 5, 10, 11],
-            "season": {
-              "autumn": 8.9,
-              "spring": 9.2,
-              "summer": 7.8,
-              "winter": 7
-            }
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-563 reviewed the low-confidence season cluster shared by 3 new city-coverage records; it is editorial planning metadata, not verified measurement."
           }
         },
         {

@@ -126,19 +126,11 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "moderate",
-  "season": {
-    "spring": 8.8,
-    "summer": 8.1,
-    "autumn": 8.6,
-    "winter": 7.9
-  },
-  "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
-  "bestSeason": "Spring & Autumn",
   "seasonMetadata": {
-    "method": "manual",
+    "method": "unknown",
     "modelVersion": "season-model-v1",
-    "confidence": "low",
-    "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
   },
   "status": "published",
   "addedAt": "2026-12-19",

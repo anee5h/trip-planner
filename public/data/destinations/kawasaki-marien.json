@@ -126,19 +126,11 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "high",
-  "season": {
-    "spring": 8.7,
-    "summer": 8.2,
-    "autumn": 8.8,
-    "winter": 7.8
-  },
-  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-  "bestSeason": "Spring & Autumn",
   "seasonMetadata": {
-    "method": "manual",
+    "method": "unknown",
     "modelVersion": "season-model-v1",
-    "confidence": "low",
-    "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
   },
   "status": "published",
   "addedAt": "2026-12-19",

@@ -207,13 +207,20 @@ describe("KAI-564 city coverage PR 3", () => {
       expect(p.content?.ja?.description?.length, id).toBeGreaterThan(10);
     }
   });
-  it("does not publish unsupported rating vectors for recent additions", () => {
+  it("does not publish unsupported rating or template season vectors for recent additions", () => {
     const recent = destinations.filter((d) => d.addedAt === "2026-12-19");
     expect(recent.length).toBeGreaterThanOrEqual(128);
     for (const destination of recent) {
       expect(destination.ratings, destination.id).toBeUndefined();
       expect(destination.ratingMetadata, destination.id).toBeUndefined();
       expect(destination.ratingsSchemaVersion, destination.id).toBeUndefined();
+      expect(destination.season, destination.id).toBeUndefined();
+      expect(destination.bestMonths, destination.id).toBeUndefined();
+      expect(destination.bestSeason, destination.id).toBeUndefined();
+      expect(
+        destination.seasonMetadata?.method ?? "unknown",
+        destination.id,
+      ).toBe("unknown");
     }
   });
   it("links new places to city hubs and raises each city above 1 place per 100k", () => {

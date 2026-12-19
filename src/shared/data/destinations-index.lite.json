@@ -147217,20 +147217,12 @@
     "officialWebsite": "https://www.tef.or.jp/kopgp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.8,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -147334,20 +147326,12 @@
     "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index007.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.7,
-      "autumn": 8.9,
-      "winter": 7.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -147451,20 +147435,12 @@
     "officialWebsite": "https://www.setabun.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.4,
-      "autumn": 8.8,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -147568,20 +147544,12 @@
     "officialWebsite": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.7,
-      "autumn": 8.8,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -147684,20 +147652,12 @@
     "officialWebsite": "https://80000.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.7,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 30,
     "indoorPercent": 10,
@@ -147801,20 +147761,12 @@
     "officialWebsite": "https://www.neribun.or.jp/eng/museum.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.3,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -147917,20 +147869,12 @@
     "officialWebsite": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -148034,20 +147978,12 @@
     "officialWebsite": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/kunai/omonakoen/musashiseki.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.6,
-      "autumn": 8.7,
-      "winter": 7.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -148151,20 +148087,12 @@
     "officialWebsite": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.3,
-      "autumn": 8.7,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -148267,20 +148195,12 @@
     "officialWebsite": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.9,
-      "autumn": 8.7,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -148384,20 +148304,12 @@
     "officialWebsite": "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.9,
-      "autumn": 9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -148501,20 +148413,12 @@
     "officialWebsite": "https://tokyo-eastpark.com/ohjima/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.7,
-      "autumn": 8.8,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -148618,20 +148522,12 @@
     "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index025.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.6,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -148735,20 +148631,12 @@
     "officialWebsite": "https://www.city.edogawa.tokyo.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.6,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -148852,20 +148740,12 @@
     "officialWebsite": "https://www.city.adachi.tokyo.jp/hakubutsukan/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.3,
-      "autumn": 8.7,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -148968,20 +148848,12 @@
     "officialWebsite": "https://www.city.adachi.tokyo.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.9,
-      "summer": 8.1,
-      "autumn": 8.6,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 30,
     "indoorPercent": 5,
@@ -149085,20 +148957,12 @@
     "officialWebsite": "https://www.city.adachi.tokyo.jp/t-iji/shisetsu/koen/010.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.8,
-      "autumn": 8.7,
-      "winter": 7.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -149202,20 +149066,12 @@
     "officialWebsite": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.3,
-      "autumn": 8.6,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -149319,20 +149175,12 @@
     "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index005.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.6,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -149436,20 +149284,12 @@
     "officialWebsite": "https://www.city.suginami.tokyo.jp/histmus/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.3,
-      "autumn": 8.8,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -149553,20 +149393,12 @@
     "officialWebsite": "https://www.sankeien.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.9,
-      "autumn": 9.1,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -149670,20 +149502,12 @@
     "officialWebsite": "https://yokohama.art.museum/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.3,
-      "autumn": 8.6,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -149786,20 +149610,12 @@
     "officialWebsite": "https://osanbashi.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 8.1,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 35,
     "indoorPercent": 10,
@@ -149903,20 +149719,12 @@
     "officialWebsite": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen012.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -150020,20 +149828,12 @@
     "officialWebsite": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen007.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.6,
-      "autumn": 8.9,
-      "winter": 7.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -150136,20 +149936,12 @@
     "officialWebsite": "https://www.motomachi.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 45,
     "indoorPercent": 60,
@@ -150252,20 +150044,12 @@
     "officialWebsite": "http://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.9,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -150369,20 +150153,12 @@
     "officialWebsite": "https://www.shiden.yokohama/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.3,
-      "autumn": 8.6,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -150486,20 +150262,12 @@
     "officialWebsite": "https://www.rekihaku.city.yokohama.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.3,
-      "autumn": 8.7,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -150603,20 +150371,12 @@
     "officialWebsite": "https://www.nippon-maru.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.8,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -150720,20 +150480,12 @@
     "officialWebsite": "https://www.nippon-maru.or.jp/port-museum/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -150837,20 +150589,12 @@
     "officialWebsite": "https://www.yokohama-anpanman.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.5,
-      "autumn": 8.6,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -150954,20 +150698,12 @@
     "officialWebsite": "https://www.mhi.com/expertise/museum/minatomirai",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.3,
-      "autumn": 8.6,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -151070,20 +150806,12 @@
     "officialWebsite": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 8.1,
-      "autumn": 8.6,
-      "winter": 7.8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 50,
     "indoorPercent": 25,
@@ -151186,20 +150914,12 @@
     "officialWebsite": "https://www.iseyama.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.9,
-      "autumn": 8.9,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 30,
     "indoorPercent": 10,
@@ -151303,20 +151023,12 @@
     "officialWebsite": "https://www.pen-kanagawa.ed.jp/kanazawabunko/kanazawa.htm",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.5,
-      "autumn": 8.6,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -151420,20 +151132,12 @@
     "officialWebsite": "https://sancho-yokohamaueki.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.6,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -151537,20 +151241,12 @@
     "officialWebsite": "https://www.doll-museum.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.4,
-      "autumn": 8.8,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -151654,20 +151350,12 @@
     "officialWebsite": "https://www.customs.go.jp/yokohama/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.5,
-      "autumn": 8.7,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -151770,20 +151458,12 @@
     "officialWebsite": "https://www.city.yokohama.lg.jp/naka/madoguchi-shisetsu/riyoshisetsu/kaikokinenkaikan/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.7,
-      "autumn": 8.9,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -151886,20 +151566,12 @@
     "officialWebsite": "https://www.city.yokohama.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.1,
-      "autumn": 8.6,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 35,
     "indoorPercent": 10,
@@ -152003,20 +151675,12 @@
     "officialWebsite": "https://www.pacifico.co.jp/english/floorguide/outdoor/tabid/513/Default.aspx",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.6,
-      "autumn": 8.8,
-      "winter": 7.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -152119,20 +151783,12 @@
     "officialWebsite": "https://www.shutoko.jp/fun/lightup/baybridge/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.9,
-      "summer": 8.1,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 30,
     "indoorPercent": 5,
@@ -152235,20 +151891,12 @@
     "officialWebsite": "http://www.ybmarina.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.2,
-      "autumn": 8.8,
-      "winter": 7.8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 45,
     "indoorPercent": 15,
@@ -152352,20 +152000,12 @@
     "officialWebsite": "http://southernbeachchigasaki.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.3,
-      "autumn": 8.6,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 0,
@@ -152467,20 +152107,12 @@
     "officialWebsite": "https://www.chigasaki-museum.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.3,
-      "autumn": 8.8,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -152582,20 +152214,12 @@
     "officialWebsite": "https://www.city.chigasaki.kanagawa.jp/bunka_rekishi/1023599/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.2,
-      "autumn": 8.6,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 55,
     "indoorPercent": 90,
@@ -152697,20 +152321,12 @@
     "officialWebsite": "https://www.yokosuka-moa.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.4,
-      "autumn": 8.6,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -152809,20 +152425,12 @@
     "officialWebsite": "https://www.kanagawaparks.com/verny-mikasa/mikasa/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -152925,20 +152533,12 @@
     "officialWebsite": "https://www.kanagawaparks.com/verny-mikasa/verny/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -153041,20 +152641,12 @@
     "officialWebsite": "https://dobuita-st.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 7.7,
-      "autumn": 8.6,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 45,
     "indoorPercent": 25,
@@ -153157,20 +152749,12 @@
     "officialWebsite": "https://nh.kanagawa-museum.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.4,
-      "autumn": 8.8,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -153269,20 +152853,12 @@
     "officialWebsite": "https://sagamiharacitymuseum.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.4,
-      "autumn": 8.6,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -153386,20 +152962,12 @@
     "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.6,
-      "autumn": 8.8,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -153503,20 +153071,12 @@
     "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.6,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -153620,20 +153180,12 @@
     "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.3,
-      "autumn": 8.6,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 45,
     "indoorPercent": 0,
@@ -153736,20 +153288,12 @@
     "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.9,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -153852,20 +153396,12 @@
     "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.7,
-      "autumn": 8.7,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 30,
     "indoorPercent": 10,
@@ -153969,20 +153505,12 @@
     "officialWebsite": "https://www.sagamiko-resort.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 7.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 60,
     "indoorPercent": 15,
@@ -154085,20 +153613,12 @@
     "officialWebsite": "https://www.yumemizoo.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 8.1,
-      "autumn": 8.6,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 50,
     "indoorPercent": 25,
@@ -154202,20 +153722,12 @@
     "officialWebsite": "https://www.city.kawasaki.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.5,
-      "autumn": 8.8,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -154319,20 +153831,12 @@
     "officialWebsite": "http://www.kawasaki-keiba.jp",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 45,
     "indoorPercent": 20,
@@ -154436,20 +153940,12 @@
     "officialWebsite": "https://www.kawasaki-sym-hall.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.8,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 85,
@@ -154553,20 +154049,12 @@
     "officialWebsite": "http://kawasaki-ac.jp",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.3,
-      "autumn": 8.6,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 85,
@@ -154670,20 +154158,12 @@
     "officialWebsite": "https://www.city.kawasaki.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 7.7,
-      "autumn": 8.7,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 45,
     "indoorPercent": 20,
@@ -154786,20 +154266,12 @@
     "officialWebsite": "https://www.city.kawasaki.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.9,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -154903,20 +154375,12 @@
     "officialWebsite": "https://greencenter.1110city.com",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.8,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -155020,20 +154484,12 @@
     "officialWebsite": "http://www.kawaguchi.science.museum/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.5,
-      "autumn": 8.7,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -155137,20 +154593,12 @@
     "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.8,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 85,
@@ -155253,20 +154701,12 @@
     "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.9,
-      "autumn": 8.9,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 30,
     "indoorPercent": 10,
@@ -155369,20 +154809,12 @@
     "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -155486,20 +154918,12 @@
     "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 7.7,
-      "autumn": 8.7,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 45,
     "indoorPercent": 20,
@@ -155603,20 +155027,12 @@
     "officialWebsite": "https://tam-web.jsf.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.5,
-      "autumn": 8.8,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -155719,20 +155135,12 @@
     "officialWebsite": "https://tokorozawa-sakuratown.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.5,
-      "autumn": 8.7,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 85,
@@ -155835,20 +155243,12 @@
     "officialWebsite": "https://www.seibuen-yuuenchi.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.7,
-      "autumn": 8.9,
-      "winter": 7.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 60,
     "indoorPercent": 15,
@@ -155950,20 +155350,12 @@
     "officialWebsite": "https://www.shinmeisha.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.9,
-      "summer": 7.8,
-      "autumn": 8.9,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 30,
     "indoorPercent": 10,
@@ -156066,20 +155458,12 @@
     "officialWebsite": "https://saitama-rekimin.spec.ed.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.3,
-      "autumn": 8.6,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -156182,20 +155566,12 @@
     "officialWebsite": "https://www.city.saitama.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.7,
-      "autumn": 8.7,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -156298,20 +155674,12 @@
     "officialWebsite": "https://www.city.saitama.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.9,
-      "autumn": 8.9,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -156415,20 +155783,12 @@
     "officialWebsite": "https://www.saf.or.jp/arthall/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.5,
-      "autumn": 8.6,
-      "winter": 8.2
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 85,
@@ -156532,20 +155892,12 @@
     "officialWebsite": "https://www.jaxa.jp/about/centers/tksc/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.5,
-      "summer": 8.4,
-      "autumn": 8.6,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -156644,20 +155996,12 @@
     "officialWebsite": "http://www.expocenter.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.5,
-      "autumn": 8.6,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -156758,20 +156102,12 @@
     "officialWebsite": "https://www.city.utsunomiya.tochigi.jp/citypromotion/kanko/meisho/jyiousi/1007275.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.9,
-      "autumn": 8.8,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -156875,20 +156211,12 @@
     "officialWebsite": "https://hatimanyama.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.8,
-      "autumn": 8.9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -156992,20 +156320,12 @@
     "officialWebsite": "http://www.muse.pref.tochigi.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.3,
-      "autumn": 8.7,
-      "winter": 8.4
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -157108,20 +156428,12 @@
     "officialWebsite": "https://www.city.kawasaki.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.7,
-      "summer": 8.2,
-      "autumn": 8.8,
-      "winter": 7.8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 35,
     "indoorPercent": 10,
@@ -157224,20 +156536,12 @@
     "officialWebsite": "https://www.umihotaru.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 45,
     "indoorPercent": 60,
@@ -157336,20 +156640,12 @@
     "officialWebsite": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -157451,20 +156747,12 @@
     "officialWebsite": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -157571,20 +156859,12 @@
     "officialWebsite": "https://www.city.funabashi.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 8.2,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 0,
@@ -157687,20 +156967,12 @@
     "officialWebsite": "https://www.city.funabashi.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 30,
     "indoorPercent": 10,
@@ -157804,20 +157076,12 @@
     "officialWebsite": "https://www.f-keiba.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 45,
     "indoorPercent": 20,
@@ -157921,20 +157185,12 @@
     "officialWebsite": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 45,
     "indoorPercent": 60,
@@ -158038,20 +157294,12 @@
     "officialWebsite": "https://www.jra.go.jp/facilities/race/nakayama/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 45,
     "indoorPercent": 20,
@@ -158155,20 +157403,12 @@
     "officialWebsite": "http://www.city.matsudo.chiba.jp/m_muse/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -158275,20 +157515,12 @@
     "officialWebsite": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.7,
-      "autumn": 8.8,
-      "winter": 7.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -158393,20 +157625,12 @@
     "officialWebsite": "https://www.matsudojinja.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 30,
     "indoorPercent": 10,
@@ -158509,20 +157733,12 @@
     "officialWebsite": "https://www.premiumoutlets.co.jp/gotemba/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 45,
     "indoorPercent": 60,
@@ -158620,20 +157836,12 @@
     "officialWebsite": "https://www.city.toyota.aichi.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 8.2,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 35,
     "indoorPercent": 10,
@@ -158737,20 +157945,12 @@
     "officialWebsite": "https://www.museum.toyota.aichi.jp",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -158854,20 +158054,12 @@
     "officialWebsite": "http://asukeyashiki.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -158972,20 +158164,12 @@
     "officialWebsite": "https://www.toyota-stadium.co.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 45,
     "indoorPercent": 20,
@@ -159089,20 +158273,12 @@
     "officialWebsite": "https://www.rekihaku.gifu.gifu.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -159206,20 +158382,12 @@
     "officialWebsite": "https://www.ukaimuseum.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -159322,20 +158490,12 @@
     "officialWebsite": "https://www.gifu-daibutsu.com/wp/?page_id=148",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -159439,20 +158599,12 @@
     "officialWebsite": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 10,
@@ -159556,20 +158708,12 @@
     "officialWebsite": "https://e-flowerpark.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.2,
-      "summer": 7.8,
-      "autumn": 9,
-      "winter": 7
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -159673,20 +158817,12 @@
     "officialWebsite": "https://hamazoo.net/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.9,
-      "summer": 8.2,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 50,
     "indoorPercent": 25,
@@ -159791,20 +158927,12 @@
     "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 8.2,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 0,
@@ -159907,20 +159035,12 @@
     "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 8.2,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 45,
     "indoorPercent": 15,
@@ -160023,20 +159143,12 @@
     "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -160139,20 +159251,12 @@
     "officialWebsite": "https://daijuji.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -160255,20 +159359,12 @@
     "officialWebsite": "https://www.kakukyu.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -160371,20 +159467,12 @@
     "officialWebsite": "https://www.city.okazaki.lg.jp/museum/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -160486,20 +159574,12 @@
     "officialWebsite": "https://www.toshogu.or.jp/english/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 30,
     "indoorPercent": 10,
@@ -160603,20 +159683,12 @@
     "officialWebsite": "https://nihondairakankou.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.8,
-      "summer": 8.2,
-      "autumn": 8.7,
-      "winter": 7.9
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 35,
     "indoorPercent": 10,
@@ -160719,20 +159791,12 @@
     "officialWebsite": "http://www.shizuokasengen.net/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 30,
     "indoorPercent": 10,
@@ -160836,20 +159900,12 @@
     "officialWebsite": "https://shizubi.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -160952,20 +160008,12 @@
     "officialWebsite": "https://www.city.shizuoka.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -161069,20 +160117,12 @@
     "officialWebsite": "https://www.marinepia.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 50,
     "indoorPercent": 90,
@@ -161186,20 +160226,12 @@
     "officialWebsite": "https://www.city.niigata.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 7.8,
-      "autumn": 8.6,
-      "winter": 8.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 3, 4, 5, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 45,
     "indoorPercent": 60,
@@ -161303,20 +160335,12 @@
     "officialWebsite": "http://www.ncam.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -161421,20 +160445,12 @@
     "officialWebsite": "https://nagoyaaqua.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 50,
     "indoorPercent": 90,
@@ -161538,20 +160554,12 @@
     "officialWebsite": "https://www.city.nagoya.jp/kankobunkakoryu/page/0000080120.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,
@@ -161657,20 +160665,12 @@
     "officialWebsite": "https://tsurumapark.info/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.7,
-      "autumn": 8.8,
-      "winter": 7.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -161774,20 +160774,12 @@
     "officialWebsite": "http://www.meijyo-fp.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9.1,
-      "summer": 7.7,
-      "autumn": 8.8,
-      "winter": 7.1
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [3, 4, 5, 10, 11],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "high",
     "walkingMin": 40,
     "indoorPercent": 5,
@@ -161891,20 +160883,12 @@
     "officialWebsite": "https://www.shibori-kaikan.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 8.6,
-      "summer": 8.4,
-      "autumn": 8.7,
-      "winter": 8.3
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "bestSeason": "All Year (indoor)",
     "weatherDependence": "low",
     "walkingMin": 40,
     "indoorPercent": 90,
@@ -162008,20 +160992,12 @@
     "officialWebsite": "https://www.city.nagoya.jp/kankou/rekishi/1004614/1004627/1016058.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
-    "season": {
-      "spring": 9,
-      "summer": 7.8,
-      "autumn": 8.8,
-      "winter": 8
-    },
     "seasonMetadata": {
-      "method": "manual",
+      "method": "unknown",
       "modelVersion": "season-model-v1",
-      "confidence": "low",
-      "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+      "confidence": "unknown",
+      "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
     },
-    "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-    "bestSeason": "Spring & Autumn",
     "weatherDependence": "moderate",
     "walkingMin": 40,
     "indoorPercent": 15,

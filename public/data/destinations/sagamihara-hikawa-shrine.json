@@ -126,19 +126,11 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "moderate",
-  "season": {
-    "spring": 9.1,
-    "summer": 7.7,
-    "autumn": 8.7,
-    "winter": 8
-  },
-  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
-  "bestSeason": "Spring & Autumn",
   "seasonMetadata": {
-    "method": "manual",
+    "method": "unknown",
     "modelVersion": "season-model-v1",
-    "confidence": "low",
-    "basis": "Editorial estimate for shrine and historic visits; the grounds are open year-round."
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
   },
   "status": "published",
   "addedAt": "2026-12-19",

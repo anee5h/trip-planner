@@ -127,20 +127,6 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "low",
-  "season": {
-    "spring": 8.6,
-    "summer": 8.4,
-    "autumn": 8.7,
-    "winter": 8.3
-  },
-  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-  "bestSeason": "All Year (indoor)",
-  "seasonMetadata": {
-    "method": "manual",
-    "modelVersion": "season-model-v1",
-    "confidence": "low",
-    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
-  },
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
@@ -280,5 +266,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
   }
 }

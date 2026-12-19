@@ -127,19 +127,11 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "high",
-  "season": {
-    "spring": 9,
-    "summer": 7.7,
-    "autumn": 8.8,
-    "winter": 7
-  },
-  "bestMonths": [3, 4, 5, 10, 11],
-  "bestSeason": "Spring & Autumn",
   "seasonMetadata": {
-    "method": "manual",
+    "method": "unknown",
     "modelVersion": "season-model-v1",
-    "confidence": "low",
-    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
   },
   "status": "published",
   "addedAt": "2026-12-19",

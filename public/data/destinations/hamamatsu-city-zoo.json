@@ -126,20 +126,6 @@
     "basis": "No stable crowd vector was verified; unknown stays unknown."
   },
   "weatherDependence": "moderate",
-  "season": {
-    "spring": 8.9,
-    "summer": 8.2,
-    "autumn": 8.7,
-    "winter": 7.9
-  },
-  "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
-  "bestSeason": "Spring & Autumn",
-  "seasonMetadata": {
-    "method": "manual",
-    "modelVersion": "season-model-v1",
-    "confidence": "low",
-    "basis": "Editorial estimate for animal visits; indoor areas help in poor weather and the zoo is open year-round."
-  },
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
@@ -277,5 +263,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
   }
 }
