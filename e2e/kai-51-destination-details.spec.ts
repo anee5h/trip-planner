@@ -19,10 +19,11 @@ test("Destination details render hero, tabs and cost breakdown for sparse destin
   await page.getByRole("button", { name: "View day plan" }).click();
   await expect(page.locator("#detail-tab-plan")).toBeFocused();
   await page.locator("#detail-tab-cost").click();
-  await expect(page.locator("#before-you-go details").first()).toHaveAttribute(
-    "open",
-    "",
-  );
+  await expect(
+    page
+      .locator("#before-you-go details")
+      .filter({ hasText: "More practical information" }),
+  ).toHaveAttribute("open", "");
   await page.getByRole("button", { name: "View day plan" }).click();
   await expect(
     page.getByRole("heading", { name: "Estimated trip total", exact: true }),
@@ -375,4 +376,71 @@ test("nearby keeps planner choices without rank and guest area links clear trans
   const state = await page.evaluate(() => history.state.usr);
   expect(state).toMatchObject(trip);
   expect(state).not.toHaveProperty("rankedPlace");
+});
+
+test("hub picks drive the plan and budget adjustments survive tab changes", async ({
+  page,
+}) => {
+  await page.goto("/destinations/hino-city");
+  const picker = page.locator("#hub-stop-picker");
+  await picker.locator("summary").click();
+  await expect(picker.locator("address")).toHaveCount(0);
+  const stops = ["Tama Zoological Park", "Keio Rail-Land"];
+  for (const name of stops)
+    await picker
+      .getByRole("button", { name: "Include " + name + " in the plan" })
+      .click();
+  await page.getByRole("button", { name: "View day plan" }).click();
+  await page.getByRole("button", { name: "Create area plan" }).click();
+  await expect(
+    page.getByText("Your plan (2 places)", { exact: true }),
+  ).toBeVisible();
+  for (const name of stops)
+    await expect(
+      page.getByText(name, { exact: true }).filter({ visible: true }).first(),
+    ).toBeVisible();
+  await page.locator("#detail-tab-cost").click();
+  const budget = page.getByTestId("trip-cost-breakdown");
+  await expect(
+    page.locator("#before-you-go").getByTestId("trip-cost-breakdown"),
+  ).toBeVisible();
+  await budget.getByText("Set aside optional spending").click();
+  await budget.locator("details input[type=number]").first().fill("2300");
+  await page.locator("#detail-tab-plan").click();
+  await expect(
+    budget.locator("details input[type=number]").first(),
+  ).toHaveValue("2300");
+  await expect(budget).toHaveCount(1);
+});
+
+test("the destination copies its own address including the postal code", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "clipboard", {
+      configurable: true,
+      value: {
+        writeText: async (value: string) => {
+          document.documentElement.dataset.copied = value;
+        },
+      },
+    });
+  });
+  await page.goto("/destinations/takahata-fudoson");
+  const address = "733 Takahata, Hino, Tokyo 191-0031";
+  await expect(page.locator("address")).toHaveText(address);
+  await page.getByRole("button", { name: "Copy address" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-copied", address);
+  await page.locator("#detail-tab-cost").click();
+  const compare = page.getByRole("button", { name: "Compare routes" });
+  await compare.click();
+  await expect(compare).toHaveAttribute("aria-expanded", "true");
+  await expect(
+    page.locator("#destination-route-options > div").nth(1),
+  ).toBeVisible();
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= window.innerWidth,
+    ),
+  ).toBe(true);
 });
