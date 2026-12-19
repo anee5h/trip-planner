@@ -233569,14 +233569,14 @@
       "id": "kai-565-city-coverage-4",
       "sequence": 55,
       "date": "2026-12-19",
-      "title": "KAI-565 — Add 47 city-coverage places in Chiba, Tokyo, Kanagawa, Shizuoka, Aichi, Gifu, Mie, Kyoto, Osaka, Hyogo, Okayama, Hiroshima, Yamaguchi, Kagawa, Ehime, Fukuoka, Kumamoto, Kagoshima, Miyazaki, Hokkaido, Fukushima, Akita, Iwate, Miyagi, Nagano, Niigata, Ishikawa, Fukui, Yamanashi, Gunma, Tochigi and Ibaraki",
+      "title": "KAI-565 — Add 47 city-coverage places in Kansai, Chugoku, Kyushu, Hokkaido and Tohoku",
       "baseCommit": "81585e82d48ba71eab8439c46effa956ed3aecf7",
       "pr": {
         "label": "KAI-565",
         "status": "Local work",
         "url": null
       },
-      "reason": "Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; the remaining ten stay unavailable/source_missing. Swaps: Sakai Plaza of Rikyu and Akiko replaced by Mozu Hachimangu Shrine; Shiroyama Observatory replaced by Terukuni Shrine; Otokoyama Sake Brewery Museum uses Otokoyama brewery museum facts; closed/invalid data corrected for Akita (Akita City Red Brick Museum), Kaikyokan and Ishin Furusato Museum.",
+      "reason": "Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; the remaining ten stay unavailable/source_missing. Swaps: Sakai Plaza of Rikyu and Akiko replaced by Mozu Hachimangu Shrine; Shiroyama Observatory replaced by Terukuni Shrine; Otokoyama Sake Brewery Museum uses Otokoyama brewery museum facts; closed/invalid data corrected for Akita (Akita City Red Brick Museum), Kaikyokan and Ishin Furusato Museum. Review fix: correct English indefinite articles for vowel-initial kinds (an aquarium/an amusement park/an entertainment venue) on new and earlier affected records.",
       "validation": {
         "automated": [
           "npm run validate:catalog-fast passed with 0 errors after adding 47 records and updating admissions.",
@@ -233589,8 +233589,8 @@
           "Verified every PR 4 city now exceeds 1.0 place per 100,000 residents.",
           "Swapped/corrected candidates for same-city alternatives: Mozu Hachimangu Shrine for Sakai Plaza of Rikyu and Akiko; Terukuni Shrine for Shiroyama Observatory; Otokoyama brewery museum facts; Akita City Red Brick Museum for Akita folk museum; Kaikyokan and Ishin Furusato Museum from official/Japanese Wikipedia data.",
           "Verified official admission facts for 37 of 47 places (19 open-area/no-single-admission facts, 3 verified free, 14 verified paid, 1 variable price); 10 remain unavailable/source_missing; KAI-260 90% gate passes.",
-          "Kept explicit unknown season markers and removed template season/rating vectors for all new records.",
-          "Aligned reservation copy with admission state.",
+          "Kept explicit unknown season markers and removed template season/rating vectors for all new records; aligned reservation copy with admission state.",
+          "Corrected a/an English articles for Kaikyokan, Himeji Central Park, Shiroi Koibito Park, Seibuen Yuenchi and Kawaguchi Auto Racecourse.",
           "Added E2E smoke coverage for 10 representative PR 4 places; updated sparse-hub fixtures to odaiba-minato."
         ]
       },
@@ -233788,6 +233788,10 @@
           "checkedOn": "2026-12-19"
         },
         {
+          "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E3%82%AA%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E5%A0%B4",
+          "checkedOn": "2026-12-19"
+        },
+        {
           "url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E9%AB%98%E5%8E%9F",
           "checkedOn": "2026-12-19"
         },
@@ -233876,6 +233880,10 @@
           "checkedOn": "2026-12-19"
         },
         {
+          "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1",
+          "checkedOn": "2026-12-19"
+        },
+        {
           "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8",
           "checkedOn": "2026-12-19"
         },
@@ -233937,6 +233945,10 @@
         },
         {
           "url": "https://www.city.kagoshima.lg.jp/",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "url": "https://www.city.kawaguchi.lg.jp/",
           "checkedOn": "2026-12-19"
         },
         {
@@ -234012,13 +234024,17 @@
           "checkedOn": "2026-12-19"
         },
         {
+          "url": "https://www.seibuen-yuuenchi.jp/",
+          "checkedOn": "2026-12-19"
+        },
+        {
           "url": "https://www.takinopark.com/",
           "checkedOn": "2026-12-19"
         }
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "4da75e1a5786f0b9316b6b7ade532ecf8a3686317378a7cd040f265dd0d0be44",
-      "afterCanonicalSha256": "8ea914d6ba68d5ad465e955c7715b5192ac2f91e3e22ea856a61e429b7de3466",
+      "afterCanonicalSha256": "c10fa07a009c5c18ac4d1eeac9d5013afbc9b88f6191212839ee57d24d1224b0",
       "records": [
         {
           "id": "akita-city",
@@ -235801,6 +235817,152 @@
                 "modelVersion": "hub-window-model-v1",
                 "confidence": "low",
                 "basis": "hub exploration window: importance notable, 3 children, metro=false"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kawaguchi-auto-racecourse",
+          "changes": [
+            {
+              "path": ["description"],
+              "beforePresent": true,
+              "before": "Kawaguchi Auto Racecourse is a entertainment venue in Kawaguchi City, Saitama, Japan.",
+              "afterPresent": true,
+              "after": "Kawaguchi Auto Racecourse is an entertainment venue in Kawaguchi City, Saitama, Japan."
+            },
+            {
+              "path": ["content"],
+              "beforePresent": true,
+              "before": {
+                "en": {
+                  "name": "Kawaguchi Auto Racecourse",
+                  "description": "Kawaguchi Auto Racecourse is a entertainment venue in Kawaguchi City, Saitama, Japan.",
+                  "highlights": [
+                    "Visitor attractions at Kawaguchi Auto Racecourse",
+                    "Family outing in Kawaguchi City",
+                    "Check the official website for hours and tickets"
+                  ],
+                  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawaguchi Auto Racecourse before planning a visit.",
+                  "reservation": "Check the official website for admission and reservation requirements.",
+                  "parking": "Check the official website for parking and access information.",
+                  "openingHours": "See the official website for current opening hours and closure days."
+                },
+                "ja": {
+                  "name": "川口オートレース場",
+                  "description": "川口オートレース場 （かわぐちオートレースじょう） は、埼玉県川口市青木に所在するオートレース場である。 土地・施設所有および施行者は川口市（過去の施行者は後述）。",
+                  "highlights": [
+                    "川口オートレース場のレジャー",
+                    "川口市の家族向けスポット",
+                    "公式サイトで時間・チケットを確認"
+                  ],
+                  "notes": "川口オートレース場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+                  "reservation": "入館・予約の要否は公式サイトで確認してください。",
+                  "parking": "駐車場・アクセスは公式サイトで確認してください。",
+                  "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+                }
+              },
+              "afterPresent": true,
+              "after": {
+                "en": {
+                  "name": "Kawaguchi Auto Racecourse",
+                  "description": "Kawaguchi Auto Racecourse is an entertainment venue in Kawaguchi City, Saitama, Japan.",
+                  "highlights": [
+                    "Visitor attractions at Kawaguchi Auto Racecourse",
+                    "Family outing in Kawaguchi City",
+                    "Check the official website for hours and tickets"
+                  ],
+                  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawaguchi Auto Racecourse before planning a visit.",
+                  "reservation": "Check the official website for admission and reservation requirements.",
+                  "parking": "Check the official website for parking and access information.",
+                  "openingHours": "See the official website for current opening hours and closure days."
+                },
+                "ja": {
+                  "name": "川口オートレース場",
+                  "description": "川口オートレース場 （かわぐちオートレースじょう） は、埼玉県川口市青木に所在するオートレース場である。 土地・施設所有および施行者は川口市（過去の施行者は後述）。",
+                  "highlights": [
+                    "川口オートレース場のレジャー",
+                    "川口市の家族向けスポット",
+                    "公式サイトで時間・チケットを確認"
+                  ],
+                  "notes": "川口オートレース場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+                  "reservation": "入館・予約の要否は公式サイトで確認してください。",
+                  "parking": "駐車場・アクセスは公式サイトで確認してください。",
+                  "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "seibuen-yuenchi",
+          "changes": [
+            {
+              "path": ["description"],
+              "beforePresent": true,
+              "before": "Seibuen Yuenchi is a amusement park in Tokorozawa City, Saitama, Japan.",
+              "afterPresent": true,
+              "after": "Seibuen Yuenchi is an amusement park in Tokorozawa City, Saitama, Japan."
+            },
+            {
+              "path": ["content"],
+              "beforePresent": true,
+              "before": {
+                "en": {
+                  "name": "Seibuen Yuenchi",
+                  "description": "Seibuen Yuenchi is a amusement park in Tokorozawa City, Saitama, Japan.",
+                  "highlights": [
+                    "Rides and attractions at Seibuen Yuenchi",
+                    "Family outing in Tokorozawa City",
+                    "Check the official website for hours and tickets"
+                  ],
+                  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Seibuen Yuenchi before planning a visit.",
+                  "reservation": "Check the official website for admission and reservation requirements.",
+                  "parking": "Check the official website for parking and access information.",
+                  "openingHours": "See the official website for current opening hours and closure days."
+                },
+                "ja": {
+                  "name": "西武園ゆうえんち",
+                  "description": "西武園ゆうえんち（せいぶえんゆうえんち）は、埼玉県所沢市山口にあるレトロテーマパーク。 メインゲート前に埼玉県と東京都の都県境があり、駐車場の一部が東京都東村山市に属する。",
+                  "highlights": [
+                    "西武園ゆうえんちのアトラクション",
+                    "所沢市の家族向けスポット",
+                    "公式サイトで時間・チケットを確認"
+                  ],
+                  "notes": "西武鉄道が所有し、グループ会社の西武レクリエーションが運営していたが、2020年（令和2年）10月1日から2023年（令和5年）3月31日までとしまえんを運営していた株式会社豊島園が商号を「株式会社西武園ゆうえんち」と変更して運営を引き継ぎ、2023年（令和5年）4月1日以降は、土地建物の所有を株式会社西武リアルティソリューションズ（現在の株式会社西武不動産）に移管したうえで、同社から運営の委託を受ける形で運営主体が株式会社横浜八景島に変更された。",
+                  "reservation": "入館・予約の要否は公式サイトで確認してください。",
+                  "parking": "駐車場・アクセスは公式サイトで確認してください。",
+                  "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+                }
+              },
+              "afterPresent": true,
+              "after": {
+                "en": {
+                  "name": "Seibuen Yuenchi",
+                  "description": "Seibuen Yuenchi is an amusement park in Tokorozawa City, Saitama, Japan.",
+                  "highlights": [
+                    "Rides and attractions at Seibuen Yuenchi",
+                    "Family outing in Tokorozawa City",
+                    "Check the official website for hours and tickets"
+                  ],
+                  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Seibuen Yuenchi before planning a visit.",
+                  "reservation": "Check the official website for admission and reservation requirements.",
+                  "parking": "Check the official website for parking and access information.",
+                  "openingHours": "See the official website for current opening hours and closure days."
+                },
+                "ja": {
+                  "name": "西武園ゆうえんち",
+                  "description": "西武園ゆうえんち（せいぶえんゆうえんち）は、埼玉県所沢市山口にあるレトロテーマパーク。 メインゲート前に埼玉県と東京都の都県境があり、駐車場の一部が東京都東村山市に属する。",
+                  "highlights": [
+                    "西武園ゆうえんちのアトラクション",
+                    "所沢市の家族向けスポット",
+                    "公式サイトで時間・チケットを確認"
+                  ],
+                  "notes": "西武鉄道が所有し、グループ会社の西武レクリエーションが運営していたが、2020年（令和2年）10月1日から2023年（令和5年）3月31日までとしまえんを運営していた株式会社豊島園が商号を「株式会社西武園ゆうえんち」と変更して運営を引き継ぎ、2023年（令和5年）4月1日以降は、土地建物の所有を株式会社西武リアルティソリューションズ（現在の株式会社西武不動産）に移管したうえで、同社から運営の委託を受ける形で運営主体が株式会社横浜八景島に変更された。",
+                  "reservation": "入館・予約の要否は公式サイトで確認してください。",
+                  "parking": "駐車場・アクセスは公式サイトで確認してください。",
+                  "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+                }
               }
             }
           ]
@@ -237986,7 +238148,7 @@
                   "Entertainment",
                   "Photography"
                 ],
-                "description": "Himeji Central Park is a amusement park in Himeji City, Hyogo, Japan.",
+                "description": "Himeji Central Park is an amusement park in Himeji City, Hyogo, Japan.",
                 "highlights": [
                   "Rides and attractions at Himeji Central Park",
                   "Family outing in Himeji City",
@@ -238005,7 +238167,7 @@
                 "content": {
                   "en": {
                     "name": "Himeji Central Park",
-                    "description": "Himeji Central Park is a amusement park in Himeji City, Hyogo, Japan.",
+                    "description": "Himeji Central Park is an amusement park in Himeji City, Hyogo, Japan.",
                     "highlights": [
                       "Rides and attractions at Himeji Central Park",
                       "Family outing in Himeji City",
@@ -241343,7 +241505,7 @@
                   "Nature",
                   "Indoor"
                 ],
-                "description": "Kaikyokan (Shimonoseki Marine Science Museum) is a aquarium in Shimonoseki City, Yamaguchi, Japan.",
+                "description": "Kaikyokan (Shimonoseki Marine Science Museum) is an aquarium in Shimonoseki City, Yamaguchi, Japan.",
                 "highlights": [
                   "Aquarium exhibits at Kaikyokan (Shimonoseki Marine Science Museum)",
                   "Family marine visit in Shimonoseki City",
@@ -241362,7 +241524,7 @@
                 "content": {
                   "en": {
                     "name": "Kaikyokan (Shimonoseki Marine Science Museum)",
-                    "description": "Kaikyokan (Shimonoseki Marine Science Museum) is a aquarium in Shimonoseki City, Yamaguchi, Japan.",
+                    "description": "Kaikyokan (Shimonoseki Marine Science Museum) is an aquarium in Shimonoseki City, Yamaguchi, Japan.",
                     "highlights": [
                       "Aquarium exhibits at Kaikyokan (Shimonoseki Marine Science Museum)",
                       "Family marine visit in Shimonoseki City",
@@ -246121,7 +246283,7 @@
                   "Entertainment",
                   "Photography"
                 ],
-                "description": "Shiroi Koibito Park is a amusement park in Sapporo City, Hokkaido, Japan.",
+                "description": "Shiroi Koibito Park is an amusement park in Sapporo City, Hokkaido, Japan.",
                 "highlights": [
                   "Rides and attractions at Shiroi Koibito Park",
                   "Family outing in Sapporo City",
@@ -246140,7 +246302,7 @@
                 "content": {
                   "en": {
                     "name": "Shiroi Koibito Park",
-                    "description": "Shiroi Koibito Park is a amusement park in Sapporo City, Hokkaido, Japan.",
+                    "description": "Shiroi Koibito Park is an amusement park in Sapporo City, Hokkaido, Japan.",
                     "highlights": [
                       "Rides and attractions at Shiroi Koibito Park",
                       "Family outing in Sapporo City",

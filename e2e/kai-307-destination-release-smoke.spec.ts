@@ -1403,13 +1403,13 @@ for (const [ticket, id, name, description] of [
     "KAI-565",
     "kaikyokan",
     "Kaikyokan (Shimonoseki Marine Science Museum)",
-    /Kaikyokan .* is a aquarium in Shimonoseki City/,
+    /Kaikyokan .* is an aquarium in Shimonoseki City/,
   ],
   [
     "KAI-565",
     "himeji-central-park",
     "Himeji Central Park",
-    /Himeji Central Park is a amusement park in Himeji City/,
+    /Himeji Central Park is an amusement park in Himeji City/,
   ],
   [
     "KAI-565",

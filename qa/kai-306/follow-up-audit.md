@@ -6899,12 +6899,12 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `(whole destination record)`.
 
-## 55. KAI-565 — Add 47 city-coverage places in Chiba, Tokyo, Kanagawa, Shizuoka, Aichi, Gifu, Mie, Kyoto, Osaka, Hyogo, Okayama, Hiroshima, Yamaguchi, Kagawa, Ehime, Fukuoka, Kumamoto, Kagoshima, Miyazaki, Hokkaido, Fukushima, Akita, Iwate, Miyagi, Nagano, Niigata, Ishikawa, Fukui, Yamanashi, Gunma, Tochigi and Ibaraki
+## 55. KAI-565 — Add 47 city-coverage places in Kansai, Chugoku, Kyushu, Hokkaido and Tohoku
 
 - Date: 2026-12-19.
-- Reason: Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; the remaining ten stay unavailable/source_missing. Swaps: Sakai Plaza of Rikyu and Akiko replaced by Mozu Hachimangu Shrine; Shiroyama Observatory replaced by Terukuni Shrine; Otokoyama Sake Brewery Museum uses Otokoyama brewery museum facts; closed/invalid data corrected for Akita (Akita City Red Brick Museum), Kaikyokan and Ishin Furusato Museum.
+- Reason: Add 47 published places across sixteen city hubs (Sakai, Himeji, Osaka, Okayama, Shimonoseki, Kurashiki, Hiroshima, Kumamoto, Kitakyushu, Kagoshima, Miyazaki, Asahikawa, Sapporo, Koriyama, Akita and Fukushima) so each exceeds 1.0 place per 100,000 residents, using official/municipal visitor information, licensed Wikimedia Commons images, refreshed hub featured sights and regenerated outputs. Admissions are recorded where primary official evidence verified free/paid/open-area facts; the remaining ten stay unavailable/source_missing. Swaps: Sakai Plaza of Rikyu and Akiko replaced by Mozu Hachimangu Shrine; Shiroyama Observatory replaced by Terukuni Shrine; Otokoyama Sake Brewery Museum uses Otokoyama brewery museum facts; closed/invalid data corrected for Akita (Akita City Red Brick Museum), Kaikyokan and Ishin Furusato Museum. Review fix: correct English indefinite articles for vowel-initial kinds (an aquarium/an amusement park/an entertainment venue) on new and earlier affected records.
 - Related PR: KAI-565 (Local work).
-- Canonical SHA-256: `4da75e1a5786` → `8ea914d6ba68`.
+- Canonical SHA-256: `4da75e1a5786` → `c10fa07a009c`.
 - Revert: no.
 
 - Source (2026-12-19): [https://en.wikipedia.org/wiki/Amerikamura](https://en.wikipedia.org/wiki/Amerikamura).
@@ -6955,6 +6955,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82%E3%83%95%E3%82%A7%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82%E3%83%95%E3%82%A7%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%9C%92).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E](https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E3%82%AA%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E5%A0%B4](https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E3%82%AA%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E5%A0%B4).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E9%AB%98%E5%8E%9F](https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E9%AB%98%E5%8E%9F).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%B0%BE%E5%8F%B0](https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%B0%BE%E5%8F%B0).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8).
@@ -6977,6 +6978,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82%E7%AB%8B%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E9%83%B7%E5%9C%9F%E9%A4%A8](https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82%E7%AB%8B%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8C%E9%83%B7%E5%9C%9F%E9%A4%A8).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E7%B6%AD%E6%96%B0%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8](https://ja.wikipedia.org/wiki/%E7%B6%AD%E6%96%B0%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92).
+- Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1](https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8](https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8).
 - Source (2026-12-19): [https://ja.wikipedia.org/wiki/%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92).
@@ -6993,6 +6995,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-19): [https://www.city.himeji.lg.jp/art/](https://www.city.himeji.lg.jp/art/).
 - Source (2026-12-19): [https://www.city.himeji.lg.jp/kanko/0000002775.html](https://www.city.himeji.lg.jp/kanko/0000002775.html).
 - Source (2026-12-19): [https://www.city.kagoshima.lg.jp/](https://www.city.kagoshima.lg.jp/).
+- Source (2026-12-19): [https://www.city.kawaguchi.lg.jp/](https://www.city.kawaguchi.lg.jp/).
 - Source (2026-12-19): [https://www.city.koriyama.lg.jp/](https://www.city.koriyama.lg.jp/).
 - Source (2026-12-19): [https://www.city.koriyama.lg.jp/site/artmuseum/](https://www.city.koriyama.lg.jp/site/artmuseum/).
 - Source (2026-12-19): [https://www.city.koriyama.lg.jp/soshiki/132/3252.html](https://www.city.koriyama.lg.jp/soshiki/132/3252.html).
@@ -7011,6 +7014,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-19): [https://www.otokoyama.com/](https://www.otokoyama.com/).
 - Source (2026-12-19): [https://www.pref.okayama.jp/site/kenhaku/](https://www.pref.okayama.jp/site/kenhaku/).
 - Source (2026-12-19): [https://www.sci-museum.jp/](https://www.sci-museum.jp/).
+- Source (2026-12-19): [https://www.seibuen-yuuenchi.jp/](https://www.seibuen-yuuenchi.jp/).
 - Source (2026-12-19): [https://www.takinopark.com/](https://www.takinopark.com/).
 
 ### akita-city
@@ -7076,6 +7080,14 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### shimonoseki-city
 
 - Changed paths: `relationships`, `recommendedVisitHours`, `durationMetadata`.
+
+### kawaguchi-auto-racecourse
+
+- Changed paths: `description`, `content`.
+
+### seibuen-yuenchi
+
+- Changed paths: `description`, `content`.
 
 ### daisen-park
 
