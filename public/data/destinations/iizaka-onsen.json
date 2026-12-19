@@ -75,14 +75,6 @@
     "autumn": 9
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.6,
-    "summer": 8.4,
-    "autumn": 8.8,
-    "winter": 8.6
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11, 12],
-  "bestSeason": "All Year",
   "weatherDependence": "moderate",
   "reservation": "No reservation required for communal baths",
   "parking": "Pay parking in the town",
@@ -204,5 +196,11 @@
     "detail": "Canonical arrival Fukushima Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

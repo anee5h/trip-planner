@@ -75,14 +75,6 @@
     "autumn": 8.6
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8,
-    "summer": 8.4,
-    "autumn": 8.4,
-    "winter": 8.2
-  },
-  "bestMonths": [4, 5, 6, 9, 10, 11],
-  "bestSeason": "All Year",
   "weatherDependence": "moderate",
   "reservation": "No reservation required for the district",
   "parking": "Pay parking in the town",
@@ -205,5 +197,11 @@
     "detail": "Canonical arrival Shin-Aomori Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

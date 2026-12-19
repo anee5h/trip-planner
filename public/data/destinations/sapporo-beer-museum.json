@@ -72,13 +72,6 @@
     "accessibility": 7.5
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.6,
-    "summer": 6.3,
-    "autumn": 7.4,
-    "winter": 6.9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -212,5 +205,11 @@
     "detail": "Official access was reviewed and establishes the required Sapporo Station → Sapporo Beer Garden bus or Sapporo Station → Naebo rail topology, but a current route-specific ordinary-adult fare was not retained. This is a fare evidence gap, not a retrieval failure.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

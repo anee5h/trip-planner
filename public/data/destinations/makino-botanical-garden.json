@@ -60,14 +60,6 @@
     "uniqueness": 8.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9.2,
-    "summer": 8.6,
-    "autumn": 8.8,
-    "winter": 7.4
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "moderate",
   "reservation": "None required",
   "parking": "Paid parking available; admission is normally 850 yen but special exhibitions can change the fee",
@@ -205,5 +197,11 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.makino.or.jp/multilingual/?lang=en",
     "verifiedAt": "2026-09-05"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }
