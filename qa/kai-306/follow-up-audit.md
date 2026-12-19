@@ -3884,9 +3884,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 48. Move Hino visitor addresses into the destination catalogue
 
 - Date: 2026-12-19.
-- Reason: Review of PR #809 found the five Hino visitor street addresses hard-coded in DestinationAddress.tsx without catalogue provenance. Each record now carries location.address (EN) and location.addressJa (JA), an official source in editorial.sources, editorial.fieldSources.location, and refreshed checkedAt/reviewedAt/reviewedBy fields. The address component reads only destination.location.
+- Reason: Review of PR #809 found the five Hino visitor street addresses hard-coded in DestinationAddress.tsx without catalogue provenance. Each record now carries location.address (EN) and location.addressJa (JA), an official source in editorial.sources and editorial.fieldSources.location, and a dated changes entry; record-level checkedAt/reviewedAt/reviewedBy stay at the 2026-08-02 editorial state because only the address was re-verified. The address component reads only destination.location.
 - Related PR: [PR #809](https://github.com/anee5h/trip-planner/pull/809) (Open).
-- Canonical SHA-256: `9198d859def3` → `8eeff3b3c557`.
+- Canonical SHA-256: `9198d859def3` → `14fe9011d982`.
 - Revert: no.
 
 - Source (2026-12-19): [https://www.takahatafudoson.or.jp/?page_id=28](https://www.takahatafudoson.or.jp/?page_id=28).
@@ -3897,20 +3897,20 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### takahata-fudoson
 
-- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.changes`, `editorial.reviewedAt`, `editorial.reviewedBy`, `editorial.fieldSources.location`, `location`.
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
 
 ### tama-zoological-park
 
-- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.reviewedAt`, `editorial.reviewedBy`, `editorial.fieldSources.location`, `editorial.changes`, `location`.
+- Changed paths: `editorial.sources`, `editorial.fieldSources.location`, `editorial.changes`, `location`.
 
 ### keio-rail-land
 
-- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.changes`, `editorial.reviewedAt`, `editorial.reviewedBy`, `editorial.fieldSources.location`, `location`.
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
 
 ### hijikata-toshizo-museum
 
-- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.changes`, `editorial.reviewedAt`, `editorial.reviewedBy`, `editorial.fieldSources.location`, `location`.
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
 
 ### keio-mogusaen
 
-- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.changes`, `editorial.reviewedAt`, `editorial.reviewedBy`, `editorial.fieldSources.location`, `location`.
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.

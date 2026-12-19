@@ -42,14 +42,14 @@ describe("destination address facts", () => {
   );
 
   it.each(Object.keys(HINO_ADDRESSES))(
-    "%s records the address source, check date and editorial review",
+    "%s records the address source and check date without re-dating the record",
     (id) => {
       const destination = byId.get(id);
       const editorial = destination?.editorial;
       expect(editorial?.lifecycle).toBe("published");
-      expect(editorial?.checkedAt).toBe("2026-12-19");
-      expect(editorial?.reviewedAt).toBe("2026-12-19");
-      expect(editorial?.reviewedBy).toBe("Meguruto editorial");
+      expect(editorial?.checkedAt).toBe("2026-08-02");
+      expect(editorial?.reviewedAt).toBe("2026-08-02");
+      expect(editorial?.reviewedBy).toBe("Meguruto Editorial Reviewer");
 
       const locationSources = editorial?.fieldSources?.location ?? [];
       expect(locationSources).toHaveLength(1);
@@ -58,6 +58,13 @@ describe("destination address facts", () => {
       expect(editorial?.sources.map((source) => source.url)).toContain(
         locationSources[0].url,
       );
+      expect(
+        editorial?.changes?.some(
+          (change) =>
+            change.changedAt === "2026-12-19" &&
+            change.summary.includes("visitor street address"),
+        ),
+      ).toBe(true);
     },
   );
 });

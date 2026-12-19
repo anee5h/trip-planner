@@ -95731,7 +95731,7 @@
         "status": "Open",
         "url": "https://github.com/anee5h/trip-planner/pull/809"
       },
-      "reason": "Review of PR #809 found the five Hino visitor street addresses hard-coded in DestinationAddress.tsx without catalogue provenance. Each record now carries location.address (EN) and location.addressJa (JA), an official source in editorial.sources, editorial.fieldSources.location, and refreshed checkedAt/reviewedAt/reviewedBy fields. The address component reads only destination.location.",
+      "reason": "Review of PR #809 found the five Hino visitor street addresses hard-coded in DestinationAddress.tsx without catalogue provenance. Each record now carries location.address (EN) and location.addressJa (JA), an official source in editorial.sources and editorial.fieldSources.location, and a dated changes entry; record-level checkedAt/reviewedAt/reviewedBy stay at the 2026-08-02 editorial state because only the address was re-verified. The address component reads only destination.location.",
       "validation": {
         "automated": [
           "npm run sync-destination-details regenerated the five detail files; destinations-index.lite.json and destination-relationships.json are unchanged.",
@@ -95740,7 +95740,7 @@
           "Full npm run verify passed 18/18 after this entry was added."
         ],
         "manual": [
-          "Each official address page was opened on 2026-12-19 and returned HTTP 200; postal codes were checked against the source addresses. Native Japanese review of the rest of the catalogue copy remains open."
+          "Each official address page was opened on 2026-12-19 and returned HTTP 200; postal codes were checked against the source addresses. Only the address field was re-verified, so record-level editorial dates and reviewer stay unchanged. Native Japanese review of the rest of the catalogue copy remains open."
         ]
       },
       "sources": [
@@ -95767,7 +95767,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "9198d859def34bc95a0ceb00d130f033b000295250208b25f188753061772209",
-      "afterCanonicalSha256": "8eeff3b3c55792459e8504848bd3221ab3fa0da51fcf0fd7e8ee8a400f82db9b",
+      "afterCanonicalSha256": "14fe9011d9829344c54abad5807bff0ab22aa17c9c1c56728f05bc23dcc39448",
       "records": [
         {
           "id": "takahata-fudoson",
@@ -95800,13 +95800,6 @@
               ]
             },
             {
-              "path": ["editorial", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
               "path": ["editorial", "changes"],
               "beforePresent": true,
               "before": [
@@ -95832,20 +95825,6 @@
                   "method": "assisted"
                 }
               ]
-            },
-            {
-              "path": ["editorial", "reviewedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
-              "path": ["editorial", "reviewedBy"],
-              "beforePresent": true,
-              "before": "Meguruto Editorial Reviewer",
-              "afterPresent": true,
-              "after": "Meguruto editorial"
             },
             {
               "path": ["editorial", "fieldSources", "location"],
@@ -96058,27 +96037,6 @@
               ]
             },
             {
-              "path": ["editorial", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
-              "path": ["editorial", "reviewedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
-              "path": ["editorial", "reviewedBy"],
-              "beforePresent": true,
-              "before": "Meguruto Editorial Reviewer",
-              "afterPresent": true,
-              "after": "Meguruto editorial"
-            },
-            {
               "path": ["editorial", "fieldSources", "location"],
               "beforePresent": false,
               "before": null,
@@ -96278,13 +96236,6 @@
               ]
             },
             {
-              "path": ["editorial", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
               "path": ["editorial", "changes"],
               "beforePresent": true,
               "before": [
@@ -96322,20 +96273,6 @@
                   "method": "assisted"
                 }
               ]
-            },
-            {
-              "path": ["editorial", "reviewedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
-              "path": ["editorial", "reviewedBy"],
-              "beforePresent": true,
-              "before": "Meguruto Editorial Reviewer",
-              "afterPresent": true,
-              "after": "Meguruto editorial"
             },
             {
               "path": ["editorial", "fieldSources", "location"],
@@ -96524,13 +96461,6 @@
               ]
             },
             {
-              "path": ["editorial", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
               "path": ["editorial", "changes"],
               "beforePresent": true,
               "before": [
@@ -96556,20 +96486,6 @@
                   "method": "assisted"
                 }
               ]
-            },
-            {
-              "path": ["editorial", "reviewedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
-              "path": ["editorial", "reviewedBy"],
-              "beforePresent": true,
-              "before": "Meguruto Editorial Reviewer",
-              "afterPresent": true,
-              "after": "Meguruto editorial"
             },
             {
               "path": ["editorial", "fieldSources", "location"],
@@ -96757,13 +96673,6 @@
               ]
             },
             {
-              "path": ["editorial", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
               "path": ["editorial", "changes"],
               "beforePresent": true,
               "before": [
@@ -96789,20 +96698,6 @@
                   "method": "assisted"
                 }
               ]
-            },
-            {
-              "path": ["editorial", "reviewedAt"],
-              "beforePresent": true,
-              "before": "2026-08-02",
-              "afterPresent": true,
-              "after": "2026-12-19"
-            },
-            {
-              "path": ["editorial", "reviewedBy"],
-              "beforePresent": true,
-              "before": "Meguruto Editorial Reviewer",
-              "afterPresent": true,
-              "after": "Meguruto editorial"
             },
             {
               "path": ["editorial", "fieldSources", "location"],
