@@ -78,13 +78,6 @@
     "accessibility": 8.4
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.1,
-    "summer": 9.4,
-    "autumn": 7.3,
-    "winter": 7
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No advance reservation required; tickets available on arrival.",
   "parking": "Paid public parking options available nearby.",
@@ -255,5 +248,11 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://enoshima-seacandle.com/opening-hours/",
     "verifiedAt": "2026-09-05"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

@@ -71,13 +71,6 @@
     "accessibility": 7.7
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9,
-    "summer": 8.5,
-    "autumn": 6.4,
-    "winter": 9.3
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -235,5 +228,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Meriken_Park",
   "wikipediaPageId": 16715271,
-  "wikidataId": "Q5365128"
+  "wikidataId": "Q5365128",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

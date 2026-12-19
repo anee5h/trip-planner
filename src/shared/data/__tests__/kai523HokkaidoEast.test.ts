@@ -115,7 +115,7 @@ describe("KAI-523 Abashiri and remaining Hokkaido catalogue additions", () => {
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
-    expect(destinations).toHaveLength(1299);
+    expect(destinations).toHaveLength(1343);
     for (const id of NEW_IDS) {
       expect(
         destinations.filter((destination) => destination.id === id),

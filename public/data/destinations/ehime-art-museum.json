@@ -60,14 +60,6 @@
     "uniqueness": 8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.2,
-    "summer": 7.6,
-    "autumn": 8.4,
-    "winter": 7.8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
-  "bestSeason": "All Year",
   "weatherDependence": "low",
   "reservation": "None required",
   "parking": "No parking at the museum; Kencho Nishi parking offers two hours free, with nearby paid lots",
@@ -195,5 +187,11 @@
       "sourceUrl": "https://www.ehime-art.jp/guide/",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

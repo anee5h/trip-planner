@@ -74,13 +74,6 @@
     "accessibility": 6.5
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 6.6,
-    "summer": 6.7,
-    "autumn": 8.4,
-    "winter": 8.5
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -228,5 +221,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kushida_Shrine",
   "wikipediaPageId": 29526749,
-  "wikidataId": "Q865839"
+  "wikidataId": "Q865839",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

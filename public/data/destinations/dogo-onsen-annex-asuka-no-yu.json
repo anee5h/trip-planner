@@ -60,14 +60,6 @@
     "uniqueness": 8.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.4,
-    "summer": 8.2,
-    "autumn": 8.4,
-    "winter": 8.8
-  },
-  "bestMonths": [10, 11, 12, 1, 2, 3],
-  "bestSeason": "Winter",
   "weatherDependence": "low",
   "reservation": "Not required for first-floor bath; private rooms reserve in advance",
   "parking": "Check local parking guidance",
@@ -173,5 +165,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

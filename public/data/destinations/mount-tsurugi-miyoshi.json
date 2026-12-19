@@ -60,14 +60,6 @@
     "uniqueness": 9
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 8.4,
-    "summer": 8.8,
-    "autumn": 8.6,
-    "winter": 5.4
-  },
-  "bestMonths": [6, 7, 8, 9, 10],
-  "bestSeason": "Summer",
   "weatherDependence": "high",
   "reservation": "None required",
   "parking": "Paid parking at Minokoshi trailhead",
@@ -194,5 +186,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

@@ -73,13 +73,6 @@
     "accessibility": 7.2
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 6.5,
-    "summer": 7.6,
-    "autumn": 6.9,
-    "winter": 6.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "low",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -229,5 +222,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyoto_International_Manga_Museum",
   "wikipediaPageId": 14845316,
-  "wikidataId": "Q783923"
+  "wikidataId": "Q783923",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

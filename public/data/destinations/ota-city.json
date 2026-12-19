@@ -57,7 +57,9 @@
       "anamori-inari-shrine",
       "senzokuike-park",
       "omori-nori-museum",
-      "haneda-airport-terminal-3-observation-deck"
+      "haneda-airport-terminal-3-observation-deck",
+      "ota-city-local-history-museum",
+      "omori-shell-mounds"
     ],
     "nearbyDestinationIds": [
       "shibuya-city",
@@ -84,16 +86,16 @@
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-12-18",
-    "reviewedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "changeSummary": "KAI-558–561: added new Ota City places and refreshed the ward's featured sights.",
+    "changeSummary": "KAI-562: added city-coverage places and refreshed featured sights for Ota City.",
     "fieldSources": {
       "recommendedVisitHours": [
         {
           "type": "calculated",
           "url": "catalogue-model://kai-89",
-          "title": "hub-window-model-v1; hub exploration window: importance notable, 5 children, metro=true",
+          "title": "hub-window-model-v1; hub exploration window: importance notable, 8 children, metro=true",
           "accessedAt": "2026-08-14"
         }
       ],
@@ -156,7 +158,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 5 children, metro=true"
+    "basis": "hub exploration window: importance notable, 8 children, metro=true"
   },
   "comfortMetadata": {
     "method": "model",

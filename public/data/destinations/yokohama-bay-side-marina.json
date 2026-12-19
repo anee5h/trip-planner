@@ -1,0 +1,301 @@
+{
+  "id": "yokohama-bay-side-marina",
+  "name": "Yokohama Bay Side Marina",
+  "nameJa": "横浜ベイサイドマリーナ",
+  "aliases": ["横浜ベイサイドマリーナ"],
+  "prefecture": "Kanagawa",
+  "region": "Kanto",
+  "kind": "district",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Kanagawa:yokohama",
+  "coordinates": {
+    "lat": 35.38027778,
+    "lng": 139.64777778
+  },
+  "categories": ["District", "Waterfront", "Walking"],
+  "tags": [
+    "Yokohama Bay Side Marina",
+    "横浜ベイサイドマリーナ",
+    "Yokohama City",
+    "横浜",
+    "Kanagawa",
+    "District",
+    "Waterfront",
+    "Walking"
+  ],
+  "description": "Yokohama Bay Side Marina is a district in Yokohama City, Kanagawa, Japan, highlighted in the city's local catalogue.",
+  "highlights": [
+    "Waterfront district Yokohama Bay Side Marina",
+    "Walking area in Yokohama City",
+    "Check the official website for access and facilities"
+  ],
+  "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yokohama Bay Side Marina before planning a visit.",
+  "notesJa": "横浜ベイサイドマリーナの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "http://www.ybmarina.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Yokohama Bay Side Marina",
+      "description": "Yokohama Bay Side Marina is a district in Yokohama City, Kanagawa, Japan, highlighted in the city's local catalogue.",
+      "highlights": [
+        "Waterfront district Yokohama Bay Side Marina",
+        "Walking area in Yokohama City",
+        "Check the official website for access and facilities"
+      ],
+      "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yokohama Bay Side Marina before planning a visit.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "横浜ベイサイドマリーナ",
+      "description": "横浜ベイサイドマリーナ（よこはまベイサイドマリーナ）は神奈川県横浜市金沢区にあるマリーナ。 「よこはま・かなざわ海の駅」として、国土交通省より海の駅の登録を受けている。",
+      "highlights": [
+        "横浜ベイサイドマリーナのウォーターフロント",
+        "横浜の散策エリア",
+        "公式サイトでアクセス・施設を確認"
+      ],
+      "notes": "横浜ベイサイドマリーナの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "http://www.ybmarina.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yokohama_Bay_Side_Marina_01.JPG/1280px-Yokohama_Bay_Side_Marina_01.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yokohama_Bay_Side_Marina_01.JPG/1280px-Yokohama_Bay_Side_Marina_01.JPG",
+  "heroImageSubject": {
+    "en": "Yokohama Bay Side Marina",
+    "ja": "横浜ベイサイドマリーナ"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Abasaa, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yokohama_Bay_Side_Marina_01.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Yokohama Bay Side Marina; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Yokohama Bay Side Marina and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.2,
+    "summer": 8.2,
+    "winter": 7.8,
+    "rain": 6.7,
+    "food": 7.5,
+    "photography": 9.2,
+    "relaxation": 8.2,
+    "value": 8.6,
+    "uniqueness": 8.4,
+    "family": 8.1,
+    "historyAndCulture": 8.3,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.2,
+    "autumn": 8.8,
+    "winter": 7.8
+  },
+  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for waterfront and open-air views in clear spring and autumn weather; visitable year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "open_area",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "yokohama-city",
+    "nearbyDestinationIds": [
+      "cup-noodles-museum-yokohama",
+      "hakkeijima",
+      "kannai-yokohama",
+      "kirin-beer-yokohama-factory"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Yokohama Bay Side Marina in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://www.ybmarina.com/",
+        "title": "Yokohama Bay Side Marina official website",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A",
+        "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://www.ybmarina.com/",
+          "title": "Yokohama Bay Side Marina official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A",
+          "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://www.ybmarina.com/",
+          "title": "Yokohama Bay Side Marina official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A",
+          "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://www.ybmarina.com/",
+          "title": "Yokohama Bay Side Marina official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A",
+          "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://www.ybmarina.com/",
+          "title": "Yokohama Bay Side Marina official website",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://www.ybmarina.com/",
+          "title": "Yokohama Bay Side Marina official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A",
+          "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A",
+          "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

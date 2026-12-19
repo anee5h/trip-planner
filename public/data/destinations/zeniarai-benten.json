@@ -78,13 +78,6 @@
     "accessibility": 6.7
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7,
-    "summer": 7.3,
-    "autumn": 7.6,
-    "winter": 7.9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -230,5 +223,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Zeniarai_Benzaiten_Ugafuku_Shrine",
   "wikipediaPageId": 15853363,
-  "wikidataId": "Q642681"
+  "wikidataId": "Q642681",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

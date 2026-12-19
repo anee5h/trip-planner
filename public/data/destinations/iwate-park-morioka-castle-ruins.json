@@ -80,14 +80,6 @@
     "autumn": 9.2
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9,
-    "summer": 7.8,
-    "autumn": 9,
-    "winter": 7.4
-  },
-  "bestMonths": [3, 4, 5, 10, 11],
-  "bestSeason": "Spring & Autumn",
   "weatherDependence": "moderate",
   "reservation": "No reservation required",
   "parking": "Parking nearby (paid)",
@@ -212,5 +204,11 @@
     "detail": "Canonical arrival Morioka Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

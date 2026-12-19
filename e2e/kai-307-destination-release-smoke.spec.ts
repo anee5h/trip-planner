@@ -1230,6 +1230,49 @@ for (const [ticket, id, name, description] of [
     "Kanda Myojin",
     /A major Shinto shrine near Akihabara and Ochanomizu/,
   ],
+  [
+    "KAI-562",
+    "komazawa-olympic-park",
+    "Komazawa Olympic Park",
+    /sports facility that was constructed for the 1964 Summer Olympics/,
+  ],
+  [
+    "KAI-562",
+    "nerima-art-museum",
+    "Nerima Art Museum",
+    /Nerima Art Museum is a museum in Nerima City/,
+  ],
+  [
+    "KAI-562",
+    "omori-shell-mounds",
+    "Omori Shell Mounds",
+    /Omori Shell Mounds is a historic site in Ota City/,
+  ],
+  [
+    "KAI-562",
+    "shinkawa-senbonzakura",
+    "Shinkawa Senbonzakura",
+    /Shinkawa Senbonzakura is a public park in Edogawa City/,
+  ],
+  [
+    "KAI-562",
+    "senju-ohashi-bridge",
+    "Senju Ohashi Bridge",
+    /Senju Ohashi Bridge is a bridge in Adachi City/,
+  ],
+  ["KAI-562", "akatsuka-park", "Akatsuka Park", /public park in Itabashi Ward/],
+  [
+    "KAI-562",
+    "suginami-city-local-history-museum",
+    "Suginami City Local History Museum",
+    /Suginami City Local History Museum is a museum in Suginami City/,
+  ],
+  [
+    "KAI-562",
+    "sankeien-garden",
+    "Sankeien Garden",
+    /traditional Japanese-style garden in Naka Ward, Yokohama/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

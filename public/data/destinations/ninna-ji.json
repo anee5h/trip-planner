@@ -73,13 +73,6 @@
     "accessibility": 8.4
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 6.9,
-    "summer": 8.8,
-    "autumn": 7.3,
-    "winter": 9.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Usually not required; check current visitor guidance.",
   "parking": "Check local parking and public transport guidance.",
@@ -229,5 +222,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ninna-ji",
   "wikipediaPageId": 2517053,
-  "wikidataId": "Q1202871"
+  "wikidataId": "Q1202871",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

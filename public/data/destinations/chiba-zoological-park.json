@@ -81,13 +81,6 @@
     "accessibility": 8.9
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.2,
-    "summer": 8.9,
-    "autumn": 7.2,
-    "winter": 8.9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Open access; no entrance reservation required.",
   "parking": "Park parking lot available on site.",
@@ -282,5 +275,11 @@
       "sourceUrl": "https://www.city.chiba.jp/zoo/guide/index.html",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

@@ -90,13 +90,6 @@
     "accessibility": 6.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.9,
-    "summer": 9,
-    "autumn": 8.5,
-    "winter": 6.2
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "No advance reservation required; tickets available on arrival.",
   "parking": "Paid public parking options available nearby.",
@@ -232,5 +225,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Shinjuku_Golden_Gai",
   "wikipediaPageId": 12143513,
-  "wikidataId": "Q5363705"
+  "wikidataId": "Q5363705",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

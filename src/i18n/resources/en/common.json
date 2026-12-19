@@ -1015,12 +1015,37 @@
       "transfer": "Check the official access guide for the required transfer.",
       "official": "Official hours and tickets"
     },
+    "stops": {
+      "rental": "Rental Car",
+      "personal": "Personal Car",
+      "checkDrive": "Check route",
+      "choose": "Choose stops",
+      "hint": "Select at least {{minimum}} places or leave the list empty for automatic planning. Changing stops resets the generated plan.",
+      "toggle": "Include {{name}} in the plan",
+      "add": "+ Add",
+      "added": "✓ Added",
+      "clear": "Use automatic planning",
+      "selected": "Selected stops",
+      "change": "Change stops",
+      "generate": "Generate a plan to check times and update the budget.",
+      "insufficient": "Choose at least {{minimum}} stops that can be reached on this trip.",
+      "compare": "Compare routes",
+      "from": "From {{origin}}"
+    },
+    "address": {
+      "street": "Address",
+      "area": "Area",
+      "copy": "Copy",
+      "copyLabel": "Copy address",
+      "copied": "Address copied",
+      "manual": "Select the address and copy it manually."
+    },
     "tabs": {
       "openPlan": "View day plan",
       "estimate": "Trip estimate for {{count}}",
       "label": "Destination sections",
       "overview": "Overview",
-      "cost": "Getting there & cost",
+      "cost": "Travel & cost",
       "plan": "Day plan",
       "map": "Nearby places"
     },
@@ -1092,6 +1117,7 @@
     }
   },
   "ui": {
+    "seasonUnknown": "Season unknown",
     "language": "Select language",
     "theme": "Toggle theme",
     "openUserMenu": "User menu",

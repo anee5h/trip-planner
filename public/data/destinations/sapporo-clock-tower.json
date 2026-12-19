@@ -72,13 +72,6 @@
     "accessibility": 8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.5,
-    "summer": 8.6,
-    "autumn": 6.3,
-    "winter": 7.4
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Check the official website before visiting.",
   "parking": "Check local parking and public transport guidance.",
@@ -215,5 +208,11 @@
     "sourceUrls": ["https://sapporoshi-tokeidai.jp/access/"],
     "walkingEvidence": "Official Sapporo Clock Tower access page: JR Sapporo Station via the underground pedestrian walkway toward Odori, approximately 10 minutes to Exit 9.",
     "walkingMinutes": 10
+  },
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
   }
 }

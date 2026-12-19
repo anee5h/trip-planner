@@ -1,0 +1,338 @@
+{
+  "id": "komazawa-olympic-park",
+  "name": "Komazawa Olympic Park",
+  "nameJa": "駒沢オリンピック公園",
+  "aliases": ["駒沢オリンピック公園"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:setagaya",
+  "coordinates": {
+    "lat": 35.6252,
+    "lng": 139.6619
+  },
+  "categories": ["Park", "Nature", "Family", "Walking"],
+  "tags": [
+    "Komazawa Olympic Park",
+    "駒沢オリンピック公園",
+    "Setagaya City",
+    "世田谷区",
+    "Tokyo",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking"
+  ],
+  "description": "Komazawa Olympic Park (駒沢オリンピック公園) is a sports facility that was constructed for the 1964 Summer Olympics.",
+  "highlights": [
+    "Walking paths and greenery at Komazawa Olympic Park",
+    "Outdoor space in Setagaya City",
+    "Check the official website for seasonal hours"
+  ],
+  "notes": "Approximately 90 per cent of the park's area is in Setagaya, with the remaining 10 per cent sitting within Meguro.",
+  "notesJa": "公園の所在地は世田谷区駒沢公園、目黒区東が丘二丁目・八雲五丁目である。 このうち世田谷区駒沢公園1番1号には東京都スポーツ施設条例に基づき駒沢オリンピック公園総合運動場が設置されている（公益財団法人東京都スポーツ文化事業団が指定管理者として管理・運営を行う）。 公園南側の深沢ハウス、東側の国立病院機構東京医療センター、北側の駒澤大学、西側の住宅地などと隣接する。",
+  "parking": "Check the official website for parking and access information.",
+  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
+  "openingHours": "See the official website for current opening hours and closure days.",
+  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-19",
+    "sourceUrl": "https://www.tef.or.jp/kopgp/"
+  },
+  "content": {
+    "en": {
+      "name": "Komazawa Olympic Park",
+      "description": "Komazawa Olympic Park (駒沢オリンピック公園) is a sports facility that was constructed for the 1964 Summer Olympics.",
+      "highlights": [
+        "Walking paths and greenery at Komazawa Olympic Park",
+        "Outdoor space in Setagaya City",
+        "Check the official website for seasonal hours"
+      ],
+      "notes": "Approximately 90 per cent of the park's area is in Setagaya, with the remaining 10 per cent sitting within Meguro.",
+      "reservation": "No reservation required; this is an open public area.",
+      "parking": "Check the official website for parking and access information.",
+      "openingHours": "See the official website for current opening hours and closure days."
+    },
+    "ja": {
+      "name": "駒沢オリンピック公園",
+      "description": "駒沢オリンピック公園（こまざわオリンピックこうえん、英語: Komazawa Olympic Park）ローマ字（KomazawaOlympicPark）は、東京都世田谷区および目黒区にある運動公園。 1964年東京オリンピックの会場となったことからこの名がある。",
+      "highlights": [
+        "駒沢オリンピック公園の園内を歩く",
+        "世田谷区の自然と憩いの場",
+        "公式サイトで季節の開園情報を確認"
+      ],
+      "notes": "公園の所在地は世田谷区駒沢公園、目黒区東が丘二丁目・八雲五丁目である。 このうち世田谷区駒沢公園1番1号には東京都スポーツ施設条例に基づき駒沢オリンピック公園総合運動場が設置されている（公益財団法人東京都スポーツ文化事業団が指定管理者として管理・運営を行う）。 公園南側の深沢ハウス、東側の国立病院機構東京医療センター、北側の駒澤大学、西側の住宅地などと隣接する。",
+      "reservation": "予約不要です。無料の公共エリアです。",
+      "parking": "駐車場・アクセスは公式サイトで確認してください。",
+      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.tef.or.jp/kopgp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Komazawa_Gymnasium_%26_Control_Tower_2009.jpg/1280px-Komazawa_Gymnasium_%26_Control_Tower_2009.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Komazawa_Gymnasium_%26_Control_Tower_2009.jpg/1280px-Komazawa_Gymnasium_%26_Control_Tower_2009.jpg",
+  "heroImageSubject": {
+    "en": "Komazawa Olympic Park",
+    "ja": "駒沢オリンピック公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wiiii, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komazawa_Gymnasium_%26_Control_Tower_2009.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Komazawa Olympic Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Komazawa Olympic Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.3,
+    "summer": 8.3,
+    "winter": 8,
+    "rain": 6.5,
+    "food": 7.4,
+    "photography": 8.7,
+    "relaxation": 8.2,
+    "value": 8.6,
+    "uniqueness": 8.2,
+    "family": 8,
+    "historyAndCulture": 8.4,
+    "walkability": 9.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.8,
+    "autumn": 8.9,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-19",
+  "admission": {
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "source_missing",
+    "cost": {
+      "kind": "unavailable",
+      "reason": "source_missing"
+    },
+    "scope": "open_area",
+    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
+    "checkedAt": "2026-12-19",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Public transport access details are listed on the official website; no single verified local fare was recorded for this destination."
+  },
+  "relationships": {
+    "parentDestinationId": "setagaya-city",
+    "nearbyDestinationIds": [
+      "gotoku-ji",
+      "shimokitazawa-vintage-shopping-district",
+      "kinuta-park",
+      "setagaya-art-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-19",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-19",
+    "freshness": "current",
+    "changeSummary": "KAI-562: added Komazawa Olympic Park in Setagaya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.tef.or.jp/kopgp/",
+        "title": "Komazawa Olympic Park official website",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E6%B2%A2%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 駒沢オリンピック公園",
+        "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Komazawa_Olympic_Park",
+        "title": "English Wikipedia: Komazawa Olympic Park",
+        "accessedAt": "2026-12-19"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.tef.or.jp/kopgp/",
+          "title": "Komazawa Olympic Park official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E6%B2%A2%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 駒沢オリンピック公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Komazawa_Olympic_Park",
+          "title": "English Wikipedia: Komazawa Olympic Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.tef.or.jp/kopgp/",
+          "title": "Komazawa Olympic Park official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E6%B2%A2%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 駒沢オリンピック公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Komazawa_Olympic_Park",
+          "title": "English Wikipedia: Komazawa Olympic Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.tef.or.jp/kopgp/",
+          "title": "Komazawa Olympic Park official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E6%B2%A2%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 駒沢オリンピック公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Komazawa_Olympic_Park",
+          "title": "English Wikipedia: Komazawa Olympic Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.tef.or.jp/kopgp/",
+          "title": "Komazawa Olympic Park official website",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.tef.or.jp/kopgp/",
+          "title": "Komazawa Olympic Park official website",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E6%B2%A2%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 駒沢オリンピック公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Komazawa_Olympic_Park",
+          "title": "English Wikipedia: Komazawa Olympic Park",
+          "accessedAt": "2026-12-19"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E6%B2%A2%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 駒沢オリンピック公園",
+          "accessedAt": "2026-12-19"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Komazawa_Olympic_Park",
+          "title": "English Wikipedia: Komazawa Olympic Park",
+          "accessedAt": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

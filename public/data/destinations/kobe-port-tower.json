@@ -73,13 +73,6 @@
     "accessibility": 8.6
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 9.5,
-    "summer": 8.8,
-    "autumn": 6.3,
-    "winter": 9
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Check the official website before visiting.",
   "parking": "Check local parking and public transport guidance.",
@@ -235,5 +228,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kobe_Port_Tower",
   "wikipediaPageId": 1648676,
-  "wikidataId": "Q798766"
+  "wikidataId": "Q798766",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }

@@ -87,13 +87,6 @@
     "accessibility": 8.8
   },
   "ratingsSchemaVersion": 2,
-  "season": {
-    "spring": 7.1,
-    "summer": 8.8,
-    "autumn": 7.1,
-    "winter": 8.8
-  },
-  "bestMonths": [3, 4, 5, 9, 10, 11],
   "weatherDependence": "moderate",
   "reservation": "Online advance ticket reservation recommended on weekends.",
   "parking": "Facility parking structure available.",
@@ -230,5 +223,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sunshine_City,_Tokyo",
   "wikipediaPageId": 5550757,
-  "wikidataId": "Q1186018"
+  "wikidataId": "Q1186018",
+  "seasonMetadata": {
+    "method": "unknown",
+    "modelVersion": "season-model-v1",
+    "confidence": "unknown",
+    "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  }
 }
