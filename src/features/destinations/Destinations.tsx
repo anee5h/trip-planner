@@ -161,6 +161,7 @@ import { resolveChildCount } from "@/shared/utils/tripComposition";
 import { resolveEstimateVisitDate } from "@/shared/services/budget/estimateVisitDate";
 import { applyTripContextToExplorerState } from "@/features/destinations/destinationSearchParams";
 import { resolvePublicTransportModes } from "@/features/home/services/TransportResolver";
+import { matchesWeatherFilter } from "./weatherFilter";
 
 function useIsLargeScreen(): boolean {
   // 64rem, like Tailwind's lg, so the font size cannot split the two apart.
@@ -714,16 +715,7 @@ export default function Destinations() {
     }
 
     if (weather !== "any") {
-      result = result.filter((dest) => {
-        if (weather === "rainy") {
-          return (
-            (dest.indoorPercent ?? 0) >= 50 || (dest.ratings?.rain ?? 0) >= 7
-          );
-        }
-        return (
-          (dest.ratings?.[weather === "hot" ? "summer" : "winter"] ?? 0) >= 7
-        );
-      });
+      result = result.filter((dest) => matchesWeatherFilter(dest, weather));
     }
 
     if (season !== "any") {

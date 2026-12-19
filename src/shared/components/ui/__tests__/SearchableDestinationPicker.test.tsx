@@ -86,6 +86,40 @@ describe("SearchableDestinationPicker", () => {
     expect(onSelect).toHaveBeenCalledTimes(1);
   });
 
+  it("skips ratings-less destinations in popular suggestions", async () => {
+    setViewport(1024);
+    const rated = {
+      id: "rated-popular",
+      name: "Rated Popular Place",
+      prefecture: "Tokyo",
+      categories: ["Museum"],
+      recommendationEligible: true,
+      ratings: { overall: 9 },
+    } as Destination;
+    const unrated = {
+      id: "unrated-place",
+      name: "Unrated Place",
+      prefecture: "Tokyo",
+      categories: ["Museum"],
+      recommendationEligible: true,
+    } as Destination;
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    await act(async () => {
+      root!.render(
+        <SearchableDestinationPicker
+          destinations={[rated, unrated]}
+          onSelect={vi.fn()}
+        />,
+      );
+      await Promise.resolve();
+    });
+    act(() => host!.querySelector("button")!.click());
+    expect(host!.textContent).toContain("Rated Popular Place");
+    expect(host!.textContent).not.toContain("Unrated Place");
+  });
+
   it("does not load the summary catalogue when destinations are parent-owned", async () => {
     const loadSpy = vi.spyOn(PlaceCatalog, "loadCatalogue");
     loadSpy.mockClear();

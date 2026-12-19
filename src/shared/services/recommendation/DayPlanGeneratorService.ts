@@ -150,13 +150,17 @@ export function buildUsablePlanCandidates(
       catchmentScope,
     );
     const transitMins = transitEst.usable ? transitEst.durationMinutes : 999;
-    const ratingVal = dest.ratings?.overall ?? 4.5;
-    const baseScore = ratingVal * 20;
-    const routeScore = transitEst.usable ? baseScore - transitMins * 0.8 : -999;
-
-    return {
+    const ratingVal = dest.ratings?.overall;
+    const baseScore = ratingVal !== undefined ? ratingVal * 20 : undefined;
+    // Unrated candidates have no recommendation score. -Infinity is used only
+    // as a route sort key so they follow rated candidates, never as a score.
+    const routeScore = transitEst.usable
+      ? baseScore !== undefined
+        ? baseScore - transitMins * 0.8
+        : Number.NEGATIVE_INFINITY
+      : -999;
+    const candidate: PlannedCandidate = {
       destination: dest,
-      recommendationScore: baseScore,
       routeScore,
       minVisitMins: minMins,
       preferredVisitMins: prefMins,
@@ -164,10 +168,15 @@ export function buildUsablePlanCandidates(
       durationSource: dur.source,
       required: isAnchor,
     };
+    if (baseScore !== undefined) candidate.recommendationScore = baseScore;
+    return candidate;
   });
 
   const usable = plannedCandidates.filter(
-    (c) => c.required || c.routeScore > -999,
+    (c) =>
+      c.required ||
+      c.routeScore === Number.NEGATIVE_INFINITY ||
+      c.routeScore > -999,
   );
 
   return {
@@ -179,7 +188,10 @@ export function buildUsablePlanCandidates(
     ),
     optional: usable
       .filter((c) => !c.required)
-      .sort((a, b) => b.routeScore - a.routeScore),
+      .sort((a, b) => {
+        if (a.routeScore === b.routeScore) return 0;
+        return b.routeScore - a.routeScore;
+      }),
   };
 }
 
@@ -340,7 +352,9 @@ export interface DayPlanOptions {
 
 export interface PlannedCandidate {
   destination: Destination;
-  recommendationScore: number;
+  /** Absent for unrated destinations (unknown is not zero). */
+  recommendationScore?: number;
+  /** Route/rating sort key; -Infinity for usable unrated candidates. */
   routeScore: number;
   minVisitMins: number;
   preferredVisitMins: number;
@@ -589,7 +603,8 @@ export function generateDayPlan(
     route: ReturnType<typeof simulateRouteIncremental>;
     usedMinimumDurations: boolean;
     preferredTotal: number;
-    score: number;
+    /** Absent when the subset has no rated candidates. */
+    score?: number;
     transitTotal: number;
   }
 
@@ -697,7 +712,12 @@ export function generateDayPlan(
         (acc, c) => acc + c.preferredVisitMins,
         0,
       );
-      const score = subset.reduce((acc, c) => acc + c.recommendationScore, 0);
+      const score = subset.reduce<number | undefined>((acc, c) => {
+        if (c.recommendationScore === undefined) return acc;
+        return acc === undefined
+          ? c.recommendationScore
+          : acc + c.recommendationScore;
+      }, undefined);
       const transitTotal = route.routeLegs.reduce(
         (acc, l) => acc + l.durationMinutes,
         0,
@@ -763,7 +783,9 @@ export function generateDayPlan(
   validSimulations.sort((a, b) => {
     if (a.usedMinimumDurations !== b.usedMinimumDurations)
       return a.usedMinimumDurations ? 1 : -1;
-    if (b.score !== a.score) return b.score - a.score;
+    const aScore = a.score ?? Number.NEGATIVE_INFINITY;
+    const bScore = b.score ?? Number.NEGATIVE_INFINITY;
+    if (aScore !== bScore) return bScore - aScore;
     if (a.transitTotal !== b.transitTotal)
       return a.transitTotal - b.transitTotal;
     const aComp = a.usedMinimumDurations
@@ -1042,9 +1064,12 @@ function simulateRouteIncremental(
           currentLocation.id === dest.id ? 0 : transit.durationMinutes;
         const cat = dest.categories?.[0] || dest.kind || "attraction";
         const catPenalty = (categoryCounts.get(cat) || 0) * 15;
-        const seqScore = cand.recommendationScore - tMins * 0.8 - catPenalty;
+        const seqScore =
+          cand.recommendationScore !== undefined
+            ? cand.recommendationScore - tMins * 0.8 - catPenalty
+            : Number.NEGATIVE_INFINITY;
 
-        if (seqScore > bestScore) {
+        if (bestIdx === -1 || seqScore > bestScore) {
           bestScore = seqScore;
           bestIdx = i;
           bestTransitMins = tMins;
@@ -1399,9 +1424,8 @@ export function rebuildPlanFromEditedStops(
     const candidates = daySteps.map((step): PlannedCandidate => {
       const dest = step.destination!;
       const dur = getEffectiveVisitDuration(dest);
-      return {
+      const candidate: PlannedCandidate = {
         destination: dest,
-        recommendationScore: (dest.ratings?.overall ?? 4.5) * 20,
         routeScore: 80,
         minVisitMins: dur.minMins,
         preferredVisitMins: step.durationMinutes || dur.prefMins,
@@ -1409,6 +1433,10 @@ export function rebuildPlanFromEditedStops(
         durationSource: dur.source,
         required: dayCount === 1,
       };
+      if (dest.ratings?.overall !== undefined) {
+        candidate.recommendationScore = dest.ratings.overall * 20;
+      }
+      return candidate;
     });
     const simulateDay = (lunch: boolean) =>
       simulateRouteIncremental(

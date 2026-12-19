@@ -8,6 +8,7 @@ import {
   UNESCO_PROPERTY_LABELS,
 } from "@/shared/data/unesco-properties";
 import { localizePlaceLabel } from "@/shared/utils/placeLabels";
+import { compareOptionalRatingDesc } from "./ratingSort";
 export function getCollectionContent(
   collection: Collection,
   locale: "en" | "ja",
@@ -181,7 +182,7 @@ function pickRepresentativeMember(members: Destination[]): Destination {
     const bIsProperty = UNESCO_PROPERTY_LEVEL_RECORDS[b.id] ? 0 : 1;
     return (
       aIsProperty - bIsProperty ||
-      (b.ratings?.overall ?? 0) - (a.ratings?.overall ?? 0) ||
+      compareOptionalRatingDesc(a.ratings?.overall, b.ratings?.overall) ||
       a.id.localeCompare(b.id)
     );
   })[0];

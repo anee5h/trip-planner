@@ -69,6 +69,16 @@ describe("RecommendationFilters Unit Tests", () => {
     expect(isSoloFriendly(baseDest)).toBe(true);
   });
 
+  it("does not exclude ratings-less destinations with a fabricated zero", () => {
+    const unrated = {
+      ...baseDest,
+      ratings: undefined,
+    };
+    expect(isCoupleFriendly(unrated)).toBe(true);
+    expect(isFamilyFriendly(unrated)).toBe(true);
+    expect(isSoloFriendly(unrated)).toBe(true);
+  });
+
   it("determines accessibility based on walkingIntensity", () => {
     expect(isAccessible(baseDest)).toBe(true);
     const hardWalk = {
