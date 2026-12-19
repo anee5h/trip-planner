@@ -3880,3 +3880,37 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### kanda-myojin
 
 - Changed paths: `(whole destination record)`.
+
+## 48. Move Hino visitor addresses into the destination catalogue
+
+- Date: 2026-12-19.
+- Reason: Review of PR #809 found the five Hino visitor street addresses hard-coded in DestinationAddress.tsx without catalogue provenance. Each record now carries location.address (EN) and location.addressJa (JA), an official source in editorial.sources and editorial.fieldSources.location, and a dated changes entry; record-level checkedAt/reviewedAt/reviewedBy stay at the 2026-08-02 editorial state because only the address was re-verified. The address component reads only destination.location.
+- Related PR: [PR #809](https://github.com/anee5h/trip-planner/pull/809) (Open).
+- Canonical SHA-256: `9198d859def3` → `14fe9011d982`.
+- Revert: no.
+
+- Source (2026-12-19): [https://www.takahatafudoson.or.jp/?page_id=28](https://www.takahatafudoson.or.jp/?page_id=28).
+- Source (2026-12-19): [https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html](https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html).
+- Source (2026-12-19): [https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html](https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html).
+- Source (2026-12-19): [https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html](https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html).
+- Source (2026-12-19): [https://www.keio-mogusaen.jp/guide/](https://www.keio-mogusaen.jp/guide/).
+
+### takahata-fudoson
+
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
+
+### tama-zoological-park
+
+- Changed paths: `editorial.sources`, `editorial.fieldSources.location`, `editorial.changes`, `location`.
+
+### keio-rail-land
+
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
+
+### hijikata-toshizo-museum
+
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
+
+### keio-mogusaen
+
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.

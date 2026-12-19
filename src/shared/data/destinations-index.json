@@ -92213,6 +92213,10 @@
       "lat": 35.6481,
       "lng": 139.4002
     },
+    "location": {
+      "address": "7-1-1 Hodokubo, Hino, Tokyo 191-0042",
+      "addressJa": "〒191-0042 東京都日野市程久保7-1-1"
+    },
     "comfort": {
       "heatTolerance": 6,
       "rainFriendly": 5,
@@ -92260,6 +92264,12 @@
           "url": "https://www.tokyo-zoo.net/zoo/tama/",
           "title": "Tama Zoological Park official website",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "official",
+          "url": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+          "title": "Tama Zoological Park official visitor information (tickets and access)",
+          "accessedAt": "2026-12-19"
         }
       ],
       "freshness": "current",
@@ -92275,8 +92285,24 @@
             "title": "duration-model-v1; kind band 'zoo'",
             "accessedAt": "2026-08-14"
           }
+        ],
+        "location": [
+          {
+            "type": "official",
+            "url": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+            "title": "Tama Zoological Park official visitor information (tickets and access)",
+            "accessedAt": "2026-12-19"
+          }
         ]
-      }
+      },
+      "changes": [
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
+          "method": "assisted"
+        }
+      ]
     },
     "nameJa": "多摩動物公園",
     "content": {
@@ -116662,6 +116688,10 @@
       "lat": 35.6622,
       "lng": 139.4132
     },
+    "location": {
+      "address": "733 Takahata, Hino, Tokyo 191-0031",
+      "addressJa": "〒191-0031 東京都日野市高幡733"
+    },
     "description": "One of the Kanto region's three great Fudo temples, renowned for its 5-story pagoda, ancient statue of Hijikata Toshizo, and spectacular summer hydrangea festival. Nestled against wooded hills, it is a key historic Shinsengumi site.",
     "highlights": [
       "History",
@@ -116716,6 +116746,12 @@
           "url": "https://www.city.hino.lg.jp/",
           "title": "Hino City official visitor guide",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takahatafudoson.or.jp/?page_id=28",
+          "title": "Takahata Fudoson official visitor information (address and access)",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-02",
@@ -116726,6 +116762,12 @@
           "changedAt": "2026-08-02",
           "changedBy": "Meguruto editorial",
           "summary": "Added itinerary-ready hub POI",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
           "method": "assisted"
         }
       ],
@@ -116738,6 +116780,14 @@
             "url": "catalogue-model://kai-89",
             "title": "comfort-model-v1; derived from indoorPercent=20, kind='temple', walkingMin=60",
             "accessedAt": "2026-08-14"
+          }
+        ],
+        "location": [
+          {
+            "type": "official",
+            "url": "https://www.takahatafudoson.or.jp/?page_id=28",
+            "title": "Takahata Fudoson official visitor information (address and access)",
+            "accessedAt": "2026-12-19"
           }
         ]
       }
@@ -116890,6 +116940,10 @@
       "lat": 35.6704,
       "lng": 139.4242
     },
+    "location": {
+      "address": "2-1-3 Ishida, Hino, Tokyo 191-0021",
+      "addressJa": "〒191-0021 東京都日野市石田2-1-3"
+    },
     "description": "A private museum built on the ancestral home site of Shinsengumi commander Hijikata Toshizo in Hino. It displays his personal Izumi no Kami Kanesada sword, armor, and handwritten letters to fans and history enthusiasts.",
     "highlights": [
       "Museum",
@@ -116964,6 +117018,12 @@
           "url": "https://www.city.hino.lg.jp/",
           "title": "Hino City official visitor guide",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
+          "title": "Hino City: Hijikata Toshizo Museum facility information",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-02",
@@ -116974,6 +117034,12 @@
           "changedAt": "2026-08-02",
           "changedBy": "Meguruto editorial",
           "summary": "Added itinerary-ready hub POI",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
           "method": "assisted"
         }
       ],
@@ -117002,6 +117068,14 @@
             "url": "catalogue-model://kai-89",
             "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
             "accessedAt": "2026-08-14"
+          }
+        ],
+        "location": [
+          {
+            "type": "government",
+            "url": "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
+            "title": "Hino City: Hijikata Toshizo Museum facility information",
+            "accessedAt": "2026-12-19"
           }
         ]
       }
@@ -117143,6 +117217,10 @@
       "lat": 35.6496,
       "lng": 139.404
     },
+    "location": {
+      "address": "3-36-39 Hodokubo, Hino, Tokyo 191-0042",
+      "addressJa": "〒191-0042 東京都日野市程久保3-36-39"
+    },
     "description": "An interactive railway theme park adjacent to Tama Zoo, featuring vintage Keio train cars, real driving simulators, and a large indoor train play structure. Children can wear conductor uniforms and ride mini electric trains outdoors.",
     "highlights": [
       "Museum",
@@ -117217,6 +117295,12 @@
           "url": "https://www.city.hino.lg.jp/",
           "title": "Hino City official visitor guide",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html",
+          "title": "Hino City: Keio Rail-Land facility information",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-02",
@@ -117233,6 +117317,12 @@
           "changedAt": "2026-12-18",
           "changedBy": "Meguruto editorial",
           "summary": "Checked general admission against the operator fee guide and updated ¥310 to ¥400.",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
           "method": "assisted"
         }
       ],
@@ -117269,6 +117359,14 @@
             "url": "https://www.keio-rail-land.jp/guide/index.html",
             "accessedAt": "2026-12-18",
             "quote": "入館料 400円 （1歳以上）"
+          }
+        ],
+        "location": [
+          {
+            "type": "government",
+            "url": "https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html",
+            "title": "Hino City: Keio Rail-Land facility information",
+            "accessedAt": "2026-12-19"
           }
         ]
       }
@@ -117407,6 +117505,10 @@
       "lat": 35.6572,
       "lng": 139.4311
     },
+    "location": {
+      "address": "560 Mogusa, Hino, Tokyo",
+      "addressJa": "東京都日野市百草560"
+    },
     "description": "A historic Edo-period hillside garden famous for 300-year-old plum trees, autumn maples, and panoramic views of Hino City. Its quiet bamboo groves and teahouse were frequented by famous Japanese poets including Bokusui Wakayama.",
     "highlights": [
       "Nature",
@@ -117461,6 +117563,12 @@
           "url": "https://www.city.hino.lg.jp/",
           "title": "Hino City official visitor guide",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "official",
+          "url": "https://www.keio-mogusaen.jp/guide/",
+          "title": "Keio Mogusaen official visitor guide (address and access)",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-02",
@@ -117471,6 +117579,12 @@
           "changedAt": "2026-08-02",
           "changedBy": "Meguruto editorial",
           "summary": "Added itinerary-ready hub POI",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
           "method": "assisted"
         }
       ],
@@ -117483,6 +117597,14 @@
             "url": "catalogue-model://kai-89",
             "title": "comfort-model-v1; derived from indoorPercent=20, kind='garden', walkingMin=60",
             "accessedAt": "2026-08-14"
+          }
+        ],
+        "location": [
+          {
+            "type": "official",
+            "url": "https://www.keio-mogusaen.jp/guide/",
+            "title": "Keio Mogusaen official visitor guide (address and access)",
+            "accessedAt": "2026-12-19"
           }
         ]
       }

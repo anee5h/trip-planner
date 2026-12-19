@@ -198,9 +198,9 @@ export function DestinationAtAGlance({
   return (
     <div
       data-testid="destination-at-a-glance"
-      className="border-t border-slate-100 pt-4 dark:border-slate-800"
+      className="min-w-0 lg:border-l lg:border-slate-200 lg:pl-7 lg:dark:border-slate-800"
     >
-      <dl className="grid grid-cols-2 gap-x-4 gap-y-4 lg:grid-cols-4 lg:gap-x-5">
+      <dl className="grid grid-cols-2 divide-y divide-slate-200 dark:divide-slate-800">
         {facts.map(
           ({
             label,
@@ -216,15 +216,15 @@ export function DestinationAtAGlance({
               <div
                 key={label}
                 data-at-a-glance-fact={wide ? "wide" : "compact"}
-                className={`min-w-0 ${wide ? "col-span-2 lg:col-span-4" : ""}`}
+                className="col-span-2 min-w-0 py-3"
               >
                 <div className="flex min-w-0 items-start gap-2.5">
                   <Icon
                     aria-hidden="true"
                     className={`mt-0.5 size-4 shrink-0 ${tone === "positive" ? "text-emerald-600 dark:text-emerald-300" : "text-slate-500 dark:text-slate-300"}`}
                   />
-                  <div className="min-w-0">
-                    <dt className="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                  <div className="grid min-w-0 flex-1 grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-x-3 gap-y-1 [&>dd]:text-right [&>dd:not(:first-of-type)]:col-span-2">
+                    <dt className="text-sm font-medium text-slate-600 dark:text-slate-300">
                       {label}
                     </dt>
                     <dd className="break-words text-sm font-bold leading-snug text-slate-900 dark:text-white">
@@ -246,7 +246,7 @@ export function DestinationAtAGlance({
                       )}
                     </dd>
                     {detail && (
-                      <dd className="mt-0.5 break-words text-[10px] leading-snug text-slate-500 dark:text-slate-400">
+                      <dd className="mt-0.5 break-words text-xs leading-snug text-slate-500 dark:text-slate-400">
                         {detail}
                       </dd>
                     )}
@@ -256,7 +256,7 @@ export function DestinationAtAGlance({
                           href={directions.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 rounded-full border border-emerald-700/30 bg-emerald-700/10 px-2.5 py-1 text-xs font-semibold text-emerald-700 transition-colors hover:bg-emerald-700/20 dark:border-emerald-300/20 dark:bg-emerald-300/10 dark:text-emerald-300 dark:hover:bg-emerald-300/20"
+                          className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-emerald-800 hover:underline dark:text-emerald-300"
                         >
                           <Navigation className="size-3 shrink-0" />
                           <span>{directions.label}</span>
@@ -277,7 +277,7 @@ export function DestinationAtAGlance({
             href={directionsHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-full border border-emerald-700/30 bg-emerald-700/10 px-2.5 py-1 text-xs font-semibold text-emerald-700 transition-colors hover:bg-emerald-700/20 dark:border-emerald-300/20 dark:bg-emerald-300/10 dark:text-emerald-300 dark:hover:bg-emerald-300/20"
+            className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-emerald-800 hover:underline dark:text-emerald-300"
           >
             <Navigation aria-hidden="true" className="size-3 shrink-0" />
             <span>{directionsLabel}</span>

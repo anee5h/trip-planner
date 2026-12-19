@@ -1,3 +1,4 @@
+import { getTripDays } from "@/shared/types/tripDuration";
 import { useState, useMemo, useRef, useEffect, useLayoutEffect } from "react";
 import { Link } from "react-router-dom";
 import type {
@@ -56,6 +57,7 @@ import type { TripDuration } from "@/shared/types/tripDuration";
 import { useTranslation } from "react-i18next";
 
 interface DayPlanWidgetProps {
+  selectedStopIds?: readonly string[];
   destination: Destination;
   locale?: "en" | "ja";
   partySize?: number;
@@ -116,6 +118,7 @@ export function getPlanTypeForAvailableMinutes(
 }
 
 export function DayPlanWidget({
+  selectedStopIds,
   destination,
   locale = "en",
   partySize: externalPartySize = 2,
@@ -189,6 +192,7 @@ export function DayPlanWidget({
     generationVersionRef.current += 1;
   }, [
     destination.id,
+    selectedStopIds,
     duration,
     defaultPlanType,
     fullDayDisabled,
@@ -198,8 +202,9 @@ export function DayPlanWidget({
     onPlanGeneratedRef.current = onPlanGenerated;
   }, [onPlanGenerated]);
 
+  const selectionKey = selectedStopIds?.join(",") ?? "";
   const prevResetKeyRef = useRef(
-    `${destination.id}|${duration ?? ""}|${callerStartTimeProvenance ?? ""}`,
+    `${destination.id}|${duration ?? ""}|${callerStartTimeProvenance ?? ""}|${selectionKey}`,
   );
   const hasUserEditedDurationRef = useRef(false);
   const hasUserEditedStartTimeRef = useRef(false);
@@ -221,7 +226,7 @@ export function DayPlanWidget({
       fullDayDisabled,
     );
     const nextMinutes = getInitialAvailableMinutes(nextPlanType);
-    const resetKey = `${destination.id}|${duration ?? ""}|${callerStartTimeProvenance ?? ""}`;
+    const resetKey = `${destination.id}|${duration ?? ""}|${callerStartTimeProvenance ?? ""}|${selectionKey}`;
     const destinationOrContextChanged = prevResetKeyRef.current !== resetKey;
     prevResetKeyRef.current = resetKey;
 
@@ -271,6 +276,7 @@ export function DayPlanWidget({
     fullDayDisabled,
     callerStartTimeProvenance,
     catalogueReady,
+    selectionKey,
     eligible,
   ]);
 
@@ -353,6 +359,7 @@ export function DayPlanWidget({
     const requestedGenerationVersion = generationVersionRef.current;
 
     const planOptions = {
+      selectedStopIds,
       duration,
       planType: activePlanType,
       startTime,
@@ -639,9 +646,13 @@ export function DayPlanWidget({
                 </>
               ) : (
                 <p className="leading-relaxed">
-                  {t("travelLog.noNearbyPlaces", {
-                    name: localizedDestination.name,
-                  })}
+                  {selectedStopIds
+                    ? t("destination.stops.insufficient", {
+                        minimum: Math.max(2, getTripDays(duration)),
+                      })
+                    : t("travelLog.noNearbyPlaces", {
+                        name: localizedDestination.name,
+                      })}
                 </p>
               )}
             </div>
@@ -705,7 +716,7 @@ export function DayPlanWidget({
 
             <div
               data-testid="planner-primary-controls"
-              className="grid grid-cols-1 gap-4 text-xs sm:grid-cols-2 md:grid-cols-3"
+              className="grid grid-cols-1 gap-4 text-xs sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-2"
             >
               {/* Arrive at First Stop */}
               <div>
@@ -827,7 +838,7 @@ export function DayPlanWidget({
               aria-expanded={showAdvancedOptions}
               aria-controls="planner-advanced-options"
               onClick={() => setShowAdvancedOptions((visible) => !visible)}
-              className="flex min-h-[44px] w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-3 text-left text-xs font-bold text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200 md:col-span-3"
+              className="flex min-h-[44px] w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-3 text-left text-xs font-bold text-slate-700 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-200 md:col-span-3 lg:col-span-2"
             >
               <span>{locale === "ja" ? "その他の条件" : "More options"}</span>
               <ChevronDown
@@ -840,7 +851,7 @@ export function DayPlanWidget({
               <div
                 data-testid="planner-advanced-options"
                 id="planner-advanced-options"
-                className="grid grid-cols-1 gap-4 border-l-2 border-slate-100 pl-3 text-xs dark:border-slate-800 sm:grid-cols-2 md:col-span-3 md:grid-cols-3"
+                className="grid grid-cols-1 gap-4 border-l-2 border-slate-100 pl-3 text-xs dark:border-slate-800 sm:grid-cols-2 md:col-span-3 lg:col-span-2 md:grid-cols-3"
               >
                 <div>
                   <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1.5 text-sm">
@@ -1154,7 +1165,7 @@ export function DayPlanWidget({
                     </span>
                   </div>
 
-                  <div className="space-y-1.5 pl-2.5 border-l-2 border-slate-100 dark:border-slate-800 ml-2.5">
+                  <div className="space-y-1.5 pl-2.5 border-l-2 border-emerald-200 dark:border-emerald-800 ml-2.5">
                     {blockSteps.map((step: DayPlanStep) => {
                       const destinationIndex = generatedPlan.steps
                         .filter(isRealDestinationStop)
@@ -1177,16 +1188,16 @@ export function DayPlanWidget({
                           <div
                             key={step.id}
                             data-flip-id={step.id}
-                            className="relative flex flex-col gap-2 py-4 pl-3 animate-list-item sm:flex-row sm:items-start before:absolute before:-left-[17px] before:top-6 before:size-3 before:rounded-full before:bg-emerald-600"
+                            className="relative flex flex-col gap-2 py-4 pl-3 animate-list-item before:absolute before:-left-[17px] before:ring-4 before:ring-background before:top-6 before:size-3 before:rounded-full before:bg-emerald-600"
                           >
                             <div className="flex items-start gap-3 flex-1 min-w-0">
-                              <span className="text-sm tabular-nums font-semibold text-slate-600 dark:text-slate-300 shrink-0">
+                              <span className="text-sm tabular-nums font-semibold text-emerald-800 dark:text-emerald-300 shrink-0">
                                 {step.startTime}
                               </span>
                               {showStopPhoto && stopPhotoUrl && (
                                 <img
                                   loading="lazy"
-                                  className="size-12 rounded-control object-cover sm:size-16"
+                                  className="size-12 rounded-control object-cover sm:size-14"
                                   alt=""
                                   src={stopPhotoUrl}
                                 />
@@ -1254,7 +1265,7 @@ export function DayPlanWidget({
                             </div>
 
                             {/* Reorder / Remove Controls */}
-                            <div className="flex items-center gap-1 self-end sm:self-start shrink-0">
+                            <div className="flex items-center gap-1 self-end shrink-0">
                               {destinationIndex > 0 && (
                                 <button
                                   type="button"
