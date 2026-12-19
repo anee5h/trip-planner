@@ -169,6 +169,7 @@ import { resolveEstimateVisitDate } from "@/shared/services/budget/estimateVisit
 import { selectionWithPartyComposition } from "@/shared/services/budget/admissionPricing";
 import { resolveChildCount } from "@/shared/utils/tripComposition";
 import { getTransportDisplayCost } from "@/shared/services/budget/transportDisplayCost";
+import { compareOptionalRatingDesc } from "@/shared/utils/ratingSort";
 import {
   buildPersonalCarCostOptions,
   buildRentalCarCostOptions,
@@ -895,7 +896,9 @@ export default function DestinationDetails() {
     () =>
       childDestinations
         .filter((place) => (place.indoorPercent ?? 0) >= 70)
-        .sort((a, b) => (b.ratings?.rain ?? 0) - (a.ratings?.rain ?? 0)),
+        .sort((a, b) =>
+          compareOptionalRatingDesc(a.ratings?.rain, b.ratings?.rain),
+        ),
     [childDestinations],
   );
 
@@ -907,7 +910,9 @@ export default function DestinationDetails() {
             /food|market|night|evening|shopping/i.test(label),
           ),
         )
-        .sort((a, b) => (b.ratings?.food ?? 0) - (a.ratings?.food ?? 0)),
+        .sort((a, b) =>
+          compareOptionalRatingDesc(a.ratings?.food, b.ratings?.food),
+        ),
     [childDestinations],
   );
 

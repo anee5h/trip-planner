@@ -11,7 +11,8 @@ function place(
   options: {
     indoorPercent?: number;
     role?: Destination["role"];
-    rain?: number;
+    /** null = explicit unrated (ratings omitted entirely). */
+    rain?: number | null;
     openingHours?: string | null;
   } = {},
 ): Destination {
@@ -25,18 +26,21 @@ function place(
     description: "",
     highlights: [],
     transportOptions: {},
-    ratings: {
-      overall: 5,
-      couple: 5,
-      summer: 5,
-      winter: 5,
-      rain: options.rain ?? 5,
-      food: 5,
-      photography: 5,
-      relaxation: 5,
-      value: 5,
-      uniqueness: 5,
-    },
+    ratings:
+      options.rain === null
+        ? undefined
+        : {
+            overall: 5,
+            couple: 5,
+            summer: 5,
+            winter: 5,
+            rain: options.rain ?? 5,
+            food: 5,
+            photography: 5,
+            relaxation: 5,
+            value: 5,
+            uniqueness: 5,
+          },
     indoorPercent: options.indoorPercent,
     role: options.role,
     businessHours:
@@ -76,6 +80,22 @@ describe("RainPlanBService", () => {
         ({ id }) => id,
       ),
     ).toEqual(["indoor-90-rainy", "indoor-90", "indoor-80"]);
+  });
+
+  it("keeps unrated indoor options after low-rated ones without treating unknown as zero", () => {
+    const source = place("outdoor", { indoorPercent: 20 });
+    const candidates = [
+      place("unrated-indoor", { indoorPercent: 90, rain: null }),
+      place("low-rated-indoor", { indoorPercent: 90, rain: 0 }),
+      place("mid-rated-indoor", { indoorPercent: 90, rain: 1 }),
+    ];
+
+    // Old code sorted unknown as 0, leaving the unrated place ahead of 0.
+    expect(
+      selectRainPlanBPlaces(source, candidates, "2026-12-04").map(
+        ({ id }) => id,
+      ),
+    ).toEqual(["mid-rated-indoor", "low-rated-indoor", "unrated-indoor"]);
   });
 
   it("requires a known outdoor source and at least two indoor alternatives", () => {
