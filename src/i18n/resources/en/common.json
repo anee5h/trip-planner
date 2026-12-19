@@ -1092,6 +1092,7 @@
     }
   },
   "ui": {
+    "seasonUnknown": "Season unknown",
     "language": "Select language",
     "theme": "Toggle theme",
     "openUserMenu": "User menu",
