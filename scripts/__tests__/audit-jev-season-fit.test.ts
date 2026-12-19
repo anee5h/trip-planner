@@ -4,6 +4,7 @@ import {
   buildQuestions,
   compare,
   estimateUsd,
+  parsePositive,
   toTenScale,
   type Place,
 } from "../audit-jev-season-fit";
@@ -48,5 +49,13 @@ describe("audit-jev-season-fit", () => {
       description: "d".repeat(400),
     }));
     expect(estimateUsd(places)).toBeLessThan(0.1);
+  });
+
+  it("rejects non-numeric or non-positive options instead of disabling the cap", () => {
+    expect(parsePositive("max-usd", undefined, 0.25)).toBe(0.25);
+    expect(parsePositive("max-usd", "0.5", 0.25)).toBe(0.5);
+    for (const bad of ["abc", "0,25", "0", "-1", "Infinity", ""]) {
+      expect(() => parsePositive("max-usd", bad, 0.25)).toThrow(/positive number/);
+    }
   });
 });

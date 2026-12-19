@@ -145,13 +145,23 @@ const arg = (name: string) => {
   return i >= 0 ? process.argv[i + 1] : undefined;
 };
 
+/** Fails closed: a non-numeric value must never disable the cost cap. */
+export function parsePositive(name: string, raw: string | undefined, fallback: number): number {
+  if (raw === undefined) return fallback;
+  const value = Number(raw);
+  if (!Number.isFinite(value) || value <= 0) {
+    throw new Error(`--${name} must be a positive number, got "${raw}".`);
+  }
+  return value;
+}
+
 async function main() {
   const all = JSON.parse(
     readFileSync("src/shared/data/destinations-index.json", "utf8"),
   ) as Place[];
-  const limit = Number(arg("limit") ?? all.length);
-  const threshold = Number(arg("threshold") ?? 4);
-  const maxUsd = Number(arg("max-usd") ?? 0.25);
+  const limit = parsePositive("limit", arg("limit"), all.length);
+  const threshold = parsePositive("threshold", arg("threshold"), 4);
+  const maxUsd = parsePositive("max-usd", arg("max-usd"), 0.25);
   const places = all.filter((p) => p.season).slice(0, limit);
   const estimate = estimateUsd(places);
   console.log(
