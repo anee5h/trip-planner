@@ -595,3 +595,41 @@ describe("getPlanEligibility", () => {
     }
   });
 });
+
+describe("explicit hub stops", () => {
+  const catalogue = destinationIndex as unknown as Destination[];
+  const hub = catalogue.find((place) => place.id === "hino-city")!;
+  const selectedStopIds = ["keio-rail-land", "tama-zoological-park"];
+  it("plans exactly the chosen sights even when the automatic shortlist differs", () => {
+    const plan = generateDayPlan(hub, {
+      catalogue,
+      selectedStopIds,
+      planType: "full_day",
+      travelDate: "2026-12-19",
+      startTime: "09:30",
+    });
+    expect(plan.isUnfeasible).toBe(false);
+    expect(
+      plan.steps
+        .filter(isRealDestinationStop)
+        .map((step) => step.destination?.id)
+        .sort(),
+    ).toEqual(selectedStopIds);
+  });
+  it("never substitutes a different attraction for an invalid or infeasible selection", () => {
+    for (const ids of [
+      ["kyoto-city", selectedStopIds[0]],
+      ["ueno-zoo", selectedStopIds[0]],
+      ["unknown", selectedStopIds[1]],
+      Array(2).fill(selectedStopIds[0]),
+    ]) {
+      expect(
+        generateDayPlan(hub, { catalogue, selectedStopIds: ids }).isUnfeasible,
+      ).toBe(true);
+    }
+    expect(
+      generateDayPlan(hub, { catalogue, selectedStopIds, availableMinutes: 15 })
+        .isUnfeasible,
+    ).toBe(true);
+  });
+});

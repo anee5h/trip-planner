@@ -95721,15 +95721,1574 @@
       ]
     },
     {
-      "id": "neutralize-template-season-batch-1",
+      "id": "pr-809-destination-addresses",
       "sequence": 48,
       "date": "2026-12-19",
-      "title": "Remove hash-era template season vectors from 94 in_review records (batch 1)",
+      "title": "Move Hino visitor addresses into the destination catalogue",
       "baseCommit": "6804eb9657c66ba5436a1283a6c858770e1a44ab",
       "pr": {
-        "label": "Season cleanup batch 1",
+        "label": "PR #809",
+        "status": "Open",
+        "url": "https://github.com/anee5h/trip-planner/pull/809"
+      },
+      "reason": "Review of PR #809 found the five Hino visitor street addresses hard-coded in DestinationAddress.tsx without catalogue provenance. Each record now carries location.address (EN) and location.addressJa (JA), an official source in editorial.sources and editorial.fieldSources.location, and a dated changes entry; record-level checkedAt/reviewedAt/reviewedBy stay at the 2026-08-02 editorial state because only the address was re-verified. The address component reads only destination.location.",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details regenerated the five detail files; destinations-index.lite.json and destination-relationships.json are unchanged.",
+          "Focused Vitest suites for destination addresses and DestinationDetailsStructure passed (28 tests).",
+          "npm run audit:kai-306 verified the 48-entry follow-up chain.",
+          "Full npm run verify passed 18/18 after this entry was added."
+        ],
+        "manual": [
+          "Each official address page was opened on 2026-12-19 and returned HTTP 200; postal codes were checked against the source addresses. Only the address field was re-verified, so record-level editorial dates and reviewer stay unchanged. Native Japanese review of the rest of the catalogue copy remains open."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.takahatafudoson.or.jp/?page_id=28",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "url": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "url": "https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "url": "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "url": "https://www.keio-mogusaen.jp/guide/",
+          "checkedOn": "2026-12-19"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "9198d859def34bc95a0ceb00d130f033b000295250208b25f188753061772209",
+      "afterCanonicalSha256": "14fe9011d9829344c54abad5807bff0ab22aa17c9c1c56728f05bc23dcc39448",
+      "records": [
+        {
+          "id": "takahata-fudoson",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.city.hino.lg.jp/",
+                  "title": "Hino City official visitor guide",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.city.hino.lg.jp/",
+                  "title": "Hino City official visitor guide",
+                  "accessedAt": "2026-08-02"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.takahatafudoson.or.jp/?page_id=28",
+                  "title": "Takahata Fudoson official visitor information (address and access)",
+                  "accessedAt": "2026-12-19"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-12-19",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
+                  "method": "assisted"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.takahatafudoson.or.jp/?page_id=28",
+                  "title": "Takahata Fudoson official visitor information (address and access)",
+                  "accessedAt": "2026-12-19"
+                }
+              ],
+              "beforeParentKeys": ["comfort"],
+              "afterParentKeys": ["comfort", "location"]
+            },
+            {
+              "path": ["location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "address": "733 Takahata, Hino, Tokyo 191-0031",
+                "addressJa": "〒191-0031 東京都日野市高幡733"
+              },
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "businessHours",
+                "image",
+                "imageMetadata",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "transportMetadata",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "bestSeason",
+                "bestMonths",
+                "season"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "coordinates",
+                "location",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "businessHours",
+                "image",
+                "imageMetadata",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "transportMetadata",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "bestSeason",
+                "bestMonths",
+                "season"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tama-zoological-park",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tokyo-zoo.net/zoo/tama/",
+                  "title": "Tama Zoological Park official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.tokyo-zoo.net/zoo/tama/",
+                  "title": "Tama Zoological Park official website",
+                  "accessedAt": "2026-08-02"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+                  "title": "Tama Zoological Park official visitor information (tickets and access)",
+                  "accessedAt": "2026-12-19"
+                }
+              ],
+              "beforeParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources"
+              ],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources",
+                "changes"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+                  "title": "Tama Zoological Park official visitor information (tickets and access)",
+                  "accessedAt": "2026-12-19"
+                }
+              ],
+              "beforeParentKeys": ["recommendedVisitHours"],
+              "afterParentKeys": ["recommendedVisitHours", "location"]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-12-19",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
+                  "method": "assisted"
+                }
+              ]
+            },
+            {
+              "path": ["location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "address": "7-1-1 Hodokubo, Hino, Tokyo 191-0042",
+                "addressJa": "〒191-0042 東京都日野市程久保7-1-1"
+              },
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "aliases",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "tags",
+                "coordinates",
+                "comfort",
+                "image",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "kind",
+                "role",
+                "bestSeason",
+                "weatherDependence",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "imageMetadata",
+                "transportMetadata",
+                "durationMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "openingHoursMetadata",
+                "closurePeriods"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "aliases",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "tags",
+                "coordinates",
+                "location",
+                "comfort",
+                "image",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "kind",
+                "role",
+                "bestSeason",
+                "weatherDependence",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "imageMetadata",
+                "transportMetadata",
+                "durationMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "openingHoursMetadata",
+                "closurePeriods"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "keio-rail-land",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.city.hino.lg.jp/",
+                  "title": "Hino City official visitor guide",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.city.hino.lg.jp/",
+                  "title": "Hino City official visitor guide",
+                  "accessedAt": "2026-08-02"
+                },
+                {
+                  "type": "government",
+                  "url": "https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html",
+                  "title": "Hino City: Keio Rail-Land facility information",
+                  "accessedAt": "2026-12-19"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-12-18",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Checked general admission against the operator fee guide and updated ¥310 to ¥400.",
+                  "method": "assisted"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-12-18",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Checked general admission against the operator fee guide and updated ¥310 to ¥400.",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-12-19",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
+                  "method": "assisted"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "government",
+                  "url": "https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html",
+                  "title": "Hino City: Keio Rail-Land facility information",
+                  "accessedAt": "2026-12-19"
+                }
+              ],
+              "beforeParentKeys": [
+                "comfort",
+                "season",
+                "bestMonths",
+                "admission"
+              ],
+              "afterParentKeys": [
+                "comfort",
+                "season",
+                "bestMonths",
+                "admission",
+                "location"
+              ]
+            },
+            {
+              "path": ["location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "address": "3-36-39 Hodokubo, Hino, Tokyo 191-0042",
+                "addressJa": "〒191-0042 東京都日野市程久保3-36-39"
+              },
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "image",
+                "imageMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "bestSeason",
+                "seasonMetadata",
+                "transportMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "coordinates",
+                "location",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "image",
+                "imageMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "bestSeason",
+                "seasonMetadata",
+                "transportMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hijikata-toshizo-museum",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.city.hino.lg.jp/",
+                  "title": "Hino City official visitor guide",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.city.hino.lg.jp/",
+                  "title": "Hino City official visitor guide",
+                  "accessedAt": "2026-08-02"
+                },
+                {
+                  "type": "government",
+                  "url": "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
+                  "title": "Hino City: Hijikata Toshizo Museum facility information",
+                  "accessedAt": "2026-12-19"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-12-19",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
+                  "method": "assisted"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "government",
+                  "url": "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
+                  "title": "Hino City: Hijikata Toshizo Museum facility information",
+                  "accessedAt": "2026-12-19"
+                }
+              ],
+              "beforeParentKeys": ["comfort", "season", "bestMonths"],
+              "afterParentKeys": ["comfort", "season", "bestMonths", "location"]
+            },
+            {
+              "path": ["location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "address": "2-1-3 Ishida, Hino, Tokyo 191-0021",
+                "addressJa": "〒191-0021 東京都日野市石田2-1-3"
+              },
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "image",
+                "imageMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "bestSeason",
+                "seasonMetadata",
+                "transportMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "coordinates",
+                "location",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "image",
+                "imageMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "bestSeason",
+                "seasonMetadata",
+                "transportMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "keio-mogusaen",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.city.hino.lg.jp/",
+                  "title": "Hino City official visitor guide",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.city.hino.lg.jp/",
+                  "title": "Hino City official visitor guide",
+                  "accessedAt": "2026-08-02"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.keio-mogusaen.jp/guide/",
+                  "title": "Keio Mogusaen official visitor guide (address and access)",
+                  "accessedAt": "2026-12-19"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-08-02",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Added itinerary-ready hub POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-12-19",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
+                  "method": "assisted"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.keio-mogusaen.jp/guide/",
+                  "title": "Keio Mogusaen official visitor guide (address and access)",
+                  "accessedAt": "2026-12-19"
+                }
+              ],
+              "beforeParentKeys": ["comfort"],
+              "afterParentKeys": ["comfort", "location"]
+            },
+            {
+              "path": ["location"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "address": "560 Mogusa, Hino, Tokyo",
+                "addressJa": "東京都日野市百草560"
+              },
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "businessHours",
+                "image",
+                "imageMetadata",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "municipalityId",
+                "transportMetadata",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "openingHoursMetadata"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "coordinates",
+                "location",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "businessHours",
+                "image",
+                "imageMetadata",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "municipalityId",
+                "transportMetadata",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "openingHoursMetadata"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jev-season-fit-horikiri-rakuten",
+      "sequence": 49,
+      "date": "2026-12-19",
+      "title": "Correct season vectors for Horikiri Iris Garden and Rakuten Mobile Park Miyagi",
+      "baseCommit": "87e4d9f12099be1bd798717201f903b7d38812b9",
+      "pr": {
+        "label": "Jev season-fit corrections",
         "status": "Open",
         "url": null
+      },
+      "reason": "A read-only audit that asked TypeSafe's Jev model to score seasonal fit from each place's text flagged these two records, and a manual check against sources confirmed the catalogue was wrong. Horikiri Iris Garden scored autumn 9.1 and winter 7.1 although the iris festival peaks in early to mid June, so the vector now peaks in summer with bestMonths [6]. Rakuten Mobile Park Miyagi scored winter 9.1 although professional baseball plays from late March to October with no games from November to January, so winter drops to 2 and bestMonths becomes April to October. Both vectors are marked manual with low confidence because off-season values remain editorial estimates. Only these two records were changed; other Jev flags were left alone as ambiguous or false positives. checkedAt is left at each record's last full check (Horikiri 2026-12-18, Rakuten 2026-08-11) because only the season fields were re-checked, and the source access dates are recorded on the sources.",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details",
+          "npm run derive:destination-models -- --check",
+          "npm run check:catalog-ci",
+          "npm run audit:kai-306"
+        ],
+        "manual": [
+          "Read the GO TOKYO Horikiri Iris Garden page on 2026-12-19: irises peak in early to mid June, festival held then, garden free.",
+          "Read a third-party Japan baseball guide on 2026-12-19: 2027 regular season opens 26 March, PL ends 30 September, playoffs run to late October, no professional baseball November to January. An NPB or club schedule page was not fetched, so the exact months are an approximation."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gotokyo.org/en/spot/860/",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "url": "https://watabi.org/en/articles/japan-baseball-guide",
+          "checkedOn": "2026-12-19"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "14fe9011d9829344c54abad5807bff0ab22aa17c9c1c56728f05bc23dcc39448",
+      "afterCanonicalSha256": "351a7035a675abb2fbf90d2ec7997002a01b67785082896aabbf85e6f7a58030",
+      "records": [
+        {
+          "id": "horikiri-irish-garden",
+          "changes": [
+            {
+              "path": ["season", "spring"],
+              "beforePresent": true,
+              "before": 9.1,
+              "afterPresent": true,
+              "after": 5
+            },
+            {
+              "path": ["season", "summer"],
+              "beforePresent": true,
+              "before": 7.9,
+              "afterPresent": true,
+              "after": 10
+            },
+            {
+              "path": ["season", "autumn"],
+              "beforePresent": true,
+              "before": 9.1,
+              "afterPresent": true,
+              "after": 4
+            },
+            {
+              "path": ["season", "winter"],
+              "beforePresent": true,
+              "before": 7.1,
+              "afterPresent": true,
+              "after": 3
+            },
+            {
+              "path": ["bestMonths"],
+              "beforePresent": true,
+              "before": [3, 4, 5, 10, 11],
+              "afterPresent": true,
+              "after": [6]
+            },
+            {
+              "path": ["bestSeason"],
+              "beforePresent": true,
+              "before": "Spring & Autumn",
+              "afterPresent": true,
+              "after": "Summer"
+            },
+            {
+              "path": ["seasonMetadata", "basis"],
+              "beforePresent": true,
+              "before": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits.",
+              "afterPresent": true,
+              "after": "Iris festival peaks in early to mid June; the garden is free and open year-round but the draw is the June bloom. Replaces template-style foliage-led vector; low confidence for the off-season values."
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+                  "title": "Horikiri Iris Garden official website",
+                  "accessedAt": "2026-12-18"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
+                  "title": "Japanese Wikipedia: 堀切菖蒲園",
+                  "accessedAt": "2026-12-18"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+                  "title": "Horikiri Iris Garden official website",
+                  "accessedAt": "2026-12-18"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
+                  "title": "Japanese Wikipedia: 堀切菖蒲園",
+                  "accessedAt": "2026-12-18"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.gotokyo.org/en/spot/860/",
+                  "title": "GO TOKYO: Horikiri Iris Garden (irises peak early to mid June, festival)",
+                  "accessedAt": "2026-12-19"
+                }
+              ],
+              "beforeParentKeys": [
+                "lifecycle",
+                "reviewedAt",
+                "reviewedBy",
+                "checkedAt",
+                "freshness",
+                "changeSummary",
+                "sources",
+                "fieldSources"
+              ],
+              "afterParentKeys": [
+                "lifecycle",
+                "reviewedAt",
+                "reviewedBy",
+                "checkedAt",
+                "freshness",
+                "changeSummary",
+                "sources",
+                "fieldSources",
+                "changes"
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-12-19",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Jev audit follow-up: season and bestMonths now follow the June iris peak instead of autumn foliage; reviewer sign-off pending.",
+                  "method": "assisted"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rakuten-mobile-park-miyagi",
+          "changes": [
+            {
+              "path": ["season", "spring"],
+              "beforePresent": true,
+              "before": 8.4,
+              "afterPresent": true,
+              "after": 7
+            },
+            {
+              "path": ["season", "summer"],
+              "beforePresent": true,
+              "before": 8.1,
+              "afterPresent": true,
+              "after": 9
+            },
+            {
+              "path": ["season", "autumn"],
+              "beforePresent": true,
+              "before": 7.8,
+              "afterPresent": true,
+              "after": 8
+            },
+            {
+              "path": ["season", "winter"],
+              "beforePresent": true,
+              "before": 9.1,
+              "afterPresent": true,
+              "after": 2
+            },
+            {
+              "path": ["bestMonths"],
+              "beforePresent": true,
+              "before": [3, 4, 5, 9, 10, 11],
+              "afterPresent": true,
+              "after": [4, 5, 6, 7, 8, 9, 10],
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "areaId",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "businessHours",
+                "municipalityId",
+                "durationMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "areaId",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "businessHours",
+                "municipalityId",
+                "durationMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "bestSeason",
+                "seasonMetadata"
+              ]
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Rakuten_Mobile_Saikyo_Park_Miyagi",
+                  "title": "Rakuten Mobile Saikyo Park Miyagi",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.rakuteneagles.jp/stadium/",
+                  "title": "Official website for Rakuten Mobile Park Miyagi",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Rakuten_Mobile_Saikyo_Park_Miyagi",
+                  "title": "Rakuten Mobile Saikyo Park Miyagi",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.rakuteneagles.jp/stadium/",
+                  "title": "Official website for Rakuten Mobile Park Miyagi",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "manual",
+                  "url": "https://watabi.org/en/articles/japan-baseball-guide",
+                  "title": "Japan baseball guide: NPB season dates and winter break",
+                  "accessedAt": "2026-12-19"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "changedAt": "2026-07-29",
+                  "changedBy": "TabiMap editorial",
+                  "summary": "Added bilingual source-backed city POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-07-29",
+                  "changedBy": "TabiMap data audit",
+                  "summary": "Canonicalized type, localized categories, budgets, ratings, and transport semantics",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-08-11",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "KAI-57 existing-data audit correction",
+                  "method": "assisted"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-07-29",
+                  "changedBy": "TabiMap editorial",
+                  "summary": "Added bilingual source-backed city POI",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-07-29",
+                  "changedBy": "TabiMap data audit",
+                  "summary": "Canonicalized type, localized categories, budgets, ratings, and transport semantics",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-08-11",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "KAI-57 existing-data audit correction",
+                  "method": "assisted"
+                },
+                {
+                  "changedAt": "2026-12-19",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Jev audit follow-up: winter score and bestMonths now reflect the NPB season; reviewer sign-off pending.",
+                  "method": "assisted"
+                }
+              ]
+            },
+            {
+              "path": ["bestSeason"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "Summer"
+            },
+            {
+              "path": ["seasonMetadata"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "method": "manual",
+                "modelVersion": "season-model-v1",
+                "confidence": "low",
+                "basis": "Stadium visits follow the NPB schedule: regular season roughly late March to early October, playoffs to late October, no professional baseball November to January. Replaces unsourced template vector; low confidence for exact values."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neutralize-template-season-batch-1",
+      "sequence": 50,
+      "date": "2026-12-19",
+      "title": "Remove hash-era template season vectors from 94 in_review records (batch 1)",
+      "baseCommit": "06b4b216799162ada5923d2980c125a2cf3049bc",
+      "pr": {
+        "label": "PR #810",
+        "status": "Open",
+        "url": "https://github.com/anee5h/trip-planner/pull/810"
       },
       "reason": "These 94 in_review records carried fractional season values with no seasonMetadata and the default bestMonths, the signature of the hash-era template that season-model-v1 was meant to neutralize. They had no source, and a Jev season-fit audit showed they disagree with place text. Their season, bestMonths and bestSeason are removed and seasonMetadata is set to method unknown, so ranking treats season as neutral and the Explore season filter lists them as season unknown. The remaining 132 template records (published and verified) are left for later batches.",
       "validation": {
@@ -95746,8 +97305,8 @@
       },
       "sources": [],
       "kind": "catalogue-maintenance",
-      "beforeCanonicalSha256": "9198d859def34bc95a0ceb00d130f033b000295250208b25f188753061772209",
-      "afterCanonicalSha256": "1f2bfe16aa257e4965c2dfb23304e022580523b487711830e89bf0a4e892f018",
+      "beforeCanonicalSha256": "351a7035a675abb2fbf90d2ec7997002a01b67785082896aabbf85e6f7a58030",
+      "afterCanonicalSha256": "c0efa1c9c9b40f95f6a4a5fb2857f1c1b7ad82f231965624f6325e4233e02f24",
       "records": [
         {
           "id": "akita-museum-of-art",

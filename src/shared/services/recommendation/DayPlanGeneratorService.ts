@@ -58,6 +58,7 @@ function addDaysToIsoDate(
 }
 
 export interface PlanEligibilityOptions {
+  selectedStopIds?: readonly string[];
   planType?: DayPlanType;
   duration?: TripDuration;
   catchmentScope?: CatchmentScope;
@@ -91,6 +92,7 @@ export function buildUsablePlanCandidates(
     catchmentScope?: CatchmentScope;
     context?: Partial<RecommendationContext>;
     pace?: DayPlanPace;
+    selectedStopIds?: readonly string[];
     catalogue?: Destination[];
   },
 ): UsablePlanCandidates {
@@ -103,27 +105,35 @@ export function buildUsablePlanCandidates(
         ? 0.8
         : 1.0;
 
-  const combos = findNearbyCombinations(
-    primary,
-    options?.context,
-    catchmentScope === "wider" ? 8 : 6,
-    catchmentScope,
-    options?.catalogue,
-  );
-
   const candidates = new Map<string, Destination>();
-  if (!isHub) {
-    candidates.set(primary.id, primary);
-  }
-  combos.forEach((c) => {
-    if (
-      c.secondary &&
-      c.secondary.role !== "hub" &&
-      c.secondary.kind !== "city"
-    ) {
-      candidates.set(c.secondary.id, c.secondary);
+  const selection = isHub ? options?.selectedStopIds : undefined;
+  if (selection?.length) {
+    // Resolve the chosen IDs against full records. Never substitute another
+    // place for an inaccessible, missing, or unrelated stop.
+    const wanted = new Set(selection);
+    for (const place of options?.catalogue ?? getFullPlaces()) {
+      if (
+        wanted.has(place.id) &&
+        place.relationships?.parentDestinationId === primary.id &&
+        !isHubPrimary(place) &&
+        place.status !== "planned"
+      ) {
+        candidates.set(place.id, place);
+      }
     }
-  });
+  } else {
+    if (!isHub) candidates.set(primary.id, primary);
+    for (const { secondary } of findNearbyCombinations(
+      primary,
+      options?.context,
+      catchmentScope === "wider" ? 8 : 6,
+      catchmentScope,
+      options?.catalogue,
+    )) {
+      if (secondary && !isHubPrimary(secondary))
+        candidates.set(secondary.id, secondary);
+    }
+  }
 
   const plannedCandidates: PlannedCandidate[] = Array.from(
     candidates.values(),
@@ -190,11 +200,17 @@ export function getPlanEligibility(
     catchmentScope,
     context: options?.context,
     catalogue: options?.catalogue,
+    selectedStopIds: options?.selectedStopIds,
   });
 
   const realStopCount = required.length + optional.length;
+  const selectedCount = isHub ? options?.selectedStopIds?.length : undefined;
   const threshold = Math.max(
-    planType === "half_day" ? 2 : 3,
+    selectedCount
+      ? Math.max(2, selectedCount)
+      : planType === "half_day"
+        ? 2
+        : 3,
     getTripDays(options?.duration ?? "fullDay"),
   );
   const eligible = realStopCount >= threshold;
@@ -297,6 +313,7 @@ export interface DayPlan {
 }
 
 export interface DayPlanOptions {
+  selectedStopIds?: readonly string[];
   /** Canonical duration; overnight values generate multiple day groups. */
   duration?: TripDuration;
   admissionSelection?: AdmissionPriceSelection;
@@ -501,13 +518,21 @@ export function generateDayPlan(
       catchmentScope,
       context: options?.context,
       pace,
+      selectedStopIds: options?.selectedStopIds,
       catalogue,
     });
 
-  const realStopThreshold = Math.max(dayCount, planType === "half_day" ? 2 : 3);
+  const eligibility = getPlanEligibility(primary, {
+    planType,
+    duration,
+    catchmentScope,
+    context: options?.context,
+    catalogue,
+    selectedStopIds: options?.selectedStopIds,
+  });
   const optionalStopsNeeded = Math.max(
     0,
-    realStopThreshold - requiredCandidates.length,
+    eligibility.threshold - requiredCandidates.length,
   );
 
   const buildUnfeasiblePlan = (failureReason: PlanFailureReason): DayPlan => ({
@@ -555,13 +580,6 @@ export function generateDayPlan(
   ) {
     return buildUnfeasiblePlan("anchor_exceeds_time_window");
   }
-  const eligibility = getPlanEligibility(primary, {
-    planType,
-    duration,
-    catchmentScope,
-    context: options?.context,
-    catalogue,
-  });
   if (!eligibility.eligible) {
     return buildUnfeasiblePlan("insufficient_real_pois");
   }
@@ -705,7 +723,7 @@ export function generateDayPlan(
         result.push([...curr]);
         return;
       }
-      for (let i = idx; i < arr.length; i++) {
+      for (let i = idx; i <= arr.length - (size - curr.length); i++) {
         run([...curr, arr[i]], i + 1);
       }
     };

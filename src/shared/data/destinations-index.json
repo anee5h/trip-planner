@@ -77074,18 +77074,19 @@
     },
     "ratingsSchemaVersion": 2,
     "season": {
-      "spring": 8.4,
-      "summer": 8.1,
-      "autumn": 7.8,
-      "winter": 9.1
+      "spring": 7,
+      "summer": 9,
+      "autumn": 8,
+      "winter": 2
     },
     "bestMonths": [
-      3,
       4,
       5,
+      6,
+      7,
+      8,
       9,
-      10,
-      11
+      10
     ],
     "weatherDependence": "moderate",
     "reservation": "Usually not required; check current visitor guidance.",
@@ -77112,6 +77113,12 @@
           "url": "https://www.rakuteneagles.jp/stadium/",
           "title": "Official website for Rakuten Mobile Park Miyagi",
           "accessedAt": "2026-07-29"
+        },
+        {
+          "type": "manual",
+          "url": "https://watabi.org/en/articles/japan-baseball-guide",
+          "title": "Japan baseball guide: NPB season dates and winter break",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-11",
@@ -77134,6 +77141,12 @@
           "changedAt": "2026-08-11",
           "changedBy": "Meguruto editorial",
           "summary": "KAI-57 existing-data audit correction",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Jev audit follow-up: winter score and bestMonths now reflect the NPB season; reviewer sign-off pending.",
           "method": "assisted"
         }
       ],
@@ -77221,6 +77234,13 @@
       "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "bestSeason": "Summer",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Stadium visits follow the NPB schedule: regular season roughly late March to early October, playoffs to late October, no professional baseball November to January. Replaces unsourced template vector; low confidence for exact values."
     }
   },
   {
@@ -92024,6 +92044,10 @@
       "lat": 35.6481,
       "lng": 139.4002
     },
+    "location": {
+      "address": "7-1-1 Hodokubo, Hino, Tokyo 191-0042",
+      "addressJa": "〒191-0042 東京都日野市程久保7-1-1"
+    },
     "comfort": {
       "heatTolerance": 6,
       "rainFriendly": 5,
@@ -92071,6 +92095,12 @@
           "url": "https://www.tokyo-zoo.net/zoo/tama/",
           "title": "Tama Zoological Park official website",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "official",
+          "url": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+          "title": "Tama Zoological Park official visitor information (tickets and access)",
+          "accessedAt": "2026-12-19"
         }
       ],
       "freshness": "current",
@@ -92086,8 +92116,24 @@
             "title": "duration-model-v1; kind band 'zoo'",
             "accessedAt": "2026-08-14"
           }
+        ],
+        "location": [
+          {
+            "type": "official",
+            "url": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+            "title": "Tama Zoological Park official visitor information (tickets and access)",
+            "accessedAt": "2026-12-19"
+          }
         ]
-      }
+      },
+      "changes": [
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
+          "method": "assisted"
+        }
+      ]
     },
     "nameJa": "多摩動物公園",
     "content": {
@@ -116433,6 +116479,10 @@
       "lat": 35.6622,
       "lng": 139.4132
     },
+    "location": {
+      "address": "733 Takahata, Hino, Tokyo 191-0031",
+      "addressJa": "〒191-0031 東京都日野市高幡733"
+    },
     "description": "One of the Kanto region's three great Fudo temples, renowned for its 5-story pagoda, ancient statue of Hijikata Toshizo, and spectacular summer hydrangea festival. Nestled against wooded hills, it is a key historic Shinsengumi site.",
     "highlights": [
       "History",
@@ -116487,6 +116537,12 @@
           "url": "https://www.city.hino.lg.jp/",
           "title": "Hino City official visitor guide",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takahatafudoson.or.jp/?page_id=28",
+          "title": "Takahata Fudoson official visitor information (address and access)",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-02",
@@ -116497,6 +116553,12 @@
           "changedAt": "2026-08-02",
           "changedBy": "Meguruto editorial",
           "summary": "Added itinerary-ready hub POI",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
           "method": "assisted"
         }
       ],
@@ -116509,6 +116571,14 @@
             "url": "catalogue-model://kai-89",
             "title": "comfort-model-v1; derived from indoorPercent=20, kind='temple', walkingMin=60",
             "accessedAt": "2026-08-14"
+          }
+        ],
+        "location": [
+          {
+            "type": "official",
+            "url": "https://www.takahatafudoson.or.jp/?page_id=28",
+            "title": "Takahata Fudoson official visitor information (address and access)",
+            "accessedAt": "2026-12-19"
           }
         ]
       }
@@ -116661,6 +116731,10 @@
       "lat": 35.6704,
       "lng": 139.4242
     },
+    "location": {
+      "address": "2-1-3 Ishida, Hino, Tokyo 191-0021",
+      "addressJa": "〒191-0021 東京都日野市石田2-1-3"
+    },
     "description": "A private museum built on the ancestral home site of Shinsengumi commander Hijikata Toshizo in Hino. It displays his personal Izumi no Kami Kanesada sword, armor, and handwritten letters to fans and history enthusiasts.",
     "highlights": [
       "Museum",
@@ -116735,6 +116809,12 @@
           "url": "https://www.city.hino.lg.jp/",
           "title": "Hino City official visitor guide",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
+          "title": "Hino City: Hijikata Toshizo Museum facility information",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-02",
@@ -116745,6 +116825,12 @@
           "changedAt": "2026-08-02",
           "changedBy": "Meguruto editorial",
           "summary": "Added itinerary-ready hub POI",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
           "method": "assisted"
         }
       ],
@@ -116773,6 +116859,14 @@
             "url": "catalogue-model://kai-89",
             "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
             "accessedAt": "2026-08-14"
+          }
+        ],
+        "location": [
+          {
+            "type": "government",
+            "url": "https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html",
+            "title": "Hino City: Hijikata Toshizo Museum facility information",
+            "accessedAt": "2026-12-19"
           }
         ]
       }
@@ -116914,6 +117008,10 @@
       "lat": 35.6496,
       "lng": 139.404
     },
+    "location": {
+      "address": "3-36-39 Hodokubo, Hino, Tokyo 191-0042",
+      "addressJa": "〒191-0042 東京都日野市程久保3-36-39"
+    },
     "description": "An interactive railway theme park adjacent to Tama Zoo, featuring vintage Keio train cars, real driving simulators, and a large indoor train play structure. Children can wear conductor uniforms and ride mini electric trains outdoors.",
     "highlights": [
       "Museum",
@@ -116988,6 +117086,12 @@
           "url": "https://www.city.hino.lg.jp/",
           "title": "Hino City official visitor guide",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html",
+          "title": "Hino City: Keio Rail-Land facility information",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-02",
@@ -117004,6 +117108,12 @@
           "changedAt": "2026-12-18",
           "changedBy": "Meguruto editorial",
           "summary": "Checked general admission against the operator fee guide and updated ¥310 to ¥400.",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
           "method": "assisted"
         }
       ],
@@ -117040,6 +117150,14 @@
             "url": "https://www.keio-rail-land.jp/guide/index.html",
             "accessedAt": "2026-12-18",
             "quote": "入館料 400円 （1歳以上）"
+          }
+        ],
+        "location": [
+          {
+            "type": "government",
+            "url": "https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html",
+            "title": "Hino City: Keio Rail-Land facility information",
+            "accessedAt": "2026-12-19"
           }
         ]
       }
@@ -117178,6 +117296,10 @@
       "lat": 35.6572,
       "lng": 139.4311
     },
+    "location": {
+      "address": "560 Mogusa, Hino, Tokyo",
+      "addressJa": "東京都日野市百草560"
+    },
     "description": "A historic Edo-period hillside garden famous for 300-year-old plum trees, autumn maples, and panoramic views of Hino City. Its quiet bamboo groves and teahouse were frequented by famous Japanese poets including Bokusui Wakayama.",
     "highlights": [
       "Nature",
@@ -117232,6 +117354,12 @@
           "url": "https://www.city.hino.lg.jp/",
           "title": "Hino City official visitor guide",
           "accessedAt": "2026-08-02"
+        },
+        {
+          "type": "official",
+          "url": "https://www.keio-mogusaen.jp/guide/",
+          "title": "Keio Mogusaen official visitor guide (address and access)",
+          "accessedAt": "2026-12-19"
         }
       ],
       "checkedAt": "2026-08-02",
@@ -117242,6 +117370,12 @@
           "changedAt": "2026-08-02",
           "changedBy": "Meguruto editorial",
           "summary": "Added itinerary-ready hub POI",
+          "method": "assisted"
+        },
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Moved the verified visitor street address (EN/JA) into the catalogue with its official source.",
           "method": "assisted"
         }
       ],
@@ -117254,6 +117388,14 @@
             "url": "catalogue-model://kai-89",
             "title": "comfort-model-v1; derived from indoorPercent=20, kind='garden', walkingMin=60",
             "accessedAt": "2026-08-14"
+          }
+        ],
+        "location": [
+          {
+            "type": "official",
+            "url": "https://www.keio-mogusaen.jp/guide/",
+            "title": "Keio Mogusaen official visitor guide (address and access)",
+            "accessedAt": "2026-12-19"
           }
         ]
       }
@@ -295232,24 +295374,20 @@
       "confidence": "low"
     },
     "season": {
-      "spring": 9.1,
-      "summer": 7.9,
-      "autumn": 9.1,
-      "winter": 7.1
+      "spring": 5,
+      "summer": 10,
+      "autumn": 4,
+      "winter": 3
     },
     "bestMonths": [
-      3,
-      4,
-      5,
-      10,
-      11
+      6
     ],
-    "bestSeason": "Spring & Autumn",
+    "bestSeason": "Summer",
     "seasonMetadata": {
       "method": "manual",
       "modelVersion": "season-model-v1",
       "confidence": "low",
-      "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+      "basis": "Iris festival peaks in early to mid June; the garden is free and open year-round but the draw is the June bloom. Replaces template-style foliage-led vector; low confidence for the off-season values."
     },
     "status": "published",
     "addedAt": "2026-12-18",
@@ -295307,6 +295445,12 @@
           "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
           "title": "Japanese Wikipedia: 堀切菖蒲園",
           "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.gotokyo.org/en/spot/860/",
+          "title": "GO TOKYO: Horikiri Iris Garden (irises peak early to mid June, festival)",
+          "accessedAt": "2026-12-19"
         }
       ],
       "fieldSources": {
@@ -295378,7 +295522,15 @@
             "accessedAt": "2026-12-18"
           }
         ]
-      }
+      },
+      "changes": [
+        {
+          "changedAt": "2026-12-19",
+          "changedBy": "Meguruto editorial",
+          "summary": "Jev audit follow-up: season and bestMonths now follow the June iris peak instead of autumn foliage; reviewer sign-off pending.",
+          "method": "assisted"
+        }
+      ]
     },
     "scoreMetadata": {
       "state": "estimated",

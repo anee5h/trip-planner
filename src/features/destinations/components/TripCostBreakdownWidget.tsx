@@ -1,3 +1,4 @@
+import { BudgetPlacement } from "./BudgetPlacement";
 import { classifyPlanBudgetFit } from "@/shared/services/budget/budgetConstraint";
 import { useState, useMemo } from "react";
 import type {
@@ -52,6 +53,8 @@ import type { BudgetTier } from "@/shared/types/planner";
 import { exploreSearchOf } from "@/features/destinations/destinationSearchParams";
 
 export interface TripCostBreakdownWidgetProps {
+  pendingSelection?: boolean;
+  budgetHost?: HTMLDivElement | null;
   destination: Destination;
   locale: "en" | "ja";
   partySize?: number;
@@ -102,6 +105,8 @@ export function getAlternativeAdmissionSelection(
 }
 
 export function TripCostBreakdownWidget({
+  pendingSelection,
+  budgetHost,
   destination,
   locale,
   partySize = 2,
@@ -741,8 +746,28 @@ export function TripCostBreakdownWidget({
     }
   };
 
+  const displayBudget = (content: React.ReactElement) => (
+    <BudgetPlacement host={budgetHost}>{content}</BudgetPlacement>
+  );
+  if (pendingSelection) {
+    return displayBudget(
+      <p className="rounded-card bg-muted p-5 text-sm">
+        {t("destination.stops.generate")}
+      </p>,
+    );
+  }
+  const partyCosts = [
+    [t("planner.budgetEstimate.originTravel"), originTransportRange],
+    [t("planner.budgetEstimate.localTransport"), localTransportRange],
+    [t("planner.budgetEstimate.admissionTickets"), admissionRange],
+    [t("planner.budgetEstimate.meals"), mealsRange],
+    [
+      t("planner.budgetEstimate.accommodation"),
+      hasAccommodationAllowance ? accommodationRange : undefined,
+    ],
+  ] as const;
   if (showCompactUnavailableCost) {
-    return (
+    return displayBudget(
       <Card
         data-testid="trip-cost-breakdown"
         data-cost-state="unavailable-compact"
@@ -764,11 +789,11 @@ export function TripCostBreakdownWidget({
             </span>
           </div>
         </CardContent>
-      </Card>
+      </Card>,
     );
   }
 
-  return (
+  return displayBudget(
     <Card
       data-testid="trip-cost-breakdown"
       className="min-w-0 rounded-card border-0 shadow-none bg-slate-100 dark:bg-slate-900"
@@ -802,7 +827,7 @@ export function TripCostBreakdownWidget({
                 />
               )}
             </div>
-            <p className="text-xs text-slate-500 dark:text-slate-300">
+            <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
               {planBudgetState && budget != null && (
                 <span
                   data-testid="plan-budget-fit"
@@ -824,12 +849,12 @@ export function TripCostBreakdownWidget({
             className="flex w-full flex-col items-stretch gap-2 self-stretch sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3"
           >
             <div className="text-left">
-              <div className="text-xs text-slate-500 font-semibold uppercase">
+              <div className="text-sm text-slate-600 dark:text-slate-300 font-medium">
                 {locale === "ja" ? "概算合計" : "Est. Range"}
               </div>
               <div
                 data-testid="trip-cost-total"
-                className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white"
+                className="text-2xl sm:text-3xl font-bold tracking-tight tabular-nums text-slate-900 dark:text-white"
               >
                 {partialHeadline ||
                 adjustedPartialPlanLabel ||
@@ -885,41 +910,33 @@ export function TripCostBreakdownWidget({
           </div>
         </div>
 
-        {!isExpanded &&
-          (originTransportRange || localTransportRange || admissionRange) && (
-            <dl
-              data-testid="party-cost-components"
-              className="space-y-1 text-sm"
-            >
-              <dt className="font-semibold">
-                {t("planner.budgetEstimate.partyCosts", { count: partySize })}
-                {budgetTier && ` · ${t(`home.budgets.${budgetTier}`)}`}
-              </dt>
-              <dd>
-                {originTransportRange && (
-                  <p>
-                    {t("planner.budgetEstimate.originTravel")} ·{" "}
-                    {formatLocalizedJPYRange(originTransportRange, locale)}
-                  </p>
-                )}
-                {localTransportRange && (
-                  <p>
-                    {t("planner.budgetEstimate.localTransport")} ·{" "}
-                    {formatLocalizedJPYRange(localTransportRange, locale)}
-                  </p>
-                )}
-                {admissionRange && (
-                  <p>
-                    {t("planner.budgetEstimate.admissionTickets")} ·{" "}
-                    {formatLocalizedJPYRange(admissionRange, locale)}
-                  </p>
-                )}
-                {admissionPricingNote && admissionRange && (
-                  <p className="text-xs">{admissionPricingNote}</p>
-                )}
-              </dd>
-            </dl>
-          )}
+        {!isExpanded && partyCosts.some(([, range]) => range) && (
+          <dl data-testid="party-cost-components" className="space-y-1 text-sm">
+            <dt className="font-semibold">
+              {t("planner.budgetEstimate.partyCosts", { count: partySize })}
+              {budgetTier && ` · ${t(`home.budgets.${budgetTier}`)}`}
+            </dt>
+            <dd className="divide-y divide-slate-200 dark:divide-slate-700">
+              {partyCosts.map(
+                ([label, range]) =>
+                  range && (
+                    <p
+                      key={label}
+                      className="flex flex-wrap justify-between gap-x-3 py-2"
+                    >
+                      <span>{label}</span>
+                      <span className="font-medium tabular-nums">
+                        {formatLocalizedJPYRange(range, locale)}
+                      </span>
+                    </p>
+                  ),
+              )}
+              {admissionPricingNote && admissionRange && (
+                <p className="text-xs">{admissionPricingNote}</p>
+              )}
+            </dd>
+          </dl>
+        )}
         <details key={destination.id} className="text-sm">
           <summary className="cursor-pointer py-2 font-semibold">
             {t("planner.budgetEstimate.optionalSpending")}
@@ -1470,6 +1487,6 @@ export function TripCostBreakdownWidget({
           </div>
         )}
       </CardContent>
-    </Card>
+    </Card>,
   );
 }

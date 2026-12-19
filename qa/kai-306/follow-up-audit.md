@@ -3881,12 +3881,65 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `(whole destination record)`.
 
-## 48. Remove hash-era template season vectors from 94 in_review records (batch 1)
+## 48. Move Hino visitor addresses into the destination catalogue
+
+- Date: 2026-12-19.
+- Reason: Review of PR #809 found the five Hino visitor street addresses hard-coded in DestinationAddress.tsx without catalogue provenance. Each record now carries location.address (EN) and location.addressJa (JA), an official source in editorial.sources and editorial.fieldSources.location, and a dated changes entry; record-level checkedAt/reviewedAt/reviewedBy stay at the 2026-08-02 editorial state because only the address was re-verified. The address component reads only destination.location.
+- Related PR: [PR #809](https://github.com/anee5h/trip-planner/pull/809) (Open).
+- Canonical SHA-256: `9198d859def3` → `14fe9011d982`.
+- Revert: no.
+
+- Source (2026-12-19): [https://www.takahatafudoson.or.jp/?page_id=28](https://www.takahatafudoson.or.jp/?page_id=28).
+- Source (2026-12-19): [https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html](https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html).
+- Source (2026-12-19): [https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html](https://www.city.hino.lg.jp/shisetsu/bunka/kanko/1015988.html).
+- Source (2026-12-19): [https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html](https://www.city.hino.lg.jp/shisetsu/bunka/shinsengumi/1005887.html).
+- Source (2026-12-19): [https://www.keio-mogusaen.jp/guide/](https://www.keio-mogusaen.jp/guide/).
+
+### takahata-fudoson
+
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
+
+### tama-zoological-park
+
+- Changed paths: `editorial.sources`, `editorial.fieldSources.location`, `editorial.changes`, `location`.
+
+### keio-rail-land
+
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
+
+### hijikata-toshizo-museum
+
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
+
+### keio-mogusaen
+
+- Changed paths: `editorial.sources`, `editorial.changes`, `editorial.fieldSources.location`, `location`.
+
+## 49. Correct season vectors for Horikiri Iris Garden and Rakuten Mobile Park Miyagi
+
+- Date: 2026-12-19.
+- Reason: A read-only audit that asked TypeSafe's Jev model to score seasonal fit from each place's text flagged these two records, and a manual check against sources confirmed the catalogue was wrong. Horikiri Iris Garden scored autumn 9.1 and winter 7.1 although the iris festival peaks in early to mid June, so the vector now peaks in summer with bestMonths [6]. Rakuten Mobile Park Miyagi scored winter 9.1 although professional baseball plays from late March to October with no games from November to January, so winter drops to 2 and bestMonths becomes April to October. Both vectors are marked manual with low confidence because off-season values remain editorial estimates. Only these two records were changed; other Jev flags were left alone as ambiguous or false positives. checkedAt is left at each record's last full check (Horikiri 2026-12-18, Rakuten 2026-08-11) because only the season fields were re-checked, and the source access dates are recorded on the sources.
+- Related PR: Jev season-fit corrections (Open).
+- Canonical SHA-256: `14fe9011d982` → `351a7035a675`.
+- Revert: no.
+
+- Source (2026-12-19): [https://www.gotokyo.org/en/spot/860/](https://www.gotokyo.org/en/spot/860/).
+- Source (2026-12-19): [https://watabi.org/en/articles/japan-baseball-guide](https://watabi.org/en/articles/japan-baseball-guide).
+
+### horikiri-irish-garden
+
+- Changed paths: `season.spring`, `season.summer`, `season.autumn`, `season.winter`, `bestMonths`, `bestSeason`, `seasonMetadata.basis`, `editorial.sources`, `editorial.changes`.
+
+### rakuten-mobile-park-miyagi
+
+- Changed paths: `season.spring`, `season.summer`, `season.autumn`, `season.winter`, `bestMonths`, `editorial.sources`, `editorial.changes`, `bestSeason`, `seasonMetadata`.
+
+## 50. Remove hash-era template season vectors from 94 in_review records (batch 1)
 
 - Date: 2026-12-19.
 - Reason: These 94 in_review records carried fractional season values with no seasonMetadata and the default bestMonths, the signature of the hash-era template that season-model-v1 was meant to neutralize. They had no source, and a Jev season-fit audit showed they disagree with place text. Their season, bestMonths and bestSeason are removed and seasonMetadata is set to method unknown, so ranking treats season as neutral and the Explore season filter lists them as season unknown. The remaining 132 template records (published and verified) are left for later batches.
-- Related PR: Season cleanup batch 1 (Open).
-- Canonical SHA-256: `9198d859def3` → `1f2bfe16aa25`.
+- Related PR: [PR #810](https://github.com/anee5h/trip-planner/pull/810) (Open).
+- Canonical SHA-256: `351a7035a675` → `c0efa1c9c9b4`.
 - Revert: no.
 
 - Sources: none.
