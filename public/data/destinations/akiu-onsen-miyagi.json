@@ -160,5 +160,17 @@
     "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "descriptionJa": "仙台から車で約30分の場所にある、6世紀の欽明天皇の時代から親しまれてきたと伝わる日本有数の古湯です。名取川渓谷沿いに上質な旅館が立ち並び、近くの秋保大滝や磊々峡の景観も見どころです。",
+  "content": {
+    "ja": {
+      "description": "仙台から車で約30分の場所にある、6世紀の欽明天皇の時代から親しまれてきたと伝わる日本有数の古湯です。名取川渓谷沿いに上質な旅館が立ち並び、近くの秋保大滝や磊々峡の景観も見どころです。",
+      "highlights": [
+        "仙台近郊の代表的な温泉地",
+        "落差55mの秋保大滝",
+        "磊々峡の渓谷歩道",
+        "皇室ゆかりの歴史ある湯"
+      ]
+    }
   }
 }

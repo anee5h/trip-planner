@@ -138,5 +138,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "北海道のオホーツク海沿岸に位置する街で、冬の流氷砕氷船「ガリンコ号」や博物館網走監獄で知られています。",
+  "content": {
+    "ja": {
+      "description": "北海道のオホーツク海沿岸に位置する街で、冬の流氷砕氷船「ガリンコ号」や博物館網走監獄で知られています。",
+      "highlights": [
+        "オホーツク海の流氷砕氷船",
+        "博物館網走監獄",
+        "沿岸部の地域文化とグルメ"
+      ]
+    }
   }
 }

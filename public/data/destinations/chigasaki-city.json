@@ -44,7 +44,7 @@
   "transportOptions": {
     "train": 50
   },
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "status": "published",
   "travelEstimate": {
@@ -109,9 +109,9 @@
         "Eboshi Rock Coastal Views",
         "Shonan Surf Culture"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "茅ヶ崎市",
@@ -121,9 +121,9 @@
         "烏帽子岩のモニュメントと海景観",
         "湘南サーフィン文化"
       ],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "ratingMetadata": {
@@ -131,10 +131,10 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Kanagawa:chigasaki",
   "imageMetadata": {
     "source": "Wikimedia Commons",

@@ -184,5 +184,16 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kumamoto",
   "wikipediaPageId": 6793346,
-  "wikidataId": "Q199889"
+  "wikidataId": "Q199889",
+  "descriptionJa": "壮麗な熊本城と水前寺成趣園を擁する、歴史ある城下町・中心都市です。",
+  "content": {
+    "ja": {
+      "description": "壮麗な熊本城と水前寺成趣園を擁する、歴史ある城下町・中心都市です。",
+      "highlights": [
+        "壮麗な石垣と天守の熊本城",
+        "水前寺成趣園の日本庭園",
+        "城下町の歴史文化とグルメ"
+      ]
+    }
+  }
 }

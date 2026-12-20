@@ -133,5 +133,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "瀬戸内海に浮かぶ世界的な現代アートの島。草間彌生のカボチャ作品や安藤忠雄の建築、地中美術館が集まります。",
+  "content": {
+    "ja": {
+      "description": "瀬戸内海に浮かぶ世界的な現代アートの島。草間彌生のカボチャ作品や安藤忠雄の建築、地中美術館が集まります。",
+      "highlights": [
+        "草間彌生の象徴的なカボチャの野外彫刻",
+        "安藤忠雄設計の地中美術館と建築群",
+        "瀬戸内海の風景に溶け込む現代アート"
+      ]
+    }
   }
 }

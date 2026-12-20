@@ -47,7 +47,7 @@
   },
   "highlights": ["Gundam Statue", "Odaiba Seaside Park", "Rainbow Bridge View"],
   "description": "A high-tech entertainment hub on an artificial island in Tokyo Bay, featuring shopping malls, beaches, and a giant Gundam.",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "imageMetadata": {
@@ -74,7 +74,7 @@
     "max": 4
   },
   "officialWebsite": "https://tokyo-odaiba.net/",
-  "businessHours": "09:00 - 17:00 (Daily)",
+  "businessHours": "Individual venue hours vary.",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -127,17 +127,21 @@
         "Odaiba Seaside Park",
         "Rainbow Bridge View"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "お台場",
       "description": "Odaibaは東京都にある人気の高い観光スポットです。固有の魅力と充実した見どころが揃い、充実した行程を彩ります。",
-      "highlights": ["お台場の名所", "公園散策"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "迫力満点の実物大ガンダム立像",
+        "東京湾の海風を感じるお台場海浜公園",
+        "レインボーブリッジを望むベイエリアの夜景"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "ratingMetadata": {
@@ -145,10 +149,10 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Tokyo:koto",
   "seasonMetadata": {
     "method": "model",

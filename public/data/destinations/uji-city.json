@@ -100,17 +100,16 @@
       ]
     }
   },
-  "notesJa": "【見どころ】Uji Cityは近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
+  "notesJa": "【見どころ】宇治市は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】専用駐車場は無いため、公共交通機関をご利用ください。",
-  "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "ratingsSchemaVersion": 2,
   "nameJa": "宇治市",
   "content": {
     "en": {
       "name": "Uji City",
-      "description": "Historic green tea capital south of Kyoto, featuring UNESCO World Heritage Byodoin Temple (10-yen coin temple).",
-      "highlights": []
+      "description": "Historic green tea capital south of Kyoto, featuring UNESCO World Heritage Byodoin Temple (10-yen coin temple)."
     },
     "ja": {
       "name": "宇治市",

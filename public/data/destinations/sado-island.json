@@ -154,5 +154,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "西三川砂金山と相川鶴子金銀山から成る、ユネスコ世界遺産の連続資産。非機械化時代の採掘・精錬景観が良好な状態で保存されています。",
+  "content": {
+    "ja": {
+      "description": "西三川砂金山と相川鶴子金銀山から成る、ユネスコ世界遺産の連続資産。非機械化時代の採掘・精錬景観が良好な状態で保存されています。",
+      "highlights": [
+        "西三川砂金山の歴史景観",
+        "相川金銀山エリアの遺構",
+        "鶴子銀山の採掘跡"
+      ]
+    }
   }
 }

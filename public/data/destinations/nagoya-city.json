@@ -156,5 +156,17 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "中部地方の経済・文化の中枢都市で、歴史ある城郭や世界水準の鉄道遺産、個性豊かな地域グルメで知られています。",
+  "content": {
+    "ja": {
+      "description": "中部地方の経済・文化の中枢都市で、歴史ある城郭や世界水準の鉄道遺産、個性豊かな地域グルメで知られています。",
+      "highlights": [
+        "金のしゃちほこで名高い名古屋城",
+        "歴史ある熱田神宮",
+        "リニア・鉄道館の車両展示",
+        "活気あふれる大須商店街"
+      ]
+    }
   }
 }

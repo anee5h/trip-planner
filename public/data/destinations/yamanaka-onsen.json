@@ -110,5 +110,16 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "descriptionJa": "松尾芭蕉にも愛された加賀温泉郷最古の湯。アーチ状のこおろぎ橋の下に渓流と露天風呂が広がる風情ある温泉地です。",
+  "content": {
+    "ja": {
+      "description": "松尾芭蕉にも愛された加賀温泉郷最古の湯。アーチ状のこおろぎ橋の下に渓流と露天風呂が広がる風情ある温泉地です。",
+      "highlights": [
+        "渓流沿いに湯気が立つ開放的な露天風呂",
+        "美しいアーチを描くこおろぎ橋",
+        "湯の街の風情が漂う茶屋通り"
+      ]
+    }
   }
 }

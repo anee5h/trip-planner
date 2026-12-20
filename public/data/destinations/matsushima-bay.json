@@ -168,5 +168,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "穏やかな海に松を茂らせた260余りの島々が浮かぶ、日本三景の一つとして知られる景勝地です。",
+  "content": {
+    "ja": {
+      "description": "穏やかな海に松を茂らせた260余りの島々が浮かぶ、日本三景の一つとして知られる景勝地です。",
+      "highlights": [
+        "日本三景に数えられる多島美",
+        "260余りの松を戴く島々",
+        "穏やかな内湾の海景"
+      ]
+    }
   }
 }

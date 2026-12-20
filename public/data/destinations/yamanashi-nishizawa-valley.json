@@ -120,5 +120,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "七ツ釜五段の滝や手付かずの森の遊歩道、癒やしの森林セラピーロードが魅力の壮大な渓谷です。",
+  "content": {
+    "ja": {
+      "description": "七ツ釜五段の滝や手付かずの森の遊歩道、癒やしの森林セラピーロードが魅力の壮大な渓谷です。",
+      "highlights": [
+        "五段に落ちる七ツ釜五段の滝",
+        "渓流に架かる西沢渓谷の吊り橋",
+        "巨岩・こぶとり岩の奇景",
+        "深い森をたどる渓谷の遊歩道"
+      ]
+    }
   }
 }

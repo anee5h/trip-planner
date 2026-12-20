@@ -12,7 +12,7 @@
         "One of the world's most accessible craters",
         "Dramatic volcanic landscape & gas plumes"
       ],
-      "openingHours": "09:00–17:00 (Crater access varies by volcanic activity)"
+      "openingHours": "Facility hours: 09:00–17:00 (Crater access varies by volcanic activity)"
     },
     "ja": {
       "name": "阿蘇中岳火口",
@@ -22,7 +22,7 @@
         "世界有数のアクセス可能な活火口",
         "迫力の噴煙と火山ガスの景観"
       ],
-      "openingHours": "09:00～17:00（火口見学は火山活動により変動あり）"
+      "openingHours": "施設営業時間：09:00～17:00（火口見学は火山活動により変動あり）"
     }
   },
   "prefecture": "Kumamoto",
@@ -144,7 +144,7 @@
   },
   "officialWebsite": "https://www.aso.ne.jp/",
   "municipalityId": "Kumamoto:aso",
-  "openingHoursJa": "09:00～17:00（火口見学は火山活動により変動あり）",
+  "openingHoursJa": "施設営業時間：09:00～17:00（火口見学は火山活動により変動あり）",
   "notesJa": "火山ガス濃度により火口見学が突然中止になることがあります。",
   "transportMetadata": {
     "method": "legacy-fallback",

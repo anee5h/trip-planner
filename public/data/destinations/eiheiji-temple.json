@@ -120,5 +120,16 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "descriptionJa": "永平寺の山中の杉林に佇む曹洞宗の大本山。70以上の諸堂が屋根付きの回廊で結ばれた荘厳な禅道場です。",
+  "content": {
+    "ja": {
+      "description": "永平寺の山中の杉林に佇む曹洞宗の大本山。70以上の諸堂が屋根付きの回廊で結ばれた荘厳な禅道場です。",
+      "highlights": [
+        "70以上の堂宇を結ぶ荘厳な回廊",
+        "僧侶の案内で巡る法堂などの参拝",
+        "700年以上続く禅宗建築の佇まい"
+      ]
+    }
   }
 }

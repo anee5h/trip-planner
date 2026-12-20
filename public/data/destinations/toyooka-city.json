@@ -100,12 +100,11 @@
   "notesJa": "【見どころ】豊岡は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
-  "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "content": {
     "en": {
       "name": "Toyooka City",
-      "description": "A northern Hyogo city known for Kinosaki Onsen, the San'in coast, and the reintroduction of Oriental storks.",
-      "highlights": []
+      "description": "A northern Hyogo city known for Kinosaki Onsen, the San'in coast, and the reintroduction of Oriental storks."
     },
     "ja": {
       "name": "豊岡市",

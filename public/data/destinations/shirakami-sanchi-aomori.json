@@ -175,5 +175,16 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Shirakami-Sanchi",
   "wikipediaPageId": 422277,
-  "wikidataId": "Q501638"
+  "wikidataId": "Q501638",
+  "descriptionJa": "1993年に世界遺産に登録された広さ13万haのブナ原生林。青森県と秋田県にまたがり、東アジア最大級の原生林が広がります。",
+  "content": {
+    "ja": {
+      "description": "1993年に世界遺産に登録された広さ13万haのブナ原生林。青森県と秋田県にまたがり、東アジア最大級の原生林が広がります。",
+      "highlights": [
+        "東アジア最大級のブナ原生林の生態系",
+        "暗門の滝や十二湖などの多彩な自然景観",
+        "1993年登録のユネスコ世界自然遺産"
+      ]
+    }
+  }
 }

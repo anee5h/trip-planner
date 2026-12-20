@@ -114,5 +114,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "岐阜県の北アルプス山麓に広がる奥飛騨。温泉やロープウェイ、雄大な山岳風景が揃い、約8時間の日帰り旅にもおすすめのエリアです。",
+  "content": {
+    "ja": {
+      "description": "岐阜県の北アルプス山麓に広がる奥飛騨。温泉やロープウェイ、雄大な山岳風景が揃い、約8時間の日帰り旅にもおすすめのエリアです。",
+      "highlights": [
+        "山間に点在する名湯の温泉体験",
+        "ロープウェイから望む北アルプス",
+        "飛騨の郷土料理と自然景観"
+      ]
+    }
   }
 }

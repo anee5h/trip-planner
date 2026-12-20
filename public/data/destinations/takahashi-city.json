@@ -121,5 +121,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "日本唯一現存する山城天守・備中松山城を擁する岡山県の城下町です。",
+  "content": {
+    "ja": {
+      "description": "日本唯一現存する山城天守・備中松山城を擁する岡山県の城下町です。",
+      "highlights": [
+        "現存する唯一の山城天守・備中松山城",
+        "歴史情緒が残る高梁の城下町",
+        "山上から望む雄大な眺望"
+      ]
+    }
   }
 }

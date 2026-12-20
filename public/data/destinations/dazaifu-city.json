@@ -192,5 +192,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "学問の神様を祀る太宰府天満宮を擁する、古代の政庁が置かれた歴史ある街です。",
+  "content": {
+    "ja": {
+      "description": "学問の神様を祀る太宰府天満宮を擁する、古代の政庁が置かれた歴史ある街です。",
+      "highlights": [
+        "学問の神様を祀る太宰府天満宮",
+        "古代政庁に由来する歴史的街並み",
+        "地域の文化とご当地グルメ"
+      ]
+    }
   }
 }

@@ -140,5 +140,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "現存木造天守の高知城や桂浜、活気あるひろめ市場を擁する太平洋沿岸の都市です。",
+  "content": {
+    "ja": {
+      "description": "現存木造天守の高知城や桂浜、活気あるひろめ市場を擁する太平洋沿岸の都市です。",
+      "highlights": [
+        "現存天守を持つ高知城",
+        "太平洋を望む桂浜",
+        "郷土料理が集うひろめ市場"
+      ]
+    }
   }
 }

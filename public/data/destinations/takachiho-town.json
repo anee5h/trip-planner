@@ -163,5 +163,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "神秘的な柱状節理の高千穂峡や貸しボート、天岩戸神社など、日本神話が息づく宮崎県北部の渓谷の町です。",
+  "content": {
+    "ja": {
+      "description": "神秘的な柱状節理の高千穂峡や貸しボート、天岩戸神社など、日本神話が息づく宮崎県北部の渓谷の町です。",
+      "highlights": [
+        "柱状節理が連なる高千穂峡とボート体験",
+        "天岩戸伝説を伝える天岩戸神社",
+        "神話と豊かな渓谷美が織りなす風土"
+      ]
+    }
   }
 }

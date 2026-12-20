@@ -134,5 +134,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "白川村の荻町は、ユネスコ世界遺産「白川郷・五箇山の合掌造り集落」を構成する集落の一つで、急勾配の合掌造り家屋で知られています。",
+  "content": {
+    "ja": {
+      "description": "白川村の荻町は、ユネスコ世界遺産「白川郷・五箇山の合掌造り集落」を構成する集落の一つで、急勾配の合掌造り家屋で知られています。",
+      "highlights": [
+        "世界遺産を構成する荻町合掌造り集落",
+        "集落を一望する城山展望台",
+        "伝統的な合掌造りの和田家"
+      ]
+    }
   }
 }

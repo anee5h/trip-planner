@@ -128,5 +128,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "深い森の渓谷と歴史ある「かずら橋」で知られる四国の秘境・祖谷渓です。各施設は季節ごとに営業時間が異なるため事前確認がおすすめです。",
+  "content": {
+    "ja": {
+      "description": "深い森の渓谷と歴史ある「かずら橋」で知られる四国の秘境・祖谷渓です。各施設は季節ごとに営業時間が異なるため事前確認がおすすめです。",
+      "highlights": [
+        "深い森林に包まれた秘境の渓谷美",
+        "歴史ある山間のかずら橋",
+        "四季折々に表情を変える峡谷風景"
+      ]
+    }
   }
 }

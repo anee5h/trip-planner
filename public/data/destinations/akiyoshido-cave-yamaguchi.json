@@ -134,5 +134,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "山口県美祢市の秋吉台カルスト台地の南端に位置する日本最大級の鍾乳洞です。確認されている総延長は10km以上に及び、一般公開されている約1kmのコースでは壮大な地下空間を体感できます。",
+  "content": {
+    "ja": {
+      "description": "山口県美祢市の秋吉台カルスト台地の南端に位置する日本最大級の鍾乳洞です。確認されている総延長は10km以上に及び、一般公開されている約1kmのコースでは壮大な地下空間を体感できます。",
+      "highlights": [
+        "総延長10km超の日本最大級の鍾乳洞",
+        "約1kmの一般公開コース",
+        "秋吉台カルスト台地の地下空間"
+      ]
+    }
   }
 }

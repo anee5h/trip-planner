@@ -130,5 +130,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "日本最古の神社の一つとされる出雲大社は、神楽殿に掛かる重さ約5.2トンの大しめ縄や、縁結びの神様として広く知られています。",
+  "content": {
+    "ja": {
+      "description": "日本最古の神社の一つとされる出雲大社は、神楽殿に掛かる重さ約5.2トンの大しめ縄や、縁結びの神様として広く知られています。",
+      "highlights": [
+        "神楽殿の重さ約5.2トンの大しめ縄",
+        "縁結びの神として知られる歴史ある信仰",
+        "日本最古級の神社建築と境内の趣"
+      ]
+    }
   }
 }

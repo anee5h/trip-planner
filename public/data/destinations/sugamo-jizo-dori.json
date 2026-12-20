@@ -9,17 +9,21 @@
       "description": "Affectionately known as 'Harajuku for Grandmas', this lively 800-meter shopping street is famous for Togenuki Jizo temple and red lucky underwear shops. It features traditional senbei rice crackers and warm local hospitality.",
       "highlights": ["Culture", "Shopping", "Food"],
       "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Commercial district paid parking garages available nearby.",
-      "openingHours": "10:00 - 20:00"
+      "openingHours": "Facility hours: 10:00 - 20:00"
     },
     "ja": {
       "name": "巣鴨地蔵通り商店街",
       "description": "「おばあちゃんの原宿」の愛称で親しまれるとげぬき地蔵尊の門前商店街です。名物の赤パンツや手焼き煎餅店が立ち並び、賑やかで温かな下町情緒を満喫できます。",
-      "highlights": ["巣鴨地蔵通り商店街の名所"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "とげぬき地蔵で賑わう全長800mの商店街",
+        "縁起物の赤い下着や老舗の煎餅屋",
+        "下町の温かな人情と活気ある雰囲気"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "10:00 - 20:00（店舗により異なる）"
+      "openingHours": "施設営業時間：10:00 - 20:00（店舗により異なる）"
     }
   },
   "prefecture": "Tokyo",
@@ -76,7 +80,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Commercial district paid parking garages available nearby.",
   "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
   "schemaVersion": 2,
@@ -134,10 +138,10 @@
     "attribution": "Charlie fong",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugamo_Jizodori_Sh%C5%8Dtengai.jpg"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "10:00 - 20:00",
-  "openingHoursJa": "10:00 - 20:00（店舗により異なる）",
+  "openingHours": "Facility hours: 10:00 - 20:00",
+  "openingHoursJa": "施設営業時間：10:00 - 20:00（店舗により異なる）",
   "municipalityId": "Tokyo:toshima",
   "transportMetadata": {
     "method": "legacy-fallback",

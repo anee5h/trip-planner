@@ -47,11 +47,11 @@
       "name": "ノリタケの森",
       "description": "名古屋駅近くの旧ノリタケ製陶所跡地に整備された都会の緑地。ノリタケミュージアムやクラフトセンター、庭園の散策路があります。",
       "highlights": [
-        "ノリタケミュージアムとクラフト体験",
-        "旧工場跡地の庭園散策",
-        "名古屋駅から徒歩圏"
+        "ノリタケミュージアムとクラフト実演",
+        "旧陶磁器工場跡地に広がる緑の園路",
+        "名古屋駅から徒歩圏の好アクセス"
       ],
-      "notes": "庭園とミュージアムは一つの散策として楽しめます。庭園は無料、ミュージアムは有料です。隣接するイオンモールNagoya Noritake Gardenと同じ敷地です。",
+      "notes": "庭園とミュージアムは一つの散策として楽しめます。庭園は無料、ミュージアムは有料です。隣接する隣接するイオンモールと同じ敷地です。",
       "reservation": "予約・入場条件は変更される場合があるため、訪問前に公式案内をご確認ください。",
       "parking": "可能な限り公共交通機関をご利用ください。駐車場の条件は公式案内をご確認ください。",
       "openingHours": "開館時間・休館日は変更される場合があるため、訪問前に公式案内をご確認ください。"
@@ -114,7 +114,7 @@
   "reservation": "Check the official visitor guidance for current reservation and admission rules.",
   "parking": "Use public transport where possible; check the official visitor guidance for current parking conditions.",
   "notes": "The garden and museum are one coherent outing; admission to the garden is free with paid museum entry. The adjacent AEON Mall Nagoya Noritake Garden shares the site.",
-  "notesJa": "庭園とミュージアムは一つの散策として楽しめます。庭園は無料、ミュージアムは有料です。隣接するイオンモールNagoya Noritake Gardenと同じ敷地です。",
+  "notesJa": "庭園とミュージアムは一つの散策として楽しめます。庭園は無料、ミュージアムは有料です。隣接する隣接するイオンモールと同じ敷地です。",
   "status": "verified",
   "travelEstimate": {
     "confidence": "beta"

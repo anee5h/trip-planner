@@ -88,7 +88,7 @@
     "max": 12
   },
   "officialWebsite": "https://www.kanazawa-kankoukyoukai.or.jp/",
-  "businessHours": "09:00 - 17:00 (Daily)",
+  "businessHours": "Individual venue hours vary.",
   "seasonMetadata": {
     "method": "unknown",
     "modelVersion": "season-model-v1",
@@ -150,5 +150,16 @@
     "kind": "unavailable",
     "reason": "other"
   },
-  "municipalityId": "Ishikawa:kanazawa"
+  "municipalityId": "Ishikawa:kanazawa",
+  "descriptionJa": "石川県の県庁所在地として中部地方に位置する都市です。2018年1月1日時点の推計人口は466,029人（203,271世帯）、人口密度は1平方キロメートルあたり990人です。",
+  "content": {
+    "ja": {
+      "description": "石川県の県庁所在地として中部地方に位置する都市です。2018年1月1日時点の推計人口は466,029人（203,271世帯）、人口密度は1平方キロメートルあたり990人です。",
+      "highlights": [
+        "石川県の県庁所在地としての都市拠点",
+        "地域の特産品と豊かな文化",
+        "アクティブに巡れる市街地エリア"
+      ]
+    }
+  }
 }

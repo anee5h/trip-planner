@@ -136,7 +136,7 @@
       ]
     }
   },
-  "notesJa": "【見どころ】Hikone Castle (National Treasure)は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
+  "notesJa": "【見どころ】彦根城（国宝）は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
   "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
@@ -178,5 +178,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "1622年に完成した彦根城は、現存天守を持つ5つの国宝城郭の一つです。琵琶湖を望み、往時の姿を残す櫓や玄宮園などの見どころがそろいます。",
+  "content": {
+    "ja": {
+      "description": "1622年に完成した彦根城は、現存天守を持つ5つの国宝城郭の一つです。琵琶湖を望み、往時の姿を残す櫓や玄宮園などの見どころがそろいます。",
+      "highlights": [
+        "1622年完成の現存三重天守",
+        "重要文化財の天秤櫓",
+        "大名庭園の玄宮園",
+        "人気マスコット「ひこにゃん」の登場"
+      ]
+    }
   }
 }

@@ -52,7 +52,7 @@
   "bestSeason": "Autumn",
   "weatherDependence": "low",
   "tags": ["Stone Steps", "Slopes", "Onsen", "Lanterns"],
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "status": "published",
@@ -115,17 +115,22 @@
         "Kogane-no-yu (Golden Water) Baths",
         "Kajika Bridge"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Facility hours: 09:00 - 17:00"
     },
     "ja": {
       "name": "伊香保温泉",
       "description": "Ikaho Onsenは群馬県の歴史と伝統文化を今に伝える歴史的スポットです。由緒ある建築と静寂な境内が訪れる人々を魅了します。",
-      "highlights": ["365散策", "神社散策", "-no-yu散策", "伊香保温泉の名所"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "365段続く名物の石段街",
+        "石段の頂に鎮座する伊香保神社",
+        "鉄分を含む茶褐色の「黄金の湯」",
+        "渓流沿いの河鹿橋"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "施設営業時間：09:00 - 17:00"
     }
   },
   "ratingMetadata": {
@@ -133,10 +138,10 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Facility hours: 09:00 - 17:00",
+  "openingHoursJa": "施設営業時間：09:00 - 17:00",
   "municipalityId": "Gunma:shibukawa",
   "imageMetadata": {
     "source": "Wikimedia Commons",

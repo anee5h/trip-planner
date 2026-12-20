@@ -128,5 +128,16 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.nagoyajo.city.nagoya.jp/",
     "verifiedAt": "2026-09-05"
+  },
+  "descriptionJa": "復元された豪華な本丸御殿と大天守に輝く金のしゃちほこで知られる、名古屋の象徴的な城です。",
+  "content": {
+    "ja": {
+      "description": "復元された豪華な本丸御殿と大天守に輝く金のしゃちほこで知られる、名古屋の象徴的な城です。",
+      "highlights": [
+        "絢爛豪華に復元された本丸御殿",
+        "大天守を飾るシンボル・金のしゃちほこ",
+        "城内で楽しめる忍者パフォーマンス"
+      ]
+    }
   }
 }

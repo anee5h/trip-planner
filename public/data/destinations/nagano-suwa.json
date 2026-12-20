@@ -121,5 +121,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "諏訪湖を中心に広がる街で、荘厳な諏訪大社や温泉、酒蔵、そして夏の花火大会で知られています。",
+  "content": {
+    "ja": {
+      "description": "諏訪湖を中心に広がる街で、荘厳な諏訪大社や温泉、酒蔵、そして夏の花火大会で知られています。",
+      "highlights": [
+        "諏訪湖間欠泉センター",
+        "荘厳な佇まいの諏訪大社",
+        "諏訪湖を一望する立石公園",
+        "諏訪湖畔の足湯スポット"
+      ]
+    }
   }
 }

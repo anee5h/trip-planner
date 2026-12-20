@@ -79,7 +79,7 @@
     "nearbyDestinationIds": ["kawagoe-city", "chichibu-city"]
   },
   "weatherDependence": "moderate",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "walkingIntensity": "high",
   "ratingsSchemaVersion": 2,
@@ -132,17 +132,21 @@
         "Omiya Bonsai Village",
         "Musashi Ichinomiya Hikawa Shrine"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "さいたま市",
       "description": "大宮・浦和を中心とする埼玉の県都。世界的な鉄道博物館、大宮盆栽村、武蔵一宮氷川神社、さいたまスーパーアリーナを擁します。",
-      "highlights": ["美術館散策", "さいたま市の名所", "神社散策"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "鉄道の歴史を体感できる鉄道博物館",
+        "世界的に知られる大宮盆栽村",
+        "歴史深い武蔵一宮氷川神社"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "ratingMetadata": {
@@ -150,10 +154,10 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Saitama:saitama",
   "transportMetadata": {
     "method": "legacy-fallback",

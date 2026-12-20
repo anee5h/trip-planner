@@ -135,5 +135,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "9世紀から知られる日本三名泉の一つ。なめらかなアルカリ性の泉質は「美人の湯」として親しまれています。",
+  "content": {
+    "ja": {
+      "description": "9世紀から知られる日本三名泉の一つ。なめらかなアルカリ性の泉質は「美人の湯」として親しまれています。",
+      "highlights": [
+        "日本三名泉の歴史ある温泉",
+        "美人の湯と称されるアルカリ性泉質",
+        "9世紀から続く湯治文化"
+      ]
+    }
   }
 }

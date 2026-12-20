@@ -167,5 +167,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "弘前城と日本有数の桜まつりで知られる、歴史ある城下町です。",
+  "content": {
+    "ja": {
+      "description": "弘前城と日本有数の桜まつりで知られる、歴史ある城下町です。",
+      "highlights": [
+        "歴史を刻む弘前城",
+        "四季の自然が彩る弘前公園",
+        "地域に根付くりんご文化"
+      ]
+    }
   }
 }

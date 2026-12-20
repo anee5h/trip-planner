@@ -30,8 +30,8 @@ describe("Japanese localization coverage guard (KAI-141)", () => {
     const coverage = summarizeJapaneseCoverage(getFullPlaces());
     expect(coverage).toEqual({
       name: 1474,
-      description: 1317,
-      highlights: 1317,
+      description: 1473,
+      highlights: 1473,
     });
   });
 

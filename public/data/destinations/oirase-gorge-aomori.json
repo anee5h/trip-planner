@@ -173,5 +173,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "力強い滝や苔むした岩、鮮やかな紅葉が織りなす、青森県内の全長約14kmの美しい渓流です。",
+  "content": {
+    "ja": {
+      "description": "力強い滝や苔むした岩、鮮やかな紅葉が織りなす、青森県内の全長約14kmの美しい渓流です。",
+      "highlights": [
+        "全長14kmにわたる渓流美",
+        "迫力ある数々の滝と苔むした岩場",
+        "渓谷を鮮やかに彩る秋の紅葉"
+      ]
+    }
   }
 }

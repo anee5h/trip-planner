@@ -144,5 +144,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "1994年に伝統的な木造建築技術で復元された日本初の本格木造天守。1855年築の現存する二の丸御殿も備えています。",
+  "content": {
+    "ja": {
+      "description": "1994年に伝統的な木造建築技術で復元された日本初の本格木造天守。1855年築の現存する二の丸御殿も備えています。",
+      "highlights": [
+        "伝統工法で復元された本格木造天守",
+        "1855年建築の現存・二の丸御殿",
+        "お茶処ならではの掛川茶室",
+        "城の玄関口を飾る大手門"
+      ]
+    }
   }
 }

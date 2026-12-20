@@ -44,7 +44,7 @@
   "transportOptions": {
     "train": 26
   },
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "status": "published",
   "travelEstimate": {
@@ -120,17 +120,21 @@
         "Yagiri Edo River Ferry",
         "Edo River Parklands"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "松戸",
       "description": "江戸川沿いに広がる歴史と自然の街。徳川昭武の邸宅「戸定邸」や「矢切の渡し」、人気のラーメン店が集まります。",
-      "highlights": ["-散策", "松戸の名所", "公園散策"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "江戸時代の邸宅・戸定邸",
+        "江戸川を渡る矢切の渡し",
+        "江戸川沿いの開放的な緑地"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "ratingMetadata": {
@@ -138,10 +142,10 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Chiba:matsudo",
   "imageMetadata": {
     "source": "Wikimedia Commons",

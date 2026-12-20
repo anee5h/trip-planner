@@ -134,5 +134,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "山梨県を代表する人気エリアである富士五湖。富士山の眺望や富士急ハイランド、サイクリングなど多彩な魅力が揃い、8時間程度の日帰り旅にもおすすめのスポットです。",
+  "content": {
+    "ja": {
+      "description": "山梨県を代表する人気エリアである富士五湖。富士山の眺望や富士急ハイランド、サイクリングなど多彩な魅力が揃い、8時間程度の日帰り旅にもおすすめのスポットです。",
+      "highlights": [
+        "富士五湖エリアからの富士山眺望",
+        "富士急ハイランドのアクティビティ",
+        "湖畔でのサイクリング体験"
+      ]
+    }
   }
 }

@@ -165,5 +165,17 @@
     "detail": "Canonical arrival Shin-Aomori Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "descriptionJa": "毎年8月に300万人が訪れるねぶた祭の迫力ある大型灯籠を一年中展示する、青森を象徴する文化施設です。祭りの歴史を伝える没入型の展示が楽しめます。",
+  "content": {
+    "ja": {
+      "description": "毎年8月に300万人が訪れるねぶた祭の迫力ある大型灯籠を一年中展示する、青森を象徴する文化施設です。祭りの歴史を伝える没入型の展示が楽しめます。",
+      "highlights": [
+        "迫力満点の大型ねぶた展示",
+        "ねぶた祭の歴史をたどる展示",
+        "参加型のハネト踊り体験",
+        "青森ベイエリアの好立地"
+      ]
+    }
   }
 }

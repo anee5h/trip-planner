@@ -125,5 +125,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "トヨタ会館や紅葉の香嵐渓で知られる、自動車産業の拠点都市です。",
+  "content": {
+    "ja": {
+      "description": "トヨタ会館や紅葉の香嵐渓で知られる、自動車産業の拠点都市です。",
+      "highlights": [
+        "自動車技術を学ぶトヨタ会館",
+        "紅葉が美しい香嵐渓の渓谷",
+        "産業と自然が調和する街の魅力"
+      ]
+    }
   }
 }

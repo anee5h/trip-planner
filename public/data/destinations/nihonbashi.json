@@ -9,17 +9,21 @@
       "description": "Tokyo's historic commercial zero-mile marker and financial district, famous for centuries-old department stores and traditional artisan shops. The iconic stone bridge has served as Japan's road network origin since 1603.",
       "highlights": ["History", "Culture", "Shopping"],
       "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Commercial district paid parking garages available nearby.",
-      "openingHours": "10:00 - 20:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "日本橋",
       "description": "五街道の起点として日本の道路網の中心を担ってきた歴史と伝統の商業街です。老舗の和菓子店や百貨店、重厚な石造りの日本橋が独特の風情を醸し出しています。",
-      "highlights": ["日本橋の名所"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "1603年からの五街道の起点・日本橋",
+        "老舗百貨店と伝統ある職人技の店",
+        "歴史と近代金融街が重なる東京の中心"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "10:00 - 20:00（店舗により異なる）"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "prefecture": "Tokyo",
@@ -76,7 +80,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Commercial district paid parking garages available nearby.",
   "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
   "schemaVersion": 2,
@@ -139,10 +143,10 @@
     "attribution": "Sitao Xiang",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chuo-dori_from_Nihonbashi.jpg"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "10:00 - 20:00",
-  "openingHoursJa": "10:00 - 20:00（店舗により異なる）",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Tokyo:chuo",
   "transportMetadata": {
     "method": "legacy-fallback",

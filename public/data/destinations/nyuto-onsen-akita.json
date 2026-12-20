@@ -179,5 +179,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "秋田の雪深い山あいに7つの秘湯宿が点在する温泉郷。乳白色の硫黄泉で知られ、17世紀の茅葺き屋根を残す鶴の湯温泉は日本でも指折りの露天風呂景観を誇ります。",
+  "content": {
+    "ja": {
+      "description": "秋田の雪深い山あいに7つの秘湯宿が点在する温泉郷。乳白色の硫黄泉で知られ、17世紀の茅葺き屋根を残す鶴の湯温泉は日本でも指折りの露天風呂景観を誇ります。",
+      "highlights": [
+        "鶴の湯の乳白色の露天風呂",
+        "個性豊かな7つの温泉宿",
+        "雪深い山あいの秘湯景観",
+        "伝統的な混浴文化"
+      ]
+    }
   }
 }

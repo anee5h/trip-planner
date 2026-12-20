@@ -134,5 +134,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "鳴門の渦潮や大塚国際美術館、鳴門大橋の遊歩道で知られる海峡の街です。",
+  "content": {
+    "ja": {
+      "description": "鳴門の渦潮や大塚国際美術館、鳴門大橋の遊歩道で知られる海峡の街です。",
+      "highlights": [
+        "迫力ある鳴門の渦潮",
+        "大塚国際美術館での鑑賞",
+        "大鳴門橋の海上歩道"
+      ]
+    }
   }
 }

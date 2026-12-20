@@ -133,5 +133,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "日本三大峡谷の一つ。柱状節理の断崖を水面に映し出す、マッド・アーキテクツによるアート作品「光のトンネル」が人気です。",
+  "content": {
+    "ja": {
+      "description": "日本三大峡谷の一つ。柱状節理の断崖を水面に映し出す、マッド・アーキテクツによるアート作品「光のトンネル」が人気です。",
+      "highlights": [
+        "水面に峡谷を映す「光のトンネル」",
+        "日本三大峡谷の雄大な柱状節理",
+        "現代アートと渓谷美の融合"
+      ]
+    }
   }
 }

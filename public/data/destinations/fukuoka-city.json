@@ -198,5 +198,16 @@
     "license": "CC BY-SA 4.0",
     "attribution": "Nryate",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukuoka_Skyline_of_Seaside_Momochi.jpg"
+  },
+  "descriptionJa": "九州最大の都市で、中洲の屋台や博多とんこつラーメン、大濠公園などで知られています。",
+  "content": {
+    "ja": {
+      "description": "九州最大の都市で、中洲の屋台や博多とんこつラーメン、大濠公園などで知られています。",
+      "highlights": [
+        "中洲の屋台街",
+        "博多とんこつラーメン",
+        "大濠公園の水辺の風景"
+      ]
+    }
   }
 }

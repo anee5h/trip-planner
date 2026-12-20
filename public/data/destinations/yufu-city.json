@@ -168,5 +168,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "由布岳の雄大な山容に抱かれた温泉地（湯布院）。おしゃれなカフェや金鱗湖が点在する情緒ある街です。",
+  "content": {
+    "ja": {
+      "description": "由布岳の雄大な山容に抱かれた温泉地（湯布院）。おしゃれなカフェや金鱗湖が点在する情緒ある街です。",
+      "highlights": [
+        "由布岳に抱かれた湯布院の温泉街",
+        "神秘的な風景を見せる金鱗湖",
+        "個性豊かなカフェと地元の食文化"
+      ]
+    }
   }
 }

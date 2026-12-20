@@ -177,5 +177,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "18世紀の僧侶がその美しさを「さながら極楽浄土のごとし」と称えたことから名付けられた、三陸海岸の入り江。白い流紋岩の奇岩群と鮮やかな青い海、海鳥の営巣地が広がります。",
+  "content": {
+    "ja": {
+      "description": "18世紀の僧侶がその美しさを「さながら極楽浄土のごとし」と称えたことから名付けられた、三陸海岸の入り江。白い流紋岩の奇岩群と鮮やかな青い海、海鳥の営巣地が広がります。",
+      "highlights": [
+        "白い流紋岩の奇岩群",
+        "透明度が高く青い入り江の水面",
+        "海鳥の観察スポット",
+        "シーカヤックと遊覧船体験"
+      ]
+    }
   }
 }

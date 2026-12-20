@@ -12,17 +12,21 @@
         "Geisha Heritage & Tea Houses",
         "French Bistros & Cafes"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "神楽坂",
       "description": "石畳の路地や花街の面影を残す情緒豊かな坂の街。和の伝統店舗とフランス風のカフェやビストロが洗練された魅力を醸し出します。",
-      "highlights": ["神楽坂の名所", "&散策"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "情緒あふれる石畳の路地",
+        "花街の伝統と料亭文化",
+        "洗練されたフレンチビストロとカフェ"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "prefecture": "Tokyo",
@@ -86,7 +90,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "status": "published",
@@ -172,10 +176,10 @@
   },
   "officialWebsite": "https://www.kagurazaka.in/",
   "businessHours": "Open access",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Tokyo:shinjuku",
   "transportMetadata": {
     "method": "legacy-fallback",

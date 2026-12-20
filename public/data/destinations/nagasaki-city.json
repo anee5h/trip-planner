@@ -167,5 +167,16 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagasaki",
   "wikipediaPageId": 21790,
-  "wikidataId": "Q38234"
+  "wikidataId": "Q38234",
+  "descriptionJa": "グラバー園や出島和蘭商館跡、平和公園などを擁する、歴史ある国際港湾都市です。",
+  "content": {
+    "ja": {
+      "description": "グラバー園や出島和蘭商館跡、平和公園などを擁する、歴史ある国際港湾都市です。",
+      "highlights": [
+        "グラバー園の洋館と眺望",
+        "出島和蘭商館跡の歴史遺構",
+        "平和公園と地域の歴史文化"
+      ]
+    }
+  }
 }

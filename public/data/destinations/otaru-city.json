@@ -138,5 +138,16 @@
     "license": "CC BY-SA 4.0",
     "attribution": "Tan Wei Liang Byorn",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otaru_Canal_HDR1.jpg"
+  },
+  "descriptionJa": "石造り倉庫群やガラス工房、新鮮な寿司で知られる、札幌近郊のノスタルジックな運河の港町です。",
+  "content": {
+    "ja": {
+      "description": "石造り倉庫群やガラス工房、新鮮な寿司で知られる、札幌近郊のノスタルジックな運河の港町です。",
+      "highlights": [
+        "石造り倉庫が並ぶ小樽運河",
+        "繊細なガラス工芸のショップ",
+        "港町ならではの新鮮な寿司"
+      ]
+    }
   }
 }

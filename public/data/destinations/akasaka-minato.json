@@ -48,7 +48,7 @@
   },
   "highlights": ["Hie Shrine", "Tokyo Midtown", "Akasaka Sacas"],
   "description": "A sophisticated Minato district featuring Hie Shrine, luxury dining, Tokyo Midtown, and broadcasting headquarters.",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "status": "published",
@@ -68,7 +68,7 @@
     "max": 6
   },
   "officialWebsite": "https://visit-minato-city.tokyo/en/",
-  "businessHours": "09:00 - 17:00 (Daily)",
+  "businessHours": "Facility hours: 09:00 - 17:00 (Daily)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -117,17 +117,17 @@
       "name": "Akasaka (Minato)",
       "description": "A sophisticated Minato district featuring Hie Shrine, luxury dining, Tokyo Midtown, and broadcasting headquarters.",
       "highlights": ["Hie Shrine", "Tokyo Midtown", "Akasaka Sacas"],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Facility hours: 09:00 - 17:00"
     },
     "ja": {
       "name": "赤坂",
       "description": "日吉大社ゆかりの日枝神社、東京ミッドタウン、テレビ局、洗練された料亭やレストランが集まる港区の歴史と現代が交差する街です。",
       "highlights": ["日枝神社", "東京ミッドタウン", "赤坂サカス"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "施設営業時間：09:00 - 17:00"
     }
   },
   "ratingMetadata": {
@@ -135,10 +135,10 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Facility hours: 09:00 - 17:00",
+  "openingHoursJa": "施設営業時間：09:00 - 17:00",
   "municipalityId": "Tokyo:minato",
   "imageMetadata": {
     "source": "Wikimedia Commons",

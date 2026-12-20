@@ -132,5 +132,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "古い町並みが残る江戸時代の山あいの城下町で、さんまち通りの木造町家や飛騨牛グルメで知られています。",
+  "content": {
+    "ja": {
+      "description": "古い町並みが残る江戸時代の山あいの城下町で、さんまち通りの木造町家や飛騨牛グルメで知られています。",
+      "highlights": [
+        "古い町並みが続くさんまち通り",
+        "ご当地グルメの飛騨牛料理",
+        "江戸情緒が残る山間の文化"
+      ]
+    }
   }
 }

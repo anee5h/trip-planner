@@ -179,5 +179,17 @@
     "detail": "Canonical arrival Sendai Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "descriptionJa": "17世紀に伊達政宗が築いた青葉城の高台に残る城跡で、仙台市街と遠く太平洋まで一望できます。「独眼竜」政宗の騎馬像は仙台の象徴です。",
+  "content": {
+    "ja": {
+      "description": "17世紀に伊達政宗が築いた青葉城の高台に残る城跡で、仙台市街と遠く太平洋まで一望できます。「独眼竜」政宗の騎馬像は仙台の象徴です。",
+      "highlights": [
+        "仙台を象徴する伊達政宗騎馬像",
+        "市街地と太平洋を一望する高台からの眺望",
+        "青葉城資料展示館",
+        "境内に鎮座する宮城縣護國神社"
+      ]
+    }
   }
 }

@@ -118,5 +118,16 @@
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
   },
-  "officialWebsite": "https://www.nasukogen.org/"
+  "officialWebsite": "https://www.nasukogen.org/",
+  "descriptionJa": "活火山の下に湯気立つ渓谷が広がる栃木県の高原温泉。上質な塩化物泉が湧き出します。",
+  "content": {
+    "ja": {
+      "description": "活火山の下に湯気立つ渓谷が広がる栃木県の高原温泉。上質な塩化物泉が湧き出します。",
+      "highlights": [
+        "北野原の露天風呂での湯浴み",
+        "湯気が立ち上る湯川渓谷の歩道",
+        "近郊の那須ロープウェイとの組み合わせ"
+      ]
+    }
+  }
 }

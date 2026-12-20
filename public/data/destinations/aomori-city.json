@@ -173,5 +173,12 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "青森ねぶた祭の本拠地として知られる北国の港町。近郊には重要な縄文時代の遺跡も残されています。",
+  "content": {
+    "ja": {
+      "description": "青森ねぶた祭の本拠地として知られる北国の港町。近郊には重要な縄文時代の遺跡も残されています。",
+      "highlights": ["青森ねぶた祭", "ねぶたの家 ワ・ラッセ", "三内丸山遺跡"]
+    }
   }
 }

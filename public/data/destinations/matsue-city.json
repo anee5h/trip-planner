@@ -135,5 +135,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "宍道湖畔に広がる水の都。現存木造天守の松江城や小泉八雲旧居など歴史的な見どころが点在します。",
+  "content": {
+    "ja": {
+      "description": "宍道湖畔に広がる水の都。現存木造天守の松江城や小泉八雲旧居など歴史的な見どころが点在します。",
+      "highlights": [
+        "現存木造天守の松江城",
+        "小泉八雲旧居と武家屋敷の風情",
+        "夕景が美しい宍道湖の水辺"
+      ]
+    }
   }
 }

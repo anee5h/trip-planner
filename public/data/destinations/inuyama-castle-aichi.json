@@ -146,5 +146,16 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://inuyama-castle.jp/",
     "verifiedAt": "2026-09-05"
+  },
+  "descriptionJa": "日本に12城のみ残る現存天守の一つで、国宝に指定されている歴史的な城郭です。",
+  "content": {
+    "ja": {
+      "description": "日本に12城のみ残る現存天守の一つで、国宝に指定されている歴史的な城郭です。",
+      "highlights": [
+        "国宝指定の現存天守",
+        "歴史的な城郭建築",
+        "天守からのパノラマ眺望"
+      ]
+    }
   }
 }

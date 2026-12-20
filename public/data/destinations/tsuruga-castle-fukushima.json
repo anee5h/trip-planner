@@ -173,5 +173,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "日本で唯一の赤瓦の天守で知られる会津藩の名城です。1868年の戊辰戦争で約1か月にわたり籠城戦を戦い抜き、会津武士の誇りと忠義の象徴として親しまれています。",
+  "content": {
+    "ja": {
+      "description": "日本で唯一の赤瓦の天守で知られる会津藩の名城です。1868年の戊辰戦争で約1か月にわたり籠城戦を戦い抜き、会津武士の誇りと忠義の象徴として親しまれています。",
+      "highlights": [
+        "国内唯一の赤瓦葺きの天守閣",
+        "戊辰戦争の歴史を伝える資料展示",
+        "春を彩る約1,000本の桜",
+        "天守から望む会津盆地の大パノラマ"
+      ]
+    }
   }
 }

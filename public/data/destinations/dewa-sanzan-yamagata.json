@@ -172,5 +172,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "羽黒山・月山・湯殿山の三山からなり、生まれ変わりを象徴する霊場です。1,400年以上にわたり山伏の修行の場として歩まれてきました。",
+  "content": {
+    "ja": {
+      "description": "羽黒山・月山・湯殿山の三山からなり、生まれ変わりを象徴する霊場です。1,400年以上にわたり山伏の修行の場として歩まれてきました。",
+      "highlights": [
+        "羽黒山・月山・湯殿山の霊山",
+        "1,400年続く山伏の修験文化",
+        "生まれ変わりを象徴する信仰の道"
+      ]
+    }
   }
 }

@@ -57,7 +57,7 @@
     "TAKANAWA GATEWAY CITY Area"
   ],
   "description": "A modern futuristic station complex designed by Kengo Kuma in Minato ward, featuring wooden architecture and AI robotics.",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "bestSeason": "All Year (indoor)",
@@ -83,7 +83,7 @@
     "max": 4
   },
   "officialWebsite": "https://www.takanawagateway-city.com/",
-  "businessHours": "09:00 - 17:00 (Daily)",
+  "businessHours": "Facility hours: 09:00 - 17:00 (Daily)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -136,9 +136,9 @@
         "AI Robots & Self-Checkout Store",
         "TAKANAWA GATEWAY CITY Area"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Facility hours: 09:00 - 17:00"
     },
     "ja": {
       "name": "高輪ゲートウェイ",
@@ -148,9 +148,9 @@
         "最新AIロボットと無人店舗",
         "TAKANAWA GATEWAY CITY"
       ],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "施設営業時間：09:00 - 17:00"
     }
   },
   "ratingMetadata": {
@@ -158,10 +158,10 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Facility hours: 09:00 - 17:00",
+  "openingHoursJa": "施設営業時間：09:00 - 17:00",
   "municipalityId": "Tokyo:minato",
   "seasonMetadata": {
     "method": "model",

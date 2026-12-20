@@ -138,5 +138,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "タンチョウの生息地として知られる釧路湿原国立公園を擁する、北海道東部の港町です。",
+  "content": {
+    "ja": {
+      "description": "タンチョウの生息地として知られる釧路湿原国立公園を擁する、北海道東部の港町です。",
+      "highlights": [
+        "釧路湿原国立公園の大自然",
+        "優美に舞う特別天然記念物タンチョウ",
+        "道東ならではの港町の食文化"
+      ]
+    }
   }
 }

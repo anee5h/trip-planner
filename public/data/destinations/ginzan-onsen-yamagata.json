@@ -175,5 +175,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "山形の山あいに抱かれた大正ロマン漂う温泉街で、木造旅館と温かなガス灯が軒を連ねます。",
+  "content": {
+    "ja": {
+      "description": "山形の山あいに抱かれた大正ロマン漂う温泉街で、木造旅館と温かなガス灯が軒を連ねます。",
+      "highlights": [
+        "大正時代の趣が残る木造旅館街",
+        "夕暮れに灯るガス灯の風景",
+        "山形の山あいの温泉情緒"
+      ]
+    }
   }
 }

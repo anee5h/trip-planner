@@ -45,7 +45,7 @@
   "transportOptions": {
     "train": 18
   },
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Commercial district paid parking garages available nearby.",
   "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
   "status": "published",
@@ -108,17 +108,21 @@
         "Meiji Jingu Shrine"
       ],
       "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Commercial district paid parking garages available nearby.",
-      "openingHours": "10:00 - 20:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "渋谷区",
       "description": "スクランブル交差点やSHIBUYA SKY、原宿竹下通り、静寂に包まれた明治神宮を擁し、世界的なトレンドを発信し続ける街です。",
-      "highlights": ["渋谷区の名所", "神社散策"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "世界有数の人通りを誇るスクランブル交差点",
+        "若者文化が集う原宿・竹下通り",
+        "鎮守の森に包まれた明治神宮"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "10:00 - 20:00（店舗により異なる）"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "ratingMetadata": {
@@ -126,10 +130,10 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "10:00 - 20:00",
-  "openingHoursJa": "10:00 - 20:00（店舗により異なる）",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Tokyo:shibuya",
   "imageMetadata": {
     "source": "Unsplash",

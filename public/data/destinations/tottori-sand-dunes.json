@@ -139,5 +139,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "山陰海岸ジオパーク内の日本海沿岸に16キロメートル以上にわたって広がる、日本最大級の海岸砂丘です。",
+  "content": {
+    "ja": {
+      "description": "山陰海岸ジオパーク内の日本海沿岸に16キロメートル以上にわたって広がる、日本最大級の海岸砂丘です。",
+      "highlights": [
+        "日本海沿岸に広がる日本最大級の砂丘",
+        "16km超に及ぶ雄大な地形景観",
+        "山陰海岸ジオパークの自然環境"
+      ]
+    }
   }
 }

@@ -144,5 +144,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "日本三大鍾乳洞の一つで、透き通るほど深くコバルトブルーに輝く神秘的な地底湖を有します。洞内は年間を通じて約10℃に保たれ、山の奥へ約4km続いています。",
+  "content": {
+    "ja": {
+      "description": "日本三大鍾乳洞の一つで、透き通るほど深くコバルトブルーに輝く神秘的な地底湖を有します。洞内は年間を通じて約10℃に保たれ、山の奥へ約4km続いています。",
+      "highlights": [
+        "コバルトブルーに輝く地底湖",
+        "年間約10℃のひんやりとした洞内",
+        "多様な鍾乳石と石灰岩の造形",
+        "通年訪問できる観光環境"
+      ]
+    }
   }
 }

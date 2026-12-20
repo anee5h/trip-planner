@@ -133,5 +133,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "ビーチや温泉、スキューバダイビングが楽しめる静岡県の人気リゾートエリア。充実した日帰り旅にも適しています。",
+  "content": {
+    "ja": {
+      "description": "ビーチや温泉、スキューバダイビングが楽しめる静岡県の人気リゾートエリア。充実した日帰り旅にも適しています。",
+      "highlights": [
+        "豊かな海辺とビーチの景観",
+        "各地に点在する温泉地",
+        "スキューバなどアクティブな海洋体験"
+      ]
+    }
   }
 }

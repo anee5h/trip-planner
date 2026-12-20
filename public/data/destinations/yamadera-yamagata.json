@@ -176,5 +176,17 @@
     "detail": "Canonical arrival Yamagata Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "descriptionJa": "860年開山の山寺。苔むした断崖を1,015段の石段で登る境内は、松尾芭蕉の名句「閑さや岩にしみ入る蝉の声」の舞台としても知られています。",
+  "content": {
+    "ja": {
+      "description": "860年開山の山寺。苔むした断崖を1,015段の石段で登る境内は、松尾芭蕉の名句「閑さや岩にしみ入る蝉の声」の舞台としても知られています。",
+      "highlights": [
+        "奥之院へと続く1,015段の石段",
+        "松尾芭蕉ゆかりの句碑",
+        "断崖に立つ五大堂からの眺望",
+        "夏霧や紅葉が彩る山岳景観"
+      ]
+    }
   }
 }

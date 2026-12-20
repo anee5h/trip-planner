@@ -139,5 +139,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "さっぽろ雪まつりや大通公園、すすきの、味噌ラーメンで知られる北海道の活気ある道庁所在地です。",
+  "content": {
+    "ja": {
+      "description": "さっぽろ雪まつりや大通公園、すすきの、味噌ラーメンで知られる北海道の活気ある道庁所在地です。",
+      "highlights": [
+        "さっぽろ雪まつりと大通公園",
+        "北海道最大の繁華街すすきの",
+        "本場の味噌ラーメンと食文化"
+      ]
+    }
   }
 }

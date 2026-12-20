@@ -142,5 +142,17 @@
     "detail": "Canonical arrival Yamagata Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "descriptionJa": "山形県と宮城県にまたがる火山で、冬の幻想的な「樹氷（スノーモンスター）」と、夏にエメラルドグリーンに輝く火口湖「お釜」で広く知られています。",
+  "content": {
+    "ja": {
+      "description": "山形県と宮城県にまたがる火山で、冬の幻想的な「樹氷（スノーモンスター）」と、夏にエメラルドグリーンに輝く火口湖「お釜」で広く知られています。",
+      "highlights": [
+        "1〜2月に見頃を迎える樹氷群",
+        "エメラルドグリーンの火口湖・お釜",
+        "蔵王ロープウェイでの山頂アクセス",
+        "5月まで楽しめる春スキー"
+      ]
+    }
   }
 }

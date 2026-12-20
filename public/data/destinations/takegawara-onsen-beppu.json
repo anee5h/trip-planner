@@ -12,7 +12,7 @@
         "Traditional sand bath (sunaburo)",
         "Iconic tiled façade & retro interior"
       ],
-      "openingHours": "06:30–22:30"
+      "openingHours": "Facility hours: 06:30–22:30"
     },
     "ja": {
       "name": "竹瓦温泉",
@@ -22,7 +22,7 @@
         "名物砂湯（砂風呂）体験",
         "唐破風のタイル張りファサード"
       ],
-      "openingHours": "06:30～22:30"
+      "openingHours": "施設営業時間：06:30～22:30"
     }
   },
   "prefecture": "Oita",
@@ -137,7 +137,7 @@
   },
   "officialWebsite": "https://www.takegawara-onsen.com/",
   "municipalityId": "Oita:beppu",
-  "openingHoursJa": "06:30～22:30",
+  "openingHoursJa": "施設営業時間：06:30～22:30",
   "notesJa": "明治期の青ガラス外観は外から見るだけでも印象的な写真スポットです。",
   "crowdMetadata": {
     "method": "unknown",

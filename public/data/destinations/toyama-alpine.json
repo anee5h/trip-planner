@@ -126,5 +126,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "雄大な雪の壁や黒部ダムなど、ダイナミックな山岳絶景が連続する富山県の人気観光ルートです。",
+  "content": {
+    "ja": {
+      "description": "雄大な雪の壁や黒部ダムなど、ダイナミックな山岳絶景が連続する富山県の人気観光ルートです。",
+      "highlights": [
+        "春に出現する迫力満点の雪の壁",
+        "日本有数のスケールを誇る黒部ダム",
+        "標高の高い立山連峰のパノラマ絶景"
+      ]
+    }
   }
 }

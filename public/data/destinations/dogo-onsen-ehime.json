@@ -130,5 +130,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "約3,000年の歴史を持つ道後温泉のシンボル。国指定重要文化財であり、日本最古級の公衆浴場の一つとされています。",
+  "content": {
+    "ja": {
+      "description": "約3,000年の歴史を持つ道後温泉のシンボル。国指定重要文化財であり、日本最古級の公衆浴場の一つとされています。",
+      "highlights": [
+        "約3,000年の歴史を誇る温泉地",
+        "国指定重要文化財の本館建築",
+        "日本最古級の公衆浴場体験"
+      ]
+    }
   }
 }

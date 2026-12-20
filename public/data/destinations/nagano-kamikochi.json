@@ -123,5 +123,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "澄み切った梓川の流れとカラマツ林、活火山の稜線を望む飛騨山脈の清涼な山岳渓谷です。",
+  "content": {
+    "ja": {
+      "description": "澄み切った梓川の流れとカラマツ林、活火山の稜線を望む飛騨山脈の清涼な山岳渓谷です。",
+      "highlights": [
+        "河童橋からの山岳眺望",
+        "水鏡のような大正池",
+        "静謐な明神池",
+        "穂高連峰の雄大な稜線"
+      ]
+    }
   }
 }

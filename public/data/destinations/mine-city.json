@@ -126,5 +126,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "日本最大級のカルスト台地・秋吉台と、鍾乳洞の秋芳洞を有する山口県の自然豊かな都市です。",
+  "content": {
+    "ja": {
+      "description": "日本最大級のカルスト台地・秋吉台と、鍾乳洞の秋芳洞を有する山口県の自然豊かな都市です。",
+      "highlights": [
+        "神秘的な巨大鍾乳洞・秋芳洞",
+        "見渡す限りの石灰岩台地・秋吉台",
+        "太古の地球を感じるカルスト景観"
+      ]
+    }
   }
 }

@@ -121,5 +121,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
   },
   "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-  "bestSeason": "All Year (indoor)"
+  "bestSeason": "All Year (indoor)",
+  "descriptionJa": "日本一の庭園として連続して高く評価されている借景庭園を擁する美術館で、刈り込まれたツツジ越しに山々の景色が広がります。",
+  "content": {
+    "ja": {
+      "description": "日本一の庭園として連続して高く評価されている借景庭園を擁する美術館で、刈り込まれたツツジ越しに山々の景色が広がります。",
+      "highlights": [
+        "日本一に選ばれ続ける名園の鑑賞",
+        "横山大観の名作を集めた展示室",
+        "四季折々に移ろう借景の山並み"
+      ]
+    }
+  }
 }

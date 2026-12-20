@@ -141,5 +141,16 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.matsumoto-castle.jp/info",
     "verifiedAt": "2026-09-05"
+  },
+  "descriptionJa": "松本城（烏城）は、日本に現存する12天守の一つです。",
+  "content": {
+    "ja": {
+      "description": "松本城（烏城）は、日本に現存する12天守の一つです。",
+      "highlights": [
+        "貴重な現存天守閣",
+        "漆黒の板壁が印象的な歴史建築",
+        "城郭上層から望む周囲の景色"
+      ]
+    }
   }
 }

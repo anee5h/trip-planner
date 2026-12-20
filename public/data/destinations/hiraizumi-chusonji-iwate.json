@@ -171,5 +171,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "優れた普遍的文化的価値が認められ、ユネスコ世界遺産に登録されている岩手県の建築・庭園・考古学的遺跡群です。",
+  "content": {
+    "ja": {
+      "description": "優れた普遍的文化的価値が認められ、ユネスコ世界遺産に登録されている岩手県の建築・庭園・考古学的遺跡群です。",
+      "highlights": [
+        "ユネスコ世界遺産の建築・庭園群",
+        "歴史的建造物と遺跡",
+        "浄土思想を体現する文化財保存エリア"
+      ]
+    }
   }
 }

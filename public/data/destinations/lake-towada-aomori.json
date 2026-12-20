@@ -199,5 +199,17 @@
     "method": "calculated",
     "confidence": "medium",
     "basis": "Official access evidence verifies the destination gateway/mode; the listed value is a deterministic regional fallback duration, not a personalized origin estimate or fare."
+  },
+  "descriptionJa": "青森・秋田両県にまたがり、ブナの原生林に囲まれた透明度の高いカルデラ湖。奥入瀬渓流の源流であり、紅葉や水面に映る景観で知られています。",
+  "content": {
+    "ja": {
+      "description": "青森・秋田両県にまたがり、ブナの原生林に囲まれた透明度の高いカルデラ湖。奥入瀬渓流の源流であり、紅葉や水面に映る景観で知られています。",
+      "highlights": [
+        "カルデラ湖をめぐる遊覧船",
+        "奥入瀬渓流のトレッキング起点",
+        "湖畔を彩る紅葉の景観",
+        "近郊の十和田市現代美術館"
+      ]
+    }
   }
 }

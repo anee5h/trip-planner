@@ -132,5 +132,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "御殿場プレミアム・アウトレットや雄大な富士山のパノラマ眺望で知られる、富士麓のリゾート都市です。",
+  "content": {
+    "ja": {
+      "description": "御殿場プレミアム・アウトレットや雄大な富士山のパノラマ眺望で知られる、富士麓のリゾート都市です。",
+      "highlights": [
+        "御殿場プレミアム・アウトレット",
+        "富士の麓から望む火山パノラマ",
+        "地域の文化とグルメ"
+      ]
+    }
   }
 }

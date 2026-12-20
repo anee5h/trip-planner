@@ -122,5 +122,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "瀬戸内海に浮かぶ静かなアートの島。コンクリートシェルの中で水滴が静かに動く独創的な豊島美術館を擁しています。",
+  "content": {
+    "ja": {
+      "description": "瀬戸内海に浮かぶ静かなアートの島。コンクリートシェルの中で水滴が静かに動く独創的な豊島美術館を擁しています。",
+      "highlights": [
+        "水と光が響き合う豊島美術館の建築",
+        "瀬戸内海に囲まれた穏やかな島の風景",
+        "自然と現代アートが調和する静かな時間"
+      ]
+    }
   }
 }

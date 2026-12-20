@@ -12,7 +12,7 @@
         "Yukata provided — bury yourself in healing warm sand",
         "Rinse off in the adjacent hot-spring bath"
       ],
-      "openingHours": "06:00–21:00 (last admission 20:30)"
+      "openingHours": "Facility hours: 06:00–21:00 (last admission 20:30)"
     },
     "ja": {
       "name": "砂むし会館 砂楽",
@@ -22,7 +22,7 @@
         "浴衣着用で砂に埋まる癒しの温浴",
         "砂浴後は隣接の温泉でさっぱり"
       ],
-      "openingHours": "06:00～21:00（最終受付20:30）"
+      "openingHours": "施設営業時間：06:00～21:00（最終受付20:30）"
     }
   },
   "prefecture": "Kagoshima",
@@ -53,7 +53,7 @@
     "Yukata provided — bury yourself in healing warm sand",
     "Rinse off in the adjacent hot-spring bath"
   ],
-  "openingHoursJa": "06:00～21:00（最終受付20:30）",
+  "openingHoursJa": "施設営業時間：06:00～21:00（最終受付20:30）",
   "transportOptions": {
     "train": 310,
     "bus": 200

@@ -124,5 +124,12 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "錦川沿いに広がる山口県の都市。錦帯橋と岩国城で広く知られています。",
+  "content": {
+    "ja": {
+      "description": "錦川沿いに広がる山口県の都市。錦帯橋と岩国城で広く知られています。",
+      "highlights": ["錦帯橋の建築美", "岩国城の歴史と眺望", "錦川沿いの風景"]
+    }
   }
 }
