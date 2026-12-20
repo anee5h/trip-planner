@@ -74,7 +74,7 @@
     "attribution": "ippei &amp; janine naoi, CC BY 2.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Village_in_Taketomi_Island_-_located_at_southwest_Japan.jpg"
   },
-  "officialWebsite": "https://www.taketomi-islands.jp/",
+  "officialWebsite": "https://taketomijima.jp/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Okinawa:taketomi",
@@ -121,12 +121,12 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.taketomi-islands.jp/",
+        "url": "https://taketomijima.jp/",
         "title": "Taketomi Island official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR E thematic audit: new curated member record",
     "fieldSources": {
@@ -179,7 +179,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Taketomi Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.taketomi-islands.jp/"],
+    "sourceUrls": ["https://taketomijima.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

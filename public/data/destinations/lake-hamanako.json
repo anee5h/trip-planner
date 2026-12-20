@@ -69,7 +69,7 @@
     "min": 2,
     "max": 4
   },
-  "officialWebsite": "https://www.hamanakako.or.jp/",
+  "officialWebsite": "https://hamamatsu-daisuki.net/",
   "businessHours": "Open access (lake); cruise and facility schedules vary",
   "municipalityId": "Shizuoka:hamamatsu",
   "imageMetadata": {
@@ -117,7 +117,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Lake Hamanako as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.hamanakako.or.jp/"],
+    "sourceUrls": ["https://hamamatsu-daisuki.net/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

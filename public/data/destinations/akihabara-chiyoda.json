@@ -73,20 +73,20 @@
     "min": 5,
     "max": 7
   },
-  "officialWebsite": "https://visit-chiyoda.tokyo.jp/",
+  "officialWebsite": "https://visit-chiyoda.tokyo/en/",
   "businessHours": "10:00-20:00 (varies by shop)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
         "type": "official",
-        "url": "https://visit-chiyoda.tokyo.jp/",
+        "url": "https://visit-chiyoda.tokyo/en/",
         "title": "Akihabara (Chiyoda) official website",
-        "accessedAt": "2026-08-02"
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
@@ -153,7 +153,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Akihabara (Chiyoda) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://visit-chiyoda.tokyo.jp/"],
+    "sourceUrls": ["https://visit-chiyoda.tokyo/en/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

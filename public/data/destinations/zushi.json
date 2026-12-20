@@ -70,20 +70,20 @@
     "min": 3,
     "max": 6
   },
-  "officialWebsite": "https://www.zushi-kanko.jp/",
+  "officialWebsite": "https://www.zushitrip.com/",
   "businessHours": "Open access (coastal town); individual facilities have their own hours",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
         "type": "official",
-        "url": "https://www.zushi-kanko.jp/",
+        "url": "https://www.zushitrip.com/",
         "title": "Zushi & Yokosuka official website",
-        "accessedAt": "2026-08-02"
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
@@ -206,7 +206,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Zushi & Yokosuka as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.zushi-kanko.jp/"],
+    "sourceUrls": ["https://www.zushitrip.com/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

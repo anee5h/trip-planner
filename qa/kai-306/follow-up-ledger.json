@@ -336320,6 +336320,3918 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-572-fix-broken-urls-1",
+      "sequence": 60,
+      "date": "2026-12-20",
+      "title": "KAI-572 (1/2) — Replace 80 DNS-missing, refused, 500/503, and wrong official/source URLs",
+      "baseCommit": "a5551df4a02b74f88a0fe7d3d16a2b7d2d09ae61",
+      "pr": {
+        "label": "KAI-572 (1/2)",
+        "status": "Local work",
+        "url": null
+      },
+      "reason": "Replace all 66 DNS ENOTFOUND domains, 4 refused/HTTP2-failing hosts, 8 HTTP 500/503 URLs, wrong shared tomioka-silk.jp links on mt-myogi and myogi-shrine, and mojiko-retro-district generic redirect with live HTTPS HTTP-200 official pages verified on 2026-12-20.",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details regenerated 1,474 destination detail files and projections.",
+          "npm run check:catalog-ci passed with 0 new warnings and 0 locale conflicts.",
+          "npm run audit:kai-306 verified the 60-entry follow-up ledger."
+        ],
+        "manual": [
+          "Verified every replacement URL returns live HTTPS HTTP 200 on 2026-12-20."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://akita-fun.jp/spots/14",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://akita-fun.jp/spots/4",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://akiyoshidai-park.com/spot/akiyoshi-do.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://ashigara-local.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://asomuse.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://bepputower.co.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://chokaitobishima.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://daytrip-izushi.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://feel-the-zao.jp/tour/tour-660/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://fuefukigawafp.co.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://fuku-iro.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://hamamatsu-daisuki.net/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://hpmmuseum.jp/?lang=eng",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://ichijo-dani.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://inasayama.info/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://inasayama.info/observatory/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://kaminoyama-castle.info/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://kyoukaigun.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://kyoukaigun.jp/en/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://kyusendo.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://misasaonsen.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://mt-myogi.net/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://myougi.or.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://nagoyaaqua.jp/garden-pier/port-building/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://naramachiinfo.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://ninnaji.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://okageyokocho.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://oya-stone-city.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://saikoku33.gr.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://sankan.kunaicho.go.jp/english/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://sapporo-bier-garten.jp/other/museum/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://shinsekaiofficial.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://shodoshima.or.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://spa-u.net/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://sumpu-castlepark.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://t-navi.city.taito.lg.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://taketomijima.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://tazawako-kakunodate.com/spots/6225/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://towadako.or.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://visit-chiyoda.tokyo/en/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://visit-minato-city.tokyo/en/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://visitshirakami.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.akiuonsenkumiai.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.aso-volcano.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.beppu-jigoku.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.city.ueda.nagano.jp/site/uedajo/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.eco-oirase.com/ja",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.feel-kobe.jp/facilities/0000000093/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.hirosakipark.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.ikaho-kankou.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.inacity.jp/kankojoho/sakura_meisho/takatojoshi_sakura/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kanagawa-kankou.or.jp/spot/1234",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kanko-toshima.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kitokitohimi.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kunaicho.go.jp/visit/higashigyoen/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.miho.jp/en/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.mojiko.info/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.my-kagawa.jp/feature/yashima/top",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.my-kagawa.jp/ritsuringarden/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nagoya-info.jp/en/spot/detail/11/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nagoyajo.city.nagoya.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nakijinson.jp/spot.php?id=13&ct=1",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.naraijuku.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nasukogen.org/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.notohantou.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.oki-geopark.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.pref.kumamoto.jp/site/museum/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.sasebo99.com/tour/100011",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.shosenkyo-kankoukyokai.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.syonyudo.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.takedajinja.or.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.takeo-kk.net/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.ujikamijinja.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.visitogasawara.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.zushitrip.com/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "8cea87052b8a93ad4854c1a4f4d708f6ba6818af8c3086858fc2386ba19350f8",
+      "afterCanonicalSha256": "bc0dc2c026dcab0af925917789d0a042e99d11c894bd14cd0be3538bb20a3d7e",
+      "records": [
+        {
+          "id": "akasaka-minato",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://visit-minato-city.tokyo.jp/",
+              "afterPresent": true,
+              "after": "https://visit-minato-city.tokyo/en/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://visit-minato-city.tokyo.jp/",
+                  "title": "Akasaka (Minato) official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://visit-minato-city.tokyo/en/",
+                  "title": "Akasaka (Minato) official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://visit-minato-city.tokyo.jp/"],
+              "afterPresent": true,
+              "after": ["https://visit-minato-city.tokyo/en/"]
+            }
+          ]
+        },
+        {
+          "id": "akihabara-chiyoda",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://visit-chiyoda.tokyo.jp/",
+              "afterPresent": true,
+              "after": "https://visit-chiyoda.tokyo/en/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://visit-chiyoda.tokyo.jp/",
+                  "title": "Akihabara (Chiyoda) official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://visit-chiyoda.tokyo/en/",
+                  "title": "Akihabara (Chiyoda) official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://visit-chiyoda.tokyo.jp/"],
+              "afterPresent": true,
+              "after": ["https://visit-chiyoda.tokyo/en/"]
+            }
+          ]
+        },
+        {
+          "id": "akiu-onsen-miyagi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.akiuonsensyokoukai.com/",
+              "afterPresent": true,
+              "after": "https://www.akiuonsenkumiai.com/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.akiuonsensyokoukai.com/",
+                  "title": "Official website",
+                  "accessedAt": "2026-08-11"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.akiuonsenkumiai.com/",
+                  "title": "Official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-11",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.akiuonsensyokoukai.com/"],
+              "afterPresent": true,
+              "after": ["https://www.akiuonsenkumiai.com/"]
+            }
+          ]
+        },
+        {
+          "id": "akiyoshido-cave-yamaguchi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://akiyoshi-dai.com/",
+              "afterPresent": true,
+              "after": "https://akiyoshidai-park.com/spot/akiyoshi-do.html"
+            }
+          ]
+        },
+        {
+          "id": "asakusa-taito",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.taito-city.tokyo.jp/",
+              "afterPresent": true,
+              "after": "https://t-navi.city.taito.lg.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.taito-city.tokyo.jp/",
+                  "title": "Asakusa (Taito) official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://t-navi.city.taito.lg.jp/",
+                  "title": "Asakusa (Taito) official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.taito-city.tokyo.jp/"],
+              "afterPresent": true,
+              "after": ["https://t-navi.city.taito.lg.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "ashigara",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.town.kaisai.kanagawa.jp/",
+              "afterPresent": true,
+              "after": "https://ashigara-local.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.town.kaisai.kanagawa.jp/",
+                  "title": "Ashigara official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://ashigara-local.jp/",
+                  "title": "Ashigara official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.town.kaisai.kanagawa.jp/"],
+              "afterPresent": true,
+              "after": ["https://ashigara-local.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "aso-volcanic-museum",
+          "changes": [
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-04",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.asomuseum.jp/en/",
+              "afterPresent": true,
+              "after": "https://asomuse.jp/"
+            }
+          ]
+        },
+        {
+          "id": "atsuta-shrine-nagoya",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.atsutajingu.or.jp/",
+              "afterPresent": true,
+              "after": "https://www.nagoya-info.jp/en/spot/detail/11/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.atsutajingu.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.nagoya-info.jp/en/spot/detail/11/"]
+            }
+          ]
+        },
+        {
+          "id": "beppu-hells-oita",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.umi-jigoku.co.jp/",
+              "afterPresent": true,
+              "after": "https://www.beppu-jigoku.com/"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-04",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "beppu-tower",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://beppu-tower.com/",
+                  "title": "Beppu Tower Official Website",
+                  "accessedAt": "2026-08-04"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Beppu_Tower",
+                  "title": "Beppu Tower",
+                  "accessedAt": "2026-08-04"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://bepputower.co.jp/",
+                  "title": "Beppu Tower Official Website",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Beppu_Tower",
+                  "title": "Beppu Tower",
+                  "accessedAt": "2026-08-04"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-04",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://beppu-tower.com/",
+              "afterPresent": true,
+              "after": "https://bepputower.co.jp/"
+            }
+          ]
+        },
+        {
+          "id": "chokai-san",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.chokai-san.jp/",
+              "afterPresent": true,
+              "after": "https://chokaitobishima.com/"
+            }
+          ]
+        },
+        {
+          "id": "dakigaeri-valley-akita",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.city.semboku.akita.jp/sightseeing/spot/05_dakigaeri.html",
+              "afterPresent": true,
+              "after": "https://akita-fun.jp/spots/14"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "government",
+                  "url": "https://www.city.semboku.akita.jp/sightseeing/spot/05_dakigaeri.html",
+                  "title": "Senboku City — Dakigaeri Valley",
+                  "accessedAt": "2026-08-11"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "government",
+                  "url": "https://akita-fun.jp/spots/14",
+                  "title": "Senboku City — Dakigaeri Valley",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-11",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.city.semboku.akita.jp/sightseeing/spot/05_dakigaeri.html"
+              ],
+              "afterPresent": true,
+              "after": ["https://akita-fun.jp/spots/14"]
+            }
+          ]
+        },
+        {
+          "id": "edo-castle-tokyo",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://sento.kunaicho.go.jp/Edo/",
+              "afterPresent": true,
+              "after": "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://sento.kunaicho.go.jp/Edo/",
+                  "title": "Edo Castle Ruins (Imperial Palace) official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.kunaicho.go.jp/visit/higashigyoen/index.html",
+                  "title": "Edo Castle Ruins (Imperial Palace) official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://sento.kunaicho.go.jp/Edo/"],
+              "afterPresent": true,
+              "after": [
+                "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuefukigawa-fruit-park",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.fuefukigawa-fruits.jp/",
+              "afterPresent": true,
+              "after": "https://fuefukigawafp.co.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.fuefukigawa-fruits.jp/",
+                  "title": "Fuefukigawa Fruit Park official page",
+                  "accessedAt": "2026-08-12"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://fuefukigawafp.co.jp/",
+                  "title": "Fuefukigawa Fruit Park official page",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.fuefukigawa-fruits.jp/"],
+              "afterPresent": true,
+              "after": ["https://fuefukigawafp.co.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "fukui",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.fukuikankou.jp/",
+              "afterPresent": true,
+              "after": "https://fuku-iro.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.fukuikankou.jp/"],
+              "afterPresent": true,
+              "after": ["https://fuku-iro.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "hida-cave",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.hida-cave.com/",
+              "afterPresent": true,
+              "after": "https://www.syonyudo.com/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.hida-cave.com/",
+                  "title": "Hida Great Limestone Cave official page",
+                  "accessedAt": "2026-08-12"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.syonyudo.com/",
+                  "title": "Hida Great Limestone Cave official page",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.hida-cave.com/"],
+              "afterPresent": true,
+              "after": ["https://www.syonyudo.com/"]
+            }
+          ]
+        },
+        {
+          "id": "himi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.himikankou.jp/",
+              "afterPresent": true,
+              "after": "https://www.kitokitohimi.com/"
+            }
+          ]
+        },
+        {
+          "id": "hirosaki-castle",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.hirosakijo.jp/",
+              "afterPresent": true,
+              "after": "https://www.hirosakipark.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.hirosakijo.jp/",
+                  "title": "Official website",
+                  "accessedAt": "2026-08-11"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.hirosakipark.jp/",
+                  "title": "Official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-11",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["editorial", "fieldSources", "transportOptions"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "https://www.hirosakijo.jp/",
+                  "title": "KAI-87 P0 transport fallback derived from official access evidence",
+                  "accessedAt": "2026-09-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "https://www.hirosakipark.jp/",
+                  "title": "KAI-87 P0 transport fallback derived from official access evidence",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hiroshima-peace-memorial",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://pcf.city.hiroshima.jp/",
+              "afterPresent": true,
+              "after": "https://hpmmuseum.jp/?lang=eng"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-10",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://pcf.city.hiroshima.jp/"],
+              "afterPresent": true,
+              "after": ["https://hpmmuseum.jp/?lang=eng"]
+            }
+          ]
+        },
+        {
+          "id": "ichijodani-castle",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www3.fctv.ne.jp/~asakura/",
+              "afterPresent": true,
+              "after": "https://ichijo-dani.com/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www3.fctv.ne.jp/~asakura/",
+                  "title": "Ichijodani Castle (Asakura site) official page",
+                  "accessedAt": "2026-08-12"
+                },
+                {
+                  "type": "official",
+                  "url": "https://jokaku.jp/business/great-castles/",
+                  "title": "Japan Castle Foundation 日本100名城 official list",
+                  "accessedAt": "2026-08-12"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://ichijo-dani.com/",
+                  "title": "Ichijodani Castle (Asakura site) official page",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "official",
+                  "url": "https://jokaku.jp/business/great-castles/",
+                  "title": "Japan Castle Foundation 日本100名城 official list",
+                  "accessedAt": "2026-08-12"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www3.fctv.ne.jp/~asakura/"],
+              "afterPresent": true,
+              "after": ["https://ichijo-dani.com/"]
+            }
+          ]
+        },
+        {
+          "id": "ikaho-stone-steps",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.shibukawa-kanko.jp/",
+              "afterPresent": true,
+              "after": "https://www.ikaho-kankou.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.shibukawa-kanko.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.ikaho-kankou.com/"]
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.shibukawa-kanko.jp/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-08-31"
+                },
+                {
+                  "type": "calculated",
+                  "url": "https://www.openstreetmap.org/way/311066092",
+                  "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ikaho-kankou.com/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "calculated",
+                  "url": "https://www.openstreetmap.org/way/311066092",
+                  "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "beforeParentKeys": ["lifecycle", "sources", "fieldSources"],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "fieldSources",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "name"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.shibukawa-kanko.jp/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ikaho-kankou.com/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.shibukawa-kanko.jp/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ikaho-kankou.com/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "highlights"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.shibukawa-kanko.jp/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ikaho-kankou.com/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "relationships"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.shibukawa-kanko.jp/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ikaho-kankou.com/",
+                  "title": "Shibukawa Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "ikebukuro-toshima",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.toshima-kanko.jp/",
+              "afterPresent": true,
+              "after": "https://www.kanko-toshima.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.toshima-kanko.jp/",
+                  "title": "Ikebukuro (Toshima) official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.kanko-toshima.jp/",
+                  "title": "Ikebukuro (Toshima) official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.toshima-kanko.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.kanko-toshima.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "imperial-palace-chiyoda",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://sento.kunaicho.go.jp/Kyoto/",
+              "afterPresent": true,
+              "after": "https://sankan.kunaicho.go.jp/english/index.html"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://sento.kunaicho.go.jp/Kyoto/",
+                  "title": "Imperial Palace (Chiyoda) official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://sankan.kunaicho.go.jp/english/index.html",
+                  "title": "Imperial Palace (Chiyoda) official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://sento.kunaicho.go.jp/Kyoto/"],
+              "afterPresent": true,
+              "after": ["https://sankan.kunaicho.go.jp/english/index.html"]
+            }
+          ]
+        },
+        {
+          "id": "izushi-castle-town",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.daytrip-kansai.gtia.jp/",
+              "afterPresent": true,
+              "after": "https://daytrip-izushi.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.daytrip-kansai.gtia.jp/",
+                  "title": "Izushi Historic Castle Town",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://daytrip-izushi.jp/",
+                  "title": "Izushi Historic Castle Town",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.daytrip-kansai.gtia.jp/"],
+              "afterPresent": true,
+              "after": ["https://daytrip-izushi.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "kakunodate-samurai-district-akita",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.city.semboku.akita.jp/sightseeing/spot/07_buke.html",
+              "afterPresent": true,
+              "after": "https://akita-fun.jp/spots/4"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "government",
+                  "url": "https://www.city.semboku.akita.jp/sightseeing/spot/07_buke.html",
+                  "title": "Senboku City — Kakunodate samurai district",
+                  "accessedAt": "2026-08-11"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "government",
+                  "url": "https://akita-fun.jp/spots/4",
+                  "title": "Senboku City — Kakunodate samurai district",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-11",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.city.semboku.akita.jp/sightseeing/spot/07_buke.html"
+              ],
+              "afterPresent": true,
+              "after": ["https://akita-fun.jp/spots/4"]
+            }
+          ]
+        },
+        {
+          "id": "kaminoyama-castle-town",
+          "changes": [
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-11",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.kaminoyama-castle.jp/"],
+              "afterPresent": true,
+              "after": ["https://kaminoyama-castle.info/"]
+            }
+          ]
+        },
+        {
+          "id": "kanayama-shrine",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Kanamara_Matsuri",
+                  "title": "Kanamara Matsuri",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.kanayama-jinja.or.jp/",
+                  "title": "Official website for Kanayama Shrine",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Kanamara_Matsuri",
+                  "title": "Kanamara Matsuri",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.kanagawa-kankou.or.jp/spot/1234",
+                  "title": "Official website for Kanayama Shrine",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["editorial", "fieldSources", "officialWebsite"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.kanayama-jinja.or.jp/",
+                  "title": "Official website for Kanayama Shrine",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.kanagawa-kankou.or.jp/spot/1234",
+                  "title": "Official website for Kanayama Shrine",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.kanayama-jinja.or.jp/",
+              "afterPresent": true,
+              "after": "https://www.kanagawa-kankou.or.jp/spot/1234"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.kanayama-jinja.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.kanagawa-kankou.or.jp/spot/1234"]
+            }
+          ]
+        },
+        {
+          "id": "kouri-island-okinawa",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.nakijin-kankou.jp/",
+              "afterPresent": true,
+              "after": "https://www.nakijinson.jp/spot.php?id=13&ct=1"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.nakijin-kankou.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.nakijinson.jp/spot.php?id=13&ct=1"]
+            }
+          ]
+        },
+        {
+          "id": "kumamoto-prefectural-art-museum",
+          "changes": [
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-04",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.museum.pref.kumamoto.jp/english/",
+              "afterPresent": true,
+              "after": "https://www.pref.kumamoto.jp/site/museum/"
+            }
+          ]
+        },
+        {
+          "id": "kyusendo-cave",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.vill.kuma.kumamoto.jp/",
+              "afterPresent": true,
+              "after": "https://kyusendo.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.vill.kuma.kumamoto.jp/",
+                  "title": "Kyusendo Cave official page",
+                  "accessedAt": "2026-08-12"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://kyusendo.jp/",
+                  "title": "Kyusendo Cave official page",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.vill.kuma.kumamoto.jp/"],
+              "afterPresent": true,
+              "after": ["https://kyusendo.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "lake-hamanako",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.hamanakako.or.jp/",
+              "afterPresent": true,
+              "after": "https://hamamatsu-daisuki.net/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.hamanakako.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://hamamatsu-daisuki.net/"]
+            }
+          ]
+        },
+        {
+          "id": "lake-towada-aomori",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.towada.kanko.or.jp/",
+              "afterPresent": true,
+              "after": "https://towadako.or.jp/"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-11",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.towada.kanko.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://towadako.or.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "matsumae-castle",
+          "changes": [
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.matsumae-castle.jp/"],
+              "afterPresent": true,
+              "after": [
+                "https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "miho-museum-koka",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.miho.web.id/en/",
+              "afterPresent": true,
+              "after": "https://www.miho.jp/en/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.miho.web.id/en/",
+                  "title": "Miho Museum Koka",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.miho.jp/en/",
+                  "title": "Miho Museum Koka",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "misasa-onsen",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.misasakankou.jp/",
+              "afterPresent": true,
+              "after": "https://misasaonsen.jp/"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.misasakankou.jp/",
+              "afterPresent": true,
+              "after": "https://misasaonsen.jp/"
+            }
+          ]
+        },
+        {
+          "id": "mojiko-retro-district",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://mojiko-retro.jp/",
+                  "title": "Mojiko Retro District Official Website",
+                  "accessedAt": "2026-08-04"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Mojiko_Retro",
+                  "title": "Mojiko Retro",
+                  "accessedAt": "2026-08-04"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.mojiko.info/",
+                  "title": "Mojiko Retro District Official Website",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Mojiko_Retro",
+                  "title": "Mojiko Retro",
+                  "accessedAt": "2026-08-04"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-04",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://mojiko-retro.jp/",
+              "afterPresent": true,
+              "after": "https://www.mojiko.info/"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.gururich-kitaq.com/en/spot/mojiko-retro-area",
+              "afterPresent": true,
+              "after": "https://www.mojiko.info/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://mojiko-retro.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.mojiko.info/"]
+            }
+          ]
+        },
+        {
+          "id": "mount-aso-kumamoto",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.aso-kankou.jp/",
+              "afterPresent": true,
+              "after": "https://www.aso-volcano.jp/"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-04",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.aso-kankou.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.aso-volcano.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "mount-inasa-nagasaki",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.inasayama.com/",
+              "afterPresent": true,
+              "after": "https://inasayama.info/"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-04",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.inasayama.com/english/",
+              "afterPresent": true,
+              "after": "https://inasayama.info/observatory/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.inasayama.com/"],
+              "afterPresent": true,
+              "after": ["https://inasayama.info/"]
+            }
+          ]
+        },
+        {
+          "id": "mozufuruichi-kofun-osaka",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.mozufuruichi-kofun.jp/",
+              "afterPresent": true,
+              "after": "https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.mozufuruichi-kofun.jp/",
+                  "title": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html",
+                  "title": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.mozufuruichi-kofun.jp/"],
+              "afterPresent": true,
+              "after": [
+                "https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mt-myogi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.tomioka-silk.jp/",
+              "afterPresent": true,
+              "after": "https://mt-myogi.net/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.tomioka-silk.jp/"],
+              "afterPresent": true,
+              "after": ["https://mt-myogi.net/"]
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                },
+                {
+                  "type": "calculated",
+                  "url": "https://www.openstreetmap.org/search?query=妙義山%20群馬",
+                  "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://mt-myogi.net/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "calculated",
+                  "url": "https://www.openstreetmap.org/search?query=妙義山%20群馬",
+                  "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "beforeParentKeys": ["lifecycle", "sources", "fieldSources"],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "fieldSources",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "name"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://mt-myogi.net/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://mt-myogi.net/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "highlights"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://mt-myogi.net/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "relationships"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://mt-myogi.net/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "myogi-shrine",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.tomioka-silk.jp/",
+              "afterPresent": true,
+              "after": "https://myougi.or.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.tomioka-silk.jp/"],
+              "afterPresent": true,
+              "after": ["https://myougi.or.jp/"]
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                },
+                {
+                  "type": "calculated",
+                  "url": "https://www.openstreetmap.org/search?query=妙義神社%20群馬",
+                  "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://myougi.or.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "calculated",
+                  "url": "https://www.openstreetmap.org/search?query=妙義神社%20群馬",
+                  "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "beforeParentKeys": ["lifecycle", "sources", "fieldSources"],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "fieldSources",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "name"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://myougi.or.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://myougi.or.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "highlights"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://myougi.or.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "relationships"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.tomioka-silk.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-08-31"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://myougi.or.jp/",
+                  "title": "Tomioka Tourism Association",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "nagano-narai-juku",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.naraijuku.org/",
+              "afterPresent": true,
+              "after": "https://www.naraijuku.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.naraijuku.org/"],
+              "afterPresent": true,
+              "after": ["https://www.naraijuku.com/"]
+            }
+          ]
+        },
+        {
+          "id": "nagoya-castle-aichi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.nagoyacastle.jp/",
+              "afterPresent": true,
+              "after": "https://www.nagoyajo.city.nagoya.jp/"
+            }
+          ]
+        },
+        {
+          "id": "nagoya-port-tower",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://nagoya-port-building.jp/",
+              "afterPresent": true,
+              "after": "https://nagoyaaqua.jp/garden-pier/port-building/"
+            }
+          ]
+        },
+        {
+          "id": "naramachi-historic-district",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.naramachi-info.jp/",
+              "afterPresent": true,
+              "after": "https://naramachiinfo.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.naramachi-info.jp/",
+                  "title": "Naramachi Historic Lattice District",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://naramachiinfo.jp/",
+                  "title": "Naramachi Historic Lattice District",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "nasu",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.nasushiobara.info/",
+              "afterPresent": true,
+              "after": "https://www.nasukogen.org/"
+            }
+          ]
+        },
+        {
+          "id": "ninna-ji",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.ninnaji.or.jp",
+              "afterPresent": true,
+              "after": "https://ninnaji.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Ninna-ji",
+                  "title": "Ninna-ji",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "http://www.ninnaji.or.jp",
+                  "title": "Ninna-ji official website",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Ninna-ji",
+                  "title": "Ninna-ji",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://ninnaji.jp/",
+                  "title": "Ninna-ji official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-13",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["editorial", "fieldSources", "description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "http://www.ninnaji.or.jp",
+                  "title": "Ninna-ji official website",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://ninnaji.jp/",
+                  "title": "Ninna-ji official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "content.en.description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "http://www.ninnaji.or.jp",
+                  "title": "Ninna-ji official website",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://ninnaji.jp/",
+                  "title": "Ninna-ji official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "content.ja.description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "http://www.ninnaji.or.jp",
+                  "title": "Ninna-ji official website",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://ninnaji.jp/",
+                  "title": "Ninna-ji official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.ninnaji.or.jp"],
+              "afterPresent": true,
+              "after": ["https://ninnaji.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "noto",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.noto-kanko.jp/",
+              "afterPresent": true,
+              "after": "https://www.notohantou.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.noto-kanko.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.notohantou.com/"]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-09-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "nunobiki-falls",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Nunobiki_Falls",
+                  "title": "Nunobiki Falls",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.kobe-kankou.jp/",
+                  "title": "Official website for Nunobiki Falls",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Nunobiki_Falls",
+                  "title": "Nunobiki Falls",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.feel-kobe.jp/facilities/0000000093/",
+                  "title": "Official website for Nunobiki Falls",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-13",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["editorial", "fieldSources", "description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.kobe-kankou.jp/",
+                  "title": "Official website for Nunobiki Falls",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.feel-kobe.jp/facilities/0000000093/",
+                  "title": "Official website for Nunobiki Falls",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "content.en.description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.kobe-kankou.jp/",
+                  "title": "Official website for Nunobiki Falls",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.feel-kobe.jp/facilities/0000000093/",
+                  "title": "Official website for Nunobiki Falls",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "content.ja.description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.kobe-kankou.jp/",
+                  "title": "Official website for Nunobiki Falls",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.feel-kobe.jp/facilities/0000000093/",
+                  "title": "Official website for Nunobiki Falls",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.kobe-kankou.jp/",
+              "afterPresent": true,
+              "after": "https://www.feel-kobe.jp/facilities/0000000093/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.kobe-kankou.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.feel-kobe.jp/facilities/0000000093/"]
+            }
+          ]
+        },
+        {
+          "id": "nyuto-onsen-akita",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.nyuto-onsenkyo.gr.jp/",
+              "afterPresent": true,
+              "after": "https://tazawako-kakunodate.com/spots/6225/"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-11",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.nyuto-onsenkyo.gr.jp/"],
+              "afterPresent": true,
+              "after": ["https://tazawako-kakunodate.com/spots/6225/"]
+            }
+          ]
+        },
+        {
+          "id": "ogasawara-islands-tokyo",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.ogasawaramura.tokyo.jp/",
+              "afterPresent": true,
+              "after": "https://www.visitogasawara.com/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.ogasawaramura.tokyo.jp/",
+                  "title": "Ogasawara Islands official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.visitogasawara.com/",
+                  "title": "Ogasawara Islands official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.ogasawaramura.tokyo.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.visitogasawara.com/"]
+            }
+          ]
+        },
+        {
+          "id": "oirase-gorge-aomori",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.towada.kanko.or.jp/",
+              "afterPresent": true,
+              "after": "https://www.eco-oirase.com/ja"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.towada.kanko.or.jp/",
+                  "title": "Official website",
+                  "accessedAt": "2026-08-11"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.eco-oirase.com/ja",
+                  "title": "Official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-11",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.towada.kanko.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.eco-oirase.com/ja"]
+            }
+          ]
+        },
+        {
+          "id": "okage-yokocho-oharai-machi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://okageyokocho.jp/",
+              "afterPresent": true,
+              "after": "https://okageyokocho.com/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://okageyokocho.jp/",
+                  "title": "Okage Yokocho & Oharai-machi",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://okageyokocho.com/",
+                  "title": "Okage Yokocho & Oharai-machi",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://okageyokocho.jp/"],
+              "afterPresent": true,
+              "after": ["https://okageyokocho.com/"]
+            }
+          ]
+        },
+        {
+          "id": "okama-crater-yamagata",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://zao-kochan.jp/",
+              "afterPresent": true,
+              "after": "https://feel-the-zao.jp/tour/tour-660/"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-11",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://zao-kochan.jp/"],
+              "afterPresent": true,
+              "after": ["https://feel-the-zao.jp/tour/tour-660/"]
+            }
+          ]
+        },
+        {
+          "id": "oki-islands",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.oki-geo.com/",
+              "afterPresent": true,
+              "after": "https://www.oki-geopark.jp/"
+            }
+          ]
+        },
+        {
+          "id": "onioshidashi-park",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+              "afterPresent": true,
+              "after": "https://www.princehotels.co.jp/amuse/onioshidashi/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.princehotels.co.jp/amuse/onioshidashi/history/"
+              ],
+              "afterPresent": true,
+              "after": ["https://www.princehotels.co.jp/amuse/onioshidashi/"]
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+                  "accessedAt": "2026-08-31",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                },
+                {
+                  "type": "manual",
+                  "url": "https://www.openstreetmap.org/way/627048947",
+                  "accessedAt": "2026-08-31",
+                  "quote": "OpenStreetMap feature used as the map anchor; no route duration inferred."
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+                  "accessedAt": "2026-12-20",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                },
+                {
+                  "type": "manual",
+                  "url": "https://www.openstreetmap.org/way/627048947",
+                  "accessedAt": "2026-08-31",
+                  "quote": "OpenStreetMap feature used as the map anchor; no route duration inferred."
+                }
+              ],
+              "beforeParentKeys": ["lifecycle", "sources", "fieldSources"],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "fieldSources",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "officialWebsite"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+                  "accessedAt": "2026-08-31",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+                  "accessedAt": "2026-12-20",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "description"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+                  "accessedAt": "2026-08-31",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+                  "accessedAt": "2026-12-20",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "highlights"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+                  "accessedAt": "2026-08-31",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+                  "accessedAt": "2026-12-20",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "content"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+                  "accessedAt": "2026-08-31",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+                  "accessedAt": "2026-12-20",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "admission"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+                  "accessedAt": "2026-08-31",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+                  "accessedAt": "2026-12-20",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "localTransport"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+                  "accessedAt": "2026-08-31",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+                  "accessedAt": "2026-12-20",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "relationships"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+                  "accessedAt": "2026-08-31",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+                  "accessedAt": "2026-12-20",
+                  "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "oura-church-nagasaki",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://nagasaki-oura-church.jp/",
+              "afterPresent": true,
+              "after": "https://kyoukaigun.jp/"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-04",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://nagasaki-oura-church.jp/en",
+              "afterPresent": true,
+              "after": "https://kyoukaigun.jp/en/"
+            }
+          ]
+        },
+        {
+          "id": "ritsurin-garden",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.art-takamatsu.com/en/spot/entry-642.html",
+              "afterPresent": true,
+              "after": "https://www.my-kagawa.jp/ritsuringarden/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide",
+                  "title": "Ritsurin Garden usage guide — VISIT KAGAWA",
+                  "accessedAt": "2026-08-10"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.art-takamatsu.com/en/spot/entry-642.html",
+                  "title": "Ritsurin Garden — Experience Takamatsu (English)",
+                  "accessedAt": "2026-08-10"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.art-takamatsu.com/jp/spot/entry-642.html",
+                  "title": "栗林公園 — Experience Takamatsu (Japanese)",
+                  "accessedAt": "2026-08-10"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide",
+                  "title": "Ritsurin Garden usage guide — VISIT KAGAWA",
+                  "accessedAt": "2026-08-10"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.my-kagawa.jp/ritsuringarden/",
+                  "title": "Ritsurin Garden — Experience Takamatsu (English)",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.art-takamatsu.com/jp/spot/entry-642.html",
+                  "title": "栗林公園 — Experience Takamatsu (Japanese)",
+                  "accessedAt": "2026-08-10"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-10",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.art-takamatsu.com/en/spot/entry-642.html"
+              ],
+              "afterPresent": true,
+              "after": ["https://www.my-kagawa.jp/ritsuringarden/"]
+            }
+          ]
+        },
+        {
+          "id": "saigoku-33",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.saikoku33.jp/",
+              "afterPresent": true,
+              "after": "https://saikoku33.gr.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.saikoku33.jp/",
+                  "title": "Saigoku Kannon Pilgrimage (33 Temples) official page",
+                  "accessedAt": "2026-08-12"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://saikoku33.gr.jp/",
+                  "title": "Saigoku Kannon Pilgrimage (33 Temples) official page",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.saikoku33.jp/"],
+              "afterPresent": true,
+              "after": ["https://saikoku33.gr.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "sapporo-beer-museum",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.sapporobeer.jp/brewery/s_museum/",
+              "afterPresent": true,
+              "after": "https://sapporo-bier-garten.jp/other/museum/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Sapporo_Beer_Museum",
+                  "title": "Sapporo Beer Museum",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.sapporobeer.jp/brewery/s_museum/",
+                  "title": "Sapporo Beer Museum official website",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Sapporo_Beer_Museum",
+                  "title": "Sapporo Beer Museum",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://sapporo-bier-garten.jp/other/museum/",
+                  "title": "Sapporo Beer Museum official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-07-29",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "sasebo-naval-port-cruise",
+          "changes": [
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.sasebo99.com/en/spot/556",
+              "afterPresent": true,
+              "after": "https://www.sasebo99.com/tour/100011"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.sasebo99.com/en/spot/556",
+                  "title": "Sasebo Naval Port Cruise Official Website",
+                  "accessedAt": "2026-08-05"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/United_States_Fleet_Activities_Sasebo",
+                  "title": "United States Fleet Activities Sasebo",
+                  "accessedAt": "2026-08-05"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.sasebo99.com/tour/100011",
+                  "title": "Sasebo Naval Port Cruise Official Website",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/United_States_Fleet_Activities_Sasebo",
+                  "title": "United States Fleet Activities Sasebo",
+                  "accessedAt": "2026-08-05"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.sasebo99.com/en/spot/556",
+              "afterPresent": true,
+              "after": "https://www.sasebo99.com/tour/100011"
+            }
+          ]
+        },
+        {
+          "id": "shinsekai",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://shinsekai.osaka/",
+              "afterPresent": true,
+              "after": "https://shinsekaiofficial.com/"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-13",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://shinsekai.osaka/"],
+              "afterPresent": true,
+              "after": ["https://shinsekaiofficial.com/"]
+            }
+          ]
+        },
+        {
+          "id": "shirakami-sanchi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://shirakami-sanchi.jp/",
+              "afterPresent": true,
+              "after": "https://visitshirakami.com/"
+            }
+          ]
+        },
+        {
+          "id": "shodoshima",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.shodoshima-kankou.jp/",
+              "afterPresent": true,
+              "after": "https://shodoshima.or.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.shodoshima-kankou.jp/",
+                  "title": "Shodoshima Island official page",
+                  "accessedAt": "2026-08-12"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.shodoshima-ferry.co.jp/lang/en.html",
+                  "title": "Official destination or transport access source",
+                  "accessedAt": "2026-09-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://shodoshima.or.jp/",
+                  "title": "Shodoshima Island official page",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.shodoshima-ferry.co.jp/lang/en.html",
+                  "title": "Official destination or transport access source",
+                  "accessedAt": "2026-09-02"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.shodoshima-kankou.jp/"],
+              "afterPresent": true,
+              "after": ["https://shodoshima.or.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "sunpu-castle",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.city.shizuoka.jp/",
+              "afterPresent": true,
+              "after": "https://sumpu-castlepark.com/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.city.shizuoka.jp/",
+                  "title": "Sunpu Castle official page",
+                  "accessedAt": "2026-08-12"
+                },
+                {
+                  "type": "official",
+                  "url": "https://jokaku.jp/business/great-castles/",
+                  "title": "Japan Castle Foundation 日本100名城 official list",
+                  "accessedAt": "2026-08-12"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://sumpu-castlepark.com/",
+                  "title": "Sunpu Castle official page",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "official",
+                  "url": "https://jokaku.jp/business/great-castles/",
+                  "title": "Japan Castle Foundation 日本100名城 official list",
+                  "accessedAt": "2026-08-12"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.city.shizuoka.jp/"],
+              "afterPresent": true,
+              "after": ["https://sumpu-castlepark.com/"]
+            }
+          ]
+        },
+        {
+          "id": "susukino",
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Susukino",
+                  "title": "Susukino",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.susukino-ta.jp/",
+                  "title": "Official website for Susukino",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Susukino",
+                  "title": "Susukino",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
+                  "title": "Official website for Susukino",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-07-29",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["editorial", "fieldSources", "officialWebsite"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.susukino-ta.jp/",
+                  "title": "Official website for Susukino",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
+                  "title": "Official website for Susukino",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.susukino-ta.jp/",
+              "afterPresent": true,
+              "after": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.susukino-ta.jp/"],
+              "afterPresent": true,
+              "after": [
+                "https://www.sapporo.travel/en/night-view-guide/spot/susukino/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "takato-castle-nagano",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://inadani-see.net/en/takato-castle-site-park/",
+              "afterPresent": true,
+              "after": "https://www.inacity.jp/kankojoho/sakura_meisho/takatojoshi_sakura/index.html"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://inadani-see.net/en/takato-castle-site-park/"],
+              "afterPresent": true,
+              "after": [
+                "https://www.inacity.jp/kankojoho/sakura_meisho/takatojoshi_sakura/index.html"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "takeda-castle-yamanashi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://kofu-kanko.jp/",
+              "afterPresent": true,
+              "after": "https://www.takedajinja.or.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://kofu-kanko.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.takedajinja.or.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "takeo-onsen",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.takeo-kankou.jp/",
+              "afterPresent": true,
+              "after": "https://www.takeo-kk.net/"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.takeo-kankou.jp/",
+              "afterPresent": true,
+              "after": "https://www.takeo-kk.net/"
+            }
+          ]
+        },
+        {
+          "id": "taketomi-island",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.taketomi-islands.jp/",
+              "afterPresent": true,
+              "after": "https://taketomijima.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.taketomi-islands.jp/",
+                  "title": "Taketomi Island official page",
+                  "accessedAt": "2026-08-12"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://taketomijima.jp/",
+                  "title": "Taketomi Island official page",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.taketomi-islands.jp/"],
+              "afterPresent": true,
+              "after": ["https://taketomijima.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "ueda-castle-nagano",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.uedajo.myu-shop.jp/",
+              "afterPresent": true,
+              "after": "https://www.city.ueda.nagano.jp/site/uedajo/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.uedajo.myu-shop.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.city.ueda.nagano.jp/site/uedajo/"]
+            }
+          ]
+        },
+        {
+          "id": "ueno-park",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.kensetsu.metro.tokyo.jp/toubuk/ueno/index_top.html",
+              "afterPresent": true,
+              "after": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Ueno_Park",
+                  "title": "Ueno Park",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "http://www.kensetsu.metro.tokyo.jp/toubuk/ueno/index_top.html",
+                  "title": "Ueno Park official website",
+                  "accessedAt": "2026-07-29"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Ueno_Park",
+                  "title": "Ueno Park",
+                  "accessedAt": "2026-07-29"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno",
+                  "title": "Ueno Park official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "uji-tea-culture-center",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.ujietor.jp/",
+              "afterPresent": true,
+              "after": "https://www.ujikamijinja.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.ujietor.jp/",
+                  "title": "Uji Tea Culture Center & Ujigami Shrine",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ujikamijinja.jp/",
+                  "title": "Uji Tea Culture Center & Ujigami Shrine",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.ujietor.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.ujikamijinja.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "ureshino-onsen",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.ureshino-spa.jp/",
+              "afterPresent": true,
+              "after": "https://spa-u.net/"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.ureshino-spa.jp/",
+              "afterPresent": true,
+              "after": "https://spa-u.net/"
+            }
+          ]
+        },
+        {
+          "id": "utsunomiya-oya",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.oya-official.jp/",
+              "afterPresent": true,
+              "after": "https://oya-stone-city.jp/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.oya-official.jp/",
+                  "title": "Utsunomiya & Oya official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://oya-stone-city.jp/",
+                  "title": "Utsunomiya & Oya official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.oya-official.jp/"],
+              "afterPresent": true,
+              "after": ["https://oya-stone-city.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "yamanashi-shosenkyo-gorge",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.shosenkyo-kankoukyoukai.com/",
+              "afterPresent": true,
+              "after": "https://www.shosenkyo-kankoukyokai.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.shosenkyo-kankoukyoukai.com/"],
+              "afterPresent": true,
+              "after": ["https://www.shosenkyo-kankoukyokai.com/"]
+            }
+          ]
+        },
+        {
+          "id": "yashima-takamatsu",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.yashima-navi.jp/en/about/",
+              "afterPresent": true,
+              "after": "https://www.my-kagawa.jp/feature/yashima/top"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.yashima-navi.jp/en/about/",
+                  "title": "all YASHIMA — Takamatsu City official Yashima tourism site",
+                  "accessedAt": "2026-08-10"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.my-kagawa.jp/point/280/",
+                  "title": "Yashima-ji — Kagawa Tourism official site",
+                  "accessedAt": "2026-08-10"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.my-kagawa.jp/feature/yashima/top",
+                  "title": "all YASHIMA — Takamatsu City official Yashima tourism site",
+                  "accessedAt": "2026-12-20"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://www.my-kagawa.jp/point/280/",
+                  "title": "Yashima-ji — Kagawa Tourism official site",
+                  "accessedAt": "2026-08-10"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-10",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.yashima-navi.jp/en/about/"],
+              "afterPresent": true,
+              "after": ["https://www.my-kagawa.jp/feature/yashima/top"]
+            }
+          ]
+        },
+        {
+          "id": "zushi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "https://www.zushi-kanko.jp/",
+              "afterPresent": true,
+              "after": "https://www.zushitrip.com/"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.zushi-kanko.jp/",
+                  "title": "Zushi & Yokosuka official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.zushitrip.com/",
+                  "title": "Zushi & Yokosuka official website",
+                  "accessedAt": "2026-12-20"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.zushi-kanko.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.zushitrip.com/"]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

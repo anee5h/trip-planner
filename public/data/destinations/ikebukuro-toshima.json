@@ -73,20 +73,20 @@
     "min": 7,
     "max": 9
   },
-  "officialWebsite": "https://www.toshima-kanko.jp/",
+  "officialWebsite": "https://www.kanko-toshima.jp/",
   "businessHours": "09:00 - 17:00 (Daily)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
         "type": "official",
-        "url": "https://www.toshima-kanko.jp/",
+        "url": "https://www.kanko-toshima.jp/",
         "title": "Ikebukuro (Toshima) official website",
-        "accessedAt": "2026-08-02"
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
@@ -154,7 +154,7 @@
     },
     "scope": "general_entry",
     "basis": "FREE_ENTRY: Free admission (ledger LEDGER_VERIFIED)",
-    "sourceUrls": ["https://www.toshima-kanko.jp/"],
+    "sourceUrls": ["https://www.kanko-toshima.jp/"],
     "checkedAt": "2026-08-14"
   },
   "localTransport": {

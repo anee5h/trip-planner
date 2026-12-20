@@ -81,7 +81,7 @@
     "min": 5,
     "max": 7
   },
-  "officialWebsite": "https://www.mozufuruichi-kofun.jp/",
+  "officialWebsite": "https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html",
   "content": {
     "en": {
       "name": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan",
@@ -107,13 +107,13 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.mozufuruichi-kofun.jp/",
+        "url": "https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html",
         "title": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "comfort": [
@@ -177,7 +177,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://www.mozufuruichi-kofun.jp/"],
+    "sourceUrls": ["https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

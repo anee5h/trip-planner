@@ -86,12 +86,12 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "https://www.inasayama.com/",
+  "officialWebsite": "https://inasayama.info/",
   "municipalityId": "Nagasaki:nagasaki",
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-04",
     "reviewedBy": "Kyushu Regional Editorial Batch",
     "sources": [
@@ -137,7 +137,7 @@
   "openingHoursJa": "09:00～22:00（ロープウェイ）",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.inasayama.com/english/"
+    "sourceUrl": "https://inasayama.info/observatory/"
   },
   "notesJa": "山頂は風が強く冷えるため上着を持参ください。",
   "seasonMetadata": {
@@ -180,7 +180,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Mount Inasa (Nagasaki Night View) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.inasayama.com/"],
+    "sourceUrls": ["https://inasayama.info/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

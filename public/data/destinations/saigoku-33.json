@@ -53,7 +53,7 @@
     "attribution": "Dokudami",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saigoku3301.jpg"
   },
-  "officialWebsite": "https://www.saikoku33.jp/",
+  "officialWebsite": "https://saikoku33.gr.jp/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Wakayama:nachikatsuura",
@@ -104,12 +104,12 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.saikoku33.jp/",
+        "url": "https://saikoku33.gr.jp/",
         "title": "Saigoku Kannon Pilgrimage (33 Temples) official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR E thematic audit: new curated member record",
     "fieldSources": {
@@ -156,7 +156,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Saigoku Kannon Pilgrimage (33 Temples) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.saikoku33.jp/"],
+    "sourceUrls": ["https://saikoku33.gr.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

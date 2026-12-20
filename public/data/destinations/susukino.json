@@ -92,12 +92,12 @@
       },
       {
         "type": "official",
-        "url": "https://www.susukino-ta.jp/",
+        "url": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
         "title": "Official website for Susukino",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-07-29",
+    "checkedAt": "2026-12-20",
     "freshness": "review_due",
     "changeSummary": "v1.9.3 semantic audit; awaiting individual editorial review",
     "fieldSources": {
@@ -120,9 +120,9 @@
       "officialWebsite": [
         {
           "type": "official",
-          "url": "https://www.susukino-ta.jp/",
+          "url": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
           "title": "Official website for Susukino",
-          "accessedAt": "2026-07-29"
+          "accessedAt": "2026-12-20"
         }
       ],
       "comfort": [
@@ -162,7 +162,7 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "officialWebsite": "https://www.susukino-ta.jp/",
+  "officialWebsite": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
   "businessHours": "Open access",
   "municipalityId": "Hokkaido:sapporo",
   "comfortMetadata": {
@@ -198,7 +198,9 @@
     },
     "scope": "open_area",
     "basis": "Susukino: public entertainment district, free to walk (official association)",
-    "sourceUrls": ["https://www.susukino-ta.jp/"],
+    "sourceUrls": [
+      "https://www.sapporo.travel/en/night-view-guide/spot/susukino/"
+    ],
     "checkedAt": "2026-08-28"
   },
   "localTransport": {

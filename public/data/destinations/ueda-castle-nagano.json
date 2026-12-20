@@ -86,7 +86,7 @@
     "min": 2,
     "max": 4
   },
-  "officialWebsite": "https://www.uedajo.myu-shop.jp/",
+  "officialWebsite": "https://www.city.ueda.nagano.jp/site/uedajo/",
   "businessHours": "09:00 - 17:00 (Last admission 16:30)",
   "municipalityId": "Nagano:ueda",
   "seasonMetadata": {
@@ -128,7 +128,7 @@
     },
     "scope": "open_area",
     "basis": "Official Ueda Castle Park information identifies the record as a public castle park with separate museum/seasonal products; no single required admission applies to the park identity.",
-    "sourceUrls": ["https://www.uedajo.myu-shop.jp/"],
+    "sourceUrls": ["https://www.city.ueda.nagano.jp/site/uedajo/"],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12,
     "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."

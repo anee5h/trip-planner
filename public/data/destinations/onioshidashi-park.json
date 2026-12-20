@@ -1,6 +1,6 @@
 {
   "id": "onioshidashi-park",
-  "officialWebsite": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+  "officialWebsite": "https://www.princehotels.co.jp/amuse/onioshidashi/",
   "officialWebsiteRequirement": "required",
   "name": "Onioshidashi Park",
   "nameJa": "鬼押出し園",
@@ -82,9 +82,7 @@
     },
     "scope": "general_entry",
     "basis": "Official Onioshidashi Park fee page: adult (junior high+) admission ¥700.",
-    "sourceUrls": [
-      "https://www.princehotels.co.jp/amuse/onioshidashi/history/"
-    ],
+    "sourceUrls": ["https://www.princehotels.co.jp/amuse/onioshidashi/"],
     "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
@@ -143,8 +141,8 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
-        "accessedAt": "2026-08-31",
+        "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+        "accessedAt": "2026-12-20",
         "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
       },
       {
@@ -166,56 +164,56 @@
       "officialWebsite": [
         {
           "type": "official",
-          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
-          "accessedAt": "2026-08-31",
+          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+          "accessedAt": "2026-12-20",
           "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
         }
       ],
       "description": [
         {
           "type": "official",
-          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
-          "accessedAt": "2026-08-31",
+          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+          "accessedAt": "2026-12-20",
           "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
         }
       ],
       "highlights": [
         {
           "type": "official",
-          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
-          "accessedAt": "2026-08-31",
+          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+          "accessedAt": "2026-12-20",
           "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
         }
       ],
       "content": [
         {
           "type": "official",
-          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
-          "accessedAt": "2026-08-31",
+          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+          "accessedAt": "2026-12-20",
           "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
         }
       ],
       "admission": [
         {
           "type": "official",
-          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
-          "accessedAt": "2026-08-31",
+          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+          "accessedAt": "2026-12-20",
           "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
         }
       ],
       "localTransport": [
         {
           "type": "official",
-          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
-          "accessedAt": "2026-08-31",
+          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+          "accessedAt": "2026-12-20",
           "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
         }
       ],
       "relationships": [
         {
           "type": "official",
-          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
-          "accessedAt": "2026-08-31",
+          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/",
+          "accessedAt": "2026-12-20",
           "quote": "Prince Hotels & Resorts identifies Onioshidashi Park as a named volcanic-landscape park."
         }
       ],
@@ -235,7 +233,8 @@
           "accessedAt": "2026-08-14"
         }
       ]
-    }
+    },
+    "checkedAt": "2026-12-20"
   },
   "addedAt": "2026-08-31",
   "walkingMin": 190,

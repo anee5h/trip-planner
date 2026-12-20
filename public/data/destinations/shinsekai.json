@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "osaka-city"
   },
-  "officialWebsite": "https://shinsekai.osaka/",
+  "officialWebsite": "https://shinsekaiofficial.com/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Osaka City"],
@@ -103,7 +103,7 @@
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-13",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "description": [
@@ -202,7 +202,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Shinsekai as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://shinsekai.osaka/"],
+    "sourceUrls": ["https://shinsekaiofficial.com/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

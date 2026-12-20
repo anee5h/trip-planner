@@ -49,7 +49,7 @@
     "attribution": "さかおり (talk), CC BY-SA 3.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_Fruit_park_the_view_of_Kofu_basin_and_Mt._Fuji.jpg"
   },
-  "officialWebsite": "https://www.fuefukigawa-fruits.jp/",
+  "officialWebsite": "https://fuefukigawafp.co.jp/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Yamanashi:yamanashi",
@@ -100,12 +100,12 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.fuefukigawa-fruits.jp/",
+        "url": "https://fuefukigawafp.co.jp/",
         "title": "Fuefukigawa Fruit Park official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR E thematic audit: new curated member record",
     "fieldSources": {
@@ -152,7 +152,7 @@
     },
     "scope": "open_area",
     "basis": "Official fruit-park operator page identifies a free-entry park with separate seasonal fruit picking and illumination/activities; there is no single required admission.",
-    "sourceUrls": ["https://www.fuefukigawa-fruits.jp/"],
+    "sourceUrls": ["https://fuefukigawafp.co.jp/"],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12,
     "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."

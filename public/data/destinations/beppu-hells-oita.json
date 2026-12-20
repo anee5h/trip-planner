@@ -69,14 +69,14 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "https://www.umi-jigoku.co.jp/",
+  "officialWebsite": "https://www.beppu-jigoku.com/",
   "ratingsSchemaVersion": 2,
   "municipalityId": "Oita:beppu",
   "role": "poi",
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-04",
     "reviewedBy": "Kyushu Regional Editorial Batch",
     "sources": [

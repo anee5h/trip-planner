@@ -50,7 +50,7 @@
     "attribution": "先従隗始, CC0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichijōdani_Asakura_Family_Site_20231104_11.jpg"
   },
-  "officialWebsite": "https://www3.fctv.ne.jp/~asakura/",
+  "officialWebsite": "https://ichijo-dani.com/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Fukui:fukui",
@@ -111,9 +111,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www3.fctv.ne.jp/~asakura/",
+        "url": "https://ichijo-dani.com/",
         "title": "Ichijodani Castle (Asakura site) official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",
@@ -122,7 +122,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR B 100名城 audit: new record completing the official list",
     "fieldSources": {
@@ -169,7 +169,7 @@
     },
     "scope": "open_area",
     "basis": "Official Ichijodani site information distinguishes free castle ruins from the separately paid reconstructed town/museum products.",
-    "sourceUrls": ["https://www3.fctv.ne.jp/~asakura/"],
+    "sourceUrls": ["https://ichijo-dani.com/"],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12,
     "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."

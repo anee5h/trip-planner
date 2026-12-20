@@ -80,7 +80,7 @@
     "min": 1,
     "max": 3
   },
-  "officialWebsite": "https://zao-kochan.jp/",
+  "officialWebsite": "https://feel-the-zao.jp/tour/tour-660/",
   "businessHours": "Crater walkable when accessible; Zao Echo Line road closed Nov–Apr",
   "ratingsSchemaVersion": 2,
   "editorial": {
@@ -93,7 +93,7 @@
         "accessedAt": "2026-08-11"
       }
     ],
-    "checkedAt": "2026-08-11",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-57 existing-data audit correction",
     "changes": [
@@ -149,7 +149,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Okama Crater Lake as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://zao-kochan.jp/"],
+    "sourceUrls": ["https://feel-the-zao.jp/tour/tour-660/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

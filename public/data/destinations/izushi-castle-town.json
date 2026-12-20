@@ -22,7 +22,7 @@
     "lat": 35.4647,
     "lng": 134.8744
   },
-  "officialWebsite": "https://www.daytrip-kansai.gtia.jp/",
+  "officialWebsite": "https://daytrip-izushi.jp/",
   "rating": 4.6,
   "editorial": {
     "rating": 4.6,
@@ -32,13 +32,13 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.daytrip-kansai.gtia.jp/",
+        "url": "https://daytrip-izushi.jp/",
         "title": "Izushi Historic Castle Town",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "walkingMin": [
@@ -143,7 +143,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Izushi Historic Castle Town as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.daytrip-kansai.gtia.jp/"],
+    "sourceUrls": ["https://daytrip-izushi.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

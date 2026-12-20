@@ -50,7 +50,7 @@
     "attribution": "Akahito Yamabe, CC BY-SA 4.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_Sunpu_Castle_(1).jpg"
   },
-  "officialWebsite": "https://www.city.shizuoka.jp/",
+  "officialWebsite": "https://sumpu-castlepark.com/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Shizuoka:shizuoka",
@@ -106,9 +106,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.city.shizuoka.jp/",
+        "url": "https://sumpu-castlepark.com/",
         "title": "Sunpu Castle official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",
@@ -117,7 +117,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR B 100名城 audit: new record completing the official list",
     "fieldSources": {
@@ -164,7 +164,7 @@
     },
     "scope": "open_area",
     "basis": "Official Shizuoka City information identifies Sunpu Park as free; the East Gate/seasonal structures are separate products, not a single park admission.",
-    "sourceUrls": ["https://www.city.shizuoka.jp/"],
+    "sourceUrls": ["https://sumpu-castlepark.com/"],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12,
     "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."

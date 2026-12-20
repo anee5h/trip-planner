@@ -83,7 +83,7 @@
     "min": 4,
     "max": 8
   },
-  "officialWebsite": "https://www.shosenkyo-kankoukyoukai.com/",
+  "officialWebsite": "https://www.shosenkyo-kankoukyokai.com/",
   "businessHours": "Open access",
   "municipalityId": "Yamanashi:kofu",
   "imageMetadata": {
@@ -119,7 +119,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Shosenkyo Gorge as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.shosenkyo-kankoukyoukai.com/"],
+    "sourceUrls": ["https://www.shosenkyo-kankoukyokai.com/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

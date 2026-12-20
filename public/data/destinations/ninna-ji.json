@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "kyoto-city"
   },
-  "officialWebsite": "http://www.ninnaji.or.jp",
+  "officialWebsite": "https://ninnaji.jp/",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Kyoto City"],
@@ -104,37 +104,37 @@
       },
       {
         "type": "official",
-        "url": "http://www.ninnaji.or.jp",
+        "url": "https://ninnaji.jp/",
         "title": "Ninna-ji official website",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-13",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "description": [
         {
           "type": "official",
-          "url": "http://www.ninnaji.or.jp",
+          "url": "https://ninnaji.jp/",
           "title": "Ninna-ji official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.en.description": [
         {
           "type": "official",
-          "url": "http://www.ninnaji.or.jp",
+          "url": "https://ninnaji.jp/",
           "title": "Ninna-ji official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.ja.description": [
         {
           "type": "official",
-          "url": "http://www.ninnaji.or.jp",
+          "url": "https://ninnaji.jp/",
           "title": "Ninna-ji official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "comfort": [
@@ -209,7 +209,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity is the open worship grounds of Ninna-ji; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-    "sourceUrls": ["http://www.ninnaji.or.jp"],
+    "sourceUrls": ["https://ninnaji.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

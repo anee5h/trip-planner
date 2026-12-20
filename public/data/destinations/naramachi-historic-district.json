@@ -22,7 +22,7 @@
     "lat": 34.6781,
     "lng": 135.8308
   },
-  "officialWebsite": "https://www.naramachi-info.jp/",
+  "officialWebsite": "https://naramachiinfo.jp/",
   "rating": 4.7,
   "editorial": {
     "rating": 4.7,
@@ -32,13 +32,13 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.naramachi-info.jp/",
+        "url": "https://naramachiinfo.jp/",
         "title": "Naramachi Historic Lattice District",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "walkingMin": [

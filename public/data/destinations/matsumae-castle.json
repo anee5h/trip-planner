@@ -109,7 +109,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR B 100名城 audit: new record completing the official list",
     "fieldSources": {
@@ -156,7 +156,9 @@
     },
     "scope": "open_area",
     "basis": "Castle park/core free; keep history museum ¥360 optional.",
-    "sourceUrls": ["https://www.matsumae-castle.jp/"],
+    "sourceUrls": [
+      "https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/"
+    ],
     "checkedAt": "2026-08-14"
   },
   "localTransport": {

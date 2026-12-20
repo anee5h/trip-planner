@@ -83,7 +83,7 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "https://inadani-see.net/en/takato-castle-site-park/",
+  "officialWebsite": "https://www.inacity.jp/kankojoho/sakura_meisho/takatojoshi_sakura/index.html",
   "businessHours": "Open access",
   "crowdMetadata": {
     "method": "unknown",
@@ -112,7 +112,9 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Takato Castle Park as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://inadani-see.net/en/takato-castle-site-park/"],
+    "sourceUrls": [
+      "https://www.inacity.jp/kankojoho/sakura_meisho/takatojoshi_sakura/index.html"
+    ],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

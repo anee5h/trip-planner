@@ -51,7 +51,7 @@
     "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shodoshima_Olive_Park_Shodo_Island_Japan04n.jpg"
   },
-  "officialWebsite": "https://www.shodoshima-kankou.jp/",
+  "officialWebsite": "https://shodoshima.or.jp/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Kagawa:shodoshima",
@@ -106,9 +106,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.shodoshima-kankou.jp/",
+        "url": "https://shodoshima.or.jp/",
         "title": "Shodoshima Island official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",
@@ -117,7 +117,7 @@
         "accessedAt": "2026-09-02"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR E thematic audit: new curated member record",
     "fieldSources": {
@@ -197,7 +197,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Shodoshima Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.shodoshima-kankou.jp/"],
+    "sourceUrls": ["https://shodoshima.or.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

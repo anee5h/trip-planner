@@ -77,7 +77,7 @@
     "min": 1.5,
     "max": 3
   },
-  "officialWebsite": "https://pcf.city.hiroshima.jp/",
+  "officialWebsite": "https://hpmmuseum.jp/?lang=eng",
   "businessHours": "Mar–Nov 07:30–19:00 (Aug until 20:00; Aug 5–6 until 21:00); Dec–Feb 07:30–18:00; last entry 30 min before close; closed Dec 30–31. Online reservation required for the 07:30–08:30 window and the last hour of the day.",
   "municipalityId": "Hiroshima:hiroshima",
   "kind": "museum",
@@ -119,7 +119,7 @@
     ],
     "reviewedAt": "2026-08-10",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-08-10",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-32 Chugoku beta expansion",
     "changes": [
@@ -213,7 +213,7 @@
     },
     "scope": "general_entry",
     "basis": "Official Hiroshima Peace Memorial Museum visitor guide: adult individual admission ¥200. This record is the museum; the surrounding Peace Memorial Park is free and is a separate record (hiroshima-peace-memorial-park).",
-    "sourceUrls": ["https://pcf.city.hiroshima.jp/"],
+    "sourceUrls": ["https://hpmmuseum.jp/?lang=eng"],
     "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },

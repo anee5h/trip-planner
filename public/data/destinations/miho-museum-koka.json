@@ -22,7 +22,7 @@
     "lat": 34.9147,
     "lng": 136.0225
   },
-  "officialWebsite": "https://www.miho.web.id/en/",
+  "officialWebsite": "https://www.miho.jp/en/",
   "rating": 4.9,
   "editorial": {
     "rating": 4.9,
@@ -32,13 +32,13 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.miho.web.id/en/",
+        "url": "https://www.miho.jp/en/",
         "title": "Miho Museum Koka",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "recommendedVisitHours": [

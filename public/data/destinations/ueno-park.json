@@ -36,7 +36,7 @@
   "relationships": {
     "parentDestinationId": "taito-city"
   },
-  "officialWebsite": "http://www.kensetsu.metro.tokyo.jp/toubuk/ueno/index_top.html",
+  "officialWebsite": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno",
   "officialWebsiteRequirement": "none",
   "categories": ["Nature"],
   "tags": ["Nature", "Taito City"],
@@ -110,12 +110,12 @@
       },
       {
         "type": "official",
-        "url": "http://www.kensetsu.metro.tokyo.jp/toubuk/ueno/index_top.html",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno",
         "title": "Ueno Park official website",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
     "fieldSources": {

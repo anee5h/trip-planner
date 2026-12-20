@@ -57,7 +57,7 @@
   "openingHoursJa": "毎日10:00～16:00発（約1時間毎）。荒天時・基地行事時は運休。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.sasebo99.com/en/spot/556",
+    "sourceUrl": "https://www.sasebo99.com/tour/100011",
     "hoursNote": "Cruises may be cancelled due to weather or naval base operations"
   },
   "transportOptions": {
@@ -106,9 +106,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.sasebo99.com/en/spot/556",
+        "url": "https://www.sasebo99.com/tour/100011",
         "title": "Sasebo Naval Port Cruise Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -117,7 +117,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -149,7 +149,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.sasebo99.com/en/spot/556",
+  "officialWebsite": "https://www.sasebo99.com/tour/100011",
   "municipalityId": "Nagasaki:sasebo",
   "seasonMetadata": {
     "method": "unknown",

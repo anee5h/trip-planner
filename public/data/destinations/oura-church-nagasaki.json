@@ -81,12 +81,12 @@
     "min": 5,
     "max": 7
   },
-  "officialWebsite": "https://nagasaki-oura-church.jp/",
+  "officialWebsite": "https://kyoukaigun.jp/",
   "municipalityId": "Nagasaki:nagasaki",
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-04",
     "reviewedBy": "Kyushu Regional Editorial Batch",
     "sources": [
@@ -124,7 +124,7 @@
   "openingHoursJa": "08:30～18:00",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://nagasaki-oura-church.jp/en"
+    "sourceUrl": "https://kyoukaigun.jp/en/"
   },
   "notesJa": "日曜朝のミサ中の観光はご遠慮ください。",
   "transportMetadata": {

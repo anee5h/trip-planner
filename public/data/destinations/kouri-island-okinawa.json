@@ -83,7 +83,7 @@
     "min": 4,
     "max": 10
   },
-  "officialWebsite": "https://www.nakijin-kankou.jp/",
+  "officialWebsite": "https://www.nakijinson.jp/spot.php?id=13&ct=1",
   "businessHours": "Open access (island); ferry and facility schedules vary",
   "ratingsSchemaVersion": 2,
   "kind": "island",
@@ -102,7 +102,7 @@
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-08-03",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-03",
     "sources": [
       {
@@ -197,7 +197,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Kouri Island & Heart Rock as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.nakijin-kankou.jp/"],
+    "sourceUrls": ["https://www.nakijinson.jp/spot.php?id=13&ct=1"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

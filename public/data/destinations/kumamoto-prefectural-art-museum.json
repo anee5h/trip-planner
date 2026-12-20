@@ -117,7 +117,7 @@
         "accessedAt": "2026-08-04"
       }
     ],
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR 12C Kyushu Regional Expansion",
     "changes": [
@@ -179,7 +179,7 @@
   "openingHoursJa": "09:30～17:15",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.museum.pref.kumamoto.jp/english/"
+    "sourceUrl": "https://www.pref.kumamoto.jp/site/museum/"
   },
   "notesJa": "熊本城から徒歩圏内で九州ゆかりの作家を中心に展示しています。",
   "bestSeason": "All Year (indoor)",

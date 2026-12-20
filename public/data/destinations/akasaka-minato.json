@@ -67,20 +67,20 @@
     "min": 4,
     "max": 6
   },
-  "officialWebsite": "https://visit-minato-city.tokyo.jp/",
+  "officialWebsite": "https://visit-minato-city.tokyo/en/",
   "businessHours": "09:00 - 17:00 (Daily)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
         "type": "official",
-        "url": "https://visit-minato-city.tokyo.jp/",
+        "url": "https://visit-minato-city.tokyo/en/",
         "title": "Akasaka (Minato) official website",
-        "accessedAt": "2026-08-02"
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
@@ -171,7 +171,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Akasaka (Minato) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://visit-minato-city.tokyo.jp/"],
+    "sourceUrls": ["https://visit-minato-city.tokyo/en/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

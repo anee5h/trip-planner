@@ -82,7 +82,7 @@
     "min": 6,
     "max": 12
   },
-  "officialWebsite": "https://www.fukuikankou.jp/",
+  "officialWebsite": "https://fuku-iro.jp/",
   "businessHours": "09:30 - 17:00 (Closed Mondays)",
   "seasonMetadata": {
     "method": "unknown",
@@ -136,7 +136,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Fukui City as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.fukuikankou.jp/"],
+    "sourceUrls": ["https://fuku-iro.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

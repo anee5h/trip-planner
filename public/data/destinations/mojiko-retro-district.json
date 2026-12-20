@@ -99,9 +99,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://mojiko-retro.jp/",
+        "url": "https://www.mojiko.info/",
         "title": "Mojiko Retro District Official Website",
-        "accessedAt": "2026-08-04"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -110,7 +110,7 @@
         "accessedAt": "2026-08-04"
       }
     ],
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR 12C Kyushu Regional Expansion",
     "changes": [
@@ -142,13 +142,13 @@
       ]
     }
   },
-  "officialWebsite": "https://mojiko-retro.jp/",
+  "officialWebsite": "https://www.mojiko.info/",
   "municipalityId": "Fukuoka:kitakyushu",
   "openingHours": "No fixed opening hours (district area)",
   "openingHoursJa": "営業時間の設定なし（地区エリア）",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.gururich-kitaq.com/en/spot/mojiko-retro-area"
+    "sourceUrl": "https://www.mojiko.info/"
   },
   "notesJa": "夕暮れ時には歴史的建造物のライトアップが美しいです。",
   "seasonMetadata": {
@@ -190,7 +190,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Mojiko Retro District as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://mojiko-retro.jp/"],
+    "sourceUrls": ["https://www.mojiko.info/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

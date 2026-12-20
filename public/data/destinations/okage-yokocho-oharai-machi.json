@@ -22,7 +22,7 @@
     "lat": 34.4608,
     "lng": 136.7247
   },
-  "officialWebsite": "https://okageyokocho.jp/",
+  "officialWebsite": "https://okageyokocho.com/",
   "rating": 4.8,
   "editorial": {
     "rating": 4.8,
@@ -32,13 +32,13 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://okageyokocho.jp/",
+        "url": "https://okageyokocho.com/",
         "title": "Okage Yokocho & Oharai-machi",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "walkingMin": [
@@ -141,7 +141,7 @@
     },
     "scope": "open_area",
     "basis": "Okage Yokocho: free to stroll (official site); food/souvenirs per stall",
-    "sourceUrls": ["https://okageyokocho.jp/"],
+    "sourceUrls": ["https://okageyokocho.com/"],
     "checkedAt": "2026-08-28"
   },
   "localTransport": {

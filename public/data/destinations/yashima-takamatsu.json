@@ -69,7 +69,7 @@
   "parkingJa": "【駐車場】公式サイトで最新の駐車場情報をご確認ください。",
   "openingHoursJa": "屋島は常時開放。屋島寺の納経受付は7:00～17:00。",
   "businessHours": "Open access; Yashima-ji temple office 07:00–17:00",
-  "officialWebsite": "https://www.yashima-navi.jp/en/about/",
+  "officialWebsite": "https://www.my-kagawa.jp/feature/yashima/top",
   "content": {
     "en": {
       "name": "Yashima",
@@ -87,9 +87,9 @@
     "sources": [
       {
         "type": "tourism_board",
-        "url": "https://www.yashima-navi.jp/en/about/",
+        "url": "https://www.my-kagawa.jp/feature/yashima/top",
         "title": "all YASHIMA — Takamatsu City official Yashima tourism site",
-        "accessedAt": "2026-08-10"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "tourism_board",
@@ -98,7 +98,7 @@
         "accessedAt": "2026-08-10"
       }
     ],
-    "checkedAt": "2026-08-10",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-31 Shikoku beta expansion",
     "changes": [
@@ -176,7 +176,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Yashima as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.yashima-navi.jp/en/about/"],
+    "sourceUrls": ["https://www.my-kagawa.jp/feature/yashima/top"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

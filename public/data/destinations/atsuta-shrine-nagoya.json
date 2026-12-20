@@ -75,7 +75,7 @@
   "role": "poi",
   "placeType": "destination",
   "areaId": "atsuta",
-  "officialWebsite": "https://www.atsutajingu.or.jp/",
+  "officialWebsite": "https://www.nagoya-info.jp/en/spot/detail/11/",
   "businessHours": "Open 24 hours (Treasure hall 09:00 - 16:30)",
   "municipalityId": "Aichi:nagoya",
   "imageMetadata": {
@@ -123,7 +123,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Atsuta Shrine (Nagoya) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.atsutajingu.or.jp/"],
+    "sourceUrls": ["https://www.nagoya-info.jp/en/spot/detail/11/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

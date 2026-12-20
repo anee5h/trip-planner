@@ -95,37 +95,37 @@
       },
       {
         "type": "official",
-        "url": "https://www.kobe-kankou.jp/",
+        "url": "https://www.feel-kobe.jp/facilities/0000000093/",
         "title": "Official website for Nunobiki Falls",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-13",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "description": [
         {
           "type": "official",
-          "url": "https://www.kobe-kankou.jp/",
+          "url": "https://www.feel-kobe.jp/facilities/0000000093/",
           "title": "Official website for Nunobiki Falls",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.en.description": [
         {
           "type": "official",
-          "url": "https://www.kobe-kankou.jp/",
+          "url": "https://www.feel-kobe.jp/facilities/0000000093/",
           "title": "Official website for Nunobiki Falls",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.ja.description": [
         {
           "type": "official",
-          "url": "https://www.kobe-kankou.jp/",
+          "url": "https://www.feel-kobe.jp/facilities/0000000093/",
           "title": "Official website for Nunobiki Falls",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "recommendedVisitHours": [
@@ -168,7 +168,7 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "officialWebsite": "https://www.kobe-kankou.jp/",
+  "officialWebsite": "https://www.feel-kobe.jp/facilities/0000000093/",
   "businessHours": "Open access",
   "nearHubs": ["kobe-city"],
   "notesJa": "【見どころ】布引の滝 (兵庫県)は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
@@ -221,7 +221,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Nunobiki Falls as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://www.kobe-kankou.jp/"],
+    "sourceUrls": ["https://www.feel-kobe.jp/facilities/0000000093/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

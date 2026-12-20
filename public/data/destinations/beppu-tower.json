@@ -111,9 +111,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://beppu-tower.com/",
+        "url": "https://bepputower.co.jp/",
         "title": "Beppu Tower Official Website",
-        "accessedAt": "2026-08-04"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -122,7 +122,7 @@
         "accessedAt": "2026-08-04"
       }
     ],
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR 12C Kyushu Regional Expansion",
     "changes": [
@@ -170,7 +170,7 @@
       ]
     }
   },
-  "officialWebsite": "https://beppu-tower.com/",
+  "officialWebsite": "https://bepputower.co.jp/",
   "municipalityId": "Oita:beppu",
   "openingHours": "09:30–21:30",
   "openingHoursJa": "09:30～21:30",

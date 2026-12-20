@@ -69,7 +69,7 @@
   "parkingJa": "【駐車場】公式サイトで最新の駐車場情報をご確認ください。",
   "openingHoursJa": "1月7:00～17:00、2月7:00～17:30、3月6:30～18:00、4～5月5:30～18:30、6～8月5:30～19:00、9月5:30～18:30、10月6:00～17:30、11月6:30～17:00、12月7:00～17:00（年中無休）。",
   "businessHours": "Open year-round; hours vary by month (07:00–17:00 in Jan and Dec)",
-  "officialWebsite": "https://www.art-takamatsu.com/en/spot/entry-642.html",
+  "officialWebsite": "https://www.my-kagawa.jp/ritsuringarden/",
   "content": {
     "en": {
       "name": "Ritsurin Garden",
@@ -93,9 +93,9 @@
       },
       {
         "type": "tourism_board",
-        "url": "https://www.art-takamatsu.com/en/spot/entry-642.html",
+        "url": "https://www.my-kagawa.jp/ritsuringarden/",
         "title": "Ritsurin Garden — Experience Takamatsu (English)",
-        "accessedAt": "2026-08-10"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "tourism_board",
@@ -104,7 +104,7 @@
         "accessedAt": "2026-08-10"
       }
     ],
-    "checkedAt": "2026-08-10",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-31 Shikoku beta expansion",
     "changes": [
@@ -183,7 +183,7 @@
     },
     "scope": "general_entry",
     "basis": "Official Takamatsu tourism organization listing lists adult Ritsurin Garden admission at ¥500; discounts and optional experiences excluded.",
-    "sourceUrls": ["https://www.art-takamatsu.com/en/spot/entry-642.html"],
+    "sourceUrls": ["https://www.my-kagawa.jp/ritsuringarden/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

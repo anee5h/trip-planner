@@ -101,12 +101,12 @@
       },
       {
         "type": "official",
-        "url": "https://www.kanayama-jinja.or.jp/",
+        "url": "https://www.kanagawa-kankou.or.jp/spot/1234",
         "title": "Official website for Kanayama Shrine",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
     "fieldSources": {
@@ -129,9 +129,9 @@
       "officialWebsite": [
         {
           "type": "official",
-          "url": "https://www.kanayama-jinja.or.jp/",
+          "url": "https://www.kanagawa-kankou.or.jp/spot/1234",
           "title": "Official website for Kanayama Shrine",
-          "accessedAt": "2026-07-29"
+          "accessedAt": "2026-12-20"
         }
       ],
       "comfort": [
@@ -165,7 +165,7 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "officialWebsite": "https://www.kanayama-jinja.or.jp/",
+  "officialWebsite": "https://www.kanagawa-kankou.or.jp/spot/1234",
   "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
   "notesJa": "観光客で混雑する前の早朝の参拝が、最も静寂で洗練された雰囲気を体験できます。",
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
@@ -212,7 +212,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity is the open worship grounds of Kanayama Shrine; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-    "sourceUrls": ["https://www.kanayama-jinja.or.jp/"],
+    "sourceUrls": ["https://www.kanagawa-kankou.or.jp/spot/1234"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
