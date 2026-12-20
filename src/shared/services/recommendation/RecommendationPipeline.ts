@@ -12,6 +12,7 @@ import {
   type RecommendationBudgetEvidence,
 } from "./RecommendationBudgetEvidence";
 import {
+  type DayTripTravelEfficiency,
   hasPersonalizedOrigin,
   getDayTripTravelDurationEvidence,
   matchesPersonalizedDayTripDuration,
@@ -56,6 +57,36 @@ function coordinatesWithinOneKm(
       b.coordinates.lng,
     ) < 1
   );
+}
+
+// A full day should offer time at the destination and a change of scene.
+// Distance only measures locality. Beyond 25 km there is no reward for
+// going farther, and the existing travel burden still applies.
+function fullDayFit(
+  destination: Destination,
+  context: RecommendationContext,
+  trip?: DayTripTravelEfficiency,
+) {
+  const origin = context.homeStationCoords;
+  const point = destination.coordinates;
+  if (context.tripDuration !== "fullDay" || !origin || !point || !trip)
+    return 0;
+  const km = getDistance(origin.lat, origin.lng, point.lat, point.lng);
+  if (!Number.isFinite(km)) return 0;
+  const locality = Math.min(1, Math.max(0, (25 - km) / 15));
+  // Prefer five hours on site and at most four hours in transit round trip.
+  const shortVisit = Math.max(0, 1 - trip.visitHours / 5);
+  const excessHours = Math.min(4, Math.max(0, trip.travelHours - 4));
+  // A district with a secondary Theme Park tag isn't itself an all-day park.
+  const allDayPark =
+    trip.visitHours >= 6 &&
+    (destination.kind === "theme_park" ||
+      destination.kind === "amusement_park" ||
+      destination.categories[0] === "Theme Park");
+  const vibe = context.vibe ?? context.tripType;
+  const parkRequested = vibe === "themepark" || vibe === "themeParks";
+  const localPenalty = allDayPark ? (parkRequested ? 0 : 24) : 30;
+  return -localPenalty * locality - 20 * shortVisit - 7.5 * excessHours;
 }
 
 export function diversifyRecommendations(
@@ -363,8 +394,14 @@ export function runRecommendationPipeline(
       const condition = context.travelDates
         ? evaluateTravelConditions(candidate, context.travelDates)
         : undefined;
+      const dayFit = fullDayFit(
+        candidate,
+        context,
+        scoreResult.dayTripTravelEfficiency,
+      );
       const totalScore =
         scoreResult.score +
+        dayFit +
         (weekend?.scoreDelta ?? 0) +
         (condition?.scoreDelta ?? 0);
       const match = createRecommendationMatch(
@@ -522,6 +559,7 @@ export function runRecommendationPipeline(
         total: totalScore,
         transport: scoreResult.bestModeScore,
       };
+      if (dayFit) scoreContributions.fullDayFit = dayFit;
       if (scoreResult.dayTripTravelEfficiency) {
         scoreContributions.dayTripTravelEfficiency =
           scoreResult.dayTripTravelEfficiency.contribution;
