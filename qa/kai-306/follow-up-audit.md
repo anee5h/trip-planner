@@ -12999,12 +12999,12 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
 
-## 65. KAI-576 (1/N) — Upgrade live HTTPS URLs, fill not_applicable provenance, and lock shrunk warning baseline
+## 65. KAI-576 (1/N) — Upgrade live HTTPS URLs and lock shrunk warning baseline
 
 - Date: 2026-12-20.
-- Reason: Upgrade 80 live-verified http:// URL occurrences (49 unique hosts) to https://, populate sourceUrls and checkedAt on 41 non-hub not_applicable admissions (preserving frozen KAI-323 pilot records and KAI-291A transit-anchor review roles), and shrink catalog-warnings-baseline.json from 1,599 to 436 warning instances.
+- Reason: Upgrade live-verified http:// URL occurrences to https:// and shrink catalog-warnings-baseline.json from 1,599 to 436 warning instances (the 41 provisional not_applicable provenance fills were reverted after review because copied officialWebsite/tourism-portal pages did not establish a no-admission claim).
 - Related PR: KAI-576 (1/N) (Local work).
-- Canonical SHA-256: `5f55946ac9de` → `7932c4809957`.
+- Canonical SHA-256: `61ee1de10134` → `7479623ba543`.
 - Revert: no.
 
 - Source (2026-12-20): [https://amanoiwato-jinja.jp/](https://amanoiwato-jinja.jp/).
@@ -13093,29 +13093,13 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-20): [https://yufuin.gr.jp/](https://yufuin.gr.jp/).
 - Source (2026-12-20): [https://zao-fox-village.com/](https://zao-fox-village.com/).
 
-### amanoiwato-shrine
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
 ### anamori-inari-shrine
 
 - Changed paths: `openingHoursMetadata.sourceUrl`, `officialWebsite`, `admission.sourceUrls`.
 
-### aoshima-island-miyazaki
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
 ### arakawa-nature-park
 
 - Changed paths: `openingHoursMetadata.sourceUrl`, `officialWebsite`, `admission.sourceUrls`.
-
-### arita-porcelain-town
-
-- Changed paths: `admission.sourceUrls`.
-
-### bise-fukugi-tree-road-motobu
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### boso-no-mura
 
@@ -13124,14 +13108,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### chiba-city-folk-museum
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
-
-### chokai-san
-
-- Changed paths: `admission.sourceUrls`.
-
-### daikanbo-viewpoint-aso
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### engakuji
 
@@ -13153,18 +13129,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
 
-### heiwadai-park-miyazaki
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
-### higashi-hennazaki-cape-miyako
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
-### himi
-
-- Changed paths: `admission.sourceUrls`.
-
 ### hiroshima-peace-memorial-park
 
 - Changed paths: `admission.sourceUrls`.
@@ -13173,22 +13137,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `officialWebsite`.
 
-### irabu-bridge-irabujima-miyako
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
-### ishidake-observatory
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
-### kabira-bay-ishigaki
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
-### katayamazu-onsen
-
-- Changed paths: `admission.sourceUrls`.
-
 ### katori-jingu
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
@@ -13196,10 +13144,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### kawasaki-daishi
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
-
-### kinrin-lake-yufuin
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### kitakata-kura-district
 
@@ -13217,33 +13161,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `openingHoursMetadata.sourceUrl`.
 
-### kokusai-dori-naha
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
 ### komachi-street
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
-
-### komyozenji-temple-dazaifu
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
-### kumano-city
-
-- Changed paths: `admission.sourceUrls`.
-
-### kumano-kodo
-
-- Changed paths: `admission.sourceUrls`.
-
-### kurayoshi
-
-- Changed paths: `admission.sourceUrls`.
-
-### kusasenri-meadow-aso
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### kyoto-international-manga-museum
 
@@ -13261,21 +13181,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
 
-### mikuni-port-fukui
-
-- Changed paths: `admission.sourceUrls`.
-
 ### miraikan
 
 - Changed paths: `officialWebsite`.
-
-### misasa-onsen
-
-- Changed paths: `admission.sourceUrls`.
-
-### mitaki-dera
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### nagoya-city-art-museum
 
@@ -13289,14 +13197,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
 
-### naminoue-shrine-naha
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
-### nanatsugama-sea-caves
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
 ### nanzen-ji
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
@@ -13304,18 +13204,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### nara-park-todaiji
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
-
-### nasu
-
-- Changed paths: `admission.sourceUrls`.
-
-### nasu-kogen-highlands
-
-- Changed paths: `admission.sourceUrls`.
-
-### nasu-steam-onsen
-
-- Changed paths: `admission.sourceUrls`.
 
 ### national-museum-of-nature-and-science
 
@@ -13329,17 +13217,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
 
-### oki-islands
-
-- Changed paths: `admission.sourceUrls`.
-
 ### omoide-yokocho
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
-
-### owase
-
-- Changed paths: `admission.sourceUrls`.
 
 ### sapporo-clock-tower
 
@@ -13357,10 +13237,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `officialWebsite`.
 
-### shirakami-sanchi
-
-- Changed paths: `admission.sourceUrls`.
-
 ### shunkaen-bonsai-museum
 
 - Changed paths: `openingHoursMetadata.sourceUrl`, `officialWebsite`, `admission.sourceUrls`.
@@ -13373,17 +13249,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
 
-### takeo-onsen
-
-- Changed paths: `admission.sourceUrls`.
-
 ### takkoku-no-iwa
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
-
-### tamatorizaki-viewpoint-ishigaki
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### tanzawa-oyama
 
@@ -13393,10 +13261,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `officialWebsite`.
 
-### tokyo-station-chiyoda
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
 ### tsugaru
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
@@ -13405,37 +13269,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
 
-### ureshino-onsen
-
-- Changed paths: `admission.sourceUrls`.
-
-### wajima-morning-market
-
-- Changed paths: `admission.sourceUrls`.
-
 ### wakayama-castle
 
 - Changed paths: `officialWebsite`, `openingHoursMetadata.sourceUrl`.
-
-### yamanaka-onsen
-
-- Changed paths: `admission.sourceUrls`.
-
-### yonago
-
-- Changed paths: `admission.sourceUrls`.
-
-### yonaha-maehama-beach-miyako
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
-### yonehara-beach-coral-ishigaki
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
-
-### yufuin-onsen-ryokan-district
-
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### zao-fox-village-miyagi
 

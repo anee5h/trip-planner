@@ -105,7 +105,7 @@
     },
     "scope": "open_area",
     "basis": "Town and highland roads free; gardens, ropeway and museums paid.",
-    "sourceUrls": ["https://www.nasukogen.org/"],
+    "sourceUrls": [],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {
