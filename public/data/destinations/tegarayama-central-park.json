@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tegarayama Central Park before planning a visit.",
   "notesJa": "手柄山平和公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Multiple paid lots around the park (e.g., 1st Multi-story Lot ~498 cars, Budokan Lot ~196 cars, Baseball West ~324 / East ~251 cars, former Culture Center South ~207 cars). Standard fee: ¥200 flat per day (within operating hours).",
+  "parkingJa": "周辺に複数駐車場あり（第1立体約498台、武道館前約196台、野球場西約324台・東約251台、旧文化センター南約207台等）。普通車1日1回200円。",
+  "openingHours": "Park grounds: open daily (renamed Tegarayama Peace Park in April 2025). Individual park facilities (aquarium, greenhouse botanical garden, peace museum, and sports venues) operate on separate schedules; check each facility's official page.",
+  "openingHoursJa": "公園敷地：終日開放（2025年4月に「手柄山平和公園」へ名称変更）。姫路市立水族館・手柄山温室植物園・平和資料館・スポーツ施設等は各施設の営業時間・休館日に準じます。",
   "content": {
     "en": {
       "name": "Tegarayama Central Park",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tegarayama Central Park before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general park entry.",
+      "parking": "Multiple paid lots around the park (e.g., 1st Multi-story Lot ~498 cars, Budokan Lot ~196 cars, Baseball West ~324 / East ~251 cars, former Culture Center South ~207 cars). Standard fee: ¥200 flat per day (within operating hours).",
+      "openingHours": "Park grounds: open daily (renamed Tegarayama Peace Park in April 2025). Individual park facilities (aquarium, greenhouse botanical garden, peace museum, and sports venues) operate on separate schedules; check each facility's official page."
     },
     "ja": {
       "name": "手柄山平和公園",
@@ -61,9 +61,9 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "手柄山平和公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般の公園利用は予約不要。",
+      "parking": "周辺に複数駐車場あり（第1立体約498台、武道館前約196台、野球場西約324台・東約251台、旧文化センター南約207台等）。普通車1日1回200円。",
+      "openingHours": "公園敷地：終日開放（2025年4月に「手柄山平和公園」へ名称変更）。姫路市立水族館・手柄山温室植物園・平和資料館・スポーツ施設等は各施設の営業時間・休館日に準じます。"
     }
   },
   "officialWebsite": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
@@ -139,9 +139,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Himeji City page describes Tegarayama Central Park as a public park with open grounds; optional paid pool, aquarium, botanical garden, sports facilities and parking are separate.",
+    "basis": "Public park grounds are free to enter; individual facilities inside the park (aquarium, botanical garden, sports venues) charge separate admission.",
     "sourceUrls": ["https://www.city.himeji.lg.jp/kanko/0000002775.html"],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Tegarayama Central Park in Himeji City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -226,8 +226,8 @@
         {
           "type": "official",
           "url": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
-          "title": "Tegarayama Central Park official information",
-          "accessedAt": "2026-12-19"
+          "title": "Tegarayama Central Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +251,14 @@
           "title": "Japanese Wikipedia: 手柄山平和公園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.himeji.lg.jp/kanko/0000002775.html",
+          "title": "Tegarayama Central Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +273,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.himeji.lg.jp/kanko/0000002775.html"
+  },
+  "reservation": "Not required for general park entry.",
+  "reservationJa": "一般の公園利用は予約不要。"
 }

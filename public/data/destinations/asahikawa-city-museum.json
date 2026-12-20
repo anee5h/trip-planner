@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Asahikawa City Museum before planning a visit.",
   "notesJa": "旭川市博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free shared parking at Asahikawa Taisetsu Crystal Hall.",
+  "parkingJa": "無料駐車場あり（旭川市大雪クリスタルホールと共用）。",
+  "openingHours": "09:00–17:00 (last admission 16:30); closed 2nd & 4th Mondays Oct–May (next weekday if a holiday), Dec 30–Jan 4, and maintenance days; open daily Jun–Sep. Note: upcoming temporary closure Dec 27, 2026–Jan 27, 2027 for lighting renovation.",
+  "openingHoursJa": "9:00〜17:00（入館は16:30まで）。休館日：10月〜5月の第2・第4月曜日（祝日の場合は翌火曜日）、年末年始（12月30日〜1月4日）、設備点検日（6月〜9月は無休）。※展示室照明更新工事のため2026年12月27日〜2027年1月27日は臨時休館予定。",
   "content": {
     "en": {
       "name": "Asahikawa City Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Asahikawa City Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits.",
+      "parking": "Free shared parking at Asahikawa Taisetsu Crystal Hall.",
+      "openingHours": "09:00–17:00 (last admission 16:30); closed 2nd & 4th Mondays Oct–May (next weekday if a holiday), Dec 30–Jan 4, and maintenance days; open daily Jun–Sep. Note: upcoming temporary closure Dec 27, 2026–Jan 27, 2027 for lighting renovation."
     },
     "ja": {
       "name": "旭川市博物館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "旭川市博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人利用は予約不要。",
+      "parking": "無料駐車場あり（旭川市大雪クリスタルホールと共用）。",
+      "openingHours": "9:00〜17:00（入館は16:30まで）。休館日：10月〜5月の第2・第4月曜日（祝日の場合は翌火曜日）、年末年始（12月30日〜1月4日）、設備点検日（6月〜9月は無休）。※展示室照明更新工事のため2026年12月27日〜2027年1月27日は臨時休館予定。"
     }
   },
   "officialWebsite": "https://www.city.asahikawa.hokkaido.jp/hakubutukan/index.html",
@@ -140,11 +140,11 @@
       "max": 440
     },
     "scope": "general_entry",
-    "basis": "Official Asahikawa City Museum page: 常設展入館料 大人 440円, 高校生 290円, 小中学生以下無料 (adult 440 yen).",
+    "basis": "Permanent exhibition: Adult ¥440, HS ¥290, JHS and under free. Exemptions apply for eligible Asahikawa seniors (70+) and disability-handbook holders. Special exhibitions may carry separate fees.",
     "sourceUrls": [
       "https://www.city.asahikawa.hokkaido.jp/hakubutukan/index.html"
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -164,9 +164,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Asahikawa City Museum in Asahikawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -228,8 +228,8 @@
         {
           "type": "official",
           "url": "https://www.city.asahikawa.hokkaido.jp/hakubutukan/index.html",
-          "title": "Asahikawa City Museum official information",
-          "accessedAt": "2026-12-19"
+          "title": "Asahikawa City Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -253,6 +253,14 @@
           "title": "Japanese Wikipedia: 旭川市博物館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/hakubutukan/index.html",
+          "title": "Asahikawa City Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -267,5 +275,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/hakubutukan/index.html"
+  },
+  "reservation": "Not required for individual visits.",
+  "reservationJa": "個人利用は予約不要。"
 }

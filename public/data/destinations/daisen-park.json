@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Daisen Park before planning a visit.",
   "notesJa": "大仙公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking lots: Lots 1 (127 cars), 2 (144 cars), and 3 (98 cars, 15 buses, 10 motorcycles) open 05:00–22:00 (24-hour exit); East Lot (90 cars) open weekends/holidays only 08:00–18:00 (Jan 4–Dec 28). Standard cars: ¥200 up to 2h, +¥100/h, ¥600 max/day; buses ¥1,000; motorcycles free.",
+  "parkingJa": "有料駐車場あり：第1（127台）・第2（144台）・第3（98台、大型・マイクロバス15台、バイク10台）は5:00〜22:00（出庫24時間）。東駐車場（90台）は1/4〜12/28の土日祝8:00〜18:00のみ。普通車2時間まで200円、以降1時間100円、1日最大600円。大型1,000円、バイク無料。",
+  "openingHours": "Park grounds: open daily. Optional facilities such as the Daisen Park Japanese Garden operate on separate daytime schedules (typically 09:00–17:00 Apr–Oct, 09:30–16:30 Nov–Mar; check official site for Monday and year-end/New Year holidays).",
+  "openingHoursJa": "公園敷地：終日開放。日本庭園など園内の一部有料施設は開園時間が異なります（日本庭園は通常9:00〜17:00、11〜3月は9:30〜16:30の場合あり。月曜・年末年始休園等の最新情報は公式サイトを確認）。",
   "content": {
     "en": {
       "name": "Daisen Park",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Daisen Park before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general park entry or parking.",
+      "parking": "Paid parking lots: Lots 1 (127 cars), 2 (144 cars), and 3 (98 cars, 15 buses, 10 motorcycles) open 05:00–22:00 (24-hour exit); East Lot (90 cars) open weekends/holidays only 08:00–18:00 (Jan 4–Dec 28). Standard cars: ¥200 up to 2h, +¥100/h, ¥600 max/day; buses ¥1,000; motorcycles free.",
+      "openingHours": "Park grounds: open daily. Optional facilities such as the Daisen Park Japanese Garden operate on separate daytime schedules (typically 09:00–17:00 Apr–Oct, 09:30–16:30 Nov–Mar; check official site for Monday and year-end/New Year holidays)."
     },
     "ja": {
       "name": "大仙公園",
@@ -61,9 +61,9 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "大仙公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般の公園利用・駐車場は予約不要。",
+      "parking": "有料駐車場あり：第1（127台）・第2（144台）・第3（98台、大型・マイクロバス15台、バイク10台）は5:00〜22:00（出庫24時間）。東駐車場（90台）は1/4〜12/28の土日祝8:00〜18:00のみ。普通車2時間まで200円、以降1時間100円、1日最大600円。大型1,000円、バイク無料。",
+      "openingHours": "公園敷地：終日開放。日本庭園など園内の一部有料施設は開園時間が異なります（日本庭園は通常9:00〜17:00、11〜3月は9:30〜16:30の場合あり。月曜・年末年始休園等の最新情報は公式サイトを確認）。"
     }
   },
   "officialWebsite": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
@@ -139,11 +139,12 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Sakai City Daisen Park page describes the park as a public park with free grounds and optional paid facilities (Japanese garden, museum, parking) separate.",
+    "basis": "Public park grounds are free to enter; optional facilities such as the Japanese Garden (¥200 adult, ¥100 elementary/junior high) charge separate admission.",
     "sourceUrls": [
-      "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html"
+      "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
+      "https://www.daisenteien.jp/"
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -164,9 +165,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Daisen Park in Sakai City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -179,6 +180,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%85%AC%E5%9C%92",
         "title": "Japanese Wikipedia: 大仙公園",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.daisenteien.jp/",
+        "title": "Daisen Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -228,8 +235,8 @@
         {
           "type": "official",
           "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
-          "title": "Daisen Park official information",
-          "accessedAt": "2026-12-19"
+          "title": "Daisen Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -253,6 +260,20 @@
           "title": "Japanese Wikipedia: 大仙公園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
+          "title": "Daisen Park official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.daisenteien.jp/",
+          "title": "Daisen Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -267,5 +288,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html"
+  },
+  "reservation": "Not required for general park entry or parking.",
+  "reservationJa": "一般の公園利用・駐車場は予約不要。"
 }

@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Himeji Central Park before planning a visit.",
   "notesJa": "姫路セントラルパークの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking (~5,000 spaces): standard cars ¥1,200, motorcycles ¥500, buses ¥2,000. Visitors may drive their own car through the drive-through safari.",
+  "parkingJa": "有料駐車場あり（約5,000台）：普通車1,200円、二輪車500円、バス2,000円。マイカーのままドライブスルーサファリ入園可。",
+  "openingHours": "Typically 10:00–17:00 (shorter hours such as 10:00–16:30 in winter); irregular closure days (some Tuesdays/Wednesdays in winter). Check the official operating calendar before visiting.",
+  "openingHoursJa": "通常10:00〜17:00（冬季は10:00〜16:30等短縮営業の場合あり）。不定休（冬季は火・水曜休園日あり）。最新日程は公式営業カレンダーを確認。",
   "content": {
     "en": {
       "name": "Himeji Central Park",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Himeji Central Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general admission, though web tickets and advance booking for certain safari bus tours/experiences are available.",
+      "parking": "Paid parking (~5,000 spaces): standard cars ¥1,200, motorcycles ¥500, buses ¥2,000. Visitors may drive their own car through the drive-through safari.",
+      "openingHours": "Typically 10:00–17:00 (shorter hours such as 10:00–16:30 in winter); irregular closure days (some Tuesdays/Wednesdays in winter). Check the official operating calendar before visiting."
     },
     "ja": {
       "name": "姫路セントラルパーク",
@@ -61,9 +61,9 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "姫路セントラルパークの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般入園は予約不要。WEBチケット購入可、一部のサファリ体験・バスツアーは事前予約制。",
+      "parking": "有料駐車場あり（約5,000台）：普通車1,200円、二輪車500円、バス2,000円。マイカーのままドライブスルーサファリ入園可。",
+      "openingHours": "通常10:00〜17:00（冬季は10:00〜16:30等短縮営業の場合あり）。不定休（冬季は火・水曜休園日あり）。最新日程は公式営業カレンダーを確認。"
     }
   },
   "officialWebsite": "https://www.central-park.co.jp/",
@@ -136,14 +136,17 @@
     "provenance": "verified_source",
     "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "bounded",
+      "kind": "variable",
       "min": 4200,
       "max": 4600
     },
     "scope": "general_entry",
-    "basis": "Official Himeji Central Park ticket page: adult park admission (park + safari) is priced by date at 4,200 / 4,400 / 4,600 yen; child and senior rates separate.",
-    "sourceUrls": ["https://www.central-park.co.jp/ticket/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Date-tiered admission ticket (safari + amusement park entry + seasonal pool/ice skating): Adult (junior high+) ¥4,200–¥4,600; Elementary ¥2,400–¥2,800; Ages 3–preschool ¥1,300–¥1,500; under 3 free. Amusement ride free pass and safari ride bus cost extra.",
+    "sourceUrls": [
+      "https://www.central-park.co.jp/ticket/",
+      "https://www.central-park.co.jp/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -164,9 +167,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Himeji Central Park in Himeji City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -185,6 +188,12 @@
         "url": "https://en.wikipedia.org/wiki/Himeji_Central_Park",
         "title": "English Wikipedia: Himeji Central Park",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.central-park.co.jp/ticket/",
+        "title": "Himeji Central Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -252,8 +261,8 @@
         {
           "type": "official",
           "url": "https://www.central-park.co.jp/",
-          "title": "Himeji Central Park official information",
-          "accessedAt": "2026-12-19"
+          "title": "Himeji Central Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -289,6 +298,20 @@
           "title": "English Wikipedia: Himeji Central Park",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.central-park.co.jp/ticket/",
+          "title": "Himeji Central Park official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.central-park.co.jp/",
+          "title": "Himeji Central Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -303,5 +326,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.central-park.co.jp/"
+  },
+  "reservation": "Not required for general admission, though web tickets and advance booking for certain safari bus tours/experiences are available.",
+  "reservationJa": "一般入園は予約不要。WEBチケット購入可、一部のサファリ体験・バスツアーは事前予約制。"
 }

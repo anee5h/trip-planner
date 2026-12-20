@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hamadera Park before planning a visit.",
   "notesJa": "浜寺公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking across multiple lots (Lots 2 & 3: 165 cars each; Lots 4 & 5 at Senboku Rinkai Ryokuchi: 110 & 75 cars; Lot 1 overflow: 760 cars). Standard cars: ¥390 first hour, ¥510 up to 2h, ¥630 up to 3h, ¥750 up to 4h, ¥870 up to 5h (winter weekday rate changes apply Dec–Feb).",
+  "parkingJa": "有料駐車場あり（第2・第3各165台、泉北臨海緑地の第4：110台・第5：75台、臨時第1：760台）。普通車1時間以内390円、2時間まで510円、以降1時間ごとに加算（12〜2月は冬季平日料金変更あり）。",
+  "openingHours": "Park grounds: open daily. Optional park facilities (such as the traffic amusement park and seasonal swimming pool) operate on individual schedules; see the official website for current facility calendars and maintenance notices.",
+  "openingHoursJa": "公園敷地：終日開放。交通遊園や夏季プールなど園内の各施設は個別の営業時間・休園日あり（最新状況は公式サイトを確認）。",
   "content": {
     "en": {
       "name": "Hamadera Park",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hamadera Park before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general park entry or parking.",
+      "parking": "Paid parking across multiple lots (Lots 2 & 3: 165 cars each; Lots 4 & 5 at Senboku Rinkai Ryokuchi: 110 & 75 cars; Lot 1 overflow: 760 cars). Standard cars: ¥390 first hour, ¥510 up to 2h, ¥630 up to 3h, ¥750 up to 4h, ¥870 up to 5h (winter weekday rate changes apply Dec–Feb).",
+      "openingHours": "Park grounds: open daily. Optional park facilities (such as the traffic amusement park and seasonal swimming pool) operate on individual schedules; see the official website for current facility calendars and maintenance notices."
     },
     "ja": {
       "name": "浜寺公園",
@@ -61,9 +61,9 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "浜寺公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般の公園利用・駐車場は予約不要。",
+      "parking": "有料駐車場あり（第2・第3各165台、泉北臨海緑地の第4：110台・第5：75台、臨時第1：760台）。普通車1時間以内390円、2時間まで510円、以降1時間ごとに加算（12〜2月は冬季平日料金変更あり）。",
+      "openingHours": "公園敷地：終日開放。交通遊園や夏季プールなど園内の各施設は個別の営業時間・休園日あり（最新状況は公式サイトを確認）。"
     }
   },
   "officialWebsite": "https://hamadera.osaka-park.or.jp/",
@@ -139,9 +139,12 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Hamadera Park site describes the park as a public park with free grounds; optional paid parking, sports facilities, events and rides are separate.",
-    "sourceUrls": ["https://hamadera.osaka-park.or.jp/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Public prefectural park is free to enter; optional facilities such as the seasonal swimming pool and BBQ areas charge separate fees.",
+    "sourceUrls": [
+      "https://hamadera.osaka-park.or.jp/",
+      "https://hamadera.osaka-park.or.jp/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +165,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Hamadera Park in Sakai City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +180,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E5%AF%BA%E5%85%AC%E5%9C%92",
         "title": "Japanese Wikipedia: 浜寺公園",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://hamadera.osaka-park.or.jp/access/",
+        "title": "Hamadera Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -226,8 +235,8 @@
         {
           "type": "official",
           "url": "https://hamadera.osaka-park.or.jp/",
-          "title": "Hamadera Park official information",
-          "accessedAt": "2026-12-19"
+          "title": "Hamadera Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +260,20 @@
           "title": "Japanese Wikipedia: 浜寺公園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://hamadera.osaka-park.or.jp/",
+          "title": "Hamadera Park official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://hamadera.osaka-park.or.jp/access/",
+          "title": "Hamadera Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +288,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://hamadera.osaka-park.or.jp/"
+  },
+  "reservation": "Not required for general park entry or parking.",
+  "reservationJa": "一般の公園利用・駐車場は予約不要。"
 }

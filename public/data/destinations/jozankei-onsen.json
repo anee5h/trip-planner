@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Jozankei Onsen before planning a visit.",
   "notesJa": "定山渓温泉の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Public paid parking available at Times Jozankei Kanko Parking (54 spaces, ¥500 per 24 hours, cashless payment only); individual ryokan provide guest parking.",
+  "parkingJa": "公共の有料駐車場「タイムズ定山渓観光駐車場」あり（54台、24時間毎500円、キャッシュレス決済のみ・現金不可）。各宿泊施設には専用駐車場あり。",
+  "openingHours": "Hot spring town streets are viewable daily; Jozankei Tourist Information Center 9:00–17:00 (closed Dec 29–Jan 3); public footbaths such as Jozan Gensen Park 7:00–21:00 and Taro-no-Yu 7:00–20:00. Individual ryokan, day-use baths, and shops set their own hours.",
+  "openingHoursJa": "温泉街の散策は終日可能。定山渓観光案内所 9:00～17:00（12月29日～1月3日休業）。主な足湯は定山源泉公園 7:00～21:00、足のふれあい太郎の湯 7:00～20:00。各旅館・日帰り入浴施設・店舗の営業時間は施設により異なります。",
   "content": {
     "en": {
       "name": "Jozankei Onsen",
@@ -47,9 +47,8 @@
         "Check the official website for access and facilities"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Jozankei Onsen before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Public paid parking available at Times Jozankei Kanko Parking (54 spaces, ¥500 per 24 hours, cashless payment only); individual ryokan provide guest parking.",
+      "openingHours": "Hot spring town streets are viewable daily; Jozankei Tourist Information Center 9:00–17:00 (closed Dec 29–Jan 3); public footbaths such as Jozan Gensen Park 7:00–21:00 and Taro-no-Yu 7:00–20:00. Individual ryokan, day-use baths, and shops set their own hours."
     },
     "ja": {
       "name": "定山渓温泉",
@@ -60,12 +59,11 @@
         "公式サイトでアクセス・施設を確認"
       ],
       "notes": "定山渓温泉の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "公共の有料駐車場「タイムズ定山渓観光駐車場」あり（54台、24時間毎500円、キャッシュレス決済のみ・現金不可）。各宿泊施設には専用駐車場あり。",
+      "openingHours": "温泉街の散策は終日可能。定山渓観光案内所 9:00～17:00（12月29日～1月3日休業）。主な足湯は定山源泉公園 7:00～21:00、足のふれあい太郎の湯 7:00～20:00。各旅館・日帰り入浴施設・店舗の営業時間は施設により異なります。"
     }
   },
-  "officialWebsite": "http://jozankei.jp/",
+  "officialWebsite": "https://jozankei.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/1280px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
@@ -138,9 +136,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Jozankei Tourist Association site describes the Jozankei hot-spring town (温泉街) with accommodations, day-trip baths, sightseeing spots and dining; the district is an open area with individual bath/ryokan fees and activities separate.",
-    "sourceUrls": ["https://jozankei.jp/about/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Jozankei Tourist Association site covers a free-to-stroll hot spring district with public footbaths; day-use bathing, ryokan stays, and dining are optional paid components.",
+    "sourceUrls": ["https://jozankei.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +159,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Jozankei Onsen in Sapporo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +174,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%AE%9A%E5%B1%B1%E6%B8%93%E6%B8%A9%E6%B3%89",
         "title": "Japanese Wikipedia: 定山渓温泉",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://jozankei.jp/",
+        "title": "Jozankei Onsen official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +228,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://jozankei.jp",
-          "title": "Jozankei Onsen official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://jozankei.jp/",
+          "title": "Jozankei Onsen official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +254,14 @@
           "title": "Japanese Wikipedia: 定山渓温泉",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://jozankei.jp/",
+          "title": "Jozankei Onsen official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +276,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://jozankei.jp/"
   }
 }

@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Koriyama City Museum of Art before planning a visit.",
   "notesJa": "また、企画展や海外展なども年5,6回行われている。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking available (approx. 130 spaces).",
+  "parkingJa": "無料駐車場あり（約130台）。",
+  "openingHours": "9:30–17:00 (last admission to galleries 16:30). Closed Mondays (or the following weekday if a national holiday) and New Year holidays.",
+  "openingHoursJa": "9:30～17:00（展示室への入場は16:30まで）。休館日：毎週月曜日（祝日・振替休日の場合は翌平日）、年末年始。",
   "content": {
     "en": {
       "name": "Koriyama City Museum of Art",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Koriyama City Museum of Art before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Free parking available (approx. 130 spaces).",
+      "openingHours": "9:30–17:00 (last admission to galleries 16:30). Closed Mondays (or the following weekday if a national holiday) and New Year holidays."
     },
     "ja": {
       "name": "郡山市立美術館",
@@ -61,9 +60,8 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "また、企画展や海外展なども年5,6回行われている。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "無料駐車場あり（約130台）。",
+      "openingHours": "9:30～17:00（展示室への入場は16:30まで）。休館日：毎週月曜日（祝日・振替休日の場合は翌平日）、年末年始。"
     }
   },
   "officialWebsite": "https://www.city.koriyama.lg.jp/site/artmuseum/",
@@ -140,9 +138,9 @@
       "max": 200
     },
     "scope": "general_entry",
-    "basis": "Official Koriyama City Museum of Art guidance: 常設展 観覧料 一般 200円 (permanent exhibition adult 200 yen; planned exhibitions vary).",
-    "sourceUrls": ["https://www.city.koriyama.lg.jp/site/artmuseum/6872.html"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Koriyama City Museum of Art information lists permanent collection admission ¥200 for adults (university/high school ¥100; junior high and under free); special exhibition admission varies by exhibition.",
+    "sourceUrls": ["https://www.city.koriyama.lg.jp/site/artmuseum/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Koriyama City Museum of Art in Koriyama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -250,8 +248,8 @@
         {
           "type": "official",
           "url": "https://www.city.koriyama.lg.jp/site/artmuseum/",
-          "title": "Koriyama City Museum of Art official information",
-          "accessedAt": "2026-12-19"
+          "title": "Koriyama City Museum of Art official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +285,14 @@
           "title": "English Wikipedia: Kōriyama City Museum of Art",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.koriyama.lg.jp/site/artmuseum/",
+          "title": "Koriyama City Museum of Art official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +307,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.koriyama.lg.jp/site/artmuseum/"
   }
 }

@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sapporo Maruyama Zoo before planning a visit.",
   "notesJa": "札幌市円山動物園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking available (standard car ¥700, large vehicle ¥1,200; approx. 612–888 spaces depending on season).",
+  "parkingJa": "有料駐車場あり（普通車 700円、大型車 1,200円、季節により約612～888台）。",
+  "openingHours": "Summer (Mar 1–Oct 31) 9:30–16:30 (last entry 16:00); Winter (Nov 1–end of Feb) 9:30–16:00 (last entry 15:30). Closed 2nd and 4th Wednesdays monthly (1st and 4th Wednesdays in Aug; next weekday if a holiday), maintenance weeks in Apr and Nov, and Dec 29–31.",
+  "openingHoursJa": "夏期（3月1日～10月31日）9:30～16:30（最終入園16:00）、冬期（11月1日～2月末日）9:30～16:00（最終入園15:30）。休園日：毎月第2・第4水曜日（8月は第1・第4水曜日、祝日の場合は翌日）、4月・11月の施設整備期間、12月29日～31日。",
   "content": {
     "en": {
       "name": "Sapporo Maruyama Zoo",
@@ -47,9 +47,8 @@
         "Check the official website for hours and admission"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sapporo Maruyama Zoo before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Paid parking available (standard car ¥700, large vehicle ¥1,200; approx. 612–888 spaces depending on season).",
+      "openingHours": "Summer (Mar 1–Oct 31) 9:30–16:30 (last entry 16:00); Winter (Nov 1–end of Feb) 9:30–16:00 (last entry 15:30). Closed 2nd and 4th Wednesdays monthly (1st and 4th Wednesdays in Aug; next weekday if a holiday), maintenance weeks in Apr and Nov, and Dec 29–31."
     },
     "ja": {
       "name": "札幌市円山動物園",
@@ -60,9 +59,8 @@
         "公式サイトで開園時間・料金を確認"
       ],
       "notes": "札幌市円山動物園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "有料駐車場あり（普通車 700円、大型車 1,200円、季節により約612～888台）。",
+      "openingHours": "夏期（3月1日～10月31日）9:30～16:30（最終入園16:00）、冬期（11月1日～2月末日）9:30～16:00（最終入園15:30）。休園日：毎月第2・第4水曜日（8月は第1・第4水曜日、祝日の場合は翌日）、4月・11月の施設整備期間、12月29日～31日。"
     }
   },
   "officialWebsite": "https://www.city.sapporo.jp/zoo/",
@@ -139,9 +137,12 @@
       "max": 800
     },
     "scope": "general_entry",
-    "basis": "Official Sapporo Maruyama Zoo admission page: 入園料 大人 800円 (adult 800 yen; high-school discount 400 yen; junior high and younger free).",
-    "sourceUrls": ["https://www.city.sapporo.jp/zoo/s077/76124.html"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Sapporo Maruyama Zoo site lists general admission ¥800 for adults (18+ excluding high school), ¥400 for high school students, and free for junior high school students and younger.",
+    "sourceUrls": [
+      "https://www.city.sapporo.jp/zoo/",
+      "https://www.city.sapporo.jp/zoo/info/index.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +163,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Sapporo Maruyama Zoo in Sapporo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +184,12 @@
         "url": "https://en.wikipedia.org/wiki/Sapporo_Maruyama_Zoo",
         "title": "English Wikipedia: Sapporo Maruyama Zoo",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.sapporo.jp/zoo/info/index.html",
+        "title": "Sapporo Maruyama Zoo official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +256,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.sapporo.jp/zoo/",
-          "title": "Sapporo Maruyama Zoo official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.sapporo.jp/zoo/info/index.html",
+          "title": "Sapporo Maruyama Zoo official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +294,20 @@
           "title": "English Wikipedia: Sapporo Maruyama Zoo",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.sapporo.jp/zoo/",
+          "title": "Sapporo Maruyama Zoo official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.sapporo.jp/zoo/info/index.html",
+          "title": "Sapporo Maruyama Zoo official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +322,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.sapporo.jp/zoo/info/index.html"
   }
 }

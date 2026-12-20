@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kids Plaza Osaka before planning a visit.",
   "notesJa": "キッズプラザ大阪の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated museum parking lot; use nearby paid coin parking.",
+  "parkingJa": "専用駐車場なし。周辺の有料コインパーキングを利用。",
+  "openingHours": "09:30–17:00 (last admission 16:15); closed 2nd and 3rd Mondays (next weekday if a holiday; 4th Monday in August), Dec 28–Jan 2, and occasional temporary closures.",
+  "openingHoursJa": "9:30〜17:00（最終入館16:15）。休館日：第2・第3月曜日（祝日の場合は翌平日、8月は第4月曜日）、年末年始（12月28日〜1月2日）、臨時休館あり。",
   "content": {
     "en": {
       "name": "Kids Plaza Osaka",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kids Plaza Osaka before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visitors; school groups and groups of 20 or more book by phone in advance.",
+      "parking": "No dedicated museum parking lot; use nearby paid coin parking.",
+      "openingHours": "09:30–17:00 (last admission 16:15); closed 2nd and 3rd Mondays (next weekday if a holiday; 4th Monday in August), Dec 28–Jan 2, and occasional temporary closures."
     },
     "ja": {
       "name": "キッズプラザ大阪",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "キッズプラザ大阪の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人利用は予約不要。学校団体および20名以上の団体は事前の電話申込制。",
+      "parking": "専用駐車場なし。周辺の有料コインパーキングを利用。",
+      "openingHours": "9:30〜17:00（最終入館16:15）。休館日：第2・第3月曜日（祝日の場合は翌平日、8月は第4月曜日）、年末年始（12月28日〜1月2日）、臨時休館あり。"
     }
   },
   "officialWebsite": "https://www.kidsplaza.or.jp/",
@@ -140,9 +140,9 @@
       "max": 1500
     },
     "scope": "general_entry",
-    "basis": "Official Kids Plaza Osaka information: 一般料金 大人（16歳以上）1,500円 (adult 1,500 yen; child 6-15 800 yen; toddler 500 yen).",
+    "basis": "Adult (16+/HS+) ¥1,500, Child (6–15) ¥800, Young child (3–5) ¥500, ages 0–2 free. Senior (65+ with ID) ¥700.",
     "sourceUrls": ["https://www.kidsplaza.or.jp/info/"],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -163,9 +163,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Kids Plaza Osaka in Osaka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -178,6 +178,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%83%E3%82%BA%E3%83%97%E3%83%A9%E3%82%B6%E5%A4%A7%E9%98%AA",
         "title": "Japanese Wikipedia: キッズプラザ大阪",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kidsplaza.or.jp/info/",
+        "title": "Kids Plaza Osaka official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -226,9 +232,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.kidsplaza.or.jp/",
-          "title": "Kids Plaza Osaka official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.kidsplaza.or.jp/info/",
+          "title": "Kids Plaza Osaka official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -252,6 +258,14 @@
           "title": "Japanese Wikipedia: キッズプラザ大阪",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kidsplaza.or.jp/info/",
+          "title": "Kids Plaza Osaka official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -266,5 +280,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kidsplaza.or.jp/info/"
+  },
+  "reservation": "Not required for individual visitors; school groups and groups of 20 or more book by phone in advance.",
+  "reservationJa": "個人利用は予約不要。学校団体および20名以上の団体は事前の電話申込制。"
 }

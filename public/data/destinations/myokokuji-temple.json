@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Myokokuji Temple before planning a visit.",
   "notesJa": "妙国寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "On-site parking available (~15–30 spaces). Large buses must check in advance due to surrounding road restrictions.",
+  "parkingJa": "駐車場あり（約15〜30台）。大型バスは周辺道路に通行規制があるため事前確認・申請制。",
+  "openingHours": "10:00–16:30; closed during year-end/New Year holidays and occasional temple ceremonies.",
+  "openingHoursJa": "10:00〜16:30。年末年始および法要・行事等により拝観できない場合あり。",
   "content": {
     "en": {
       "name": "Myokokuji Temple",
@@ -47,9 +47,9 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Myokokuji Temple before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Individual visits need no advance booking; advance booking applies to groups of 15 or more.",
+      "parking": "On-site parking available (~15–30 spaces). Large buses must check in advance due to surrounding road restrictions.",
+      "openingHours": "10:00–16:30; closed during year-end/New Year holidays and occasional temple ceremonies."
     },
     "ja": {
       "name": "妙国寺",
@@ -60,12 +60,12 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "妙国寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人拝観は予約不要。15名以上の団体は事前予約制。",
+      "parking": "駐車場あり（約15〜30台）。大型バスは周辺道路に通行規制があるため事前確認・申請制。",
+      "openingHours": "10:00〜16:30。年末年始および法要・行事等により拝観できない場合あり。"
     }
   },
-  "officialWebsite": "https://www.city.sakai.lg.jp/",
+  "officialWebsite": "https://www.sakai-tcb.or.jp/spot/detail/153",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Myokokuji_%28Sakai%2C_Osaka%29_hondo.jpg/1280px-Myokokuji_%28Sakai%2C_Osaka%29_hondo.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Myokokuji_%28Sakai%2C_Osaka%29_hondo.jpg/1280px-Myokokuji_%28Sakai%2C_Osaka%29_hondo.jpg",
@@ -131,16 +131,20 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 400,
+      "max": 400
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Adult ¥400; Elementary/Junior high school ¥200.",
+    "sourceUrls": [
+      "https://www.sakai-tcb.or.jp/spot/detail/153",
+      "https://temple.nichiren.or.jp/5041001-myokokuji/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +165,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Myokokuji Temple in Sakai City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -182,6 +186,18 @@
         "url": "https://en.wikipedia.org/wiki/My%C5%8Dkoku-ji",
         "title": "English Wikipedia: Myōkoku-ji",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sakai-tcb.or.jp/spot/detail/153",
+        "title": "Myokokuji Temple official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://temple.nichiren.or.jp/5041001-myokokuji/",
+        "title": "Myokokuji Temple official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -248,9 +264,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.sakai.lg.jp/",
-          "title": "Myokokuji Temple official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.sakai-tcb.or.jp/spot/detail/153",
+          "title": "Myokokuji Temple official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -286,6 +302,20 @@
           "title": "English Wikipedia: Myōkoku-ji",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.sakai-tcb.or.jp/spot/detail/153",
+          "title": "Myokokuji Temple official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://temple.nichiren.or.jp/5041001-myokokuji/",
+          "title": "Myokokuji Temple official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -300,5 +330,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.sakai-tcb.or.jp/spot/detail/153"
+  },
+  "reservation": "Individual visits need no advance booking; advance booking applies to groups of 15 or more.",
+  "reservationJa": "個人拝観は予約不要。15名以上の団体は事前予約制。"
 }

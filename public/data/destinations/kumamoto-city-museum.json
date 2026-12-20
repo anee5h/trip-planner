@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kumamoto City Museum before planning a visit.",
   "notesJa": "新しくなった熊本博物館では「未来へつなぐ熊本の記憶」をテーマに、古代から現代まで約4100点を展示している。 １階は旧石器時代や西南戦争等の展示、２階は熊本に生息する動植物等の展示、地下にはプラネタリウムがある。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No general dedicated parking lot; use nearby paid parking such as Sannomaru Parking. South-side accessible parking is locked—contact the museum in advance.",
+  "parkingJa": "一般来館者用の専用駐車場なし。近隣の有料駐車場（三の丸駐車場等）を利用。障がい者用駐車場は事前連絡が必要。",
+  "openingHours": "09:00–17:00 (last admission 16:30); closed Mondays (next day if a holiday), Dec 29–Jan 3, and maintenance days.",
+  "openingHoursJa": "9:00〜17:00（入場は16:30まで）。休館日：毎週月曜日（祝日の場合は翌日）、年末年始（12月29日〜1月3日）、保守点検期間等。",
   "content": {
     "en": {
       "name": "Kumamoto City Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kumamoto City Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; groups of 30+ and planetarium group bookings apply in advance.",
+      "parking": "No general dedicated parking lot; use nearby paid parking such as Sannomaru Parking. South-side accessible parking is locked—contact the museum in advance.",
+      "openingHours": "09:00–17:00 (last admission 16:30); closed Mondays (next day if a holiday), Dec 29–Jan 3, and maintenance days."
     },
     "ja": {
       "name": "熊本博物館",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "新しくなった熊本博物館では「未来へつなぐ熊本の記憶」をテーマに、古代から現代まで約4100点を展示している。 １階は旧石器時代や西南戦争等の展示、２階は熊本に生息する動植物等の展示、地下にはプラネタリウムがある。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人見学は予約不要。30名以上の団体見学やプラネタリウム団体利用は事前申込制。",
+      "parking": "一般来館者用の専用駐車場なし。近隣の有料駐車場（三の丸駐車場等）を利用。障がい者用駐車場は事前連絡が必要。",
+      "openingHours": "9:00〜17:00（入場は16:30まで）。休館日：毎週月曜日（祝日の場合は翌日）、年末年始（12月29日〜1月3日）、保守点検期間等。"
     }
   },
-  "officialWebsite": "https://www.city.kumamoto.jp/",
+  "officialWebsite": "https://kumamoto-city-museum.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kumamoto_City_Museum.jpg/1280px-Kumamoto_City_Museum.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kumamoto_City_Museum.jpg/1280px-Kumamoto_City_Museum.jpg",
@@ -132,16 +132,18 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 400,
+      "max": 400
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Permanent exhibition: Adult ¥400, HS/university ¥300, elementary/JHS ¥200, preschool free. Planetarium (Adult ¥200) and special exhibitions are charged separately.",
+    "sourceUrls": ["https://kumamoto-city-museum.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +164,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Kumamoto City Museum in Kumamoto City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +179,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%8D%9A%E7%89%A9%E9%A4%A8",
         "title": "Japanese Wikipedia: 熊本博物館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://kumamoto-city-museum.jp/",
+        "title": "Kumamoto City Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +233,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kumamoto.jp/",
-          "title": "Kumamoto City Museum official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://kumamoto-city-museum.jp/",
+          "title": "Kumamoto City Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +259,14 @@
           "title": "Japanese Wikipedia: 熊本博物館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://kumamoto-city-museum.jp/",
+          "title": "Kumamoto City Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +281,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://kumamoto-city-museum.jp/"
+  },
+  "reservation": "Not required for individual visits; groups of 30+ and planetarium group bookings apply in advance.",
+  "reservationJa": "個人見学は予約不要。30名以上の団体見学やプラネタリウム団体利用は事前申込制。"
 }

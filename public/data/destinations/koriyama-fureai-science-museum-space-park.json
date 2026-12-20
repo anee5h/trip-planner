@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Koriyama Fureai Science Museum Space Park before planning a visit.",
   "notesJa": "郡山駅西口隣のビッグアイ20階 - 23階に所在する。 地上からの高さは104. 25メートルで、地上から世界一高い場所にあるプラネタリウムとしてギネス・ワールド・レコーズの認定も受けている。 2001年10月のオープンから2021年6月末まで松本零士が名誉館長を務め、科学館キャラクターとして松本がデザインしたキャラクターが採用されている。 2022年10月からは福島県出身の渡部潤一が名誉館長に就任している。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated museum parking or fee discounts; visitors should use nearby paid public lots around JR Koriyama Station.",
+  "parkingJa": "専用駐車場および駐車料金の割引・提携はなし。周辺の有料駐車場をご利用ください（JR郡山駅西口すぐ）。",
+  "openingHours": "Exhibition Zone 10:00–17:45 (last entry 17:00); Space Theater (planetarium) Weekdays 10:00–16:15 (last entry 15:30), Fridays 10:00–19:45 (last entry 19:00), Weekends & holidays 10:00–17:45 (last entry 17:00); 22F Observation Lobby 10:00–20:00 (last entry 19:30). Closed Mondays (or the following day if a holiday), New Year holidays, and occasional maintenance days.",
+  "openingHoursJa": "展示ゾーン 10:00～17:45（入館17:00まで）。宇宙劇場：平日 10:00～16:15（入館15:30まで）、金曜 10:00～19:45（入館19:00まで）、土日祝 10:00～17:45（入館17:00まで）。22階展望ロビー 10:00～20:00（入館19:30まで）。休館日：毎週月曜日（祝日の場合は翌日）、年末年始、保守点検等による臨時休館日。",
   "content": {
     "en": {
       "name": "Koriyama Fureai Science Museum Space Park",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Koriyama Fureai Science Museum Space Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No dedicated museum parking or fee discounts; visitors should use nearby paid public lots around JR Koriyama Station.",
+      "openingHours": "Exhibition Zone 10:00–17:45 (last entry 17:00); Space Theater (planetarium) Weekdays 10:00–16:15 (last entry 15:30), Fridays 10:00–19:45 (last entry 19:00), Weekends & holidays 10:00–17:45 (last entry 17:00); 22F Observation Lobby 10:00–20:00 (last entry 19:30). Closed Mondays (or the following day if a holiday), New Year holidays, and occasional maintenance days."
     },
     "ja": {
       "name": "郡山市ふれあい科学館 スペースパーク",
@@ -61,9 +60,8 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "郡山駅西口隣のビッグアイ20階 - 23階に所在する。 地上からの高さは104. 25メートルで、地上から世界一高い場所にあるプラネタリウムとしてギネス・ワールド・レコーズの認定も受けている。 2001年10月のオープンから2021年6月末まで松本零士が名誉館長を務め、科学館キャラクターとして松本がデザインしたキャラクターが採用されている。 2022年10月からは福島県出身の渡部潤一が名誉館長に就任している。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "専用駐車場および駐車料金の割引・提携はなし。周辺の有料駐車場をご利用ください（JR郡山駅西口すぐ）。",
+      "openingHours": "展示ゾーン 10:00～17:45（入館17:00まで）。宇宙劇場：平日 10:00～16:15（入館15:30まで）、金曜 10:00～19:45（入館19:00まで）、土日祝 10:00～17:45（入館17:00まで）。22階展望ロビー 10:00～20:00（入館19:30まで）。休館日：毎週月曜日（祝日の場合は翌日）、年末年始、保守点検等による臨時休館日。"
     }
   },
   "officialWebsite": "https://space-park.jp/",
@@ -140,9 +138,9 @@
       "max": 400
     },
     "scope": "general_entry",
-    "basis": "Official Koriyama Fureai Science Museum Space Park guide: 展示ゾーン 利用料金 一般（65歳未満）400円 (adult exhibition zone 400 yen; planetarium also 400 yen).",
-    "sourceUrls": ["https://space-park.jp/guide/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Space Park guide lists Exhibition Zone admission ¥400 for adults under 65 (high school/university ¥300, elementary/junior high ¥200, preschool/65+ free) and Space Theater ¥400 per adult screening (22F Observation Lobby free; fee revision scheduled from Apr 2027).",
+    "sourceUrls": ["https://space-park.jp/guide/", "https://space-park.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Koriyama Fureai Science Museum Space Park in Koriyama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +175,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E7%A7%91%E5%AD%A6%E9%A4%A8",
         "title": "Japanese Wikipedia: 郡山市ふれあい科学館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://space-park.jp/guide/",
+        "title": "Koriyama Fureai Science Museum Space Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +229,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://space-park.jp/",
-          "title": "Koriyama Fureai Science Museum Space Park official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://space-park.jp/guide/",
+          "title": "Koriyama Fureai Science Museum Space Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +255,20 @@
           "title": "Japanese Wikipedia: 郡山市ふれあい科学館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://space-park.jp/guide/",
+          "title": "Koriyama Fureai Science Museum Space Park official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://space-park.jp/",
+          "title": "Koriyama Fureai Science Museum Space Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +283,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://space-park.jp/guide/"
   }
 }

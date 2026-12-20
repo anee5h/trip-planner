@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Honmyoji Temple before planning a visit.",
   "notesJa": "浄池廟の奥には長い石段があり、これを上ると清正の銅像がある。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Limited free parking on the temple grounds (fills quickly during festivals and events; public transit via Kumamoto City Tram is recommended).",
+  "parkingJa": "無料駐車場あり（台数に限りあり。行事時は混雑・規制されるため市電等の公共交通機関利用を推奨）。",
+  "openingHours": "Temple grounds: open for general worship (main hall and precincts generally around 06:00–17:00; goshuin/office hours generally 09:00–16:30). Treasure hall status may be temporarily suspended—confirm directly with the temple office.",
+  "openingHoursJa": "境内・参道：参拝自由（本堂周辺は概ね6:00〜17:00頃、御朱印受付は9:00〜16:30頃）。宝物館は臨時休館となる場合があるため、最新状況は寺務所へ要確認。",
   "content": {
     "en": {
       "name": "Honmyoji Temple",
@@ -47,9 +47,9 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Honmyoji Temple before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for temple grounds worship.",
+      "parking": "Limited free parking on the temple grounds (fills quickly during festivals and events; public transit via Kumamoto City Tram is recommended).",
+      "openingHours": "Temple grounds: open for general worship (main hall and precincts generally around 06:00–17:00; goshuin/office hours generally 09:00–16:30). Treasure hall status may be temporarily suspended—confirm directly with the temple office."
     },
     "ja": {
       "name": "本妙寺",
@@ -60,12 +60,12 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "浄池廟の奥には長い石段があり、これを上ると清正の銅像がある。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "境内参拝は予約不要。",
+      "parking": "無料駐車場あり（台数に限りあり。行事時は混雑・規制されるため市電等の公共交通機関利用を推奨）。",
+      "openingHours": "境内・参道：参拝自由（本堂周辺は概ね6:00〜17:00頃、御朱印受付は9:00〜16:30頃）。宝物館は臨時休館となる場合があるため、最新状況は寺務所へ要確認。"
     }
   },
-  "officialWebsite": "https://www.city.kumamoto.jp/",
+  "officialWebsite": "https://www.honmyouji.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Honmyoji_Temple_Jochibyo.jpg/1280px-Honmyoji_Temple_Jochibyo.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Honmyoji_Temple_Jochibyo.jpg/1280px-Honmyoji_Temple_Jochibyo.jpg",
@@ -131,16 +131,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
-    "scope": "open_area",
-    "basis": "Opening/admission was not verified against a specific source that states the temple admission policy; left unavailable rather than inferred from a temple precinct page.",
-    "checkedAt": "2026-12-19",
+    "scope": "general_entry",
+    "basis": "FREE_ENTRY: Free entry to temple precincts and Kato Kiyomasa mausoleum (Jochibyo). The on-site Treasure Hall/Kato Kiyomasa Memorial Hall is historically paid separately when open (check current status).",
+    "sourceUrls": ["https://www.honmyouji.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Honmyoji Temple in Kumamoto City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +177,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%A6%99%E5%AF%BA_(%E7%86%8A%E6%9C%AC%E5%B8%82)",
         "title": "Japanese Wikipedia: 本妙寺 (熊本市)",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.honmyouji.jp/",
+        "title": "Honmyoji Temple official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +231,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kumamoto.jp/",
-          "title": "Honmyoji Temple official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.honmyouji.jp/",
+          "title": "Honmyoji Temple official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +257,14 @@
           "title": "Japanese Wikipedia: 本妙寺 (熊本市)",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.honmyouji.jp/",
+          "title": "Honmyoji Temple official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +279,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.honmyouji.jp/"
+  },
+  "reservation": "Not required for temple grounds worship.",
+  "reservationJa": "境内参拝は予約不要。"
 }

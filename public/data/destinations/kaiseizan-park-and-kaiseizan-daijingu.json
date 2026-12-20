@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kaiseizan Park and Kaiseizan Daijingu before planning a visit.",
   "notesJa": "開成山公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid gated park lots (503 spaces total; entry 5:00–22:00, exit 24 hours; first 2 hours free, then ¥100 per 30 min, daily max ¥1,000 for standard cars). Kaiseizan Daijingu has a separate ~50-space lot (restricted during peak New Year and cherry blossom periods).",
+  "parkingJa": "公園駐車場はゲート式有料（計503台、入庫5:00～22:00・出庫24時間可能）。普通車は入庫から2時間無料、以降30分毎100円、1日最大1,000円。開成山大神宮には別枠の参拝用駐車場（約50台、年末年始・桜まつり等は規制あり）。",
+  "openingHours": "Park grounds and shrine precincts are viewable daily; Kaiseizan Park Center 8:30–17:15; Kaiseizan Daijingu shrine office 9:00–16:30.",
+  "openingHoursJa": "公園敷地および神社境内は終日散策・参拝可能。開成山パークセンター 8:30～17:15、開成山大神宮社務所・ご祈祷受付 9:00～16:30。",
   "content": {
     "en": {
       "name": "Kaiseizan Park and Kaiseizan Daijingu",
@@ -48,9 +48,8 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kaiseizan Park and Kaiseizan Daijingu before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Paid gated park lots (503 spaces total; entry 5:00–22:00, exit 24 hours; first 2 hours free, then ¥100 per 30 min, daily max ¥1,000 for standard cars). Kaiseizan Daijingu has a separate ~50-space lot (restricted during peak New Year and cherry blossom periods).",
+      "openingHours": "Park grounds and shrine precincts are viewable daily; Kaiseizan Park Center 8:30–17:15; Kaiseizan Daijingu shrine office 9:00–16:30."
     },
     "ja": {
       "name": "開成山公園",
@@ -61,12 +60,11 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "開成山公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "公園駐車場はゲート式有料（計503台、入庫5:00～22:00・出庫24時間可能）。普通車は入庫から2時間無料、以降30分毎100円、1日最大1,000円。開成山大神宮には別枠の参拝用駐車場（約50台、年末年始・桜まつり等は規制あり）。",
+      "openingHours": "公園敷地および神社境内は終日散策・参拝可能。開成山パークセンター 8:30～17:15、開成山大神宮社務所・ご祈祷受付 9:00～16:30。"
     }
   },
-  "officialWebsite": "https://www.city.koriyama.lg.jp/soshiki/132/3252.html",
+  "officialWebsite": "https://www.kaiseizan-park.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92_%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%81%B4%E5%85%A5%E5%8F%A3%E4%BB%98%E8%BF%91.jpg/1280px-%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92_%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%81%B4%E5%85%A5%E5%8F%A3%E4%BB%98%E8%BF%91.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92_%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%81%B4%E5%85%A5%E5%8F%A3%E4%BB%98%E8%BF%91.jpg/1280px-%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92_%E9%96%8B%E6%88%90%E5%B1%B1%E5%A4%A7%E7%A5%9E%E5%AE%AE%E5%81%B4%E5%85%A5%E5%8F%A3%E4%BB%98%E8%BF%91.jpg",
@@ -139,9 +137,12 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Koriyama City page presents Kaiseizan Park and Kaiseizan Daijingu as open public park/shrine grounds; optional events, sports facilities and parking are separate.",
-    "sourceUrls": ["https://www.city.koriyama.lg.jp/soshiki/132/3252.html"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Koriyama City and Kaiseizan Park pages cover a free-entry public park and adjacent shrine grounds; optional sports facility bookings, shrine offerings, and park cafes are separate paid components.",
+    "sourceUrls": [
+      "https://www.kaiseizan-park.com/",
+      "https://www.city.koriyama.lg.jp/soshiki/132/3252.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Kaiseizan Park and Kaiseizan Daijingu in Koriyama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +177,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92",
         "title": "Japanese Wikipedia: 開成山公園",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kaiseizan-park.com/",
+        "title": "Kaiseizan Park and Kaiseizan Daijingu official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,8 +232,8 @@
         {
           "type": "official",
           "url": "https://www.city.koriyama.lg.jp/soshiki/132/3252.html",
-          "title": "Kaiseizan Park and Kaiseizan Daijingu official information",
-          "accessedAt": "2026-12-19"
+          "title": "Kaiseizan Park and Kaiseizan Daijingu official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +257,20 @@
           "title": "Japanese Wikipedia: 開成山公園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kaiseizan-park.com/",
+          "title": "Kaiseizan Park and Kaiseizan Daijingu official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.koriyama.lg.jp/soshiki/132/3252.html",
+          "title": "Kaiseizan Park and Kaiseizan Daijingu official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +285,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.koriyama.lg.jp/soshiki/132/3252.html"
   }
 }

@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Otokoyama Sake Brewery Museum before planning a visit.",
   "notesJa": "男山酒造り資料館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free on-site parking (50 standard cars, 8 large buses).",
+  "parkingJa": "無料駐車場あり（普通車50台、大型バス8台）。",
+  "openingHours": "09:00–17:00 (last admission 16:30); closed Dec 31–Jan 3.",
+  "openingHoursJa": "9:00〜17:00（入館は16:30まで）。休館日：年末年始（12月31日〜1月3日）。",
   "content": {
     "en": {
       "name": "Otokoyama Sake Brewery Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Otokoyama Sake Brewery Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; large groups and tour buses should notify in advance.",
+      "parking": "Free on-site parking (50 standard cars, 8 large buses).",
+      "openingHours": "09:00–17:00 (last admission 16:30); closed Dec 31–Jan 3."
     },
     "ja": {
       "name": "男山酒造り資料館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "男山酒造り資料館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人見学は予約不要。団体・ツアー等は事前連絡制。",
+      "parking": "無料駐車場あり（普通車50台、大型バス8台）。",
+      "openingHours": "9:00〜17:00（入館は16:30まで）。休館日：年末年始（12月31日〜1月3日）。"
     }
   },
   "officialWebsite": "https://www.otokoyama.com/",
@@ -140,9 +140,9 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "FREE_ENTRY: Official Otokoyama site states the sake museum 入館料は無料 (admission free); tasting/shop purchases are separate.",
+    "basis": "FREE_ENTRY: Free admission to the sake brewing museum. Optional paid sake tastings and retail shop purchases are charged separately.",
     "sourceUrls": ["https://www.otokoyama.com/"],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Otokoyama Sake Brewery Museum in Asahikawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -226,8 +226,8 @@
         {
           "type": "official",
           "url": "https://www.otokoyama.com/",
-          "title": "Otokoyama Sake Brewery Museum official information",
-          "accessedAt": "2026-12-19"
+          "title": "Otokoyama Sake Brewery Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +251,14 @@
           "title": "Japanese Wikipedia: 男山 (酒造メーカー)",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.otokoyama.com/",
+          "title": "Otokoyama Sake Brewery Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +273,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.otokoyama.com/"
+  },
+  "reservation": "Not required for individual visits; large groups and tour buses should notify in advance.",
+  "reservationJa": "個人見学は予約不要。団体・ツアー等は事前連絡制。"
 }

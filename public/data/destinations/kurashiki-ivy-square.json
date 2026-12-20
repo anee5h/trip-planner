@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kurashiki Ivy Square before planning a visit.",
   "notesJa": "倉敷アイビースクエアの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid outdoor flat parking lot (120 spaces, 24-hour entry/exit): ¥250 per 30 min (day use); ¥500/night for hotel guests. 2 hours free with ¥2,000+ dining/shopping.",
+  "parkingJa": "有料駐車場あり（屋外平面120台、24時間入出庫可）。日帰り：30分毎250円、宿泊者：1泊500円。飲食・売店利用合計2,000円以上で2時間無料。",
+  "openingHours": "Courtyard and grounds accessible daily; individual shops, restaurants, and craft studios have their own hours. Kurabo Memorial Hall: 10:00–16:00 (last entry 15:45), open daily except occasional maintenance.",
+  "openingHoursJa": "敷地内・中庭は自由に出入り可能。各店舗・レストラン・体験工房の営業時間は店舗により異なる。倉紡記念館：10:00〜16:00（入館15:45まで）、年中無休（メンテナンス休館あり）。",
   "content": {
     "en": {
       "name": "Kurashiki Ivy Square",
@@ -48,9 +48,9 @@
         "Check the official website for current programs"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kurashiki Ivy Square before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for entering the grounds or Kurabo Memorial Hall; hotel stays, dining, and pottery workshops offer advance booking.",
+      "parking": "Paid outdoor flat parking lot (120 spaces, 24-hour entry/exit): ¥250 per 30 min (day use); ¥500/night for hotel guests. 2 hours free with ¥2,000+ dining/shopping.",
+      "openingHours": "Courtyard and grounds accessible daily; individual shops, restaurants, and craft studios have their own hours. Kurabo Memorial Hall: 10:00–16:00 (last entry 15:45), open daily except occasional maintenance."
     },
     "ja": {
       "name": "倉敷アイビースクエア",
@@ -61,9 +61,9 @@
         "公式サイトで最新プログラムを確認"
       ],
       "notes": "倉敷アイビースクエアの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "敷地内散策・倉紡記念館の入館は予約不要。宿泊・レストラン・陶芸体験等は事前申込可。",
+      "parking": "有料駐車場あり（屋外平面120台、24時間入出庫可）。日帰り：30分毎250円、宿泊者：1泊500円。飲食・売店利用合計2,000円以上で2時間無料。",
+      "openingHours": "敷地内・中庭は自由に出入り可能。各店舗・レストラン・体験工房の営業時間は店舗により異なる。倉紡記念館：10:00〜16:00（入館15:45まで）、年中無休（メンテナンス休館あり）。"
     }
   },
   "officialWebsite": "https://www.ivysquare.co.jp/",
@@ -139,9 +139,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Kurashiki Ivy Square site presents the complex as an open cultural/hotel/shop area; hotel, dining, shops, events and parking are separate.",
+    "basis": "Free entry to the historic brick courtyard and complex; optional paid Kurabo Memorial Hall (Adult ¥300, student ¥250; free for hotel guests), dining, shops, and hotel.",
     "sourceUrls": ["https://www.ivysquare.co.jp/"],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Kurashiki Ivy Square in Kurashiki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +177,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
         "title": "Japanese Wikipedia: 倉敷アイビースクエア",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ivysquare.co.jp/access/",
+        "title": "Kurashiki Ivy Square official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +231,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.ivysquare.co.jp/",
-          "title": "Kurashiki Ivy Square official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.ivysquare.co.jp/access/",
+          "title": "Kurashiki Ivy Square official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +257,14 @@
           "title": "Japanese Wikipedia: 倉敷アイビースクエア",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.ivysquare.co.jp/",
+          "title": "Kurashiki Ivy Square official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +279,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.ivysquare.co.jp/access/"
+  },
+  "reservation": "Not required for entering the grounds or Kurabo Memorial Hall; hotel stays, dining, and pottery workshops offer advance booking.",
+  "reservationJa": "敷地内散策・倉紡記念館の入館は予約不要。宿泊・レストラン・陶芸体験等は事前申込可。"
 }
