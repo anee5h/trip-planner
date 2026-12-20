@@ -75,7 +75,7 @@
   "role": "poi",
   "placeType": "destination",
   "areaId": "atsuta",
-  "officialWebsite": "https://www.nagoya-info.jp/en/spot/detail/11/",
+  "officialWebsite": "https://www.atsutajingu.or.jp/",
   "businessHours": "Open 24 hours (Treasure hall 09:00 - 16:30)",
   "municipalityId": "Aichi:nagoya",
   "imageMetadata": {
@@ -122,7 +122,7 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Visit Nagoya lists Atsuta Jingu as a free-admission site. The shrine grounds have no single required ticket. Separate museum visits are optional.",
+    "basis": "Visit Nagoya's listing shows no single required ticket for the shrine grounds. The Treasure Hall (¥500 adult) is a separate optional visit and is not counted as admission.",
     "sourceUrls": ["https://www.nagoya-info.jp/en/spot/detail/11/"],
     "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12

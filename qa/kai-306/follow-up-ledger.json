@@ -336752,7 +336752,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "6890f0b56907c51f032b4a2c03e4bdf402b63c6e44ee6b5d3090b47550024647",
-      "afterCanonicalSha256": "ce12d98046132a028d3fe526904c92a245b6e6f49f030324b4bfde72c766142d",
+      "afterCanonicalSha256": "fb5df5fd44fe0b4b8acc5a1fea598d0c19a53f11464f5c2c78ee9a1080ec0ef6",
       "records": [
         {
           "id": "akasaka-minato",
@@ -337216,11 +337216,81 @@
           "id": "atsuta-shrine-nagoya",
           "changes": [
             {
-              "path": ["officialWebsite"],
+              "path": ["admission", "basis"],
               "beforePresent": true,
-              "before": "https://www.atsutajingu.or.jp/",
+              "before": "The catalogue identity represents Atsuta Shrine (Nagoya) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
               "afterPresent": true,
-              "after": "https://www.nagoya-info.jp/en/spot/detail/11/",
+              "after": "Visit Nagoya's listing shows no single required ticket for the shrine grounds. The Treasure Hall (¥500 adult) is a separate optional visit and is not counted as admission."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.atsutajingu.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.nagoya-info.jp/en/spot/detail/11/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
+              "path": ["localTransport", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://atsutajingu.or.jp/en/vis/",
+                "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/TransferSearch?defaultCondition=0&dnvName=神宮前&start=00004372&orvName=名鉄名古屋&goal=00004438"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.nagoya-info.jp/en/spot/detail/11/",
+                "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/TransferSearch?defaultCondition=0&dnvName=神宮前&start=00004372&orvName=名鉄名古屋&goal=00004438"
+              ]
+            },
+            {
+              "path": ["localTransport", "basis"],
+              "beforePresent": true,
+              "before": "Canonical arrival is Nagoya Station; Meitetsu Nagoya → Jingumae is ¥250 ordinary adult one-way, and Atsuta Shrine's official access page places the shrine three minutes on foot from Jingumae Station.",
+              "afterPresent": true,
+              "after": "Canonical arrival is Nagoya Station. Meitetsu Nagoya to Jingumae is ¥250 ordinary adult one-way. Visit Nagoya identifies Jingu-Mae as an access station."
+            },
+            {
+              "path": ["editorial"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "lifecycle": "legacy",
+                "sources": [
+                  {
+                    "type": "tourism_board",
+                    "url": "https://www.nagoya-info.jp/en/spot/detail/11/",
+                    "title": "Atsuta Shrine (Nagoya) — admission",
+                    "accessedAt": "2026-12-20"
+                  }
+                ],
+                "checkedAt": "2026-12-20",
+                "fieldSources": {
+                  "admission": [
+                    {
+                      "type": "tourism_board",
+                      "url": "https://www.nagoya-info.jp/en/spot/detail/11/",
+                      "title": "Atsuta Shrine (Nagoya) — admission",
+                      "accessedAt": "2026-12-20"
+                    }
+                  ],
+                  "comfort": [
+                    {
+                      "type": "calculated",
+                      "url": "catalogue-model://kai-89",
+                      "title": "comfort-model-v1; derived from indoorPercent=20, kind='', walkingMin=150",
+                      "accessedAt": "2026-08-14"
+                    }
+                  ]
+                }
+              },
               "beforeParentKeys": [
                 "id",
                 "name",
@@ -337312,83 +337382,6 @@
                 "localTransport",
                 "editorial"
               ]
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The catalogue identity represents Atsuta Shrine (Nagoya) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-              "afterPresent": true,
-              "after": "Visit Nagoya lists Atsuta Jingu as a free-admission site. The shrine grounds have no single required ticket. Separate museum visits are optional."
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.atsutajingu.or.jp/"],
-              "afterPresent": true,
-              "after": ["https://www.nagoya-info.jp/en/spot/detail/11/"]
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-28",
-              "afterPresent": true,
-              "after": "2026-12-20"
-            },
-            {
-              "path": ["localTransport", "sourceUrls"],
-              "beforePresent": true,
-              "before": [
-                "https://atsutajingu.or.jp/en/vis/",
-                "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/TransferSearch?defaultCondition=0&dnvName=神宮前&start=00004372&orvName=名鉄名古屋&goal=00004438"
-              ],
-              "afterPresent": true,
-              "after": [
-                "https://www.nagoya-info.jp/en/spot/detail/11/",
-                "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/TransferSearch?defaultCondition=0&dnvName=神宮前&start=00004372&orvName=名鉄名古屋&goal=00004438"
-              ]
-            },
-            {
-              "path": ["localTransport", "basis"],
-              "beforePresent": true,
-              "before": "Canonical arrival is Nagoya Station; Meitetsu Nagoya → Jingumae is ¥250 ordinary adult one-way, and Atsuta Shrine's official access page places the shrine three minutes on foot from Jingumae Station.",
-              "afterPresent": true,
-              "after": "Canonical arrival is Nagoya Station. Meitetsu Nagoya to Jingumae is ¥250 ordinary adult one-way. Visit Nagoya identifies Jingu-Mae as an access station."
-            },
-            {
-              "path": ["editorial"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": {
-                "lifecycle": "legacy",
-                "sources": [
-                  {
-                    "type": "tourism_board",
-                    "url": "https://www.nagoya-info.jp/en/spot/detail/11/",
-                    "title": "Atsuta Shrine (Nagoya) — admission",
-                    "accessedAt": "2026-12-20"
-                  }
-                ],
-                "checkedAt": "2026-12-20",
-                "fieldSources": {
-                  "admission": [
-                    {
-                      "type": "tourism_board",
-                      "url": "https://www.nagoya-info.jp/en/spot/detail/11/",
-                      "title": "Atsuta Shrine (Nagoya) — admission",
-                      "accessedAt": "2026-12-20"
-                    }
-                  ],
-                  "comfort": [
-                    {
-                      "type": "calculated",
-                      "url": "catalogue-model://kai-89",
-                      "title": "comfort-model-v1; derived from indoorPercent=20, kind='', walkingMin=150",
-                      "accessedAt": "2026-08-14"
-                    }
-                  ]
-                }
-              }
             }
           ]
         },
@@ -338917,9 +338910,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.kanagawa-kankou.or.jp/spot/1234",
-                  "title": "Official website for Kanayama Shrine",
+                  "title": "Kanayama Shrine — Kanagawa tourism listing",
                   "accessedAt": "2026-12-20"
                 }
               ],
@@ -342434,6 +342427,13 @@
               "before": "https://www.sasebo99.com/en/spot/556",
               "afterPresent": true,
               "after": "https://www.sasebo99.com/tour/100011"
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-20"
             },
             {
               "path": ["reservationJa"],

@@ -3051,7 +3051,7 @@
       "lat": 35.1264,
       "lng": 136.9089
     },
-    "officialWebsite": "https://www.nagoya-info.jp/en/spot/detail/11/",
+    "officialWebsite": "https://www.atsutajingu.or.jp/",
     "status": "beta",
     "seasonMetadata": {
       "method": "unknown",
@@ -3111,7 +3111,7 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Visit Nagoya lists Atsuta Jingu as a free-admission site. The shrine grounds have no single required ticket. Separate museum visits are optional.",
+      "basis": "Visit Nagoya's listing shows no single required ticket for the shrine grounds. The Treasure Hall (¥500 adult) is a separate optional visit and is not counted as admission.",
       "sourceUrls": ["https://www.nagoya-info.jp/en/spot/detail/11/"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
@@ -73308,7 +73308,7 @@
       "scope": "general_entry",
       "basis": "The current Sasebo tourism association official cruise page lists the ordinary adult (middle-school age and older) Sasebo Naval Port Cruise ticket at ¥2,500. This cruise ticket is the canonical product for the cruise identity; child, disability, charter, booking timing, and transport to the pier are excluded.",
       "sourceUrls": ["https://www.sasebo99.com/tour/100011"],
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
