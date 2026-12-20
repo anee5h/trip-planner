@@ -405196,6 +405196,2211 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-576-https-and-schema-hygiene",
+      "sequence": 65,
+      "date": "2026-12-20",
+      "title": "KAI-576 (1/N) — Upgrade live HTTPS URLs, fill not_applicable provenance, and lock shrunk warning baseline",
+      "baseCommit": "07727e35c7da834b315f9bd5dd50322cea7201ac",
+      "pr": {
+        "label": "KAI-576 (1/N)",
+        "status": "Local work",
+        "url": null
+      },
+      "reason": "Upgrade 80 live-verified http:// URL occurrences (49 unique hosts) to https://, populate sourceUrls and checkedAt on 41 non-hub not_applicable admissions (preserving frozen KAI-323 pilot records and KAI-291A transit-anchor review roles), and shrink catalog-warnings-baseline.json from 1,599 to 436 warning instances.",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details regenerated 1,474 destination detail files and projections.",
+          "npm run check:catalog-ci passed with 0 errors and 436 warnings (down from 1,599).",
+          "npm run audit:kai-306 verified the 65-entry follow-up ledger."
+        ],
+        "manual": [
+          "Live-probed all 76 remaining http:// URLs over HTTPS on 2026-12-20 and upgraded only the 49 confirmed HTTP 200/3xx HTTPS endpoints."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://amanoiwato-jinja.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://anamori.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://arakawasizen-koen.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://asaichi.info/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://chokaitobishima.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://dazaifu.org/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://dive-hiroshima.com/explore/3320/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://fujiko-museum.com",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://fukugi-namiki.com/find/fukugi/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://goldengai.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://h.park-miyazaki.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://himeji-machishin.jp/ryokka/kokoen/guidance/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://hpmmuseum.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://jeans-street.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://kanko-sakai.com/spot/k001/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://kawasakidaishi.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://kumano-kankou.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://misasaonsen.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://miyako-guide.net/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://miyako-island.net/beach_and_spot/beach_spot_019/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://naha-kokusaidori.okinawa/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://naminouegu.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://ooritoori-ishigaki.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://owasekankou.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://sapporoshi-tokeidai.jp",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://sapporoshi-tokeidai.jp/inspect/guide.php",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://shinjuku-omoide.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://shirahigejinja.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://sobokatamuki-br-council.org/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://spa-u.net/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://visitshirakami.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://wakayamajo.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.arita.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.art-museum.city.nagoya.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.asocity-kanko.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.asocity-kanko.jp/spot/daikanbou/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.chiba-muse.or.jp/MURA/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.city.chiba.jp/kyodo/annai/riyo.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kyodo/kyodo_top.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.city.kobe.lg.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.city.sendai.jp/museum/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/knb/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.engakuji.or.jp",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.furusatosinkou.co.jp/sato/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.hakatamachiya.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.iwayabetto.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kagahakusan.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kahaku.go.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kamakura-komachi.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kanagawa-park.or.jp/tujidou/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.katori-jingu.or.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kitokitohimi.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kunio-kobayashi.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kurayoshi-kankou.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kyohaku.go.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kyoto-nishiki.or.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kyotomm.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.lazona-kawasaki.com",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.marinepal-yobuko.co.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.miraikan.jst.go.jp/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.miyazaki-city.tourism.or.jp/spot/10137",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nakasukankou.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nanzen.net/keidai_nanzenin.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nasukogen.org/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.ncsm.city.nagoya.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nemuro-kankou.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nmao.go.jp",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.oki-geopark.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.okinawastory.jp/spot/1089",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.pref.chiba.lg.jp/kouen/toshikouen/guidemap/makuhari.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.sasebo99.com/spot/273",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.shosha.or.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.shosha.or.jp/press.cgi?press_id=260218_1771922553",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.takaragawa.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.takeo-kk.net/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.tb-kumano.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.todaiji.or.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.tokyostationcity.com/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.yonago-navi.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://yaeyama.or.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://yufuin.gr.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://zao-fox-village.com/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "5f55946ac9de01ea26adaa9017f1003d52d44516efdfa8006bd41cc005e747df",
+      "afterCanonicalSha256": "7932c4809957b9c3b88402a54691854e52f41ee6cfe83517ab8df5178297875e",
+      "records": [
+        {
+          "id": "amanoiwato-shrine",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://amanoiwato-jinja.jp/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "anamori-inari-shrine",
+          "changes": [
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "http://anamori.jp/",
+              "afterPresent": true,
+              "after": "https://anamori.jp/"
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://anamori.jp/",
+              "afterPresent": true,
+              "after": "https://anamori.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://anamori.jp/"],
+              "afterPresent": true,
+              "after": ["https://anamori.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "aoshima-island-miyazaki",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://www.miyazaki-city.tourism.or.jp/spot/10137"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "arakawa-nature-park",
+          "changes": [
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "http://arakawasizen-koen.com/",
+              "afterPresent": true,
+              "after": "https://arakawasizen-koen.com/"
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://arakawasizen-koen.com/",
+              "afterPresent": true,
+              "after": "https://arakawasizen-koen.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://arakawasizen-koen.com/"],
+              "afterPresent": true,
+              "after": ["https://arakawasizen-koen.com/"]
+            }
+          ]
+        },
+        {
+          "id": "arita-porcelain-town",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.arita.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "bise-fukugi-tree-road-motobu",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://fukugi-namiki.com/find/fukugi/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "boso-no-mura",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.chiba-muse.or.jp/MURA/",
+              "afterPresent": true,
+              "after": "https://www.chiba-muse.or.jp/MURA/"
+            }
+          ]
+        },
+        {
+          "id": "chiba-city-folk-museum",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kyodo/kyodo_top.html",
+              "afterPresent": true,
+              "after": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kyodo/kyodo_top.html"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.city.chiba.jp/kyodo/annai/riyo.html"],
+              "afterPresent": true,
+              "after": ["https://www.city.chiba.jp/kyodo/annai/riyo.html"]
+            }
+          ]
+        },
+        {
+          "id": "chokai-san",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://chokaitobishima.com/"]
+            }
+          ]
+        },
+        {
+          "id": "daikanbo-viewpoint-aso",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://www.asocity-kanko.jp/spot/daikanbou/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "engakuji",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.engakuji.or.jp",
+              "afterPresent": true,
+              "after": "https://www.engakuji.or.jp"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "http://www.engakuji.or.jp",
+              "afterPresent": true,
+              "after": "https://www.engakuji.or.jp"
+            }
+          ]
+        },
+        {
+          "id": "engyo-ji-mount-shosha",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.shosha.or.jp/",
+              "afterPresent": true,
+              "after": "https://www.shosha.or.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "http://www.shosha.or.jp/press.cgi?press_id=260218_1771922553"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.shosha.or.jp/press.cgi?press_id=260218_1771922553"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fujiko-f-fujio-museum",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://fujiko-museum.com",
+              "afterPresent": true,
+              "after": "https://fujiko-museum.com"
+            }
+          ]
+        },
+        {
+          "id": "golden-gai",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://goldengai.jp/",
+              "afterPresent": true,
+              "after": "https://goldengai.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://goldengai.jp/"],
+              "afterPresent": true,
+              "after": ["https://goldengai.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "hakata-machiya-folk-museum",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.hakatamachiya.com/",
+              "afterPresent": true,
+              "after": "https://www.hakatamachiya.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.hakatamachiya.com/"],
+              "afterPresent": true,
+              "after": ["https://www.hakatamachiya.com/"]
+            }
+          ]
+        },
+        {
+          "id": "heiwadai-park-miyazaki",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://h.park-miyazaki.jp/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "higashi-hennazaki-cape-miyako",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "https://miyako-island.net/beach_and_spot/beach_spot_019/"
+              ],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "himi",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.kitokitohimi.com/"]
+            }
+          ]
+        },
+        {
+          "id": "hiroshima-peace-memorial-park",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.city.hiroshima.lg.jp/living/park-green/1005983/1026353/1003127.html",
+                "http://hpmmuseum.jp/"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.city.hiroshima.lg.jp/living/park-green/1005983/1026353/1003127.html",
+                "https://hpmmuseum.jp/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hokkaido-museum-of-modern-art",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.dokyoi.pref.hokkaido.lg.jp/hk/knb/",
+              "afterPresent": true,
+              "after": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/knb/"
+            }
+          ]
+        },
+        {
+          "id": "irabu-bridge-irabujima-miyako",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://miyako-guide.net/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "ishidake-observatory",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://www.sasebo99.com/spot/273"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "kabira-bay-ishigaki",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://yaeyama.or.jp/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "katayamazu-onsen",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.kagahakusan.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "katori-jingu",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.katori-jingu.or.jp/",
+              "afterPresent": true,
+              "after": "https://www.katori-jingu.or.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.katori-jingu.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.katori-jingu.or.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "kawasaki-daishi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://kawasakidaishi.com/",
+              "afterPresent": true,
+              "after": "https://kawasakidaishi.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://kawasakidaishi.com/"],
+              "afterPresent": true,
+              "after": ["https://kawasakidaishi.com/"]
+            }
+          ]
+        },
+        {
+          "id": "kinrin-lake-yufuin",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://yufuin.gr.jp/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "kitakata-kura-district",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.furusatosinkou.co.jp/sato/",
+              "afterPresent": true,
+              "after": "https://www.furusatosinkou.co.jp/sato/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.furusatosinkou.co.jp/sato/"],
+              "afterPresent": true,
+              "after": ["https://www.furusatosinkou.co.jp/sato/"]
+            }
+          ]
+        },
+        {
+          "id": "kitano-ijinkan",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.city.kobe.lg.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.city.kobe.lg.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "kojima-denim-street",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://jeans-street.com/",
+              "afterPresent": true,
+              "after": "https://jeans-street.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://jeans-street.com/"],
+              "afterPresent": true,
+              "after": ["https://jeans-street.com/"]
+            }
+          ]
+        },
+        {
+          "id": "koko-en-garden",
+          "changes": [
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "http://himeji-machishin.jp/ryokka/kokoen/guidance/index.html",
+              "afterPresent": true,
+              "after": "https://himeji-machishin.jp/ryokka/kokoen/guidance/index.html"
+            }
+          ]
+        },
+        {
+          "id": "kokusai-dori-naha",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://naha-kokusaidori.okinawa/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "komachi-street",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.kamakura-komachi.com/",
+              "afterPresent": true,
+              "after": "https://www.kamakura-komachi.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.kamakura-komachi.com/"],
+              "afterPresent": true,
+              "after": ["https://www.kamakura-komachi.com/"]
+            }
+          ]
+        },
+        {
+          "id": "komyozenji-temple-dazaifu",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://dazaifu.org/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "kumano-city",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://kumano-kankou.com/"]
+            }
+          ]
+        },
+        {
+          "id": "kumano-kodo",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.tb-kumano.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "kurayoshi",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.kurayoshi-kankou.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "kusasenri-meadow-aso",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://www.asocity-kanko.jp/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-international-manga-museum",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.kyotomm.com/",
+              "afterPresent": true,
+              "after": "https://www.kyotomm.com/"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-national-museum",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.kyohaku.go.jp/",
+              "afterPresent": true,
+              "after": "https://www.kyohaku.go.jp/"
+            }
+          ]
+        },
+        {
+          "id": "lazona-kawasaki-plaza",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.lazona-kawasaki.com",
+              "afterPresent": true,
+              "after": "https://www.lazona-kawasaki.com"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.lazona-kawasaki.com"],
+              "afterPresent": true,
+              "after": ["https://www.lazona-kawasaki.com"]
+            }
+          ]
+        },
+        {
+          "id": "makuhari-seaside-park",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.pref.chiba.lg.jp/kouen/toshikouen/guidemap/makuhari.html",
+              "afterPresent": true,
+              "after": "https://www.pref.chiba.lg.jp/kouen/toshikouen/guidemap/makuhari.html"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "http://www.pref.chiba.lg.jp/kouen/toshikouen/guidemap/makuhari.html"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.pref.chiba.lg.jp/kouen/toshikouen/guidemap/makuhari.html"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikuni-port-fukui",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://kanko-sakai.com/spot/k001/"]
+            }
+          ]
+        },
+        {
+          "id": "miraikan",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.miraikan.jst.go.jp/index.html",
+              "afterPresent": true,
+              "after": "https://www.miraikan.jst.go.jp/index.html"
+            }
+          ]
+        },
+        {
+          "id": "misasa-onsen",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://misasaonsen.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "mitaki-dera",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://dive-hiroshima.com/explore/3320/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "nagoya-city-art-museum",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.art-museum.city.nagoya.jp/",
+              "afterPresent": true,
+              "after": "https://www.art-museum.city.nagoya.jp/"
+            }
+          ]
+        },
+        {
+          "id": "nagoya-city-science-museum",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.ncsm.city.nagoya.jp/",
+              "afterPresent": true,
+              "after": "https://www.ncsm.city.nagoya.jp/"
+            }
+          ]
+        },
+        {
+          "id": "nakasu",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.nakasukankou.com/",
+              "afterPresent": true,
+              "after": "https://www.nakasukankou.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.nakasukankou.com/"],
+              "afterPresent": true,
+              "after": ["https://www.nakasukankou.com/"]
+            }
+          ]
+        },
+        {
+          "id": "naminoue-shrine-naha",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://naminouegu.jp/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "nanatsugama-sea-caves",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://www.marinepal-yobuko.co.jp/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "nanzen-ji",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.nanzen.net/keidai_nanzenin.html",
+              "afterPresent": true,
+              "after": "https://www.nanzen.net/keidai_nanzenin.html"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.nanzen.net/keidai_nanzenin.html"],
+              "afterPresent": true,
+              "after": ["https://www.nanzen.net/keidai_nanzenin.html"]
+            }
+          ]
+        },
+        {
+          "id": "nara-park-todaiji",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.todaiji.or.jp/",
+              "afterPresent": true,
+              "after": "https://www.todaiji.or.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.todaiji.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.todaiji.or.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "nasu",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.nasukogen.org/"]
+            }
+          ]
+        },
+        {
+          "id": "nasu-kogen-highlands",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.nasukogen.org/"]
+            }
+          ]
+        },
+        {
+          "id": "nasu-steam-onsen",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.nasukogen.org/"]
+            }
+          ]
+        },
+        {
+          "id": "national-museum-of-nature-and-science",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.kahaku.go.jp/",
+              "afterPresent": true,
+              "after": "https://www.kahaku.go.jp/"
+            }
+          ]
+        },
+        {
+          "id": "nemuro-peninsula-chashi-sites",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.nemuro-kankou.com/",
+              "afterPresent": true,
+              "after": "https://www.nemuro-kankou.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.nemuro-kankou.com/"],
+              "afterPresent": true,
+              "after": ["https://www.nemuro-kankou.com/"]
+            }
+          ]
+        },
+        {
+          "id": "nishiki-market",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.kyoto-nishiki.or.jp/",
+              "afterPresent": true,
+              "after": "https://www.kyoto-nishiki.or.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.kyoto-nishiki.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.kyoto-nishiki.or.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "oki-islands",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.oki-geopark.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "omoide-yokocho",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://shinjuku-omoide.com/",
+              "afterPresent": true,
+              "after": "https://shinjuku-omoide.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://shinjuku-omoide.com/"],
+              "afterPresent": true,
+              "after": ["https://shinjuku-omoide.com/"]
+            }
+          ]
+        },
+        {
+          "id": "owase",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://owasekankou.com/"]
+            }
+          ]
+        },
+        {
+          "id": "sapporo-clock-tower",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://sapporoshi-tokeidai.jp",
+              "afterPresent": true,
+              "after": "https://sapporoshi-tokeidai.jp"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://sapporoshi-tokeidai.jp/inspect/guide.php"],
+              "afterPresent": true,
+              "after": ["https://sapporoshi-tokeidai.jp/inspect/guide.php"]
+            }
+          ]
+        },
+        {
+          "id": "sendai-city-museum",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.city.sendai.jp/museum/index.html",
+              "afterPresent": true,
+              "after": "https://www.city.sendai.jp/museum/index.html"
+            }
+          ]
+        },
+        {
+          "id": "shimokita-hanto",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html",
+              "afterPresent": true,
+              "after": "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "http://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shirahige-shrine-lake-biwa",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://shirahigejinja.com/",
+              "afterPresent": true,
+              "after": "https://shirahigejinja.com/"
+            }
+          ]
+        },
+        {
+          "id": "shirakami-sanchi",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://visitshirakami.com/"]
+            }
+          ]
+        },
+        {
+          "id": "shunkaen-bonsai-museum",
+          "changes": [
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "http://www.kunio-kobayashi.com/",
+              "afterPresent": true,
+              "after": "https://www.kunio-kobayashi.com/"
+            },
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.kunio-kobayashi.com/",
+              "afterPresent": true,
+              "after": "https://www.kunio-kobayashi.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.kunio-kobayashi.com/"],
+              "afterPresent": true,
+              "after": ["https://www.kunio-kobayashi.com/"]
+            }
+          ]
+        },
+        {
+          "id": "sobo-katamuki",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://sobokatamuki-br-council.org/",
+              "afterPresent": true,
+              "after": "https://sobokatamuki-br-council.org/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://sobokatamuki-br-council.org/"],
+              "afterPresent": true,
+              "after": ["https://sobokatamuki-br-council.org/"]
+            }
+          ]
+        },
+        {
+          "id": "takaragawa-onsen",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.takaragawa.com/",
+              "afterPresent": true,
+              "after": "https://www.takaragawa.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.takaragawa.com/"],
+              "afterPresent": true,
+              "after": ["https://www.takaragawa.com/"]
+            }
+          ]
+        },
+        {
+          "id": "takeo-onsen",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.takeo-kk.net/"]
+            }
+          ]
+        },
+        {
+          "id": "takkoku-no-iwa",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.iwayabetto.com/",
+              "afterPresent": true,
+              "after": "https://www.iwayabetto.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.iwayabetto.com/"],
+              "afterPresent": true,
+              "after": ["https://www.iwayabetto.com/"]
+            }
+          ]
+        },
+        {
+          "id": "tamatorizaki-viewpoint-ishigaki",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://ooritoori-ishigaki.com/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "tanzawa-oyama",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html",
+              "afterPresent": true,
+              "after": "https://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "http://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-national-museum-of-art-osaka",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.nmao.go.jp",
+              "afterPresent": true,
+              "after": "https://www.nmao.go.jp"
+            }
+          ]
+        },
+        {
+          "id": "tokyo-station-chiyoda",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://www.tokyostationcity.com/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "tsugaru",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html",
+              "afterPresent": true,
+              "after": "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "http://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tsujido-seaside-park",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://www.kanagawa-park.or.jp/tujidou/",
+              "afterPresent": true,
+              "after": "https://www.kanagawa-park.or.jp/tujidou/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://www.kanagawa-park.or.jp/tujidou/"],
+              "afterPresent": true,
+              "after": ["https://www.kanagawa-park.or.jp/tujidou/"]
+            }
+          ]
+        },
+        {
+          "id": "ureshino-onsen",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://spa-u.net/"]
+            }
+          ]
+        },
+        {
+          "id": "wajima-morning-market",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://asaichi.info/"]
+            }
+          ]
+        },
+        {
+          "id": "wakayama-castle",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://wakayamajo.jp/",
+              "afterPresent": true,
+              "after": "https://wakayamajo.jp/"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "http://wakayamajo.jp/",
+              "afterPresent": true,
+              "after": "https://wakayamajo.jp/"
+            }
+          ]
+        },
+        {
+          "id": "yamanaka-onsen",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.kagahakusan.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "yonago",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["https://www.yonago-navi.jp/"]
+            }
+          ]
+        },
+        {
+          "id": "yonaha-maehama-beach-miyako",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://www.okinawastory.jp/spot/1089"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "yonehara-beach-coral-ishigaki",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://ooritoori-ishigaki.com/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "yufuin-onsen-ryokan-district",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["https://yufuin.gr.jp/"],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "id": "zao-fox-village-miyagi",
+          "changes": [
+            {
+              "path": ["officialWebsite"],
+              "beforePresent": true,
+              "before": "http://zao-fox-village.com/",
+              "afterPresent": true,
+              "after": "https://zao-fox-village.com/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["http://zao-fox-village.com/"],
+              "afterPresent": true,
+              "after": ["https://zao-fox-village.com/"]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -26,7 +26,7 @@
   "relationships": {
     "parentDestinationId": "fukuoka-city"
   },
-  "officialWebsite": "http://www.nakasukankou.com/",
+  "officialWebsite": "https://www.nakasukankou.com/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Fukuoka City"],
@@ -206,7 +206,7 @@
     },
     "scope": "open_area",
     "basis": "Nakasu: public entertainment district, free to walk (Nakasu tourism association)",
-    "sourceUrls": ["http://www.nakasukankou.com/"],
+    "sourceUrls": ["https://www.nakasukankou.com/"],
     "checkedAt": "2026-08-28"
   },
   "localTransport": {

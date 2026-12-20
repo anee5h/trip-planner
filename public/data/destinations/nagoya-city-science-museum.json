@@ -24,7 +24,7 @@
   "relationships": {
     "parentDestinationId": "nagoya-city"
   },
-  "officialWebsite": "http://www.ncsm.city.nagoya.jp/",
+  "officialWebsite": "https://www.ncsm.city.nagoya.jp/",
   "officialWebsiteRequirement": "recommended",
   "categories": ["Museum"],
   "tags": ["Museum", "Nagoya City"],

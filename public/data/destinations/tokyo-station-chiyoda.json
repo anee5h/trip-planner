@@ -197,7 +197,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "The catalogue identity is Tokyo Station as a railway station and open concourse area, not one operator-controlled admission product; rail fares, shops and separate facilities are excluded."
+    "basis": "The catalogue identity is Tokyo Station as a railway station and open concourse area, not one operator-controlled admission product; rail fares, shops and separate facilities are excluded.",
+    "sourceUrls": ["https://www.tokyostationcity.com/"],
+    "checkedAt": "2026-12-20"
   },
   "localTransport": {
     "kind": "not_applicable",

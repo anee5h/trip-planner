@@ -105,7 +105,7 @@
     },
     "scope": "open_area",
     "basis": "Kurayoshi storehouse district free; individual museums and galleries paid.",
-    "sourceUrls": [],
+    "sourceUrls": ["https://www.kurayoshi-kankou.jp/"],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {

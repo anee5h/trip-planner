@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "kyoto-city"
   },
-  "officialWebsite": "http://www.kyoto-nishiki.or.jp/",
+  "officialWebsite": "https://www.kyoto-nishiki.or.jp/",
   "officialWebsiteRequirement": "none",
   "categories": ["Food"],
   "tags": ["Food", "Kyoto City"],
@@ -208,7 +208,7 @@
     },
     "scope": "open_area",
     "basis": "Nishiki Market: public market street, free to walk (official association site)",
-    "sourceUrls": ["http://www.kyoto-nishiki.or.jp/"],
+    "sourceUrls": ["https://www.kyoto-nishiki.or.jp/"],
     "checkedAt": "2026-08-28"
   },
   "localTransport": {

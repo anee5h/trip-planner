@@ -21,7 +21,7 @@
     "lat": 34.2275,
     "lng": 135.1714
   },
-  "officialWebsite": "http://wakayamajo.jp/",
+  "officialWebsite": "https://wakayamajo.jp/",
   "rating": 4.7,
   "editorial": {
     "rating": 4.7,
@@ -167,7 +167,7 @@
   },
   "businessHours": "09:00 - 17:30 (Last entry 17:00; closed Dec 29 - 31)",
   "openingHoursMetadata": {
-    "sourceUrl": "http://wakayamajo.jp/",
+    "sourceUrl": "https://wakayamajo.jp/",
     "verifiedAt": "2026-09-05"
   },
   "closurePeriods": [

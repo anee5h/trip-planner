@@ -99,7 +99,7 @@
     },
     "scope": "open_area",
     "basis": "Town and coast free; food and optional attractions paid.",
-    "sourceUrls": [],
+    "sourceUrls": ["https://owasekankou.com/"],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {

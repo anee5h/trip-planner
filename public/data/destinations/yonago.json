@@ -104,7 +104,7 @@
     },
     "scope": "open_area",
     "basis": "City streets and castle ruins free; site museums paid where entrance applies.",
-    "sourceUrls": [],
+    "sourceUrls": ["https://www.yonago-navi.jp/"],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {

@@ -41,7 +41,7 @@
   "openingHoursJa": "境内は毎日参拝可能。社務所は昼間の対応です（年末年始・祭事日程は公式サイトで確認）。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-18",
-    "sourceUrl": "http://anamori.jp/"
+    "sourceUrl": "https://anamori.jp/"
   },
   "content": {
     "en": {
@@ -71,7 +71,7 @@
       "openingHours": "境内は毎日参拝可能。社務所は昼間の対応です（年末年始・祭事日程は公式サイトで確認）。"
     }
   },
-  "officialWebsite": "http://anamori.jp/",
+  "officialWebsite": "https://anamori.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE%E6%AD%A3%E9%9D%A2.jpg/1280px-%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE%E6%AD%A3%E9%9D%A2.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE%E6%AD%A3%E9%9D%A2.jpg/1280px-%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE%E6%AD%A3%E9%9D%A2.jpg",
@@ -174,7 +174,7 @@
     },
     "scope": "open_area",
     "basis": "Shrine worship is free; prayers, amulets and seasonal events are optional separate items with no single required admission product.",
-    "sourceUrls": ["http://anamori.jp/"],
+    "sourceUrls": ["https://anamori.jp/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12
   },

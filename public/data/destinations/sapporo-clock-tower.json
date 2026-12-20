@@ -24,7 +24,7 @@
   "relationships": {
     "parentDestinationId": "sapporo-city"
   },
-  "officialWebsite": "http://sapporoshi-tokeidai.jp",
+  "officialWebsite": "https://sapporoshi-tokeidai.jp",
   "officialWebsiteRequirement": "required",
   "categories": ["Viewpoint"],
   "tags": ["Viewpoint", "Sapporo City"],
@@ -197,7 +197,7 @@
     },
     "scope": "general_entry",
     "basis": "Official Sapporo fee table lists adult admission at ¥350; citizen free days and group rates excluded.",
-    "sourceUrls": ["http://sapporoshi-tokeidai.jp/inspect/guide.php"],
+    "sourceUrls": ["https://sapporoshi-tokeidai.jp/inspect/guide.php"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

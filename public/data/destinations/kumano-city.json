@@ -99,7 +99,7 @@
     },
     "scope": "open_area",
     "basis": "City streets and Onigajo cliffs free to walk; cave boats paid.",
-    "sourceUrls": [],
+    "sourceUrls": ["https://kumano-kankou.com/"],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {

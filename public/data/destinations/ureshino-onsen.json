@@ -102,7 +102,7 @@
     },
     "scope": "open_area",
     "basis": "Ureshino town streets free; public bathhouses paid per entry.",
-    "sourceUrls": [],
+    "sourceUrls": ["https://spa-u.net/"],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {

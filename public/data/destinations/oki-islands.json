@@ -104,7 +104,7 @@
     },
     "scope": "open_area",
     "basis": "Island access and coast sights free; ferries and optional tours paid.",
-    "sourceUrls": [],
+    "sourceUrls": ["https://www.oki-geopark.jp/"],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {

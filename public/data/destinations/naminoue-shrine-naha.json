@@ -144,7 +144,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "The catalogue identity is the open worship grounds of Naminoue Shrine & Beach; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product."
+    "basis": "The catalogue identity is the open worship grounds of Naminoue Shrine & Beach; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
+    "sourceUrls": ["https://naminouegu.jp/"],
+    "checkedAt": "2026-12-20"
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

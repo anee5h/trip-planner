@@ -36,7 +36,7 @@
   "relationships": {
     "parentDestinationId": "kamakura-city"
   },
-  "officialWebsite": "http://www.engakuji.or.jp",
+  "officialWebsite": "https://www.engakuji.or.jp",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Kamakura City"],
@@ -254,7 +254,7 @@
   "wikipediaPageId": 2660256,
   "wikidataId": "Q954860",
   "openingHoursMetadata": {
-    "sourceUrl": "http://www.engakuji.or.jp",
+    "sourceUrl": "https://www.engakuji.or.jp",
     "verifiedAt": "2026-09-05"
   },
   "seasonMetadata": {

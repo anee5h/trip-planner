@@ -12998,3 +12998,445 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### zushi
 
 - Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+## 65. KAI-576 (1/N) — Upgrade live HTTPS URLs, fill not_applicable provenance, and lock shrunk warning baseline
+
+- Date: 2026-12-20.
+- Reason: Upgrade 80 live-verified http:// URL occurrences (49 unique hosts) to https://, populate sourceUrls and checkedAt on 41 non-hub not_applicable admissions (preserving frozen KAI-323 pilot records and KAI-291A transit-anchor review roles), and shrink catalog-warnings-baseline.json from 1,599 to 436 warning instances.
+- Related PR: KAI-576 (1/N) (Local work).
+- Canonical SHA-256: `5f55946ac9de` → `7932c4809957`.
+- Revert: no.
+
+- Source (2026-12-20): [https://amanoiwato-jinja.jp/](https://amanoiwato-jinja.jp/).
+- Source (2026-12-20): [https://anamori.jp/](https://anamori.jp/).
+- Source (2026-12-20): [https://arakawasizen-koen.com/](https://arakawasizen-koen.com/).
+- Source (2026-12-20): [https://asaichi.info/](https://asaichi.info/).
+- Source (2026-12-20): [https://chokaitobishima.com/](https://chokaitobishima.com/).
+- Source (2026-12-20): [https://dazaifu.org/](https://dazaifu.org/).
+- Source (2026-12-20): [https://dive-hiroshima.com/explore/3320/](https://dive-hiroshima.com/explore/3320/).
+- Source (2026-12-20): [https://fujiko-museum.com](https://fujiko-museum.com).
+- Source (2026-12-20): [https://fukugi-namiki.com/find/fukugi/](https://fukugi-namiki.com/find/fukugi/).
+- Source (2026-12-20): [https://goldengai.jp/](https://goldengai.jp/).
+- Source (2026-12-20): [https://h.park-miyazaki.jp/](https://h.park-miyazaki.jp/).
+- Source (2026-12-20): [https://himeji-machishin.jp/ryokka/kokoen/guidance/index.html](https://himeji-machishin.jp/ryokka/kokoen/guidance/index.html).
+- Source (2026-12-20): [https://hpmmuseum.jp/](https://hpmmuseum.jp/).
+- Source (2026-12-20): [https://jeans-street.com/](https://jeans-street.com/).
+- Source (2026-12-20): [https://kanko-sakai.com/spot/k001/](https://kanko-sakai.com/spot/k001/).
+- Source (2026-12-20): [https://kawasakidaishi.com/](https://kawasakidaishi.com/).
+- Source (2026-12-20): [https://kumano-kankou.com/](https://kumano-kankou.com/).
+- Source (2026-12-20): [https://misasaonsen.jp/](https://misasaonsen.jp/).
+- Source (2026-12-20): [https://miyako-guide.net/](https://miyako-guide.net/).
+- Source (2026-12-20): [https://miyako-island.net/beach_and_spot/beach_spot_019/](https://miyako-island.net/beach_and_spot/beach_spot_019/).
+- Source (2026-12-20): [https://naha-kokusaidori.okinawa/](https://naha-kokusaidori.okinawa/).
+- Source (2026-12-20): [https://naminouegu.jp/](https://naminouegu.jp/).
+- Source (2026-12-20): [https://ooritoori-ishigaki.com/](https://ooritoori-ishigaki.com/).
+- Source (2026-12-20): [https://owasekankou.com/](https://owasekankou.com/).
+- Source (2026-12-20): [https://sapporoshi-tokeidai.jp](https://sapporoshi-tokeidai.jp).
+- Source (2026-12-20): [https://sapporoshi-tokeidai.jp/inspect/guide.php](https://sapporoshi-tokeidai.jp/inspect/guide.php).
+- Source (2026-12-20): [https://shinjuku-omoide.com/](https://shinjuku-omoide.com/).
+- Source (2026-12-20): [https://shirahigejinja.com/](https://shirahigejinja.com/).
+- Source (2026-12-20): [https://sobokatamuki-br-council.org/](https://sobokatamuki-br-council.org/).
+- Source (2026-12-20): [https://spa-u.net/](https://spa-u.net/).
+- Source (2026-12-20): [https://visitshirakami.com/](https://visitshirakami.com/).
+- Source (2026-12-20): [https://wakayamajo.jp/](https://wakayamajo.jp/).
+- Source (2026-12-20): [https://www.arita.jp/](https://www.arita.jp/).
+- Source (2026-12-20): [https://www.art-museum.city.nagoya.jp/](https://www.art-museum.city.nagoya.jp/).
+- Source (2026-12-20): [https://www.asocity-kanko.jp/](https://www.asocity-kanko.jp/).
+- Source (2026-12-20): [https://www.asocity-kanko.jp/spot/daikanbou/](https://www.asocity-kanko.jp/spot/daikanbou/).
+- Source (2026-12-20): [https://www.chiba-muse.or.jp/MURA/](https://www.chiba-muse.or.jp/MURA/).
+- Source (2026-12-20): [https://www.city.chiba.jp/kyodo/annai/riyo.html](https://www.city.chiba.jp/kyodo/annai/riyo.html).
+- Source (2026-12-20): [https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kyodo/kyodo_top.html](https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kyodo/kyodo_top.html).
+- Source (2026-12-20): [https://www.city.kobe.lg.jp/](https://www.city.kobe.lg.jp/).
+- Source (2026-12-20): [https://www.city.sendai.jp/museum/index.html](https://www.city.sendai.jp/museum/index.html).
+- Source (2026-12-20): [https://www.dokyoi.pref.hokkaido.lg.jp/hk/knb/](https://www.dokyoi.pref.hokkaido.lg.jp/hk/knb/).
+- Source (2026-12-20): [https://www.engakuji.or.jp](https://www.engakuji.or.jp).
+- Source (2026-12-20): [https://www.furusatosinkou.co.jp/sato/](https://www.furusatosinkou.co.jp/sato/).
+- Source (2026-12-20): [https://www.hakatamachiya.com/](https://www.hakatamachiya.com/).
+- Source (2026-12-20): [https://www.iwayabetto.com/](https://www.iwayabetto.com/).
+- Source (2026-12-20): [https://www.kagahakusan.jp/](https://www.kagahakusan.jp/).
+- Source (2026-12-20): [https://www.kahaku.go.jp/](https://www.kahaku.go.jp/).
+- Source (2026-12-20): [https://www.kamakura-komachi.com/](https://www.kamakura-komachi.com/).
+- Source (2026-12-20): [https://www.kanagawa-park.or.jp/tujidou/](https://www.kanagawa-park.or.jp/tujidou/).
+- Source (2026-12-20): [https://www.katori-jingu.or.jp/](https://www.katori-jingu.or.jp/).
+- Source (2026-12-20): [https://www.kitokitohimi.com/](https://www.kitokitohimi.com/).
+- Source (2026-12-20): [https://www.kunio-kobayashi.com/](https://www.kunio-kobayashi.com/).
+- Source (2026-12-20): [https://www.kurayoshi-kankou.jp/](https://www.kurayoshi-kankou.jp/).
+- Source (2026-12-20): [https://www.kyohaku.go.jp/](https://www.kyohaku.go.jp/).
+- Source (2026-12-20): [https://www.kyoto-nishiki.or.jp/](https://www.kyoto-nishiki.or.jp/).
+- Source (2026-12-20): [https://www.kyotomm.com/](https://www.kyotomm.com/).
+- Source (2026-12-20): [https://www.lazona-kawasaki.com](https://www.lazona-kawasaki.com).
+- Source (2026-12-20): [https://www.marinepal-yobuko.co.jp/](https://www.marinepal-yobuko.co.jp/).
+- Source (2026-12-20): [https://www.miraikan.jst.go.jp/index.html](https://www.miraikan.jst.go.jp/index.html).
+- Source (2026-12-20): [https://www.miyazaki-city.tourism.or.jp/spot/10137](https://www.miyazaki-city.tourism.or.jp/spot/10137).
+- Source (2026-12-20): [https://www.nakasukankou.com/](https://www.nakasukankou.com/).
+- Source (2026-12-20): [https://www.nanzen.net/keidai_nanzenin.html](https://www.nanzen.net/keidai_nanzenin.html).
+- Source (2026-12-20): [https://www.nasukogen.org/](https://www.nasukogen.org/).
+- Source (2026-12-20): [https://www.ncsm.city.nagoya.jp/](https://www.ncsm.city.nagoya.jp/).
+- Source (2026-12-20): [https://www.nemuro-kankou.com/](https://www.nemuro-kankou.com/).
+- Source (2026-12-20): [https://www.nmao.go.jp](https://www.nmao.go.jp).
+- Source (2026-12-20): [https://www.oki-geopark.jp/](https://www.oki-geopark.jp/).
+- Source (2026-12-20): [https://www.okinawastory.jp/spot/1089](https://www.okinawastory.jp/spot/1089).
+- Source (2026-12-20): [https://www.pref.chiba.lg.jp/kouen/toshikouen/guidemap/makuhari.html](https://www.pref.chiba.lg.jp/kouen/toshikouen/guidemap/makuhari.html).
+- Source (2026-12-20): [https://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html](https://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html).
+- Source (2026-12-20): [https://www.sasebo99.com/spot/273](https://www.sasebo99.com/spot/273).
+- Source (2026-12-20): [https://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html](https://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html).
+- Source (2026-12-20): [https://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html](https://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html).
+- Source (2026-12-20): [https://www.shosha.or.jp/](https://www.shosha.or.jp/).
+- Source (2026-12-20): [https://www.shosha.or.jp/press.cgi?press_id=260218_1771922553](https://www.shosha.or.jp/press.cgi?press_id=260218_1771922553).
+- Source (2026-12-20): [https://www.takaragawa.com/](https://www.takaragawa.com/).
+- Source (2026-12-20): [https://www.takeo-kk.net/](https://www.takeo-kk.net/).
+- Source (2026-12-20): [https://www.tb-kumano.jp/](https://www.tb-kumano.jp/).
+- Source (2026-12-20): [https://www.todaiji.or.jp/](https://www.todaiji.or.jp/).
+- Source (2026-12-20): [https://www.tokyostationcity.com/](https://www.tokyostationcity.com/).
+- Source (2026-12-20): [https://www.yonago-navi.jp/](https://www.yonago-navi.jp/).
+- Source (2026-12-20): [https://yaeyama.or.jp/](https://yaeyama.or.jp/).
+- Source (2026-12-20): [https://yufuin.gr.jp/](https://yufuin.gr.jp/).
+- Source (2026-12-20): [https://zao-fox-village.com/](https://zao-fox-village.com/).
+
+### amanoiwato-shrine
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### anamori-inari-shrine
+
+- Changed paths: `openingHoursMetadata.sourceUrl`, `officialWebsite`, `admission.sourceUrls`.
+
+### aoshima-island-miyazaki
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### arakawa-nature-park
+
+- Changed paths: `openingHoursMetadata.sourceUrl`, `officialWebsite`, `admission.sourceUrls`.
+
+### arita-porcelain-town
+
+- Changed paths: `admission.sourceUrls`.
+
+### bise-fukugi-tree-road-motobu
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### boso-no-mura
+
+- Changed paths: `officialWebsite`.
+
+### chiba-city-folk-museum
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### chokai-san
+
+- Changed paths: `admission.sourceUrls`.
+
+### daikanbo-viewpoint-aso
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### engakuji
+
+- Changed paths: `officialWebsite`, `openingHoursMetadata.sourceUrl`.
+
+### engyo-ji-mount-shosha
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### fujiko-f-fujio-museum
+
+- Changed paths: `officialWebsite`.
+
+### golden-gai
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### hakata-machiya-folk-museum
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### heiwadai-park-miyazaki
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### higashi-hennazaki-cape-miyako
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### himi
+
+- Changed paths: `admission.sourceUrls`.
+
+### hiroshima-peace-memorial-park
+
+- Changed paths: `admission.sourceUrls`.
+
+### hokkaido-museum-of-modern-art
+
+- Changed paths: `officialWebsite`.
+
+### irabu-bridge-irabujima-miyako
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### ishidake-observatory
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### kabira-bay-ishigaki
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### katayamazu-onsen
+
+- Changed paths: `admission.sourceUrls`.
+
+### katori-jingu
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### kawasaki-daishi
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### kinrin-lake-yufuin
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### kitakata-kura-district
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### kitano-ijinkan
+
+- Changed paths: `admission.sourceUrls`.
+
+### kojima-denim-street
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### koko-en-garden
+
+- Changed paths: `openingHoursMetadata.sourceUrl`.
+
+### kokusai-dori-naha
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### komachi-street
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### komyozenji-temple-dazaifu
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### kumano-city
+
+- Changed paths: `admission.sourceUrls`.
+
+### kumano-kodo
+
+- Changed paths: `admission.sourceUrls`.
+
+### kurayoshi
+
+- Changed paths: `admission.sourceUrls`.
+
+### kusasenri-meadow-aso
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### kyoto-international-manga-museum
+
+- Changed paths: `officialWebsite`.
+
+### kyoto-national-museum
+
+- Changed paths: `officialWebsite`.
+
+### lazona-kawasaki-plaza
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### makuhari-seaside-park
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### mikuni-port-fukui
+
+- Changed paths: `admission.sourceUrls`.
+
+### miraikan
+
+- Changed paths: `officialWebsite`.
+
+### misasa-onsen
+
+- Changed paths: `admission.sourceUrls`.
+
+### mitaki-dera
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### nagoya-city-art-museum
+
+- Changed paths: `officialWebsite`.
+
+### nagoya-city-science-museum
+
+- Changed paths: `officialWebsite`.
+
+### nakasu
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### naminoue-shrine-naha
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### nanatsugama-sea-caves
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### nanzen-ji
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### nara-park-todaiji
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### nasu
+
+- Changed paths: `admission.sourceUrls`.
+
+### nasu-kogen-highlands
+
+- Changed paths: `admission.sourceUrls`.
+
+### nasu-steam-onsen
+
+- Changed paths: `admission.sourceUrls`.
+
+### national-museum-of-nature-and-science
+
+- Changed paths: `officialWebsite`.
+
+### nemuro-peninsula-chashi-sites
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### nishiki-market
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### oki-islands
+
+- Changed paths: `admission.sourceUrls`.
+
+### omoide-yokocho
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### owase
+
+- Changed paths: `admission.sourceUrls`.
+
+### sapporo-clock-tower
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### sendai-city-museum
+
+- Changed paths: `officialWebsite`.
+
+### shimokita-hanto
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### shirahige-shrine-lake-biwa
+
+- Changed paths: `officialWebsite`.
+
+### shirakami-sanchi
+
+- Changed paths: `admission.sourceUrls`.
+
+### shunkaen-bonsai-museum
+
+- Changed paths: `openingHoursMetadata.sourceUrl`, `officialWebsite`, `admission.sourceUrls`.
+
+### sobo-katamuki
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### takaragawa-onsen
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### takeo-onsen
+
+- Changed paths: `admission.sourceUrls`.
+
+### takkoku-no-iwa
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### tamatorizaki-viewpoint-ishigaki
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### tanzawa-oyama
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### the-national-museum-of-art-osaka
+
+- Changed paths: `officialWebsite`.
+
+### tokyo-station-chiyoda
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### tsugaru
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### tsujido-seaside-park
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+### ureshino-onsen
+
+- Changed paths: `admission.sourceUrls`.
+
+### wajima-morning-market
+
+- Changed paths: `admission.sourceUrls`.
+
+### wakayama-castle
+
+- Changed paths: `officialWebsite`, `openingHoursMetadata.sourceUrl`.
+
+### yamanaka-onsen
+
+- Changed paths: `admission.sourceUrls`.
+
+### yonago
+
+- Changed paths: `admission.sourceUrls`.
+
+### yonaha-maehama-beach-miyako
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### yonehara-beach-coral-ishigaki
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### yufuin-onsen-ryokan-district
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### zao-fox-village-miyagi
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`.

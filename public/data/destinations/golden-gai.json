@@ -38,7 +38,7 @@
   "relationships": {
     "parentDestinationId": "shinjuku-city"
   },
-  "officialWebsite": "http://goldengai.jp/",
+  "officialWebsite": "https://goldengai.jp/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Nightlife", "Dining", "Historic Alley"],
   "tags": ["Culture", "Shinjuku City"],
@@ -212,7 +212,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Golden Gai as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["http://goldengai.jp/"],
+    "sourceUrls": ["https://goldengai.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

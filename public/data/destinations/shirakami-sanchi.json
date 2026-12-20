@@ -103,7 +103,7 @@
     },
     "scope": "open_area",
     "basis": "Reserve trails free; parking and bus fees paid per facility.",
-    "sourceUrls": [],
+    "sourceUrls": ["https://visitshirakami.com/"],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {

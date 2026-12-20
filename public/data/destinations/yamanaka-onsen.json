@@ -103,7 +103,7 @@
     },
     "scope": "open_area",
     "basis": "Yamanaka town free; public bathhouses paid per entry.",
-    "sourceUrls": [],
+    "sourceUrls": ["https://www.kagahakusan.jp/"],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {

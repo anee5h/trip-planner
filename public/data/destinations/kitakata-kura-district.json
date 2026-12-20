@@ -84,7 +84,7 @@
   "parkingJa": "【駐車場】公式サイトで最新の駐車場情報をご確認ください。",
   "openingHoursJa": "町並みは常時散策可。蔵の里は9:00～17:00（最終入場16:30）。年末年始休業。",
   "businessHours": "Kura no Sato 09:00 - 17:00 (last entry 16:30), closed year-end; the town streets are freely walkable",
-  "officialWebsite": "http://www.furusatosinkou.co.jp/sato/",
+  "officialWebsite": "https://www.furusatosinkou.co.jp/sato/",
   "content": {
     "en": {
       "name": "Kitakata Kura District",
@@ -198,7 +198,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Kitakata Kura District as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["http://www.furusatosinkou.co.jp/sato/"],
+    "sourceUrls": ["https://www.furusatosinkou.co.jp/sato/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

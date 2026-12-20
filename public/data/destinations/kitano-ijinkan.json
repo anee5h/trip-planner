@@ -214,7 +214,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Kitano Ijinkan as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["http://www.city.kobe.lg.jp/"],
+    "sourceUrls": ["https://www.city.kobe.lg.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

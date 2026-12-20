@@ -103,7 +103,7 @@
     },
     "scope": "open_area",
     "basis": "Port town streets and coast free to walk; optional paid museums and boat rides.",
-    "sourceUrls": [],
+    "sourceUrls": ["https://kanko-sakai.com/spot/k001/"],
     "checkedAt": "2026-09-05"
   },
   "localTransport": {

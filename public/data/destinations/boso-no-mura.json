@@ -32,7 +32,7 @@
   "role": "standalone",
   "placeType": "destination",
   "relationships": {},
-  "officialWebsite": "http://www.chiba-muse.or.jp/MURA/",
+  "officialWebsite": "https://www.chiba-muse.or.jp/MURA/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Narita City"],

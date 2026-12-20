@@ -39,7 +39,7 @@
   "relationships": {
     "parentDestinationId": "koto-city"
   },
-  "officialWebsite": "http://www.miraikan.jst.go.jp/index.html",
+  "officialWebsite": "https://www.miraikan.jst.go.jp/index.html",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Koto City"],

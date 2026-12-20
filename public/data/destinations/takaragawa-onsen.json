@@ -1,6 +1,6 @@
 {
   "id": "takaragawa-onsen",
-  "officialWebsite": "http://www.takaragawa.com/",
+  "officialWebsite": "https://www.takaragawa.com/",
   "officialWebsiteRequirement": "required",
   "name": "Takaragawa Onsen Osenkaku",
   "nameJa": "宝川温泉 汪泉閣",
@@ -84,7 +84,7 @@
     },
     "scope": "general_entry",
     "basis": "Official Takaragawa Onsen Osenkaku day-use bathing guide: adult fee ¥2,000 (includes required bath attire for mixed-gender baths).",
-    "sourceUrls": ["http://www.takaragawa.com/"],
+    "sourceUrls": ["https://www.takaragawa.com/"],
     "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
