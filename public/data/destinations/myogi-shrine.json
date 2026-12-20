@@ -41,7 +41,8 @@
         "Historic architecture",
         "Related to Mount Myogi"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Shrine grounds: open daily. Treasure Hall and former imperial residence: 09:00–17:00 (closed Dec 20–Jan 10)."
     },
     "ja": {
       "name": "妙義神社",
@@ -51,21 +52,22 @@
         "歴史的な建築",
         "妙義山と関連する文化スポット"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "境内参拝：自由。宝物殿・旧宮様御殿：9:00〜17:00（12月20日〜1月10日休館）。"
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "verified_free",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
-    "cost": {
-      "kind": "unavailable"
-    },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-    "sourceUrls": ["https://myougi.or.jp/"],
     "checkedAt": "2026-12-20",
-    "reviewIntervalMonths": 12
+    "sourceUrls": ["https://myougi.jp/"],
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "basis": "FREE_ENTRY: Shrine grounds are free to enter and worship; optional Treasure Hall (Homotsuden) and former imperial residence admission is 200 JPY for adults (100 JPY elementary).",
+    "currency": "JPY"
   },
   "transportOptions": {},
   "localAccessModes": ["bus", "car"],
@@ -216,5 +218,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "Shrine grounds: open daily. Treasure Hall and former imperial residence: 09:00–17:00 (closed Dec 20–Jan 10).",
+  "openingHoursJa": "境内参拝：自由。宝物殿・旧宮様御殿：9:00〜17:00（12月20日〜1月10日休館）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://myougi.jp/"
   }
 }

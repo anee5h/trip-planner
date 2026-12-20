@@ -32,7 +32,7 @@
   "relationships": {
     "parentDestinationId": "kamakura-city"
   },
-  "officialWebsite": "https://www.city.kamakura.kanagawa.jp/",
+  "officialWebsite": "https://jochiji.com/",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Kamakura City"],

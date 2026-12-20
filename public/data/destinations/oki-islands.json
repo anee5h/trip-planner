@@ -118,5 +118,11 @@
     "modelVersion": "walking-model-v1",
     "confidence": "low",
     "basis": "template metre value 360 replaced by walk-share estimate (FIX_UNIT): 80% of 8h visit"
+  },
+  "openingHours": "Open access island archipelago; ferry schedules and visitor facilities such as the Oki Nature Museum vary (museum typically 09:00–17:00).",
+  "openingHoursJa": "島嶼エリアは常時訪問可能（フェリー運航時刻に準ずる）。隠岐自然館などの各施設はそれぞれ営業時間あり（自然館は通常09:00〜17:00）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.oki-geopark.jp/"
   }
 }

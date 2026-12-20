@@ -41,27 +41,27 @@
         "Akagi mountain worship",
         "Distinct cultural identity"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Shrine office and amulet counter: Weekdays 09:00–16:00; Sat/Sun/holidays 09:00–16:30 (hours may vary seasonally)."
     },
     "ja": {
       "name": "赤城神社",
       "description": "赤城神社は赤城山・大沼と関連する湖畔の文化拠点ですが、独立して訪ねられる神社です。",
       "highlights": ["湖畔の神社", "赤城山信仰", "独立した文化的見どころ"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "社務所・授与所：平日 09:00〜16:00、土日・祝日 09:00〜16:30（季節により変動あり）。"
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
-    "cost": {
-      "kind": "unavailable"
-    },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "checkedAt": "2026-12-20",
     "sourceUrls": ["https://www.akagijinja.jp/"],
-    "checkedAt": "2026-08-31",
-    "reviewIntervalMonths": 12
+    "basis": "Open shrine precincts with no ticket gate or general admission fee listed; offerings and amulets are optional.",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "reasonCode": "free_area_with_optional_paid_components"
   },
   "transportOptions": {},
   "localAccessModes": ["bus", "car"],
@@ -203,5 +203,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "Shrine office and amulet counter: Weekdays 09:00–16:00; Sat/Sun/holidays 09:00–16:30 (hours may vary seasonally).",
+  "openingHoursJa": "社務所・授与所：平日 09:00〜16:00、土日・祝日 09:00〜16:30（季節により変動あり）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.maebashi-cvb.com/spot/1053"
   }
 }

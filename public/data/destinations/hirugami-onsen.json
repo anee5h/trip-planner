@@ -41,27 +41,27 @@
         "Achi village context",
         "Southern Nagano stay base"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use baths such as Yuttarina Hirugami operate 10:00–21:30 (last entry 20:30, closed Tue except holidays)."
     },
     "ja": {
       "name": "昼神温泉",
       "description": "昼神温泉は阿智村の温泉街で、星空観賞など阿智地域の観光と組み合わせられる南信州の滞在拠点です。",
       "highlights": ["温泉街", "阿智村の観光", "南信州の滞在拠点"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "温泉郷エリアのため散策に決まった営業時間はありません。施設営業時間：日帰り入浴施設「湯ったりーな昼神」は10:00〜21:30（最終受付20:30、火曜定休・祝日の場合は翌日）。"
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
-    "cost": {
-      "kind": "unavailable"
-    },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "checkedAt": "2026-12-20",
     "sourceUrls": ["https://hirugamionsen.jp/"],
-    "checkedAt": "2026-08-31",
-    "reviewIntervalMonths": 12
+    "basis": "Open hot spring district with no town admission fee; individual ryokan and day-use bath facilities charge their own fees (e.g., Yuttarina Hirugami adult JPY 800).",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "reasonCode": "free_area_with_optional_paid_components"
   },
   "transportOptions": {},
   "localAccessModes": ["bus", "car"],
@@ -215,5 +215,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'onsen'"
+  },
+  "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use baths such as Yuttarina Hirugami operate 10:00–21:30 (last entry 20:30, closed Tue except holidays).",
+  "openingHoursJa": "温泉郷エリアのため散策に決まった営業時間はありません。施設営業時間：日帰り入浴施設「湯ったりーな昼神」は10:00〜21:30（最終受付20:30、火曜定休・祝日の場合は翌日）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://hirugamionsen.jp/"
   }
 }

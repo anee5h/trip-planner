@@ -240,18 +240,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "unavailable",
-    "provenance": "verified_source",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
-    "scope": "general_entry",
-    "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+    "basis": "FREE_ENTRY: General admission and parking are free; optional activities (such as clear boat rides), dining, and souvenirs are charged separately.",
+    "provenance": "verified_source",
+    "checkedAt": "2026-12-20",
     "sourceUrls": ["https://www.daiowasabi.co.jp/"],
-    "checkedAt": "2026-08-31",
-    "reviewIntervalMonths": 12
+    "currency": "JPY"
   },
   "localTransport": {
     "kind": "unavailable",

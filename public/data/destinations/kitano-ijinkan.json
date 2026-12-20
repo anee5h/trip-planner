@@ -24,7 +24,7 @@
   "relationships": {
     "parentDestinationId": "kobe-city"
   },
-  "officialWebsite": "http://www.city.kobe.lg.jp/",
+  "officialWebsite": "https://www.kobeijinkan.com/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Kobe City"],

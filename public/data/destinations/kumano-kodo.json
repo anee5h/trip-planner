@@ -106,5 +106,11 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "openingHours": "Open access trails (daylight hours strongly recommended). Related facilities such as Kumano Kodo Kan have separate operating hours (e.g., 08:30–17:15).",
+  "openingHoursJa": "古道は終日散策自由（安全のため日中の歩行を推奨）。世界遺産熊野古道館などの関連施設は別営業時間（例：8:30〜17:15）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.tb-kumano.jp/"
   }
 }

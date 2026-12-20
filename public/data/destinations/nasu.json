@@ -112,5 +112,11 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "openingHours": "Highland town area accessible at all times. Facility hours: Nasu Kogen Tourist Information Center 08:45–17:30 (Mar–Nov) / 08:45–17:00 (Dec–Feb), open daily.",
+  "openingHoursJa": "高原エリアのため終日散策可能。施設営業時間：那須高原観光案内所は08:45〜17:30（3月〜11月）／08:45〜17:00（12月〜2月）、年中無休。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.nasukogen.org/"
   }
 }

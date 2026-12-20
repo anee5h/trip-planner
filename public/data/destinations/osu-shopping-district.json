@@ -26,7 +26,7 @@
   "relationships": {
     "parentDestinationId": "nagoya-city"
   },
-  "officialWebsite": "https://www.city.nagoya.jp/",
+  "officialWebsite": "https://osu.nagoya/ja/",
   "officialWebsiteRequirement": "none",
   "categories": ["Food"],
   "tags": ["Food", "Nagoya City"],

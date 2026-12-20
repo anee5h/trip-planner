@@ -112,5 +112,12 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "officialWebsite": "https://www.kurayoshi-kankou.jp/",
+  "openingHours": "Historic town district accessible at all times. Facility hours: Kurayoshi Shirakabe Warehouse Group Tourist Information Center 09:00–17:00 (open year-round).",
+  "openingHoursJa": "町並みは終日散策可能。施設営業時間：倉吉白壁土蔵群観光案内所（赤瓦十号館内）は09:00〜17:00（年中無休、年末年始は短時間営業あり）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kurayoshi-kankou.jp/"
   }
 }

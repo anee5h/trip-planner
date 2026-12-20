@@ -41,7 +41,8 @@
         "Obuse cultural anchor",
         "Distinct museum identity"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "09:00–17:00 (last entry 16:30). Dec 31–Jan 1: 10:00–15:00. Open year-round (temporary closures possible for exhibition changes)."
     },
     "ja": {
       "name": "北斎館",
@@ -51,7 +52,8 @@
         "小布施の文化拠点",
         "独立した美術館レコード"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "9:00〜17:00（最終入館16:30）。12月31日・1月1日は10:00〜15:00。年中無休（展示替え等による臨時休館あり）。"
     }
   },
   "admission": {
@@ -233,5 +235,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "09:00–17:00 (last entry 16:30). Dec 31–Jan 1: 10:00–15:00. Open year-round (temporary closures possible for exhibition changes).",
+  "openingHoursJa": "9:00〜17:00（最終入館16:30）。12月31日・1月1日は10:00〜15:00。年中無休（展示替え等による臨時休館あり）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://hokusai-kan.com/"
   }
 }

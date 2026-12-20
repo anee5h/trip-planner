@@ -41,13 +41,15 @@
         "Highland walking",
         "Suwa-area nature context"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Facility hours: Kirigamine Nature Conservation Center 09:00–16:00 (closed Wed; winter closure mid-Nov to mid-Apr). Venus Line mountain road sections also close in winter."
     },
     "ja": {
       "name": "霧ヶ峰高原",
       "description": "霧ヶ峰は諏訪湖東側に広がる開放的な高原で、諏訪の社寺や湖とは異なる自然の目的地です。",
       "highlights": ["開放的な高原景観", "高原散策", "諏訪周辺の自然"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "施設営業時間：霧ヶ峰自然保護センター 9:00〜16:00（水曜定休、例年11月中旬〜翌4月中旬は冬期休館）。ビーナスライン等周辺道路も冬季通行止めあり。"
     }
   },
   "admission": {
@@ -225,5 +227,11 @@
     "summer": 6,
     "autumn": 5,
     "winter": 10
+  },
+  "openingHours": "Facility hours: Kirigamine Nature Conservation Center 09:00–16:00 (closed Wed; winter closure mid-Nov to mid-Apr). Venus Line mountain road sections also close in winter.",
+  "openingHoursJa": "施設営業時間：霧ヶ峰自然保護センター 9:00〜16:00（水曜定休、例年11月中旬〜翌4月中旬は冬期休館）。ビーナスライン等周辺道路も冬季通行止めあり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://kirigamine.suwakanko.jp/"
   }
 }

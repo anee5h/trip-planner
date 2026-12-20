@@ -33,13 +33,15 @@
       "name": "Lake Shirakaba",
       "description": "Lake Shirakaba is a highland lake and resort landscape on the Venus Line, distinct from Lake Suwa and the Kirigamine wetland.",
       "highlights": ["Highland lake", "Resort landscape", "Venus Line context"],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Lakeside: open access. Facility hours: Shirakaba Lake Tourist Center and Tateshina Tourism Association generally 09:00–17:00 (some activities are seasonal)."
     },
     "ja": {
       "name": "白樺湖",
       "description": "白樺湖はビーナスライン沿いの高原湖・リゾート景観で、諏訪湖や霧ヶ峰湿原とは異なる目的地です。",
       "highlights": ["高原湖", "リゾート景観", "ビーナスライン周辺"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "湖畔：見学自由。施設営業時間：白樺湖観光センター・信州たてしな観光協会は概ね9:00〜17:00（冬季休業のアクティビティあり）。"
     }
   },
   "admission": {
@@ -209,5 +211,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'lake'"
+  },
+  "openingHours": "Lakeside: open access. Facility hours: Shirakaba Lake Tourist Center and Tateshina Tourism Association generally 09:00–17:00 (some activities are seasonal).",
+  "openingHoursJa": "湖畔：見学自由。施設営業時間：白樺湖観光センター・信州たてしな観光協会は概ね9:00〜17:00（冬季休業のアクティビティあり）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.shirakabako.com/"
   }
 }

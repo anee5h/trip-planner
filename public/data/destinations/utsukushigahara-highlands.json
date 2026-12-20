@@ -41,13 +41,15 @@
         "Highland viewpoints",
         "Broad nature destination"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Open access highland area (Venus Line access roads close in winter, mid-Nov to late Apr); Utsukushigahara Open-Air Museum operates seasonally 09:00–17:00 (last entry 16:30)."
     },
     "ja": {
       "name": "美ヶ原高原",
       "description": "美ヶ原は、松本・上田側に広がる開放的な高原で、単一施設ではなく広域の自然目的地として扱います。",
       "highlights": ["開けた高原景観", "高原の展望", "広域の自然目的地"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "高原エリアは散策可能（ビーナスライン等の周辺道路は11月中旬〜4月下旬に冬期閉鎖）。美ヶ原高原美術館は季節営業（09:00〜17:00、最終入館16:30）。"
     }
   },
   "admission": {
@@ -217,5 +219,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'mountain'"
+  },
+  "openingHours": "Open access highland area (Venus Line access roads close in winter, mid-Nov to late Apr); Utsukushigahara Open-Air Museum operates seasonally 09:00–17:00 (last entry 16:30).",
+  "openingHoursJa": "高原エリアは散策可能（ビーナスライン等の周辺道路は11月中旬〜4月下旬に冬期閉鎖）。美ヶ原高原美術館は季節営業（09:00〜17:00、最終入館16:30）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.utsukushi-oam.jp/"
   }
 }

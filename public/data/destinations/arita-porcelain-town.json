@@ -104,5 +104,11 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "openingHours": "Historic town streets: open access. Most porcelain shops, galleries, and Arita Tourist Association operate roughly 09:00–17:00 or 10:00–17:00 (individual shop hours vary).",
+  "openingHoursJa": "町並み：散策自由。主な陶磁器店・ギャラリーや有田観光協会の営業は概ね9:00〜17:00または10:00〜17:00（店舗により異なる）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.arita.jp/"
   }
 }

@@ -37,13 +37,15 @@
         "Boardwalk landscape",
         "Seasonal plants"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Open outdoor highland wetland area. Facility hours: Yashima Visitor Center (Azamikan) opens late Apr–early Nov, 09:30–16:30 (Apr–Jun, Oct–Nov) and 09:00–16:00 (Jul–Sep)."
     },
     "ja": {
       "name": "八島ヶ原湿原",
       "description": "八島ヶ原湿原は、季節の植物と木道散策が特徴の高層湿原で、霧ヶ峰全体とは別の自然見どころです。",
       "highlights": ["高層湿原", "木道の景観", "季節の植物"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "屋外の湿原エリアのため散策可能。施設営業時間：八島ビジターセンター（あざみ館）は4月下旬〜11月上旬開館、4〜6月・10〜11月は09:30〜16:30、7〜9月は09:00〜16:00（冬季休業）。"
     }
   },
   "admission": {
@@ -213,5 +215,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'nature'"
+  },
+  "openingHours": "Open outdoor highland wetland area. Facility hours: Yashima Visitor Center (Azamikan) opens late Apr–early Nov, 09:30–16:30 (Apr–Jun, Oct–Nov) and 09:00–16:00 (Jul–Sep).",
+  "openingHoursJa": "屋外の湿原エリアのため散策可能。施設営業時間：八島ビジターセンター（あざみ館）は4月下旬〜11月上旬開館、4〜6月・10〜11月は09:30〜16:30、7〜9月は09:00〜16:00（冬季休業）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://shimosuwaonsen.jp/yashima/visitor-center/"
   }
 }

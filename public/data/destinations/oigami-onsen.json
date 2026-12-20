@@ -41,27 +41,27 @@
         "Valley settlement",
         "Distinct hot-spring identity"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use bathhouses and participating ryokan set their own hours (e.g., some inns accept day-use guests between 12:00 and 19:00)."
     },
     "ja": {
       "name": "老神温泉",
       "description": "老神温泉は群馬北部の歴史ある温泉地で、草津・四万とは異なる滞在と文化の拠点です。",
       "highlights": ["群馬北部の温泉", "渓谷の温泉街", "独立した温泉地"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "温泉街エリアのため散策に決まった営業時間はありません。施設営業時間：日帰り入浴専門施設「湯元華亭」や各旅館の日帰り入浴時間は施設ごとに異なります。"
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
+    "checkedAt": "2026-12-20",
+    "sourceUrls": ["https://www.oigami.net/"],
+    "basis": "Open hot spring town with no district entry fee; individual day-use baths and ryokan charge separate bathing fees (e.g., Yumoto Hanatei adult JPY 1,000).",
     "cost": {
-      "kind": "unavailable"
+      "kind": "not_applicable"
     },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-    "sourceUrls": ["https://www.numata-kankou.jp/"],
-    "checkedAt": "2026-08-31",
-    "reviewIntervalMonths": 12
+    "reasonCode": "free_area_with_optional_paid_components"
   },
   "transportOptions": {},
   "localAccessModes": ["bus", "car"],
@@ -215,5 +215,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'onsen'"
+  },
+  "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use bathhouses and participating ryokan set their own hours (e.g., some inns accept day-use guests between 12:00 and 19:00).",
+  "openingHoursJa": "温泉街エリアのため散策に決まった営業時間はありません。施設営業時間：日帰り入浴専門施設「湯元華亭」や各旅館の日帰り入浴時間は施設ごとに異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.oigami.net/"
   }
 }

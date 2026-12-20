@@ -41,27 +41,27 @@
         "Ryokan town atmosphere",
         "Yamanouchi hot-spring culture"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: 9 public baths (sotoyu) 06:00–22:00 for staying guests; day-use visitors may use Oyu (No. 9) only, 10:00–17:00."
     },
     "ja": {
       "name": "渋温泉",
       "description": "渋温泉は、共同浴場文化と旅館街の景観が残る山ノ内町の歴史ある温泉街です。",
       "highlights": ["歴史ある温泉街", "旅館街の雰囲気", "山ノ内の温泉文化"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "温泉街エリアのため散策に決まった営業時間はありません。施設営業時間：宿泊者向け外湯（9湯）は06:00〜22:00、日帰り入浴（九番湯「大湯」のみ）は10:00〜17:00（臨時休業あり）。"
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
-    "cost": {
-      "kind": "unavailable"
-    },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "checkedAt": "2026-12-20",
     "sourceUrls": ["https://www.shibuonsen.net/"],
-    "checkedAt": "2026-08-31",
-    "reviewIntervalMonths": 12
+    "basis": "Open hot spring town with no district entry fee; nine sotoyu baths are free for overnight guests, while day-use entry to Oyu (No. 9) costs JPY 800 (adult) / JPY 500 (child).",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "reasonCode": "free_area_with_optional_paid_components"
   },
   "transportOptions": {},
   "localAccessModes": ["train", "bus", "car"],
@@ -215,5 +215,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'onsen'"
+  },
+  "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: 9 public baths (sotoyu) 06:00–22:00 for staying guests; day-use visitors may use Oyu (No. 9) only, 10:00–17:00.",
+  "openingHoursJa": "温泉街エリアのため散策に決まった営業時間はありません。施設営業時間：宿泊者向け外湯（9湯）は06:00〜22:00、日帰り入浴（九番湯「大湯」のみ）は10:00〜17:00（臨時休業あり）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.shibuonsen.net/"
   }
 }

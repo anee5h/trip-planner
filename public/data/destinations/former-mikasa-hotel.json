@@ -41,7 +41,8 @@
         "Karuizawa heritage context",
         "Distinct from the town-wide Karuizawa record"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "09:00–17:00 (last entry 16:30). Closed Wednesdays (or next weekday if holiday) and Dec 28–Jan 3; open daily Jul 15–Oct 31."
     },
     "ja": {
       "name": "旧三笠ホテル",
@@ -51,7 +52,8 @@
         "軽井沢の近代史",
         "軽井沢町全体のレコードとは別の見どころ"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "09:00〜17:00（最終入館16:30）。休館日：水曜（祝日の場合は翌平日）、年末年始（12/28〜1/3）。7/15〜10/31は水曜も開館。"
     }
   },
   "admission": {
@@ -211,5 +213,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "09:00–17:00 (last entry 16:30). Closed Wednesdays (or next weekday if holiday) and Dec 28–Jan 3; open daily Jul 15–Oct 31.",
+  "openingHoursJa": "09:00〜17:00（最終入館16:30）。休館日：水曜（祝日の場合は翌平日）、年末年始（12/28〜1/3）。7/15〜10/31は水曜も開館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://kyu-mikasa-hotel.jp/guide/"
   }
 }

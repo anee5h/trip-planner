@@ -45,7 +45,8 @@
         "Riverside Nawate streetscape",
         "Central Matsumoto walking route"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Open street access at all times; individual shops and cafes typically operate around 09:00–17:00 or 10:00–17:00 (varies by shop)."
     },
     "ja": {
       "name": "中町通り・縄手通り",
@@ -55,7 +56,8 @@
         "川沿いの縄手通り",
         "松本中心部の散策ルート"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "通りは常時散策可能。各店舗・カフェの営業時間は概ね09:00〜17:00または10:00〜17:00（店舗により異なります）。"
     }
   },
   "admission": {
@@ -211,5 +213,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "Open street access at all times; individual shops and cafes typically operate around 09:00–17:00 or 10:00–17:00 (varies by shop).",
+  "openingHoursJa": "通りは常時散策可能。各店舗・カフェの営業時間は概ね09:00〜17:00または10:00〜17:00（店舗により異なります）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://nakamachi.org/"
   }
 }

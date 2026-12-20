@@ -40,7 +40,8 @@
         "Kiryu-area rail heritage",
         "Landscape and city connection"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Regular trains operate daily roughly 05:00–21:00 (varies by station and timetable); Omama Station ticket office 07:30–17:10; sightseeing torokko trains run on selected dates."
     },
     "ja": {
       "name": "わたらせ渓谷鐵道",
@@ -50,7 +51,8 @@
         "桐生周辺の鉄道遺産",
         "景観と都市をつなぐ体験"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "普通列車は05:00〜21:00頃運行（駅・ダイヤにより異なる）。大間々駅窓口は07:30〜17:10（年中無休）。観光トロッコ列車は特定日運行。"
     }
   },
   "admission": {
@@ -206,5 +208,11 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG",
+  "openingHours": "Regular trains operate daily roughly 05:00–21:00 (varies by station and timetable); Omama Station ticket office 07:30–17:10; sightseeing torokko trains run on selected dates.",
+  "openingHoursJa": "普通列車は05:00〜21:00頃運行（駅・ダイヤにより異なる）。大間々駅窓口は07:30〜17:10（年中無休）。観光トロッコ列車は特定日運行。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.watetsu.com/"
+  }
 }

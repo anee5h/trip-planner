@@ -41,7 +41,8 @@
         "Obuse cultural walk",
         "Distinct from Hokusai Museum"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "09:00–16:30 (Apr–Oct); 09:00–16:00 (Nov); 09:30–15:30 (Dec–Mar). Hours may vary or pause for temple ceremonies."
     },
     "ja": {
       "name": "岩松院",
@@ -51,7 +52,8 @@
         "小布施の文化散策",
         "北斎館とは別の見どころ"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "9:00〜16:30（4月〜10月）、9:00〜16:00（11月）、9:30〜15:30（12月〜3月）。法要等により変更・休館する場合あり。"
     }
   },
   "admission": {
@@ -208,5 +210,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "09:00–16:30 (Apr–Oct); 09:00–16:00 (Nov); 09:30–15:30 (Dec–Mar). Hours may vary or pause for temple ceremonies.",
+  "openingHoursJa": "9:00〜16:30（4月〜10月）、9:00〜16:00（11月）、9:30〜15:30（12月〜3月）。法要等により変更・休館する場合あり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://ganshoin.com/"
   }
 }

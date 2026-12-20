@@ -41,7 +41,8 @@
         "Large mountain recreation area",
         "Distinct from Shibu Onsen"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Open access highland area; Facility hours (Shiga Kogen Sogo Kaikan 98): 09:00–17:00 (visitor center and ski lifts vary by season)."
     },
     "ja": {
       "name": "志賀高原",
@@ -51,7 +52,8 @@
         "広い山岳レクリエーションエリア",
         "渋温泉とは別の自然エリア"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "高原エリアは常時アクセス可能。施設営業時間（志賀高原総合会館98）：09:00〜17:00（ビジターセンターやリフトは季節により変動）。"
     }
   },
   "admission": {
@@ -227,5 +229,11 @@
     "summer": 5,
     "autumn": 7,
     "winter": 10
+  },
+  "openingHours": "Open access highland area; Facility hours (Shiga Kogen Sogo Kaikan 98): 09:00–17:00 (visitor center and ski lifts vary by season).",
+  "openingHoursJa": "高原エリアは常時アクセス可能。施設営業時間（志賀高原総合会館98）：09:00〜17:00（ビジターセンターやリフトは季節により変動）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.shigakogen.gr.jp/"
   }
 }

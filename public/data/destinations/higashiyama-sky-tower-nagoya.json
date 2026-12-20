@@ -140,5 +140,11 @@
     "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "openingHours": "09:00–21:30 (last entry 21:00). Closed Mondays (or next weekday if holiday) and year-end/New Year holidays.",
+  "openingHoursJa": "09:00〜21:30（最終入館21:00）。休館日：毎週月曜（祝日の場合は翌平日）、年末年始。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://higashiyamaskytower.jp/"
   }
 }

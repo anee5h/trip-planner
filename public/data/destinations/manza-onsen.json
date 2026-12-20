@@ -41,27 +41,27 @@
         "Volcanic highland setting",
         "Tsumagoi stay anchor"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Hot spring resort area accessible daily; individual ryokan and day-use bathhouse hours vary."
     },
     "ja": {
       "name": "万座温泉",
       "description": "万座温泉は嬬恋村の高地にある温泉地で、群馬に火山性高原の異なる滞在先を加えます。",
       "highlights": ["高地の温泉", "火山性高原の景観", "嬬恋村の滞在拠点"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "温泉街は終日散策可（各旅館・日帰り入浴施設の営業時間は施設ごとに異なります）。"
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "not_applicable",
+    "basis": "Open public onsen village with no single entry gate; day-use bathing fees vary by hotel (around JPY 500–1,500) or via optional yumeguri pass.",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
-    "cost": {
-      "kind": "unavailable"
-    },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "checkedAt": "2026-12-20",
     "sourceUrls": ["https://www.manzaonsen.gr.jp/"],
-    "checkedAt": "2026-08-31",
-    "reviewIntervalMonths": 12
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "reasonCode": "free_area_with_optional_paid_components"
   },
   "transportOptions": {},
   "localAccessModes": ["bus", "car"],
@@ -215,5 +215,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'onsen'"
+  },
+  "openingHours": "Hot spring resort area accessible daily; individual ryokan and day-use bathhouse hours vary.",
+  "openingHoursJa": "温泉街は終日散策可（各旅館・日帰り入浴施設の営業時間は施設ごとに異なります）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.manzaonsen.gr.jp/"
   }
 }

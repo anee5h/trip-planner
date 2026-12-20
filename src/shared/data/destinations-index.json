@@ -4349,7 +4349,7 @@
       "min": 4,
       "max": 6
     },
-    "officialWebsite": "https://t-navi.city.taito.lg.jp/",
+    "officialWebsite": "https://e-asakusa.jp/",
     "businessHours": "09:00 - 17:00 (Daily)",
     "editorial": {
       "lifecycle": "published",
@@ -9399,7 +9399,7 @@
     },
     "role": "standalone",
     "placeType": "destination",
-    "officialWebsite": "https://www.city.katori.lg.jp/",
+    "officialWebsite": "https://www.suigo-sawara.ne.jp/",
     "businessHours": "09:00 - 17:00 (Daily)",
     "editorial": {
       "lifecycle": "published",
@@ -9865,7 +9865,7 @@
       "min": 4,
       "max": 8
     },
-    "officialWebsite": "https://www.town.otaki.chiba.jp/",
+    "officialWebsite": "https://www.youroukeikoku.com/",
     "businessHours": "Open access",
     "editorial": {
       "lifecycle": "published",
@@ -17083,7 +17083,7 @@
     "relationships": {
       "parentDestinationId": "fukuoka-city"
     },
-    "officialWebsite": "https://www.city.fukuoka.lg.jp/",
+    "officialWebsite": "https://fukuokajyo.com/",
     "officialWebsiteRequirement": "optional",
     "categories": [
       "History"
@@ -21750,7 +21750,7 @@
     "relationships": {
       "parentDestinationId": "setagaya-city"
     },
-    "officialWebsite": "https://www.city.setagaya.lg.jp/",
+    "officialWebsite": "https://gotokuji.jp/",
     "officialWebsiteRequirement": "optional",
     "categories": [
       "History"
@@ -25721,6 +25721,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
+    },
+    "openingHours": "09:00–21:30 (last entry 21:00). Closed Mondays (or next weekday if holiday) and year-end/New Year holidays.",
+    "openingHoursJa": "09:00〜21:30（最終入館21:00）。休館日：毎週月曜（祝日の場合は翌平日）、年末年始。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://higashiyamaskytower.jp/"
     }
   },
   {
@@ -33469,7 +33475,7 @@
     "relationships": {
       "parentDestinationId": "kamakura-city"
     },
-    "officialWebsite": "https://www.city.kamakura.kanagawa.jp/",
+    "officialWebsite": "https://jochiji.com/",
     "officialWebsiteRequirement": "optional",
     "categories": [
       "History"
@@ -34357,7 +34363,7 @@
     "relationships": {
       "parentDestinationId": "sendai-city"
     },
-    "officialWebsite": "https://www.city.sendai.jp/",
+    "officialWebsite": "https://www.sentabi.jp/spots/83",
     "officialWebsiteRequirement": "optional",
     "categories": [
       "Culture"
@@ -43029,7 +43035,7 @@
     "relationships": {
       "parentDestinationId": "kobe-city"
     },
-    "officialWebsite": "http://www.city.kobe.lg.jp/",
+    "officialWebsite": "https://www.kobeijinkan.com/",
     "officialWebsiteRequirement": "optional",
     "categories": [
       "Culture"
@@ -75262,7 +75268,7 @@
     "relationships": {
       "parentDestinationId": "nagoya-city"
     },
-    "officialWebsite": "https://www.city.nagoya.jp/",
+    "officialWebsite": "https://osu.nagoya/ja/",
     "officialWebsiteRequirement": "none",
     "categories": [
       "Food"
@@ -77625,7 +77631,7 @@
     "relationships": {
       "parentDestinationId": "kyoto-city"
     },
-    "officialWebsite": "https://www.city.kyoto.lg.jp/",
+    "officialWebsite": "https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=482",
     "officialWebsiteRequirement": "optional",
     "categories": [
       "History"
@@ -79051,7 +79057,7 @@
     "relationships": {
       "parentDestinationId": "saitama-city"
     },
-    "officialWebsite": "https://www.city.saitama.jp/",
+    "officialWebsite": "https://stib.jp/saitama-aruki/area-omiya.php",
     "officialWebsiteRequirement": "optional",
     "categories": [
       "Culture"
@@ -85653,7 +85659,7 @@
     "relationships": {
       "parentDestinationId": "shinjuku-city"
     },
-    "officialWebsite": "https://www.city.shinjuku.lg.jp/",
+    "officialWebsite": "https://policies.env.go.jp/national-garden/shinjukugyoen/",
     "officialWebsiteRequirement": "optional",
     "categories": [
       "Culture"
@@ -87210,7 +87216,7 @@
     ],
     "reservation": "Not required (guided access to the Shiretoko Five Lakes in bear season)",
     "parking": "Parking at Utoro, Rausu and major trailheads",
-    "notes": "Designated 1964 (38,954 ha). Entry to the Five Lakes area is guided in bear season; the Utoro visitor center is the gateway.",
+    "notes": "Designated 1964 (38,954 ha). Entry to the Five Lakes area is guided in bear season; the Utoro visitor center is the gateway. Shiretoko Nature Center: Apr 20–Oct 20 08:00–17:30; Oct 21–Apr 19 09:00–16:00; closed Wednesdays in December and year-end/New Year holidays.",
     "coordinates": {
       "lat": 44.06,
       "lng": 145.02
@@ -87296,7 +87302,9 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "openingHours": "No fixed opening hours (natural site)",
+    "openingHoursJa": "営業時間の設定なし（自然エリア）"
   },
   {
     "id": "shizuoka-city",
@@ -96815,7 +96823,7 @@
       "min": 2,
       "max": 4
     },
-    "officialWebsite": "https://www.yokoso.metro.tokyo.lg.jp/",
+    "officialWebsite": "https://www.yokoso.metro.tokyo.lg.jp/en/tenbou/",
     "editorial": {
       "lifecycle": "published",
       "sources": [
@@ -98111,7 +98119,8 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'station'"
-    }
+    },
+    "officialWebsite": "https://www.tokyostationcity.com/"
   },
   {
     "id": "tokyo-tower-minato",
@@ -104747,7 +104756,7 @@
       "min": 4,
       "max": 8
     },
-    "officialWebsite": "https://www.city.yamanashi.yamanashi.jp/",
+    "officialWebsite": "https://www.yamanashishi-kankou.com/nature/nishizawa_keikoku/",
     "businessHours": "Open access",
     "municipalityId": "Yamanashi:yamanashi",
     "imageMetadata": {
@@ -116415,7 +116424,7 @@
       "method": "assisted",
       "confidence": "low"
     },
-    "officialWebsite": "https://www.city.hino.lg.jp/",
+    "officialWebsite": "https://www.takahatafudoson.or.jp/",
     "businessHours": "Open access",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg/1920px-%E9%AB%98%E5%B9%A1%E4%B8%8D%E5%8B%95%E5%B0%8A%E3%83%BB%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
     "imageMetadata": {
@@ -116703,7 +116712,7 @@
       "method": "assisted",
       "confidence": "low"
     },
-    "officialWebsite": "https://www.city.hino.lg.jp/",
+    "officialWebsite": "https://www.hijikata-toshizo.jp/",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Battle_of_Hakodate_Nishiki-e_by_Nagashima_Mosai.png/1920px-Battle_of_Hakodate_Nishiki-e_by_Nagashima_Mosai.png",
     "imageMetadata": {
       "source": "Wikimedia Commons",
@@ -116994,7 +117003,7 @@
       "method": "assisted",
       "confidence": "low"
     },
-    "officialWebsite": "https://www.city.hino.lg.jp/",
+    "officialWebsite": "https://www.keio-rail-land.jp/",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Keio-rail-land_Trains_20130814.jpg/1920px-Keio-rail-land_Trains_20130814.jpg",
     "imageMetadata": {
       "source": "Wikimedia Commons",
@@ -122160,7 +122169,8 @@
       "detail": "Canonical arrival Hiroshima Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "officialWebsite": "https://dive-hiroshima.com/explore/3320/"
   },
   {
     "id": "orizuru-tower",
@@ -129623,7 +129633,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "officialWebsite": "https://naha-kokusaidori.okinawa/"
   },
   {
     "id": "naminoue-shrine-naha",
@@ -129792,7 +129803,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "officialWebsite": "https://naminouegu.jp/"
   },
   {
     "id": "fukushuen-garden-naha",
@@ -129981,7 +129993,8 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.fksn-okinawa.jp/"
-    }
+    },
+    "officialWebsite": "https://www.fksn-okinawa.jp/"
   },
   {
     "id": "nago-pineapple-park",
@@ -130213,7 +130226,8 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.nagopine.com/"
-    }
+    },
+    "officialWebsite": "https://www.nagopine.com/"
   },
   {
     "id": "busena-marine-park-nago",
@@ -130415,7 +130429,8 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.busena-marinepark.com/"
-    }
+    },
+    "officialWebsite": "https://www.busena-marinepark.com/"
   },
   {
     "id": "churaumi-aquarium-motobu",
@@ -130625,7 +130640,8 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://churaumi.okinawa/guide/hour/",
       "verifiedAt": "2026-12-20"
-    }
+    },
+    "officialWebsite": "https://churaumi.okinawa/"
   },
   {
     "id": "bise-fukugi-tree-road-motobu",
@@ -130799,7 +130815,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "officialWebsite": "https://fukugi-namiki.com/find/fukugi/"
   },
   {
     "id": "nakijin-castle-ruins-motobu",
@@ -131203,7 +131220,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "officialWebsite": "https://yaeyama.or.jp/"
   },
   {
     "id": "tamatorizaki-viewpoint-ishigaki",
@@ -131383,7 +131401,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "officialWebsite": "https://ooritoori-ishigaki.com/"
   },
   {
     "id": "yonehara-beach-coral-ishigaki",
@@ -131572,7 +131591,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "officialWebsite": "https://ooritoori-ishigaki.com/"
   },
   {
     "id": "yonaha-maehama-beach-miyako",
@@ -131763,7 +131783,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "officialWebsite": "https://www.okinawastory.jp/spot/1089"
   },
   {
     "id": "irabu-bridge-irabujima-miyako",
@@ -131967,7 +131988,8 @@
     "wikipediaLanguage": "ja",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E9%83%A8%E5%A4%A7%E6%A9%8B",
     "wikipediaPageId": 1085873,
-    "wikidataId": "Q4520855"
+    "wikidataId": "Q4520855",
+    "officialWebsite": "https://miyako-guide.net/"
   },
   {
     "id": "higashi-hennazaki-cape-miyako",
@@ -132134,7 +132156,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "officialWebsite": "https://miyako-island.net/beach_and_spot/beach_spot_019/"
   },
   {
     "id": "hakata-station-area",
@@ -133780,7 +133803,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.at-nagasaki.jp/spot/105",
     "municipalityId": "Nagasaki:nagasaki",
     "openingHours": "Open 24 hours",
     "openingHoursJa": "24時間営業",
@@ -134498,7 +134521,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.takegawara-onsen.com/",
     "municipalityId": "Oita:beppu",
     "openingHoursJa": "06:30～22:30",
     "notesJa": "明治期の青ガラス外観は外から見るだけでも印象的な写真スポットです。",
@@ -134704,7 +134727,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://kannawaonsen.com/",
     "municipalityId": "Oita:beppu",
     "openingHours": "No fixed opening hours (district area)",
     "openingHoursJa": "営業時間の設定なし（地区エリア）",
@@ -135150,7 +135173,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://yufuin.gr.jp/",
     "municipalityId": "Oita:yufu",
     "openingHours": "Open 24 hours",
     "openingHoursJa": "24時間営業",
@@ -135567,7 +135590,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://yufuin.gr.jp/",
     "municipalityId": "Oita:yufu",
     "openingHours": "No fixed opening hours (district area)",
     "openingHoursJa": "営業時間の設定なし（地区エリア）",
@@ -136288,7 +136311,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://dazaifu.org/",
     "municipalityId": "Fukuoka:dazaifu",
     "openingHours": "08:00–17:00",
     "openingHoursJa": "08:00～17:00",
@@ -137252,7 +137275,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.asocity-kanko.jp/",
     "municipalityId": "Kumamoto:aso",
     "openingHours": "Open 24 hours",
     "openingHoursJa": "24時間営業",
@@ -137462,7 +137485,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.asocity-kanko.jp/spot/daikanbou/",
     "municipalityId": "Kumamoto:aso",
     "openingHours": "Open 24 hours",
     "openingHoursJa": "24時間営業",
@@ -137960,7 +137983,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.miyazaki-city.tourism.or.jp/spot/10137",
     "municipalityId": "Miyazaki:miyazaki",
     "openingHours": "Open 24 hours",
     "openingHoursJa": "24時間営業",
@@ -138178,7 +138201,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://h.park-miyazaki.jp/",
     "municipalityId": "Miyazaki:miyazaki",
     "openingHours": "Open 24 hours",
     "openingHoursJa": "24時間営業",
@@ -138830,7 +138853,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://amanoiwato-jinja.jp/",
     "municipalityId": "Miyazaki:takachiho",
     "openingHours": "08:30–17:00",
     "openingHoursJa": "08:30～17:00",
@@ -139511,7 +139534,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://y-rekumori.com/shiratani_text/",
     "municipalityId": "Kagoshima:yakushima",
     "openingHoursJa": "08:30～16:30（管理棟）",
     "notesJa": "苔むす森はジブリ『もののけ姫』のインスピレーション源です。",
@@ -142064,7 +142087,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.marinepal-yobuko.co.jp/",
     "municipalityId": "Saga:karatsu",
     "durationMetadata": {
       "method": "model",
@@ -143236,7 +143259,7 @@
         ]
       }
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.sasebo99.com/spot/273",
     "municipalityId": "Nagasaki:sasebo",
     "transportMetadata": {
       "method": "legacy-fallback",
@@ -172161,7 +172184,7 @@
       "attribution": "en:User:Fg2, Public domain, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:MatsumaeJo.jpg"
     },
-    "officialWebsite": "https://www.town.matsumae.hokkaido.jp/",
+    "officialWebsite": "https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/",
     "businessHours": "Open daily; hours vary by season (see official site)",
     "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
     "municipalityId": "Hokkaido:matsumae",
@@ -172595,7 +172618,7 @@
       "attribution": "掬茶, CC BY-SA 4.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reconstructed_south_gate_of_Taga_Castle_(Tagajo)_202409.jpg"
     },
-    "officialWebsite": "https://www.city.tagajo.miyagi.jp/",
+    "officialWebsite": "https://www.tagakan.jp/course/",
     "businessHours": "Open daily; hours vary by season (see official site)",
     "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
     "municipalityId": "Miyagi:tagajo",
@@ -172785,7 +172808,7 @@
       "attribution": "掬茶, CC BY-SA 3.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kubota_Castle,_Omonogashira-gobansho.jpg"
     },
-    "officialWebsite": "https://www.city.akita.lg.jp/",
+    "officialWebsite": "https://www.akita-yulala.jp/",
     "businessHours": "Open daily; hours vary by season (see official site)",
     "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
     "municipalityId": "Akita:akita",
@@ -172988,7 +173011,7 @@
       "attribution": "663highland, CC BY-SA 4.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:220430_Yamagata_Castle_Yamagata_Yamagata_pref_Japan06s3.jpg"
     },
-    "officialWebsite": "https://www.city.yamagata-yamagata.lg.jp/",
+    "officialWebsite": "https://yamagatakanko.com/attractions/detail_2304.html",
     "businessHours": "Open daily; hours vary by season (see official site)",
     "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
     "municipalityId": "Yamagata:yamagata",
@@ -173772,7 +173795,7 @@
       "attribution": "うなぎや, CC0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minowajo_kakuumadashi_nishikoguchimon.jpg"
     },
-    "officialWebsite": "https://www.city.takasaki.gunma.jp/",
+    "officialWebsite": "https://www.takasaki-kankoukyoukai.or.jp/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Gunma:takasaki",
@@ -173960,7 +173983,7 @@
       "attribution": "AkaneM, CC BY 4.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanayama_Castle's_major_enclosure.jpg"
     },
-    "officialWebsite": "https://www.city.ota.gunma.jp/",
+    "officialWebsite": "https://www.ota-kanko.jp/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Gunma:ota",
@@ -174149,7 +174172,7 @@
       "attribution": "Taketarou, CC BY-SA 3.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hatigatajou_Honmaru.JPG"
     },
-    "officialWebsite": "https://www.town.yorii.saitama.jp/",
+    "officialWebsite": "https://www.town.yorii.saitama.jp/site/rekishikan/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Saitama:yorii",
@@ -174544,7 +174567,7 @@
       "attribution": "江戸村のとくぞう, CC BY-SA 4.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kofu_Castle_201904q.jpg"
     },
-    "officialWebsite": "https://www.city.kofu.yamanashi.jp/",
+    "officialWebsite": "https://kofu-tourism.com/spot/",
     "businessHours": "Open daily; hours vary by season (see official site)",
     "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
     "municipalityId": "Yamanashi:kofu",
@@ -174945,7 +174968,7 @@
       "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komoro_castle05s3872.jpg"
     },
-    "officialWebsite": "https://www.city.komoro.lg.jp/",
+    "officialWebsite": "https://www.komoro-tour.jp/spot/castle/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Nagano:komoro",
@@ -175332,7 +175355,7 @@
       "attribution": "ELK（投稿者）, CC BY-SA 3.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasugayama_castle_1.jpg"
     },
-    "officialWebsite": "https://www.city.joetsu.niigata.jp/",
+    "officialWebsite": "https://joetsukankonavi.jp/spot/detail.php?id=133",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Niigata:joetsu",
@@ -175725,7 +175748,7 @@
       "attribution": "TT mk2, CC BY-SA 4.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanao_Castle_01_Moat.JPG"
     },
-    "officialWebsite": "https://www.city.nanao.lg.jp/",
+    "officialWebsite": "https://www.city.nanao.lg.jp/syougai/nanaojoushi.html",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Ishikawa:nanao",
@@ -176327,7 +176350,7 @@
       "attribution": "CC BY-SA 3.0 via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:YamanakaC_Taizakidemaru1.JPG"
     },
-    "officialWebsite": "https://www.city.mishima.shizuoka.jp/",
+    "officialWebsite": "https://www.mishima-kankou.com/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Shizuoka:mishima",
@@ -176925,7 +176948,7 @@
       "attribution": "先従隗始, CC0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagashino_Castle_20210320_09.jpg"
     },
-    "officialWebsite": "https://www.city.shinshiro.lg.jp/",
+    "officialWebsite": "https://shinshirokankou.com/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Aichi:shinshiro",
@@ -177329,7 +177352,7 @@
       "attribution": "Saigen Jiro, CC0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsusaka_Castle,_Honmaru.jpg"
     },
-    "officialWebsite": "https://www.city.matsusaka.mie.jp/",
+    "officialWebsite": "https://www.matsusaka-kanko.com/information/information/matsusakajyousek/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Mie:matsusaka",
@@ -177915,7 +177938,7 @@
       "attribution": "Satoshin, CC BY-SA 3.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kan-nonjijou001.jpg"
     },
-    "officialWebsite": "https://www.city.omihachiman.lg.jp/",
+    "officialWebsite": "https://www.omi8.com/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Shiga:omihachiman",
@@ -179865,7 +179888,7 @@
       "attribution": "by Reggaeman, CC BY-SA 3.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kinojo_Nishi_mon_area.jpg"
     },
-    "officialWebsite": "https://www.city.soja.okayama.jp/",
+    "officialWebsite": "https://soja-kankou.com/2023/06/21/%E9%AC%BC%E3%83%8E%E5%9F%8E/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Okayama:soja",
@@ -180637,7 +180660,7 @@
       "attribution": "Saigen Jiro, CC0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokushima_Castle,_Tenshu.jpg"
     },
-    "officialWebsite": "https://www.city.tokushima.tokushima.jp/",
+    "officialWebsite": "https://www.city.tokushima.tokushima.jp/johaku/riyoannai.html",
     "businessHours": "Open daily; hours vary by season (see official site)",
     "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
     "municipalityId": "Tokushima:tokushima",
@@ -181237,7 +181260,7 @@
       "attribution": "小池 隆, CC BY 3.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:大野城（筑前国）太宰府口.jpg"
     },
-    "officialWebsite": "https://www.town.umi.lg.jp/",
+    "officialWebsite": "https://www.onojo-occm.jp/",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Fukuoka:umi",
@@ -182378,7 +182401,7 @@
       "attribution": "Saigen Jiro, CC0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hitoyoshi_Castle,_enkei-3.jpg"
     },
-    "officialWebsite": "https://www.city.hitoyoshi.lg.jp/",
+    "officialWebsite": "https://www.city.hitoyoshi.lg.jp/kanko/",
     "businessHours": "Open daily; hours vary by season (see official site)",
     "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
     "municipalityId": "Kumamoto:hitoyoshi",
@@ -182567,7 +182590,7 @@
       "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funai_Castle02n4272.jpg"
     },
-    "officialWebsite": "https://www.city.oita.oita.jp/",
+    "officialWebsite": "https://www.oishiimati-oita.jp/spot/2846",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
     "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
     "municipalityId": "Oita:oita",
@@ -201801,7 +201824,7 @@
       "lat": 36.1413,
       "lng": 137.254
     },
-    "officialWebsite": "https://www.city.takayama.lg.jp/",
+    "officialWebsite": "https://www.hidatakayama.or.jp/",
     "rating": 4.6,
     "editorial": {
       "rating": 4.6,
@@ -202385,7 +202408,7 @@
       "attribution": "Naokijp, CC BY-SA 4.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wakakusa,_Mountain_Trail_001.jpg"
     },
-    "officialWebsite": "https://www.city.nara.lg.jp/",
+    "officialWebsite": "https://narashikanko.or.jp/spot/detail_10108.html",
     "businessHours": "Hiking gates: 09:00–17:00 (3rd Sat in Mar to 2nd Sun in Dec); closed in winter.",
     "openingHoursJa": "登山ゲート：09:00〜17:00（3月第3土曜〜12月第2日曜）。冬季閉山。",
     "municipalityId": "Nara:nara",
@@ -202956,7 +202979,7 @@
       "attribution": "Ken.y, CC BY-SA 3.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NanatugamaEntrance.JPG"
     },
-    "officialWebsite": "https://www.city.saikai.nagasaki.jp/",
+    "officialWebsite": "https://saikaicity.jp/cave/",
     "businessHours": "Cave: 9:00–18:00 (Apr–Sep; last entry 17:30); 9:00–17:00 (Oct–Mar; last entry 16:30). Closed Dec 30–Jan 2.",
     "openingHoursJa": "鍾乳洞：9:00〜18:00（4〜9月、最終受付17:30）、9:00〜17:00（10〜3月、最終受付16:30）。年末年始（12月30日〜1月2日）休洞。",
     "municipalityId": "Nagasaki:saikai",
@@ -203333,7 +203356,7 @@
       "attribution": "CC BY-SA 3.0 via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okinoerabu_Shoryudo01.jpg"
     },
-    "officialWebsite": "https://www.town.china.lg.jp/",
+    "officialWebsite": "https://www.chinatyo-syoryudo.com/",
     "businessHours": "Cave: 09:00–17:00 (last entry 16:30); closed Tue and during severe weather.",
     "openingHoursJa": "鍾乳洞：09:00〜17:00（最終受付16:30）。火曜・悪天候時は休洞。",
     "municipalityId": "Kagoshima:china",
@@ -203739,7 +203762,7 @@
       "attribution": "Guilhem Vellut from Annecy, France, CC BY 2.0, via Wikimedia Commons",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saruhashi_Bridge_@_Hike_to_Mount_Ougiyama_&_Mount_Momokurasan_@_Yamanashi_Prefecture_(13469680933).jpg"
     },
-    "officialWebsite": "https://www.city.otsuki.yamanashi.jp/",
+    "officialWebsite": "https://www.city.otsuki.yamanashi.jp/kanko/highlight/saruhashi.html",
     "businessHours": "Bridge open 24 hours daily for viewing and walking.",
     "openingHoursJa": "見学・通行とも毎日24時間開放。",
     "municipalityId": "Yamanashi:otsuki",
@@ -232551,20 +232574,19 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "admission": {
-      "state": "unavailable",
-      "provenance": "verified_source",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "scope": "general_entry",
-      "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+      "basis": "FREE_ENTRY: Entry and worship at all five Togakushi Shrine precincts are free; parking, prayers (kitou), and goshuin/amulets are separate.",
+      "provenance": "verified_source",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
         "https://www.togakushi-jinja.jp/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "currency": "JPY"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -234582,20 +234604,19 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "admission": {
-      "state": "unavailable",
-      "provenance": "verified_source",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "scope": "general_entry",
-      "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+      "basis": "FREE_ENTRY: General admission and parking are free; optional activities (such as clear boat rides), dining, and souvenirs are charged separately.",
+      "provenance": "verified_source",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
         "https://www.daiowasabi.co.jp/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "currency": "JPY"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -235485,7 +235506,8 @@
         "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
         "name": "Yubatake",
         "reservation": "Reservation requirements are unverified; check the official source before visiting.",
-        "parking": "Parking availability is unverified; check the official source before visiting."
+        "parking": "Parking availability is unverified; check the official source before visiting.",
+        "openingHours": "Public boardwalk accessible daily; individual footbaths, bathhouses, and shops have separate hours."
       },
       "ja": {
         "description": "草津温泉の中心にある湯畑は、湯けむりと湯樋が集まる温泉街の象徴的な景観です。",
@@ -235497,7 +235519,8 @@
         "notes": "訪問前に公式情報で最新のアクセス、施設案内、季節による制限を確認してください。",
         "name": "湯畑",
         "reservation": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+        "openingHours": "湯畑周辺の散策は終日可（足湯・共同浴場・店舗は各施設の営業時間に準じます）。"
       }
     },
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/251128_Yubatake%2C_Kusatsu_14.jpg/1280px-251128_Yubatake%2C_Kusatsu_14.jpg",
@@ -235527,19 +235550,17 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
-        "https://www.kusatsu-onsen.ne.jp/"
+        "https://www.kusatsu-onsen.ne.jp/portal/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Open public hot-spring plaza and footbath area with no ticket gate; adjacent attractions such as Netsunoyu charge separate fees.",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "recommendedVisitHours": {
       "min": 1,
@@ -235715,7 +235736,13 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "reservationJa": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+    "openingHours": "Public boardwalk accessible daily; individual footbaths, bathhouses, and shops have separate hours.",
+    "openingHoursJa": "湯畑周辺の散策は終日可（足湯・共同浴場・店舗は各施設の営業時間に準じます）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.kusatsu-onsen.ne.jp/portal/"
+    }
   },
   {
     "id": "sainokawara-park",
@@ -235766,7 +235793,8 @@
         "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
         "name": "Sainokawara Park",
         "reservation": "Reservation requirements are unverified; check the official source before visiting.",
-        "parking": "Parking availability is unverified; check the official source before visiting."
+        "parking": "Parking availability is unverified; check the official source before visiting.",
+        "openingHours": "Open access park (illuminated sunset to 22:00). Facility hours for the separate paid Sainokawara Rotenburo open-air bath: 07:00–20:00 (Apr–Nov), 09:00–20:00 (Dec–Mar); last entry 19:30."
       },
       "ja": {
         "description": "西の河原公園は、温泉街の西側に広がる岩場と湯の流れが特徴の火山性の公園です。",
@@ -235778,7 +235806,8 @@
         "notes": "訪問前に公式情報で最新のアクセス、施設案内、季節による制限を確認してください。",
         "name": "西の河原公園",
         "reservation": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+        "openingHours": "公園の散策は自由（日没〜22:00はライトアップ）。園内奥の有料施設・西の河原露天風呂の施設営業時間：7:00〜20:00（4〜11月）、9:00〜20:00（12〜3月）、最終受付19:30。"
       }
     },
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/251128_Sainokawara_Park_06.jpg/1280px-251128_Sainokawara_Park_06.jpg",
@@ -235807,19 +235836,17 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
+      "basis": "Public park walking paths and footbath are free with no entry gate; the separate Sainokawara Rotenburo open-air bath at the far end charges an optional bathing fee (JPY 700 adult / JPY 350 child).",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
-        "https://www.kusatsu-onsen.ne.jp/"
+        "https://www.kusatsu-onsen.ne.jp/portal/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "recommendedVisitHours": {
       "min": 1,
@@ -235995,7 +236022,13 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "reservationJa": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+    "openingHours": "Open access park (illuminated sunset to 22:00). Facility hours for the separate paid Sainokawara Rotenburo open-air bath: 07:00–20:00 (Apr–Nov), 09:00–20:00 (Dec–Mar); last entry 19:30.",
+    "openingHoursJa": "公園の散策は自由（日没〜22:00はライトアップ）。園内奥の有料施設・西の河原露天風呂の施設営業時間：7:00〜20:00（4〜11月）、9:00〜20:00（12〜3月）、最終受付19:30。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.kusatsu-onsen.ne.jp/portal/"
+    }
   },
   {
     "id": "mt-tanigawa",
@@ -236047,7 +236080,8 @@
         "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
         "name": "Mount Tanigawa",
         "reservation": "Reservation requirements are unverified; check the official source before visiting.",
-        "parking": "Parking availability is unverified; check the official source before visiting."
+        "parking": "Parking availability is unverified; check the official source before visiting.",
+        "openingHours": "Facility hours (Tanigawadake Joch ropeway): 08:00–17:00 (varies by season and weather; check official site for lift/maintenance schedules)."
       },
       "ja": {
         "description": "谷川岳はみなかみを代表する山岳景観で、ロープウェイ事業者は谷川岳ヨッホとして山の玄関口を案内しています。",
@@ -236059,7 +236093,8 @@
         "notes": "訪問前に公式情報で最新のアクセス、施設案内、季節による制限を確認してください。",
         "name": "谷川岳",
         "reservation": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+        "openingHours": "施設営業時間（谷川岳ヨッホ ロープウェイ）：08:00〜17:00（季節・天候・点検運休により変動あり。最新情報は公式サイト要確認）。"
       }
     },
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Tanigawa-dake%2C_October_2007.jpg/1280px-Tanigawa-dake%2C_October_2007.jpg",
@@ -236282,7 +236317,13 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "reservationJa": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+    "openingHours": "Facility hours (Tanigawadake Joch ropeway): 08:00–17:00 (varies by season and weather; check official site for lift/maintenance schedules).",
+    "openingHoursJa": "施設営業時間（谷川岳ヨッホ ロープウェイ）：08:00〜17:00（季節・天候・点検運休により変動あり。最新情報は公式サイト要確認）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://tanigawadake-joch.com/en/"
+    }
   },
   {
     "id": "takaragawa-onsen",
@@ -236332,7 +236373,8 @@
         "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
         "name": "Takaragawa Onsen Osenkaku",
         "reservation": "The onsen does not take advance appointments for bathing.",
-        "parking": "Parking availability is unverified; check the official source before visiting."
+        "parking": "Parking availability is unverified; check the official source before visiting.",
+        "openingHours": "Facility hours (day-trip bathing at Takaragawa Sanso): 10:00–16:30 (last entry 16:00; entry before 15:00 recommended). Open year-round."
       },
       "ja": {
         "description": "宝川温泉 汪泉閣は、山あいの川沿いにあるみなかみの独立した温泉滞在先です。",
@@ -236344,7 +236386,8 @@
         "notes": "訪問前に公式情報で最新のアクセス、施設案内、季節による制限を確認してください。",
         "name": "宝川温泉 汪泉閣",
         "reservation": "公式の温泉案内では、入浴の予約は受け付けていません。",
-        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+        "openingHours": "施設営業時間（日帰り入浴・宝川山荘受付）：10:00〜16:30（最終受付16:00、15:00頃までの入館推奨）。年中無休。"
       }
     },
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Takaragawa_Onsen_01.jpg/1280px-Takaragawa_Onsen_01.jpg",
@@ -236565,7 +236608,13 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "reservationJa": "公式の温泉案内では、入浴の予約は受け付けていません。",
-    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+    "openingHours": "Facility hours (day-trip bathing at Takaragawa Sanso): 10:00–16:30 (last entry 16:00; entry before 15:00 recommended). Open year-round.",
+    "openingHoursJa": "施設営業時間（日帰り入浴・宝川山荘受付）：10:00〜16:30（最終受付16:00、15:00頃までの入館推奨）。年中無休。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.takaragawa.com/"
+    }
   },
   {
     "id": "lake-haruna",
@@ -236898,7 +236947,8 @@
         "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
         "name": "Haruna Shrine",
         "reservation": "Prayer applications are generally not taken in advance; apply in person at the shrine office.",
-        "parking": "Parking availability is unverified; check the official source before visiting."
+        "parking": "Parking availability is unverified; check the official source before visiting.",
+        "openingHours": "Grounds: 07:00–18:00 (Apr–Sep), 07:00–17:00 (Oct–Mar). Amulet/shuin office: 08:45–16:00; prayer reception: 08:45–15:15."
       },
       "ja": {
         "description": "榛名神社は高崎市の榛名山エリアにある山岳信仰の神社で、湖や山域とは別に訪ねられる文化の目的地です。",
@@ -236910,7 +236960,8 @@
         "notes": "訪問前に公式情報で最新のアクセス、施設案内、季節による制限を確認してください。",
         "name": "榛名神社",
         "reservation": "ご祈祷は原則として予約受付がありません。授与所で直接お申し込みください。",
-        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+        "openingHours": "参拝時間：7:00〜18:00（4〜9月）、7:00〜17:00（10〜3月）。授与所：8:45〜16:00、御祈祷受付：8:45〜15:15。"
       }
     },
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Haruna_Shrine_panorama_April_2010.jpg/1280px-Haruna_Shrine_panorama_April_2010.jpg",
@@ -236939,19 +236990,19 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "admission": {
-      "state": "unavailable",
+      "state": "verified_free",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
-        "http://www.haruna.or.jp/"
+        "https://www.haruna.or.jp/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
+      },
+      "basis": "FREE_ENTRY: Shrine grounds are free to enter and worship; optional prayer fees and charms are separate.",
+      "currency": "JPY"
     },
     "recommendedVisitHours": {
       "min": 1,
@@ -237140,6 +237191,12 @@
       "summer": 5,
       "autumn": 10,
       "winter": 5
+    },
+    "openingHours": "Grounds: 07:00–18:00 (Apr–Sep), 07:00–17:00 (Oct–Mar). Amulet/shuin office: 08:45–16:00; prayer reception: 08:45–15:15.",
+    "openingHoursJa": "参拝時間：7:00〜18:00（4〜9月）、7:00〜17:00（10〜3月）。授与所：8:45〜16:00、御祈祷受付：8:45〜15:15。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.haruna.or.jp/"
     }
   },
   {
@@ -237703,7 +237760,7 @@
   },
   {
     "id": "usui-third-bridge",
-    "officialWebsite": "https://www.city.annaka.lg.jp/",
+    "officialWebsite": "https://www.city.annaka.lg.jp/page/2018.html",
     "officialWebsiteRequirement": "required",
     "name": "Usui Third Bridge",
     "nameJa": "碓氷第三橋梁（めがね橋）",
@@ -237751,7 +237808,8 @@
         "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
         "name": "Usui Third Bridge",
         "reservation": "Annaka City says no reservation is needed to visit Usui Third Bridge (Megane Bridge).",
-        "parking": "Parking availability is unverified; check the official source before visiting."
+        "parking": "Parking availability is unverified; check the official source before visiting.",
+        "openingHours": "Open outdoor historic bridge accessible daily (no street lighting after dark; daytime visits recommended)."
       },
       "ja": {
         "description": "碓氷第三橋梁（めがね橋）は、安中市に残る歴史的な煉瓦造りの鉄道橋で、独立した近代化遺産の目的地です。",
@@ -237763,7 +237821,8 @@
         "notes": "訪問前に公式情報で最新のアクセス、施設案内、季節による制限を確認してください。",
         "name": "碓氷第三橋梁（めがね橋）",
         "reservation": "安中市の公式案内では、碓氷第三橋梁（めがね橋）の見学に予約は必要ありません。",
-        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+        "openingHours": "屋外の史跡のため終日見学可能（周囲に街灯がないため日没前の見学を推奨）。"
       }
     },
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detail_of_Usui_Bridge_No._3_01.jpg/1280px-Detail_of_Usui_Bridge_No._3_01.jpg",
@@ -237978,7 +238037,13 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "reservationJa": "安中市の公式案内では、碓氷第三橋梁（めがね橋）の見学に予約は必要ありません。",
-    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+    "openingHours": "Open outdoor historic bridge accessible daily (no street lighting after dark; daytime visits recommended).",
+    "openingHoursJa": "屋外の史跡のため終日見学可能（周囲に街灯がないため日没前の見学を推奨）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.city.annaka.lg.jp/page/2018.html"
+    }
   },
   {
     "id": "shorinzan-darumaji",
@@ -238029,7 +238094,8 @@
         "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
         "name": "Shorinzan Darumaji Temple",
         "reservation": "Prayer applications for in-person visits must be submitted by the day before; the official guidance does not state whether general visits need a reservation.",
-        "parking": "Parking availability is unverified; check the official source before visiting."
+        "parking": "Parking availability is unverified; check the official source before visiting.",
+        "openingHours": "Temple office, amulet desk, and Daruma Hall: 09:00–17:00 (prayer reception 09:00–16:00; daruma painting experience 10:00–15:40). Open year-round."
       },
       "ja": {
         "description": "少林山達磨寺は、高崎のだるま文化と結び付く寺院で、独立した文化観光の目的地です。",
@@ -238041,7 +238107,8 @@
         "notes": "訪問前に公式情報で最新のアクセス、施設案内、季節による制限を確認してください。",
         "name": "少林山達磨寺",
         "reservation": "来山してのご祈祷は前日までにお申し込みください。一般参拝の予約要否は公式案内に記載されていません。",
-        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+        "openingHours": "寺務所・札場・達磨堂：9:00〜17:00（祈祷受付9:00〜16:00、だるま絵付け体験10:00〜15:40）。年中無休。"
       }
     },
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/%E5%B0%91%E6%9E%97%E5%B1%B1%E9%81%94%E7%A3%A8%E5%AF%BA%E9%9C%8A%E7%AC%A6%E5%A0%82.JPG/1280px-%E5%B0%91%E6%9E%97%E5%B1%B1%E9%81%94%E7%A3%A8%E5%AF%BA%E9%9C%8A%E7%AC%A6%E5%A0%82.JPG",
@@ -238071,19 +238138,19 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "admission": {
-      "state": "unavailable",
+      "state": "verified_free",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
         "https://www.daruma.or.jp/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
+      },
+      "basis": "FREE_ENTRY: Temple grounds and Daruma Hall viewing are free; prayer services and daruma painting experiences are separate.",
+      "currency": "JPY"
     },
     "recommendedVisitHours": {
       "min": 1,
@@ -238267,6 +238334,12 @@
       "summer": 4,
       "autumn": 6,
       "winter": 10
+    },
+    "openingHours": "Temple office, amulet desk, and Daruma Hall: 09:00–17:00 (prayer reception 09:00–16:00; daruma painting experience 10:00–15:40). Open year-round.",
+    "openingHoursJa": "寺務所・札場・達磨堂：9:00〜17:00（祈祷受付9:00〜16:00、だるま絵付け体験10:00〜15:40）。年中無休。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.daruma.or.jp/"
     }
   },
   {
@@ -238318,7 +238391,8 @@
         "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
         "name": "Onioshidashi Park",
         "reservation": "Reservation requirements are unverified; check the official source before visiting.",
-        "parking": "Parking availability is unverified; check the official source before visiting."
+        "parking": "Parking availability is unverified; check the official source before visiting.",
+        "openingHours": "Facility hours: 08:00–17:00 (last entry 16:30). Open year-round; hours may vary by season or weather."
       },
       "ja": {
         "description": "鬼押出し園は嬬恋村にある火山岩の景観公園で、草津温泉街の広域レコードとは別に訪ねられる施設です。",
@@ -238330,7 +238404,8 @@
         "notes": "訪問前に公式情報で最新のアクセス、施設案内、季節による制限を確認してください。",
         "name": "鬼押出し園",
         "reservation": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+        "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+        "openingHours": "施設営業時間：8:00〜17:00（最終入園16:30）。通年営業（季節・天候により変更または休止の場合あり）。"
       }
     },
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%E9%AC%BC%E6%8A%BC%E5%87%BA%E3%81%97%E5%9C%92_-_panoramio.jpg/1280px-%E9%AC%BC%E6%8A%BC%E5%87%BA%E3%81%97%E5%9C%92_-_panoramio.jpg",
@@ -238553,7 +238628,13 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "reservationJa": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+    "openingHours": "Facility hours: 08:00–17:00 (last entry 16:30). Open year-round; hours may vary by season or weather.",
+    "openingHoursJa": "施設営業時間：8:00〜17:00（最終入園16:30）。通年営業（季節・天候により変更または休止の場合あり）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.princehotels.co.jp/amuse/onioshidashi/"
+    }
   },
   {
     "id": "former-mikasa-hotel",
@@ -238610,7 +238691,8 @@
           "Karuizawa heritage context",
           "Distinct from the town-wide Karuizawa record"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "09:00–17:00 (last entry 16:30). Closed Wednesdays (or next weekday if holiday) and Dec 28–Jan 3; open daily Jul 15–Oct 31."
       },
       "ja": {
         "name": "旧三笠ホテル",
@@ -238620,7 +238702,8 @@
           "軽井沢の近代史",
           "軽井沢町全体のレコードとは別の見どころ"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "09:00〜17:00（最終入館16:30）。休館日：水曜（祝日の場合は翌平日）、年末年始（12/28〜1/3）。7/15〜10/31は水曜も開館。"
       }
     },
     "admission": {
@@ -238783,6 +238866,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "09:00–17:00 (last entry 16:30). Closed Wednesdays (or next weekday if holiday) and Dec 28–Jan 3; open daily Jul 15–Oct 31.",
+    "openingHoursJa": "09:00〜17:00（最終入館16:30）。休館日：水曜（祝日の場合は翌平日）、年末年始（12/28〜1/3）。7/15〜10/31は水曜も開館。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://kyu-mikasa-hotel.jp/guide/"
     }
   },
   {
@@ -238840,7 +238929,8 @@
           "Forest setting",
           "Distinct from Togakushi Shrine"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Pond area: unstaffed natural site (winter vehicle restriction on the access road from late November to late April; snow gear required in winter and nearby Donguri House is seasonal)."
       },
       "ja": {
         "name": "鏡池",
@@ -238850,7 +238940,8 @@
           "森に囲まれた景観",
           "戸隠神社とは別の自然スポット"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "鏡池周辺：散策自由（積雪のため例年11月下旬〜翌4月下旬は車両通行止め、冬季はスノーシュー等の装備が必要で周辺施設も冬季休業）。"
       }
     },
     "admission": {
@@ -239014,6 +239105,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "Pond area: unstaffed natural site (winter vehicle restriction on the access road from late November to late April; snow gear required in winter and nearby Donguri House is seasonal).",
+    "openingHoursJa": "鏡池周辺：散策自由（積雪のため例年11月下旬〜翌4月下旬は車両通行止め、冬季はスノーシュー等の装備が必要で周辺施設も冬季休業）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://togakushi-21.jp/"
     }
   },
   {
@@ -239071,7 +239168,8 @@
           "Ryokan town atmosphere",
           "Yamanouchi hot-spring culture"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: 9 public baths (sotoyu) 06:00–22:00 for staying guests; day-use visitors may use Oyu (No. 9) only, 10:00–17:00."
       },
       "ja": {
         "name": "渋温泉",
@@ -239081,23 +239179,22 @@
           "旅館街の雰囲気",
           "山ノ内の温泉文化"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "温泉街エリアのため散策に決まった営業時間はありません。施設営業時間：宿泊者向け外湯（9湯）は06:00〜22:00、日帰り入浴（九番湯「大湯」のみ）は10:00〜17:00（臨時休業あり）。"
       }
     },
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
         "https://www.shibuonsen.net/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Open hot spring town with no district entry fee; nine sotoyu baths are free for overnight guests, while day-use entry to Oyu (No. 9) costs JPY 800 (adult) / JPY 500 (child).",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "transportOptions": {},
     "localAccessModes": [
@@ -239255,6 +239352,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'onsen'"
+    },
+    "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: 9 public baths (sotoyu) 06:00–22:00 for staying guests; day-use visitors may use Oyu (No. 9) only, 10:00–17:00.",
+    "openingHoursJa": "温泉街エリアのため散策に決まった営業時間はありません。施設営業時間：宿泊者向け外湯（9湯）は06:00〜22:00、日帰り入浴（九番湯「大湯」のみ）は10:00〜17:00（臨時休業あり）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.shibuonsen.net/"
     }
   },
   {
@@ -239312,7 +239415,8 @@
           "Large mountain recreation area",
           "Distinct from Shibu Onsen"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Open access highland area; Facility hours (Shiga Kogen Sogo Kaikan 98): 09:00–17:00 (visitor center and ski lifts vary by season)."
       },
       "ja": {
         "name": "志賀高原",
@@ -239322,7 +239426,8 @@
           "広い山岳レクリエーションエリア",
           "渋温泉とは別の自然エリア"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "高原エリアは常時アクセス可能。施設営業時間（志賀高原総合会館98）：09:00〜17:00（ビジターセンターやリフトは季節により変動）。"
       }
     },
     "admission": {
@@ -239511,6 +239616,12 @@
       "summer": 5,
       "autumn": 7,
       "winter": 10
+    },
+    "openingHours": "Open access highland area; Facility hours (Shiga Kogen Sogo Kaikan 98): 09:00–17:00 (visitor center and ski lifts vary by season).",
+    "openingHoursJa": "高原エリアは常時アクセス可能。施設営業時間（志賀高原総合会館98）：09:00〜17:00（ビジターセンターやリフトは季節により変動）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.shigakogen.gr.jp/"
     }
   },
   {
@@ -239569,7 +239680,8 @@
           "Riverside Nawate streetscape",
           "Central Matsumoto walking route"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Open street access at all times; individual shops and cafes typically operate around 09:00–17:00 or 10:00–17:00 (varies by shop)."
       },
       "ja": {
         "name": "中町通り・縄手通り",
@@ -239579,7 +239691,8 @@
           "川沿いの縄手通り",
           "松本中心部の散策ルート"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "通りは常時散策可能。各店舗・カフェの営業時間は概ね09:00〜17:00または10:00〜17:00（店舗により異なります）。"
       }
     },
     "admission": {
@@ -239741,6 +239854,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "Open street access at all times; individual shops and cafes typically operate around 09:00–17:00 or 10:00–17:00 (varies by shop).",
+    "openingHoursJa": "通りは常時散策可能。各店舗・カフェの営業時間は概ね09:00〜17:00または10:00〜17:00（店舗により異なります）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://nakamachi.org/"
     }
   },
   {
@@ -239798,7 +239917,8 @@
           "Highland viewpoints",
           "Broad nature destination"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Open access highland area (Venus Line access roads close in winter, mid-Nov to late Apr); Utsukushigahara Open-Air Museum operates seasonally 09:00–17:00 (last entry 16:30)."
       },
       "ja": {
         "name": "美ヶ原高原",
@@ -239808,7 +239928,8 @@
           "高原の展望",
           "広域の自然目的地"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "高原エリアは散策可能（ビーナスライン等の周辺道路は11月中旬〜4月下旬に冬期閉鎖）。美ヶ原高原美術館は季節営業（09:00〜17:00、最終入館16:30）。"
       }
     },
     "admission": {
@@ -239985,6 +240106,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'mountain'"
+    },
+    "openingHours": "Open access highland area (Venus Line access roads close in winter, mid-Nov to late Apr); Utsukushigahara Open-Air Museum operates seasonally 09:00–17:00 (last entry 16:30).",
+    "openingHoursJa": "高原エリアは散策可能（ビーナスライン等の周辺道路は11月中旬〜4月下旬に冬期閉鎖）。美ヶ原高原美術館は季節営業（09:00〜17:00、最終入館16:30）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.utsukushi-oam.jp/"
     }
   },
   {
@@ -240042,7 +240169,8 @@
           "Bessho Onsen heritage",
           "Distinct temple identity"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Mar–Oct: 08:00–17:00 (last entry 16:45); Nov–Feb: 08:00–16:00 (last entry 15:45); open daily"
       },
       "ja": {
         "name": "安楽寺",
@@ -240052,7 +240180,8 @@
           "別所温泉の文化遺産",
           "独立した寺院レコード"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "3月〜10月：08:00〜17:00（最終入場16:45）／11月〜2月：08:00〜16:00（最終入場15:45）。年中無休"
       }
     },
     "admission": {
@@ -240218,6 +240347,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "Mar–Oct: 08:00–17:00 (last entry 16:45); Nov–Feb: 08:00–16:00 (last entry 15:45); open daily",
+    "openingHoursJa": "3月〜10月：08:00〜17:00（最終入場16:45）／11月〜2月：08:00〜16:00（最終入場15:45）。年中無休",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://anrakuji.com/"
     }
   },
   {
@@ -240275,7 +240410,8 @@
           "Bessho Onsen temple walk",
           "Related but distinct from Anrakuji"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "07:00–16:30 (Mar–Apr, Oct–Nov); 07:00–17:00 (May–Sep); 07:00–16:00 (Dec–Feb). Stamp/charm office approx. 08:00–16:00."
       },
       "ja": {
         "name": "北向観音",
@@ -240285,23 +240421,25 @@
           "別所温泉の寺社散策",
           "安楽寺とは関連する別の寺院"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "7:00〜16:30（3〜4月・10〜11月）、7:00〜17:00（5〜9月）、7:00〜16:00（12〜2月）。授与所はおおむね8:00〜16:00。"
       }
     },
     "admission": {
-      "state": "unavailable",
-      "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
+      "state": "verified_free",
       "cost": {
-        "kind": "unavailable"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "basis": "FREE_ENTRY: Temple grounds and main hall worship are free.",
+      "provenance": "verified_source",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
-        "https://www.bessho-spa.jp/"
+        "https://www.kitamuki-kannon.com/",
+        "https://www.bessho-spa.jp/sight/temple.html"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "currency": "JPY"
     },
     "transportOptions": {},
     "localAccessModes": [
@@ -240450,6 +240588,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "07:00–16:30 (Mar–Apr, Oct–Nov); 07:00–17:00 (May–Sep); 07:00–16:00 (Dec–Feb). Stamp/charm office approx. 08:00–16:00.",
+    "openingHoursJa": "7:00〜16:30（3〜4月・10〜11月）、7:00〜17:00（5〜9月）、7:00〜16:00（12〜2月）。授与所はおおむね8:00〜16:00。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.bessho-spa.jp/sight/temple.html"
     }
   },
   {
@@ -240507,7 +240651,8 @@
           "Small shops and food",
           "Distinct Ueda town walk"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Open access historic street; individual shop, cafe, and sake brewery hours vary by store."
       },
       "ja": {
         "name": "柳町通り",
@@ -240517,7 +240662,8 @@
           "小さな店と食",
           "上田の町歩き"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "通りは終日散策自由。飲食店・酒蔵・ショップなどの営業時間は各店舗により異なります。"
       }
     },
     "admission": {
@@ -240681,6 +240827,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "Open access historic street; individual shop, cafe, and sake brewery hours vary by store.",
+    "openingHoursJa": "通りは終日散策自由。飲食店・酒蔵・ショップなどの営業時間は各店舗により異なります。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://yanagimachi-ueda.jp/"
     }
   },
   {
@@ -240738,7 +240890,8 @@
           "Highland walking",
           "Suwa-area nature context"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Facility hours: Kirigamine Nature Conservation Center 09:00–16:00 (closed Wed; winter closure mid-Nov to mid-Apr). Venus Line mountain road sections also close in winter."
       },
       "ja": {
         "name": "霧ヶ峰高原",
@@ -240748,7 +240901,8 @@
           "高原散策",
           "諏訪周辺の自然"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "施設営業時間：霧ヶ峰自然保護センター 9:00〜16:00（水曜定休、例年11月中旬〜翌4月中旬は冬期休館）。ビーナスライン等周辺道路も冬季通行止めあり。"
       }
     },
     "admission": {
@@ -240938,6 +241092,12 @@
       "summer": 6,
       "autumn": 5,
       "winter": 10
+    },
+    "openingHours": "Facility hours: Kirigamine Nature Conservation Center 09:00–16:00 (closed Wed; winter closure mid-Nov to mid-Apr). Venus Line mountain road sections also close in winter.",
+    "openingHoursJa": "施設営業時間：霧ヶ峰自然保護センター 9:00〜16:00（水曜定休、例年11月中旬〜翌4月中旬は冬期休館）。ビーナスライン等周辺道路も冬季通行止めあり。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://kirigamine.suwakanko.jp/"
     }
   },
   {
@@ -240995,7 +241155,8 @@
           "Boardwalk landscape",
           "Seasonal plants"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Open outdoor highland wetland area. Facility hours: Yashima Visitor Center (Azamikan) opens late Apr–early Nov, 09:30–16:30 (Apr–Jun, Oct–Nov) and 09:00–16:00 (Jul–Sep)."
       },
       "ja": {
         "name": "八島ヶ原湿原",
@@ -241005,7 +241166,8 @@
           "木道の景観",
           "季節の植物"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "屋外の湿原エリアのため散策可能。施設営業時間：八島ビジターセンター（あざみ館）は4月下旬〜11月上旬開館、4〜6月・10〜11月は09:30〜16:30、7〜9月は09:00〜16:00（冬季休業）。"
       }
     },
     "admission": {
@@ -241182,6 +241344,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'nature'"
+    },
+    "openingHours": "Open outdoor highland wetland area. Facility hours: Yashima Visitor Center (Azamikan) opens late Apr–early Nov, 09:30–16:30 (Apr–Jun, Oct–Nov) and 09:00–16:00 (Jul–Sep).",
+    "openingHoursJa": "屋外の湿原エリアのため散策可能。施設営業時間：八島ビジターセンター（あざみ館）は4月下旬〜11月上旬開館、4〜6月・10〜11月は09:30〜16:30、7〜9月は09:00〜16:00（冬季休業）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://shimosuwaonsen.jp/yashima/visitor-center/"
     }
   },
   {
@@ -241239,7 +241407,8 @@
           "Resort landscape",
           "Venus Line context"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Lakeside: open access. Facility hours: Shirakaba Lake Tourist Center and Tateshina Tourism Association generally 09:00–17:00 (some activities are seasonal)."
       },
       "ja": {
         "name": "白樺湖",
@@ -241249,7 +241418,8 @@
           "リゾート景観",
           "ビーナスライン周辺"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "湖畔：見学自由。施設営業時間：白樺湖観光センター・信州たてしな観光協会は概ね9:00〜17:00（冬季休業のアクティビティあり）。"
       }
     },
     "admission": {
@@ -241426,6 +241596,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'lake'"
+    },
+    "openingHours": "Lakeside: open access. Facility hours: Shirakaba Lake Tourist Center and Tateshina Tourism Association generally 09:00–17:00 (some activities are seasonal).",
+    "openingHoursJa": "湖畔：見学自由。施設営業時間：白樺湖観光センター・信州たてしな観光協会は概ね9:00〜17:00（冬季休業のアクティビティあり）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.shirakabako.com/"
     }
   },
   {
@@ -241483,7 +241659,8 @@
           "Achi village context",
           "Southern Nagano stay base"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use baths such as Yuttarina Hirugami operate 10:00–21:30 (last entry 20:30, closed Tue except holidays)."
       },
       "ja": {
         "name": "昼神温泉",
@@ -241493,23 +241670,22 @@
           "阿智村の観光",
           "南信州の滞在拠点"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "温泉郷エリアのため散策に決まった営業時間はありません。施設営業時間：日帰り入浴施設「湯ったりーな昼神」は10:00〜21:30（最終受付20:30、火曜定休・祝日の場合は翌日）。"
       }
     },
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
         "https://hirugamionsen.jp/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Open hot spring district with no town admission fee; individual ryokan and day-use bath facilities charge their own fees (e.g., Yuttarina Hirugami adult JPY 800).",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "transportOptions": {},
     "localAccessModes": [
@@ -241666,6 +241842,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'onsen'"
+    },
+    "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use baths such as Yuttarina Hirugami operate 10:00–21:30 (last entry 20:30, closed Tue except holidays).",
+    "openingHoursJa": "温泉郷エリアのため散策に決まった営業時間はありません。施設営業時間：日帰り入浴施設「湯ったりーな昼神」は10:00〜21:30（最終受付20:30、火曜定休・祝日の場合は翌日）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://hirugamionsen.jp/"
     }
   },
   {
@@ -241723,7 +241905,8 @@
           "Obuse cultural anchor",
           "Distinct museum identity"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "09:00–17:00 (last entry 16:30). Dec 31–Jan 1: 10:00–15:00. Open year-round (temporary closures possible for exhibition changes)."
       },
       "ja": {
         "name": "北斎館",
@@ -241733,7 +241916,8 @@
           "小布施の文化拠点",
           "独立した美術館レコード"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "9:00〜17:00（最終入館16:30）。12月31日・1月1日は10:00〜15:00。年中無休（展示替え等による臨時休館あり）。"
       }
     },
     "admission": {
@@ -241934,6 +242118,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "09:00–17:00 (last entry 16:30). Dec 31–Jan 1: 10:00–15:00. Open year-round (temporary closures possible for exhibition changes).",
+    "openingHoursJa": "9:00〜17:00（最終入館16:30）。12月31日・1月1日は10:00〜15:00。年中無休（展示替え等による臨時休館あり）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://hokusai-kan.com/"
     }
   },
   {
@@ -241991,7 +242181,8 @@
           "Obuse cultural walk",
           "Distinct from Hokusai Museum"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "09:00–16:30 (Apr–Oct); 09:00–16:00 (Nov); 09:30–15:30 (Dec–Mar). Hours may vary or pause for temple ceremonies."
       },
       "ja": {
         "name": "岩松院",
@@ -242001,7 +242192,8 @@
           "小布施の文化散策",
           "北斎館とは別の見どころ"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "9:00〜16:30（4月〜10月）、9:00〜16:00（11月）、9:30〜15:30（12月〜3月）。法要等により変更・休館する場合あり。"
       }
     },
     "admission": {
@@ -242164,6 +242356,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "09:00–16:30 (Apr–Oct); 09:00–16:00 (Nov); 09:30–15:30 (Dec–Mar). Hours may vary or pause for temple ceremonies.",
+    "openingHoursJa": "9:00〜16:30（4月〜10月）、9:00〜16:00（11月）、9:30〜15:30（12月〜3月）。法要等により変更・休館する場合あり。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://ganshoin.com/"
     }
   },
   {
@@ -242221,7 +242419,8 @@
           "Railway heritage",
           "Gateway to Tanigawa area"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Station facilities are unstaffed and accessible for train service hours (very limited daily departures; check JR East timetable)."
       },
       "ja": {
         "name": "土合駅",
@@ -242231,23 +242430,22 @@
           "鉄道遺産",
           "谷川岳周辺の玄関口"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "無人駅のため列車運行時間帯に利用可能（上下線とも1日5〜6本程度と本数が限られるためJR東日本の時刻表を確認）。"
       }
     },
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
         "https://www.enjoy-minakami.jp/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Unstaffed JR railway station; no sightseeing admission ticket (standard rail fare or platform ticket applies for train travel/platform entry).",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "no_single_admission_product"
     },
     "transportOptions": {},
     "localAccessModes": [
@@ -242393,6 +242591,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "Station facilities are unstaffed and accessible for train service hours (very limited daily departures; check JR East timetable).",
+    "openingHoursJa": "無人駅のため列車運行時間帯に利用可能（上下線とも1日5〜6本程度と本数が限られるためJR東日本の時刻表を確認）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.enjoy-minakami.jp/"
     }
   },
   {
@@ -242450,7 +242654,8 @@
           "Stone stairway walk",
           "Shops and shrine culture"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Public stone-step street accessible at all times; individual shops, inns, and bathhouses along the steps keep their own hours."
       },
       "ja": {
         "name": "伊香保石段街",
@@ -242460,7 +242665,8 @@
           "石段の散策",
           "店と社寺の文化"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "公道のため終日通行可能。沿道の旅館・商店・飲食店・共同浴場などは個別の営業時間によります。"
       }
     },
     "admission": {
@@ -242632,6 +242838,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "Public stone-step street accessible at all times; individual shops, inns, and bathhouses along the steps keep their own hours.",
+    "openingHoursJa": "公道のため終日通行可能。沿道の旅館・商店・飲食店・共同浴場などは個別の営業時間によります。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.ikaho-kankou.com/aboutikaho/ishidan/"
     }
   },
   {
@@ -242689,7 +242901,8 @@
           "Western Gunma landscape",
           "Distinct mountain identity"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Open outdoor mountain area; recommended hiking seasons are spring (Apr–May) and autumn (late Oct–Nov). Watch for trail advisories and winter ice."
       },
       "ja": {
         "name": "妙義山",
@@ -242699,7 +242912,8 @@
           "群馬西部の景観",
           "独立した山岳レコード"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "山岳エリアのため終日入山可能（見頃は4月中旬〜5月上旬の新緑・桜、10月下旬〜11月下旬の紅葉。冬季は凍結や入山規制に注意）。"
       }
     },
     "admission": {
@@ -242886,6 +243100,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'mountain'"
+    },
+    "openingHours": "Open outdoor mountain area; recommended hiking seasons are spring (Apr–May) and autumn (late Oct–Nov). Watch for trail advisories and winter ice.",
+    "openingHoursJa": "山岳エリアのため終日入山可能（見頃は4月中旬〜5月上旬の新緑・桜、10月下旬〜11月下旬の紅葉。冬季は凍結や入山規制に注意）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://mt-myogi.net/"
     }
   },
   {
@@ -242943,7 +243163,8 @@
           "Historic architecture",
           "Related to Mount Myogi"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Shrine grounds: open daily. Treasure Hall and former imperial residence: 09:00–17:00 (closed Dec 20–Jan 10)."
       },
       "ja": {
         "name": "妙義神社",
@@ -242953,23 +243174,24 @@
           "歴史的な建築",
           "妙義山と関連する文化スポット"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "境内参拝：自由。宝物殿・旧宮様御殿：9:00〜17:00（12月20日〜1月10日休館）。"
       }
     },
     "admission": {
-      "state": "unavailable",
+      "state": "verified_free",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-      "sourceUrls": [
-        "https://myougi.or.jp/"
-      ],
       "checkedAt": "2026-12-20",
-      "reviewIntervalMonths": 12
+      "sourceUrls": [
+        "https://myougi.jp/"
+      ],
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
+      },
+      "basis": "FREE_ENTRY: Shrine grounds are free to enter and worship; optional Treasure Hall (Homotsuden) and former imperial residence admission is 200 JPY for adults (100 JPY elementary).",
+      "currency": "JPY"
     },
     "transportOptions": {},
     "localAccessModes": [
@@ -243125,6 +243347,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "Shrine grounds: open daily. Treasure Hall and former imperial residence: 09:00–17:00 (closed Dec 20–Jan 10).",
+    "openingHoursJa": "境内参拝：自由。宝物殿・旧宮様御殿：9:00〜17:00（12月20日〜1月10日休館）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://myougi.jp/"
     }
   },
   {
@@ -243182,7 +243410,8 @@
           "Usui route history",
           "Hands-on heritage setting"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "09:00–17:00 (Mar–Oct, last entry 16:30); 09:00–16:30 (Nov–Feb, last entry 16:00). Closed Tuesdays (except Aug; if a holiday, next day) and Dec 29–Jan 4."
       },
       "ja": {
         "name": "碓氷峠鉄道文化むら",
@@ -243192,7 +243421,8 @@
           "碓氷線の歴史",
           "体験できる遺産施設"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "9:00〜17:00（3〜10月、最終入園16:30）、9:00〜16:30（11〜2月、最終入園16:00）。火曜定休（8月は営業、祝日の場合は翌日休園）・年末年始（12/29〜1/4）休園。"
       }
     },
     "admission": {
@@ -243404,6 +243634,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'theme_park'"
+    },
+    "openingHours": "09:00–17:00 (Mar–Oct, last entry 16:30); 09:00–16:30 (Nov–Feb, last entry 16:00). Closed Tuesdays (except Aug; if a holiday, next day) and Dec 29–Jan 4.",
+    "openingHoursJa": "9:00〜17:00（3〜10月、最終入園16:30）、9:00〜16:30（11〜2月、最終入園16:00）。火曜定休（8月は営業、祝日の場合は翌日休園）・年末年始（12/29〜1/4）休園。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.usuitouge.com/bunkamura/"
     }
   },
   {
@@ -243461,7 +243697,8 @@
           "Valley settlement",
           "Distinct hot-spring identity"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use bathhouses and participating ryokan set their own hours (e.g., some inns accept day-use guests between 12:00 and 19:00)."
       },
       "ja": {
         "name": "老神温泉",
@@ -243471,23 +243708,22 @@
           "渓谷の温泉街",
           "独立した温泉地"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "温泉街エリアのため散策に決まった営業時間はありません。施設営業時間：日帰り入浴専門施設「湯元華亭」や各旅館の日帰り入浴時間は施設ごとに異なります。"
       }
     },
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
-        "https://www.numata-kankou.jp/"
+        "https://www.oigami.net/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Open hot spring town with no district entry fee; individual day-use baths and ryokan charge separate bathing fees (e.g., Yumoto Hanatei adult JPY 1,000).",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "transportOptions": {},
     "localAccessModes": [
@@ -243644,6 +243880,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'onsen'"
+    },
+    "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use bathhouses and participating ryokan set their own hours (e.g., some inns accept day-use guests between 12:00 and 19:00).",
+    "openingHoursJa": "温泉街エリアのため散策に決まった営業時間はありません。施設営業時間：日帰り入浴専門施設「湯元華亭」や各旅館の日帰り入浴時間は施設ごとに異なります。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.oigami.net/"
     }
   },
   {
@@ -243701,7 +243943,8 @@
           "Volcanic highland setting",
           "Tsumagoi stay anchor"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Hot spring resort area accessible daily; individual ryokan and day-use bathhouse hours vary."
       },
       "ja": {
         "name": "万座温泉",
@@ -243711,23 +243954,22 @@
           "火山性高原の景観",
           "嬬恋村の滞在拠点"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "温泉街は終日散策可（各旅館・日帰り入浴施設の営業時間は施設ごとに異なります）。"
       }
     },
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
+      "basis": "Open public onsen village with no single entry gate; day-use bathing fees vary by hotel (around JPY 500–1,500) or via optional yumeguri pass.",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
         "https://www.manzaonsen.gr.jp/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "transportOptions": {},
     "localAccessModes": [
@@ -243884,6 +244126,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'onsen'"
+    },
+    "openingHours": "Hot spring resort area accessible daily; individual ryokan and day-use bathhouse hours vary.",
+    "openingHoursJa": "温泉街は終日散策可（各旅館・日帰り入浴施設の営業時間は施設ごとに異なります）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.manzaonsen.gr.jp/"
     }
   },
   {
@@ -243941,7 +244189,8 @@
           "Lake and shrine landscape",
           "Highland recreation"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Open access mountain and trail area (seasonal snow/ice hazards Dec–Mar). Visitor center hours: 09:00–18:00 (Apr–Nov), 09:00–17:00 (Dec–Mar); check official schedule for weekly holidays."
       },
       "ja": {
         "name": "赤城山",
@@ -243951,7 +244200,8 @@
           "湖と神社の景観",
           "高原レクリエーション"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "登山道・自然エリアは終日散策可能（12〜3月は積雪・凍結に注意）。ビジターセンター営業時間：9:00〜18:00（4〜11月）、9:00〜17:00（12〜3月）。定休日は公式案内で確認。"
       }
     },
     "admission": {
@@ -244129,6 +244379,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'mountain'"
+    },
+    "openingHours": "Open access mountain and trail area (seasonal snow/ice hazards Dec–Mar). Visitor center hours: 09:00–18:00 (Apr–Nov), 09:00–17:00 (Dec–Mar); check official schedule for weekly holidays.",
+    "openingHoursJa": "登山道・自然エリアは終日散策可能（12〜3月は積雪・凍結に注意）。ビジターセンター営業時間：9:00〜18:00（4〜11月）、9:00〜17:00（12〜3月）。定休日は公式案内で確認。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.maebashi-cvb.com/"
     }
   },
   {
@@ -244186,7 +244442,8 @@
           "Mount Akagi scenery",
           "Lakeside nature"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Lakeside trails are open access year-round; nearby Akagi General Tourist Information Center operates seasonally."
       },
       "ja": {
         "name": "大沼（赤城山）",
@@ -244196,7 +244453,8 @@
           "赤城山の景観",
           "湖畔の自然"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "湖畔・遊歩道は通年散策可能。周辺の赤城山総合観光案内所は季節営業（4月中旬〜11月中旬、9:00〜16:00）。"
       }
     },
     "admission": {
@@ -244374,6 +244632,12 @@
       "modelVersion": "duration-model-v1",
       "confidence": "medium",
       "basis": "kind band 'lake'"
+    },
+    "openingHours": "Lakeside trails are open access year-round; nearby Akagi General Tourist Information Center operates seasonally.",
+    "openingHoursJa": "湖畔・遊歩道は通年散策可能。周辺の赤城山総合観光案内所は季節営業（4月中旬〜11月中旬、9:00〜16:00）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.maebashi-cvb.com/"
     }
   },
   {
@@ -244431,7 +244695,8 @@
           "Akagi mountain worship",
           "Distinct cultural identity"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Shrine office and amulet counter: Weekdays 09:00–16:00; Sat/Sun/holidays 09:00–16:30 (hours may vary seasonally)."
       },
       "ja": {
         "name": "赤城神社",
@@ -244441,23 +244706,22 @@
           "赤城山信仰",
           "独立した文化的見どころ"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "社務所・授与所：平日 09:00〜16:00、土日・祝日 09:00〜16:30（季節により変動あり）。"
       }
     },
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": [
         "https://www.akagijinja.jp/"
       ],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Open shrine precincts with no ticket gate or general admission fee listed; offerings and amulets are optional.",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "transportOptions": {},
     "localAccessModes": [
@@ -244605,6 +244869,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
+    },
+    "openingHours": "Shrine office and amulet counter: Weekdays 09:00–16:00; Sat/Sun/holidays 09:00–16:30 (hours may vary seasonally).",
+    "openingHoursJa": "社務所・授与所：平日 09:00〜16:00、土日・祝日 09:00〜16:30（季節により変動あり）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.maebashi-cvb.com/spot/1053"
     }
   },
   {
@@ -244661,7 +244931,8 @@
           "Kiryu-area rail heritage",
           "Landscape and city connection"
         ],
-        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+        "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+        "openingHours": "Regular trains operate daily roughly 05:00–21:00 (varies by station and timetable); Omama Station ticket office 07:30–17:10; sightseeing torokko trains run on selected dates."
       },
       "ja": {
         "name": "わたらせ渓谷鐵道",
@@ -244671,7 +244942,8 @@
           "桐生周辺の鉄道遺産",
           "景観と都市をつなぐ体験"
         ],
-        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+        "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+        "openingHours": "普通列車は05:00〜21:00頃運行（駅・ダイヤにより異なる）。大間々駅窓口は07:30〜17:10（年中無休）。観光トロッコ列車は特定日運行。"
       }
     },
     "admission": {
@@ -244833,7 +245105,13 @@
       },
       "noteKey": "destination.scoreEstimatedNote"
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG",
+    "openingHours": "Regular trains operate daily roughly 05:00–21:00 (varies by station and timetable); Omama Station ticket office 07:30–17:10; sightseeing torokko trains run on selected dates.",
+    "openingHoursJa": "普通列車は05:00〜21:00頃運行（駅・ダイヤにより異なる）。大間々駅窓口は07:30〜17:10（年中無休）。観光トロッコ列車は特定日運行。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.watetsu.com/"
+    }
   },
   {
     "id": "eiheiji-temple",
@@ -245088,6 +245366,13 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "officialWebsite": "https://kanko-sakai.com/spot/k001/",
+    "openingHours": "Historic port town and Tojinbo coast are accessible at all times. Facility hours: Mikuni Minato Machiyakan 09:00–17:00 (closed Wed except holidays, Dec 29–Jan 3).",
+    "openingHoursJa": "町並み・東尋坊海岸は終日散策可能。施設営業時間：三国湊町家館は09:00〜17:00（水曜定休・祝日の場合は開館、年末年始休）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.mikunikaisyo.org/"
     }
   },
   {
@@ -245204,6 +245489,12 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "openingHours": "Historic town streets: open access. Most porcelain shops, galleries, and Arita Tourist Association operate roughly 09:00–17:00 or 10:00–17:00 (individual shop hours vary).",
+    "openingHoursJa": "町並み：散策自由。主な陶磁器店・ギャラリーや有田観光協会の営業は概ね9:00〜17:00または10:00〜17:00（店舗により異なる）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.arita.jp/"
     }
   },
   {
@@ -245781,6 +246072,13 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "officialWebsite": "https://www.kurayoshi-kankou.jp/",
+    "openingHours": "Historic town district accessible at all times. Facility hours: Kurayoshi Shirakabe Warehouse Group Tourist Information Center 09:00–17:00 (open year-round).",
+    "openingHoursJa": "町並みは終日散策可能。施設営業時間：倉吉白壁土蔵群観光案内所（赤瓦十号館内）は09:00〜17:00（年中無休、年末年始は短時間営業あり）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.kurayoshi-kankou.jp/"
     }
   },
   {
@@ -245903,6 +246201,13 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "officialWebsite": "https://www.yonago-navi.jp/",
+    "openingHours": "Open access town area; individual facilities, shops, and sightseeing spots keep their own hours.",
+    "openingHoursJa": "市街地エリアは常時訪問可能。各観光施設・店舗の営業時間はそれぞれ異なります。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.yonago-navi.jp/"
     }
   },
   {
@@ -246550,6 +246855,12 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "openingHours": "Open town area; facility hours at Himi Banya-gai market: 08:30–18:00 (fresh fish/shops/food court), 11:00–18:00 (restaurants), 10:00–20:00 (conveyor-belt sushi).",
+    "openingHoursJa": "市街地は終日散策可能。ひみ番屋街の施設営業時間：鮮魚・物販・フードコート 8:30〜18:00、飲食 11:00〜18:00、回転寿司 10:00〜20:00。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://himi-banya.jp/"
     }
   },
   {
@@ -246673,6 +246984,12 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "openingHours": "Highland town area accessible at all times. Facility hours: Nasu Kogen Tourist Information Center 08:45–17:30 (Mar–Nov) / 08:45–17:00 (Dec–Feb), open daily.",
+    "openingHoursJa": "高原エリアのため終日散策可能。施設営業時間：那須高原観光案内所は08:45〜17:30（3月〜11月）／08:45〜17:00（12月〜2月）、年中無休。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.nasukogen.org/"
     }
   },
   {
@@ -246795,6 +247112,13 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "officialWebsite": "https://www.nasukogen.org/",
+    "openingHours": "Open access highland area; individual attractions, shops, and accommodations keep their own hours.",
+    "openingHoursJa": "高原エリアは常時アクセス可能。各観光施設・店舗・宿泊施設の営業時間はそれぞれ異なります。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.nasukogen.org/"
     }
   },
   {
@@ -246923,7 +247247,8 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
-    }
+    },
+    "officialWebsite": "https://www.nasukogen.org/"
   },
   {
     "id": "kumano-kodo",
@@ -247044,6 +247369,12 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "openingHours": "Open access trails (daylight hours strongly recommended). Related facilities such as Kumano Kodo Kan have separate operating hours (e.g., 08:30–17:15).",
+    "openingHoursJa": "古道は終日散策自由（安全のため日中の歩行を推奨）。世界遺産熊野古道館などの関連施設は別営業時間（例：8:30〜17:15）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.tb-kumano.jp/"
     }
   },
   {
@@ -247164,6 +247495,13 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "officialWebsite": "https://owasekankou.com/",
+    "openingHours": "Open access town area; individual facilities, shops, and trailheads keep their own hours.",
+    "openingHoursJa": "市街地エリアは常時訪問可能。各観光施設・店舗の営業時間はそれぞれ異なります。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://owasekankou.com/"
     }
   },
   {
@@ -247284,6 +247622,13 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "officialWebsite": "https://kumano-kankou.com/",
+    "openingHours": "Facility hours: Kumano City Tourist Information Center 09:00–18:00 (closed Dec 31–Jan 1). Public streets and coastal areas remain accessible.",
+    "openingHoursJa": "施設営業時間：熊野市観光案内所 9:00〜18:00（12月31日〜1月1日休館）。市街地・海岸エリアは散策自由。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://kumano-kankou.com/"
     }
   },
   {
@@ -247411,7 +247756,13 @@
       7,
       8
     ],
-    "bestSeason": "Summer"
+    "bestSeason": "Summer",
+    "openingHours": "Open outdoor mountain area; typical climbing season runs Jul–Oct (Chokai Blue Line road opens late Apr to late Oct/early Nov, weather permitting).",
+    "openingHoursJa": "山岳エリアのため終日入山可能（一般的な登山シーズンは7月〜10月）。鳥海ブルーラインの開通期間は例年4月下旬〜10月下旬（天候により変動）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://chokaitobishima.com/"
+    }
   },
   {
     "id": "shirakami-sanchi",
@@ -247532,6 +247883,12 @@
       "kind": "unavailable",
       "reason": "other",
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+    },
+    "openingHours": "Open access general trails (most mountain roads and paths are impassable in winter, roughly late Nov–late May). Facility hours at World Heritage Center Fujisatokan: 09:00–17:00 (Apr–Dec), 10:00–16:00 (Jan–Mar).",
+    "openingHoursJa": "一般散策道は自由（概ね11月下旬〜5月下旬は積雪等により冬期通行止め）。白神山地世界遺産センター藤里館の施設営業時間：9:00〜17:00（4〜12月）、10:00〜16:00（1〜3月）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://visitshirakami.com/"
     }
   },
   {
@@ -247808,6 +248165,12 @@
       "modelVersion": "walking-model-v1",
       "confidence": "low",
       "basis": "template metre value 360 replaced by walk-share estimate (FIX_UNIT): 80% of 8h visit"
+    },
+    "openingHours": "Open access island archipelago; ferry schedules and visitor facilities such as the Oki Nature Museum vary (museum typically 09:00–17:00).",
+    "openingHoursJa": "島嶼エリアは常時訪問可能（フェリー運航時刻に準ずる）。隠岐自然館などの各施設はそれぞれ営業時間あり（自然館は通常09:00〜17:00）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-20",
+      "sourceUrl": "https://www.oki-geopark.jp/"
     }
   },
   {
@@ -288120,7 +288483,7 @@
         "openingHours": "遊歩道は終日散策可能。店舗・カフェの営業時間は各店により異なります。"
       }
     },
-    "officialWebsite": "https://www.city.meguro.tokyo.jp/",
+    "officialWebsite": "https://meguro-kanko.com/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Meguro_Meguro_River_Cherry_Trees_1.JPG/1280px-Meguro_Meguro_River_Cherry_Trees_1.JPG",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Meguro_Meguro_River_Cherry_Trees_1.JPG/1280px-Meguro_Meguro_River_Cherry_Trees_1.JPG",
@@ -290725,7 +291088,7 @@
         "openingHours": "アーケードは終日通行可能。店舗はおおむね10:00〜20:00で、不定休の店があります。"
       }
     },
-    "officialWebsite": "https://www.city.tokyo-nakano.lg.jp/",
+    "officialWebsite": "https://www.nakano-kanko.com/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nakano_sunmall_shopping_street_tokyo_2009.JPG/1280px-Nakano_sunmall_shopping_street_tokyo_2009.JPG",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nakano_sunmall_shopping_street_tokyo_2009.JPG/1280px-Nakano_sunmall_shopping_street_tokyo_2009.JPG",
@@ -291047,7 +291410,7 @@
         "openingHours": "公園は毎日開園。季節の開園時間や施設状況は現地案内で確認してください。"
       }
     },
-    "officialWebsite": "https://www.city.tokyo-nakano.lg.jp/",
+    "officialWebsite": "https://www.nakano-shikinomoripark.jp/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nakano_central_park_entrance_tokyo_2014.jpg/1280px-Nakano_central_park_entrance_tokyo_2014.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nakano_central_park_entrance_tokyo_2014.jpg/1280px-Nakano_central_park_entrance_tokyo_2014.jpg",
@@ -298237,7 +298600,7 @@
         "openingHours": "公園は毎日開園。ボート営業時間は季節により異なります。"
       }
     },
-    "officialWebsite": "https://www.city.ota.tokyo.jp/",
+    "officialWebsite": "https://senzoku-fuuchi.com/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%E6%B4%97%E8%B6%B3%E6%B1%A001.JPG/1280px-%E6%B4%97%E8%B6%B3%E6%B1%A001.JPG",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%E6%B4%97%E8%B6%B3%E6%B1%A001.JPG/1280px-%E6%B4%97%E8%B6%B3%E6%B1%A001.JPG",
@@ -303776,7 +304139,7 @@
         "openingHours": "通りは終日通行可能。店舗・飲食店は個別の営業時間によります。"
       }
     },
-    "officialWebsite": "https://www.city.kita.tokyo.jp/",
+    "officialWebsite": "https://www.1bangai.org/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E8%B5%A4%E7%BE%BD%E4%B8%80%E7%95%AA%E8%A1%97_-_panoramio.jpg/1280px-%E8%B5%A4%E7%BE%BD%E4%B8%80%E7%95%AA%E8%A1%97_-_panoramio.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E8%B5%A4%E7%BE%BD%E4%B8%80%E7%95%AA%E8%A1%97_-_panoramio.jpg/1280px-%E8%B5%A4%E7%BE%BD%E4%B8%80%E7%95%AA%E8%A1%97_-_panoramio.jpg",
@@ -304405,7 +304768,7 @@
         "openingHours": "9:00〜17:00（最終入園16:30）。月曜休園（祝日の場合は翌平日）、年末年始休園。"
       }
     },
-    "officialWebsite": "https://www.city.itabashi.tokyo.jp/",
+    "officialWebsite": "https://www.akatsukabotanicalgarden.jp/",
     "officialWebsiteRequirement": "required",
     "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E8%B5%A4%E5%A1%9A%E6%A4%8D%E7%89%A9%E5%9C%92%E3%83%BB%E6%AD%A3%E9%9D%A2%E5%85%A5%E3%82%8A%E5%8F%A3.jpg/1280px-%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E8%B5%A4%E5%A1%9A%E6%A4%8D%E7%89%A9%E5%9C%92%E3%83%BB%E6%AD%A3%E9%9D%A2%E5%85%A5%E3%82%8A%E5%8F%A3.jpg",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E8%B5%A4%E5%A1%9A%E6%A4%8D%E7%89%A9%E5%9C%92%E3%83%BB%E6%AD%A3%E9%9D%A2%E5%85%A5%E3%82%8A%E5%8F%A3.jpg/1280px-%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E8%B5%A4%E5%A1%9A%E6%A4%8D%E7%89%A9%E5%9C%92%E3%83%BB%E6%AD%A3%E9%9D%A2%E5%85%A5%E3%82%8A%E5%8F%A3.jpg",

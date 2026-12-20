@@ -30,7 +30,7 @@
   "relationships": {
     "parentDestinationId": "saitama-city"
   },
-  "officialWebsite": "https://www.city.saitama.jp/",
+  "officialWebsite": "https://stib.jp/saitama-aruki/area-omiya.php",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Saitama City"],

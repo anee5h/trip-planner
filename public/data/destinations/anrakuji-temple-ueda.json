@@ -41,7 +41,8 @@
         "Bessho Onsen heritage",
         "Distinct temple identity"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Mar–Oct: 08:00–17:00 (last entry 16:45); Nov–Feb: 08:00–16:00 (last entry 15:45); open daily"
     },
     "ja": {
       "name": "安楽寺",
@@ -51,7 +52,8 @@
         "別所温泉の文化遺産",
         "独立した寺院レコード"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "3月〜10月：08:00〜17:00（最終入場16:45）／11月〜2月：08:00〜16:00（最終入場15:45）。年中無休"
     }
   },
   "admission": {
@@ -208,5 +210,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "Mar–Oct: 08:00–17:00 (last entry 16:45); Nov–Feb: 08:00–16:00 (last entry 15:45); open daily",
+  "openingHoursJa": "3月〜10月：08:00〜17:00（最終入場16:45）／11月〜2月：08:00〜16:00（最終入場15:45）。年中無休",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://anrakuji.com/"
   }
 }

@@ -41,27 +41,27 @@
         "Railway heritage",
         "Gateway to Tanigawa area"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Station facilities are unstaffed and accessible for train service hours (very limited daily departures; check JR East timetable)."
     },
     "ja": {
       "name": "土合駅",
       "description": "土合駅は、地下深くにあるホームと谷川岳への玄関口として知られる、みなかみの特徴的な鉄道遺産スポットです。",
       "highlights": ["地下深くのホーム", "鉄道遺産", "谷川岳周辺の玄関口"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "無人駅のため列車運行時間帯に利用可能（上下線とも1日5〜6本程度と本数が限られるためJR東日本の時刻表を確認）。"
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
-    "cost": {
-      "kind": "unavailable"
-    },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "checkedAt": "2026-12-20",
     "sourceUrls": ["https://www.enjoy-minakami.jp/"],
-    "checkedAt": "2026-08-31",
-    "reviewIntervalMonths": 12
+    "basis": "Unstaffed JR railway station; no sightseeing admission ticket (standard rail fare or platform ticket applies for train travel/platform entry).",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "reasonCode": "no_single_admission_product"
   },
   "transportOptions": {},
   "localAccessModes": ["train", "bus", "car"],
@@ -203,5 +203,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "Station facilities are unstaffed and accessible for train service hours (very limited daily departures; check JR East timetable).",
+  "openingHoursJa": "無人駅のため列車運行時間帯に利用可能（上下線とも1日5〜6本程度と本数が限られるためJR東日本の時刻表を確認）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.enjoy-minakami.jp/"
   }
 }

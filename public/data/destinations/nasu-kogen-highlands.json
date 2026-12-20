@@ -111,5 +111,12 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "officialWebsite": "https://www.nasukogen.org/",
+  "openingHours": "Open access highland area; individual attractions, shops, and accommodations keep their own hours.",
+  "openingHoursJa": "高原エリアは常時アクセス可能。各観光施設・店舗・宿泊施設の営業時間はそれぞれ異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.nasukogen.org/"
   }
 }
