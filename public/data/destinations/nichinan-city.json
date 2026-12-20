@@ -71,7 +71,7 @@
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-08-05",
     "reviewedAt": "2026-08-05",
     "reviewedBy": "Kyushu-to-100 Expansion",
     "sources": [
@@ -79,7 +79,7 @@
         "type": "official",
         "url": "https://www.kankou-nichinan.jp/",
         "title": "Nichinan City Tourism Information",
-        "accessedAt": "2026-12-20"
+        "accessedAt": "2026-08-05"
       },
       {
         "type": "wikipedia",

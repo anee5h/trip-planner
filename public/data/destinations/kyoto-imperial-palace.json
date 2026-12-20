@@ -99,11 +99,11 @@
         "type": "official",
         "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
         "title": "Kyoto Imperial Palace official website",
-        "accessedAt": "2026-12-20"
+        "accessedAt": "2026-07-29"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-08-13",
     "freshness": "current",
     "fieldSources": {
       "description": [
@@ -111,7 +111,7 @@
           "type": "official",
           "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
           "title": "Kyoto Imperial Palace official website",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-13"
         }
       ],
       "content.en.description": [
@@ -119,7 +119,7 @@
           "type": "official",
           "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
           "title": "Kyoto Imperial Palace official website",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-13"
         }
       ],
       "content.ja.description": [
@@ -127,7 +127,7 @@
           "type": "official",
           "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
           "title": "Kyoto Imperial Palace official website",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-13"
         }
       ],
       "comfort": [

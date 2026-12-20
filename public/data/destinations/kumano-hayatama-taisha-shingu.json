@@ -130,7 +130,7 @@
   "editorial": {
     "lifecycle": "approved",
     "freshness": "current",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-08-23",
     "reviewedAt": "2026-08-23",
     "reviewedBy": "Meguruto editorial",
     "changeSummary": "KAI-147 recovery: added source-verified Kumano core propositions after the issue had been closed by unrelated performance work.",
@@ -139,7 +139,7 @@
         "type": "official",
         "url": "https://kumanohayatama.jp/",
         "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
-        "accessedAt": "2026-12-20"
+        "accessedAt": "2026-08-23"
       },
       {
         "type": "official",
@@ -166,7 +166,7 @@
           "type": "official",
           "url": "https://kumanohayatama.jp/",
           "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-23"
         }
       ],
       "nameJa": [
@@ -174,7 +174,7 @@
           "type": "official",
           "url": "https://kumanohayatama.jp/",
           "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-23"
         }
       ],
       "municipalityId": [
@@ -182,7 +182,7 @@
           "type": "official",
           "url": "https://kumanohayatama.jp/",
           "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-23"
         }
       ],
       "status": [
@@ -190,7 +190,7 @@
           "type": "official",
           "url": "https://kumanohayatama.jp/",
           "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-23"
         }
       ],
       "coordinates": [
@@ -214,7 +214,7 @@
           "type": "official",
           "url": "https://kumanohayatama.jp/",
           "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-23"
         }
       ],
       "transportOptions": [
@@ -222,7 +222,7 @@
           "type": "official",
           "url": "https://kumanohayatama.jp/",
           "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-23"
         }
       ],
       "walkingMin": [
