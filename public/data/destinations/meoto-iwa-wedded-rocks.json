@@ -31,10 +31,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "official",
         "url": "https://futamiokitamajinja.or.jp/",
-        "title": "Meoto Iwa Wedded Rocks — futamiokitamajinja.or.jp",
-        "accessedAt": "2026-08-13"
+        "title": "Meoto Iwa Wedded Rocks — futamiokitamajinja.or.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",

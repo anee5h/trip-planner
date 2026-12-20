@@ -136,10 +136,10 @@
     "changeSummary": "KAI-147 recovery: added source-verified Kumano core propositions after the issue had been closed by unrelated performance work.",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "official",
         "url": "https://kumanohayatama.jp/",
-        "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-        "accessedAt": "2026-08-23"
+        "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",
@@ -163,34 +163,34 @@
     "fieldSources": {
       "name": [
         {
-          "type": "tourism_board",
+          "type": "official",
           "url": "https://kumanohayatama.jp/",
-          "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-          "accessedAt": "2026-08-23"
+          "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "nameJa": [
         {
-          "type": "tourism_board",
+          "type": "official",
           "url": "https://kumanohayatama.jp/",
-          "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-          "accessedAt": "2026-08-23"
+          "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "municipalityId": [
         {
-          "type": "tourism_board",
+          "type": "official",
           "url": "https://kumanohayatama.jp/",
-          "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-          "accessedAt": "2026-08-23"
+          "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "status": [
         {
-          "type": "tourism_board",
+          "type": "official",
           "url": "https://kumanohayatama.jp/",
-          "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-          "accessedAt": "2026-08-23"
+          "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "coordinates": [
@@ -211,18 +211,18 @@
       ],
       "localAccessModes": [
         {
-          "type": "tourism_board",
+          "type": "official",
           "url": "https://kumanohayatama.jp/",
-          "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-          "accessedAt": "2026-08-23"
+          "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "transportOptions": [
         {
-          "type": "tourism_board",
+          "type": "official",
           "url": "https://kumanohayatama.jp/",
-          "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-          "accessedAt": "2026-08-23"
+          "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "walkingMin": [

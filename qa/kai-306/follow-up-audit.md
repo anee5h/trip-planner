@@ -9509,9 +9509,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 61. KAI-572 (2/2) — Replace 85 HTTP 404/410 and TLS-broken official/source URLs
 
 - Date: 2026-12-20.
-- Reason: Replace all 70 HTTP 404/410 dead URLs (including 15 dead japan.travel Kyushu pages, ibusuki.or.jp, oidehita.com, kankou-nichinan.jp, hkc.or.jp/eng/, gotokyo.org/.../ikebukuro/) and 15 expired/altname/self-signed/alert TLS URLs with live HTTPS pages (HTTP 200 on 2026-12-20). Fact dates (checkedAt, accessedAt, verifiedAt) are unchanged except for four facts whose page content was read.
+- Reason: Replace all 70 HTTP 404/410 dead URLs (including 15 dead japan.travel Kyushu pages, ibusuki.or.jp, oidehita.com, kankou-nichinan.jp, hkc.or.jp/eng/, gotokyo.org/.../ikebukuro/) and 15 expired/altname/self-signed/alert TLS URLs with live HTTPS pages (HTTP 200 on 2026-12-20). Fact dates (checkedAt, verifiedAt) are unchanged except for four facts whose page content was read.
 - Related PR: KAI-572 (2/2) (Local work).
-- Canonical SHA-256: `9746238cdfb7` → `db696caebd29`.
+- Canonical SHA-256: `9746238cdfb7` → `d14fe7ee7bf5`.
 - Revert: no.
 
 - Source (2026-12-20): [https://beppu-tourism.com/en/](https://beppu-tourism.com/en/).

@@ -91,10 +91,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "official",
         "url": "https://www.homyoji.or.jp/kishimojin/",
-        "title": "Zoshigaya Kishimojindo — www.homyoji.or.jp",
-        "accessedAt": "2026-08-13"
+        "title": "Zoshigaya Kishimojindo — www.homyoji.or.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-08-02",

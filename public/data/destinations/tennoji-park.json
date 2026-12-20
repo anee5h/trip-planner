@@ -96,10 +96,10 @@
         "accessedAt": "2026-07-29"
       },
       {
-        "type": "tourism_board",
+        "type": "official",
         "url": "https://www.tennoji-park.jp/",
-        "title": "Tennoji Park — www.tennoji-park.jp",
-        "accessedAt": "2026-07-29"
+        "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
@@ -108,26 +108,26 @@
     "fieldSources": {
       "description": [
         {
-          "type": "tourism_board",
+          "type": "official",
           "url": "https://www.tennoji-park.jp/",
-          "title": "Tennoji Park — www.tennoji-park.jp",
-          "accessedAt": "2026-08-13"
+          "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.en.description": [
         {
-          "type": "tourism_board",
+          "type": "official",
           "url": "https://www.tennoji-park.jp/",
-          "title": "Tennoji Park — www.tennoji-park.jp",
-          "accessedAt": "2026-08-13"
+          "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.ja.description": [
         {
-          "type": "tourism_board",
+          "type": "official",
           "url": "https://www.tennoji-park.jp/",
-          "title": "Tennoji Park — www.tennoji-park.jp",
-          "accessedAt": "2026-08-13"
+          "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "comfort": [

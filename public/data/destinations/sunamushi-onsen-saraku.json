@@ -107,10 +107,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "official",
         "url": "https://www.ibusuki-saraku.jp/ja",
-        "title": "Sand Bath Hall Saraku — www.ibusuki-saraku.jp",
-        "accessedAt": "2026-08-05"
+        "title": "Sand Bath Hall Saraku — www.ibusuki-saraku.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",

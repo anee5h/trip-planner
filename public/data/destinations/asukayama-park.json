@@ -215,10 +215,10 @@
     "changeSummary": "KAI-560: added Asukayama Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "government",
         "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-        "title": "Asukayama Park — www.city.kita.lg.jp",
-        "accessedAt": "2026-12-18"
+        "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -230,10 +230,10 @@
     "fieldSources": {
       "description": [
         {
-          "type": "tourism_board",
+          "type": "government",
           "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-          "title": "Asukayama Park — www.city.kita.lg.jp",
-          "accessedAt": "2026-12-18"
+          "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         },
         {
           "type": "wikipedia",
@@ -244,10 +244,10 @@
       ],
       "highlights": [
         {
-          "type": "tourism_board",
+          "type": "government",
           "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-          "title": "Asukayama Park — www.city.kita.lg.jp",
-          "accessedAt": "2026-12-18"
+          "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         },
         {
           "type": "wikipedia",
@@ -258,34 +258,34 @@
       ],
       "notes": [
         {
-          "type": "tourism_board",
+          "type": "government",
           "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-          "title": "Asukayama Park — www.city.kita.lg.jp",
-          "accessedAt": "2026-12-18"
+          "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "openingHours": [
         {
-          "type": "tourism_board",
+          "type": "government",
           "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-          "title": "Asukayama Park — www.city.kita.lg.jp",
-          "accessedAt": "2026-12-18"
+          "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "admission": [
         {
-          "type": "tourism_board",
+          "type": "government",
           "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-          "title": "Asukayama Park — www.city.kita.lg.jp",
-          "accessedAt": "2026-12-18"
+          "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
         {
-          "type": "tourism_board",
+          "type": "government",
           "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-          "title": "Asukayama Park — www.city.kita.lg.jp",
-          "accessedAt": "2026-12-18"
+          "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
+          "accessedAt": "2026-12-20"
         }
       ],
       "coordinates": [

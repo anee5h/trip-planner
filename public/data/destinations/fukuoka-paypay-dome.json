@@ -110,10 +110,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "official",
         "url": "https://e-zofukuoka.com/",
-        "title": "Mizuho PayPay Dome Fukuoka & BOSS E-ZO — e-zofukuoka.com",
-        "accessedAt": "2026-08-04"
+        "title": "Mizuho PayPay Dome Fukuoka & BOSS E-ZO — e-zofukuoka.com (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
