@@ -57,7 +57,7 @@
   "openingHoursJa": "城郭内：9:00～17:00。飫肥城資料館など施設により異なる場合があります。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.kankou-nichinan.jp/tourisms/375/",
+    "sourceUrl": "https://www.kankou-nichinan.jp/en/spot/obi/",
     "hoursNote": "Castle grounds and museum hours per the Nichinan tourism office; check individual facilities."
   },
   "transportOptions": {
@@ -223,7 +223,7 @@
     },
     "scope": "open_area",
     "basis": "Official Nichinan tourism information distinguishes the free castle ruins/grounds from separately ticketed museum, restored residence, and combined town-facility products; no single required admission applies to the canonical castle-ruin identity.",
-    "sourceUrls": ["https://www.kankou-nichinan.jp/tourisms/375/"],
+    "sourceUrls": ["https://www.kankou-nichinan.jp/en/spot/obi/"],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12,
     "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."

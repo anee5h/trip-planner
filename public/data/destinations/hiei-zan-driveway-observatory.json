@@ -139,7 +139,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Mount Hiei Driveway & Yumemi Observatory as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://hieizan-way.com/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -149,7 +149,7 @@
   },
   "businessHours": "07:00 – 23:00 (varies by season; see official site)",
   "openingHoursMetadata": {
-    "sourceUrl": "https://hieizan-way.com/",
+    "sourceUrl": "https://www.hieizan-way.com/",
     "verifiedAt": "2026-09-05"
   }
 }

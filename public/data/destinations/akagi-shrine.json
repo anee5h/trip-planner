@@ -60,7 +60,7 @@
     },
     "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
     "sourceUrls": ["https://www.maebashi-cvb.com/spot/1053"],
-    "checkedAt": "2026-08-31",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},
@@ -118,7 +118,7 @@
         {
           "type": "tourism_board",
           "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine — www.maebashi-cvb.com (link reachable; content not verified)",
+          "title": "Akagi Shrine — www.maebashi-cvb.com",
           "accessedAt": "2026-12-20"
         }
       ],
@@ -126,7 +126,7 @@
         {
           "type": "tourism_board",
           "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine — www.maebashi-cvb.com (link reachable; content not verified)",
+          "title": "Akagi Shrine — www.maebashi-cvb.com",
           "accessedAt": "2026-12-20"
         }
       ],
@@ -134,7 +134,7 @@
         {
           "type": "tourism_board",
           "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine — www.maebashi-cvb.com (link reachable; content not verified)",
+          "title": "Akagi Shrine — www.maebashi-cvb.com",
           "accessedAt": "2026-12-20"
         }
       ],
@@ -158,7 +158,7 @@
         {
           "type": "tourism_board",
           "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine — www.maebashi-cvb.com (link reachable; content not verified)",
+          "title": "Akagi Shrine — www.maebashi-cvb.com",
           "accessedAt": "2026-12-20"
         }
       ],

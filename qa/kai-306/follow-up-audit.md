@@ -9509,9 +9509,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 61. KAI-572 (2/2) — Replace 85 HTTP 404/410 and TLS-broken official/source URLs
 
 - Date: 2026-12-20.
-- Reason: Replace all 70 HTTP 404/410 dead URLs (including 15 dead japan.travel Kyushu pages, ibusuki.or.jp, oidehita.com, kankou-nichinan.jp, hkc.or.jp/eng/, gotokyo.org/.../ikebukuro/) and 15 expired/altname/self-signed/alert TLS URLs with live HTTPS pages (HTTP 200 on 2026-12-20). Fact dates (checkedAt, verifiedAt) are unchanged except for four facts whose page content was read.
+- Reason: Replace all 70 HTTP 404/410 dead URLs (including 15 dead japan.travel Kyushu pages, ibusuki.or.jp, oidehita.com, kankou-nichinan.jp, hkc.or.jp/eng/, gotokyo.org/.../ikebukuro/) and 15 expired/altname/self-signed/alert TLS URLs. Every dead URL is replaced as officialWebsite and as a general source. A dead URL stays as the evidence for a fact only when the replacement page did not support that fact (page fetched and checked on 2026-12-20).
 - Related PR: KAI-572 (2/2) (Local work).
-- Canonical SHA-256: `9746238cdfb7` → `0fc45367edb3`.
+- Canonical SHA-256: `9746238cdfb7` → `22ad2ba89368`.
 - Revert: no.
 
 - Source (2026-12-20): [https://beppu-tourism.com/en/](https://beppu-tourism.com/en/).
@@ -9608,35 +9608,35 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### akagi-shrine
 
-- Changed paths: `officialWebsite`, `admission.sourceUrls`, `editorial.sources`, `editorial.fieldSources.name`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.relationships`.
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.sources`, `editorial.fieldSources.name`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.relationships`.
 
 ### ashikaga-shi-yakata
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### aso-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### asukayama-park
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `officialWebsite`, `admission.sourceUrls`, `admission.optionalPaidComponents`, `localTransport.sourceUrls`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.notes`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `editorial.fieldSources.localTransport`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### beppu-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### cape-nagasakibana
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### chiringashima-island
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### dazaifu-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### enryaku-ji-mount-hiei
 
@@ -9648,11 +9648,11 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### fukuoka-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### fukuoka-paypay-dome
 
-- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`.
 
 ### gifu-castle-gifu
 
@@ -9660,83 +9660,71 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### hachioji-castle-tokyo
 
-- Changed paths: `editorial.sources`, `admission.sourceUrls`.
-
-### hakata-machiya-folk-museum
-
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `editorial.sources`.
 
 ### hakata-station-area
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### hiei-zan-driveway-observatory
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `openingHoursMetadata.sourceUrl`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### hita-city
 
-- Changed paths: `editorial.sources`, `openingHoursMetadata.sourceUrl`.
+- Changed paths: `editorial.sources`, `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### hita-gion-yamahoko-museum
 
-- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `editorial.sources`, `officialWebsite`.
 
 ### ibusuki-city
 
-- Changed paths: `editorial.sources`, `openingHoursMetadata.sourceUrl`.
+- Changed paths: `editorial.sources`, `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### iga-ueno-castle
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### imabari-castle
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### ishidake-observatory
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### kagoshima-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### kanazawa-castle-ishikawa
 
-- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### kangien-academy
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
-
-### kannawa-onsen-district
-
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### kataonami-beach-wakanoura
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### kitakyushu-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### kobe-harborland
 
-- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### koko-en-garden
 
 - Changed paths: `officialWebsite`, `editorial.sources`.
 
-### komyozenji-temple-dazaifu
-
-- Changed paths: `openingHoursMetadata.sourceUrl`.
-
 ### koya-ryujin
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### kumamoto-castle
 
@@ -9744,11 +9732,11 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### kumamoto-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### kumano-hayatama-taisha-shingu
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.fieldSources.name`, `editorial.fieldSources.nameJa`, `editorial.fieldSources.municipalityId`, `editorial.fieldSources.status`, `editorial.fieldSources.localAccessModes`, `editorial.fieldSources.transportOptions`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.fieldSources.name`, `editorial.fieldSources.nameJa`, `editorial.fieldSources.municipalityId`, `editorial.fieldSources.status`, `editorial.fieldSources.localAccessModes`, `editorial.fieldSources.transportOptions`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### kyoto-imperial-palace
 
@@ -9756,95 +9744,91 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### lake-ikeda
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### lake-tazawa-akita
 
-- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### mameda-historic-district
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`.
 
 ### meiji-no-mori-takao
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### meoto-iwa-wedded-rocks
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### miyazaki-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### motonosumi-shrine-yamaguchi
 
-- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### mount-kaimon
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### mount-takao
 
-- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### muro-akame-aoyama
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### nagasaki-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
-
-### nasu-steam-onsen
-
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### nichinan-city
 
-- Changed paths: `editorial.sources`, `openingHoursMetadata.sourceUrl`.
+- Changed paths: `editorial.sources`.
 
 ### nikko-national-park
 
-- Changed paths: `admission.sourceUrls`.
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### oarai-marine-tower
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### obi-castle
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`.
 
 ### okazaki-castle
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### onta-pottery-village
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### osaka-central-public-hall
 
-- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### saikai
 
-- Changed paths: `admission.sourceUrls`.
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### sakura-castle-chiba
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### sanin-kaigan
 
-- Changed paths: `admission.sourceUrls`.
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### sasebo-city
 
-- Changed paths: `editorial.sources`, `openingHoursMetadata.sourceUrl`.
+- Changed paths: `editorial.sources`.
 
 ### sengan-en-garden-kagoshima
 
@@ -9852,15 +9836,15 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### shikotsu-toya
 
-- Changed paths: `admission.sourceUrls`.
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
 
 ### shiraito-falls
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### shirakami-sanchi-aomori
 
-- Changed paths: `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### shukkeien
 
@@ -9868,7 +9852,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### sugamo-jizo-dori
 
-- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### suganuma-gassho-village
 
@@ -9880,11 +9864,11 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### suzuka
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### takachiho-town
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### takao-599-museum
 
@@ -9892,11 +9876,11 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### takaosan-yakuoin
 
-- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### takatori-castle
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### takeda-castle-ruins-hyogo
 
@@ -9904,55 +9888,55 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### tama-forest-science-garden
 
-- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### tempozan-ferris-wheel
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.fieldSources.content.en.description`, `editorial.fieldSources.content.ja.description`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.fieldSources.content.en.description`, `editorial.fieldSources.content.ja.description`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### tennoji-park
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.fieldSources.content.en.description`, `editorial.fieldSources.content.ja.description`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### todoroki-ryokuchi
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### tokyo-daibutsu-jorenji
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `officialWebsite`, `admission.sourceUrls`, `localTransport.sourceUrls`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.notes`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `editorial.fieldSources.localTransport`, `editorial.fieldSources.coordinates`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### tomogashima-islands
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### toyosu-market
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### udo-jingu
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`.
 
 ### ukimido-mangetsu-ji
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### umi-kirara-aquarium
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `officialWebsite`.
+- Changed paths: `editorial.sources`, `officialWebsite`.
 
 ### usuzumi-zakura
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`.
 
 ### utsukushigahara-highlands
 
-- Changed paths: `officialWebsite`, `admission.sourceUrls`, `editorial.sources`, `editorial.fieldSources.name`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.relationships`.
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.sources`, `editorial.fieldSources.name`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.relationships`.
 
 ### yakushima-town
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### yokohama-landmark-tower-sky-garden
 
@@ -9960,16 +9944,12 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### yufu-city
 
-- Changed paths: `openingHoursMetadata.sourceUrl`.
-
-### yufuin-onsen-ryokan-district
-
-- Changed paths: `openingHoursMetadata.sourceUrl`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### zao
 
-- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`.
+- Changed paths: `officialWebsite`, `editorial.sources`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### zoshigaya-kishimojindo
 
-- Changed paths: `editorial.sources`, `officialWebsite`, `admission.sourceUrls`.
+- Changed paths: `editorial.sources`, `officialWebsite`.

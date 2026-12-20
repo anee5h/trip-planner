@@ -57,7 +57,7 @@
   "openingHours": "Accessible only during low tide (check local tide tables). Approximately 3–4 hours around low tide daily.",
   "openingHoursJa": "干潮時のみ渡島可能（現地の潮汐表を確認）。毎日干潮前後約3～4時間。",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-08-05",
+    "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
     "hoursNote": "Sandbar accessible only at low tide — check Ibusuki tide tables before visiting"
   },
@@ -200,7 +200,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Chiringashima Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/chiringashima/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

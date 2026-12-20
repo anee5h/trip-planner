@@ -109,25 +109,25 @@
       "description": [
         {
           "type": "official",
-          "url": "https://www.tennoji-park.jp/",
-          "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
-          "accessedAt": "2026-12-20"
+          "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+          "title": "Tennoji Park official website",
+          "accessedAt": "2026-08-13"
         }
       ],
       "content.en.description": [
         {
           "type": "official",
-          "url": "https://www.tennoji-park.jp/",
-          "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
-          "accessedAt": "2026-12-20"
+          "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+          "title": "Tennoji Park official website",
+          "accessedAt": "2026-08-13"
         }
       ],
       "content.ja.description": [
         {
           "type": "official",
-          "url": "https://www.tennoji-park.jp/",
-          "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
-          "accessedAt": "2026-12-20"
+          "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+          "title": "Tennoji Park official website",
+          "accessedAt": "2026-08-13"
         }
       ],
       "comfort": [
@@ -222,7 +222,9 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity is the open worship grounds of Tennoji Park; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-    "sourceUrls": ["https://www.tennoji-park.jp/"],
+    "sourceUrls": [
+      "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html"
+    ],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

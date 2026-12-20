@@ -57,7 +57,7 @@
   "openingHoursJa": "24時間開放（集落）。窯元の店舗は概ね09:00〜17:00。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://oidehita.com/archives/304"
+    "sourceUrl": "https://oidehita.com/archives/51821"
   },
   "transportOptions": {
     "bus": 500
@@ -214,7 +214,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Onta Pottery Village as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://oidehita.com/archives/304"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

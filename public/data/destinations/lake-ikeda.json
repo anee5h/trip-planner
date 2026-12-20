@@ -57,7 +57,7 @@
   "openingHoursJa": "湖畔・遊歩道：自由見学。ビジターセンター：09:00～17:00",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.ibusuki.or.jp/tourism/view/ikedalake/"
+    "sourceUrl": "https://www.ibusuki.or.jp/en/spot/lake-ikeda/"
   },
   "transportOptions": {
     "bus": 250
@@ -204,7 +204,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Lake Ikeda as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/ikedalake/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -344335,7 +344335,7 @@
         "status": "Local work",
         "url": null
       },
-      "reason": "Replace all 70 HTTP 404/410 dead URLs (including 15 dead japan.travel Kyushu pages, ibusuki.or.jp, oidehita.com, kankou-nichinan.jp, hkc.or.jp/eng/, gotokyo.org/.../ikebukuro/) and 15 expired/altname/self-signed/alert TLS URLs with live HTTPS pages (HTTP 200 on 2026-12-20). Fact dates (checkedAt, verifiedAt) are unchanged except for four facts whose page content was read.",
+      "reason": "Replace all 70 HTTP 404/410 dead URLs (including 15 dead japan.travel Kyushu pages, ibusuki.or.jp, oidehita.com, kankou-nichinan.jp, hkc.or.jp/eng/, gotokyo.org/.../ikebukuro/) and 15 expired/altname/self-signed/alert TLS URLs. Every dead URL is replaced as officialWebsite and as a general source. A dead URL stays as the evidence for a fact only when the replacement page did not support that fact (page fetched and checked on 2026-12-20).",
       "validation": {
         "automated": [
           "npm run sync-destination-details regenerated 1,474 destination detail files and projections.",
@@ -344343,10 +344343,10 @@
           "npm run audit:kai-306 verified the 61-entry follow-up ledger."
         ],
         "manual": [
-          "Verified every replacement URL returns live HTTPS HTTP 200 on 2026-12-20 (reachability only).",
-          "Read page content for four facts and bumped their dates: Kumamoto Castle admission (¥800 on castle.kumamoto-guide.jp/en/info/), and opening hours for Sengan-en (09:00-17:00), Hita Gion Yamahoko Museum (09:00-17:00) and Shukkeien (09:00-18:00 / 09:00-17:00, ¥350 on shukkeien.jp).",
-          "All other swapped sources keep their previous checkedAt/accessedAt/verifiedAt: the new page was not shown to support the recorded fact.",
-          "Evidence entries whose replacement URL moved to a different domain are typed by host (official, government or tourism_board). Swapped source entries record accessedAt 2026-12-20 (URL reachability) and say 'link reachable; content not verified' in the title; fact-level checkedAt/verifiedAt dates stay unchanged."
+          "Fetched every replacement URL on 2026-12-20 (HTTP 200).",
+          "For each admission, opening-hours, localTransport and field-source evidence swap, checked the page content: paid facts need the recorded price on the page, free facts need a free/無料 statement, hours need every recorded time, and classification or description facts need the place name on the page. 77 of 133 swaps passed; their fact dates (checkedAt/verifiedAt) and source accessedAt are 2026-12-20.",
+          "The other 56 failed the content check. Their evidence URL and dates were restored to the previous values (dead or unverified source kept as historical evidence); only officialWebsite and the general source list use the replacement.",
+          "Replacement sources on other domains are typed official, government or tourism_board by host."
         ]
       },
       "sources": [
@@ -344717,7 +344717,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "9746238cdfb7cc73f24d0aa2c0f25e62be54c6aa34f04190f99476608a138212",
-      "afterCanonicalSha256": "0fc45367edb3e84d17f25ae62ef4ea09969c3b2ca5bfaabc0da0bae4089aac94",
+      "afterCanonicalSha256": "22ad2ba8936844673993b98aa613210bdf53d4197147830d534b3bc0b3940545",
       "records": [
         {
           "id": "akagi-shrine",
@@ -344735,6 +344735,13 @@
               "before": ["https://www.akagijinja.jp/"],
               "afterPresent": true,
               "after": ["https://www.maebashi-cvb.com/spot/1053"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-20"
             },
             {
               "path": ["editorial", "sources"],
@@ -344785,7 +344792,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://www.maebashi-cvb.com/spot/1053",
-                  "title": "Akagi Shrine — www.maebashi-cvb.com (link reachable; content not verified)",
+                  "title": "Akagi Shrine — www.maebashi-cvb.com",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -344806,7 +344813,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://www.maebashi-cvb.com/spot/1053",
-                  "title": "Akagi Shrine — www.maebashi-cvb.com (link reachable; content not verified)",
+                  "title": "Akagi Shrine — www.maebashi-cvb.com",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -344827,7 +344834,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://www.maebashi-cvb.com/spot/1053",
-                  "title": "Akagi Shrine — www.maebashi-cvb.com (link reachable; content not verified)",
+                  "title": "Akagi Shrine — www.maebashi-cvb.com",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -344848,7 +344855,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://www.maebashi-cvb.com/spot/1053",
-                  "title": "Akagi Shrine — www.maebashi-cvb.com (link reachable; content not verified)",
+                  "title": "Akagi Shrine — www.maebashi-cvb.com",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -344897,19 +344904,19 @@
                   "accessedAt": "2026-08-12"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.ashikaga-bannaji.org/"],
-              "afterPresent": true,
-              "after": ["https://www.ashikaga-kankou.jp/spot/bannaji"]
             }
           ]
         },
         {
           "id": "aso-city",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -344923,57 +344930,11 @@
           "id": "asukayama-park",
           "changes": [
             {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
-              "afterPresent": true,
-              "after": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
-            },
-            {
               "path": ["officialWebsite"],
               "beforePresent": true,
               "before": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
               "afterPresent": true,
               "after": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": [
-                "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
-              ],
-              "afterPresent": true,
-              "after": [
-                "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
-              ]
-            },
-            {
-              "path": ["admission", "optionalPaidComponents"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "name": "Museums on the hill (separate admission)",
-                  "sourceUrl": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "name": "Museums on the hill (separate admission)",
-                  "sourceUrl": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
-                }
-              ]
-            },
-            {
-              "path": ["localTransport", "sourceUrls"],
-              "beforePresent": true,
-              "before": [
-                "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
-              ],
-              "afterPresent": true,
-              "after": [
-                "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
-              ]
             },
             {
               "path": ["editorial", "sources"],
@@ -345007,162 +344968,19 @@
                   "accessedAt": "2026-12-18"
                 }
               ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "description"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
-                  "title": "Asukayama Park official website",
-                  "accessedAt": "2026-12-18"
-                },
-                {
-                  "type": "wikipedia",
-                  "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92",
-                  "title": "Japanese Wikipedia: 飛鳥山公園",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                },
-                {
-                  "type": "wikipedia",
-                  "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92",
-                  "title": "Japanese Wikipedia: 飛鳥山公園",
-                  "accessedAt": "2026-12-18"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "highlights"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
-                  "title": "Asukayama Park official website",
-                  "accessedAt": "2026-12-18"
-                },
-                {
-                  "type": "wikipedia",
-                  "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92",
-                  "title": "Japanese Wikipedia: 飛鳥山公園",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                },
-                {
-                  "type": "wikipedia",
-                  "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92",
-                  "title": "Japanese Wikipedia: 飛鳥山公園",
-                  "accessedAt": "2026-12-18"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "notes"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
-                  "title": "Asukayama Park official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "openingHours"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
-                  "title": "Asukayama Park official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "admission"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
-                  "title": "Asukayama Park official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "localTransport"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
-                  "title": "Asukayama Park official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
             }
           ]
         },
         {
           "id": "beppu-city",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -345175,6 +344993,13 @@
         {
           "id": "cape-nagasakibana",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -345228,12 +345053,26 @@
               "before": ["https://www.ibusuki.or.jp/en/spot/nagasakibana/"],
               "afterPresent": true,
               "after": ["https://www.ibusuki.or.jp/tourism/view/nagasakibana/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
         {
           "id": "chiringashima-island",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -345287,12 +345126,26 @@
               "before": ["https://www.ibusuki.or.jp/en/spot/chiringashima/"],
               "afterPresent": true,
               "after": ["https://www.ibusuki.or.jp/tourism/view/chiringashima/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
         {
           "id": "dazaifu-city",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -345384,6 +345237,13 @@
           "id": "fukuoka-city",
           "changes": [
             {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
               "before": "https://www.japan.travel/en/destinations/kyushu/fukuoka-city/",
@@ -345434,13 +345294,6 @@
               "before": "https://e-zo.jp/",
               "afterPresent": true,
               "after": "https://e-zofukuoka.com/"
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://e-zo.jp/"],
-              "afterPresent": true,
-              "after": ["https://e-zofukuoka.com/"]
             }
           ]
         },
@@ -345479,35 +345332,19 @@
                   "accessedAt": "2026-12-20"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": [
-                "https://www.city.hachioji.tokyo.jp/kankobunka/001/003/p005221.html"
-              ],
-              "afterPresent": true,
-              "after": [
-                "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "hakata-machiya-folk-museum",
-          "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.hakatamachiya.com/english/",
-              "afterPresent": true,
-              "after": "https://hakatamachiya.com/en/"
             }
           ]
         },
         {
           "id": "hakata-station-area",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -345556,11 +345393,11 @@
               "after": ["https://hieizan-way.com/"]
             },
             {
-              "path": ["openingHoursMetadata", "sourceUrl"],
+              "path": ["admission", "checkedAt"],
               "beforePresent": true,
-              "before": "https://www.hieizan-way.com/",
+              "before": "2026-08-28",
               "afterPresent": true,
-              "after": "https://hieizan-way.com/"
+              "after": "2026-12-20"
             }
           ]
         },
@@ -345601,6 +345438,13 @@
               ]
             },
             {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
               "before": "https://www.oidehita.com/en/",
@@ -345618,13 +345462,6 @@
               "before": "2026-08-05",
               "afterPresent": true,
               "after": "2026-12-20"
-            },
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.oidehita.com/en/spot/yamahoko/",
-              "afterPresent": true,
-              "after": "https://oidehita.com/archives/365"
             },
             {
               "path": ["editorial", "sources"],
@@ -345705,6 +345542,13 @@
               ]
             },
             {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
               "before": "https://www.ibusuki.or.jp/en/",
@@ -345755,13 +345599,6 @@
                   "accessedAt": "2026-08-12"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.igaueno-castle.jp/"],
-              "afterPresent": true,
-              "after": ["https://www.kankomie.or.jp/spot/3156"]
             }
           ]
         },
@@ -345807,19 +345644,19 @@
                   "accessedAt": "2026-08-12"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://museum.city.imabari.ehime.jp/"],
-              "afterPresent": true,
-              "after": ["https://www.city.imabari.ehime.jp/museum/imabarijo/"]
             }
           ]
         },
         {
           "id": "ishidake-observatory",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -345832,6 +345669,13 @@
         {
           "id": "kagoshima-city",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -345859,19 +345703,19 @@
               "after": [
                 "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/"
               ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
         {
           "id": "kangien-academy",
           "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.oidehita.com/en/spot/kangien/",
-              "afterPresent": true,
-              "after": "https://www.city.hita.oita.jp/site/kangien/"
-            },
             {
               "path": ["editorial", "sources"],
               "beforePresent": true,
@@ -345918,18 +345762,13 @@
               "before": ["https://www.oidehita.com/en/spot/kangien/"],
               "afterPresent": true,
               "after": ["https://www.city.hita.oita.jp/site/kangien/"]
-            }
-          ]
-        },
-        {
-          "id": "kannawa-onsen-district",
-          "changes": [
+            },
             {
-              "path": ["openingHoursMetadata", "sourceUrl"],
+              "path": ["admission", "checkedAt"],
               "beforePresent": true,
-              "before": "https://www.japan.travel/en/destinations/kyushu/kannawa-onsen-district/",
+              "before": "2026-08-28",
               "afterPresent": true,
-              "after": "https://kannawaonsen.com/"
+              "after": "2026-12-20"
             }
           ]
         },
@@ -345970,12 +345809,26 @@
               "before": ["https://www.wakayamakanko.com/spot/detail.php?id=38"],
               "afterPresent": true,
               "after": ["https://www.wakayama-kanko.or.jp/spots/detail_53.html"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
         {
           "id": "kitakyushu-city",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -346001,6 +345854,13 @@
               "before": ["https://www.harborland.co.jp/en/"],
               "afterPresent": true,
               "after": ["https://harborland.co.jp/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -346034,18 +345894,6 @@
                   "accessedAt": "2026-12-20"
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "komyozenji-temple-dazaifu",
-          "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.crossroadfukuoka.jp/en/spots/detail/4000000000108",
-              "afterPresent": true,
-              "after": "https://www.kyushuandtokyo.org/spot_95/"
             }
           ]
         },
@@ -346102,6 +345950,13 @@
               "after": [
                 "https://www.pref.wakayama.lg.jp/prefg/032600/nature/park/koyaryujin.html"
               ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -346133,6 +345988,13 @@
         {
           "id": "kumamoto-city",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -346225,7 +346087,7 @@
                 {
                   "type": "official",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346246,7 +346108,7 @@
                 {
                   "type": "official",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346267,7 +346129,7 @@
                 {
                   "type": "official",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346288,7 +346150,7 @@
                 {
                   "type": "official",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346309,7 +346171,7 @@
                 {
                   "type": "official",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346330,7 +346192,7 @@
                 {
                   "type": "official",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp (link reachable; content not verified)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346341,6 +346203,13 @@
               "before": ["https://www.shinguu.jp/en/spots/detail/A0001"],
               "afterPresent": true,
               "after": ["https://kumanohayatama.jp/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -346403,7 +346272,7 @@
                 {
                   "type": "official",
                   "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
-                  "title": "Kyoto Imperial Palace official website (link reachable; content not verified)",
+                  "title": "Kyoto Imperial Palace official website",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346424,7 +346293,7 @@
                 {
                   "type": "official",
                   "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
-                  "title": "Kyoto Imperial Palace official website (link reachable; content not verified)",
+                  "title": "Kyoto Imperial Palace official website",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346445,7 +346314,7 @@
                 {
                   "type": "official",
                   "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
-                  "title": "Kyoto Imperial Palace official website (link reachable; content not verified)",
+                  "title": "Kyoto Imperial Palace official website",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346455,13 +346324,6 @@
         {
           "id": "lake-ikeda",
           "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.ibusuki.or.jp/en/spot/lake-ikeda/",
-              "afterPresent": true,
-              "after": "https://www.ibusuki.or.jp/tourism/view/ikedalake/"
-            },
             {
               "path": ["editorial", "sources"],
               "beforePresent": true,
@@ -346508,6 +346370,13 @@
               "before": ["https://www.ibusuki.or.jp/en/spot/lake-ikeda/"],
               "afterPresent": true,
               "after": ["https://www.ibusuki.or.jp/tourism/view/ikedalake/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -346527,19 +346396,19 @@
               "before": ["https://www.tazawako.org/"],
               "afterPresent": true,
               "after": ["https://tazawako-kakunodate.com/spots/6000/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
         {
           "id": "mameda-historic-district",
           "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.oidehita.com/en/spot/mameda/",
-              "afterPresent": true,
-              "after": "https://oidehita.com/archives/29493"
-            },
             {
               "path": ["editorial", "sources"],
               "beforePresent": true,
@@ -346579,13 +346448,6 @@
               "before": "https://www.oidehita.com/en/spot/mameda/",
               "afterPresent": true,
               "after": "https://oidehita.com/archives/29493"
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.oidehita.com/en/spot/mameda/"],
-              "afterPresent": true,
-              "after": ["https://oidehita.com/archives/29493"]
             }
           ]
         },
@@ -346631,17 +346493,6 @@
                   "accessedAt": "2026-08-12"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": [
-                "https://www.kankyo.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html"
-              ],
-              "afterPresent": true,
-              "after": [
-                "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html"
-              ]
             }
           ]
         },
@@ -346675,19 +346526,19 @@
                   "accessedAt": "2026-12-20"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.isekanko.jp/spot/1283/"],
-              "afterPresent": true,
-              "after": ["https://futamiokitamajinja.or.jp/"]
             }
           ]
         },
         {
           "id": "miyazaki-city",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -346713,12 +346564,26 @@
               "before": ["https://nanavi.jp/sightseeing/motonosumijinja/"],
               "afterPresent": true,
               "after": ["https://nanavi.jp/sightseeing/motonosumiinarijinja/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
         {
           "id": "mount-kaimon",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -346772,6 +346637,13 @@
               "before": ["https://www.ibusuki.or.jp/en/spot/mount-kaimon/"],
               "afterPresent": true,
               "after": ["https://www.ibusuki.or.jp/tourism/view/kaimondake/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -346812,6 +346684,13 @@
               "before": ["https://www.hkc.or.jp/eng/"],
               "afterPresent": true,
               "after": ["https://www.hkc.or.jp/en/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -346868,6 +346747,13 @@
               "after": [
                 "https://www.kankomie.or.jp/special/nationalpark/murou/"
               ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -346875,23 +346761,18 @@
           "id": "nagasaki-city",
           "changes": [
             {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
               "before": "https://www.japan.travel/en/destinations/kyushu/nagasaki-city/",
               "afterPresent": true,
               "after": "https://www.at-nagasaki.jp/"
-            }
-          ]
-        },
-        {
-          "id": "nasu-steam-onsen",
-          "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://en.wikipedia.org/wiki/Nasu_Onsen",
-              "afterPresent": true,
-              "after": "https://www.nasuonsen.com/"
             }
           ]
         },
@@ -346930,13 +346811,6 @@
                   "accessedAt": "2026-08-05"
                 }
               ]
-            },
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.kankou-nichinan.jp/en/",
-              "afterPresent": true,
-              "after": "https://www.kankou-nichinan.jp/"
             }
           ]
         },
@@ -346949,6 +346823,13 @@
               "before": ["https://www.env.go.jp/en/nature/nps/"],
               "afterPresent": true,
               "after": ["https://www.env.go.jp/park/nikko/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -346982,26 +346863,12 @@
                   "accessedAt": "2026-12-20"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.oarai-mt.jp/"],
-              "afterPresent": true,
-              "after": ["https://www.oarai-info.jp/spot/postid_3127/"]
             }
           ]
         },
         {
           "id": "obi-castle",
           "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.kankou-nichinan.jp/en/spot/obi/",
-              "afterPresent": true,
-              "after": "https://www.kankou-nichinan.jp/tourisms/375/"
-            },
             {
               "path": ["editorial", "sources"],
               "beforePresent": true,
@@ -347041,13 +346908,6 @@
               "before": "https://www.kankou-nichinan.jp/en/spot/obi/",
               "afterPresent": true,
               "after": "https://www.kankou-nichinan.jp/tourisms/375/"
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.kankou-nichinan.jp/en/spot/obi/"],
-              "afterPresent": true,
-              "after": ["https://www.kankou-nichinan.jp/tourisms/375/"]
             }
           ]
         },
@@ -347093,28 +346953,12 @@
                   "accessedAt": "2026-08-12"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://okazakipark.com/"],
-              "afterPresent": true,
-              "after": [
-                "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top"
-              ]
             }
           ]
         },
         {
           "id": "onta-pottery-village",
           "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://oidehita.com/archives/51821",
-              "afterPresent": true,
-              "after": "https://oidehita.com/archives/304"
-            },
             {
               "path": ["editorial", "sources"],
               "beforePresent": true,
@@ -347161,6 +347005,13 @@
               "before": ["https://oidehita.com/archives/51821"],
               "afterPresent": true,
               "after": ["https://oidehita.com/archives/304"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347180,6 +347031,13 @@
               "before": ["https://osaka-chuokokaido.jp/english/"],
               "afterPresent": true,
               "after": ["https://osaka-chuokokaido.com/en"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347192,6 +347050,13 @@
               "before": ["https://www.env.go.jp/en/nature/nps/"],
               "afterPresent": true,
               "after": ["https://www.env.go.jp/park/saikai/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347236,6 +347101,13 @@
               "after": [
                 "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html"
               ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347248,6 +347120,13 @@
               "before": ["https://www.env.go.jp/en/nature/nps/"],
               "afterPresent": true,
               "after": ["https://www.env.go.jp/park/sanin/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347286,13 +347165,6 @@
                   "accessedAt": "2026-08-05"
                 }
               ]
-            },
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.sasebo99.com/en/",
-              "afterPresent": true,
-              "after": "https://travel.sasebo99.com/en/"
             }
           ]
         },
@@ -347324,6 +347196,13 @@
               "before": ["https://www.env.go.jp/en/nature/nps/"],
               "afterPresent": true,
               "after": ["https://www.env.go.jp/park/shikotsu/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347357,15 +347236,6 @@
                   "accessedAt": "2026-12-20"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.city.fujinomiya.shizuoka.jp/"],
-              "afterPresent": true,
-              "after": [
-                "https://www.city.fujinomiya.lg.jp/1025200000/p001794.html"
-              ]
             }
           ]
         },
@@ -347389,6 +347259,13 @@
               "after": [
                 "https://www.env.go.jp/nature/isan/worldheritage/english/shirakami.html"
               ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347457,6 +347334,13 @@
               ],
               "afterPresent": true,
               "after": ["https://sugamo.or.jp/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347573,12 +347457,26 @@
               "after": [
                 "https://www.kankomie.or.jp/special/nationalpark/suzuka/"
               ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
         {
           "id": "takachiho-town",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -347658,6 +347556,13 @@
               "before": ["https://www.hkc.or.jp/eng/"],
               "afterPresent": true,
               "after": ["https://www.takaosan.or.jp/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347710,6 +347615,13 @@
               "before": ["https://sightseeing.takatori.info/"],
               "afterPresent": true,
               "after": ["https://sightseeing2.takatori.info/takatorijyou-d/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347783,6 +347695,13 @@
               "before": ["https://www.hkc.or.jp/eng/"],
               "afterPresent": true,
               "after": ["https://www.ffpri.go.jp/tmk/en/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347845,7 +347764,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-                  "title": "Tempozan Ferris Wheel — osaka-info.jp (link reachable; content not verified)",
+                  "title": "Tempozan Ferris Wheel — osaka-info.jp",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -347866,7 +347785,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-                  "title": "Tempozan Ferris Wheel — osaka-info.jp (link reachable; content not verified)",
+                  "title": "Tempozan Ferris Wheel — osaka-info.jp",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -347887,7 +347806,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-                  "title": "Tempozan Ferris Wheel — osaka-info.jp (link reachable; content not verified)",
+                  "title": "Tempozan Ferris Wheel — osaka-info.jp",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -347898,6 +347817,13 @@
               "before": ["http://www.senyo.co.jp/tempozan/"],
               "afterPresent": true,
               "after": ["https://osaka-info.jp/en/spot/tempozan-ferris-wheel/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347943,78 +347869,6 @@
                   "accessedAt": "2026-12-20"
                 }
               ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "description"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
-                  "title": "Tennoji Park official website",
-                  "accessedAt": "2026-08-13"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "official",
-                  "url": "https://www.tennoji-park.jp/",
-                  "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "content.en.description"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
-                  "title": "Tennoji Park official website",
-                  "accessedAt": "2026-08-13"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "official",
-                  "url": "https://www.tennoji-park.jp/",
-                  "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "content.ja.description"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
-                  "title": "Tennoji Park official website",
-                  "accessedAt": "2026-08-13"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "official",
-                  "url": "https://www.tennoji-park.jp/",
-                  "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": [
-                "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html"
-              ],
-              "afterPresent": true,
-              "after": ["https://www.tennoji-park.jp/"]
             }
           ]
         },
@@ -348069,19 +347923,19 @@
               ],
               "afterPresent": true,
               "after": ["https://kawasaki-todoroki-park.co.jp/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
         {
           "id": "tokyo-daibutsu-jorenji",
           "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.tokyo-daibutsu.com/",
-              "afterPresent": true,
-              "after": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
-            },
             {
               "path": ["officialWebsite"],
               "beforePresent": true,
@@ -348090,172 +347944,7 @@
               "after": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
             },
             {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.tokyo-daibutsu.com/"],
-              "afterPresent": true,
-              "after": [
-                "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
-              ]
-            },
-            {
-              "path": ["localTransport", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.tokyo-daibutsu.com/"],
-              "afterPresent": true,
-              "after": [
-                "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
-              ]
-            },
-            {
               "path": ["editorial", "sources"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.tokyo-daibutsu.com/",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "description"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.tokyo-daibutsu.com/",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "highlights"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.tokyo-daibutsu.com/",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "notes"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.tokyo-daibutsu.com/",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "openingHours"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.tokyo-daibutsu.com/",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "admission"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.tokyo-daibutsu.com/",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "localTransport"],
-              "beforePresent": true,
-              "before": [
-                {
-                  "type": "official",
-                  "url": "https://www.tokyo-daibutsu.com/",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
-                  "accessedAt": "2026-12-18"
-                }
-              ],
-              "afterPresent": true,
-              "after": [
-                {
-                  "type": "government",
-                  "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp (link reachable; content not verified)",
-                  "accessedAt": "2026-12-20"
-                }
-              ]
-            },
-            {
-              "path": ["editorial", "fieldSources", "coordinates"],
               "beforePresent": true,
               "before": [
                 {
@@ -348330,6 +348019,13 @@
               "after": [
                 "https://visitwakayama.jp/en/attractions/detail_577.html"
               ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -348375,26 +348071,12 @@
                   "accessedAt": "2026-12-20"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.shijou.metro.tokyo.lg.jp/toyosu/"],
-              "afterPresent": true,
-              "after": ["https://www.toyosu-market.or.jp/en/"]
             }
           ]
         },
         {
           "id": "udo-jingu",
           "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.kankou-nichinan.jp/en/spot/udo-jingu/",
-              "afterPresent": true,
-              "after": "https://www.kankou-nichinan.jp/tourisms/209/"
-            },
             {
               "path": ["editorial", "sources"],
               "beforePresent": true,
@@ -348434,13 +348116,6 @@
               "before": "https://www.kankou-nichinan.jp/en/spot/udo-jingu/",
               "afterPresent": true,
               "after": "https://www.kankou-nichinan.jp/tourisms/209/"
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.kankou-nichinan.jp/en/spot/udo-jingu/"],
-              "afterPresent": true,
-              "after": ["https://www.kankou-nichinan.jp/tourisms/209/"]
             }
           ]
         },
@@ -348481,19 +348156,19 @@
               "before": ["https://www.biwako-visitors.jp/spot/detail/109/"],
               "afterPresent": true,
               "after": ["https://www.biwako-visitors.jp/spot/detail/91/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
         {
           "id": "umi-kirara-aquarium",
           "changes": [
-            {
-              "path": ["openingHoursMetadata", "sourceUrl"],
-              "beforePresent": true,
-              "before": "https://www.pearlsea.jp/en/aquarium/",
-              "afterPresent": true,
-              "after": "https://www.umikirara.jp/en/"
-            },
             {
               "path": ["editorial", "sources"],
               "beforePresent": true,
@@ -348578,15 +348253,6 @@
                   "accessedAt": "2026-08-12"
                 }
               ]
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": [
-                "https://www.city.motosu.lg.jp/category/1-4-1-0-0.html"
-              ],
-              "afterPresent": true,
-              "after": ["https://www.city.motosu.lg.jp/0000000256.html"]
             }
           ]
         },
@@ -348606,6 +348272,13 @@
               "before": ["https://www.utsukushi2034.jp/"],
               "afterPresent": true,
               "after": ["https://visitmatsumoto.com/spot/detail_1034.html"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-09-09",
+              "afterPresent": true,
+              "after": "2026-12-20"
             },
             {
               "path": ["editorial", "sources"],
@@ -348656,7 +348329,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-                  "title": "Utsukushigahara Highlands — visitmatsumoto.com (link reachable; content not verified)",
+                  "title": "Utsukushigahara Highlands — visitmatsumoto.com",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -348677,7 +348350,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-                  "title": "Utsukushigahara Highlands — visitmatsumoto.com (link reachable; content not verified)",
+                  "title": "Utsukushigahara Highlands — visitmatsumoto.com",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -348698,7 +348371,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-                  "title": "Utsukushigahara Highlands — visitmatsumoto.com (link reachable; content not verified)",
+                  "title": "Utsukushigahara Highlands — visitmatsumoto.com",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -348719,7 +348392,7 @@
                 {
                   "type": "tourism_board",
                   "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-                  "title": "Utsukushigahara Highlands — visitmatsumoto.com (link reachable; content not verified)",
+                  "title": "Utsukushigahara Highlands — visitmatsumoto.com",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -348729,6 +348402,13 @@
         {
           "id": "yakushima-town",
           "changes": [
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
@@ -348757,21 +348437,16 @@
           "id": "yufu-city",
           "changes": [
             {
-              "path": ["openingHoursMetadata", "sourceUrl"],
+              "path": ["openingHoursMetadata", "verifiedAt"],
               "beforePresent": true,
-              "before": "https://www.japan.travel/en/destinations/kyushu/yufu-city/",
+              "before": "2026-08-05",
               "afterPresent": true,
-              "after": "https://yufuin.gr.jp/"
-            }
-          ]
-        },
-        {
-          "id": "yufuin-onsen-ryokan-district",
-          "changes": [
+              "after": "2026-12-20"
+            },
             {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
-              "before": "https://www.japan.travel/en/destinations/kyushu/yufuin-onsen-ryokan-district/",
+              "before": "https://www.japan.travel/en/destinations/kyushu/yufu-city/",
               "afterPresent": true,
               "after": "https://yufuin.gr.jp/"
             }
@@ -348830,6 +348505,13 @@
               "after": [
                 "https://www.pref.miyagi.jp/soshiki/sizenhogo/kouen-top.html"
               ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -348863,15 +348545,6 @@
               "before": "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html",
               "afterPresent": true,
               "after": "https://www.homyoji.or.jp/kishimojin/"
-            },
-            {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": [
-                "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html"
-              ],
-              "afterPresent": true,
-              "after": ["https://www.homyoji.or.jp/kishimojin/"]
             }
           ]
         }

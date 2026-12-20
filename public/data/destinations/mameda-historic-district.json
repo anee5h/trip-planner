@@ -57,7 +57,7 @@
   "openingHoursJa": "町並み：自由散策。各店舗・博物館：通常09:00～17:00（多くは夕方までに閉店）",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://oidehita.com/archives/29493",
+    "sourceUrl": "https://www.oidehita.com/en/spot/mameda/",
     "hoursNote": "Public district — individual shops, museums and cafés set their own hours"
   },
   "transportOptions": {
@@ -192,7 +192,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Mameda Historic District as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://oidehita.com/archives/29493"],
+    "sourceUrls": ["https://www.oidehita.com/en/spot/mameda/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

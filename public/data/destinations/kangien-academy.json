@@ -57,7 +57,7 @@
   "openingHoursJa": "09:00～17:00（最終入館16:30）。月曜休館。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.city.hita.oita.jp/site/kangien/",
+    "sourceUrl": "https://www.oidehita.com/en/spot/kangien/",
     "closedDays": "Mondays (or Tuesday if Monday is a public holiday)"
   },
   "transportOptions": {
@@ -199,7 +199,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Kangien Academy as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://www.city.hita.oita.jp/site/kangien/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

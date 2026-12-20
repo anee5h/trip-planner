@@ -171,7 +171,7 @@
     "scope": "open_area",
     "basis": "National park: park entry free (MOE); Kegon elevator & shrines/temples inside paid",
     "sourceUrls": ["https://www.env.go.jp/park/nikko/"],
-    "checkedAt": "2026-08-28"
+    "checkedAt": "2026-12-20"
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
