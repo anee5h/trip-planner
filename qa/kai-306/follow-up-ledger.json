@@ -344346,7 +344346,7 @@
           "Fetched every replacement URL on 2026-12-20 (HTTP 200).",
           "For each fact evidence swap, read the page text: paid facts need the recorded price, free facts a free/無料 statement, hours every recorded time. Facts that pass keep the new source, record what was found in the field-source title and carry a 2026-12-20 date. A page that only names the place is not treated as evidence; those facts keep the previous source, URL and date.",
           "Replacement sources on other domains are typed official, government or tourism_board by host.",
-          "Yokohama Landmark Tower Sky Garden: the dead notice URL was removed; the /skygarden/ page itself states the temporary closure and 2028-or-later reopening (read 2026-12-21), so the admission basis cites that page and checkedAt is 2026-12-21."
+          "Yokohama Landmark Tower Sky Garden: the dead notice URL was removed; the /skygarden/ page itself states the temporary closure and 2028-or-later reopening (read 2026-12-20 UTC), so the admission basis cites that page and checkedAt is 2026-12-20."
         ]
       },
       "sources": [
@@ -344717,7 +344717,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "9746238cdfb7cc73f24d0aa2c0f25e62be54c6aa34f04190f99476608a138212",
-      "afterCanonicalSha256": "06228158863abce05ed7b027c3cc3615f6010fbd6ed4e6808b739353d1f9bdd6",
+      "afterCanonicalSha256": "36e2853e715624fb37b2192620872ba5b6775ecb3c30c49bf19819e0010921cb",
       "records": [
         {
           "id": "akagi-shrine",
@@ -345179,13 +345179,6 @@
         {
           "id": "hita-gion-yamahoko-museum",
           "changes": [
-            {
-              "path": ["openingHoursMetadata", "verifiedAt"],
-              "beforePresent": true,
-              "before": "2026-08-05",
-              "afterPresent": true,
-              "after": "2026-12-20"
-            },
             {
               "path": ["editorial", "sources"],
               "beforePresent": true,
@@ -347207,7 +347200,7 @@
               "beforePresent": true,
               "before": "2026-08-29",
               "afterPresent": true,
-              "after": "2026-12-21"
+              "after": "2026-12-20"
             }
           ]
         },
