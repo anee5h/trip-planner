@@ -82,7 +82,7 @@
   "parkingJa": "【駐車場】公式サイトで最新の駐車場情報をご確認ください。",
   "openingHoursJa": "商店街は終日通行可能（店舗により営業時間・定休日が異なります。土日祝は10:00〜18:00を目安）。",
   "businessHours": "Open-air street, accessible anytime; shop hours vary by store (many Sat/Sun/holidays 10:00–18:00; some closed on weekdays)",
-  "officialWebsite": "http://jeans-street.com/",
+  "officialWebsite": "https://jeans-street.com/",
   "content": {
     "en": {
       "name": "Kojima Jeans Street",
@@ -220,7 +220,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Kojima Jeans Street as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["http://jeans-street.com/"],
+    "sourceUrls": ["https://jeans-street.com/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

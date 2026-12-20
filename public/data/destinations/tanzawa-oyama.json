@@ -44,7 +44,7 @@
     "attribution": "Pyzhou, CC BY-SA 3.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanzawa_Mountains_2011-12-30.jpg"
   },
-  "officialWebsite": "http://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html",
+  "officialWebsite": "https://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html",
   "businessHours": "Open access (park; facility hours vary by season and area)",
   "openingHoursJa": "公園は基本的に自由に訪れられます（施設により季節・時間が異なります）",
   "municipalityId": "Kanagawa:hadano",
@@ -147,7 +147,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Tanzawa-Oyama Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": [
-      "http://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html"
+      "https://www.pref.kanagawa.jp/docs/f4y/02yama/about_tanzawa.html"
     ],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12

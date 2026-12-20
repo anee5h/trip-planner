@@ -46,7 +46,7 @@
   "openingHoursJa": "10:00〜17:00。月曜休館（祝日の場合は開館）、12月29日〜1月2日休館。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-18",
-    "sourceUrl": "http://www.kunio-kobayashi.com/"
+    "sourceUrl": "https://www.kunio-kobayashi.com/"
   },
   "content": {
     "en": {
@@ -76,7 +76,7 @@
       "openingHours": "10:00〜17:00。月曜休館（祝日の場合は開館）、12月29日〜1月2日休館。"
     }
   },
-  "officialWebsite": "http://www.kunio-kobayashi.com/",
+  "officialWebsite": "https://www.kunio-kobayashi.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shunkaen_Bonsai_Museum.JPG/1280px-Shunkaen_Bonsai_Museum.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shunkaen_Bonsai_Museum.JPG/1280px-Shunkaen_Bonsai_Museum.JPG",
@@ -180,7 +180,7 @@
     },
     "scope": "general_entry",
     "basis": "Official visitor page lists admission at ¥2,000; junior high school students and younger are free with a guardian; experiences and special tours are separate and advance-booking.",
-    "sourceUrls": ["http://www.kunio-kobayashi.com/"],
+    "sourceUrls": ["https://www.kunio-kobayashi.com/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12
   },

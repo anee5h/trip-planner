@@ -35,7 +35,7 @@
   "relationships": {
     "parentDestinationId": "kawasaki-city"
   },
-  "officialWebsite": "http://fujiko-museum.com",
+  "officialWebsite": "https://fujiko-museum.com",
   "officialWebsiteRequirement": "recommended",
   "categories": ["Museum"],
   "tags": ["Museum", "Kawasaki City"],

@@ -24,7 +24,7 @@
   "relationships": {
     "parentDestinationId": "sapporo-city"
   },
-  "officialWebsite": "http://www.dokyoi.pref.hokkaido.lg.jp/hk/knb/",
+  "officialWebsite": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/knb/",
   "officialWebsiteRequirement": "recommended",
   "categories": ["Museum"],
   "tags": ["Museum", "Sapporo City"],

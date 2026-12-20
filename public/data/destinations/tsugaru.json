@@ -46,7 +46,7 @@
     "attribution": "Indiana jo, CC BY-SA 4.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coast_of_Tsugaru_Quasi-National_Park_in_Fukaura_01.jpg"
   },
-  "officialWebsite": "http://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html",
+  "officialWebsite": "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html",
   "businessHours": "Open access (park; facility hours vary by season and area)",
   "openingHoursJa": "公園は基本的に自由に訪れられます（施設により季節・時間が異なります）",
   "municipalityId": "Aomori:sotogahama",
@@ -171,7 +171,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Tsugaru Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": [
-      "http://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html"
+      "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/tsugaru/index.html"
     ],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12

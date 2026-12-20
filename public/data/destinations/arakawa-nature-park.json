@@ -42,7 +42,7 @@
   "openingHoursJa": "公園は毎日開園。スポーツ施設は別途の利用時間があります。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-18",
-    "sourceUrl": "http://arakawasizen-koen.com/"
+    "sourceUrl": "https://arakawasizen-koen.com/"
   },
   "content": {
     "en": {
@@ -72,7 +72,7 @@
       "openingHours": "公園は毎日開園。スポーツ施設は別途の利用時間があります。"
     }
   },
-  "officialWebsite": "http://arakawasizen-koen.com/",
+  "officialWebsite": "https://arakawasizen-koen.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Arakawa_Nature_Park.JPG/1280px-Arakawa_Nature_Park.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Arakawa_Nature_Park.JPG/1280px-Arakawa_Nature_Park.JPG",
@@ -176,7 +176,7 @@
     },
     "scope": "general_entry",
     "basis": "FREE_ENTRY: Arakawa City presents Arakawa Nature Park as a free public park with no admission fee.",
-    "sourceUrls": ["http://arakawasizen-koen.com/"],
+    "sourceUrls": ["https://arakawasizen-koen.com/"],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12
   },

@@ -34,7 +34,7 @@
   "relationships": {
     "parentDestinationId": "kamakura-city"
   },
-  "officialWebsite": "http://www.kamakura-komachi.com/",
+  "officialWebsite": "https://www.kamakura-komachi.com/",
   "officialWebsiteRequirement": "none",
   "categories": ["Food"],
   "tags": ["Food", "Kamakura City"],
@@ -204,7 +204,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Komachi Street as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["http://www.kamakura-komachi.com/"],
+    "sourceUrls": ["https://www.kamakura-komachi.com/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

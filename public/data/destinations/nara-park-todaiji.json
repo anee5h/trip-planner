@@ -87,7 +87,7 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "http://www.todaiji.or.jp/",
+  "officialWebsite": "https://www.todaiji.or.jp/",
   "businessHours": "09:00 - 17:00 (Daily)",
   "editorial": {
     "rating": 4.8,
@@ -193,7 +193,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Historic Nara (Todai-ji Great Buddha) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["http://www.todaiji.or.jp/"],
+    "sourceUrls": ["https://www.todaiji.or.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

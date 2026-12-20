@@ -52,7 +52,7 @@
     "attribution": "1467jp, CC BY-SA 3.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nemurohanto_chashiatogun_onnemotochashi.jpg"
   },
-  "officialWebsite": "http://www.nemuro-kankou.com/",
+  "officialWebsite": "https://www.nemuro-kankou.com/",
   "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
   "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
   "municipalityId": "Hokkaido:nemuro",
@@ -184,7 +184,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Nemuro Peninsula Chashi Sites as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["http://www.nemuro-kankou.com/"],
+    "sourceUrls": ["https://www.nemuro-kankou.com/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

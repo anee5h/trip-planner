@@ -39,7 +39,7 @@
   "relationships": {
     "parentDestinationId": "shinjuku-city"
   },
-  "officialWebsite": "http://shinjuku-omoide.com/",
+  "officialWebsite": "https://shinjuku-omoide.com/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Shinjuku City"],
@@ -214,7 +214,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Omoide Yokocho as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["http://shinjuku-omoide.com/"],
+    "sourceUrls": ["https://shinjuku-omoide.com/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

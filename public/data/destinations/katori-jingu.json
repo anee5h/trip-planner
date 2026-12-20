@@ -32,7 +32,7 @@
   "kind": "shrine",
   "role": "standalone",
   "placeType": "destination",
-  "officialWebsite": "http://www.katori-jingu.or.jp/",
+  "officialWebsite": "https://www.katori-jingu.or.jp/",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Narita City"],
@@ -208,7 +208,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity is the open worship grounds of Katori Jingu; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-    "sourceUrls": ["http://www.katori-jingu.or.jp/"],
+    "sourceUrls": ["https://www.katori-jingu.or.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "osaka-city"
   },
-  "officialWebsite": "http://www.nmao.go.jp",
+  "officialWebsite": "https://www.nmao.go.jp",
   "officialWebsiteRequirement": "recommended",
   "categories": ["Museum"],
   "tags": ["Museum", "Osaka City"],

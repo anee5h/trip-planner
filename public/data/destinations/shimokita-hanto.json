@@ -42,7 +42,7 @@
     "attribution": "No machine-readable author provided. Geomr~commonswiki assumed (based on copyright claims), CC BY-SA 3.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotokegaura_aomori_prefecture_2006-10-08.jpg"
   },
-  "officialWebsite": "http://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html",
+  "officialWebsite": "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html",
   "businessHours": "Open access (park; facility hours vary by season and area)",
   "openingHoursJa": "公園は基本的に自由に訪れられます（施設により季節・時間が異なります）",
   "municipalityId": "Aomori:mutsu",
@@ -189,7 +189,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Shimokita Hanto Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": [
-      "http://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html"
+      "https://www.shirakami-visitor.jp/aomoris-nature-parks/park/shimokita/index.html"
     ],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12

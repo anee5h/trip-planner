@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "kyoto-city"
   },
-  "officialWebsite": "http://www.kyohaku.go.jp/",
+  "officialWebsite": "https://www.kyohaku.go.jp/",
   "officialWebsiteRequirement": "recommended",
   "categories": ["Museum"],
   "tags": ["Museum", "Kyoto City"],

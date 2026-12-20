@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "kyoto-city"
   },
-  "officialWebsite": "http://www.nanzen.net/keidai_nanzenin.html",
+  "officialWebsite": "https://www.nanzen.net/keidai_nanzenin.html",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Kyoto City"],
@@ -208,7 +208,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity is the open worship grounds of Nanzen-ji; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-    "sourceUrls": ["http://www.nanzen.net/keidai_nanzenin.html"],
+    "sourceUrls": ["https://www.nanzen.net/keidai_nanzenin.html"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

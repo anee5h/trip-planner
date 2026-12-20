@@ -22,7 +22,7 @@
     "lat": 34.8889,
     "lng": 134.6569
   },
-  "officialWebsite": "http://www.shosha.or.jp/",
+  "officialWebsite": "https://www.shosha.or.jp/",
   "rating": 4.8,
   "editorial": {
     "rating": 4.8,
@@ -154,7 +154,7 @@
     "scope": "whole_area",
     "basis": "Official temple press release: mountain admission donation raised to ¥800 (junior-high+) from 2026-03-19; fixed.",
     "sourceUrls": [
-      "http://www.shosha.or.jp/press.cgi?press_id=260218_1771922553"
+      "https://www.shosha.or.jp/press.cgi?press_id=260218_1771922553"
     ],
     "checkedAt": "2026-08-27",
     "reviewIntervalMonths": 12

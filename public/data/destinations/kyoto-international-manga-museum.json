@@ -25,7 +25,7 @@
   "relationships": {
     "parentDestinationId": "kyoto-city"
   },
-  "officialWebsite": "http://www.kyotomm.com/",
+  "officialWebsite": "https://www.kyotomm.com/",
   "officialWebsiteRequirement": "recommended",
   "categories": ["Museum"],
   "tags": ["Museum", "Kyoto City"],
