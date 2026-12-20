@@ -34,10 +34,10 @@
   ],
   "notes": "The museum opened in 1971.",
   "notesJa": "埼玉県立歴史と民俗の博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "15 spaces shared with Omiya Park (public transit recommended due to congestion; advance notice needed for chartered buses).",
+  "parkingJa": "駐車場あり（大宮公園との共用15台）。周辺含め混雑するため公共交通機関の利用推奨（団体バスは要事前連絡）。",
+  "openingHours": "9:00–16:30 (last admission 16:00); July 1–Aug 31: 9:00–17:00 (last admission 16:30). Closed Mondays (except national holidays, substitute holidays, Golden Week, and Saitama Citizens' Day Nov 14), Dec 29–Jan 1, and occasional temporary closures.",
+  "openingHoursJa": "9:00～16:30（観覧受付は16:00まで）、7/1～8/31は9:00～17:00（観覧受付は16:30まで）。休館日：月曜（祝日・振替休日、GW中、県民の日を除く）、12/29～1/1、その他臨時休館あり",
   "content": {
     "en": {
       "name": "Saitama Prefectural Museum of History and Folklore",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "The museum opened in 1971.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Walk-in admission available for individual visitors (school/group fee-exemption applications due 10 days prior).",
+      "parking": "15 spaces shared with Omiya Park (public transit recommended due to congestion; advance notice needed for chartered buses).",
+      "openingHours": "9:00–16:30 (last admission 16:00); July 1–Aug 31: 9:00–17:00 (last admission 16:30). Closed Mondays (except national holidays, substitute holidays, Golden Week, and Saitama Citizens' Day Nov 14), Dec 29–Jan 1, and occasional temporary closures."
     },
     "ja": {
       "name": "埼玉県立歴史と民俗の博物館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "埼玉県立歴史と民俗の博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人は予約不要で当日入館可（学校教育課程等の減免申請は見学予定日の10日前まで）。",
+      "parking": "駐車場あり（大宮公園との共用15台）。周辺含め混雑するため公共交通機関の利用推奨（団体バスは要事前連絡）。",
+      "openingHours": "9:00～16:30（観覧受付は16:00まで）、7/1～8/31は9:00～17:00（観覧受付は16:30まで）。休館日：月曜（祝日・振替休日、GW中、県民の日を除く）、12/29～1/1、その他臨時休館あり"
     }
   },
   "officialWebsite": "https://saitama-rekimin.spec.ed.jp/",
@@ -132,16 +132,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 300,
+      "max": 300
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official museum hours/fees page lists permanent exhibition general adult admission (常設展 一般) ¥300 (high school/university students ¥150; junior high and under and disability cardholders + 1 caregiver free; feature exhibitions ¥400 and special exhibitions ¥600 include permanent exhibition).",
+    "sourceUrls": [
+      "https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +165,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Saitama Prefectural Museum of History and Folklore in Saitama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +186,12 @@
         "url": "https://en.wikipedia.org/wiki/Saitama_Prefectural_Museum_of_History_and_Folklore",
         "title": "English Wikipedia: Saitama Prefectural Museum of History and Folklore",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou",
+        "title": "Saitama Prefectural Museum of History and Folklore official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +258,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://saitama-rekimin.spec.ed.jp/",
-          "title": "Saitama Prefectural Museum of History and Folklore official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou",
+          "title": "Saitama Prefectural Museum of History and Folklore official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +296,14 @@
           "title": "English Wikipedia: Saitama Prefectural Museum of History and Folklore",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou",
+          "title": "Saitama Prefectural Museum of History and Folklore official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +318,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou"
+  },
+  "reservation": "Walk-in admission available for individual visitors (school/group fee-exemption applications due 10 days prior).",
+  "reservationJa": "個人は予約不要で当日入館可（学校教育課程等の減免申請は見学予定日の10日前まで）。"
 }

@@ -33,10 +33,8 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Akayama Castle Ruins before planning a visit.",
   "notesJa": "赤山城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHours": "Outdoor historic site; no fixed gate hours listed on the official Cultural Properties Center page",
+  "openingHoursJa": "屋外史跡（公式文化財センターページに開園・閉園時間の記載なし）",
   "content": {
     "en": {
       "name": "Akayama Castle Ruins",
@@ -47,9 +45,7 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Akayama Castle Ruins before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "openingHours": "Outdoor historic site; no fixed gate hours listed on the official Cultural Properties Center page"
     },
     "ja": {
       "name": "赤山城",
@@ -60,12 +56,10 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "赤山城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "openingHours": "屋外史跡（公式文化財センターページに開園・閉園時間の記載なし）"
     }
   },
-  "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+  "officialWebsite": "https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ruins_of_Akayama_Castle_01.JPG/1280px-Ruins_of_Akayama_Castle_01.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ruins_of_Akayama_Castle_01.JPG/1280px-Ruins_of_Akayama_Castle_01.JPG",
@@ -131,16 +125,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "open_area",
+    "basis": "Prefectural historic site ruins (赤山城跡 / 赤山陣屋敷址) documented on the official Kawaguchi City Cultural Properties Center page; outdoor remains with no admission gate or entry fee listed.",
+    "sourceUrls": [
+      "https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html",
+      "https://www.city.kawaguchi.lg.jp/soshiki/04010/040/42165.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Akayama Castle Ruins in Kawaguchi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +173,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%B1%B1%E5%9F%8E",
         "title": "Japanese Wikipedia: 赤山城",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html",
+        "title": "Akayama Castle Ruins official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.kawaguchi.lg.jp/soshiki/04010/040/42165.html",
+        "title": "Akayama Castle Ruins official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +233,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kawaguchi.lg.jp/",
-          "title": "Akayama Castle Ruins official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html",
+          "title": "Akayama Castle Ruins official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +259,20 @@
           "title": "Japanese Wikipedia: 赤山城",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html",
+          "title": "Akayama Castle Ruins official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.kawaguchi.lg.jp/soshiki/04010/040/42165.html",
+          "title": "Akayama Castle Ruins official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +287,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html"
   }
 }

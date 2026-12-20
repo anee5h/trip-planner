@@ -1100,7 +1100,13 @@ export function TripCostBreakdownWidget({
               {isFreeAdmission && (
                 <Badge className="bg-emerald-700 text-white font-bold px-3 py-1 text-xs shadow-sm">
                   <CheckCircle2 className="w-3.5 h-3.5 mr-1 inline" />
-                  {locale === "ja" ? "入場無料" : "Free Admission"}
+                  {!planCostBreakdown &&
+                  destination.kind === "museum" &&
+                  destination.admission?.scope === "general_entry"
+                    ? t("destination.heroFacts.generalFree")
+                    : locale === "ja"
+                      ? "入場無料"
+                      : "Free Admission"}
                 </Badge>
               )}
             </div>

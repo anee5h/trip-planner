@@ -153,15 +153,24 @@ describe("KAI-563 city coverage PR 2", () => {
       expect(p.role, id).toBe("poi");
       expect(p.status, id).toBe("published");
       expect(p.addedAt, id).toBe("2026-12-19");
-      expect(p.officialWebsite, id).toMatch(/^https?:\/\//);
+      expect(p.officialWebsite, id).toMatch(/^https:\/\//);
       expect(p.officialWebsite, id).not.toContain("wikipedia.org");
-      expect(p.admission, id).toMatchObject({
-        state: "unavailable",
-        provenance: "none",
-        reasonCode: "source_missing",
-        cost: { kind: "unavailable", reason: "source_missing" },
-      });
-      expect(p.editorial?.fieldSources?.admission, id).toBeUndefined();
+      expect(p.openingHours, id).not.toContain(
+        "See the official website for current opening hours",
+      );
+      expect(p.openingHoursMetadata?.sourceUrl, id).toMatch(/^https:\/\//);
+      expect(p.openingHoursMetadata?.verifiedAt, id).toBe("2026-12-20");
+      expect(p.admission?.reasonCode, id).not.toBe("source_missing");
+      if (p.admission?.state === "unavailable") {
+        expect(p.admission.reasonCode, id).toBe("temporarily_closed");
+        expect(p.recommendationEligible, id).toBe(false);
+      } else {
+        expect(p.admission?.provenance, id).toBe("verified_source");
+      }
+      expect(p.admission?.sourceUrls?.length, id).toBeGreaterThan(0);
+      expect(p.editorial?.fieldSources?.admission?.length, id).toBeGreaterThan(
+        0,
+      );
       expect(p.ratings, id).toBeUndefined();
       expect(p.ratingMetadata, id).toBeUndefined();
       expect(p.ratingsSchemaVersion, id).toBeUndefined();

@@ -1275,12 +1275,6 @@ for (const [ticket, id, name, description] of [
   ],
   [
     "KAI-563",
-    "chigasaki-city-museum-of-art",
-    "Chigasaki City Museum of Art",
-    /Chigasaki City Museum of Art is a museum in Chigasaki City/,
-  ],
-  [
-    "KAI-563",
     "yokosuka-museum-of-art",
     "Yokosuka Museum of Art",
     /opened in Kannonzaki Park/,
@@ -1457,6 +1451,10 @@ for (const [ticket, id, name, description] of [
       await card.click();
       await expect(page.getByRole("heading", { level: 1 })).toContainText(name);
       await expect(page.getByText(description).first()).toBeVisible();
+      if (id === "sagamihara-city-museum")
+        await expect(
+          page.getByText("General entry free", { exact: true }).first(),
+        ).toBeVisible();
 
       const save = page.getByRole("button", { name: "Save", exact: true });
       await save.click();
@@ -1497,5 +1495,17 @@ test("KAI-562 Omori Shell Mounds stays out of search during renovation", async (
   await expect(page.locator("main input").first()).toHaveValue("Omori");
   await expect(
     page.locator('main a[href="/destinations/omori-shell-mounds"]'),
+  ).toHaveCount(0);
+});
+
+test("KAI-563 Chigasaki search excludes the art museum under renovation", async ({
+  page,
+}) => {
+  await page.goto("/destinations?q=Chigasaki");
+  await expect(
+    page.locator('main a[href="/destinations/chigasaki-city-museum"]').first(),
+  ).toBeVisible();
+  await expect(
+    page.locator('main a[href="/destinations/chigasaki-city-museum-of-art"]'),
   ).toHaveCount(0);
 });

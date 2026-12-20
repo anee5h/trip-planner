@@ -34,10 +34,10 @@
   ],
   "notes": "The museum has an extensive geology section, and focuses on the flora and fauna of Kanagawa prefecture.",
   "notesJa": "」を目的に神奈川県が設置・運営を行っている。 館長は田中徳久。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking for 110 passenger cars (incl. 4 accessible spaces). Entry 08:50–16:00, exit 09:00–16:40. Often fills on weekends and holidays; public transit is recommended.",
+  "parkingJa": "無料駐車場110台（うち福祉車両4台）。入庫8:50〜16:00、出庫9:00〜16:40。土日祝や雨天時は満車になりやすいため公共交通機関を推奨。",
+  "openingHours": "09:00–16:30 (last admission 16:00); closed Mondays (or next weekday if a holiday), 2nd Tuesday monthly except Aug, Tuesdays in Dec–Feb, days after holidays (except Sat/Sun/holidays), New Year period, and fumigation periods.",
+  "openingHoursJa": "9:00〜16:30（入館16:00まで）。休館日：月曜日（祝日の場合は翌平日）、館内整備日（8月を除く原則第2火曜日、12月〜2月の火曜日）、祝日の翌日（土日祝を除く）、年末年始、燻蒸期間。",
   "content": {
     "en": {
       "name": "Kanagawa Prefectural Museum of Natural History",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "The museum has an extensive geology section, and focuses on the flora and fauna of Kanagawa prefecture.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; groups of 20 or more by prior arrangement.",
+      "parking": "Free parking for 110 passenger cars (incl. 4 accessible spaces). Entry 08:50–16:00, exit 09:00–16:40. Often fills on weekends and holidays; public transit is recommended.",
+      "openingHours": "09:00–16:30 (last admission 16:00); closed Mondays (or next weekday if a holiday), 2nd Tuesday monthly except Aug, Tuesdays in Dec–Feb, days after holidays (except Sat/Sun/holidays), New Year period, and fumigation periods."
     },
     "ja": {
       "name": "神奈川県立生命の星・地球博物館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "」を目的に神奈川県が設置・運営を行っている。 館長は田中徳久。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人利用は予約不要。20名以上の団体は事前申込制。",
+      "parking": "無料駐車場110台（うち福祉車両4台）。入庫8:50〜16:00、出庫9:00〜16:40。土日祝や雨天時は満車になりやすいため公共交通機関を推奨。",
+      "openingHours": "9:00〜16:30（入館16:00まで）。休館日：月曜日（祝日の場合は翌平日）、館内整備日（8月を除く原則第2火曜日、12月〜2月の火曜日）、祝日の翌日（土日祝を除く）、年末年始、燻蒸期間。"
     }
   },
   "officialWebsite": "https://nh.kanagawa-museum.jp/",
@@ -132,16 +132,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 520,
+      "max": 520
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Permanent exhibition ¥520 for adults aged 20–64 (non-student); ¥300 for ages 15–19/students; ¥100 for high school/65+; junior high and under free. Special exhibitions are charged separately.",
+    "sourceUrls": ["https://nh.kanagawa-museum.jp/visit/information.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Kanagawa Prefectural Museum of Natural History in Odawara City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -178,6 +179,12 @@
         "url": "https://en.wikipedia.org/wiki/Kanagawa_Prefectural_Museum_of_Natural_History",
         "title": "English Wikipedia: Kanagawa Prefectural Museum of Natural History",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://nh.kanagawa-museum.jp/visit/information.html",
+        "title": "Kanagawa Prefectural Museum of Natural History official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -244,9 +251,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://nh.kanagawa-museum.jp/",
-          "title": "Kanagawa Prefectural Museum of Natural History official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://nh.kanagawa-museum.jp/visit/information.html",
+          "title": "Kanagawa Prefectural Museum of Natural History official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -282,6 +289,14 @@
           "title": "English Wikipedia: Kanagawa Prefectural Museum of Natural History",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://nh.kanagawa-museum.jp/visit/information.html",
+          "title": "Kanagawa Prefectural Museum of Natural History official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -296,5 +311,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://nh.kanagawa-museum.jp/visit/information.html"
+  },
+  "reservation": "Not required for individual visits; groups of 20 or more by prior arrangement.",
+  "reservationJa": "個人利用は予約不要。20名以上の団体は事前申込制。"
 }

@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sagamihara Hikawa Shrine before planning a visit.",
   "notesJa": "氷川神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Limited parking available (~10 spaces including precinct and overflow). Closed during Hatsumode (early January; use nearby paid lots); do not park at adjacent commercial facilities",
+  "parkingJa": "駐車場あり（境内・臨時含め約10台）。初詣期間（1月初旬）は境内駐車場閉鎖のため近隣有料駐車場を利用（隣接商業施設への無断駐車厳禁）",
+  "openingHours": "Grounds 5:00–22:00 (please be considerate in residential area during early morning/night); shrine office (goshuin/prayers) 10:00–16:00 (hours may vary seasonally)",
+  "openingHoursJa": "開門時間 5:00～22:00（住宅街のため早朝・夜間の参拝は要配慮）、社務所受付 10:00～16:00（時期により変動あり）",
   "content": {
     "en": {
       "name": "Sagamihara Hikawa Shrine",
@@ -47,9 +47,8 @@
         "Check the official website for seasonal events"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sagamihara Hikawa Shrine before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Limited parking available (~10 spaces including precinct and overflow). Closed during Hatsumode (early January; use nearby paid lots); do not park at adjacent commercial facilities",
+      "openingHours": "Grounds 5:00–22:00 (please be considerate in residential area during early morning/night); shrine office (goshuin/prayers) 10:00–16:00 (hours may vary seasonally)"
     },
     "ja": {
       "name": "氷川神社",
@@ -60,12 +59,11 @@
         "公式サイトで季節の行事を確認"
       ],
       "notes": "氷川神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "駐車場あり（境内・臨時含め約10台）。初詣期間（1月初旬）は境内駐車場閉鎖のため近隣有料駐車場を利用（隣接商業施設への無断駐車厳禁）",
+      "openingHours": "開門時間 5:00～22:00（住宅街のため早朝・夜間の参拝は要配慮）、社務所受付 10:00～16:00（時期により変動あり）"
     }
   },
-  "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+  "officialWebsite": "https://www.hikawa-jinjya.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Torii_hikawa-shrine_Sagamihara.jpg/1280px-Torii_hikawa-shrine_Sagamihara.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Torii_hikawa-shrine_Sagamihara.jpg/1280px-Torii_hikawa-shrine_Sagamihara.jpg",
@@ -131,16 +129,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
-    "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "general_entry",
+    "basis": "FREE_ENTRY: General shrine worship and grounds entry are free; optional prayers (kitō) and goshuin/amulets have separate fees.",
+    "sourceUrls": ["https://www.hikawa-jinjya.com/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Sagamihara Hikawa Shrine in Sagamihara City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +175,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E5%B7%9D%E7%A5%9E%E7%A4%BE_(%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82)",
         "title": "Japanese Wikipedia: 氷川神社 (相模原市)",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hikawa-jinjya.com/",
+        "title": "Sagamihara Hikawa Shrine official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +229,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.sagamihara.kanagawa.jp/",
-          "title": "Sagamihara Hikawa Shrine official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.hikawa-jinjya.com/",
+          "title": "Sagamihara Hikawa Shrine official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +255,14 @@
           "title": "Japanese Wikipedia: 氷川神社 (相模原市)",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.hikawa-jinjya.com/",
+          "title": "Sagamihara Hikawa Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +277,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.hikawa-jinjya.com/"
   }
 }

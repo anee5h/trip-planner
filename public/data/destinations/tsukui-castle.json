@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsukui Castle Ruins before planning a visit.",
   "notesJa": "津久井城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking available at three areas (Mizu no Enchi, Hana no Enchi Lots 1 & 2, Negoya Area / Park Center). Open 8:00–19:00 (gates close at 19:00)",
+  "parkingJa": "無料駐車場あり（水の苑地、花の苑地第1・第2、根小屋地区パークセンター）。利用時間 8:00～19:00（19:00閉門）",
+  "openingHours": "Daytime park grounds and castle ruins access; parking lots open 8:00–19:00 (gates close at 19:00); Park Center open 8:30–17:00",
+  "openingHoursJa": "園内・城跡散策は日中利用可（駐車場は8:00～19:00・19:00閉門、パークセンターは8:30～17:00）",
   "content": {
     "en": {
       "name": "Tsukui Castle Ruins",
@@ -47,9 +47,8 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsukui Castle Ruins before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Free parking available at three areas (Mizu no Enchi, Hana no Enchi Lots 1 & 2, Negoya Area / Park Center). Open 8:00–19:00 (gates close at 19:00)",
+      "openingHours": "Daytime park grounds and castle ruins access; parking lots open 8:00–19:00 (gates close at 19:00); Park Center open 8:30–17:00"
     },
     "ja": {
       "name": "津久井城",
@@ -60,12 +59,11 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "津久井城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "無料駐車場あり（水の苑地、花の苑地第1・第2、根小屋地区パークセンター）。利用時間 8:00～19:00（19:00閉門）",
+      "openingHours": "園内・城跡散策は日中利用可（駐車場は8:00～19:00・19:00閉門、パークセンターは8:30～17:00）"
     }
   },
-  "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+  "officialWebsite": "https://www.kanagawa-park.or.jp/tsukuikoshiroyama/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tsukui-shiroyama.JPG/1280px-Tsukui-shiroyama.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tsukui-shiroyama.JPG/1280px-Tsukui-shiroyama.JPG",
@@ -131,16 +129,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "open_area",
+    "basis": "Official Kanagawa Park Association page covers Prefectural Tsukuiko Shiroyama Park (Tsukui Castle ruins), where park grounds and castle ruins trail access are free open areas.",
+    "sourceUrls": ["https://www.kanagawa-park.or.jp/tsukuikoshiroyama/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +159,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Tsukui Castle Ruins in Sagamihara City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +174,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E4%B9%85%E4%BA%95%E5%9F%8E",
         "title": "Japanese Wikipedia: 津久井城",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kanagawa-park.or.jp/tsukuikoshiroyama/",
+        "title": "Tsukui Castle Ruins official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +228,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.sagamihara.kanagawa.jp/",
-          "title": "Tsukui Castle Ruins official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.kanagawa-park.or.jp/tsukuikoshiroyama/",
+          "title": "Tsukui Castle Ruins official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +254,14 @@
           "title": "Japanese Wikipedia: 津久井城",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kanagawa-park.or.jp/tsukuikoshiroyama/",
+          "title": "Tsukui Castle Ruins official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +276,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kanagawa-park.or.jp/tsukuikoshiroyama/"
   }
 }

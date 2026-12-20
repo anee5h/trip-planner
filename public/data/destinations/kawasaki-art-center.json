@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawasaki Art Center before planning a visit.",
   "notesJa": "川崎市アートセンターの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No general visitor parking (use public transit; 3-min walk from Shin-Yurigaoka Station North Exit). 1 accessible parking space available by prior reservation; free bicycle parking (50 spaces)",
+  "parkingJa": "一般駐車場なし（新百合ヶ丘駅北口より徒歩約3分・公共交通機関を推奨）。障がい者用駐車場1台のみあり（要事前予約）。無料駐輪場あり（50台）",
+  "openingHours": "Reception 9:00–19:30 (facility/screening hours vary by program); closed 2nd Monday (or next weekday if holiday) and Dec 29–Jan 3. Arterio Cinema generally dark on Mondays and final Sunday screening",
+  "openingHoursJa": "受付時間 9:00～19:30（施設・上映時間はプログラムにより異なる）。休館日：原則毎月第2月曜（祝日の場合は翌平日）・年末年始（12/29～1/3）。アルテリオ映像館は原則日曜最終回および月曜休映",
   "content": {
     "en": {
       "name": "Kawasaki Art Center",
@@ -48,9 +48,8 @@
         "Check the official website for current programs"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawasaki Art Center before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No general visitor parking (use public transit; 3-min walk from Shin-Yurigaoka Station North Exit). 1 accessible parking space available by prior reservation; free bicycle parking (50 spaces)",
+      "openingHours": "Reception 9:00–19:30 (facility/screening hours vary by program); closed 2nd Monday (or next weekday if holiday) and Dec 29–Jan 3. Arterio Cinema generally dark on Mondays and final Sunday screening"
     },
     "ja": {
       "name": "川崎市アートセンター",
@@ -61,12 +60,11 @@
         "公式サイトで最新プログラムを確認"
       ],
       "notes": "川崎市アートセンターの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "一般駐車場なし（新百合ヶ丘駅北口より徒歩約3分・公共交通機関を推奨）。障がい者用駐車場1台のみあり（要事前予約）。無料駐輪場あり（50台）",
+      "openingHours": "受付時間 9:00～19:30（施設・上映時間はプログラムにより異なる）。休館日：原則毎月第2月曜（祝日の場合は翌平日）・年末年始（12/29～1/3）。アルテリオ映像館は原則日曜最終回および月曜休映"
     }
   },
-  "officialWebsite": "http://kawasaki-ac.jp",
+  "officialWebsite": "https://kawasaki-ac.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kawasaki_Art_Center.JPG/1280px-Kawasaki_Art_Center.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kawasaki_Art_Center.JPG/1280px-Kawasaki_Art_Center.JPG",
@@ -132,16 +130,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Theater and cinema ticket prices vary by performance, screening, and program.",
+    "sourceUrls": ["https://kawasaki-ac.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Kawasaki Art Center in Kawasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +175,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82%E3%82%A2%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
         "title": "Japanese Wikipedia: 川崎市アートセンター",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://kawasaki-ac.jp/",
+        "title": "Kawasaki Art Center official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +229,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://kawasaki-ac.jp",
-          "title": "Kawasaki Art Center official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://kawasaki-ac.jp/",
+          "title": "Kawasaki Art Center official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +255,14 @@
           "title": "Japanese Wikipedia: 川崎市アートセンター",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://kawasaki-ac.jp/",
+          "title": "Kawasaki Art Center official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +277,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://kawasaki-ac.jp/"
   }
 }

@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yumemigasaki Zoological Park before planning a visit.",
   "notesJa": "夢見ヶ崎動物公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking available (~19 spaces including accessible stalls), open 9:00–16:30 (locked at 16:30). Very limited and fills quickly on weekends/holidays; public transit or nearby paid lots recommended",
+  "parkingJa": "無料駐車場あり（約19台・障がい者用あり）、9:00～16:30（16:30施錠）。台数が少なく休日は満車になりやすいため、公共交通機関または近隣有料駐車場の利用を推奨",
+  "openingHours": "9:00–16:00 (open daily, no scheduled closing days)",
+  "openingHoursJa": "9:00～16:00（年中無休）",
   "content": {
     "en": {
       "name": "Yumemigasaki Zoological Park",
@@ -47,9 +47,8 @@
         "Check the official website for hours and admission"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yumemigasaki Zoological Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Free parking available (~19 spaces including accessible stalls), open 9:00–16:30 (locked at 16:30). Very limited and fills quickly on weekends/holidays; public transit or nearby paid lots recommended",
+      "openingHours": "9:00–16:00 (open daily, no scheduled closing days)"
     },
     "ja": {
       "name": "夢見ヶ崎動物公園",
@@ -60,9 +59,8 @@
         "公式サイトで開園時間・料金を確認"
       ],
       "notes": "夢見ヶ崎動物公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "無料駐車場あり（約19台・障がい者用あり）、9:00～16:30（16:30施錠）。台数が少なく休日は満車になりやすいため、公共交通機関または近隣有料駐車場の利用を推奨",
+      "openingHours": "9:00～16:00（年中無休）"
     }
   },
   "officialWebsite": "https://www.yumemizoo.com/",
@@ -131,16 +129,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "FREE_ENTRY: Official Yumemigasaki Zoological Park and Kawasaki City pages state admission is free (入園料無料).",
+    "sourceUrls": ["https://www.yumemizoo.com/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Yumemigasaki Zoological Park in Kawasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -225,8 +224,8 @@
         {
           "type": "official",
           "url": "https://www.yumemizoo.com/",
-          "title": "Yumemigasaki Zoological Park official information",
-          "accessedAt": "2026-12-19"
+          "title": "Yumemigasaki Zoological Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +249,14 @@
           "title": "Japanese Wikipedia: 夢見ヶ崎動物公園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.yumemizoo.com/",
+          "title": "Yumemigasaki Zoological Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +271,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.yumemizoo.com/"
   }
 }

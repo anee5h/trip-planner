@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Seibuen Yuenchi before planning a visit.",
   "notesJa": "西武鉄道が所有し、グループ会社の西武レクリエーションが運営していたが、2020年（令和2年）10月1日から2023年（令和5年）3月31日までとしまえんを運営していた株式会社豊島園が商号を「株式会社西武園ゆうえんち」と変更して運営を引き継ぎ、2023年（令和5年）4月1日以降は、土地建物の所有を株式会社西武リアルティソリューションズ（現在の株式会社西武不動産）に移管したうえで、同社から運営の委託を受ける形で運営主体が株式会社横浜八景島に変更された。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking (standard car ¥1,800, large bus/vehicle ¥2,500, motorcycle ¥500, bicycle ¥100; pre-payment required; left-turn entry only)",
+  "parkingJa": "有料駐車場あり（普通車1,800円、大型バス・大型車2,500円、バイク500円、自転車100円。事前精算制・左折入場）",
+  "openingHours": "Varies by date and season (typically 10:00–17:00 or 10:00–18:00 in Dec 2026, with select Wednesday closures); check official calendar",
+  "openingHoursJa": "日・季節により異なる（2026年12月は概ね10:00～17:00または10:00～18:00、一部水曜休園）。詳細は公式営業カレンダーを参照",
   "content": {
     "en": {
       "name": "Seibuen Yuenchi",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Seibuen Yuenchi before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Paid parking (standard car ¥1,800, large bus/vehicle ¥2,500, motorcycle ¥500, bicycle ¥100; pre-payment required; left-turn entry only)",
+      "openingHours": "Varies by date and season (typically 10:00–17:00 or 10:00–18:00 in Dec 2026, with select Wednesday closures); check official calendar"
     },
     "ja": {
       "name": "西武園ゆうえんち",
@@ -61,12 +60,11 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "西武鉄道が所有し、グループ会社の西武レクリエーションが運営していたが、2020年（令和2年）10月1日から2023年（令和5年）3月31日までとしまえんを運営していた株式会社豊島園が商号を「株式会社西武園ゆうえんち」と変更して運営を引き継ぎ、2023年（令和5年）4月1日以降は、土地建物の所有を株式会社西武リアルティソリューションズ（現在の株式会社西武不動産）に移管したうえで、同社から運営の委託を受ける形で運営主体が株式会社横浜八景島に変更された。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "有料駐車場あり（普通車1,800円、大型バス・大型車2,500円、バイク500円、自転車100円。事前精算制・左折入場）",
+      "openingHours": "日・季節により異なる（2026年12月は概ね10:00～17:00または10:00～18:00、一部水曜休園）。詳細は公式営業カレンダーを参照"
     }
   },
-  "officialWebsite": "https://www.seibuen-yuuenchi.jp/",
+  "officialWebsite": "https://www.seibuen-amusement-park.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seibuen_Yuenchi_Entrance_2021.jpg/1280px-Seibuen_Yuenchi_Entrance_2021.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Seibuen_Yuenchi_Entrance_2021.jpg/1280px-Seibuen_Yuenchi_Entrance_2021.jpg",
@@ -132,16 +130,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 4900,
+      "max": 4900
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Seibuen Amusement Park ticket page lists the standard 1-Day Leisure Pass (1日レヂャー切符, entry + unlimited rides) for adults at ¥4,900 (junior/senior high ¥4,200, elementary ¥3,600, preschool ages 3+ ¥1,900). Select special experiences require separate tickets.",
+    "sourceUrls": ["https://www.seibuen-amusement-park.jp/ticket/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Seibuen Yuenchi in Tokorozawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +175,24 @@
         "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1",
         "title": "Japanese Wikipedia: 西武園ゆうえんち",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.seibuen-amusement-park.jp/",
+        "title": "Seibuen Yuenchi official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.seibuen-amusement-park.jp/information/",
+        "title": "Seibuen Yuenchi official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.seibuen-amusement-park.jp/ticket/",
+        "title": "Seibuen Yuenchi official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +241,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.seibuen-yuuenchi.jp/",
-          "title": "Seibuen Yuenchi official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.seibuen-amusement-park.jp/information/",
+          "title": "Seibuen Yuenchi official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +267,14 @@
           "title": "Japanese Wikipedia: 西武園ゆうえんち",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.seibuen-amusement-park.jp/ticket/",
+          "title": "Seibuen Yuenchi official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +289,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.seibuen-amusement-park.jp/information/"
   }
 }

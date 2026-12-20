@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawasaki Marien before planning a visit.",
   "notesJa": "川崎マリエンの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Open 24 hours (253 standard cars, 4 accessible, 6 large, 15 motorcycles free; partial entry/exit restriction 22:30–6:00). Standard car: under 1 hr free, 1–3 hrs ¥200, 3–5 hrs ¥400, 5 hrs–24:00 max ¥600 (disability cardholders free).",
+  "parkingJa": "駐車場あり・24時間営業（普通車253台・身障者用4台・大型6台・二輪15台無料、22:30～6:00は入出場一部制限あり）。普通車：1時間未満無料、1～3時間200円、3～5時間400円、5時間以上当日24時迄最大600円。",
+  "openingHours": "9:00–21:00 (reception 8:45–20:00). Closed Dec 29–Jan 3.",
+  "openingHoursJa": "9:00～21:00（受付8:45～20:00）。休館日：12/29～1/3。",
   "content": {
     "en": {
       "name": "Kawasaki Marien",
@@ -47,9 +47,9 @@
         "Check the official website for hours and access"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawasaki Marien before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Walk-in entry for observatory and exhibition areas; sports courts, BBQ area, and meeting rooms book via the municipal Fureai Net system.",
+      "parking": "Open 24 hours (253 standard cars, 4 accessible, 6 large, 15 motorcycles free; partial entry/exit restriction 22:30–6:00). Standard car: under 1 hr free, 1–3 hrs ¥200, 3–5 hrs ¥400, 5 hrs–24:00 max ¥600 (disability cardholders free).",
+      "openingHours": "9:00–21:00 (reception 8:45–20:00). Closed Dec 29–Jan 3."
     },
     "ja": {
       "name": "川崎マリエン",
@@ -60,12 +60,12 @@
         "公式サイトで時間・アクセスを確認"
       ],
       "notes": "川崎マリエンの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "展望室・展示室は予約不要。テニスコート・BBQ場・会議室・体育館等はふれあいネットにて申込。",
+      "parking": "駐車場あり・24時間営業（普通車253台・身障者用4台・大型6台・二輪15台無料、22:30～6:00は入出場一部制限あり）。普通車：1時間未満無料、1～3時間200円、3～5時間400円、5時間以上当日24時迄最大600円。",
+      "openingHours": "9:00～21:00（受付8:45～20:00）。休館日：12/29～1/3。"
     }
   },
-  "officialWebsite": "https://www.city.kawasaki.jp/",
+  "officialWebsite": "https://www.kawasakiport.or.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kawasaki_Marien_-_panoramio.jpg/1280px-Kawasaki_Marien_-_panoramio.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kawasaki_Marien_-_panoramio.jpg/1280px-Kawasaki_Marien_-_panoramio.jpg",
@@ -131,16 +131,21 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
-    "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "general_entry",
+    "basis": "FREE_ENTRY: Kawasaki Marien (Kawasaki Port Promotion Hall) provides free general admission to the 10F observatory and exhibition rooms; optional sports courts, gym, training room, BBQ, and meeting rooms are separately paid.",
+    "sourceUrls": [
+      "https://www.kawasakiport.or.jp/",
+      "https://www.kawasakiport.or.jp/about/index.html",
+      "https://www.kawasakiport.or.jp/outdoor/parking.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +166,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Kawasaki Marien in Kawasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +181,24 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E3%83%9E%E3%83%AA%E3%82%A8%E3%83%B3",
         "title": "Japanese Wikipedia: 川崎マリエン",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kawasakiport.or.jp/",
+        "title": "Kawasaki Marien official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kawasakiport.or.jp/about/index.html",
+        "title": "Kawasaki Marien official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kawasakiport.or.jp/outdoor/parking.html",
+        "title": "Kawasaki Marien official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +247,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kawasaki.jp/",
-          "title": "Kawasaki Marien official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.kawasakiport.or.jp/about/index.html",
+          "title": "Kawasaki Marien official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +273,26 @@
           "title": "Japanese Wikipedia: 川崎マリエン",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kawasakiport.or.jp/",
+          "title": "Kawasaki Marien official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kawasakiport.or.jp/about/index.html",
+          "title": "Kawasaki Marien official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kawasakiport.or.jp/outdoor/parking.html",
+          "title": "Kawasaki Marien official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +307,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kawasakiport.or.jp/about/index.html"
+  },
+  "reservation": "Walk-in entry for observatory and exhibition areas; sports courts, BBQ area, and meeting rooms book via the municipal Fureai Net system.",
+  "reservationJa": "展望室・展示室は予約不要。テニスコート・BBQ場・会議室・体育館等はふれあいネットにて申込。"
 }

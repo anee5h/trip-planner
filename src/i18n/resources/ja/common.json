@@ -1065,6 +1065,7 @@
       "about": "{{name}}について"
     },
     "heroFacts": {
+      "generalFree": "一般入館無料",
       "hours": "営業時間",
       "entry": "入場料",
       "free": "無料",

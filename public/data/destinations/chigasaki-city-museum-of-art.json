@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Chigasaki City Museum of Art before planning a visit.",
   "notesJa": "茅ヶ崎市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free dedicated parking for 10 cars along Takasago-dori (no large vehicles). Public transit is recommended due to limited capacity.",
+  "parkingJa": "無料専用駐車場10台（高砂通り沿い、大型車不可）。台数が少ないため公共交通機関の利用を推奨。",
+  "openingHours": "Temporarily closed for interior renovation from November 9, 2026 to March 1, 2027. Standard hours: 10:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 29–Jan 3, and maintenance/changeover days.",
+  "openingHoursJa": "館内工事のため令和8年（2026年）11月9日〜令和9年（2027年）3月1日は長期休館。通常開館時間：10:00〜17:00（入館16:30まで）。休館日：月曜日（祝日の場合は翌平日）、年末年始（12月29日〜1月3日）、臨時休館日。",
   "content": {
     "en": {
       "name": "Chigasaki City Museum of Art",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Chigasaki City Museum of Art before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; groups of 10 or more by prior arrangement.",
+      "parking": "Free dedicated parking for 10 cars along Takasago-dori (no large vehicles). Public transit is recommended due to limited capacity.",
+      "openingHours": "Temporarily closed for interior renovation from November 9, 2026 to March 1, 2027. Standard hours: 10:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 29–Jan 3, and maintenance/changeover days."
     },
     "ja": {
       "name": "茅ヶ崎市美術館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "茅ヶ崎市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人利用は予約不要。10名以上の団体は事前連絡制。",
+      "parking": "無料専用駐車場10台（高砂通り沿い、大型車不可）。台数が少ないため公共交通機関の利用を推奨。",
+      "openingHours": "館内工事のため令和8年（2026年）11月9日〜令和9年（2027年）3月1日は長期休館。通常開館時間：10:00〜17:00（入館16:30まで）。休館日：月曜日（祝日の場合は翌平日）、年末年始（12月29日〜1月3日）、臨時休館日。"
     }
   },
   "officialWebsite": "https://www.chigasaki-museum.jp/",
@@ -134,14 +134,15 @@
   "admission": {
     "state": "unavailable",
     "provenance": "none",
-    "reasonCode": "source_missing",
+    "reasonCode": "temporarily_closed",
     "cost": {
       "kind": "unavailable",
-      "reason": "source_missing"
+      "reason": "temporarily_closed"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Temporarily closed for interior renovation from November 9, 2026 through March 1, 2027 (normally varies by exhibition; high school students and under free).",
+    "sourceUrls": ["https://www.chigasaki-museum.jp/information/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -160,9 +161,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Chigasaki City Museum of Art in Chigasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -175,6 +176,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
         "title": "Japanese Wikipedia: 茅ヶ崎市美術館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.chigasaki-museum.jp/information/",
+        "title": "Chigasaki City Museum of Art official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -223,9 +230,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.chigasaki-museum.jp/",
-          "title": "Chigasaki City Museum of Art official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.chigasaki-museum.jp/information/",
+          "title": "Chigasaki City Museum of Art official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -249,6 +256,14 @@
           "title": "Japanese Wikipedia: 茅ヶ崎市美術館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.chigasaki-museum.jp/information/",
+          "title": "Chigasaki City Museum of Art official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -263,5 +278,12 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.chigasaki-museum.jp/information/"
+  },
+  "reservation": "Not required for individual visits; groups of 10 or more by prior arrangement.",
+  "reservationJa": "個人利用は予約不要。10名以上の団体は事前連絡制。",
+  "recommendationEligible": false
 }

@@ -34,10 +34,10 @@
   ],
   "notes": "The collection relates to the history and natural history of Tochigi Prefecture. The museum opened in 1982.",
   "notesJa": "栃木県立博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Parking available (163 standard cars, 10 large buses shared with Tochigi Prefectural Central Park).",
+  "parkingJa": "駐車場あり（栃木県中央公園と共用：普通車163台・大型10台）。",
+  "openingHours": "9:30–17:00 (last entry 16:30). Closed Mondays (open if holiday), day after holidays (open if Sat/Sun), Dec 28–Jan 4, and temporary fumigation closures.",
+  "openingHoursJa": "9:30～17:00（入館は16:30まで）。休館日：月曜（祝日の場合は開館）、祝日の翌日（土日の場合は開館）、12/28～1/4、燻蒸等臨時休館あり。",
   "content": {
     "en": {
       "name": "Tochigi Prefectural Museum",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "The collection relates to the history and natural history of Tochigi Prefecture. The museum opened in 1982.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Parking available (163 standard cars, 10 large buses shared with Tochigi Prefectural Central Park).",
+      "openingHours": "9:30–17:00 (last entry 16:30). Closed Mondays (open if holiday), day after holidays (open if Sat/Sun), Dec 28–Jan 4, and temporary fumigation closures."
     },
     "ja": {
       "name": "栃木県立博物館",
@@ -61,12 +60,11 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "栃木県立博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "駐車場あり（栃木県中央公園と共用：普通車163台・大型10台）。",
+      "openingHours": "9:30～17:00（入館は16:30まで）。休館日：月曜（祝日の場合は開館）、祝日の翌日（土日の場合は開館）、12/28～1/4、燻蒸等臨時休館あり。"
     }
   },
-  "officialWebsite": "http://www.muse.pref.tochigi.lg.jp/",
+  "officialWebsite": "https://www.muse.pref.tochigi.lg.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/15/Tochigi_prefectural_museum.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Tochigi_prefectural_museum.jpg",
@@ -132,16 +130,20 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 260,
+      "max": 260
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official hours/fees page (https://www.muse.pref.tochigi.lg.jp/info/open.html) lists general adult admission (一般観覧料) ¥260 (high school/university students ¥120; junior high and under free; disability cardholders free; special exhibitions priced separately; free on 2nd Sat/Sun of June, June 15 Prefectural Day, and Nov 3).",
+    "sourceUrls": [
+      "https://www.muse.pref.tochigi.lg.jp/info/open.html",
+      "https://www.muse.pref.tochigi.lg.jp/info/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +164,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Tochigi Prefectural Museum in Utsunomiya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +185,24 @@
         "url": "https://en.wikipedia.org/wiki/Tochigi_Prefectural_Museum",
         "title": "English Wikipedia: Tochigi Prefectural Museum",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.muse.pref.tochigi.lg.jp/",
+        "title": "Tochigi Prefectural Museum official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.muse.pref.tochigi.lg.jp/info/open.html",
+        "title": "Tochigi Prefectural Museum official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.muse.pref.tochigi.lg.jp/info/",
+        "title": "Tochigi Prefectural Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +269,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.muse.pref.tochigi.lg.jp/",
-          "title": "Tochigi Prefectural Museum official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.muse.pref.tochigi.lg.jp/info/open.html",
+          "title": "Tochigi Prefectural Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +307,20 @@
           "title": "English Wikipedia: Tochigi Prefectural Museum",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.muse.pref.tochigi.lg.jp/info/open.html",
+          "title": "Tochigi Prefectural Museum official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.muse.pref.tochigi.lg.jp/info/",
+          "title": "Tochigi Prefectural Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +335,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.muse.pref.tochigi.lg.jp/info/open.html"
   }
 }

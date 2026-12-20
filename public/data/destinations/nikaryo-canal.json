@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nikaryo Canal before planning a visit.",
   "notesJa": "2019年に後述する水害による所蔵品被害を受けた後に休館となり、取り壊しが決定した。 ミュージアムは多摩区の生田緑地に移転することが2023年に決まり、2029年以降にオープンする予定。 2024年時点で施設としては利用できないが、事務所は場所を移して存続している。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated parking or bicycle parking at Nikaryo Seseragikan; use public transit (8–10 min walk from Noborito Station) or nearby paid coin parking",
+  "parkingJa": "二ヶ領せせらぎ館に専用駐車場・駐輪場なし（登戸駅から徒歩約8～10分、車の場合は近隣のコインパーキング等を利用）",
+  "openingHours": "Open 24 hours (outdoor canal promenade); Nikaryo Seseragikan visitor center operates on its own daytime schedule",
+  "openingHoursJa": "用水路沿い遊歩道は常時開放（二ヶ領せせらぎ館は個別営業時間）",
   "content": {
     "en": {
       "name": "Nikaryo Canal",
@@ -47,9 +47,8 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nikaryo Canal before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No dedicated parking or bicycle parking at Nikaryo Seseragikan; use public transit (8–10 min walk from Noborito Station) or nearby paid coin parking",
+      "openingHours": "Open 24 hours (outdoor canal promenade); Nikaryo Seseragikan visitor center operates on its own daytime schedule"
     },
     "ja": {
       "name": "二ヶ領用水",
@@ -60,12 +59,11 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "2019年に後述する水害による所蔵品被害を受けた後に休館となり、取り壊しが決定した。 ミュージアムは多摩区の生田緑地に移転することが2023年に決まり、2029年以降にオープンする予定。 2024年時点で施設としては利用できないが、事務所は場所を移して存続している。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "二ヶ領せせらぎ館に専用駐車場・駐輪場なし（登戸駅から徒歩約8～10分、車の場合は近隣のコインパーキング等を利用）",
+      "openingHours": "用水路沿い遊歩道は常時開放（二ヶ領せせらぎ館は個別営業時間）"
     }
   },
-  "officialWebsite": "https://www.city.kawasaki.jp/",
+  "officialWebsite": "https://www.seseragikan.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nikaryo_Shukugawara_06a6995v.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nikaryo_Shukugawara_06a6995v.jpg",
@@ -131,16 +129,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "open_area",
+    "basis": "Historic canal promenade is an open public area with free walking access.",
+    "sourceUrls": ["https://www.seseragikan.com/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +159,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Nikaryo Canal in Kawasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +174,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
         "title": "Japanese Wikipedia: 二ヶ領用水",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.seseragikan.com/",
+        "title": "Nikaryo Canal official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +228,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kawasaki.jp/",
-          "title": "Nikaryo Canal official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.seseragikan.com/",
+          "title": "Nikaryo Canal official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +254,14 @@
           "title": "Japanese Wikipedia: 二ヶ領用水",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.seseragikan.com/",
+          "title": "Nikaryo Canal official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +276,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.seseragikan.com/"
   }
 }

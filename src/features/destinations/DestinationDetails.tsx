@@ -1960,7 +1960,14 @@ export default function DestinationDetails() {
       !scope || scope === "general_entry" || scope === "whole_area";
     if (component.evidence.state === "verified_free")
       return isGeneralScope
-        ? { label: t("destination.heroFacts.free"), estimated: false }
+        ? {
+            label: t(
+              destination.kind === "museum" && scope === "general_entry"
+                ? "destination.heroFacts.generalFree"
+                : "destination.heroFacts.free",
+            ),
+            estimated: false,
+          }
         : undefined;
     const scopeKey = isGeneralScope ? undefined : SCOPED_ENTRY_KEYS[scope];
     if (!isGeneralScope && !(scopeKey && fact?.state === "verified_paid"))

@@ -34,10 +34,10 @@
   ],
   "notes": "It is a joint project of the Kadokawa Corporation and the city of Tokorozawa. The development has five main components; the Kadokawa Culture Center, the Da Vinci store, the EJ Anime hotel (closed in 2022) Japan Pavilion, and the Musashino Reiwa Shrine.",
   "notesJa": "当初は、2020年6月6日にプレオープン、同年7月17日にグランドオープンとなる予定であったが、新型コロナウイルス感染症（COVID-19）の世界的流行を受け、開業を延期し、同年8月1日にプレオープンした。 その後、各施設が順次オープンし、同年11月6日にグランドオープンを迎えた。 本項では、「COOL JAPAN FOREST構想」の関連事業についても解説する。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid license-plate-recognition parking: Lot 1 on-site (148 spaces, ¥200/30 min, first 30 min free, ¥800 max/24h, right-turn entry), Lot 2 (115 spaces, ¥600 max/24h), Lot 3 (142 spaces, ¥600 max/24h). Motorcycles/mopeds free in Lot 1 designated area; restaurant validation discounts available",
+  "parkingJa": "有料駐車場あり・ナンバー記録式（第1駐車場：構内148台・30分200円［最初30分無料］・24時間最大800円・右折入庫、第2駐車場：115台・24時間最大600円、第3駐車場：142台・24時間最大600円。原付・自動二輪は第1駐車場専用エリア無料、対象店舗での割引サービスあり）",
+  "openingHours": "Varies by facility/tenant (e.g., Kadokawa Culture Museum 10:00–18:00, closed Tuesdays unless holiday; Musashino Reiwa Shrine 10:00–17:00 Apr–Sep / 10:00–16:30 Oct–Mar, later on weekends/holidays, closed Tuesdays unless holiday; Kadokawa Shokudo 11:00–17:00)",
+  "openingHoursJa": "施設・店舗により異なる（例：角川武蔵野ミュージアム10:00～18:00・火曜休館［祝日は開館］、武蔵野坐令和神社4～9月10:00～17:00／10～3月10:00～16:30［土日祝は延長］・火曜閉所［祝日は開所］、角川食堂11:00～17:00）",
   "content": {
     "en": {
       "name": "Tokorozawa Sakura Town",
@@ -48,9 +48,8 @@
         "Check the official website for current programs"
       ],
       "notes": "It is a joint project of the Kadokawa Corporation and the city of Tokorozawa. The development has five main components; the Kadokawa Culture Center, the Da Vinci store, the EJ Anime hotel (closed in 2022) Japan Pavilion, and the Musashino Reiwa Shrine.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Paid license-plate-recognition parking: Lot 1 on-site (148 spaces, ¥200/30 min, first 30 min free, ¥800 max/24h, right-turn entry), Lot 2 (115 spaces, ¥600 max/24h), Lot 3 (142 spaces, ¥600 max/24h). Motorcycles/mopeds free in Lot 1 designated area; restaurant validation discounts available",
+      "openingHours": "Varies by facility/tenant (e.g., Kadokawa Culture Museum 10:00–18:00, closed Tuesdays unless holiday; Musashino Reiwa Shrine 10:00–17:00 Apr–Sep / 10:00–16:30 Oct–Mar, later on weekends/holidays, closed Tuesdays unless holiday; Kadokawa Shokudo 11:00–17:00)"
     },
     "ja": {
       "name": "ところざわサクラタウン",
@@ -61,12 +60,11 @@
         "公式サイトで最新プログラムを確認"
       ],
       "notes": "当初は、2020年6月6日にプレオープン、同年7月17日にグランドオープンとなる予定であったが、新型コロナウイルス感染症（COVID-19）の世界的流行を受け、開業を延期し、同年8月1日にプレオープンした。 その後、各施設が順次オープンし、同年11月6日にグランドオープンを迎えた。 本項では、「COOL JAPAN FOREST構想」の関連事業についても解説する。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "有料駐車場あり・ナンバー記録式（第1駐車場：構内148台・30分200円［最初30分無料］・24時間最大800円・右折入庫、第2駐車場：115台・24時間最大600円、第3駐車場：142台・24時間最大600円。原付・自動二輪は第1駐車場専用エリア無料、対象店舗での割引サービスあり）",
+      "openingHours": "施設・店舗により異なる（例：角川武蔵野ミュージアム10:00～18:00・火曜休館［祝日は開館］、武蔵野坐令和神社4～9月10:00～17:00／10～3月10:00～16:30［土日祝は延長］・火曜閉所［祝日は開所］、角川食堂11:00～17:00）"
     }
   },
-  "officialWebsite": "https://tokorozawa-sakuratown.jp/",
+  "officialWebsite": "https://tokorozawa-sakuratown.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/TOKOROZAWA_SAKURA_TOWN.2020-04-24.jpg/1280px-TOKOROZAWA_SAKURA_TOWN.2020-04-24.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/TOKOROZAWA_SAKURA_TOWN.2020-04-24.jpg/1280px-TOKOROZAWA_SAKURA_TOWN.2020-04-24.jpg",
@@ -132,16 +130,20 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "open_area",
+    "basis": "Tokorozawa Sakura Town is an open cultural and commercial complex with free grounds entry; individual attractions such as Kadokawa Culture Museum require paid tickets.",
+    "sourceUrls": [
+      "https://tokorozawa-sakuratown.com/",
+      "https://tokorozawa-sakuratown.com/guide/hours.html",
+      "https://tokorozawa-sakuratown.com/access.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +163,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Tokorozawa Sakura Town in Tokorozawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -182,6 +184,24 @@
         "url": "https://en.wikipedia.org/wiki/Tokorozawa_Sakura_Town",
         "title": "English Wikipedia: Tokorozawa Sakura Town",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://tokorozawa-sakuratown.com/",
+        "title": "Tokorozawa Sakura Town official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://tokorozawa-sakuratown.com/guide/hours.html",
+        "title": "Tokorozawa Sakura Town official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://tokorozawa-sakuratown.com/access.html",
+        "title": "Tokorozawa Sakura Town official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -248,9 +268,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://tokorozawa-sakuratown.jp/",
-          "title": "Tokorozawa Sakura Town official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://tokorozawa-sakuratown.com/guide/hours.html",
+          "title": "Tokorozawa Sakura Town official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -286,6 +306,26 @@
           "title": "English Wikipedia: Tokorozawa Sakura Town",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://tokorozawa-sakuratown.com/",
+          "title": "Tokorozawa Sakura Town official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://tokorozawa-sakuratown.com/guide/hours.html",
+          "title": "Tokorozawa Sakura Town official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://tokorozawa-sakuratown.com/access.html",
+          "title": "Tokorozawa Sakura Town official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -300,5 +340,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://tokorozawa-sakuratown.com/guide/hours.html"
   }
 }

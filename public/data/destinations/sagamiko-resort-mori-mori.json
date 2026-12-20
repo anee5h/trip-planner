@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) before planning a visit.",
   "notesJa": "さがみ湖MORI MORIの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking (pay-at-exit ticket system). Standard car: ¥1,000–¥1,500 weekdays, ¥1,500–¥2,000 weekends/holidays & peak dates; large vehicles (height 2.1m+) ¥2,000; motorcycles ¥500. Free parking with Sagamiko Onsen Ururi use (get validation at front desk)",
+  "parkingJa": "有料駐車場あり（後払い方式）。普通車：平日 1,000円～1,500円、土日祝・特定日 1,500円～2,000円。大型車（車高2.1m以上）2,000円、オートバイ 500円。「さがみ湖温泉うるり」利用者は無料（フロントでサービス券発行）",
+  "openingHours": "Typical hours: weekdays 10:00–16:00, weekends/holidays 9:00–17:00 (last entry 30 min before closing); extended evenings during Illumillion season; generally closed Wed–Thu (varies by season—check official operating calendar)",
+  "openingHoursJa": "通常期目安：平日 10:00～16:00、土日祝 9:00～17:00（最終入園は閉園30分前）。イルミリオン期間は夜間営業あり。主に水・木曜定休（季節により変動あり、公式営業カレンダー要確認）",
   "content": {
     "en": {
       "name": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI)",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Paid parking (pay-at-exit ticket system). Standard car: ¥1,000–¥1,500 weekdays, ¥1,500–¥2,000 weekends/holidays & peak dates; large vehicles (height 2.1m+) ¥2,000; motorcycles ¥500. Free parking with Sagamiko Onsen Ururi use (get validation at front desk)",
+      "openingHours": "Typical hours: weekdays 10:00–16:00, weekends/holidays 9:00–17:00 (last entry 30 min before closing); extended evenings during Illumillion season; generally closed Wed–Thu (varies by season—check official operating calendar)"
     },
     "ja": {
       "name": "さがみ湖MORI MORI",
@@ -61,9 +60,8 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "さがみ湖MORI MORIの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "有料駐車場あり（後払い方式）。普通車：平日 1,000円～1,500円、土日祝・特定日 1,500円～2,000円。大型車（車高2.1m以上）2,000円、オートバイ 500円。「さがみ湖温泉うるり」利用者は無料（フロントでサービス券発行）",
+      "openingHours": "通常期目安：平日 10:00～16:00、土日祝 9:00～17:00（最終入園は閉園30分前）。イルミリオン期間は夜間営業あり。主に水・木曜定休（季節により変動あり、公式営業カレンダー要確認）"
     }
   },
   "officialWebsite": "https://www.sagamiko-resort.jp/",
@@ -132,16 +130,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Sagamiko MORI MORI tickets page directs visitors to the operating calendar for date-tiered general admission (ordinary adult entry only; excludes Free Pass ride wristbands, camping, BBQ, and onsen).",
+    "sourceUrls": ["https://www.sagamiko-resort.jp/tickets/index.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) in Sagamihara City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +181,12 @@
         "url": "https://en.wikipedia.org/wiki/Lake_Sagami_Pleasure_Forest",
         "title": "English Wikipedia: Lake Sagami Pleasure Forest",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sagamiko-resort.jp/tickets/index.html",
+        "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -250,8 +254,8 @@
         {
           "type": "official",
           "url": "https://www.sagamiko-resort.jp/",
-          "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official information",
-          "accessedAt": "2026-12-19"
+          "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +291,14 @@
           "title": "English Wikipedia: Lake Sagami Pleasure Forest",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.sagamiko-resort.jp/tickets/index.html",
+          "title": "Sagamiko Resort Pleasure Forest (Sagamihara MORI MORI) official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +313,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.sagamiko-resort.jp/"
   }
 }
