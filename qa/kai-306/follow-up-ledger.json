@@ -336752,7 +336752,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "6890f0b56907c51f032b4a2c03e4bdf402b63c6e44ee6b5d3090b47550024647",
-      "afterCanonicalSha256": "fb5df5fd44fe0b4b8acc5a1fea598d0c19a53f11464f5c2c78ee9a1080ec0ef6",
+      "afterCanonicalSha256": "9746238cdfb7cc73f24d0aa2c0f25e62be54c6aa34f04190f99476608a138212",
       "records": [
         {
           "id": "akasaka-minato",
@@ -338547,11 +338547,68 @@
               "after": "予約の要否は施設によって異なります。"
             },
             {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_free",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 0,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 0,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
               "path": ["admission", "basis"],
               "beforePresent": true,
               "before": "FREE_ENTRY: Free admission (ledger LEDGER_VERIFIED)",
               "afterPresent": true,
-              "after": "FREE_ENTRY: Walking the public streets of Ikebukuro is free. Individual attractions set their own fees."
+              "after": "The catalogue identity represents Ikebukuro (Toshima) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission."
             },
             {
               "path": ["admission", "sourceUrls"],
@@ -338566,6 +338623,20 @@
               "before": "2026-08-14",
               "afterPresent": true,
               "after": "2026-12-20"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "reviewIntervalMonths"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 12
             }
           ]
         },

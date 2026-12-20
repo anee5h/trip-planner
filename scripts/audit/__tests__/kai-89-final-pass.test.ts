@@ -53,6 +53,16 @@ describe("KAI-89 final-pass regression tests", () => {
           });
           continue;
         }
+        // KAI-572 review: Ikebukuro is an open area with no single admission
+        // product; the August ¥0 correction no longer applies.
+        if (c.id === "ikebukuro-toshima") {
+          expect(d.admission).toMatchObject({
+            state: "not_applicable",
+            scope: "open_area",
+            reasonCode: "no_single_admission_product",
+          });
+          continue;
+        }
         if (c.value === 0) {
           expect(d.admission?.state, c.id).toBe("verified_free");
         } else {

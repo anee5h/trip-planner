@@ -9101,7 +9101,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-20.
 - Reason: Correct broken and misdirected links, align admission and hours with replacement evidence, and distinguish optional activities from required entry.
 - Related PR: KAI-572 (1/2) (Local work).
-- Canonical SHA-256: `6890f0b56907` → `fb5df5fd44fe`.
+- Canonical SHA-256: `6890f0b56907` → `9746238cdfb7`.
 - Revert: no.
 
 - Source (2026-12-20): [https://akita-fun.jp/spots/14](https://akita-fun.jp/spots/14).
@@ -9280,7 +9280,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### ikebukuro-toshima
 
-- Changed paths: `reservation`, `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+- Changed paths: `reservation`, `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`, `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.reviewIntervalMonths`.
 
 ### imperial-palace-chiyoda
 

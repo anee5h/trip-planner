@@ -29979,19 +29979,19 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "admission": {
-      "state": "verified_free",
+      "state": "not_applicable",
       "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "bounded",
-        "min": 0,
-        "max": 0
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "FREE_ENTRY: Walking the public streets of Ikebukuro is free. Individual attractions set their own fees.",
+      "scope": "open_area",
+      "basis": "The catalogue identity represents Ikebukuro (Toshima) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
         "https://www.kanko-toshima.jp/"
       ],
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-20",
+      "reviewIntervalMonths": 12
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
