@@ -198,14 +198,18 @@ export function runRecommendationPipeline(
   );
 
   const dates = context.travelDates;
-  const lastDay =
-    dates?.endDate ??
-    dates?.days?.at(-1) ??
-    dates?.day3 ??
-    dates?.day2 ??
-    dates?.day1;
+  const tripDays = dates
+    ? (dates.days ??
+      [dates.day1, dates.day2, dates.day3].filter(
+        (day): day is string => !!day,
+      ))
+    : [];
   const candidates = destinations
-    .filter((destination) => !isClosedForRenovation(destination.id, lastDay))
+    .filter(
+      (destination) =>
+        !tripDays.length ||
+        !tripDays.every((day) => isClosedForRenovation(destination.id, day)),
+    )
     .filter((destination) => destination.recommendationEligible !== false)
     .map((destination) => buildRecommendationCandidate(destination, context));
   const hasOrigin = hasPersonalizedOrigin(context);
