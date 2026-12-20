@@ -115,9 +115,15 @@
         "url": "https://en.wikipedia.org/wiki/Kumamoto_Prefectural_Museum_of_Art",
         "title": "Kumamoto Prefectural Museum of Art",
         "accessedAt": "2026-08-04"
+      },
+      {
+        "type": "government",
+        "url": "https://www.pref.kumamoto.jp/site/museum/177223.html",
+        "title": "Kumamoto Prefectural Art Museum — openingHours",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR 12C Kyushu Regional Expansion",
     "changes": [
@@ -170,6 +176,14 @@
           "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "openingHours": [
+        {
+          "type": "government",
+          "url": "https://www.pref.kumamoto.jp/site/museum/177223.html",
+          "title": "Kumamoto Prefectural Art Museum — openingHours",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -178,8 +192,8 @@
   "openingHours": "09:30–17:15",
   "openingHoursJa": "09:30～17:15",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.museum.pref.kumamoto.jp/english/"
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.pref.kumamoto.jp/site/museum/177223.html"
   },
   "notesJa": "熊本城から徒歩圏内で九州ゆかりの作家を中心に展示しています。",
   "bestSeason": "All Year (indoor)",

@@ -3,7 +3,7 @@
   "name": "Myogi Shrine",
   "nameJa": "妙義神社",
   "aliases": ["Myogi-jinja", "Myogi Shrine Gate"],
-  "officialWebsite": "https://www.tomioka-silk.jp/",
+  "officialWebsite": "https://myougi.or.jp/",
   "officialWebsiteRequirement": "required",
   "municipalityId": "Gunma:tomioka",
   "kind": "shrine",
@@ -63,8 +63,8 @@
       "kind": "unavailable"
     },
     "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-    "sourceUrls": ["https://www.tomioka-silk.jp/"],
-    "checkedAt": "2026-08-31",
+    "sourceUrls": ["https://myougi.or.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},
@@ -105,41 +105,41 @@
     "lifecycle": "approved",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.tomioka-silk.jp/",
-        "title": "Tomioka Tourism Association",
-        "accessedAt": "2026-08-31"
-      },
-      {
         "type": "calculated",
         "url": "https://www.openstreetmap.org/search?query=妙義神社%20群馬",
         "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
         "accessedAt": "2026-08-31"
+      },
+      {
+        "type": "official",
+        "url": "https://myougi.or.jp/",
+        "title": "Myogi Shrine — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
       "name": [
         {
           "type": "official",
-          "url": "https://www.tomioka-silk.jp/",
+          "url": "https://myougi.or.jp/",
           "title": "Tomioka Tourism Association",
-          "accessedAt": "2026-08-31"
+          "accessedAt": "2026-12-20"
         }
       ],
       "description": [
         {
           "type": "official",
-          "url": "https://www.tomioka-silk.jp/",
+          "url": "https://myougi.or.jp/",
           "title": "Tomioka Tourism Association",
-          "accessedAt": "2026-08-31"
+          "accessedAt": "2026-12-20"
         }
       ],
       "highlights": [
         {
           "type": "official",
-          "url": "https://www.tomioka-silk.jp/",
+          "url": "https://myougi.or.jp/",
           "title": "Tomioka Tourism Association",
-          "accessedAt": "2026-08-31"
+          "accessedAt": "2026-12-20"
         }
       ],
       "coordinates": [
@@ -161,9 +161,9 @@
       "relationships": [
         {
           "type": "official",
-          "url": "https://www.tomioka-silk.jp/",
+          "url": "https://myougi.or.jp/",
           "title": "Tomioka Tourism Association",
-          "accessedAt": "2026-08-31"
+          "accessedAt": "2026-12-20"
         }
       ],
       "walkingMin": [
@@ -173,8 +173,17 @@
           "title": "walking-model-v1; walk-share estimate: 60% of 2h visit",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://myougi.or.jp/",
+          "title": "Myogi Shrine — admission",
+          "accessedAt": "2026-12-20"
+        }
       ]
-    }
+    },
+    "checkedAt": "2026-12-20"
   },
   "addedAt": "2026-08-31",
   "status": "verified",

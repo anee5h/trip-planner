@@ -1967,168 +1967,120 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-19T13:10",
-    "changeCount": 63,
+    "at": "2026-12-20T12:15",
+    "changeCount": 15,
     "byModel": [
       [
-        "score-rubric-v2",
-        47
+        "comfort-model-v1",
+        5
+      ],
+      [
+        "duration-model-v1",
+        4
+      ],
+      [
+        "season-model-v1",
+        4
       ],
       [
         "hub-window-model-v1",
-        16
+        1
+      ],
+      [
+        "walking-model-v1",
+        1
       ]
     ],
     "sample": [
       {
-        "id": "akita-city",
+        "id": "atsuta-shrine-nagoya",
+        "model": "comfort-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
+      },
+      {
+        "id": "fukui",
         "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 3 children, metro=false"
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "asahikawa-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 4 children, metro=false"
+        "id": "fukui",
+        "model": "walking-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "fukushima-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 3 children, metro=false"
+        "id": "fukui",
+        "model": "comfort-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "himeji-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance major, 6 children, metro=false"
+        "id": "lake-hamanako",
+        "model": "duration-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "hiroshima-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance major, 12 children, metro=true"
+        "id": "nagano-narai-juku",
+        "model": "comfort-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "kagoshima-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance major, 6 children, metro=false"
+        "id": "takeda-castle-yamanashi",
+        "model": "season-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "kitakyushu-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 8 children, metro=false"
+        "id": "takeda-castle-yamanashi",
+        "model": "season-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "koriyama-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 4 children, metro=false"
+        "id": "takeda-castle-yamanashi",
+        "model": "comfort-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "kumamoto-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance major, 8 children, metro=false"
+        "id": "ueda-castle-nagano",
+        "model": "season-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "kurashiki-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance major, 5 children, metro=false"
+        "id": "ueda-castle-nagano",
+        "model": "season-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "miyazaki-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 4 children, metro=false"
+        "id": "ueda-castle-nagano",
+        "model": "comfort-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "okayama-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 8 children, metro=false"
+        "id": "yamanashi-shosenkyo-gorge",
+        "model": "duration-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "osaka-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance major, 29 children, metro=true"
+        "id": "takeo-onsen",
+        "model": "duration-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       },
       {
-        "id": "sakai-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 8 children, metro=false"
-      },
-      {
-        "id": "sapporo-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance major, 20 children, metro=true"
-      },
-      {
-        "id": "shimonoseki-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance notable, 3 children, metro=false"
-      },
-      {
-        "id": "daisen-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "mozu-hachimangu-shrine",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 4.9"
-      },
-      {
-        "id": "nanshuji-temple",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 4.9"
-      },
-      {
-        "id": "myokokuji-temple",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 4.9"
-      },
-      {
-        "id": "old-sakai-lighthouse",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 4.9"
-      },
-      {
-        "id": "hamadera-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "himeji-city-museum-of-art",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "himeji-central-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
-      },
-      {
-        "id": "tegarayama-central-park",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.3"
+        "id": "ureshino-onsen",
+        "model": "duration-model-v1",
+        "action": "reconcile",
+        "reason": "calculated field source reconciled to canonical metadata basis"
       }
     ]
   }

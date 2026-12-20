@@ -68,7 +68,7 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "https://www.towada.kanko.or.jp/",
+  "officialWebsite": "https://www.eco-oirase.com/ja",
   "businessHours": "Stream trail freely walkable; shuttle bus runs seasonally",
   "ratingsSchemaVersion": 2,
   "municipalityId": "Aomori:towada",
@@ -77,12 +77,12 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.towada.kanko.or.jp/",
-        "title": "Official website",
-        "accessedAt": "2026-08-11"
+        "url": "https://www.eco-oirase.com/ja",
+        "title": "Oirase Mountain Stream & Gorge — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-11",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-57 existing-data audit correction",
     "changes": [
@@ -108,6 +108,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; template metre value 3000 replaced by walk-share estimate (FIX_UNIT): 50% of 5h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.eco-oirase.com/ja",
+          "title": "Oirase Mountain Stream & Gorge — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -157,8 +165,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Oirase Mountain Stream & Gorge as an open area, aggregate, temple/monument, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://www.towada.kanko.or.jp/"],
-    "checkedAt": "2026-08-28",
+    "sourceUrls": ["https://www.eco-oirase.com/ja"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

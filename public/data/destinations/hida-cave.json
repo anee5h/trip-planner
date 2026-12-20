@@ -20,7 +20,7 @@
     "Underground observation tower",
     "Limestone formations"
   ],
-  "notes": "Admission ¥1,200 (adult); a cable car from Takayama's north reaches the cave entrance.",
+  "notes": "Admission is ¥1,100 for high school students and adults, and ¥550 for elementary and junior high school students.",
   "transportOptions": {},
   "recommendedVisitHours": {
     "min": 1,
@@ -49,7 +49,7 @@
     "attribution": "ブルーノ・プラス, CC BY 4.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hida_Great_Limestone_Cave.jpg"
   },
-  "officialWebsite": "https://www.hida-cave.com/",
+  "officialWebsite": "https://www.syonyudo.com/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Gifu:takayama",
@@ -76,7 +76,7 @@
         "Underground observation tower",
         "Limestone formations"
       ],
-      "notes": "Admission ¥1,200 (adult); a cable car from Takayama's north reaches the cave entrance.",
+      "notes": "Admission is ¥1,100 for high school students and adults, and ¥550 for elementary and junior high school students.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
       "openingHours": "Open daily; hours vary by season"
@@ -85,7 +85,7 @@
       "name": "飛騨大鍾乳洞",
       "description": "日本9洞会加盟の観光鍾乳洞のひとつで、花崗岩の山・鹿ノ上山の頂上付近に広がります。全長800mのコースには鍾乳石や地底の展望台があります。",
       "highlights": ["日本9洞会加盟の鍾乳洞", "地底の展望台", "鍾乳石の造形"],
-      "notes": "入場料は大人1,200円。飛騨の里から南へ、ケーブルカーで洞窟入口までアクセスできます。",
+      "notes": "入場料は高校生以上1,100円、小中学生550円です。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
       "openingHours": "毎日開館（時期により異なる）"
@@ -98,12 +98,18 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.hida-cave.com/",
+        "url": "https://www.syonyudo.com/",
         "title": "Hida Great Limestone Cave official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.syonyudo.com/%E5%85%A5%E5%A0%B4%E6%96%99%E9%87%91/",
+        "title": "Hida Great Limestone Cave — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR E thematic audit: new curated member record",
     "fieldSources": {
@@ -113,6 +119,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; walk-share estimate: 80% of 2h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.syonyudo.com/%E5%85%A5%E5%A0%B4%E6%96%99%E9%87%91/",
+          "title": "Hida Great Limestone Cave — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -142,16 +156,19 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 1100,
+      "max": 1100
     },
-    "scope": "open_area",
-    "basis": "The catalogue identity represents Hida Great Limestone Cave as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.hida-cave.com/"],
-    "checkedAt": "2026-08-28",
+    "scope": "general_entry",
+    "basis": "Operator lists standard adult entry at ¥1,100 (high school age and above), excluding optional activities.",
+    "sourceUrls": [
+      "https://www.syonyudo.com/%E5%85%A5%E5%A0%B4%E6%96%99%E9%87%91/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

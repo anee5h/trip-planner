@@ -80,7 +80,7 @@
     "min": 1,
     "max": 3
   },
-  "officialWebsite": "https://zao-kochan.jp/",
+  "officialWebsite": "https://feel-the-zao.jp/tour/tour-660/",
   "businessHours": "Crater walkable when accessible; Zao Echo Line road closed Nov–Apr",
   "ratingsSchemaVersion": 2,
   "editorial": {
@@ -91,9 +91,15 @@
         "url": "https://www.zaoropeway.co.jp/",
         "title": "Zao Ropeway official site",
         "accessedAt": "2026-08-11"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://feel-the-zao.jp/tour/tour-660/",
+        "title": "Okama Crater Lake — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-11",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-57 existing-data audit correction",
     "changes": [
@@ -111,6 +117,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; template metre value 1500 replaced by walk-share estimate (FIX_UNIT): 50% of 3h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://feel-the-zao.jp/tour/tour-660/",
+          "title": "Okama Crater Lake — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -149,8 +163,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Okama Crater Lake as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://zao-kochan.jp/"],
-    "checkedAt": "2026-08-28",
+    "sourceUrls": ["https://feel-the-zao.jp/tour/tour-660/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -83,7 +83,7 @@
     "min": 4,
     "max": 10
   },
-  "officialWebsite": "https://www.nakijin-kankou.jp/",
+  "officialWebsite": "https://www.nakijinson.jp/spot.php?id=13&ct=1",
   "businessHours": "Open access (island); ferry and facility schedules vary",
   "ratingsSchemaVersion": 2,
   "kind": "island",
@@ -102,13 +102,19 @@
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-08-03",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-03",
     "sources": [
       {
         "title": "Nakijin Tourism Association (Kouri Island)",
         "url": "https://nakijin-kankou.jp/",
         "type": "official"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.nakijinson.jp/spot.php?id=13&ct=1",
+        "title": "Kouri Island & Heart Rock — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedBy": "Okinawa Regional Editorial Batch",
@@ -127,6 +133,14 @@
           "url": "catalogue-model://kai-89",
           "title": "comfort-model-v1; derived from indoorPercent=30, kind='island', walkingMin=35",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nakijinson.jp/spot.php?id=13&ct=1",
+          "title": "Kouri Island & Heart Rock — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -197,8 +211,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Kouri Island & Heart Rock as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.nakijin-kankou.jp/"],
-    "checkedAt": "2026-08-28",
+    "sourceUrls": ["https://www.nakijinson.jp/spot.php?id=13&ct=1"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

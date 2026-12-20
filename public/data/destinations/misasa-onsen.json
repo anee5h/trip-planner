@@ -58,11 +58,11 @@
   },
   "reservation": "Baths are walk-in",
   "parking": "Free lots near the bathhouses",
-  "officialWebsite": "https://www.misasakankou.jp/",
-  "businessHours": "Public bathhouse open daily; hours vary by facility",
+  "officialWebsite": "https://misasaonsen.jp/",
+  "businessHours": "Bath hours and closing days vary by facility.",
   "openingHoursMetadata": {
-    "sourceUrl": "https://www.misasakankou.jp/",
-    "verifiedAt": "2026-09-05"
+    "sourceUrl": "https://misasaonsen.jp/",
+    "verifiedAt": "2026-12-20"
   },
   "description": "One of Japan's three oldest radium hot springs, tucked into the Misasa river valley beneath the granite walls of Mitoku-san.",
   "notes": "Misasa's claim — 'seven days at Misasa cures all ills' — and the pilgrimage climb to the precariously built Nageiredo hall of Sanbutsu-ji make it a two-part day.",
@@ -117,5 +117,28 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
-  }
+  },
+  "editorial": {
+    "lifecycle": "legacy",
+    "sources": [
+      {
+        "type": "tourism_board",
+        "url": "https://misasaonsen.jp/",
+        "title": "Misasa Onsen — openingHours",
+        "accessedAt": "2026-12-20"
+      }
+    ],
+    "checkedAt": "2026-12-20",
+    "fieldSources": {
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://misasaonsen.jp/",
+          "title": "Misasa Onsen — openingHours",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "openingHoursJa": "入浴時間や休業日は施設によって異なります。"
 }

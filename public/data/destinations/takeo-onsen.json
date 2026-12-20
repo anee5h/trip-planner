@@ -58,11 +58,11 @@
   },
   "reservation": "Baths are walk-in",
   "parking": "Free lots near the bathhouse",
-  "officialWebsite": "https://www.takeo-kankou.jp/",
-  "businessHours": "Public bathhouse open daily (hours vary by bath); see official site",
+  "officialWebsite": "https://www.takeo-kk.net/",
+  "businessHours": "Bath hours and closing days vary by facility.",
   "openingHoursMetadata": {
-    "sourceUrl": "https://www.takeo-kankou.jp/",
-    "verifiedAt": "2026-09-05"
+    "sourceUrl": "https://www.takeo-kk.net/spa/001331.php",
+    "verifiedAt": "2026-12-20"
   },
   "description": "1,300-year-old hot spring town dominated by the vermilion-lattice bathhouse designed by Tokyo Tower architect Tachū Naitō.",
   "notes": "Takeo's spring is rated one of Japan's three celebrated bathhouses; the riverbank footpath and nearby Takeo Shrine complete a relaxed day.",
@@ -110,5 +110,36 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
-  }
+  },
+  "editorial": {
+    "lifecycle": "legacy",
+    "sources": [
+      {
+        "type": "tourism_board",
+        "url": "https://www.takeo-kk.net/spa/001331.php",
+        "title": "Takeo Onsen — openingHours",
+        "accessedAt": "2026-12-20"
+      }
+    ],
+    "checkedAt": "2026-12-20",
+    "fieldSources": {
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.takeo-kk.net/spa/001331.php",
+          "title": "Takeo Onsen — openingHours",
+          "accessedAt": "2026-12-20"
+        }
+      ],
+      "recommendedVisitHours": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "duration-model-v1; kind band 'onsen'",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
+  },
+  "openingHoursJa": "入浴時間や休業日は施設によって異なります。"
 }

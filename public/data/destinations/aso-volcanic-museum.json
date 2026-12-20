@@ -115,9 +115,15 @@
         "url": "https://en.wikipedia.org/wiki/Mount_Aso",
         "title": "Mount Aso",
         "accessedAt": "2026-08-04"
+      },
+      {
+        "type": "official",
+        "url": "https://asomuse.jp/",
+        "title": "Aso Volcano Museum — openingHours",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR 12C Kyushu Regional Expansion",
     "changes": [
@@ -162,6 +168,14 @@
           "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://asomuse.jp/",
+          "title": "Aso Volcano Museum — openingHours",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -170,8 +184,8 @@
   "openingHours": "09:00–17:00",
   "openingHoursJa": "09:00～17:00",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.asomuseum.jp/en/"
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://asomuse.jp/"
   },
   "notesJa": "火口へ向かう前の火山状況確認に便利です。",
   "bestSeason": "All Year (indoor)",

@@ -91,13 +91,13 @@
         "accessedAt": "2026-07-29"
       },
       {
-        "type": "official",
-        "url": "https://www.susukino-ta.jp/",
-        "title": "Official website for Susukino",
-        "accessedAt": "2026-07-29"
+        "type": "tourism_board",
+        "url": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
+        "title": "Susukino — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-07-29",
+    "checkedAt": "2026-12-20",
     "freshness": "review_due",
     "changeSummary": "v1.9.3 semantic audit; awaiting individual editorial review",
     "fieldSources": {
@@ -120,9 +120,9 @@
       "officialWebsite": [
         {
           "type": "official",
-          "url": "https://www.susukino-ta.jp/",
+          "url": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
           "title": "Official website for Susukino",
-          "accessedAt": "2026-07-29"
+          "accessedAt": "2026-12-20"
         }
       ],
       "comfort": [
@@ -139,6 +139,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; template metre value 6500 replaced by walk-share estimate (FIX_UNIT): 50% of 3h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
+          "title": "Susukino — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     },
@@ -162,7 +170,7 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "officialWebsite": "https://www.susukino-ta.jp/",
+  "officialWebsite": "https://www.sapporo.travel/en/night-view-guide/spot/susukino/",
   "businessHours": "Open access",
   "municipalityId": "Hokkaido:sapporo",
   "comfortMetadata": {
@@ -198,8 +206,10 @@
     },
     "scope": "open_area",
     "basis": "Susukino: public entertainment district, free to walk (official association)",
-    "sourceUrls": ["https://www.susukino-ta.jp/"],
-    "checkedAt": "2026-08-28"
+    "sourceUrls": [
+      "https://www.sapporo.travel/en/night-view-guide/spot/susukino/"
+    ],
+    "checkedAt": "2026-12-20"
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

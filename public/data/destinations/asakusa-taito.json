@@ -72,24 +72,33 @@
     "min": 4,
     "max": 6
   },
-  "officialWebsite": "https://www.taito-city.tokyo.jp/",
+  "officialWebsite": "https://t-navi.city.taito.lg.jp/",
   "businessHours": "09:00 - 17:00 (Daily)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.taito-city.tokyo.jp/",
-        "title": "Asakusa (Taito) official website",
-        "accessedAt": "2026-08-02"
+        "type": "tourism_board",
+        "url": "https://t-navi.city.taito.lg.jp/",
+        "title": "Asakusa (Taito) — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
-    "fieldSources": {}
+    "fieldSources": {
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://t-navi.city.taito.lg.jp/",
+          "title": "Asakusa (Taito) — admission",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   },
   "nameJa": "浅草",
   "content": {
@@ -151,8 +160,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Asakusa (Taito) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.taito-city.tokyo.jp/"],
-    "checkedAt": "2026-08-28",
+    "sourceUrls": ["https://t-navi.city.taito.lg.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

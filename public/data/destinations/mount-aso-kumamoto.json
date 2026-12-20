@@ -63,13 +63,13 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "https://www.aso-kankou.jp/",
+  "officialWebsite": "https://www.aso-volcano.jp/",
   "ratingsSchemaVersion": 2,
   "municipalityId": "Kumamoto:aso",
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-04",
     "reviewedBy": "Kyushu Regional Editorial Batch",
     "sources": [
@@ -78,6 +78,12 @@
         "url": "https://en.wikipedia.org/wiki/Mount_Aso",
         "title": "Mount Aso",
         "accessedAt": "2026-08-04"
+      },
+      {
+        "type": "official",
+        "url": "https://www.aso-volcano.jp/",
+        "title": "Mount Aso Active Caldera — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -95,6 +101,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; template metre value 3000 replaced by walk-share estimate (FIX_UNIT): 50% of 5h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.aso-volcano.jp/",
+          "title": "Mount Aso Active Caldera — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -163,8 +177,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Mount Aso Active Caldera as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.aso-kankou.jp/"],
-    "checkedAt": "2026-08-28",
+    "sourceUrls": ["https://www.aso-volcano.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

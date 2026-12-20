@@ -107,9 +107,15 @@
         "url": "https://jokaku.jp/business/great-castles/",
         "title": "Japan Castle Foundation 日本100名城 official list",
         "accessedAt": "2026-08-12"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/",
+        "title": "Matsumae Castle — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR B 100名城 audit: new record completing the official list",
     "fieldSources": {
@@ -119,6 +125,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; walk-share estimate: 60% of 3.5h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/",
+          "title": "Matsumae Castle — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -156,8 +170,10 @@
     },
     "scope": "open_area",
     "basis": "Castle park/core free; keep history museum ¥360 optional.",
-    "sourceUrls": ["https://www.matsumae-castle.jp/"],
-    "checkedAt": "2026-08-14"
+    "sourceUrls": [
+      "https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/"
+    ],
+    "checkedAt": "2026-12-20"
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

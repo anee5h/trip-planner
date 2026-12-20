@@ -49,7 +49,7 @@
     "attribution": "inunami, CC BY 2.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyusen_do_20160829141937_(31352377344).jpg"
   },
-  "officialWebsite": "https://www.vill.kuma.kumamoto.jp/",
+  "officialWebsite": "https://kyusendo.jp/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Kumamoto:kuma",
@@ -96,12 +96,18 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.vill.kuma.kumamoto.jp/",
+        "url": "https://kyusendo.jp/",
         "title": "Kyusendo Cave official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://kyusendo.jp/play/course",
+        "title": "Kyusendo Cave — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR E thematic audit: new curated member record",
     "fieldSources": {
@@ -111,6 +117,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; walk-share estimate: 80% of 2h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://kyusendo.jp/play/course",
+          "title": "Kyusendo Cave — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -140,16 +154,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 1100,
+      "max": 1100
     },
-    "scope": "open_area",
-    "basis": "The catalogue identity represents Kyusendo Cave as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.vill.kuma.kumamoto.jp/"],
-    "checkedAt": "2026-08-28",
+    "scope": "general_entry",
+    "basis": "Operator lists standard adult entry at ¥1,100 (high school age and above), excluding optional activities.",
+    "sourceUrls": ["https://kyusendo.jp/play/course"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

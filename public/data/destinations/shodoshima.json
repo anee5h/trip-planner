@@ -51,7 +51,7 @@
     "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shodoshima_Olive_Park_Shodo_Island_Japan04n.jpg"
   },
-  "officialWebsite": "https://www.shodoshima-kankou.jp/",
+  "officialWebsite": "https://shodoshima.or.jp/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Kagawa:shodoshima",
@@ -106,18 +106,18 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.shodoshima-kankou.jp/",
-        "title": "Shodoshima Island official page",
-        "accessedAt": "2026-08-12"
-      },
-      {
-        "type": "official",
         "url": "https://www.shodoshima-ferry.co.jp/lang/en.html",
         "title": "Official destination or transport access source",
         "accessedAt": "2026-09-02"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://shodoshima.or.jp/",
+        "title": "Shodoshima Island — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR E thematic audit: new curated member record",
     "fieldSources": {
@@ -151,6 +151,14 @@
           "url": "https://www.shodoshima-ferry.co.jp/lang/en.html",
           "title": "official local-access mode evidence",
           "accessedAt": "2026-09-02"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://shodoshima.or.jp/",
+          "title": "Shodoshima Island — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     },
@@ -197,8 +205,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Shodoshima Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.shodoshima-kankou.jp/"],
-    "checkedAt": "2026-08-28",
+    "sourceUrls": ["https://shodoshima.or.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -9095,3 +9095,413 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### hanamiyama-park
 
 - Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+## 60. KAI-572 (1/2) — Replace 80 DNS-missing, refused, 500/503, and wrong official/source URLs
+
+- Date: 2026-12-20.
+- Reason: Correct broken and misdirected links, align admission and hours with replacement evidence, and distinguish optional activities from required entry.
+- Related PR: KAI-572 (1/2) (Local work).
+- Canonical SHA-256: `6890f0b56907` → `9746238cdfb7`.
+- Revert: no.
+
+- Source (2026-12-20): [https://akita-fun.jp/spots/14](https://akita-fun.jp/spots/14).
+- Source (2026-12-20): [https://akita-fun.jp/spots/4](https://akita-fun.jp/spots/4).
+- Source (2026-12-20): [https://akiyoshidai-park.com/spot/akiyoshi-do.html](https://akiyoshidai-park.com/spot/akiyoshi-do.html).
+- Source (2026-12-20): [https://ashigara-local.jp/](https://ashigara-local.jp/).
+- Source (2026-12-20): [https://asomuse.jp/](https://asomuse.jp/).
+- Source (2026-12-20): [https://bepputower.co.jp/](https://bepputower.co.jp/).
+- Source (2026-12-20): [https://chokaitobishima.com/](https://chokaitobishima.com/).
+- Source (2026-12-20): [https://daytrip-izushi.jp/](https://daytrip-izushi.jp/).
+- Source (2026-12-20): [https://feel-the-zao.jp/tour/tour-660/](https://feel-the-zao.jp/tour/tour-660/).
+- Source (2026-12-20): [https://fuefukigawafp.co.jp/](https://fuefukigawafp.co.jp/).
+- Source (2026-12-20): [https://fuku-iro.jp/](https://fuku-iro.jp/).
+- Source (2026-12-20): [https://hamamatsu-daisuki.net/](https://hamamatsu-daisuki.net/).
+- Source (2026-12-20): [https://hpmmuseum.jp/?lang=eng](https://hpmmuseum.jp/?lang=eng).
+- Source (2026-12-20): [https://ichijo-dani.com/](https://ichijo-dani.com/).
+- Source (2026-12-20): [https://inasayama.info/](https://inasayama.info/).
+- Source (2026-12-20): [https://inasayama.info/observatory/](https://inasayama.info/observatory/).
+- Source (2026-12-20): [https://kaminoyama-castle.info/](https://kaminoyama-castle.info/).
+- Source (2026-12-20): [https://kyoukaigun.jp/](https://kyoukaigun.jp/).
+- Source (2026-12-20): [https://kyoukaigun.jp/en/](https://kyoukaigun.jp/en/).
+- Source (2026-12-20): [https://kyusendo.jp/](https://kyusendo.jp/).
+- Source (2026-12-20): [https://misasaonsen.jp/](https://misasaonsen.jp/).
+- Source (2026-12-20): [https://mt-myogi.net/](https://mt-myogi.net/).
+- Source (2026-12-20): [https://myougi.or.jp/](https://myougi.or.jp/).
+- Source (2026-12-20): [https://nagoyaaqua.jp/garden-pier/port-building/](https://nagoyaaqua.jp/garden-pier/port-building/).
+- Source (2026-12-20): [https://naramachiinfo.jp/](https://naramachiinfo.jp/).
+- Source (2026-12-20): [https://ninnaji.jp/](https://ninnaji.jp/).
+- Source (2026-12-20): [https://okageyokocho.com/](https://okageyokocho.com/).
+- Source (2026-12-20): [https://oya-stone-city.jp/](https://oya-stone-city.jp/).
+- Source (2026-12-20): [https://saikoku33.gr.jp/](https://saikoku33.gr.jp/).
+- Source (2026-12-20): [https://sankan.kunaicho.go.jp/english/index.html](https://sankan.kunaicho.go.jp/english/index.html).
+- Source (2026-12-20): [https://sapporo-bier-garten.jp/other/museum/](https://sapporo-bier-garten.jp/other/museum/).
+- Source (2026-12-20): [https://shinsekaiofficial.com/](https://shinsekaiofficial.com/).
+- Source (2026-12-20): [https://shodoshima.or.jp/](https://shodoshima.or.jp/).
+- Source (2026-12-20): [https://spa-u.net/](https://spa-u.net/).
+- Source (2026-12-20): [https://sumpu-castlepark.com/](https://sumpu-castlepark.com/).
+- Source (2026-12-20): [https://t-navi.city.taito.lg.jp/](https://t-navi.city.taito.lg.jp/).
+- Source (2026-12-20): [https://taketomijima.jp/](https://taketomijima.jp/).
+- Source (2026-12-20): [https://tazawako-kakunodate.com/spots/6225/](https://tazawako-kakunodate.com/spots/6225/).
+- Source (2026-12-20): [https://towadako.or.jp/](https://towadako.or.jp/).
+- Source (2026-12-20): [https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/](https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/).
+- Source (2026-12-20): [https://visit-chiyoda.tokyo/en/](https://visit-chiyoda.tokyo/en/).
+- Source (2026-12-20): [https://visit-minato-city.tokyo/en/](https://visit-minato-city.tokyo/en/).
+- Source (2026-12-20): [https://visitshirakami.com/](https://visitshirakami.com/).
+- Source (2026-12-20): [https://www.akiuonsenkumiai.com/](https://www.akiuonsenkumiai.com/).
+- Source (2026-12-20): [https://www.aso-volcano.jp/](https://www.aso-volcano.jp/).
+- Source (2026-12-20): [https://www.beppu-jigoku.com/](https://www.beppu-jigoku.com/).
+- Source (2026-12-20): [https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html](https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html).
+- Source (2026-12-20): [https://www.city.ueda.nagano.jp/site/uedajo/](https://www.city.ueda.nagano.jp/site/uedajo/).
+- Source (2026-12-20): [https://www.eco-oirase.com/ja](https://www.eco-oirase.com/ja).
+- Source (2026-12-20): [https://www.feel-kobe.jp/facilities/0000000093/](https://www.feel-kobe.jp/facilities/0000000093/).
+- Source (2026-12-20): [https://www.hirosakipark.jp/](https://www.hirosakipark.jp/).
+- Source (2026-12-20): [https://www.ikaho-kankou.com/](https://www.ikaho-kankou.com/).
+- Source (2026-12-20): [https://www.inacity.jp/kankojoho/sakura_meisho/takatojoshi_sakura/index.html](https://www.inacity.jp/kankojoho/sakura_meisho/takatojoshi_sakura/index.html).
+- Source (2026-12-20): [https://www.kanagawa-kankou.or.jp/spot/1234](https://www.kanagawa-kankou.or.jp/spot/1234).
+- Source (2026-12-20): [https://www.kanko-toshima.jp/](https://www.kanko-toshima.jp/).
+- Source (2026-12-20): [https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno](https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno).
+- Source (2026-12-20): [https://www.kitokitohimi.com/](https://www.kitokitohimi.com/).
+- Source (2026-12-20): [https://www.kunaicho.go.jp/visit/higashigyoen/index.html](https://www.kunaicho.go.jp/visit/higashigyoen/index.html).
+- Source (2026-12-20): [https://www.miho.jp/en/](https://www.miho.jp/en/).
+- Source (2026-12-20): [https://www.mojiko.info/](https://www.mojiko.info/).
+- Source (2026-12-20): [https://www.my-kagawa.jp/feature/yashima/top](https://www.my-kagawa.jp/feature/yashima/top).
+- Source (2026-12-20): [https://www.my-kagawa.jp/ritsuringarden/](https://www.my-kagawa.jp/ritsuringarden/).
+- Source (2026-12-20): [https://www.nagoya-info.jp/en/spot/detail/11/](https://www.nagoya-info.jp/en/spot/detail/11/).
+- Source (2026-12-20): [https://www.nagoyajo.city.nagoya.jp/](https://www.nagoyajo.city.nagoya.jp/).
+- Source (2026-12-20): [https://www.nakijinson.jp/spot.php?id=13&ct=1](https://www.nakijinson.jp/spot.php?id=13&ct=1).
+- Source (2026-12-20): [https://www.naraijuku.com/](https://www.naraijuku.com/).
+- Source (2026-12-20): [https://www.nasukogen.org/](https://www.nasukogen.org/).
+- Source (2026-12-20): [https://www.notohantou.com/](https://www.notohantou.com/).
+- Source (2026-12-20): [https://www.oki-geopark.jp/](https://www.oki-geopark.jp/).
+- Source (2026-12-20): [https://www.pref.kumamoto.jp/site/museum/](https://www.pref.kumamoto.jp/site/museum/).
+- Source (2026-12-20): [https://www.princehotels.co.jp/amuse/onioshidashi/](https://www.princehotels.co.jp/amuse/onioshidashi/).
+- Source (2026-12-20): [https://www.sapporo.travel/en/night-view-guide/spot/susukino/](https://www.sapporo.travel/en/night-view-guide/spot/susukino/).
+- Source (2026-12-20): [https://www.sasebo99.com/tour/100011](https://www.sasebo99.com/tour/100011).
+- Source (2026-12-20): [https://www.shosenkyo-kankoukyokai.com/](https://www.shosenkyo-kankoukyokai.com/).
+- Source (2026-12-20): [https://www.syonyudo.com/](https://www.syonyudo.com/).
+- Source (2026-12-20): [https://www.takedajinja.or.jp/](https://www.takedajinja.or.jp/).
+- Source (2026-12-20): [https://www.takeo-kk.net/](https://www.takeo-kk.net/).
+- Source (2026-12-20): [https://www.ujikamijinja.jp/](https://www.ujikamijinja.jp/).
+- Source (2026-12-20): [https://www.visitogasawara.com/](https://www.visitogasawara.com/).
+- Source (2026-12-20): [https://www.zushitrip.com/](https://www.zushitrip.com/).
+- Source (2026-12-20): [https://www.syonyudo.com/%E5%85%A5%E5%A0%B4%E6%96%99%E9%87%91/](https://www.syonyudo.com/%E5%85%A5%E5%A0%B4%E6%96%99%E9%87%91/).
+- Source (2026-12-20): [https://www.pref.kumamoto.jp/site/museum/177223.html](https://www.pref.kumamoto.jp/site/museum/177223.html).
+- Source (2026-12-20): [https://kyusendo.jp/play/course](https://kyusendo.jp/play/course).
+- Source (2026-12-20): [https://inasayama.info/ropeway/](https://inasayama.info/ropeway/).
+- Source (2026-12-20): [https://www.princehotels.co.jp/nippon/article/103.html](https://www.princehotels.co.jp/nippon/article/103.html).
+- Source (2026-12-20): [https://oura-church.jp/guide/](https://oura-church.jp/guide/).
+- Source (2026-12-20): [https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide/](https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide/).
+- Source (2026-12-20): [https://www.takeo-kk.net/spa/001331.php](https://www.takeo-kk.net/spa/001331.php).
+- Source (2026-12-20): [https://spa-u.net/facility/2017/05/kisenkan.php](https://spa-u.net/facility/2017/05/kisenkan.php).
+
+### akasaka-minato
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### akihabara-chiyoda
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### akiu-onsen-miyagi
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### akiyoshido-cave-yamaguchi
+
+- Changed paths: `officialWebsite`.
+
+### asakusa-taito
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### ashigara
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### aso-volcanic-museum
+
+- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.openingHours`, `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
+
+### atsuta-shrine-nagoya
+
+- Changed paths: `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `localTransport.sourceUrls`, `localTransport.basis`, `editorial`.
+
+### beppu-hells-oita
+
+- Changed paths: `officialWebsite`, `editorial.checkedAt`.
+
+### beppu-tower
+
+- Changed paths: `editorial.sources`, `editorial.checkedAt`, `officialWebsite`.
+
+### chokai-san
+
+- Changed paths: `officialWebsite`.
+
+### dakigaeri-valley-akita
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### edo-castle-tokyo
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### fuefukigawa-fruit-park
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### fukui
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial`.
+
+### hida-cave
+
+- Changed paths: `notes`, `officialWebsite`, `content.en.notes`, `content.ja.notes`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### himi
+
+- Changed paths: `officialWebsite`.
+
+### hirosaki-castle
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.transportOptions`.
+
+### hiroshima-peace-memorial
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### ichijodani-castle
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### ikaho-stone-steps
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.sources`, `editorial.fieldSources.name`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.relationships`, `editorial.fieldSources.admission`, `editorial.checkedAt`.
+
+### ikebukuro-toshima
+
+- Changed paths: `reservation`, `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`, `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.reviewIntervalMonths`.
+
+### imperial-palace-chiyoda
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### izushi-castle-town
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### kakunodate-samurai-district-akita
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### kaminoyama-castle-town
+
+- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### kanayama-shrine
+
+- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.officialWebsite`, `editorial.fieldSources.admission`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### kouri-island-okinawa
+
+- Changed paths: `officialWebsite`, `editorial.checkedAt`, `editorial.sources`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### kumamoto-prefectural-art-museum
+
+- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.openingHours`, `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
+
+### kyusendo-cave
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### lake-hamanako
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial`.
+
+### lake-towada-aomori
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### matsumae-castle
+
+- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### miho-museum-koka
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`.
+
+### misasa-onsen
+
+- Changed paths: `officialWebsite`, `businessHours`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`, `editorial`, `openingHoursJa`.
+
+### mojiko-retro-district
+
+- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `editorial.fieldSources.openingHours`, `officialWebsite`, `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### mount-aso-kumamoto
+
+- Changed paths: `officialWebsite`, `editorial.checkedAt`, `editorial.sources`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### mount-inasa-nagasaki
+
+- Changed paths: `officialWebsite`, `editorial.checkedAt`, `editorial.sources`, `editorial.fieldSources.admission`, `editorial.fieldSources.openingHours`, `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### mozufuruichi-kofun-osaka
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### mt-myogi
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.sources`, `editorial.fieldSources.name`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.relationships`, `editorial.fieldSources.admission`, `editorial.checkedAt`.
+
+### myogi-shrine
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.sources`, `editorial.fieldSources.name`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.relationships`, `editorial.fieldSources.admission`, `editorial.checkedAt`.
+
+### nagano-narai-juku
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial`.
+
+### nagoya-castle-aichi
+
+- Changed paths: `officialWebsite`.
+
+### nagoya-port-tower
+
+- Changed paths: `officialWebsite`.
+
+### naramachi-historic-district
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`.
+
+### nasu
+
+- Changed paths: `officialWebsite`.
+
+### ninna-ji
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.description`, `editorial.fieldSources.content.en.description`, `editorial.fieldSources.content.ja.description`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### noto
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`.
+
+### nunobiki-falls
+
+- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.description`, `editorial.fieldSources.content.en.description`, `editorial.fieldSources.content.ja.description`, `editorial.fieldSources.admission`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### nyuto-onsen-akita
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### ogasawara-islands-tokyo
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### oirase-gorge-aomori
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### okage-yokocho-oharai-machi
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### okama-crater-yamagata
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### oki-islands
+
+- Changed paths: `officialWebsite`.
+
+### onioshidashi-park
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.sources`, `editorial.fieldSources.officialWebsite`, `editorial.fieldSources.description`, `editorial.fieldSources.highlights`, `editorial.fieldSources.content`, `editorial.fieldSources.admission`, `editorial.fieldSources.localTransport`, `editorial.fieldSources.relationships`, `editorial.checkedAt`.
+
+### oura-church-nagasaki
+
+- Changed paths: `officialWebsite`, `editorial.checkedAt`, `editorial.sources`, `editorial.fieldSources.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
+
+### ritsurin-garden
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### saigoku-33
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### sapporo-beer-museum
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`.
+
+### sasebo-naval-port-cruise
+
+- Changed paths: `content.en.description`, `content.en.highlights`, `content.en.openingHours`, `content.ja.description`, `content.ja.highlights`, `content.ja.openingHours`, `description`, `highlights`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`, `reservation`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.openingHours`, `officialWebsite`, `admission.checkedAt`, `reservationJa`.
+
+### shinsekai
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### shirakami-sanchi
+
+- Changed paths: `officialWebsite`.
+
+### shodoshima
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### sunpu-castle
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### susukino
+
+- Changed paths: `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.officialWebsite`, `editorial.fieldSources.admission`, `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### takato-castle-nagano
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial`.
+
+### takeda-castle-yamanashi
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial`.
+
+### takeo-onsen
+
+- Changed paths: `officialWebsite`, `businessHours`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`, `editorial`, `openingHoursJa`.
+
+### taketomi-island
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### ueda-castle-nagano
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial`.
+
+### ueno-park
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`.
+
+### uji-tea-culture-center
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### ureshino-onsen
+
+- Changed paths: `officialWebsite`, `businessHours`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`, `editorial`, `openingHoursJa`.
+
+### utsunomiya-oya
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### yamanashi-shosenkyo-gorge
+
+- Changed paths: `officialWebsite`, `admission.sourceUrls`, `admission.checkedAt`, `editorial`.
+
+### yashima-takamatsu
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### zushi
+
+- Changed paths: `officialWebsite`, `editorial.sources`, `editorial.checkedAt`, `editorial.fieldSources.admission`, `admission.sourceUrls`, `admission.checkedAt`.

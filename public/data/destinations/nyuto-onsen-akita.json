@@ -81,7 +81,7 @@
     "min": 4,
     "max": 7
   },
-  "officialWebsite": "https://www.nyuto-onsenkyo.gr.jp/",
+  "officialWebsite": "https://tazawako-kakunodate.com/spots/6225/",
   "businessHours": "Day-use bathing hours vary by inn (e.g. Tsurunoyu 10:00–15:30, closed Mondays)",
   "ratingsSchemaVersion": 2,
   "municipalityId": "Akita:semboku",
@@ -93,9 +93,15 @@
         "url": "https://www.city.semboku.akita.jp/sightseeing/spot/02.html",
         "title": "Senboku City — Nyuto Onsen",
         "accessedAt": "2026-08-11"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://tazawako-kakunodate.com/spots/6225/",
+        "title": "Nyuto Onsen — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-11",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-57 existing-data audit correction",
     "changes": [
@@ -121,6 +127,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; template metre value 2000 replaced by walk-share estimate (FIX_UNIT): 50% of 7h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://tazawako-kakunodate.com/spots/6225/",
+          "title": "Nyuto Onsen — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -158,8 +172,8 @@
     },
     "scope": "open_area",
     "basis": "Nyuto onsen village: free to walk; each ryokan bath has onsen fee (pass ~¥600/day)",
-    "sourceUrls": ["https://www.nyuto-onsenkyo.gr.jp/"],
-    "checkedAt": "2026-08-28"
+    "sourceUrls": ["https://tazawako-kakunodate.com/spots/6225/"],
+    "checkedAt": "2026-12-20"
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

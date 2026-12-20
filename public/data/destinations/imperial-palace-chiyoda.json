@@ -67,20 +67,20 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "https://sento.kunaicho.go.jp/Kyoto/",
+  "officialWebsite": "https://sankan.kunaicho.go.jp/english/index.html",
   "businessHours": "Outer grounds 24h; East Gardens 09:00-16:30, closed Mon & Fri",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://sento.kunaicho.go.jp/Kyoto/",
-        "title": "Imperial Palace (Chiyoda) official website",
-        "accessedAt": "2026-08-02"
+        "type": "government",
+        "url": "https://sankan.kunaicho.go.jp/english/index.html",
+        "title": "Imperial Palace (Chiyoda) — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
@@ -91,6 +91,14 @@
           "url": "catalogue-model://kai-89",
           "title": "comfort-model-v1; FIX_CONTRADICTION impossible walkingIntensity derived from walkingMin",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "government",
+          "url": "https://sankan.kunaicho.go.jp/english/index.html",
+          "title": "Imperial Palace (Chiyoda) — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -177,8 +185,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Imperial Palace (Chiyoda) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://sento.kunaicho.go.jp/Kyoto/"],
-    "checkedAt": "2026-08-28",
+    "sourceUrls": ["https://sankan.kunaicho.go.jp/english/index.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

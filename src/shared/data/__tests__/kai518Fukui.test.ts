@@ -157,7 +157,7 @@ describe("KAI-518 Fukui catalogue additions and hub promotion", () => {
     expect(fukui.municipalityId).toBe("Fukui:fukui");
     expect(fukui.name).toBe("Fukui City");
     expect(fukui.nameJa).toBe("福井市");
-    expect(fukui.officialWebsite).toBe("https://www.fukuikankou.jp/");
+    expect(fukui.officialWebsite).toBe("https://fuku-iro.jp/");
     expect(fukui.coordinates).toEqual({ lat: 36.0641, lng: 136.2195 });
 
     const featuredIds =

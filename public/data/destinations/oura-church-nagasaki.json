@@ -81,12 +81,12 @@
     "min": 5,
     "max": 7
   },
-  "officialWebsite": "https://nagasaki-oura-church.jp/",
+  "officialWebsite": "https://kyoukaigun.jp/",
   "municipalityId": "Nagasaki:nagasaki",
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-04",
     "reviewedBy": "Kyushu Regional Editorial Batch",
     "sources": [
@@ -95,6 +95,12 @@
         "url": "https://en.wikipedia.org/wiki/%C5%8Cura_Church",
         "title": "Ōura Church",
         "accessedAt": "2026-08-04"
+      },
+      {
+        "type": "official",
+        "url": "https://oura-church.jp/guide/",
+        "title": "Hidden Christian Sites in the Nagasaki Region — openingHours",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -104,6 +110,14 @@
           "url": "catalogue-model://kai-89",
           "title": "comfort-model-v1; derived from indoorPercent=35, kind='', walkingMin=120",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://oura-church.jp/guide/",
+          "title": "Hidden Christian Sites in the Nagasaki Region — openingHours",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -117,14 +131,14 @@
         "潜伏キリシタン関連の世界遺産",
         "隣接する旧羅典神学校とキリシタン資料館"
       ],
-      "openingHours": "08:30～18:00"
+      "openingHours": "大浦天主堂：3〜10月は8:30〜18:00、11〜2月は8:30〜17:30。最終入場は閉館30分前。"
     }
   },
-  "openingHours": "08:30–18:00",
-  "openingHoursJa": "08:30～18:00",
+  "openingHours": "Oura Church: 08:30–18:00 Mar–Oct, 08:30–17:30 Nov–Feb. Last entry 30 minutes before closing.",
+  "openingHoursJa": "大浦天主堂：3〜10月は8:30〜18:00、11〜2月は8:30〜17:30。最終入場は閉館30分前。",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://nagasaki-oura-church.jp/en"
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://oura-church.jp/guide/"
   },
   "notesJa": "日曜朝のミサ中の観光はご遠慮ください。",
   "transportMetadata": {

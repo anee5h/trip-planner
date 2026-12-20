@@ -47,7 +47,7 @@
     "Otome Road"
   ],
   "description": "Ikebukuro (Toshima) is a scenic destination in the Tokyo region of Japan, offering rich history and cultural attractions.",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Reservations depend on the venue.",
   "parking": "Commercial district paid parking garages available nearby.",
   "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
   "schemaVersion": 2,
@@ -73,24 +73,33 @@
     "min": 7,
     "max": 9
   },
-  "officialWebsite": "https://www.toshima-kanko.jp/",
+  "officialWebsite": "https://www.kanko-toshima.jp/",
   "businessHours": "09:00 - 17:00 (Daily)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.toshima-kanko.jp/",
-        "title": "Ikebukuro (Toshima) official website",
-        "accessedAt": "2026-08-02"
+        "type": "tourism_board",
+        "url": "https://www.kanko-toshima.jp/",
+        "title": "Ikebukuro (Toshima) — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
-    "fieldSources": {}
+    "fieldSources": {
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanko-toshima.jp/",
+          "title": "Ikebukuro (Toshima) — admission",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   },
   "nameJa": "池袋",
   "content": {
@@ -103,7 +112,7 @@
         "Otome Road"
       ],
       "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Reservations depend on the venue.",
       "parking": "Commercial district paid parking garages available nearby.",
       "openingHours": "10:00 - 20:00"
     },
@@ -111,7 +120,7 @@
       "name": "池袋",
       "description": "Ikebukuroは東京都を代表するショッピングと散策のスポットです。多種多様なショップやグルメが集まり、地元の活気と魅力溢れる時間を楽しめます。",
       "highlights": ["市散策", "池袋の名所"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "予約の要否は施設によって異なります。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "10:00 - 20:00（店舗により異なる）"
     }
@@ -121,7 +130,7 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "予約の要否は施設によって異なります。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "10:00 - 20:00",
   "openingHoursJa": "10:00 - 20:00（店舗により異なる）",
@@ -145,17 +154,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_free",
+    "state": "not_applicable",
     "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "bounded",
-      "min": 0,
-      "max": 0
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "FREE_ENTRY: Free admission (ledger LEDGER_VERIFIED)",
-    "sourceUrls": ["https://www.toshima-kanko.jp/"],
-    "checkedAt": "2026-08-14"
+    "scope": "open_area",
+    "basis": "The catalogue identity represents Ikebukuro (Toshima) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
+    "sourceUrls": ["https://www.kanko-toshima.jp/"],
+    "checkedAt": "2026-12-20",
+    "reviewIntervalMonths": 12
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

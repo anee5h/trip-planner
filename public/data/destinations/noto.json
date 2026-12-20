@@ -77,7 +77,7 @@
     "min": 3,
     "max": 6
   },
-  "officialWebsite": "https://www.noto-kanko.jp/",
+  "officialWebsite": "https://www.notohantou.com/",
   "businessHours": "Open access",
   "seasonMetadata": {
     "method": "model",
@@ -124,8 +124,8 @@
     },
     "scope": "open_area",
     "basis": "Noto Peninsula: public coastline free to visit (Noto tourism official)",
-    "sourceUrls": ["https://www.noto-kanko.jp/"],
-    "checkedAt": "2026-08-28"
+    "sourceUrls": ["https://www.notohantou.com/"],
+    "checkedAt": "2026-12-20"
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -146,9 +146,15 @@
         "url": "https://www.japan.travel/en/destinations/hokuriku-shinetsu/ishikawa/noto/",
         "title": "Official destination or transport access source",
         "accessedAt": "2026-09-02"
+      },
+      {
+        "type": "official",
+        "url": "https://www.notohantou.com/",
+        "title": "Noto Peninsula — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-09-02",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-87 P0 transport access repair",
     "changes": [
@@ -198,6 +204,14 @@
           "url": "catalogue-model://kai-89",
           "title": "comfort-model-v1; derived from indoorPercent=10, kind='nature', walkingMin=290",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.notohantou.com/",
+          "title": "Noto Peninsula — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }

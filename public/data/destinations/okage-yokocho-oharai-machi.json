@@ -22,7 +22,7 @@
     "lat": 34.4608,
     "lng": 136.7247
   },
-  "officialWebsite": "https://okageyokocho.jp/",
+  "officialWebsite": "https://okageyokocho.com/",
   "rating": 4.8,
   "editorial": {
     "rating": 4.8,
@@ -32,13 +32,13 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://okageyokocho.jp/",
-        "title": "Okage Yokocho & Oharai-machi",
-        "accessedAt": "2026-08-13"
+        "url": "https://okageyokocho.com/",
+        "title": "Okage Yokocho & Oharai-machi — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "walkingMin": [
@@ -47,6 +47,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; walk-share estimate: 50% of 2h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://okageyokocho.com/",
+          "title": "Okage Yokocho & Oharai-machi — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -141,8 +149,8 @@
     },
     "scope": "open_area",
     "basis": "Okage Yokocho: free to stroll (official site); food/souvenirs per stall",
-    "sourceUrls": ["https://okageyokocho.jp/"],
-    "checkedAt": "2026-08-28"
+    "sourceUrls": ["https://okageyokocho.com/"],
+    "checkedAt": "2026-12-20"
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

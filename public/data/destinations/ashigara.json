@@ -62,20 +62,20 @@
     "min": 4,
     "max": 8
   },
-  "officialWebsite": "https://www.town.kaisai.kanagawa.jp/",
+  "officialWebsite": "https://ashigara-local.jp/",
   "businessHours": "Open access",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.town.kaisai.kanagawa.jp/",
-        "title": "Ashigara official website",
-        "accessedAt": "2026-08-02"
+        "type": "tourism_board",
+        "url": "https://ashigara-local.jp/",
+        "title": "Ashigara — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
@@ -94,6 +94,14 @@
           "url": "catalogue-model://kai-89",
           "title": "comfort-model-v1; derived from indoorPercent=10, kind='mountain', walkingMin=60",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://ashigara-local.jp/",
+          "title": "Ashigara — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -178,8 +186,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Ashigara as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.town.kaisai.kanagawa.jp/"],
-    "checkedAt": "2026-08-28",
+    "sourceUrls": ["https://ashigara-local.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
