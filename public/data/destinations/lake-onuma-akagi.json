@@ -33,13 +33,15 @@
       "name": "Lake Onuma",
       "description": "Lake Onuma is Mount Akagi's central highland lake, a concrete nature destination distinct from the broader mountain record.",
       "highlights": ["Highland lake", "Mount Akagi scenery", "Lakeside nature"],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Lakeside trails are open access year-round; nearby Akagi General Tourist Information Center operates seasonally."
     },
     "ja": {
       "name": "大沼（赤城山）",
       "description": "大沼は赤城山の中心的な高原湖で、赤城山全体とは別に訪ねられる具体的な自然目的地です。",
       "highlights": ["高原湖", "赤城山の景観", "湖畔の自然"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "湖畔・遊歩道は通年散策可能。周辺の赤城山総合観光案内所は季節営業（4月中旬〜11月中旬、9:00〜16:00）。"
     }
   },
   "admission": {
@@ -209,5 +211,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'lake'"
+  },
+  "openingHours": "Lakeside trails are open access year-round; nearby Akagi General Tourist Information Center operates seasonally.",
+  "openingHoursJa": "湖畔・遊歩道は通年散策可能。周辺の赤城山総合観光案内所は季節営業（4月中旬〜11月中旬、9:00〜16:00）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.maebashi-cvb.com/"
   }
 }

@@ -110,5 +110,11 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "openingHours": "Open access general trails (most mountain roads and paths are impassable in winter, roughly late Nov–late May). Facility hours at World Heritage Center Fujisatokan: 09:00–17:00 (Apr–Dec), 10:00–16:00 (Jan–Mar).",
+  "openingHoursJa": "一般散策道は自由（概ね11月下旬〜5月下旬は積雪等により冬期通行止め）。白神山地世界遺産センター藤里館の施設営業時間：9:00〜17:00（4〜12月）、10:00〜16:00（1〜3月）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://visitshirakami.com/"
   }
 }

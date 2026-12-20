@@ -113,5 +113,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
   },
   "bestMonths": [7, 8],
-  "bestSeason": "Summer"
+  "bestSeason": "Summer",
+  "openingHours": "Open outdoor mountain area; typical climbing season runs Jul–Oct (Chokai Blue Line road opens late Apr to late Oct/early Nov, weather permitting).",
+  "openingHoursJa": "山岳エリアのため終日入山可能（一般的な登山シーズンは7月〜10月）。鳥海ブルーラインの開通期間は例年4月下旬〜10月下旬（天候により変動）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://chokaitobishima.com/"
+  }
 }

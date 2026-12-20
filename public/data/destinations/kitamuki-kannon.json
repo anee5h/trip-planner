@@ -41,7 +41,8 @@
         "Bessho Onsen temple walk",
         "Related but distinct from Anrakuji"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "07:00–16:30 (Mar–Apr, Oct–Nov); 07:00–17:00 (May–Sep); 07:00–16:00 (Dec–Feb). Stamp/charm office approx. 08:00–16:00."
     },
     "ja": {
       "name": "北向観音",
@@ -51,21 +52,25 @@
         "別所温泉の寺社散策",
         "安楽寺とは関連する別の寺院"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "7:00〜16:30（3〜4月・10〜11月）、7:00〜17:00（5〜9月）、7:00〜16:00（12〜2月）。授与所はおおむね8:00〜16:00。"
     }
   },
   "admission": {
-    "state": "unavailable",
-    "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
+    "state": "verified_free",
     "cost": {
-      "kind": "unavailable"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-    "sourceUrls": ["https://www.bessho-spa.jp/"],
-    "checkedAt": "2026-08-31",
-    "reviewIntervalMonths": 12
+    "basis": "FREE_ENTRY: Temple grounds and main hall worship are free.",
+    "provenance": "verified_source",
+    "checkedAt": "2026-12-20",
+    "sourceUrls": [
+      "https://www.kitamuki-kannon.com/",
+      "https://www.bessho-spa.jp/sight/temple.html"
+    ],
+    "currency": "JPY"
   },
   "transportOptions": {},
   "localAccessModes": ["train", "bus", "car"],
@@ -207,5 +212,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "07:00–16:30 (Mar–Apr, Oct–Nov); 07:00–17:00 (May–Sep); 07:00–16:00 (Dec–Feb). Stamp/charm office approx. 08:00–16:00.",
+  "openingHoursJa": "7:00〜16:30（3〜4月・10〜11月）、7:00〜17:00（5〜9月）、7:00〜16:00（12〜2月）。授与所はおおむね8:00〜16:00。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.bessho-spa.jp/sight/temple.html"
   }
 }

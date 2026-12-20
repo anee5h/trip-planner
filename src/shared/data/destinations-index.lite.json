@@ -2303,7 +2303,7 @@
       "lat": 35.7111543,
       "lng": 139.7954005
     },
-    "officialWebsite": "https://t-navi.city.taito.lg.jp/",
+    "officialWebsite": "https://e-asakusa.jp/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -4858,7 +4858,7 @@
       "lat": 35.8906,
       "lng": 140.4981
     },
-    "officialWebsite": "https://www.city.katori.lg.jp/",
+    "officialWebsite": "https://www.suigo-sawara.ne.jp/",
     "status": "published",
     "season": {
       "spring": 8,
@@ -5083,7 +5083,7 @@
       "lat": 35.2539,
       "lng": 140.1603
     },
-    "officialWebsite": "https://www.town.otaki.chiba.jp/",
+    "officialWebsite": "https://www.youroukeikoku.com/",
     "status": "published",
     "season": {
       "spring": 8,
@@ -8684,7 +8684,7 @@
       "lat": 33.585,
       "lng": 130.3831
     },
-    "officialWebsite": "https://www.city.fukuoka.lg.jp/",
+    "officialWebsite": "https://fukuokajyo.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -11200,7 +11200,7 @@
       "lat": 35.6488,
       "lng": 139.6474
     },
-    "officialWebsite": "https://www.city.setagaya.lg.jp/",
+    "officialWebsite": "https://gotokuji.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -13399,6 +13399,7 @@
       "rainFriendly": 8,
       "walkingIntensity": 5
     },
+    "openingHours": "09:00–21:30 (last entry 21:00). Closed Mondays (or next weekday if holiday) and Dec 29–Jan 1.",
     "relationships": {
       "parentDestinationId": "nagoya-city"
     }
@@ -17561,7 +17562,7 @@
       "lat": 35.3334,
       "lng": 139.5464
     },
-    "officialWebsite": "https://www.city.kamakura.kanagawa.jp/",
+    "officialWebsite": "https://jochiji.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -18014,7 +18015,7 @@
       "lat": 38.26822222,
       "lng": 140.86941667
     },
-    "officialWebsite": "https://www.city.sendai.jp/",
+    "officialWebsite": "https://www.sentabi.jp/spots/83",
     "officialWebsiteRequirement": "optional",
     "status": "beta",
     "seasonMetadata": {
@@ -22355,7 +22356,7 @@
       "lat": 34.6983,
       "lng": 135.1903
     },
-    "officialWebsite": "http://www.city.kobe.lg.jp/",
+    "officialWebsite": "https://www.kobeijinkan.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -39274,7 +39275,7 @@
       "lat": 35.18333333,
       "lng": 136.9
     },
-    "officialWebsite": "https://www.city.nagoya.jp/",
+    "officialWebsite": "https://osu.nagoya/ja/",
     "officialWebsiteRequirement": "none",
     "status": "beta",
     "seasonMetadata": {
@@ -40489,7 +40490,7 @@
       "lat": 35.0345,
       "lng": 135.7183
     },
-    "officialWebsite": "https://www.city.kyoto.lg.jp/",
+    "officialWebsite": "https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=482",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -41301,7 +41302,7 @@
       "lat": 35.8936,
       "lng": 139.634
     },
-    "officialWebsite": "https://www.city.saitama.jp/",
+    "officialWebsite": "https://stib.jp/saitama-aruki/area-omiya.php",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -44611,7 +44612,7 @@
       "lat": 35.6852,
       "lng": 139.71
     },
-    "officialWebsite": "https://www.city.shinjuku.lg.jp/",
+    "officialWebsite": "https://policies.env.go.jp/national-garden/shinjukugyoen/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -45458,6 +45459,7 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
+    "openingHours": "Shiretoko Nature Center: Apr 20–Oct 20 08:00–17:30; Oct 21–Apr 19 09:00–16:00. Closed Wednesdays in December and year-end/New Year holidays.",
     "relationships": {
       "gatewayHubId": "abashiri-city"
     }
@@ -50235,7 +50237,7 @@
       "lat": 35.6896,
       "lng": 139.6917
     },
-    "officialWebsite": "https://www.yokoso.metro.tokyo.lg.jp/",
+    "officialWebsite": "https://www.yokoso.metro.tokyo.lg.jp/en/tenbou/",
     "status": "published",
     "season": {
       "spring": 7,
@@ -50824,6 +50826,7 @@
       "lat": 35.681236,
       "lng": 139.767125
     },
+    "officialWebsite": "https://www.tokyostationcity.com/",
     "status": "published",
     "season": {
       "spring": 7,
@@ -54364,7 +54367,7 @@
       "lat": 35.8644,
       "lng": 138.7306
     },
-    "officialWebsite": "https://www.city.yamanashi.yamanashi.jp/",
+    "officialWebsite": "https://www.yamanashishi-kankou.com/nature/nishizawa_keikoku/",
     "status": "verified",
     "season": {
       "spring": 8,
@@ -60123,7 +60126,7 @@
       "lat": 35.6622,
       "lng": 139.4132
     },
-    "officialWebsite": "https://www.city.hino.lg.jp/",
+    "officialWebsite": "https://www.takahatafudoson.or.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -60242,7 +60245,7 @@
       "lat": 35.6704,
       "lng": 139.4242
     },
-    "officialWebsite": "https://www.city.hino.lg.jp/",
+    "officialWebsite": "https://www.hijikata-toshizo.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -60360,7 +60363,7 @@
       "lat": 35.6496,
       "lng": 139.404
     },
-    "officialWebsite": "https://www.city.hino.lg.jp/",
+    "officialWebsite": "https://www.keio-rail-land.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -62914,6 +62917,7 @@
       "lat": 34.4206,
       "lng": 132.4383
     },
+    "officialWebsite": "https://dive-hiroshima.com/explore/3320/",
     "officialWebsiteRequirement": "recommended",
     "status": "beta",
     "seasonMetadata": {
@@ -66841,6 +66845,7 @@
       "lat": 26.2152,
       "lng": 127.6851
     },
+    "officialWebsite": "https://naha-kokusaidori.okinawa/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -66931,6 +66936,7 @@
       "lat": 26.2206,
       "lng": 127.6711
     },
+    "officialWebsite": "https://naminouegu.jp/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -67021,6 +67027,7 @@
       "lat": 26.2173,
       "lng": 127.6763
     },
+    "officialWebsite": "https://www.fksn-okinawa.jp/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -67120,6 +67127,7 @@
       "lat": 26.6162,
       "lng": 127.9678
     },
+    "officialWebsite": "https://www.nagopine.com/",
     "status": "published",
     "season": {
       "spring": 7,
@@ -67222,6 +67230,7 @@
       "lat": 26.5273,
       "lng": 127.9288
     },
+    "officialWebsite": "https://www.busena-marinepark.com/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -67315,6 +67324,7 @@
       "lat": 26.6944,
       "lng": 127.8779
     },
+    "officialWebsite": "https://churaumi.okinawa/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -67417,6 +67427,7 @@
       "lat": 26.7042,
       "lng": 127.88
     },
+    "officialWebsite": "https://fukugi-namiki.com/find/fukugi/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -67615,6 +67626,7 @@
       "lat": 24.4533,
       "lng": 124.1425
     },
+    "officialWebsite": "https://yaeyama.or.jp/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -67705,6 +67717,7 @@
       "lat": 24.4988,
       "lng": 124.2882
     },
+    "officialWebsite": "https://ooritoori-ishigaki.com/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -67794,6 +67807,7 @@
       "lat": 24.4578,
       "lng": 124.1825
     },
+    "officialWebsite": "https://ooritoori-ishigaki.com/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -67884,6 +67898,7 @@
       "lat": 24.735,
       "lng": 125.2635
     },
+    "officialWebsite": "https://www.okinawastory.jp/spot/1089",
     "status": "published",
     "season": {
       "spring": 9,
@@ -67974,6 +67989,7 @@
       "lat": 24.819,
       "lng": 125.244
     },
+    "officialWebsite": "https://miyako-guide.net/",
     "status": "published",
     "season": {
       "spring": 9,
@@ -68071,6 +68087,7 @@
       "lat": 24.7262,
       "lng": 125.4678
     },
+    "officialWebsite": "https://miyako-island.net/beach_and_spot/beach_spot_019/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -68817,7 +68834,7 @@
       "lat": 32.7472,
       "lng": 129.8805
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.at-nagasaki.jp/spot/105",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -69141,7 +69158,7 @@
       "lat": 33.2788,
       "lng": 131.5025
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.takegawara-onsen.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -69247,7 +69264,7 @@
       "lat": 33.2856,
       "lng": 131.4742
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://kannawaonsen.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -69463,7 +69480,7 @@
       "lat": 33.2731,
       "lng": 131.3551
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://yufuin.gr.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -69666,7 +69683,7 @@
       "lat": 33.2633,
       "lng": 131.3556
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://yufuin.gr.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -69999,7 +70016,7 @@
       "lat": 33.52,
       "lng": 130.5334
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://dazaifu.org/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -70425,7 +70442,7 @@
       "lat": 32.8847,
       "lng": 131.0947
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.asocity-kanko.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -70525,7 +70542,7 @@
       "lat": 32.9983,
       "lng": 131.0744
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.asocity-kanko.jp/spot/daikanbou/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -70737,7 +70754,7 @@
       "lat": 31.8044,
       "lng": 131.4747
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.miyazaki-city.tourism.or.jp/spot/10137",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -70839,7 +70856,7 @@
       "lat": 31.95,
       "lng": 131.4153
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://h.park-miyazaki.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -71158,7 +71175,7 @@
       "lat": 32.7339,
       "lng": 131.3522
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://amanoiwato-jinja.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -71486,7 +71503,7 @@
       "lat": 30.3617,
       "lng": 130.5536
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://y-rekumori.com/shiratani_text/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -72647,7 +72664,7 @@
       "lat": 33.5667,
       "lng": 129.8547
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.marinepal-yobuko.co.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73159,7 +73176,7 @@
       "lat": 33.1522,
       "lng": 129.6914
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://www.sasebo99.com/spot/273",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -87707,7 +87724,7 @@
       "lat": 41.4298,
       "lng": 140.1084
     },
-    "officialWebsite": "https://www.town.matsumae.hokkaido.jp/",
+    "officialWebsite": "https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/",
     "status": "published",
     "season": {
       "spring": 10,
@@ -87922,7 +87939,7 @@
       "lat": 38.3067,
       "lng": 140.9883
     },
-    "officialWebsite": "https://www.city.tagajo.miyagi.jp/",
+    "officialWebsite": "https://www.tagakan.jp/course/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -88023,7 +88040,7 @@
       "lat": 39.7235,
       "lng": 140.1232
     },
-    "officialWebsite": "https://www.city.akita.lg.jp/",
+    "officialWebsite": "https://www.akita-yulala.jp/",
     "status": "published",
     "season": {
       "spring": 10,
@@ -88134,7 +88151,7 @@
       "lat": 38.2556,
       "lng": 140.3281
     },
-    "officialWebsite": "https://www.city.yamagata-yamagata.lg.jp/",
+    "officialWebsite": "https://yamagatakanko.com/attractions/detail_2304.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -88558,7 +88575,7 @@
       "lat": 36.405,
       "lng": 138.951
     },
-    "officialWebsite": "https://www.city.takasaki.gunma.jp/",
+    "officialWebsite": "https://www.takasaki-kankoukyoukai.or.jp/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -88658,7 +88675,7 @@
       "lat": 36.3178,
       "lng": 139.3775
     },
-    "officialWebsite": "https://www.city.ota.gunma.jp/",
+    "officialWebsite": "https://www.ota-kanko.jp/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -88759,7 +88776,7 @@
       "lat": 36.1092,
       "lng": 139.196
     },
-    "officialWebsite": "https://www.town.yorii.saitama.jp/",
+    "officialWebsite": "https://www.town.yorii.saitama.jp/site/rekishikan/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -88971,7 +88988,7 @@
       "lat": 35.6653,
       "lng": 138.5713
     },
-    "officialWebsite": "https://www.city.kofu.yamanashi.jp/",
+    "officialWebsite": "https://kofu-tourism.com/spot/",
     "status": "published",
     "season": {
       "spring": 10,
@@ -89191,7 +89208,7 @@
       "lat": 36.3273,
       "lng": 138.4172
     },
-    "officialWebsite": "https://www.city.komoro.lg.jp/",
+    "officialWebsite": "https://www.komoro-tour.jp/spot/castle/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -89402,7 +89419,7 @@
       "lat": 37.1471,
       "lng": 138.2056
     },
-    "officialWebsite": "https://www.city.joetsu.niigata.jp/",
+    "officialWebsite": "https://joetsukankonavi.jp/spot/detail.php?id=133",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -89617,7 +89634,7 @@
       "lat": 37.009,
       "lng": 136.9841
     },
-    "officialWebsite": "https://www.city.nanao.lg.jp/",
+    "officialWebsite": "https://www.city.nanao.lg.jp/syougai/nanaojoushi.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -89938,7 +89955,7 @@
       "lat": 35.1564,
       "lng": 138.992
     },
-    "officialWebsite": "https://www.city.mishima.shizuoka.jp/",
+    "officialWebsite": "https://www.mishima-kankou.com/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -90254,7 +90271,7 @@
       "lat": 34.9228,
       "lng": 137.5598
     },
-    "officialWebsite": "https://www.city.shinshiro.lg.jp/",
+    "officialWebsite": "https://shinshirokankou.com/",
     "status": "published",
     "season": {
       "spring": 10,
@@ -90477,7 +90494,7 @@
       "lat": 34.5759,
       "lng": 136.5257
     },
-    "officialWebsite": "https://www.city.matsusaka.mie.jp/",
+    "officialWebsite": "https://www.matsusaka-kanko.com/information/information/matsusakajyousek/",
     "status": "published",
     "season": {
       "spring": 10,
@@ -90796,7 +90813,7 @@
       "lat": 35.146,
       "lng": 136.1578
     },
-    "officialWebsite": "https://www.city.omihachiman.lg.jp/",
+    "officialWebsite": "https://www.omi8.com/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -91828,7 +91845,7 @@
       "lat": 34.7277,
       "lng": 133.7678
     },
-    "officialWebsite": "https://www.city.soja.okayama.jp/",
+    "officialWebsite": "https://soja-kankou.com/2023/06/21/%E9%AC%BC%E3%83%8E%E5%9F%8E/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -92244,7 +92261,7 @@
       "lat": 34.072,
       "lng": 134.5562
     },
-    "officialWebsite": "https://www.city.tokushima.tokushima.jp/",
+    "officialWebsite": "https://www.city.tokushima.tokushima.jp/johaku/riyoannai.html",
     "status": "published",
     "season": {
       "spring": 10,
@@ -92576,7 +92593,7 @@
       "lat": 33.5386,
       "lng": 130.507
     },
-    "officialWebsite": "https://www.town.umi.lg.jp/",
+    "officialWebsite": "https://www.onojo-occm.jp/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -93191,7 +93208,7 @@
       "lat": 32.2111,
       "lng": 130.7665
     },
-    "officialWebsite": "https://www.city.hitoyoshi.lg.jp/",
+    "officialWebsite": "https://www.city.hitoyoshi.lg.jp/kanko/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -93292,7 +93309,7 @@
       "lat": 33.2401,
       "lng": 131.6114
     },
-    "officialWebsite": "https://www.city.oita.oita.jp/",
+    "officialWebsite": "https://www.oishiimati-oita.jp/spot/2846",
     "status": "published",
     "season": {
       "spring": 10,
@@ -103062,7 +103079,7 @@
       "lat": 36.1413,
       "lng": 137.254
     },
-    "officialWebsite": "https://www.city.takayama.lg.jp/",
+    "officialWebsite": "https://www.hidatakayama.or.jp/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -103374,7 +103391,7 @@
       "lat": 34.69,
       "lng": 135.859
     },
-    "officialWebsite": "https://www.city.nara.lg.jp/",
+    "officialWebsite": "https://narashikanko.or.jp/spot/detail_10108.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -103684,7 +103701,7 @@
       "lat": 33.02,
       "lng": 129.72
     },
-    "officialWebsite": "https://www.city.saikai.nagasaki.jp/",
+    "officialWebsite": "https://saikaicity.jp/cave/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -103887,7 +103904,7 @@
       "lat": 27.3626,
       "lng": 128.5526
     },
-    "officialWebsite": "https://www.town.china.lg.jp/",
+    "officialWebsite": "https://www.chinatyo-syoryudo.com/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -104102,7 +104119,7 @@
       "lat": 35.6157,
       "lng": 138.9802
     },
-    "officialWebsite": "https://www.city.otsuki.yamanashi.jp/",
+    "officialWebsite": "https://www.city.otsuki.yamanashi.jp/kanko/highlight/saruhashi.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -114593,18 +114610,17 @@
     "localAccessModes": ["bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
-      "provenance": "verified_source",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "scope": "general_entry",
-      "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+      "basis": "FREE_ENTRY: Entry and worship at all five Togakushi Shrine precincts are free; parking, prayers (kitou), and goshuin/amulets are separate.",
+      "provenance": "verified_source",
+      "checkedAt": "2026-12-20",
       "sourceUrls": ["https://www.togakushi-jinja.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "currency": "JPY"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -115319,18 +115335,17 @@
     "localAccessModes": ["train", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
-      "provenance": "verified_source",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "scope": "general_entry",
-      "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+      "basis": "FREE_ENTRY: General admission and parking are free; optional activities (such as clear boat rides), dining, and souvenirs are charged separately.",
+      "provenance": "verified_source",
+      "checkedAt": "2026-12-20",
       "sourceUrls": ["https://www.daiowasabi.co.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "currency": "JPY"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -115718,17 +115733,15 @@
     "localAccessModes": ["train", "bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
+      "checkedAt": "2026-12-20",
+      "sourceUrls": ["https://www.kusatsu-onsen.ne.jp/portal/"],
+      "basis": "Open public hot-spring plaza and footbath area with no ticket gate; adjacent attractions such as Netsunoyu charge separate fees.",
       "cost": {
-        "kind": "unavailable"
+        "kind": "not_applicable"
       },
-      "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
-      "sourceUrls": ["https://www.kusatsu-onsen.ne.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -115736,6 +115749,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Public boardwalk accessible daily; individual footbaths, bathhouses, and shops have separate hours.",
     "relationships": {
       "parentDestinationId": "kusatsu-town"
     },
@@ -115817,17 +115831,15 @@
     "localAccessModes": ["bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
+      "basis": "Public park walking paths and footbath are free with no entry gate; the separate Sainokawara Rotenburo open-air bath at the far end charges an optional bathing fee (JPY 700 adult / JPY 350 child).",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
+      "checkedAt": "2026-12-20",
+      "sourceUrls": ["https://www.kusatsu-onsen.ne.jp/portal/"],
       "cost": {
-        "kind": "unavailable"
+        "kind": "not_applicable"
       },
-      "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
-      "sourceUrls": ["https://www.kusatsu-onsen.ne.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -115835,6 +115847,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Open access park (illuminated sunset to 22:00). Facility hours for the separate paid Sainokawara Rotenburo open-air bath: 07:00–20:00 (Apr–Nov), 09:00–20:00 (Dec–Mar); last entry 19:30.",
     "relationships": {
       "parentDestinationId": "kusatsu-town"
     },
@@ -115936,6 +115949,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Facility hours (Tanigawadake Joch ropeway): 08:00–17:00 (varies by season and weather; check official site for lift/maintenance schedules).",
     "relationships": {
       "parentDestinationId": "minakami-town",
       "relatedDestinationIds": ["takaragawa-onsen"]
@@ -116037,6 +116051,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Facility hours (day-trip bathing at Takaragawa Sanso): 10:00–16:30 (last entry 16:00; entry before 15:00 recommended). Open year-round.",
     "relationships": {
       "parentDestinationId": "minakami-town",
       "relatedDestinationIds": ["mt-tanigawa"]
@@ -116226,17 +116241,17 @@
     "localAccessModes": ["bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "verified_free",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
+      "checkedAt": "2026-12-20",
+      "sourceUrls": ["https://www.haruna.or.jp/"],
       "cost": {
-        "kind": "unavailable"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
-      "sourceUrls": ["http://www.haruna.or.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "FREE_ENTRY: Shrine grounds are free to enter and worship; optional prayer fees and charms are separate.",
+      "currency": "JPY"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -116244,6 +116259,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Grounds: 07:00–18:00 (Apr–Sep), 07:00–17:00 (Oct–Mar). Amulet/shuin office: 08:45–16:00; prayer reception: 08:45–15:15.",
     "relationships": {
       "relatedDestinationIds": ["lake-haruna"]
     },
@@ -116470,7 +116486,7 @@
       "lat": 36.3579734,
       "lng": 138.6982767
     },
-    "officialWebsite": "https://www.city.annaka.lg.jp/",
+    "officialWebsite": "https://www.city.annaka.lg.jp/page/2018.html",
     "officialWebsiteRequirement": "required",
     "status": "verified",
     "seasonMetadata": {
@@ -116539,6 +116555,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Open outdoor historic bridge accessible daily (no street lighting after dark; daytime visits recommended).",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -116626,17 +116643,17 @@
     "localAccessModes": ["train", "bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "verified_free",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": ["https://www.daruma.or.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
+      },
+      "basis": "FREE_ENTRY: Temple grounds and Daruma Hall viewing are free; prayer services and daruma painting experiences are separate.",
+      "currency": "JPY"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -116644,6 +116661,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Temple office, amulet desk, and Daruma Hall: 09:00–17:00 (prayer reception 09:00–16:00; daruma painting experience 10:00–15:40). Open year-round.",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -116742,6 +116760,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Facility hours: 08:00–17:00 (last entry 16:30). Open year-round; hours may vary by season or weather.",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -116843,6 +116862,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "09:00–17:00 (last entry 16:30). Closed Wednesdays (or next weekday if holiday) and Dec 28–Jan 3; open daily Jul 15–Oct 31.",
     "relationships": {
       "parentDestinationId": "karuizawa-town"
     },
@@ -116942,6 +116962,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Pond area: unstaffed natural site (winter vehicle restriction on the access road from late November to late April; snow gear required in winter and nearby Donguri House is seasonal).",
     "relationships": {
       "relatedDestinationIds": ["togakushi-shrine"],
       "parentDestinationId": "nagano-city"
@@ -117024,17 +117045,15 @@
     "localAccessModes": ["train", "bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": ["https://www.shibuonsen.net/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Open hot spring town with no district entry fee; nine sotoyu baths are free for overnight guests, while day-use entry to Oyu (No. 9) costs JPY 800 (adult) / JPY 500 (child).",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -117042,6 +117061,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: 9 public baths (sotoyu) 06:00–22:00 for staying guests; day-use visitors may use Oyu (No. 9) only, 10:00–17:00.",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -117147,6 +117167,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open access highland area; Facility hours (Shiga Kogen Sogo Kaikan 98): 09:00–17:00 (visitor center and ski lifts vary by season).",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -117248,6 +117269,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Open street access at all times; individual shops and cafes typically operate around 09:00–17:00 or 10:00–17:00 (varies by shop).",
     "relationships": {
       "parentDestinationId": "matsumoto-city"
     },
@@ -117347,6 +117369,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open access highland area (Venus Line access roads close in winter, mid-Nov to late Apr); Utsukushigahara Open-Air Museum operates seasonally 09:00–17:00 (last entry 16:30).",
     "relationships": {
       "relatedDestinationIds": ["matsumoto-city"]
     },
@@ -117447,6 +117470,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Mar–Oct: 08:00–17:00 (last entry 16:45); Nov–Feb: 08:00–16:00 (last entry 15:45); open daily",
     "relationships": {
       "relatedDestinationIds": ["nagano-bessho-onsen", "kitamuki-kannon"]
     },
@@ -117528,17 +117552,20 @@
     "localAccessModes": ["train", "bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
-      "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
+      "state": "verified_free",
       "cost": {
-        "kind": "unavailable"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-      "sourceUrls": ["https://www.bessho-spa.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "FREE_ENTRY: Temple grounds and main hall worship are free.",
+      "provenance": "verified_source",
+      "checkedAt": "2026-12-20",
+      "sourceUrls": [
+        "https://www.kitamuki-kannon.com/",
+        "https://www.bessho-spa.jp/sight/temple.html"
+      ],
+      "currency": "JPY"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -117546,6 +117573,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "07:00–16:30 (Mar–Apr, Oct–Nov); 07:00–17:00 (May–Sep); 07:00–16:00 (Dec–Feb). Stamp/charm office approx. 08:00–16:00.",
     "relationships": {
       "relatedDestinationIds": ["anrakuji-temple-ueda", "nagano-bessho-onsen"]
     },
@@ -117645,6 +117673,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Open access historic street; individual shop, cafe, and sake brewery hours vary by store.",
     "relationships": {
       "relatedDestinationIds": ["ueda-castle-nagano"]
     },
@@ -117752,6 +117781,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Facility hours: Kirigamine Nature Conservation Center 09:00–16:00 (closed Wed; winter closure mid-Nov to mid-Apr). Venus Line mountain road sections also close in winter.",
     "relationships": {
       "relatedDestinationIds": ["suwa-taisha"]
     },
@@ -117851,6 +117881,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open outdoor highland wetland area. Facility hours: Yashima Visitor Center (Azamikan) opens late Apr–early Nov, 09:30–16:30 (Apr–Jun, Oct–Nov) and 09:00–16:00 (Jul–Sep).",
     "relationships": {
       "relatedDestinationIds": ["kirigamine-highlands"]
     },
@@ -117946,6 +117977,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Lakeside: open access. Facility hours: Shirakaba Lake Tourist Center and Tateshina Tourism Association generally 09:00–17:00 (some activities are seasonal).",
     "relationships": {
       "relatedDestinationIds": ["kirigamine-highlands"]
     },
@@ -118027,17 +118059,15 @@
     "localAccessModes": ["bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": ["https://hirugamionsen.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Open hot spring district with no town admission fee; individual ryokan and day-use bath facilities charge their own fees (e.g., Yuttarina Hirugami adult JPY 800).",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -118045,6 +118075,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use baths such as Yuttarina Hirugami operate 10:00–21:30 (last entry 20:30, closed Tue except holidays).",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -118152,6 +118183,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "09:00–17:00 (last entry 16:30). Dec 31–Jan 1: 10:00–15:00. Open year-round (temporary closures possible for exhibition changes).",
     "relationships": {
       "parentDestinationId": "obuse-town"
     },
@@ -118252,6 +118284,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "09:00–16:30 (Apr–Oct); 09:00–16:00 (Nov); 09:30–15:30 (Dec–Mar). Hours may vary or pause for temple ceremonies.",
     "relationships": {
       "parentDestinationId": "obuse-town"
     },
@@ -118333,17 +118366,15 @@
     "localAccessModes": ["train", "bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": ["https://www.enjoy-minakami.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Unstaffed JR railway station; no sightseeing admission ticket (standard rail fare or platform ticket applies for train travel/platform entry).",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "no_single_admission_product"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -118351,6 +118382,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Station facilities are unstaffed and accessible for train service hours (very limited daily departures; check JR East timetable).",
     "relationships": {
       "parentDestinationId": "minakami-town"
     },
@@ -118450,6 +118482,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Public stone-step street accessible at all times; individual shops, inns, and bathhouses along the steps keep their own hours.",
     "relationships": {
       "relatedDestinationIds": ["gunma-ikaho-onsen"]
     },
@@ -118549,6 +118582,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open outdoor mountain area; recommended hiking seasons are spring (Apr–May) and autumn (late Oct–Nov). Watch for trail advisories and winter ice.",
     "relationships": {
       "relatedDestinationIds": ["myogi-arafune-saku-kogen", "myogi-shrine"]
     },
@@ -118630,17 +118664,17 @@
     "localAccessModes": ["bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "verified_free",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-      "sourceUrls": ["https://myougi.or.jp/"],
       "checkedAt": "2026-12-20",
-      "reviewIntervalMonths": 12
+      "sourceUrls": ["https://myougi.jp/"],
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
+      },
+      "basis": "FREE_ENTRY: Shrine grounds are free to enter and worship; optional Treasure Hall (Homotsuden) and former imperial residence admission is 200 JPY for adults (100 JPY elementary).",
+      "currency": "JPY"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -118648,6 +118682,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Shrine grounds: open daily. Treasure Hall and former imperial residence: 09:00–17:00 (closed Dec 20–Jan 10).",
     "relationships": {
       "relatedDestinationIds": ["mt-myogi"]
     },
@@ -118759,6 +118794,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "09:00–17:00 (Mar–Oct, last entry 16:30); 09:00–16:30 (Nov–Feb, last entry 16:00). Closed Tuesdays (except Aug; if a holiday, next day) and Dec 29–Jan 4.",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -118838,17 +118874,15 @@
     "localAccessModes": ["bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
+      "checkedAt": "2026-12-20",
+      "sourceUrls": ["https://www.oigami.net/"],
+      "basis": "Open hot spring town with no district entry fee; individual day-use baths and ryokan charge separate bathing fees (e.g., Yumoto Hanatei adult JPY 1,000).",
       "cost": {
-        "kind": "unavailable"
+        "kind": "not_applicable"
       },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-      "sourceUrls": ["https://www.numata-kankou.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -118856,6 +118890,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Hot spring town area with no fixed gate hours. Facility hours: day-use bathhouses and participating ryokan set their own hours (e.g., some inns accept day-use guests between 12:00 and 19:00).",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -118935,17 +118970,15 @@
     "localAccessModes": ["bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
+      "basis": "Open public onsen village with no single entry gate; day-use bathing fees vary by hotel (around JPY 500–1,500) or via optional yumeguri pass.",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": ["https://www.manzaonsen.gr.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -118953,6 +118986,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Hot spring resort area accessible daily; individual ryokan and day-use bathhouse hours vary.",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -119050,6 +119084,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open access mountain and trail area (seasonal snow/ice hazards Dec–Mar). Visitor center hours: 09:00–18:00 (Apr–Nov), 09:00–17:00 (Dec–Mar); check official schedule for weekly holidays.",
     "relationships": {
       "relatedDestinationIds": ["lake-onuma-akagi", "akagi-shrine"]
     },
@@ -119145,6 +119180,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Lakeside trails are open access year-round; nearby Akagi General Tourist Information Center operates seasonally.",
     "relationships": {
       "relatedDestinationIds": ["mt-akagi", "akagi-shrine"]
     },
@@ -119226,17 +119262,15 @@
     "localAccessModes": ["bus", "car"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "unavailable",
+      "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "source_missing",
-      "scope": "general_entry",
-      "cost": {
-        "kind": "unavailable"
-      },
-      "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+      "checkedAt": "2026-12-20",
       "sourceUrls": ["https://www.akagijinja.jp/"],
-      "checkedAt": "2026-08-31",
-      "reviewIntervalMonths": 12
+      "basis": "Open shrine precincts with no ticket gate or general admission fee listed; offerings and amulets are optional.",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "reasonCode": "free_area_with_optional_paid_components"
     },
     "localTransport": {
       "kind": "unavailable",
@@ -119244,6 +119278,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Shrine office and amulet counter: Weekdays 09:00–16:00; Sat/Sun/holidays 09:00–16:30 (hours may vary seasonally).",
     "relationships": {
       "relatedDestinationIds": ["mt-akagi", "lake-onuma-akagi"]
     },
@@ -119345,6 +119380,7 @@
       "detail": "No destination-specific local-transport fare was promoted; route modes remain explicitly unestimated."
     },
     "walkingIntensity": "high",
+    "openingHours": "Regular trains operate daily roughly 05:00–21:00 (varies by station and timetable); Omama Station ticket office 07:30–17:10; sightseeing torokko trains run on selected dates.",
     "relationships": {},
     "editorialLifecycle": "approved"
   },
@@ -119475,6 +119511,7 @@
       "lat": 36.2275,
       "lng": 136.1452
     },
+    "officialWebsite": "https://kanko-sakai.com/spot/k001/",
     "status": "verified",
     "seasonMetadata": {
       "method": "unknown",
@@ -119540,6 +119577,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Historic port town and Tojinbo coast are accessible at all times. Facility hours: Mikuni Minato Machiyakan 09:00–17:00 (closed Wed except holidays, Dec 29–Jan 3).",
     "relationships": {
       "nearbyDestinationIds": [
         "tojinbo-cliffs-fukui",
@@ -119638,6 +119676,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Historic town streets: open access. Most porcelain shops, galleries, and Arita Tourist Association operate roughly 09:00–17:00 or 10:00–17:00 (individual shop hours vary).",
     "relationships": {}
   },
   {
@@ -119954,6 +119993,7 @@
       "lat": 35.4315,
       "lng": 133.8266
     },
+    "officialWebsite": "https://www.kurayoshi-kankou.jp/",
     "status": "verified",
     "seasonMetadata": {
       "method": "unknown",
@@ -120019,6 +120059,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Historic town district accessible at all times. Facility hours: Kurayoshi Shirakabe Warehouse Group Tourist Information Center 09:00–17:00 (open year-round).",
     "relationships": {
       "nearbyDestinationIds": [
         "tottori-prefectural-museum-of-art-kurayoshi",
@@ -120053,6 +120094,7 @@
       "lat": 35.4283,
       "lng": 133.3312
     },
+    "officialWebsite": "https://www.yonago-navi.jp/",
     "status": "verified",
     "seasonMetadata": {
       "method": "unknown",
@@ -120118,6 +120160,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Open access town area; individual facilities, shops, and sightseeing spots keep their own hours.",
     "relationships": {
       "nearbyDestinationIds": [
         "mizuki-shigeru-road",
@@ -120620,6 +120663,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Open town area; facility hours at Himi Banya-gai market: 08:30–18:00 (fresh fish/shops/food court), 11:00–18:00 (restaurants), 10:00–20:00 (conveyor-belt sushi).",
     "relationships": {
       "nearbyDestinationIds": [
         "himi-banya-gai",
@@ -120718,6 +120762,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Highland town area accessible at all times. Facility hours: Nasu Kogen Tourist Information Center 08:45–17:30 (Mar–Nov) / 08:45–17:00 (Dec–Feb), open daily.",
     "relationships": {
       "nearbyDestinationIds": [
         "nasu-kogen-highlands",
@@ -120751,6 +120796,7 @@
       "lat": 37.1255,
       "lng": 139.961
     },
+    "officialWebsite": "https://www.nasukogen.org/",
     "status": "verified",
     "seasonMetadata": {
       "method": "unknown",
@@ -120816,6 +120862,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open access highland area; individual attractions, shops, and accommodations keep their own hours.",
     "relationships": {
       "nearbyDestinationIds": [
         "nasu",
@@ -120849,6 +120896,7 @@
       "lat": 37.0761,
       "lng": 139.9825
     },
+    "officialWebsite": "https://www.nasukogen.org/",
     "status": "verified",
     "seasonMetadata": {
       "method": "unknown",
@@ -121015,6 +121063,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open access trails (daylight hours strongly recommended). Related facilities such as Kumano Kodo Kan have separate operating hours (e.g., 08:30–17:15).",
     "relationships": {
       "nearbyDestinationIds": ["owase", "kumano-city"]
     }
@@ -121043,6 +121092,7 @@
       "lat": 34.0641,
       "lng": 136.19
     },
+    "officialWebsite": "https://owasekankou.com/",
     "status": "verified",
     "seasonMetadata": {
       "method": "unknown",
@@ -121108,6 +121158,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Open access town area; individual facilities, shops, and trailheads keep their own hours.",
     "relationships": {
       "nearbyDestinationIds": ["kumano-kodo", "kumano-city"]
     }
@@ -121136,6 +121187,7 @@
       "lat": 33.8962,
       "lng": 136.1117
     },
+    "officialWebsite": "https://kumano-kankou.com/",
     "status": "verified",
     "seasonMetadata": {
       "method": "unknown",
@@ -121201,6 +121253,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
+    "openingHours": "Facility hours: Kumano City Tourist Information Center 09:00–18:00 (closed Dec 31–Jan 1). Public streets and coastal areas remain accessible.",
     "relationships": {
       "nearbyDestinationIds": ["kumano-kodo", "owase"]
     }
@@ -121303,6 +121356,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open outdoor mountain area; typical climbing season runs Jul–Oct (Chokai Blue Line road opens late Apr to late Oct/early Nov, weather permitting).",
     "relationships": {}
   },
   {
@@ -121395,6 +121449,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open access general trails (most mountain roads and paths are impassable in winter, roughly late Nov–late May). Facility hours at World Heritage Center Fujisatokan: 09:00–17:00 (Apr–Dec), 10:00–16:00 (Jan–Mar).",
     "relationships": {}
   },
   {
@@ -121592,6 +121647,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "high",
+    "openingHours": "Open access island archipelago; ferry schedules and visitor facilities such as the Oki Nature Museum vary (museum typically 09:00–17:00).",
     "relationships": {}
   },
   {
@@ -138060,7 +138116,7 @@
       "lat": 35.6418,
       "lng": 139.7019
     },
-    "officialWebsite": "https://www.city.meguro.tokyo.jp/",
+    "officialWebsite": "https://meguro-kanko.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
@@ -139213,7 +139269,7 @@
       "lat": 35.7075,
       "lng": 139.6655
     },
-    "officialWebsite": "https://www.city.tokyo-nakano.lg.jp/",
+    "officialWebsite": "https://www.nakano-kanko.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
@@ -139354,7 +139410,7 @@
       "lat": 35.7078015,
       "lng": 139.6613697
     },
-    "officialWebsite": "https://www.city.tokyo-nakano.lg.jp/",
+    "officialWebsite": "https://www.nakano-shikinomoripark.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
@@ -142519,7 +142575,7 @@
       "lat": 35.60166667,
       "lng": 139.69027778
     },
-    "officialWebsite": "https://www.city.ota.tokyo.jp/",
+    "officialWebsite": "https://senzoku-fuuchi.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
@@ -144983,7 +145039,7 @@
       "lat": 35.7814578,
       "lng": 139.7200711
     },
-    "officialWebsite": "https://www.city.kita.tokyo.jp/",
+    "officialWebsite": "https://www.1bangai.org/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
@@ -145271,7 +145327,7 @@
       "lat": 35.7804111,
       "lng": 139.6440358
     },
-    "officialWebsite": "https://www.city.itabashi.tokyo.jp/",
+    "officialWebsite": "https://www.akatsukabotanicalgarden.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {

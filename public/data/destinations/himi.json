@@ -110,5 +110,11 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "openingHours": "Open town area; facility hours at Himi Banya-gai market: 08:30–18:00 (fresh fish/shops/food court), 11:00–18:00 (restaurants), 10:00–20:00 (conveyor-belt sushi).",
+  "openingHoursJa": "市街地は終日散策可能。ひみ番屋街の施設営業時間：鮮魚・物販・フードコート 8:30〜18:00、飲食 11:00〜18:00、回転寿司 10:00〜20:00。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://himi-banya.jp/"
   }
 }

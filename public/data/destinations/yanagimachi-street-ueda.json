@@ -41,13 +41,15 @@
         "Small shops and food",
         "Distinct Ueda town walk"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Open access historic street; individual shop, cafe, and sake brewery hours vary by store."
     },
     "ja": {
       "name": "柳町通り",
       "description": "柳町通りは、歴史的な建物や食の店が残る、上田の旧北国街道を感じられる町歩きエリアです。",
       "highlights": ["旧街道の町並み", "小さな店と食", "上田の町歩き"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "通りは終日散策自由。飲食店・酒蔵・ショップなどの営業時間は各店舗により異なります。"
     }
   },
   "admission": {
@@ -203,5 +205,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "Open access historic street; individual shop, cafe, and sake brewery hours vary by store.",
+  "openingHoursJa": "通りは終日散策自由。飲食店・酒蔵・ショップなどの営業時間は各店舗により異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://yanagimachi-ueda.jp/"
   }
 }

@@ -111,5 +111,11 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Shiretoko Nature Center: Apr 20–Oct 20 08:00–17:30; Oct 21–Apr 19 09:00–16:00. Closed Wednesdays in December and year-end/New Year holidays.",
+  "openingHoursJa": "知床自然センター：4/20〜10/20 08:00〜17:30、10/21〜4/19 09:00〜16:00。休館日：12月の毎週水曜・年末年始。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://center.shiretoko.or.jp/about/"
   }
 }

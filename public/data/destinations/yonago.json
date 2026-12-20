@@ -111,5 +111,12 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "officialWebsite": "https://www.yonago-navi.jp/",
+  "openingHours": "Open access town area; individual facilities, shops, and sightseeing spots keep their own hours.",
+  "openingHoursJa": "市街地エリアは常時訪問可能。各観光施設・店舗の営業時間はそれぞれ異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.yonago-navi.jp/"
   }
 }

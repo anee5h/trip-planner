@@ -41,7 +41,8 @@
         "Lake and shrine landscape",
         "Highland recreation"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Open access mountain and trail area (seasonal snow/ice hazards Dec–Mar). Visitor center hours: 09:00–18:00 (Apr–Nov), 09:00–17:00 (Dec–Mar); check official schedule for weekly holidays."
     },
     "ja": {
       "name": "赤城山",
@@ -51,7 +52,8 @@
         "湖と神社の景観",
         "高原レクリエーション"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "登山道・自然エリアは終日散策可能（12〜3月は積雪・凍結に注意）。ビジターセンター営業時間：9:00〜18:00（4〜11月）、9:00〜17:00（12〜3月）。定休日は公式案内で確認。"
     }
   },
   "admission": {
@@ -221,5 +223,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'mountain'"
+  },
+  "openingHours": "Open access mountain and trail area (seasonal snow/ice hazards Dec–Mar). Visitor center hours: 09:00–18:00 (Apr–Nov), 09:00–17:00 (Dec–Mar); check official schedule for weekly holidays.",
+  "openingHoursJa": "登山道・自然エリアは終日散策可能（12〜3月は積雪・凍結に注意）。ビジターセンター営業時間：9:00〜18:00（4〜11月）、9:00〜17:00（12〜3月）。定休日は公式案内で確認。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.maebashi-cvb.com/"
   }
 }

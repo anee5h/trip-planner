@@ -44,13 +44,15 @@
         "Usui route history",
         "Hands-on heritage setting"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "09:00–17:00 (Mar–Oct, last entry 16:30); 09:00–16:30 (Nov–Feb, last entry 16:00). Closed Tuesdays (except Aug; if a holiday, next day) and Dec 29–Jan 4."
     },
     "ja": {
       "name": "碓氷峠鉄道文化むら",
       "description": "碓氷峠鉄道文化むらは、車両や展示を通じて碓氷線の鉄道史を伝える、具体的な鉄道遺産施設です。",
       "highlights": ["鉄道車両", "碓氷線の歴史", "体験できる遺産施設"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "9:00〜17:00（3〜10月、最終入園16:30）、9:00〜16:30（11〜2月、最終入園16:00）。火曜定休（8月は営業、祝日の場合は翌日休園）・年末年始（12/29〜1/4）休園。"
     }
   },
   "admission": {
@@ -243,5 +245,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'theme_park'"
+  },
+  "openingHours": "09:00–17:00 (Mar–Oct, last entry 16:30); 09:00–16:30 (Nov–Feb, last entry 16:00). Closed Tuesdays (except Aug; if a holiday, next day) and Dec 29–Jan 4.",
+  "openingHoursJa": "9:00〜17:00（3〜10月、最終入園16:30）、9:00〜16:30（11〜2月、最終入園16:00）。火曜定休（8月は営業、祝日の場合は翌日休園）・年末年始（12/29〜1/4）休園。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.usuitouge.com/bunkamura/"
   }
 }

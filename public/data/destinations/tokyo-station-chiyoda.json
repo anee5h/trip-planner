@@ -213,5 +213,6 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'station'"
-  }
+  },
+  "officialWebsite": "https://www.tokyostationcity.com/"
 }

@@ -106,5 +106,12 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "officialWebsite": "https://kumano-kankou.com/",
+  "openingHours": "Facility hours: Kumano City Tourist Information Center 09:00–18:00 (closed Dec 31–Jan 1). Public streets and coastal areas remain accessible.",
+  "openingHoursJa": "施設営業時間：熊野市観光案内所 9:00〜18:00（12月31日〜1月1日休館）。市街地・海岸エリアは散策自由。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://kumano-kankou.com/"
   }
 }

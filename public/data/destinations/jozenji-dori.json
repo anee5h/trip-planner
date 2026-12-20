@@ -28,7 +28,7 @@
   "relationships": {
     "parentDestinationId": "sendai-city"
   },
-  "officialWebsite": "https://www.city.sendai.jp/",
+  "officialWebsite": "https://www.sentabi.jp/spots/83",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["History", "Sendai City"],

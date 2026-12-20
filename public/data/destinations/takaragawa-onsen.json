@@ -35,7 +35,8 @@
       "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
       "name": "Takaragawa Onsen Osenkaku",
       "reservation": "The onsen does not take advance appointments for bathing.",
-      "parking": "Parking availability is unverified; check the official source before visiting."
+      "parking": "Parking availability is unverified; check the official source before visiting.",
+      "openingHours": "Facility hours (day-trip bathing at Takaragawa Sanso): 10:00–16:30 (last entry 16:00; entry before 15:00 recommended). Open year-round."
     },
     "ja": {
       "description": "宝川温泉 汪泉閣は、山あいの川沿いにあるみなかみの独立した温泉滞在先です。",
@@ -47,7 +48,8 @@
       "notes": "訪問前に公式情報で最新のアクセス、施設案内、季節による制限を確認してください。",
       "name": "宝川温泉 汪泉閣",
       "reservation": "公式の温泉案内では、入浴の予約は受け付けていません。",
-      "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+      "parking": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+      "openingHours": "施設営業時間（日帰り入浴・宝川山荘受付）：10:00〜16:30（最終受付16:00、15:00頃までの入館推奨）。年中無休。"
     }
   },
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Takaragawa_Onsen_01.jpg/1280px-Takaragawa_Onsen_01.jpg",
@@ -261,5 +263,11 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "reservationJa": "公式の温泉案内では、入浴の予約は受け付けていません。",
-  "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+  "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+  "openingHours": "Facility hours (day-trip bathing at Takaragawa Sanso): 10:00–16:30 (last entry 16:00; entry before 15:00 recommended). Open year-round.",
+  "openingHoursJa": "施設営業時間（日帰り入浴・宝川山荘受付）：10:00〜16:30（最終受付16:00、15:00頃までの入館推奨）。年中無休。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.takaragawa.com/"
+  }
 }

@@ -25,7 +25,7 @@
   "relationships": {
     "parentDestinationId": "kyoto-city"
   },
-  "officialWebsite": "https://www.city.kyoto.lg.jp/",
+  "officialWebsite": "https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=482",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Kyoto City"],

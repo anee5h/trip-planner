@@ -41,7 +41,8 @@
         "Forest setting",
         "Distinct from Togakushi Shrine"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Pond area: unstaffed natural site (winter vehicle restriction on the access road from late November to late April; snow gear required in winter and nearby Donguri House is seasonal)."
     },
     "ja": {
       "name": "鏡池",
@@ -51,7 +52,8 @@
         "森に囲まれた景観",
         "戸隠神社とは別の自然スポット"
       ],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "鏡池周辺：散策自由（積雪のため例年11月下旬〜翌4月下旬は車両通行止め、冬季はスノーシュー等の装備が必要で周辺施設も冬季休業）。"
     }
   },
   "admission": {
@@ -208,5 +210,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHours": "Pond area: unstaffed natural site (winter vehicle restriction on the access road from late November to late April; snow gear required in winter and nearby Donguri House is seasonal).",
+  "openingHoursJa": "鏡池周辺：散策自由（積雪のため例年11月下旬〜翌4月下旬は車両通行止め、冬季はスノーシュー等の装備が必要で周辺施設も冬季休業）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://togakushi-21.jp/"
   }
 }

@@ -26,7 +26,7 @@
   "relationships": {
     "parentDestinationId": "fukuoka-city"
   },
-  "officialWebsite": "https://www.city.fukuoka.lg.jp/",
+  "officialWebsite": "https://fukuokajyo.com/",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Fukuoka City"],

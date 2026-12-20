@@ -40,7 +40,7 @@
   "relationships": {
     "parentDestinationId": "setagaya-city"
   },
-  "officialWebsite": "https://www.city.setagaya.lg.jp/",
+  "officialWebsite": "https://gotokuji.jp/",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Setagaya City"],

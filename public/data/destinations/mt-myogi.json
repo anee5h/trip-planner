@@ -41,13 +41,15 @@
         "Western Gunma landscape",
         "Distinct mountain identity"
       ],
-      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel."
+      "notes": "Check the official source for current access, facility rules, and seasonal restrictions before travel.",
+      "openingHours": "Open outdoor mountain area; recommended hiking seasons are spring (Apr–May) and autumn (late Oct–Nov). Watch for trail advisories and winter ice."
     },
     "ja": {
       "name": "妙義山",
       "description": "妙義山は群馬西部の特徴的な岩峰景観で、広域の妙義荒船佐久高原レコードとは別に発見できます。",
       "highlights": ["特徴的な岩峰", "群馬西部の景観", "独立した山岳レコード"],
-      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。"
+      "notes": "訪問前に公式情報で最新のアクセス、施設ルール、季節ごとの制限を確認してください。",
+      "openingHours": "山岳エリアのため終日入山可能（見頃は4月中旬〜5月上旬の新緑・桜、10月下旬〜11月下旬の紅葉。冬季は凍結や入山規制に注意）。"
     }
   },
   "admission": {
@@ -226,5 +228,11 @@
     "modelVersion": "duration-model-v1",
     "confidence": "medium",
     "basis": "kind band 'mountain'"
+  },
+  "openingHours": "Open outdoor mountain area; recommended hiking seasons are spring (Apr–May) and autumn (late Oct–Nov). Watch for trail advisories and winter ice.",
+  "openingHoursJa": "山岳エリアのため終日入山可能（見頃は4月中旬〜5月上旬の新緑・桜、10月下旬〜11月下旬の紅葉。冬季は凍結や入山規制に注意）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://mt-myogi.net/"
   }
 }

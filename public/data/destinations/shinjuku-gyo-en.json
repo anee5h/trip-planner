@@ -37,7 +37,7 @@
   "relationships": {
     "parentDestinationId": "shinjuku-city"
   },
-  "officialWebsite": "https://www.city.shinjuku.lg.jp/",
+  "officialWebsite": "https://policies.env.go.jp/national-garden/shinjukugyoen/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Shinjuku City"],

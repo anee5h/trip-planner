@@ -10501,3 +10501,653 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yuigahama-beach
 
 - Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+## 63. KAI-574 — Fill missing admissions, opening hours, websites, and municipal roots on legacy & 2026-08-31 non-hubs
+
+- Date: 2026-12-20.
+- Reason: Resolve 14 2026-08-31 source_missing admissions against official fee/access sources (preserving frozen KAI-323 pilot baseline for zenkoji-temple), add verified EN/JA opening hours + openingHoursMetadata for 49 non-hubs missing hours (preserving KAI-338 open-access natural landmarks fukiware-falls/lake-haruna/lake-okushima), add live HTTPS officialWebsite for all 36 non-hubs missing a website, and replace 49 generic municipal root URLs with dedicated live HTTPS facility/tourism pages across 130 places.
+- Related PR: KAI-574 (Local work).
+- Canonical SHA-256: `b7801f52d7d0` → `eb20d69f49b1`.
+- Revert: no.
+
+- Source (2026-12-20): [https://amanoiwato-jinja.jp/](https://amanoiwato-jinja.jp/).
+- Source (2026-12-20): [https://anrakuji.com/](https://anrakuji.com/).
+- Source (2026-12-20): [https://center.shiretoko.or.jp/about/](https://center.shiretoko.or.jp/about/).
+- Source (2026-12-20): [https://chokaitobishima.com/](https://chokaitobishima.com/).
+- Source (2026-12-20): [https://churaumi.okinawa/](https://churaumi.okinawa/).
+- Source (2026-12-20): [https://dazaifu.org/](https://dazaifu.org/).
+- Source (2026-12-20): [https://dive-hiroshima.com/explore/3320/](https://dive-hiroshima.com/explore/3320/).
+- Source (2026-12-20): [https://e-asakusa.jp/](https://e-asakusa.jp/).
+- Source (2026-12-20): [https://fukugi-namiki.com/find/fukugi/](https://fukugi-namiki.com/find/fukugi/).
+- Source (2026-12-20): [https://fukuokajyo.com/](https://fukuokajyo.com/).
+- Source (2026-12-20): [https://ganshoin.com/](https://ganshoin.com/).
+- Source (2026-12-20): [https://gotokuji.jp/](https://gotokuji.jp/).
+- Source (2026-12-20): [https://h.park-miyazaki.jp/](https://h.park-miyazaki.jp/).
+- Source (2026-12-20): [https://higashiyamaskytower.jp/price](https://higashiyamaskytower.jp/price).
+- Source (2026-12-20): [https://himi-banya.jp/](https://himi-banya.jp/).
+- Source (2026-12-20): [https://hirugamionsen.jp/](https://hirugamionsen.jp/).
+- Source (2026-12-20): [https://hokusai-kan.com/](https://hokusai-kan.com/).
+- Source (2026-12-20): [https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=482](https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=482).
+- Source (2026-12-20): [https://jochiji.com/](https://jochiji.com/).
+- Source (2026-12-20): [https://joetsukankonavi.jp/spot/detail.php?id=133](https://joetsukankonavi.jp/spot/detail.php?id=133).
+- Source (2026-12-20): [https://kanko-sakai.com/spot/k001/](https://kanko-sakai.com/spot/k001/).
+- Source (2026-12-20): [https://kannawaonsen.com/](https://kannawaonsen.com/).
+- Source (2026-12-20): [https://kirigamine.suwakanko.jp/](https://kirigamine.suwakanko.jp/).
+- Source (2026-12-20): [https://kofu-tourism.com/spot/](https://kofu-tourism.com/spot/).
+- Source (2026-12-20): [https://kumano-kankou.com/](https://kumano-kankou.com/).
+- Source (2026-12-20): [https://kyu-mikasa-hotel.jp/guide/](https://kyu-mikasa-hotel.jp/guide/).
+- Source (2026-12-20): [https://meguro-kanko.com/](https://meguro-kanko.com/).
+- Source (2026-12-20): [https://miyako-guide.net/](https://miyako-guide.net/).
+- Source (2026-12-20): [https://miyako-island.net/beach_and_spot/beach_spot_019/](https://miyako-island.net/beach_and_spot/beach_spot_019/).
+- Source (2026-12-20): [https://mt-myogi.net/](https://mt-myogi.net/).
+- Source (2026-12-20): [https://myougi.jp/](https://myougi.jp/).
+- Source (2026-12-20): [https://naha-kokusaidori.okinawa/](https://naha-kokusaidori.okinawa/).
+- Source (2026-12-20): [https://nakamachi.org/](https://nakamachi.org/).
+- Source (2026-12-20): [https://naminouegu.jp/](https://naminouegu.jp/).
+- Source (2026-12-20): [https://narashikanko.or.jp/spot/detail_10108.html](https://narashikanko.or.jp/spot/detail_10108.html).
+- Source (2026-12-20): [https://ooritoori-ishigaki.com/](https://ooritoori-ishigaki.com/).
+- Source (2026-12-20): [https://osu.nagoya/ja/](https://osu.nagoya/ja/).
+- Source (2026-12-20): [https://owasekankou.com/](https://owasekankou.com/).
+- Source (2026-12-20): [https://policies.env.go.jp/national-garden/shinjukugyoen/](https://policies.env.go.jp/national-garden/shinjukugyoen/).
+- Source (2026-12-20): [https://saikaicity.jp/cave/](https://saikaicity.jp/cave/).
+- Source (2026-12-20): [https://senzoku-fuuchi.com/](https://senzoku-fuuchi.com/).
+- Source (2026-12-20): [https://shimosuwaonsen.jp/yashima/visitor-center/](https://shimosuwaonsen.jp/yashima/visitor-center/).
+- Source (2026-12-20): [https://shinshirokankou.com/](https://shinshirokankou.com/).
+- Source (2026-12-20): [https://soja-kankou.com/2023/06/21/%E9%AC%BC%E3%83%8E%E5%9F%8E/](https://soja-kankou.com/2023/06/21/%E9%AC%BC%E3%83%8E%E5%9F%8E/).
+- Source (2026-12-20): [https://stib.jp/saitama-aruki/area-omiya.php](https://stib.jp/saitama-aruki/area-omiya.php).
+- Source (2026-12-20): [https://tanigawadake-joch.com/en/](https://tanigawadake-joch.com/en/).
+- Source (2026-12-20): [https://togakushi-21.jp/](https://togakushi-21.jp/).
+- Source (2026-12-20): [https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/](https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/).
+- Source (2026-12-20): [https://visitshirakami.com/](https://visitshirakami.com/).
+- Source (2026-12-20): [https://www.1bangai.org/](https://www.1bangai.org/).
+- Source (2026-12-20): [https://www.akatsukabotanicalgarden.jp/](https://www.akatsukabotanicalgarden.jp/).
+- Source (2026-12-20): [https://www.akita-yulala.jp/](https://www.akita-yulala.jp/).
+- Source (2026-12-20): [https://www.arita.jp/](https://www.arita.jp/).
+- Source (2026-12-20): [https://www.asocity-kanko.jp/](https://www.asocity-kanko.jp/).
+- Source (2026-12-20): [https://www.asocity-kanko.jp/spot/daikanbou/](https://www.asocity-kanko.jp/spot/daikanbou/).
+- Source (2026-12-20): [https://www.at-nagasaki.jp/spot/105](https://www.at-nagasaki.jp/spot/105).
+- Source (2026-12-20): [https://www.bessho-spa.jp/sight/temple.html](https://www.bessho-spa.jp/sight/temple.html).
+- Source (2026-12-20): [https://www.busena-marinepark.com/](https://www.busena-marinepark.com/).
+- Source (2026-12-20): [https://www.chinatyo-syoryudo.com/](https://www.chinatyo-syoryudo.com/).
+- Source (2026-12-20): [https://www.city.annaka.lg.jp/page/2018.html](https://www.city.annaka.lg.jp/page/2018.html).
+- Source (2026-12-20): [https://www.city.hitoyoshi.lg.jp/kanko/](https://www.city.hitoyoshi.lg.jp/kanko/).
+- Source (2026-12-20): [https://www.city.nanao.lg.jp/syougai/nanaojoushi.html](https://www.city.nanao.lg.jp/syougai/nanaojoushi.html).
+- Source (2026-12-20): [https://www.city.otsuki.yamanashi.jp/kanko/highlight/saruhashi.html](https://www.city.otsuki.yamanashi.jp/kanko/highlight/saruhashi.html).
+- Source (2026-12-20): [https://www.city.tokushima.tokushima.jp/johaku/riyoannai.html](https://www.city.tokushima.tokushima.jp/johaku/riyoannai.html).
+- Source (2026-12-20): [https://www.daiowasabi.co.jp/](https://www.daiowasabi.co.jp/).
+- Source (2026-12-20): [https://www.daruma.or.jp/](https://www.daruma.or.jp/).
+- Source (2026-12-20): [https://www.enjoy-minakami.jp/](https://www.enjoy-minakami.jp/).
+- Source (2026-12-20): [https://www.fksn-okinawa.jp/](https://www.fksn-okinawa.jp/).
+- Source (2026-12-20): [https://www.haruna.or.jp/](https://www.haruna.or.jp/).
+- Source (2026-12-20): [https://www.hidatakayama.or.jp/](https://www.hidatakayama.or.jp/).
+- Source (2026-12-20): [https://www.hijikata-toshizo.jp/](https://www.hijikata-toshizo.jp/).
+- Source (2026-12-20): [https://www.ikaho-kankou.com/aboutikaho/ishidan/](https://www.ikaho-kankou.com/aboutikaho/ishidan/).
+- Source (2026-12-20): [https://www.keio-rail-land.jp/](https://www.keio-rail-land.jp/).
+- Source (2026-12-20): [https://www.kitamuki-kannon.com/](https://www.kitamuki-kannon.com/).
+- Source (2026-12-20): [https://www.kobeijinkan.com/](https://www.kobeijinkan.com/).
+- Source (2026-12-20): [https://www.komoro-tour.jp/spot/castle/](https://www.komoro-tour.jp/spot/castle/).
+- Source (2026-12-20): [https://www.kurayoshi-kankou.jp/](https://www.kurayoshi-kankou.jp/).
+- Source (2026-12-20): [https://www.kusatsu-onsen.ne.jp/portal/](https://www.kusatsu-onsen.ne.jp/portal/).
+- Source (2026-12-20): [https://www.maebashi-cvb.com/](https://www.maebashi-cvb.com/).
+- Source (2026-12-20): [https://www.maebashi-cvb.com/spot/1053](https://www.maebashi-cvb.com/spot/1053).
+- Source (2026-12-20): [https://www.manzaonsen.gr.jp/](https://www.manzaonsen.gr.jp/).
+- Source (2026-12-20): [https://www.marinepal-yobuko.co.jp/](https://www.marinepal-yobuko.co.jp/).
+- Source (2026-12-20): [https://www.matsusaka-kanko.com/information/information/matsusakajyousek/](https://www.matsusaka-kanko.com/information/information/matsusakajyousek/).
+- Source (2026-12-20): [https://www.mikunikaisyo.org/](https://www.mikunikaisyo.org/).
+- Source (2026-12-20): [https://www.mishima-kankou.com/](https://www.mishima-kankou.com/).
+- Source (2026-12-20): [https://www.miyazaki-city.tourism.or.jp/spot/10137](https://www.miyazaki-city.tourism.or.jp/spot/10137).
+- Source (2026-12-20): [https://www.nagopine.com/](https://www.nagopine.com/).
+- Source (2026-12-20): [https://www.nakano-kanko.com/](https://www.nakano-kanko.com/).
+- Source (2026-12-20): [https://www.nakano-shikinomoripark.jp/](https://www.nakano-shikinomoripark.jp/).
+- Source (2026-12-20): [https://www.nasukogen.org/](https://www.nasukogen.org/).
+- Source (2026-12-20): [https://www.oigami.net/](https://www.oigami.net/).
+- Source (2026-12-20): [https://www.oishiimati-oita.jp/spot/2846](https://www.oishiimati-oita.jp/spot/2846).
+- Source (2026-12-20): [https://www.oki-geopark.jp/](https://www.oki-geopark.jp/).
+- Source (2026-12-20): [https://www.okinawastory.jp/spot/1089](https://www.okinawastory.jp/spot/1089).
+- Source (2026-12-20): [https://www.omi8.com/](https://www.omi8.com/).
+- Source (2026-12-20): [https://www.onojo-occm.jp/](https://www.onojo-occm.jp/).
+- Source (2026-12-20): [https://www.ota-kanko.jp/](https://www.ota-kanko.jp/).
+- Source (2026-12-20): [https://www.princehotels.co.jp/amuse/onioshidashi/](https://www.princehotels.co.jp/amuse/onioshidashi/).
+- Source (2026-12-20): [https://www.sasebo99.com/spot/273](https://www.sasebo99.com/spot/273).
+- Source (2026-12-20): [https://www.sentabi.jp/spots/83](https://www.sentabi.jp/spots/83).
+- Source (2026-12-20): [https://www.shibuonsen.net/](https://www.shibuonsen.net/).
+- Source (2026-12-20): [https://www.shigakogen.gr.jp/](https://www.shigakogen.gr.jp/).
+- Source (2026-12-20): [https://www.shirakabako.com/](https://www.shirakabako.com/).
+- Source (2026-12-20): [https://www.suigo-sawara.ne.jp/](https://www.suigo-sawara.ne.jp/).
+- Source (2026-12-20): [https://www.tagakan.jp/course/](https://www.tagakan.jp/course/).
+- Source (2026-12-20): [https://www.takahatafudoson.or.jp/](https://www.takahatafudoson.or.jp/).
+- Source (2026-12-20): [https://www.takaragawa.com/](https://www.takaragawa.com/).
+- Source (2026-12-20): [https://www.takasaki-kankoukyoukai.or.jp/](https://www.takasaki-kankoukyoukai.or.jp/).
+- Source (2026-12-20): [https://www.takegawara-onsen.com/](https://www.takegawara-onsen.com/).
+- Source (2026-12-20): [https://www.tb-kumano.jp/](https://www.tb-kumano.jp/).
+- Source (2026-12-20): [https://www.togakushi-jinja.jp/](https://www.togakushi-jinja.jp/).
+- Source (2026-12-20): [https://www.tokyostationcity.com/](https://www.tokyostationcity.com/).
+- Source (2026-12-20): [https://www.town.yorii.saitama.jp/site/rekishikan/](https://www.town.yorii.saitama.jp/site/rekishikan/).
+- Source (2026-12-20): [https://www.usuitouge.com/bunkamura/](https://www.usuitouge.com/bunkamura/).
+- Source (2026-12-20): [https://www.utsukushi-oam.jp/](https://www.utsukushi-oam.jp/).
+- Source (2026-12-20): [https://www.watetsu.com/](https://www.watetsu.com/).
+- Source (2026-12-20): [https://www.yamanashishi-kankou.com/nature/nishizawa_keikoku/](https://www.yamanashishi-kankou.com/nature/nishizawa_keikoku/).
+- Source (2026-12-20): [https://www.yokoso.metro.tokyo.lg.jp/en/tenbou/](https://www.yokoso.metro.tokyo.lg.jp/en/tenbou/).
+- Source (2026-12-20): [https://www.yonago-navi.jp/](https://www.yonago-navi.jp/).
+- Source (2026-12-20): [https://www.youroukeikoku.com/](https://www.youroukeikoku.com/).
+- Source (2026-12-20): [https://y-rekumori.com/shiratani_text/](https://y-rekumori.com/shiratani_text/).
+- Source (2026-12-20): [https://yaeyama.or.jp/](https://yaeyama.or.jp/).
+- Source (2026-12-20): [https://yamagatakanko.com/attractions/detail_2304.html](https://yamagatakanko.com/attractions/detail_2304.html).
+- Source (2026-12-20): [https://yanagimachi-ueda.jp/](https://yanagimachi-ueda.jp/).
+- Source (2026-12-20): [https://yufuin.gr.jp/](https://yufuin.gr.jp/).
+
+### akabane-ichibangai
+
+- Changed paths: `officialWebsite`.
+
+### akagi-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### akatsuka-botanical-garden
+
+- Changed paths: `officialWebsite`.
+
+### amanoiwato-shrine
+
+- Changed paths: `officialWebsite`.
+
+### anrakuji-temple-ueda
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### aoshima-island-miyazaki
+
+- Changed paths: `officialWebsite`.
+
+### arita-porcelain-town
+
+- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### asakusa-taito
+
+- Changed paths: `officialWebsite`.
+
+### bise-fukugi-tree-road-motobu
+
+- Changed paths: `officialWebsite`.
+
+### busena-marine-park-nago
+
+- Changed paths: `officialWebsite`.
+
+### chiba-sawara
+
+- Changed paths: `officialWebsite`.
+
+### chiba-yoro-valley
+
+- Changed paths: `officialWebsite`.
+
+### chokai-san
+
+- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### churaumi-aquarium-motobu
+
+- Changed paths: `officialWebsite`.
+
+### daikanbo-viewpoint-aso
+
+- Changed paths: `officialWebsite`.
+
+### daio-wasabi-farm
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `admission.currency`.
+
+### doai-station
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### former-mikasa-hotel
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### fukuoka-castle-ruins
+
+- Changed paths: `officialWebsite`.
+
+### fukushuen-garden-naha
+
+- Changed paths: `officialWebsite`.
+
+### funai-castle
+
+- Changed paths: `officialWebsite`.
+
+### gansho-in-temple
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### gotoku-ji
+
+- Changed paths: `officialWebsite`.
+
+### hachigata-castle
+
+- Changed paths: `officialWebsite`.
+
+### haruna-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `admission.currency`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### heiwadai-park-miyazaki
+
+- Changed paths: `officialWebsite`.
+
+### higashi-hennazaki-cape-miyako
+
+- Changed paths: `officialWebsite`.
+
+### higashiyama-sky-tower-nagoya
+
+- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### hijikata-toshizo-museum
+
+- Changed paths: `officialWebsite`.
+
+### himi
+
+- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### hirugami-onsen
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### hitoyoshi-castle
+
+- Changed paths: `officialWebsite`.
+
+### hokusai-museum-obuse
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### ikaho-stone-steps
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### irabu-bridge-irabujima-miyako
+
+- Changed paths: `officialWebsite`.
+
+### ishidake-observatory
+
+- Changed paths: `officialWebsite`.
+
+### jochi-ji
+
+- Changed paths: `officialWebsite`.
+
+### jozenji-dori
+
+- Changed paths: `officialWebsite`.
+
+### kabira-bay-ishigaki
+
+- Changed paths: `officialWebsite`.
+
+### kagami-pond
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### kanayama-castle
+
+- Changed paths: `officialWebsite`.
+
+### kannawa-onsen-district
+
+- Changed paths: `officialWebsite`.
+
+### kannonji-castle
+
+- Changed paths: `officialWebsite`.
+
+### kasugayama-castle
+
+- Changed paths: `officialWebsite`.
+
+### keio-rail-land
+
+- Changed paths: `officialWebsite`.
+
+### kinojo
+
+- Changed paths: `officialWebsite`.
+
+### kinrin-lake-yufuin
+
+- Changed paths: `officialWebsite`.
+
+### kirigamine-highlands
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### kitamuki-kannon
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `admission.currency`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### kitano-ijinkan
+
+- Changed paths: `officialWebsite`.
+
+### kofu-castle
+
+- Changed paths: `officialWebsite`.
+
+### kokusai-dori-naha
+
+- Changed paths: `officialWebsite`.
+
+### komoro-castle
+
+- Changed paths: `officialWebsite`.
+
+### komyozenji-temple-dazaifu
+
+- Changed paths: `officialWebsite`.
+
+### kubota-castle
+
+- Changed paths: `officialWebsite`.
+
+### kumano-city
+
+- Changed paths: `officialWebsite`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### kumano-kodo
+
+- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### kurayoshi
+
+- Changed paths: `officialWebsite`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### kusasenri-meadow-aso
+
+- Changed paths: `officialWebsite`.
+
+### kusatsu-yubatake
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### lake-onuma-akagi
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### lake-shirakaba
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### manza-onsen
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### matsumae-castle
+
+- Changed paths: `officialWebsite`.
+
+### matsumoto-nakamachi-nawate
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### matsusaka-castle
+
+- Changed paths: `officialWebsite`.
+
+### meganebashi-bridge-nagasaki
+
+- Changed paths: `officialWebsite`.
+
+### mikuni-port-fukui
+
+- Changed paths: `officialWebsite`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### minowa-castle
+
+- Changed paths: `officialWebsite`.
+
+### mitaki-dera
+
+- Changed paths: `officialWebsite`.
+
+### mt-akagi
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### mt-myogi
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### mt-tanigawa
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### myogi-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `admission.currency`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### nagashino-castle
+
+- Changed paths: `officialWebsite`.
+
+### nago-pineapple-park
+
+- Changed paths: `officialWebsite`.
+
+### nakameguro-riverside-walk
+
+- Changed paths: `officialWebsite`.
+
+### nakano-shiki-no-mori-park
+
+- Changed paths: `officialWebsite`.
+
+### nakano-sun-mall
+
+- Changed paths: `officialWebsite`.
+
+### naminoue-shrine-naha
+
+- Changed paths: `officialWebsite`.
+
+### nanao-castle
+
+- Changed paths: `officialWebsite`.
+
+### nanatsugama-cave
+
+- Changed paths: `officialWebsite`.
+
+### nanatsugama-sea-caves
+
+- Changed paths: `officialWebsite`.
+
+### nasu
+
+- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### nasu-kogen-highlands
+
+- Changed paths: `officialWebsite`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### nasu-steam-onsen
+
+- Changed paths: `officialWebsite`.
+
+### oigami-onsen
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### oki-islands
+
+- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### onioshidashi-park
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### ono-castle-dazaifu
+
+- Changed paths: `officialWebsite`.
+
+### osu-shopping-district
+
+- Changed paths: `officialWebsite`.
+
+### owase
+
+- Changed paths: `officialWebsite`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### ryoan-ji
+
+- Changed paths: `officialWebsite`.
+
+### sainokawara-park
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### saitama-shintoshin
+
+- Changed paths: `officialWebsite`.
+
+### saru-hashi
+
+- Changed paths: `officialWebsite`.
+
+### senzokuike-park
+
+- Changed paths: `officialWebsite`.
+
+### shibu-onsen
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### shiga-kogen
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### shinjuku-gyo-en
+
+- Changed paths: `officialWebsite`.
+
+### shirakami-sanchi
+
+- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### shiratani-unsuikyo-ravine
+
+- Changed paths: `officialWebsite`.
+
+### shiretoko-national-park-hokkaido
+
+- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### shorinzan-darumaji
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `admission.currency`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### shoryu-cave
+
+- Changed paths: `officialWebsite`.
+
+### taga-castle
+
+- Changed paths: `officialWebsite`.
+
+### takahata-fudoson
+
+- Changed paths: `officialWebsite`.
+
+### takaragawa-onsen
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### takayama-sanmachi
+
+- Changed paths: `officialWebsite`.
+
+### takegawara-onsen-beppu
+
+- Changed paths: `officialWebsite`.
+
+### tamatorizaki-viewpoint-ishigaki
+
+- Changed paths: `officialWebsite`.
+
+### togakushi-shrine
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `admission.currency`.
+
+### tokushima-castle
+
+- Changed paths: `officialWebsite`.
+
+### tokyo-metropolitan-government-building-shinjuku
+
+- Changed paths: `officialWebsite`.
+
+### tokyo-station-chiyoda
+
+- Changed paths: `officialWebsite`.
+
+### usui-pass-railway-heritage-park
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### usui-third-bridge
+
+- Changed paths: `officialWebsite`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### utsukushigahara-highlands
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### wakakusayama
+
+- Changed paths: `officialWebsite`.
+
+### watarase-keikoku-railway
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### yamagata-castle
+
+- Changed paths: `officialWebsite`.
+
+### yamanaka-castle
+
+- Changed paths: `officialWebsite`.
+
+### yamanashi-nishizawa-valley
+
+- Changed paths: `officialWebsite`.
+
+### yanagimachi-street-ueda
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### yashimagahara-wetland
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### yonago
+
+- Changed paths: `officialWebsite`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### yonaha-maehama-beach-miyako
+
+- Changed paths: `officialWebsite`.
+
+### yonehara-beach-coral-ishigaki
+
+- Changed paths: `officialWebsite`.
+
+### yufuin-onsen-ryokan-district
+
+- Changed paths: `officialWebsite`.

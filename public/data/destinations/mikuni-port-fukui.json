@@ -110,5 +110,12 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "officialWebsite": "https://kanko-sakai.com/spot/k001/",
+  "openingHours": "Historic port town and Tojinbo coast are accessible at all times. Facility hours: Mikuni Minato Machiyakan 09:00–17:00 (closed Wed except holidays, Dec 29–Jan 3).",
+  "openingHoursJa": "町並み・東尋坊海岸は終日散策可能。施設営業時間：三国湊町家館は09:00〜17:00（水曜定休・祝日の場合は開館、年末年始休）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.mikunikaisyo.org/"
   }
 }
