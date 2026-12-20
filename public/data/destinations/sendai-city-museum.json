@@ -208,5 +208,10 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "仙台市博物館",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8",
+  "wikipediaPageId": 64101,
+  "wikidataId": "Q3330092"
 }

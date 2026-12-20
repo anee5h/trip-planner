@@ -13612,3 +13612,87 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### onomichi-city
 
 - Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 70. KAI-576 (6/N) — Add verified Japanese Wikipedia identities (batch 5/6)
+
+- Date: 2026-12-20.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 15 places whose Japanese name matches a Japanese Wikipedia article title and whose article coordinates are within 25 km of the catalogue coordinates.
+- Related PR: KAI-576 (6/N) (Local work).
+- Canonical SHA-256: `243c69e896cc` → `bda800c523d0`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI](https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94](https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%9B%E3%82%93%E3%81%A0%E3%81%84%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%86%E3%83%BC%E3%82%AF](https://ja.wikipedia.org/wiki/%E3%81%9B%E3%82%93%E3%81%A0%E3%81%84%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%86%E3%83%BC%E3%82%AF).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1](https://ja.wikipedia.org/wiki/%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8D%83%E9%99%A2](https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8D%83%E9%99%A2).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%89%E6%BA%AA%E5%9C%92](https://ja.wikipedia.org/wiki/%E4%B8%89%E6%BA%AA%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%96%A2%E5%B8%82](https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%96%A2%E5%B8%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E5%9B%BD%E9%9A%9B%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E5%9B%BD%E9%9A%9B%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E4%BC%9A%E5%A0%82](https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E4%BC%9A%E5%A0%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E5%B8%82](https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E5%B8%82).
+
+### osaka-central-public-hall
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### osaka-museum-of-history
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### otaru-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### otsuka-museum-of-art-naruto
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### port-of-nagoya-public-aquarium
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### rikugien-gardens
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sagamiko-resort-mori-mori
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sankeien-garden
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sannai-maruyama-jomon-aomori
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sanzen-in-ohara
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sapporo-tv-tower
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sendai-city-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sendai-mediatheque
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### setagaya-art-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### shimonoseki-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.

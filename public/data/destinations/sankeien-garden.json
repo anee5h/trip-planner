@@ -322,5 +322,10 @@
     "sourceUrl": "https://www.sankeien.or.jp/price-service/"
   },
   "reservation": "No reservation required for general entry (advance online tickets available). Group bus parking requires advance reservation.",
-  "reservationJa": "一般入園は予約不要（事前購入できるオンラインチケットあり）。団体バス駐車は要予約。"
+  "reservationJa": "一般入園は予約不要（事前購入できるオンラインチケットあり）。団体バス駐車は要予約。",
+  "wikipediaTitle": "三溪園",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%BA%AA%E5%9C%92",
+  "wikipediaPageId": 67932,
+  "wikidataId": "Q4249885"
 }
