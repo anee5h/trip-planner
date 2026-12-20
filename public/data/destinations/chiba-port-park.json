@@ -232,5 +232,10 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "千葉ポートパーク",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E3%83%9D%E3%83%BC%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF",
+  "wikipediaPageId": 199858,
+  "wikidataId": "Q11405889"
 }

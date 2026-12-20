@@ -6142,7 +6142,12 @@
           "地域の温泉文化とグルメ"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "別府市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%B8%82",
+    "wikipediaPageId": 19686,
+    "wikidataId": "Q273880"
   },
   {
     "id": "beppu-hells-oita",
@@ -6717,7 +6722,12 @@
           "山上の歴史的な城郭建築"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "備中松山城",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%82%99%E4%B8%AD%E6%9D%BE%E5%B1%B1%E5%9F%8E",
+    "wikipediaPageId": 87555,
+    "wikidataId": "Q577273"
   },
   {
     "id": "boso-no-mura",
@@ -9230,7 +9240,12 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "千葉ポートパーク",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E3%83%9D%E3%83%BC%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF",
+    "wikipediaPageId": 199858,
+    "wikidataId": "Q11405889"
   },
   {
     "id": "chiba-port-tower",
@@ -12457,7 +12472,12 @@
           "地域の文化とご当地グルメ"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "太宰府市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%B8%82",
+    "wikipediaPageId": 37585,
+    "wikidataId": "Q728218"
   },
   {
     "id": "dewa-sanzan-yamagata",
@@ -16047,7 +16067,12 @@
           "富士五湖エリアの自然環境"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "富士河口湖町",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E6%B2%B3%E5%8F%A3%E6%B9%96%E7%94%BA",
+    "wikipediaPageId": 31301,
+    "wikidataId": "Q1004231"
   },
   {
     "id": "fujiko-f-fujio-museum",
@@ -16470,7 +16495,12 @@
           "富士山麓の地域文化とグルメ"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "富士宮市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%AE%AE%E5%B8%82",
+    "wikipediaPageId": 37334,
+    "wikidataId": "Q496072"
   },
   {
     "id": "fujisawa-city",
@@ -18944,7 +18974,12 @@
           "北海道中央部の盆地景観"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "富良野市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82",
+    "wikipediaPageId": 27584,
+    "wikidataId": "Q654738"
   },
   {
     "id": "fushimi-inari-taisha",
@@ -19892,7 +19927,12 @@
           "9世紀から続く湯治文化"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "下呂温泉",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89",
+    "wikipediaPageId": 134588,
+    "wikidataId": "Q11360701"
   },
   {
     "id": "ghibli-museum",
@@ -179991,7 +180031,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "安土城",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%9C%9F%E5%9F%8E",
+    "wikipediaPageId": 34727,
+    "wikidataId": "Q786888"
   },
   {
     "id": "kannonji-castle",
@@ -217706,7 +217751,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "万博記念公園",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%87%E5%8D%9A%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 54832,
+    "wikidataId": "Q4817249"
   },
   {
     "id": "tenjinbashi-suji-shopping-street",
@@ -244714,7 +244764,12 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.enjoy-minakami.jp/"
-    }
+    },
+    "wikipediaTitle": "土合駅",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%90%88%E9%A7%85",
+    "wikipediaPageId": 81871,
+    "wikidataId": "Q5286466"
   },
   {
     "id": "ikaho-stone-steps",
@@ -251534,7 +251589,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "富士急ハイランド",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E6%80%A5%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
+    "wikipediaPageId": 125359,
+    "wikidataId": "Q1192174"
   },
   {
     "id": "kitaguchi-hongu-fuji-sengen-shrine",
@@ -303169,7 +303229,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "ギャラクシティ",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3",
+    "wikipediaPageId": 66736,
+    "wikidataId": "Q11298177"
   },
   {
     "id": "senju-shrine",
@@ -346730,7 +346795,12 @@
       "sourceUrl": "https://daijuji.jp/access/"
     },
     "reservation": "Not required for individual visits; advance contact requested for group visits and tour buses.",
-    "reservationJa": "個人拝観は予約不要。団体拝観および大型バス駐車は事前連絡制。"
+    "reservationJa": "個人拝観は予約不要。団体拝観および大型バス駐車は事前連絡制。",
+    "wikipediaTitle": "大樹寺",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%B9%E5%AF%BA",
+    "wikipediaPageId": 245180,
+    "wikidataId": "Q11436517"
   },
   {
     "id": "hatcho-miso-no-sato",
@@ -356496,7 +356566,12 @@
       "sourceUrl": "https://americamura.jp/"
     },
     "reservation": "Not required for strolling the district; individual restaurants, live houses, and cinemas handle their own advance booking.",
-    "reservationJa": "街の散策は予約不要。飲食店・ライブハウス・映画館等は各店舗の案内による。"
+    "reservationJa": "街の散策は予約不要。飲食店・ライブハウス・映画館等は各店舗の案内による。",
+    "wikipediaTitle": "アメリカ村",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%9D%91",
+    "wikipediaPageId": 326549,
+    "wikidataId": "Q4745722"
   },
   {
     "id": "hozenji-yokocho",

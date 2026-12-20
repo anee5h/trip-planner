@@ -332,5 +332,10 @@
     "sourceUrl": "https://daijuji.jp/access/"
   },
   "reservation": "Not required for individual visits; advance contact requested for group visits and tour buses.",
-  "reservationJa": "個人拝観は予約不要。団体拝観および大型バス駐車は事前連絡制。"
+  "reservationJa": "個人拝観は予約不要。団体拝観および大型バス駐車は事前連絡制。",
+  "wikipediaTitle": "大樹寺",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%B9%E5%AF%BA",
+  "wikipediaPageId": 245180,
+  "wikidataId": "Q11436517"
 }
