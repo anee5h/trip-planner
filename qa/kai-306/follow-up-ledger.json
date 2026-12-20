@@ -344714,7 +344714,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "9746238cdfb7cc73f24d0aa2c0f25e62be54c6aa34f04190f99476608a138212",
-      "afterCanonicalSha256": "15cccc81dda5c4b9f734256bc2873d80dac86618d877e3cc256abbe3dc9659de",
+      "afterCanonicalSha256": "eb3c185cd3a5a843b1cb676fd6dae821a00140c30eeb367cc1dd7e7d6564b7d9",
       "records": [
         {
           "id": "akagi-shrine",
@@ -345708,6 +345708,13 @@
           "id": "hita-gion-yamahoko-museum",
           "changes": [
             {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
               "before": "https://www.oidehita.com/en/spot/yamahoko/",
@@ -346313,6 +346320,13 @@
                 "https://castle.kumamoto-guide.jp/info/",
                 "https://castle.kumamoto-guide.jp/en/info/"
               ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -347661,6 +347675,13 @@
               "after": "2026-12-20"
             },
             {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-08-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
+            },
+            {
               "path": ["openingHoursMetadata", "sourceUrl"],
               "beforePresent": true,
               "before": "https://www.senganen.jp/en/",
@@ -347790,6 +347811,13 @@
               "before": "https://shukkeien.jp/en/",
               "afterPresent": true,
               "after": "https://shukkeien.jp/"
+            },
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-09-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },

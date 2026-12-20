@@ -9511,7 +9511,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-20.
 - Reason: Replace all 70 HTTP 404/410 dead URLs (including 15 dead japan.travel Kyushu pages, ibusuki.or.jp, oidehita.com, kankou-nichinan.jp, hkc.or.jp/eng/, gotokyo.org/.../ikebukuro/) and 15 expired/altname/self-signed/alert TLS URLs with live HTTPS HTTP-200 official pages verified on 2026-12-20.
 - Related PR: KAI-572 (2/2) (Local work).
-- Canonical SHA-256: `9746238cdfb7` → `15cccc81dda5`.
+- Canonical SHA-256: `9746238cdfb7` → `eb3c185cd3a5`.
 - Revert: no.
 
 - Source (2026-12-20): [https://beppu-tourism.com/en/](https://beppu-tourism.com/en/).
@@ -9680,7 +9680,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### hita-gion-yamahoko-museum
 
-- Changed paths: `openingHoursMetadata.sourceUrl`, `editorial.sources`, `editorial.checkedAt`, `officialWebsite`.
+- Changed paths: `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`, `editorial.sources`, `editorial.checkedAt`, `officialWebsite`.
 
 ### ibusuki-city
 
@@ -9740,7 +9740,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### kumamoto-castle
 
-- Changed paths: `editorial.checkedAt`, `admission.sourceUrls`.
+- Changed paths: `editorial.checkedAt`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### kumamoto-city
 
@@ -9848,7 +9848,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### sengan-en-garden-kagoshima
 
-- Changed paths: `editorial.checkedAt`, `openingHoursMetadata.sourceUrl`.
+- Changed paths: `editorial.checkedAt`, `openingHoursMetadata.verifiedAt`, `openingHoursMetadata.sourceUrl`.
 
 ### shikotsu-toya
 
@@ -9864,7 +9864,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### shukkeien
 
-- Changed paths: `editorial.checkedAt`, `officialWebsite`, `openingHoursMetadata.sourceUrl`.
+- Changed paths: `editorial.checkedAt`, `officialWebsite`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`.
 
 ### sugamo-jizo-dori
 

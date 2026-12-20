@@ -46968,7 +46968,7 @@
         "https://castle.kumamoto-guide.jp/info/",
         "https://castle.kumamoto-guide.jp/en/info/"
       ],
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -121554,7 +121554,7 @@
     },
     "openingHoursMetadata": {
       "sourceUrl": "https://shukkeien.jp/",
-      "verifiedAt": "2026-09-05"
+      "verifiedAt": "2026-12-20"
     },
     "closurePeriods": [
       {
@@ -136348,7 +136348,7 @@
     "openingHours": "09:00–17:00",
     "openingHoursJa": "09:00～17:00",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-08-05",
+      "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.senganen.jp/"
     },
     "notesJa": "庭園越しに桜島を望む借景が見どころです。",
@@ -146374,7 +146374,7 @@
     "openingHours": "09:00–17:00 (last admission 16:30). Closed Tuesdays.",
     "openingHoursJa": "09:00～17:00（最終入館16:30）。火曜休館。",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-08-05",
+      "verifiedAt": "2026-12-20",
       "sourceUrl": "https://oidehita.com/archives/365",
       "closedDays": "Tuesdays (or Wednesday if Tuesday is a public holiday). Some floats may be absent around the July festival period."
     },

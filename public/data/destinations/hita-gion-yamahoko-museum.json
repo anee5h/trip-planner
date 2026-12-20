@@ -56,7 +56,7 @@
   "openingHours": "09:00–17:00 (last admission 16:30). Closed Tuesdays.",
   "openingHoursJa": "09:00～17:00（最終入館16:30）。火曜休館。",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-08-05",
+    "verifiedAt": "2026-12-20",
     "sourceUrl": "https://oidehita.com/archives/365",
     "closedDays": "Tuesdays (or Wednesday if Tuesday is a public holiday). Some floats may be absent around the July festival period."
   },
