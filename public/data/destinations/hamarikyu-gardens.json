@@ -11,7 +11,7 @@
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
       "reservation": "No advance reservation required; admission ticket purchased at the gate.",
       "parking": "No general on-site parking. Limited spaces across the main gate for wheelchair/disabled vehicles and tour buses only; other vehicles use the nearest public parking (e.g. Shiodome Parking).",
-      "openingHours": "09:00-17:00 (last entry 16:30), closed Dec 29-Jan 1"
+      "openingHours": "09:00–17:00 (last entry 16:30). Closed Dec 29–Jan 1."
     },
     "ja": {
       "name": "浜離宮恩賜庭園",
@@ -20,7 +20,7 @@
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
       "reservation": "事前予約不要。入園券は入口でご購入いただけます。",
       "parking": "専用駐車場はありません（大手門橋を渡った所に障害者用・観光バス用の限られた駐車スペースのみ）。一般車両は最寄りの公共駐車場（汐留駐車場など）をご利用ください。",
-      "openingHours": "午前9時〜午後5時（入園は午後4時30分まで）。年末年始休園（12月29日〜1月1日）"
+      "openingHours": "09:00〜17:00（最終入園16:30）。休園日：12月29日〜1月1日。"
     }
   },
   "prefecture": "Tokyo",
@@ -151,7 +151,7 @@
     "confidence": "low"
   },
   "officialWebsite": "https://www.tokyo-park.or.jp/park/hama-rikyu/",
-  "businessHours": "09:00-17:00 (last entry 16:30), closed Dec 29-Jan 1",
+  "businessHours": "09:00–17:00 (last entry 16:30). Closed Dec 29–Jan 1.",
   "image": "https://images.unsplash.com/photo-1701254293809-d56cf5e4248c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY3fA&ixlib=rb-4.1.0&q=80&w=1600",
   "imageMetadata": {
     "source": "Unsplash",
@@ -162,8 +162,8 @@
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
   "reservationJa": "事前予約不要。入園券は入口でご購入いただけます。",
   "parkingJa": "専用駐車場はありません（大手門橋を渡った所に障害者用・観光バス用の限られた駐車スペースのみ）。一般車両は最寄りの公共駐車場（汐留駐車場など）をご利用ください。",
-  "openingHours": "09:00-17:00 (last entry 16:30), closed Dec 29-Jan 1",
-  "openingHoursJa": "午前9時〜午後5時（入園は午後4時30分まで）。12月29日〜1月1日休園",
+  "openingHours": "09:00–17:00 (last entry 16:30). Closed Dec 29–Jan 1.",
+  "openingHoursJa": "09:00〜17:00（最終入園16:30）。休園日：12月29日〜1月1日。",
   "municipalityId": "Tokyo:chuo",
   "seasonMetadata": {
     "method": "unknown",
@@ -220,7 +220,7 @@
   "wikidataId": "Q1033333",
   "openingHoursMetadata": {
     "sourceUrl": "https://www.tokyo-park.or.jp/park/hama-rikyu/",
-    "verifiedAt": "2026-09-05"
+    "verifiedAt": "2026-12-20"
   },
   "closurePeriods": [
     {

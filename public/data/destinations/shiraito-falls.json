@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:N2_Shiraito_Falls_2.jpg"
   },
   "officialWebsite": "https://www.city.fujinomiya.lg.jp/1025200000/p001794.html",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Waterfall area: open access 24 hours; adjacent parking and shops typically operate during daytime hours.",
+  "openingHoursJa": "滝エリア：常時開放（24時間見学可能）。周辺の駐車場や売店は日中営業。",
   "municipalityId": "Shizuoka:fujinomiya",
   "status": "published",
   "travelEstimate": {
@@ -83,7 +83,7 @@
       "notes": "Free to view; the Otodome Falls viewpoint is beside it. About 20 min by car from Fujinomiya.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Waterfall area: open access 24 hours; adjacent parking and shops typically operate during daytime hours."
     },
     "ja": {
       "name": "白糸の滝",
@@ -92,7 +92,7 @@
       "notes": "見学無料。隣に音止めの滝の展望所があります。富士宮から車で約20分です。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "滝エリア：常時開放（24時間見学可能）。周辺の駐車場や売店は日中営業。"
     }
   },
   "editorial": {
@@ -168,5 +168,10 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Shiraito_Falls",
   "wikipediaPageId": 22557653,
-  "wikidataId": "Q38411"
+  "wikidataId": "Q38411",
+  "openingHours": "Waterfall area: open access 24 hours; adjacent parking and shops typically operate during daytime hours.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.fujinomiya.lg.jp/1025200000/p001794.html"
+  }
 }

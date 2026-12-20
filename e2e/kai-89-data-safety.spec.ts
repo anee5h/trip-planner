@@ -328,7 +328,7 @@ test.describe("KAI-89 rendered data safety", () => {
     ).toBeVisible();
     const body = await allVisibleText(page);
     expect(body).not.toMatch(/24 Hours|Open access|24時間開放|散策自由/i);
-    expect(body).toMatch(/09:00-17:00/);
+    expect(body).toMatch(/09:00[-–〜]17:00/);
     expect(body).toMatch(/No general on-site parking/i);
     await assertVisibleDataIsSafe(page);
   });

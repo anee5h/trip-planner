@@ -9,18 +9,18 @@
       "description": "A serene museum nestled along the clear waters of the Tama River in Mitake, showcasing the delicate Nihonga paintings of Gyokudo Kawai. It features a refined dry landscape garden overlooking the river gorge.",
       "highlights": ["Museum", "Art", "Nature"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "No reservation needed; tickets are sold on site.",
       "parking": "Park parking lot available on site.",
-      "openingHours": "24 Hours (Open access)"
+      "openingHours": "Mar–Nov: 10:00–17:00 (last entry 16:30). Dec–Feb: 10:00–16:30 (last entry 16:00). Closed Mondays (or next weekday if holiday) and New Year holidays."
     },
     "ja": {
       "name": "玉堂美術館",
       "description": "多摩川の清流沿いに建つ日本画の巨匠・川合玉堂の記念美術館です。四季折々の自然を描いた名作群と、多摩川の渓谷美を望む見事な枯山水庭園が訪れる人を魅了します。",
       "highlights": ["玉堂美術館の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "事前予約不要。当日券を現地でご購入ください。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "散策自由（24時間開放）"
+      "openingHours": "3月〜11月：10:00〜17:00（最終入館16:30）。12月〜2月：10:00〜16:30（最終入館16:00）。休館日：月曜（祝日の場合は翌平日）、年末年始。"
     }
   },
   "prefecture": "Tokyo",
@@ -78,7 +78,7 @@
   },
   "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
   "weatherDependence": "moderate",
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "No reservation needed; tickets are sold on site.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -144,7 +144,7 @@
     "confidence": "low"
   },
   "officialWebsite": "https://www.omekanko.gr.jp/",
-  "businessHours": "09:30-17:00, closed Mon",
+  "businessHours": "Mar–Nov: 10:00–17:00 (last entry 16:30). Dec–Feb: 10:00–16:30 (last entry 16:00). Closed Mondays (or next weekday if holiday) and New Year holidays.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Gyokudo_Art_Museum.jpg/1920px-Gyokudo_Art_Museum.jpg",
   "imageMetadata": {
     "source": "Wikimedia Commons",
@@ -153,10 +153,10 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyokudo_Art_Museum.jpg"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "事前予約不要。当日券を現地でご購入ください。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:30-17:00, closed Mon",
-  "openingHoursJa": "09:30-17:00, closed Mon",
+  "openingHours": "Mar–Nov: 10:00–17:00 (last entry 16:30). Dec–Feb: 10:00–16:30 (last entry 16:00). Closed Mondays (or next weekday if holiday) and New Year holidays.",
+  "openingHoursJa": "3月〜11月：10:00〜17:00（最終入館16:30）。12月〜2月：10:00〜16:30（最終入館16:00）。休館日：月曜（祝日の場合は翌平日）、年末年始。",
   "municipalityId": "Tokyo:ome",
   "bestSeason": "All Year (indoor)",
   "seasonMetadata": {
@@ -217,5 +217,9 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%A0%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
   "wikipediaPageId": 3864351,
-  "wikidataId": "Q59960711"
+  "wikidataId": "Q59960711",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.omekanko.gr.jp/"
+  }
 }

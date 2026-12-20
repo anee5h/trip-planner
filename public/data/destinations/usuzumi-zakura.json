@@ -63,8 +63,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Usuzumi_zakura.jpg"
   },
   "officialWebsite": "https://www.city.motosu.lg.jp/0000000256.html",
-  "businessHours": "Open access (park)",
-  "openingHoursJa": "淡墨公園内、自由に見学できます。",
+  "businessHours": "Park grounds: open 24 hours year-round; Sakura Museum operates 10:00–16:00 seasonally.",
+  "openingHoursJa": "淡墨公園内：常時開放（24時間見学可能）。さくら資料館は季節営業10:00〜16:00。",
   "municipalityId": "Gifu:motosu",
   "collections": [
     {
@@ -87,7 +87,7 @@
       "notes": "Free to view. About 50 min by car from Gifu City.",
       "reservation": "None required",
       "parking": "Free parking at park",
-      "openingHours": "Open access"
+      "openingHours": "Park grounds: open 24 hours year-round; Sakura Museum operates 10:00–16:00 seasonally."
     },
     "ja": {
       "name": "根尾谷淡墨桜",
@@ -96,7 +96,7 @@
       "notes": "見学無料。岐阜市から車で約50分。",
       "reservation": "予約不要",
       "parking": "淡墨公園の無料駐車場あり",
-      "openingHours": "公園は自由に開放"
+      "openingHours": "淡墨公園内：常時開放（24時間見学可能）。さくら資料館は季節営業10:00〜16:00。"
     }
   },
   "editorial": {
@@ -196,5 +196,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Park grounds: open 24 hours year-round; Sakura Museum operates 10:00–16:00 seasonally.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.motosu.lg.jp/0000000256.html"
   }
 }

@@ -1419,8 +1419,8 @@
       "rainFriendly": 5,
       "walkingIntensity": 5
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
-    "openingHours": "10:00 - 20:00",
+    "businessHours": "Individual shops set their own hours; most operate roughly 10:00–20:00.",
+    "openingHours": "Individual shops set their own hours; most operate roughly 10:00–20:00.",
     "relationships": {
       "parentDestinationId": "taito-city"
     },
@@ -4827,8 +4827,8 @@
       "rainFriendly": 8,
       "walkingIntensity": 3
     },
-    "businessHours": "09:00-21:00 (Jun-Sep), 09:00-19:00/20:00 (Oct-May); last entry 30 min before close",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "Jun–Sep: 09:00–21:00. Oct–May: 09:00–19:00 (Mon–Fri), 09:00–20:00 (Sat, Sun & holidays). Last entry 30 min before close. Closed 4th Mon of even months and Dec 28–31.",
+    "openingHours": "Jun–Sep: 09:00–21:00. Oct–May: 09:00–19:00 (Mon–Fri), 09:00–20:00 (Sat, Sun & holidays). Last entry 30 min before close. Closed 4th Mon of even months and Dec 28–31.",
     "relationships": {
       "parentDestinationId": "chiba-city"
     },
@@ -5051,8 +5051,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
-    "openingHours": "08:30 - 16:30",
+    "businessHours": "Grounds: 06:00–18:00. Amulets & goshuin counter: 09:00–17:00. Prayer reception: 09:00–15:30.",
+    "openingHours": "Grounds: 06:00–18:00. Amulets & goshuin counter: 09:00–17:00. Prayer reception: 09:00–15:30.",
     "relationships": {
       "parentDestinationId": "chiba-city"
     },
@@ -5271,8 +5271,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:30-16:30, last entry 16:00, closed Wednesdays (Dec 29-Jan 1)",
-    "openingHours": "09:30-16:30, last entry 16:00, closed Wednesdays (Dec 29-Jan 1)",
+    "businessHours": "Park hours: 09:30–16:30 (last entry 16:00). Closed Wednesdays (or next weekday if holiday) and Dec 29–Jan 1.",
+    "openingHours": "Park hours: 09:30–16:30 (last entry 16:00). Closed Wednesdays (or next weekday if holiday) and Dec 29–Jan 1.",
     "closurePeriods": [
       {
         "start": "12-29",
@@ -7459,8 +7459,8 @@
       "rainFriendly": 5,
       "walkingIntensity": 5
     },
-    "businessHours": "~08:30-17:00 (seasonal)",
-    "openingHours": "~08:30-17:00 (seasonal)",
+    "businessHours": "09:00–17:00 (seasonal variations; may close at 16:00 in winter). Open daily, weather permitting.",
+    "openingHours": "09:00–17:00 (seasonal variations; may close at 16:00 in winter). Open daily, weather permitting.",
     "relationships": {
       "parentDestinationId": "fujisawa-city"
     },
@@ -7568,7 +7568,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:00-20:00 (last entry 19:30), seasonal extensions",
+    "businessHours": "09:00–20:00 (last entry 19:30). Seasonal extensions and weather-related changes may apply.",
+    "openingHours": "09:00–20:00 (last entry 19:30). Seasonal extensions and weather-related changes may apply.",
     "relationships": {
       "parentDestinationId": "fujisawa-city"
     },
@@ -7675,8 +7676,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
-    "openingHours": "08:30 - 16:30",
+    "businessHours": "Grounds open daily for worship. Shrine office & amulet counter: 08:30–17:00. Hoanden Hall: 08:30–16:30.",
+    "openingHours": "Grounds open daily for worship. Shrine office & amulet counter: 08:30–17:00. Hoanden Hall: 08:30–16:30.",
     "relationships": {
       "parentDestinationId": "fujisawa-city"
     },
@@ -10070,8 +10071,8 @@
       "rainFriendly": 9,
       "walkingIntensity": 5
     },
-    "businessHours": "10:00-18:00, closed Tuesdays (reservation-only)",
-    "openingHours": "10:00-18:00",
+    "businessHours": "10:00–18:00 (advance reservation required). Closed Tuesdays and during scheduled maintenance/New Year holidays.",
+    "openingHours": "10:00–18:00 (advance reservation required). Closed Tuesdays and during scheduled maintenance/New Year holidays.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -13274,7 +13275,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 8
     },
-    "businessHours": "06:00 - 17:30 (Garden 08:30 - 17:00)",
+    "businessHours": "Shrine grounds: 06:00–18:00 (Mar–Sep), 06:00–17:30 (Oct), 06:00–17:00 (Nov–Feb). Shin-en Garden: 08:30–18:00 (Mar–Sep, last entry 17:30), 08:30–17:30 (Oct, last entry 17:00), 08:30–17:00 (Nov–Feb, last entry 16:30).",
+    "openingHours": "Shrine grounds: 06:00–18:00 (Mar–Sep), 06:00–17:30 (Oct), 06:00–17:00 (Nov–Feb). Shin-en Garden: 08:30–18:00 (Mar–Sep, last entry 17:30), 08:30–17:30 (Oct, last entry 17:00), 08:30–17:00 (Nov–Feb, last entry 16:30).",
     "relationships": {
       "parentDestinationId": "kyoto-city"
     },
@@ -15291,8 +15293,8 @@
       "heatTolerance": 6,
       "rainFriendly": 2
     },
-    "businessHours": "09:30-17:00 (Jul 21-Aug 31 to 18:00; Nov-Feb 16:30), closed Tue",
-    "openingHours": "09:30-17:00 (Jul 21-Aug 31 to 18:00; Nov-Feb 16:30), closed Tue",
+    "businessHours": "Park hours: 09:30–17:00 (standard); 09:30–18:00 (Jul 21–Aug 31); 09:30–16:30 (Nov–Feb). Closed Tuesdays (or next weekday if holiday), Dec 31–Jan 1, and early Feb maintenance.",
+    "openingHours": "Park hours: 09:30–17:00 (standard); 09:30–18:00 (Jul 21–Aug 31); 09:30–16:30 (Nov–Feb). Closed Tuesdays (or next weekday if holiday), Dec 31–Jan 1, and early Feb maintenance.",
     "relationships": {
       "gatewayHubId": "mito-city"
     },
@@ -15602,8 +15604,8 @@
       "rainFriendly": 8,
       "walkingIntensity": 8
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
-    "openingHours": "10:00 - 20:00",
+    "businessHours": "Individual shops, malls, and attractions set their own hours; major department stores and retail facilities typically operate 10:00–20:00.",
+    "openingHours": "Individual shops, malls, and attractions set their own hours; major department stores and retail facilities typically operate 10:00–20:00.",
     "relationships": {
       "parentDestinationId": "toshima-city"
     },
@@ -19103,8 +19105,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
-    "openingHours": "08:30 - 16:30",
+    "businessHours": "Grounds open 24 hours; shrine office 09:00–17:00; goshuin desk 09:00–16:30",
+    "openingHours": "Grounds open 24 hours; shrine office 09:00–17:00; goshuin desk 09:00–16:30",
     "relationships": {
       "parentDestinationId": "kawasaki-city"
     },
@@ -20098,8 +20100,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
-    "openingHours": "08:30 - 16:30",
+    "businessHours": "Grounds open daily; shrine office & goshuin 08:30–17:00; prayer reception 08:30–16:30",
+    "openingHours": "Grounds open daily; shrine office & goshuin 08:30–17:00; prayer reception 08:30–16:30",
     "editorialLifecycle": "published"
   },
   {
@@ -20658,8 +20660,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
-    "openingHours": "08:30 - 16:30",
+    "businessHours": "Grounds open daily; shrine office & goshuin 08:00–16:30; prayer reception 09:00–16:00",
+    "openingHours": "Grounds open daily; shrine office & goshuin 08:00–16:30; prayer reception 09:00–16:00",
     "relationships": {
       "parentDestinationId": "kawagoe-city"
     },
@@ -25740,7 +25742,8 @@
       "rainFriendly": 9,
       "walkingIntensity": 3
     },
-    "businessHours": "10:00-17:00 (last entry 16:30), closed Wednesdays",
+    "businessHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (or next day if holiday), New Year & maintenance periods",
+    "openingHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (or next day if holiday), New Year & maintenance periods",
     "relationships": {
       "parentDestinationId": "kyoto-city"
     },
@@ -25956,7 +25959,8 @@
       "rainFriendly": 9,
       "walkingIntensity": 3
     },
-    "businessHours": "10:00-17:00 (last entry 16:30), closed Wednesdays",
+    "businessHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (except holidays/school breaks) & Dec 30–Jan 1",
+    "openingHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (except holidays/school breaks) & Dec 30–Jan 1",
     "relationships": {
       "parentDestinationId": "kyoto-city"
     },
@@ -26593,8 +26597,8 @@
       "rainFriendly": 5,
       "walkingIntensity": 3
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
-    "openingHours": "10:00 - 20:00",
+    "businessHours": "City area open daily; commercial and venue hours vary",
+    "openingHours": "City area open daily; commercial and venue hours vary",
     "relationships": {
       "featuredDestinationIds": [
         "yakushi-ike-park",
@@ -28674,8 +28678,8 @@
       "rainFriendly": 8,
       "walkingIntensity": 3
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
-    "openingHours": "10:00 - 20:00",
+    "businessHours": "Waterfront district open daily; commercial facilities vary (typically 10:00–20:00)",
+    "openingHours": "Waterfront district open daily; commercial facilities vary (typically 10:00–20:00)",
     "relationships": {
       "parentDestinationId": "yokohama-city"
     },
@@ -29004,8 +29008,8 @@
       "rainFriendly": 5,
       "walkingIntensity": 5
     },
-    "businessHours": "10:00 - 17:00 (Closed Tuesdays)",
-    "openingHours": "09:30 - 17:00 (Last admission 16:30)",
+    "businessHours": "Regular hours 10:00–17:00 (last entry 16:30); closed Tuesdays (open if holiday) & Dec 28–Jan 1 (renovations Oct 1, 2026–Apr 22, 2027)",
+    "openingHours": "Regular hours 10:00–17:00 (last entry 16:30); closed Tuesdays (open if holiday) & Dec 28–Jan 1 (renovations Oct 1, 2026–Apr 22, 2027)",
     "relationships": {
       "parentDestinationId": "koto-city"
     },
@@ -29854,8 +29858,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "Winter 10:00-16:00 weekdays / 9:30-16:00 weekends; summer longer; irregular closures",
-    "openingHours": "Winter 10:00-16:00 weekdays / 9:30-16:00 weekends; summer longer; irregular closures",
+    "businessHours": "Feb–Nov: 09:30–16:30 weekdays, 09:00–17:00 weekends/holidays; Dec–Jan: 10:00–16:00 weekdays, 09:30–16:00 weekends/holidays; irregular closures in Dec–Jan weekdays",
+    "openingHours": "Feb–Nov: 09:30–16:30 weekdays, 09:00–17:00 weekends/holidays; Dec–Jan: 10:00–16:00 weekdays, 09:30–16:00 weekends/holidays; irregular closures in Dec–Jan weekdays",
     "relationships": {
       "gatewayHubId": "kisarazu-city"
     },
@@ -31077,8 +31081,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
-    "openingHours": "08:30 - 16:30",
+    "businessHours": "Main gate 05:30–17:30 (Mar–Apr, Sep–Oct), 05:00–18:00 (May–Aug), 06:00–17:00 (Nov–Feb); shrine office 08:30–16:30; prayer reception 09:00–16:00",
+    "openingHours": "Main gate 05:30–17:30 (Mar–Apr, Sep–Oct), 05:00–18:00 (May–Aug), 06:00–17:00 (Nov–Feb); shrine office 08:30–16:30; prayer reception 09:00–16:00",
     "relationships": {
       "parentDestinationId": "saitama-city"
     },
@@ -35271,8 +35275,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 8
     },
-    "businessHours": "09:00-17:00 (Apr-Oct), 09:00-16:00 (Nov-Mar), last entry 30 min before close",
-    "openingHours": "09:00-17:00 (Apr-Oct), 09:00-16:00 (Nov-Mar), last entry 30 min before close",
+    "businessHours": "9:00–17:00 (Apr–Oct; last entry 16:30); 9:00–16:00 (Nov–Mar; last entry 15:30). Open year-round.",
+    "openingHours": "9:00–17:00 (Apr–Oct; last entry 16:30); 9:00–16:00 (Nov–Mar; last entry 15:30). Open year-round.",
     "relationships": {
       "parentDestinationId": "nikko-city",
       "nearbyDestinationIds": [
@@ -36372,8 +36376,8 @@
       "rainFriendly": 8,
       "walkingIntensity": 3
     },
-    "businessHours": "09:00-18:00",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "9:00–18:00. Closed Dec 28–30 and irregular maintenance days.",
+    "openingHours": "9:00–18:00. Closed Dec 28–30 and irregular maintenance days.",
     "relationships": {
       "gatewayHubId": "mito-city"
     },
@@ -38911,7 +38915,8 @@
       "rainFriendly": 9,
       "walkingIntensity": 3
     },
-    "businessHours": "10:00-17:00 (last entry 16:30), closed Tuesdays",
+    "businessHours": "10:00–17:00 (last entry 16:30). Closed Tuesdays (or following weekday if a holiday) and Dec 29–Jan 3.",
+    "openingHours": "10:00–17:00 (last entry 16:30). Closed Tuesdays (or following weekday if a holiday) and Dec 29–Jan 3.",
     "relationships": {
       "parentDestinationId": "osaka-city"
     },
@@ -40573,7 +40578,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 8
     },
-    "businessHours": "08:00 - 17:00 (Dec-Feb: 08:30 - 16:30)",
+    "businessHours": "8:00–17:00 (Mar–Nov); 8:30–16:30 (Dec–Feb). Open year-round.",
+    "openingHours": "8:00–17:00 (Mar–Nov); 8:30–16:30 (Dec–Feb). Open year-round.",
     "relationships": {
       "parentDestinationId": "kyoto-city"
     },
@@ -41805,8 +41811,8 @@
       "rainFriendly": 7,
       "walkingIntensity": 3
     },
-    "businessHours": "Park grounds open; castle museum 09:00-16:30 (closed year-end)",
-    "openingHours": "Park grounds open; castle museum 09:00-16:30 (closed year-end)",
+    "businessHours": "Park grounds open daily. Management center: 9:00–17:00 (Apr–Oct); 9:00–16:30 (Nov–Mar).",
+    "openingHours": "Park grounds open daily. Management center: 9:00–17:00 (Apr–Oct); 9:00–16:30 (Nov–Mar).",
     "relationships": {
       "gatewayHubId": "narita-city"
     },
@@ -42019,8 +42025,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "~09:00-17:00 seasonal",
-    "openingHours": "~09:00-17:00 seasonal",
+    "businessHours": "9:00–20:00 (last entry 19:30). Open year-round.",
+    "openingHours": "9:00–20:00 (last entry 19:30). Open year-round.",
     "relationships": {
       "parentDestinationId": "fujisawa-city"
     },
@@ -42796,8 +42802,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
-    "openingHours": "08:30 - 16:30",
+    "businessHours": "Grounds open daily (daytime visits recommended). Shrine office: 9:00–17:00 (Mar–Oct); 9:00–16:00 (Nov–Feb).",
+    "openingHours": "Grounds open daily (daytime visits recommended). Shrine office: 9:00–17:00 (Mar–Oct); 9:00–16:00 (Nov–Feb).",
     "relationships": {
       "parentDestinationId": "kamakura-city"
     },
@@ -44241,8 +44247,8 @@
       "rainFriendly": 8,
       "walkingIntensity": 3
     },
-    "businessHours": "11:00 - 21:00 (Weekends from 10:30)",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "11:00–21:00 (weekdays); 10:30–21:00 (weekends and holidays; last order 20:30). Closed Dec 31–Jan 1.",
+    "openingHours": "11:00–21:00 (weekdays); 10:30–21:00 (weekends and holidays; last order 20:30). Closed Dec 31–Jan 1.",
     "relationships": {
       "parentDestinationId": "yokohama-city"
     },
@@ -44695,8 +44701,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:00-17:30 (Mar-Oct), 09:00-16:30 (Nov-Feb); closed Mon",
-    "openingHours": "09:00-17:30 (Mar-Oct), 09:00-16:30 (Nov-Feb); closed Mon",
+    "businessHours": "Park grounds: 09:00–16:30 (Oct 1–Mar 14, last entry 16:00), 09:00–17:30 (Mar 15–Jun 30 & Aug 21–Sep 30, last entry 17:00), 09:00–18:30 (Jul 1–Aug 20, last entry 18:00); closed Mon (except public holidays, Mar 25–Apr 24 & Nov 1–15) and Dec 29–Jan 3.",
+    "openingHours": "Park grounds: 09:00–16:30 (Oct 1–Mar 14, last entry 16:00), 09:00–17:30 (Mar 15–Jun 30 & Aug 21–Sep 30, last entry 17:00), 09:00–18:30 (Jul 1–Aug 20, last entry 18:00); closed Mon (except public holidays, Mar 25–Apr 24 & Nov 1–15) and Dec 29–Jan 3.",
     "relationships": {
       "parentDestinationId": "shinjuku-city"
     },
@@ -46243,8 +46249,8 @@
       "rainFriendly": 9,
       "walkingIntensity": 3
     },
-    "businessHours": "11:00 - 21:00 (Last admission 20:00)",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "11:00–21:00 (last entry 20:00).",
+    "openingHours": "11:00–21:00 (last entry 20:00).",
     "relationships": {
       "parentDestinationId": "toshima-city"
     },
@@ -46356,8 +46362,8 @@
       "rainFriendly": 9,
       "walkingIntensity": 3
     },
-    "businessHours": "09:00 - 20:00 (Last admission 19:30)",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "Spring/Summer: 10:00–19:00 weekdays (last entry 18:30), 09:30–20:00 weekends/holidays (last entry 19:30). Fall/Winter: 10:00–18:00 weekdays, 09:30–18:00 weekends/holidays (last entry 17:30).",
+    "openingHours": "Spring/Summer: 10:00–19:00 weekdays (last entry 18:30), 09:30–20:00 weekends/holidays (last entry 19:30). Fall/Winter: 10:00–18:00 weekdays, 09:30–18:00 weekends/holidays (last entry 17:30).",
     "relationships": {
       "parentDestinationId": "toshima-city"
     },
@@ -47991,8 +47997,8 @@
       "rainFriendly": 5,
       "walkingIntensity": 7
     },
-    "businessHours": "09:30-17:00, closed Mon (Dec 29-Jan 1)",
-    "openingHours": "09:30-17:00, closed Mon (Dec 29-Jan 1)",
+    "businessHours": "09:30–17:00 (last entry 16:00); closed Wed (except public holidays and Oct 1) and Dec 29–Jan 1.",
+    "openingHours": "09:30–17:00 (last entry 16:00); closed Wed (except public holidays and Oct 1) and Dec 29–Jan 1.",
     "closurePeriods": [
       {
         "start": "12-29",
@@ -50313,8 +50319,8 @@
       "rainFriendly": 9,
       "walkingIntensity": 3
     },
-    "businessHours": "09:30 - 22:00",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "South Observatory: 09:30–22:00 (last entry 21:30; closed 1st/3rd Tue). North Observatory: 09:30–17:30 (last entry 17:00; closed 2nd/4th Mon). Closed Dec 29–31 and Jan 2–3.",
+    "openingHours": "South Observatory: 09:30–22:00 (last entry 21:30; closed 1st/3rd Tue). North Observatory: 09:30–17:30 (last entry 17:00; closed 2nd/4th Mon). Closed Dec 29–31 and Jan 2–3.",
     "relationships": {
       "parentDestinationId": "shinjuku-city"
     },
@@ -52555,7 +52561,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "06:00 - 20:00 (Grounds; indoor facilities close earlier; see official site)",
+    "businessHours": "Shrine grounds: 06:00–20:00 (year-round); museum and other facilities have separate hours.",
+    "openingHours": "Shrine grounds: 06:00–20:00 (year-round); museum and other facilities have separate hours.",
     "relationships": {
       "parentDestinationId": "kamakura-city"
     },
@@ -52669,7 +52676,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:00 - 21:45 (General deck last entry 21:15; outdoor deck last entry 21:35; shops B1F/2F until 21:30)",
+    "businessHours": "09:00–21:45 (general deck last entry 21:15; outdoor deck last entry 21:35).",
+    "openingHours": "09:00–21:45 (general deck last entry 21:15; outdoor deck last entry 21:35).",
     "relationships": {
       "parentDestinationId": "osaka-city"
     },
@@ -53010,8 +53018,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:30 - 17:00 (Closed Mondays)",
-    "openingHours": "09:30-17:00, closed Mon (Dec 29-Jan 1), last entry 16:00",
+    "businessHours": "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays.",
+    "openingHours": "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays.",
     "closurePeriods": [
       {
         "start": "12-29",
@@ -54865,7 +54873,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 8
     },
-    "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
+    "businessHours": "Shrine grounds: open 24 hours daily; shrine office 09:00–17:00.",
+    "openingHours": "Shrine grounds: open 24 hours daily; shrine office 09:00–17:00.",
     "relationships": {
       "parentDestinationId": "kyoto-city"
     },
@@ -55471,8 +55480,8 @@
       "rainFriendly": 8,
       "walkingIntensity": 3
     },
-    "businessHours": "10:00 - 21:00 (Last admission 20:30)",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "Sep–May: 10:00–18:00 day (last entry 17:30), 18:00–22:00 night (last entry 21:30). Jun–Aug: 10:00–18:55 day (last entry 18:30), 19:00–22:00 night (last entry 21:30).",
+    "openingHours": "Sep–May: 10:00–18:00 day (last entry 17:30), 18:00–22:00 night (last entry 21:30). Jun–Aug: 10:00–18:55 day (last entry 18:30), 19:00–22:00 night (last entry 21:30).",
     "relationships": {
       "parentDestinationId": "yokohama-city"
     },
@@ -55691,8 +55700,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:30-16:30, closed Tue",
-    "openingHours": "09:30-16:30, closed Tue",
+    "businessHours": "09:30–16:30 (last entry 16:00); closed Tue (except public holidays) and Dec 29–Jan 1.",
+    "openingHours": "09:30–16:30 (last entry 16:00); closed Tue (except public holidays) and Dec 29–Jan 1.",
     "relationships": {
       "parentDestinationId": "yokohama-city"
     },
@@ -57371,8 +57380,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:00-17:00 (last entry 16:30), closed Dec 29-Jan 1",
-    "openingHours": "09:00-17:00 (last entry 16:30), closed Dec 29-Jan 1",
+    "businessHours": "09:00–17:00 (last entry 16:30). Closed Dec 29–Jan 1.",
+    "openingHours": "09:00–17:00 (last entry 16:30). Closed Dec 29–Jan 1.",
     "closurePeriods": [
       {
         "start": "12-29",
@@ -57975,8 +57984,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:00 - 17:00 (Last entry 16:30; closed Dec 29 - Jan 1)",
-    "openingHours": "09:00-17:00",
+    "businessHours": "09:00–17:00 (last entry 16:30); closed Dec 29–Jan 1",
+    "openingHours": "09:00–17:00 (last entry 16:30); closed Dec 29–Jan 1",
     "closurePeriods": [
       {
         "start": "12-29",
@@ -58567,8 +58576,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:00 - 17:00 (Last entry 16:30; closed Mon)",
-    "openingHours": "09:00-17:00, closed Mon",
+    "businessHours": "09:00–17:00 (last entry 16:30); closed Dec 29–Jan 3",
+    "openingHours": "09:00–17:00 (last entry 16:30); closed Dec 29–Jan 3",
     "relationships": {
       "parentDestinationId": "sumida-city"
     },
@@ -59961,8 +59970,8 @@
       "rainFriendly": 5,
       "walkingIntensity": 5
     },
-    "businessHours": "10:00-16:00, closed Tue",
-    "openingHours": "10:00-16:00, closed Tue",
+    "businessHours": "08:00–17:00 (Apr–Nov, last entry 16:30), 08:00–16:00 (Dec–Mar, last entry 15:30).",
+    "openingHours": "08:00–17:00 (Apr–Nov, last entry 16:30), 08:00–16:00 (Dec–Mar, last entry 15:30).",
     "relationships": {
       "parentDestinationId": "hachioji-tokyo"
     },
@@ -60072,8 +60081,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:30 - 16:00 (Last entry 15:30; opens 09:00 in April); closed Mondays (unless public holiday) and Dec 26 - Jan 6",
-    "openingHours": "09:30-16:00, closed Mon (Dec 29-Jan 4)",
+    "businessHours": "Garden grounds: 09:30–16:00 (last entry 15:30; opens 09:00 in Apr); closed Mon (except public holidays) and Dec 26–Jan 6.",
+    "openingHours": "Garden grounds: 09:30–16:00 (last entry 15:30; opens 09:00 in Apr); closed Mon (except public holidays) and Dec 26–Jan 6.",
     "closurePeriods": [
       {
         "start": "12-26",
@@ -60547,7 +60556,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:00 - 17:00 (closed Wednesdays and year-end/New Year holidays; see official calendar)",
+    "businessHours": "09:00–17:00 (09:00–16:30 in Nov–Dec); closed Wednesdays (or next day if holiday) & Dec 30–Jan 3; open daily during festivals",
+    "openingHours": "09:00–17:00 (09:00–16:30 in Nov–Dec); closed Wednesdays (or next day if holiday) & Dec 30–Jan 3; open daily during festivals",
     "relationships": {
       "parentDestinationId": "hino-city"
     },
@@ -60774,8 +60784,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:30-17:00, closed Mon (Dec 29-Jan 1)",
-    "openingHours": "09:30-17:00, closed Mon (Dec 29-Jan 1)",
+    "businessHours": "09:30–17:00 (last entry 16:00). Closed Mondays (or next weekday if holiday) and Dec 29–Jan 1.",
+    "openingHours": "09:30–17:00 (last entry 16:00). Closed Mondays (or next weekday if holiday) and Dec 29–Jan 1.",
     "closurePeriods": [
       {
         "start": "12-29",
@@ -61351,8 +61361,8 @@
       "rainFriendly": 5,
       "walkingIntensity": 5
     },
-    "businessHours": "09:30-17:00, closed Mon",
-    "openingHours": "09:30-17:00, closed Mon",
+    "businessHours": "Mar–Nov: 10:00–17:00 (last entry 16:30). Dec–Feb: 10:00–16:30 (last entry 16:00). Closed Mondays (or next weekday if holiday) and New Year holidays.",
+    "openingHours": "Mar–Nov: 10:00–17:00 (last entry 16:30). Dec–Feb: 10:00–16:30 (last entry 16:00). Closed Mondays (or next weekday if holiday) and New Year holidays.",
     "relationships": {
       "parentDestinationId": "ome-tokyo"
     },
@@ -61689,8 +61699,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:30 - 17:00 (Mar–Oct), 09:30 - 16:30 (Nov–Feb), closed Dec 31 - Jan 1 + February maintenance period; extended hours during festivals (see official calendar)",
-    "openingHours": "09:30-17:00 (Mar-Oct), 09:30-16:30 (Nov-Feb), closed Dec 31-Jan 1 + Feb maintenance",
+    "businessHours": "Park grounds: 09:30–17:00 (Mar–Oct), 09:30–18:00 (Apr–Sep Sat/Sun/holidays), 09:30–16:30 (Nov–Feb); closed Dec 31–Jan 1 and 3rd Mon–Fri of Jan.",
+    "openingHours": "Park grounds: 09:30–17:00 (Mar–Oct), 09:30–18:00 (Apr–Sep Sat/Sun/holidays), 09:30–16:30 (Nov–Feb); closed Dec 31–Jan 1 and 3rd Mon–Fri of Jan.",
     "closurePeriods": [
       {
         "start": "12-31",
@@ -63766,7 +63776,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "09:00 – 18:00 (Mar–Nov); 09:00 – 17:30 (Feb); 09:00 – 17:00 (Dec–Jan); no closed days",
+    "businessHours": "Cable car 09:00–18:00 (Mar–Oct), 09:00–17:30 (Nov & Feb), 09:00–17:00 (Dec–Jan); Chairlift 09:00–16:00 (Mar–Nov), 10:00–16:00 (Dec–Feb; weekends/holidays only Jan 6–end Feb); open year-round",
+    "openingHours": "Cable car 09:00–18:00 (Mar–Oct), 09:00–17:30 (Nov & Feb), 09:00–17:00 (Dec–Jan); Chairlift 09:00–16:00 (Mar–Nov), 10:00–16:00 (Dec–Feb; weekends/holidays only Jan 6–end Feb); open year-round",
     "relationships": {
       "parentDestinationId": "miyazu-city"
     },
@@ -67081,7 +67092,7 @@
       "kind": "unavailable",
       "reason": "other"
     },
-    "openingHours": "~08:30-17:30 (seasonal)",
+    "openingHours": "09:00–21:00 (daytime 09:00–18:00, evening 18:00–21:00; last entry 20:30). Closed Wednesdays (or next day if holiday).",
     "relationships": {
       "parentDestinationId": "naha-city"
     },
@@ -67183,7 +67194,7 @@
       "kind": "unavailable",
       "reason": "other"
     },
-    "openingHours": "10:00-18:00 (last admission 17:30)",
+    "openingHours": "10:00–18:00 (last entry 17:30); open year-round",
     "relationships": {
       "parentDestinationId": "nago-city"
     },
@@ -67276,7 +67287,7 @@
       "kind": "unavailable",
       "reason": "other"
     },
-    "openingHours": "Park area ~08:00-18:30; underwater observatory has its own hours",
+    "openingHours": "Underwater Observatory: 09:00–18:00 (Apr–Oct, last entry 17:30), 09:00–17:30 (Nov–Mar, last entry 17:00). May suspend in rough weather.",
     "relationships": {
       "parentDestinationId": "nago-city"
     },
@@ -67378,7 +67389,7 @@
       "kind": "unavailable",
       "reason": "other"
     },
-    "openingHours": "08:30-18:30 (last entry 17:30; Jul 18-31 to 20:00, Aug to 21:00)",
+    "openingHours": "08:30–18:30 (last entry 17:30). Extended hours during peak seasons (until 20:00 or 21:00; check official schedule).",
     "relationships": {
       "parentDestinationId": "motobu-town"
     },
@@ -67577,7 +67588,8 @@
       "kind": "unavailable",
       "reason": "other"
     },
-    "businessHours": "08:30 - 17:30 (Apr-Sep to 18:30; entry until 30 min before close); open year-round",
+    "businessHours": "8:00–18:00 (Jan–Apr, Sep–Dec; last entry 17:30); 8:00–19:00 (May–Aug; last entry 18:30). Open year-round.",
+    "openingHours": "8:00–18:00 (Jan–Apr, Sep–Dec; last entry 17:30); 8:00–19:00 (May–Aug; last entry 18:30). Open year-round.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -79161,7 +79173,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "Grounds open 05:00–18:00 daily; prayer/goshuin office approx 09:00–14:00",
+    "businessHours": "Grounds 05:00–18:00; shrine office 09:00–16:00; prayer reception 09:00–14:30",
+    "openingHours": "Grounds 05:00–18:00; shrine office 09:00–16:00; prayer reception 09:00–14:30",
     "relationships": {
       "parentDestinationId": "okayama-city"
     },
@@ -86847,7 +86860,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "07:00–18:00 (Mar 1–Oct 15) / 08:00–17:00 (Oct 16–end Feb)",
+    "businessHours": "07:00–18:00 (Mar 1–Oct 15; last entry 17:30), 08:00–17:00 (Oct 16–end Feb; last entry 16:30); open year-round",
+    "openingHours": "07:00–18:00 (Mar 1–Oct 15; last entry 17:30), 08:00–17:00 (Oct 16–end Feb; last entry 16:30); open year-round",
     "relationships": {
       "parentDestinationId": "kanazawa",
       "nearbyDestinationIds": [
@@ -86965,7 +86979,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Grounds open 24 hours, free of charge; Treasury 09:00–16:00",
+    "businessHours": "Grounds open 24 hours; shrine office & goshuin desk 08:30–16:30",
+    "openingHours": "Grounds open 24 hours; shrine office & goshuin desk 08:30–16:30",
     "relationships": {
       "nearbyDestinationIds": []
     },
@@ -87071,7 +87086,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open access (temple grounds)",
+    "businessHours": "Inner corridor and office: 09:00–17:00; outdoor statue viewable from outside at any time.",
+    "openingHours": "Inner corridor and office: 09:00–17:00; outdoor statue viewable from outside at any time.",
     "relationships": {
       "nearbyDestinationIds": [
         "takaoka",
@@ -87197,7 +87213,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open access (tree park); seasonal viewing fee and night illumination during bloom",
+    "businessHours": "Bloom season viewing 06:00–18:00, night illumination 18:00–21:00 (off-season free access)",
+    "openingHours": "Bloom season viewing 06:00–18:00, night illumination 18:00–21:00 (off-season free access)",
     "relationships": {
       "gatewayHubId": "koriyama-city",
       "nearbyDestinationIds": ["koriyama-city"]
@@ -87316,7 +87333,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open access (park)",
+    "businessHours": "Park grounds: open 24 hours year-round; Sakura Museum operates 10:00–16:00 seasonally.",
+    "openingHours": "Park grounds: open 24 hours year-round; Sakura Museum operates 10:00–16:00 seasonally.",
     "relationships": {
       "gatewayHubId": "gifu-city",
       "nearbyDestinationIds": ["gifu-city"]
@@ -87435,7 +87453,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open access (temple grounds)",
+    "businessHours": "Jissoji Temple grounds: 08:30–17:00 during cherry blossom viewing season (last entry 16:30). Goshuin stamp reception: 08:30–16:30.",
+    "openingHours": "Jissoji Temple grounds: 08:30–17:00 during cherry blossom viewing season (last entry 16:30). Goshuin stamp reception: 08:30–16:30.",
     "relationships": {
       "gatewayHubId": "kofu-city",
       "nearbyDestinationIds": ["kofu-city"]
@@ -103221,7 +103240,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Cable car: 10:00–22:00 (Apr–Oct; last upbound 21:20); 10:00–20:00 (Nov–Mar; last upbound 19:20). Closed Tuesdays (except holidays) and annual maintenance.",
+    "openingHours": "Cable car: 10:00–22:00 (Apr–Oct; last upbound 21:20); 10:00–20:00 (Nov–Mar; last upbound 19:20). Closed Tuesdays (except holidays) and annual maintenance.",
     "relationships": {
       "parentDestinationId": "kitakyushu-city"
     },
@@ -103324,7 +103344,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Outdoor park area is open daily. Indoor facilities (Kudamono-kan & Wanpaku Dome): 09:00–17:00 (Nov–Mar and weekdays Apr–Oct), 09:00–18:00 (weekends & holidays Apr–Oct).",
+    "openingHours": "Outdoor park area is open daily. Indoor facilities (Kudamono-kan & Wanpaku Dome): 09:00–17:00 (Nov–Mar and weekdays Apr–Oct), 09:00–18:00 (weekends & holidays Apr–Oct).",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -103424,7 +103445,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Hiking gates: 09:00–17:00 (3rd Sat in Mar to 2nd Sun in Dec); closed in winter.",
+    "openingHours": "Hiking gates: 09:00–17:00 (3rd Sat in Mar to 2nd Sun in Dec); closed in winter.",
     "relationships": {
       "parentDestinationId": "nara-city"
     },
@@ -103526,7 +103548,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Cave: 9:00–17:00 (Apr–Nov; last entry 16:30); 9:00–16:30 (Dec–Mar; last entry 16:00). Closed Dec 30–Jan 3.",
+    "openingHours": "Cave: 9:00–17:00 (Apr–Nov; last entry 16:30); 9:00–16:30 (Dec–Mar; last entry 16:00). Closed Dec 30–Jan 3.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -103629,7 +103652,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Cave admission: 08:00–17:00 (Apr–Oct, closes 17:30); 09:00–16:00 (Nov–Mar, closes 16:30). Open daily (seasonal/year-end exceptions may apply).",
+    "openingHours": "Cave admission: 08:00–17:00 (Apr–Oct, closes 17:30); 09:00–16:00 (Nov–Mar, closes 16:30). Open daily (seasonal/year-end exceptions may apply).",
     "relationships": {
       "nearbyDestinationIds": ["okuhida", "shinhotaka-ropeway", "takayama-city"]
     },
@@ -103731,7 +103755,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Cave: 9:00–18:00 (Apr–Sep; last entry 17:30); 9:00–17:00 (Oct–Mar; last entry 16:30). Closed Dec 30–Jan 2.",
+    "openingHours": "Cave: 9:00–18:00 (Apr–Sep; last entry 17:30); 9:00–17:00 (Oct–Mar; last entry 16:30). Closed Dec 30–Jan 2.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -103832,7 +103857,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Cave 09:00–17:00 (last entry 16:30 standard course, 16:00 exploration course); open daily except New Year holidays",
+    "openingHours": "Cave 09:00–17:00 (last entry 16:30 standard course, 16:00 exploration course); open daily except New Year holidays",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -103933,7 +103959,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Cave: 09:00–17:00 (last entry 16:30); closed Tue and during severe weather.",
+    "openingHours": "Cave: 09:00–17:00 (last entry 16:30); closed Tue and during severe weather.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -104045,7 +104072,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Scenic road open 24 hours; roadside facilities and viewpoints have individual hours.",
+    "openingHours": "Scenic road open 24 hours; roadside facilities and viewpoints have individual hours.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -104146,7 +104174,8 @@
       "reason": "other"
     },
     "walkingIntensity": "low",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Bridge open 24 hours daily for viewing and walking.",
+    "openingHours": "Bridge open 24 hours daily for viewing and walking.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -104256,7 +104285,8 @@
       "reason": "fare_not_found"
     },
     "walkingIntensity": "low",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Maiko Marine Promenade: 09:00–18:00 (last entry 17:30); Golden Week & summer 09:00–19:00 (last entry 18:30). Closed 2nd Mon of Oct–Mar and Dec 29–31.",
+    "openingHours": "Maiko Marine Promenade: 09:00–18:00 (last entry 17:30); Golden Week & summer 09:00–19:00 (last entry 18:30). Closed 2nd Mon of Oct–Mar and Dec 29–31.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -104359,7 +104389,8 @@
       "reason": "other"
     },
     "walkingIntensity": "low",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Bridge open 24 hours daily for vehicle and rail traffic.",
+    "openingHours": "Bridge open 24 hours daily for vehicle and rail traffic.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -104459,7 +104490,8 @@
       "reason": "fare_not_found"
     },
     "walkingIntensity": "low",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Promenade: 9:00–21:00 (Apr–Oct; last entry 20:30); 10:00–18:00 (Nov–Mar; last entry 17:30). Closed 3rd Monday of each month (or next day if a holiday).",
+    "openingHours": "Promenade: 9:00–21:00 (Apr–Oct; last entry 20:30); 10:00–18:00 (Nov–Mar; last entry 17:30). Closed 3rd Monday of each month (or next day if a holiday).",
     "relationships": {
       "parentDestinationId": "minato-city"
     },
@@ -104563,7 +104595,8 @@
       "reason": "other"
     },
     "walkingIntensity": "low",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Bridge open 24 hours for vehicle, bicycle, and pedestrian access.",
+    "openingHours": "Bridge open 24 hours for vehicle, bicycle, and pedestrian access.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -104671,7 +104704,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Farm grounds & shops: typically 10:00–16:00 (varies by season and facility; extended in peak summer). Check official calendar before visiting.",
+    "openingHours": "Farm grounds & shops: typically 10:00–16:00 (varies by season and facility; extended in peak summer). Check official calendar before visiting.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -104781,7 +104815,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Flower park: 8:40–16:30 (Jan); 9:10–17:00 (Feb–Apr); 8:40–17:00 (May, Oct); 8:40–17:30 (Jun–Sep); 9:10–16:30 (Nov–Dec). Closed Dec 31–Jan 1.",
+    "openingHours": "Flower park: 8:40–16:30 (Jan); 9:10–17:00 (Feb–Apr); 8:40–17:00 (May, Oct); 8:40–17:30 (Jun–Sep); 9:10–16:30 (Nov–Dec). Closed Dec 31–Jan 1.",
     "relationships": {
       "parentDestinationId": "biei-town",
       "nearbyDestinationIds": [
@@ -104900,7 +104935,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Park typically 10:00–21:00 or 10:00–22:00 (seasonal, last entry 30 min before close); maintenance closures in Jan & Jul",
+    "openingHours": "Park typically 10:00–21:00 or 10:00–22:00 (seasonal, last entry 30 min before close); maintenance closures in Jan & Jul",
     "relationships": {
       "nearbyDestinationIds": ["suzuka-circuit-park", "suzuka"]
     },
@@ -105003,7 +105039,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Access gate (Katsuradai): 07:00–18:00 (Apr–Jun, Sep–Nov), 06:00–19:00 (Jul–Aug); closed during winter (mid-Nov to late Apr).",
+    "openingHours": "Access gate (Katsuradai): 07:00–18:00 (Apr–Jun, Sep–Nov), 06:00–19:00 (Jul–Aug); closed during winter (mid-Nov to late Apr).",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -105104,7 +105141,8 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Waterfall area: open access 24 hours; adjacent parking and shops typically operate during daytime hours.",
+    "openingHours": "Waterfall area: open access 24 hours; adjacent parking and shops typically operate during daytime hours.",
     "relationships": {
       "parentDestinationId": "fujinomiya-city",
       "nearbyDestinationIds": [
@@ -105224,7 +105262,8 @@
       "rainFriendly": 2,
       "walkingIntensity": 8
     },
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Island area: open access; individual venue hours vary.",
+    "openingHours": "Island area: open access; individual venue hours vary.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -105333,7 +105372,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Island area: open access; individual venue hours vary.",
+    "openingHours": "Island area: open access; individual venue hours vary.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -105436,7 +105476,8 @@
       "reason": "fare_not_found"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Art facilities: Seirensho Art Museum 09:00–16:30 and Art House Project 10:00–16:30 (last entry 16:00). Closed Tue–Thu (Mar–Nov, open on holidays) and Dec–Feb.",
+    "openingHours": "Art facilities: Seirensho Art Museum 09:00–16:30 and Art House Project 10:00–16:30 (last entry 16:00). Closed Tue–Thu (Mar–Nov, open on holidays) and Dec–Feb.",
     "relationships": {
       "parentDestinationId": "okayama-city"
     },
@@ -105648,7 +105689,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Park: 9:45–17:00 (Sep–May); 9:45–17:30 (Jun–Aug). Open daily Apr 29–Nov 3; closed Mondays Nov 4–Apr 28 (or next weekday if a holiday) and Dec 29–Jan 3.",
+    "openingHours": "Park: 9:45–17:00 (Sep–May); 9:45–17:30 (Jun–Aug). Open daily Apr 29–Nov 3; closed Mondays Nov 4–Apr 28 (or next weekday if a holiday) and Dec 29–Jan 3.",
     "relationships": {
       "parentDestinationId": "sapporo-city"
     },
@@ -105763,7 +105805,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Exhibition Zone 10:00–18:00 (Fri & Sat until 20:00), closed Mondays (or next weekday if Mon is a holiday) & New Year; Public Zone 09:00–22:00, closed New Year",
+    "openingHours": "Exhibition Zone 10:00–18:00 (Fri & Sat until 20:00), closed Mondays (or next weekday if Mon is a holiday) & New Year; Public Zone 09:00–22:00, closed New Year",
     "relationships": {
       "parentDestinationId": "kanazawa",
       "nearbyDestinationIds": [
@@ -105874,7 +105917,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Island accessible daily by ferry (departures from Takamatsu Port 8:00–18:10); local shops and art venues vary.",
+    "openingHours": "Island accessible daily by ferry (departures from Takamatsu Port 8:00–18:10); local shops and art venues vary.",
     "relationships": {
       "parentDestinationId": "takamatsu-city"
     },
@@ -105983,7 +106027,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Standard temple stamp (nokyo) hours: 8:00–17:00 daily; exact hours vary slightly at some temples.",
+    "openingHours": "Standard temple stamp (nokyo) hours: 8:00–17:00 daily; exact hours vary slightly at some temples.",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -106087,7 +106132,8 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "Pilgrimage temples typically open around 8:00–17:00; exact worship and stamp hours vary by temple and season.",
+    "openingHours": "Pilgrimage temples typically open around 8:00–17:00; exact worship and stamp hours vary by temple and season.",
     "relationships": {},
     "editorialLifecycle": "published"
   },

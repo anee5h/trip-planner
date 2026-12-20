@@ -7,12 +7,14 @@
     "en": {
       "name": "Yasaka Shrine",
       "description": "The head shrine of Japan’s Gion shrines in eastern Kyoto, associated with the Gion Festival and long-standing local worship.",
-      "highlights": ["History"]
+      "highlights": ["History"],
+      "openingHours": "Shrine grounds: open 24 hours daily; shrine office 09:00–17:00."
     },
     "ja": {
       "name": "法観寺",
       "description": "八坂神社は全国の祇園社の総本社で、祇園祭や縁結び・厄除けの信仰で知られる京都の神社です。",
-      "highlights": ["歴史"]
+      "highlights": ["歴史"],
+      "openingHours": "境内：24時間参拝可能。社務所：09:00〜17:00。"
     }
   },
   "prefecture": "Kyoto",
@@ -162,12 +164,12 @@
     "confidence": "low"
   },
   "officialWebsite": "https://www.yasaka-jinja.or.jp/",
-  "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
+  "businessHours": "Shrine grounds: open 24 hours daily; shrine office 09:00–17:00.",
   "nearHubs": ["kyoto-city"],
   "notesJa": "【見どころ】八坂神社は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】専用駐車場は無いため、公共交通機関をご利用ください。",
-  "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+  "openingHoursJa": "境内：24時間参拝可能。社務所：09:00〜17:00。",
   "municipalityId": "Kyoto:kyoto",
   "comfortMetadata": {
     "method": "model",
@@ -216,5 +218,10 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHours": "Shrine grounds: open 24 hours daily; shrine office 09:00–17:00.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.yasaka-jinja.or.jp/"
   }
 }

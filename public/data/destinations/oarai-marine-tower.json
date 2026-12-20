@@ -82,7 +82,7 @@
     "max": 4
   },
   "officialWebsite": "https://www.oarai-info.jp/spot/postid_3127/",
-  "businessHours": "09:00-18:00",
+  "businessHours": "9:00–18:00. Closed Dec 28–30 and irregular maintenance days.",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -121,7 +121,7 @@
       ],
       "reservation": "No advance reservation required; tickets available on arrival.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00-18:00"
+      "openingHours": "9:00–18:00. Closed Dec 28–30 and irregular maintenance days."
     },
     "ja": {
       "name": "大洗マリンタワー",
@@ -133,7 +133,7 @@
       ],
       "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00〜18:00"
+      "openingHours": "9:00〜18:00。休館日：12月28日〜30日、その他メンテナンスによる臨時休館あり。"
     }
   },
   "ratingMetadata": {
@@ -143,8 +143,8 @@
   },
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "9:00–18:00. Closed Dec 28–30 and irregular maintenance days.",
+  "openingHoursJa": "9:00〜18:00。休館日：12月28日〜30日、その他メンテナンスによる臨時休館あり。",
   "municipalityId": "Ibaraki:oarai",
   "comfortMetadata": {
     "method": "model",
@@ -193,5 +193,9 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%97%E3%83%9E%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%AF%E3%83%BC",
   "wikipediaPageId": 832773,
-  "wikidataId": "Q11437225"
+  "wikidataId": "Q11437225",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.oarai-info.jp/spot/postid_3127/"
+  }
 }

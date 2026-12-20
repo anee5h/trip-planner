@@ -53,8 +53,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:140712_Ryozenji_Naruto_Tokushima_pref_Japan03s3.jpg"
   },
   "officialWebsite": "https://www.88shikokuhenro.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Standard temple stamp (nokyo) hours: 8:00–17:00 daily; exact hours vary slightly at some temples.",
+  "openingHoursJa": "各札所の納経時間（基本）：8:00〜17:00。一部寺院では受付時間が異なる場合があります。",
   "municipalityId": "Tokushima:naruto",
   "status": "published",
   "travelEstimate": {
@@ -80,7 +80,7 @@
       "notes": "A full henro walk takes 40-60 days; section hikes and temple stamps (nokyocho) are popular. Start at Ryozen-ji in Naruto.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Standard temple stamp (nokyo) hours: 8:00–17:00 daily; exact hours vary slightly at some temples."
     },
     "ja": {
       "name": "四国遍路（四国八十八箇所）",
@@ -89,7 +89,7 @@
       "notes": "通し打ちは40〜60日かかります。区切り打ちや納経帳も人気です。鳴門の霊山寺から始めましょう。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "各札所の納経時間（基本）：8:00〜17:00。一部寺院では受付時間が異なる場合があります。"
     }
   },
   "editorial": {
@@ -159,5 +159,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Standard temple stamp (nokyo) hours: 8:00–17:00 daily; exact hours vary slightly at some temples.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://88shikokuhenro.jp/"
   }
 }

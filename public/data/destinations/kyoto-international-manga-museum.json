@@ -7,12 +7,14 @@
     "en": {
       "name": "Kyoto International Manga Museum",
       "description": "A Kyoto museum devoted to manga culture, with an extensive collection, exhibitions, and spaces for visitors to read and explore.",
-      "highlights": ["Museum"]
+      "highlights": ["Museum"],
+      "openingHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (or next day if holiday), New Year & maintenance periods"
     },
     "ja": {
       "name": "京都国際マンガミュージアム",
       "description": "京都国際マンガミュージアムは、豊富なマンガの収蔵資料と企画展示を通してマンガ文化を紹介する施設です。",
-      "highlights": ["博物館"]
+      "highlights": ["博物館"],
+      "openingHours": "10:00〜17:00（最終入館16:30）。水曜休館（祝日の場合は翌日）、年末年始・メンテナンス休館あり"
     }
   },
   "prefecture": "Kyoto",
@@ -162,12 +164,12 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "businessHours": "10:00-17:00 (last entry 16:30), closed Wednesdays",
+  "businessHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (or next day if holiday), New Year & maintenance periods",
   "nearHubs": ["kyoto-city"],
   "notesJa": "【見どころ】京都国際マンガミュージアムは近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】専用駐車場は無いため、公共交通機関をご利用ください。",
-  "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+  "openingHoursJa": "10:00〜17:00（最終入館16:30）。水曜休館（祝日の場合は翌日）、年末年始・メンテナンス休館あり",
   "municipalityId": "Kyoto:kyoto",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -228,5 +230,10 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (or next day if holiday), New Year & maintenance periods",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://kyotomm.jp/"
   }
 }

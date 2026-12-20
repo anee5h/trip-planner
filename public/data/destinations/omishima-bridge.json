@@ -52,8 +52,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omishima_Bridge-2.jpg"
   },
   "officialWebsite": "https://www.jb-honshi.co.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Bridge open 24 hours for vehicle, bicycle, and pedestrian access.",
+  "openingHoursJa": "自動車・自転車・歩行者とも24時間通行可能。",
   "municipalityId": "Ehime:imabari",
   "status": "published",
   "travelEstimate": {
@@ -79,7 +79,7 @@
       "notes": "Toll bridge on the Shimanami Kaido; the nearby Oyamazumi Shrine and cycling path make it a day stop.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Bridge open 24 hours for vehicle, bicycle, and pedestrian access."
     },
     "ja": {
       "name": "大三島橋",
@@ -92,7 +92,7 @@
       "notes": "しまなみ海道の有料橋です。近くの大山祇神社とサイクリング道路があり、一日の立ち寄りスポットとしておすすめです。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "自動車・自転車・歩行者とも24時間通行可能。"
     }
   },
   "editorial": {
@@ -167,5 +167,10 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%B8%89%E5%B3%B6%E6%A9%8B",
   "wikipediaPageId": 113128,
-  "wikidataId": "Q9064473"
+  "wikidataId": "Q9064473",
+  "openingHours": "Bridge open 24 hours for vehicle, bicycle, and pedestrian access.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.jb-honshi.co.jp/customer_index/"
+  }
 }

@@ -7,12 +7,14 @@
     "en": {
       "name": "Heian Jingu",
       "description": "A Kyoto shrine known for its large vermilion torii, expansive gardens, and ceremonies commemorating the city’s imperial heritage.",
-      "highlights": ["History"]
+      "highlights": ["History"],
+      "openingHours": "Shrine grounds: 06:00–18:00 (Mar–Sep), 06:00–17:30 (Oct), 06:00–17:00 (Nov–Feb). Shin-en Garden: 08:30–18:00 (Mar–Sep, last entry 17:30), 08:30–17:30 (Oct, last entry 17:00), 08:30–17:00 (Nov–Feb, last entry 16:30)."
     },
     "ja": {
       "name": "平安神宮",
       "description": "平安神宮は大鳥居と広大な神苑で知られ、京都の歴史と皇都の伝統を伝える神社です。",
-      "highlights": ["歴史"]
+      "highlights": ["歴史"],
+      "openingHours": "境内：06:00〜18:00（3月〜9月）、06:00〜17:30（10月）、06:00〜17:00（11月〜2月）。神苑：08:30〜18:00（3月〜9月、最終受付17:30）、08:30〜17:30（10月、最終受付17:00）、08:30〜17:00（11月〜2月、最終受付16:30）。"
     }
   },
   "prefecture": "Kyoto",
@@ -162,11 +164,11 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "businessHours": "06:00 - 17:30 (Garden 08:30 - 17:00)",
+  "businessHours": "Shrine grounds: 06:00–18:00 (Mar–Sep), 06:00–17:30 (Oct), 06:00–17:00 (Nov–Feb). Shin-en Garden: 08:30–18:00 (Mar–Sep, last entry 17:30), 08:30–17:30 (Oct, last entry 17:00), 08:30–17:00 (Nov–Feb, last entry 16:30).",
   "notesJa": "【見どころ】平安神宮は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】専用駐車場は無いため、公共交通機関をご利用ください。",
-  "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+  "openingHoursJa": "境内：06:00〜18:00（3月〜9月）、06:00〜17:30（10月）、06:00〜17:00（11月〜2月）。神苑：08:30〜18:00（3月〜9月、最終受付17:30）、08:30〜17:30（10月、最終受付17:00）、08:30〜17:00（11月〜2月、最終受付16:30）。",
   "nearHubs": ["kyoto-city"],
   "municipalityId": "Kyoto:kyoto",
   "comfortMetadata": {
@@ -232,5 +234,10 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHours": "Shrine grounds: 06:00–18:00 (Mar–Sep), 06:00–17:30 (Oct), 06:00–17:00 (Nov–Feb). Shin-en Garden: 08:30–18:00 (Mar–Sep, last entry 17:30), 08:30–17:30 (Oct, last entry 17:00), 08:30–17:00 (Nov–Feb, last entry 16:30).",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.heianjingu.or.jp/"
   }
 }

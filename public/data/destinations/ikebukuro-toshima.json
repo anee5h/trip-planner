@@ -74,7 +74,7 @@
     "max": 9
   },
   "officialWebsite": "https://www.kanko-toshima.jp/",
-  "businessHours": "09:00 - 17:00 (Daily)",
+  "businessHours": "Individual shops, malls, and attractions set their own hours; major department stores and retail facilities typically operate 10:00–20:00.",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -114,7 +114,7 @@
       "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
       "reservation": "Reservations depend on the venue.",
       "parking": "Commercial district paid parking garages available nearby.",
-      "openingHours": "10:00 - 20:00"
+      "openingHours": "Individual shops, malls, and attractions set their own hours; major department stores and retail facilities typically operate 10:00–20:00."
     },
     "ja": {
       "name": "池袋",
@@ -122,7 +122,7 @@
       "highlights": ["市散策", "池袋の名所"],
       "reservation": "予約の要否は施設によって異なります。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "10:00 - 20:00（店舗により異なる）"
+      "openingHours": "各施設・店舗により異なります。主な百貨店・商業施設は10:00〜20:00に営業しています。"
     }
   },
   "ratingMetadata": {
@@ -132,8 +132,8 @@
   },
   "reservationJa": "予約の要否は施設によって異なります。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "10:00 - 20:00",
-  "openingHoursJa": "10:00 - 20:00（店舗により異なる）",
+  "openingHours": "Individual shops, malls, and attractions set their own hours; major department stores and retail facilities typically operate 10:00–20:00.",
+  "openingHoursJa": "各施設・店舗により異なります。主な百貨店・商業施設は10:00〜20:00に営業しています。",
   "municipalityId": "Tokyo:toshima",
   "crowdMetadata": {
     "method": "unknown",
@@ -170,5 +170,9 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kanko-toshima.jp/"
   }
 }

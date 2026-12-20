@@ -75,7 +75,7 @@
     "max": 4
   },
   "officialWebsite": "https://minatomirai21.com/",
-  "businessHours": "09:00 - 17:00 (Daily)",
+  "businessHours": "Waterfront district open daily; commercial facilities vary (typically 10:00–20:00)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -126,7 +126,7 @@
       "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
       "reservation": "No advance reservation required; tickets available on arrival.",
       "parking": "Commercial district paid parking garages available nearby.",
-      "openingHours": "10:00 - 20:00"
+      "openingHours": "Waterfront district open daily; commercial facilities vary (typically 10:00–20:00)"
     },
     "ja": {
       "name": "みなとみらい",
@@ -134,7 +134,7 @@
       "highlights": ["みなとみらいの名所"],
       "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "10:00 - 20:00（店舗により異なる）"
+      "openingHours": "エリア終日通行可（商業施設は店舗により異なる・主に10:00〜20:00）"
     }
   },
   "ratingMetadata": {
@@ -144,8 +144,8 @@
   },
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "10:00 - 20:00",
-  "openingHoursJa": "10:00 - 20:00（店舗により異なる）",
+  "openingHours": "Waterfront district open daily; commercial facilities vary (typically 10:00–20:00)",
+  "openingHoursJa": "エリア終日通行可（商業施設は店舗により異なる・主に10:00〜20:00）",
   "municipalityId": "Kanagawa:yokohama",
   "seasonMetadata": {
     "method": "model",
@@ -200,5 +200,9 @@
     "detail": "Canonical arrival Shin-Yokohama Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://minatomirai21.com/"
   }
 }

@@ -54,8 +54,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saigoku3301.jpg"
   },
   "officialWebsite": "https://saikoku33.gr.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Pilgrimage temples typically open around 8:00–17:00; exact worship and stamp hours vary by temple and season.",
+  "openingHoursJa": "各札所の拝観・納経時間は概ね8:00〜17:00ですが、寺院や季節により異なります。",
   "municipalityId": "Wakayama:nachikatsuura",
   "status": "published",
   "travelEstimate": {
@@ -81,7 +81,7 @@
       "notes": "Seiganto-ji (Temple 1) sits beside Nachi Falls; the full circuit takes about two weeks or can be driven in sections.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Pilgrimage temples typically open around 8:00–17:00; exact worship and stamp hours vary by temple and season."
     },
     "ja": {
       "name": "西国三十三所",
@@ -94,7 +94,7 @@
       "notes": "第1番札所の青岸渡寺は那智の滝の隣にあります。全行程は約2週間かかりますが、区切りながら車で巡ることもできます。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "各札所の拝観・納経時間は概ね8:00〜17:00ですが、寺院や季節により異なります。"
     }
   },
   "editorial": {
@@ -172,5 +172,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Pilgrimage temples typically open around 8:00–17:00; exact worship and stamp hours vary by temple and season.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://saikoku33.gr.jp/"
   }
 }

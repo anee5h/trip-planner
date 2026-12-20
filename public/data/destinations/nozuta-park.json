@@ -9,7 +9,7 @@
       "description": "A massive hilltop sports and nature park in Machida, featuring Machida Zelvia's soccer stadium, rose gardens, and hiking trails. It combines active athletics facilities with tranquil satoyama countryside scenery.",
       "highlights": ["Nature", "Park", "Sports"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "Open access; no reservation required.",
       "parking": "Park parking lot available on site.",
       "openingHours": "24 Hours (Open access)"
     },
@@ -18,7 +18,7 @@
       "description": "町田ゼルビアのホームスタジアムを擁する広大な総合公園で、ばら広場や尾根沿いのハイキングコースが整備されています。スポーツ観戦と自然散策を同時に楽しめます。",
       "highlights": ["野津田公園の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "散策自由。事前予約は不要です。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "散策自由（24時間開放）"
     }
@@ -71,7 +71,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "Open access; no reservation required.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -130,7 +130,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:NozutaPark.jpg"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "散策自由。事前予約は不要です。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "24 Hours (Open access)",
   "openingHoursJa": "散策自由（24時間開放）",

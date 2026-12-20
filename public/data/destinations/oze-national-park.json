@@ -46,7 +46,7 @@
     }
   ],
   "relationships": {},
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "Open access; no reservation required.",
   "parking": "Park parking lot available on site.",
   "role": "standalone",
   "placeType": "destination",
@@ -102,7 +102,7 @@
         "Mount Shibutsu Views"
       ],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "Open access; no reservation required.",
       "parking": "Park parking lot available on site.",
       "openingHours": "24 Hours (Open access)"
     },
@@ -115,7 +115,7 @@
         "至仏山と燧ヶ岳の景観"
       ],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "散策自由。事前予約は不要です。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "散策自由（24時間開放）"
     }
@@ -126,7 +126,7 @@
     "confidence": "low"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "散策自由。事前予約は不要です。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "24 Hours (Open access)",
   "openingHoursJa": "散策自由（24時間開放）",

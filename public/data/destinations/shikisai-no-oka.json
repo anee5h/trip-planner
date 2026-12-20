@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_pansies_of_Shikisai-no-oka_01.jpg"
   },
   "officialWebsite": "https://www.shikisainooka.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Flower park: 8:40–16:30 (Jan); 9:10–17:00 (Feb–Apr); 8:40–17:00 (May, Oct); 8:40–17:30 (Jun–Sep); 9:10–16:30 (Nov–Dec). Closed Dec 31–Jan 1.",
+  "openingHoursJa": "花畑・園内：8:40〜16:30（1月）、9:10〜17:00（2〜4月）、8:40〜17:00（5月・10月）、8:40〜17:30（6〜9月）、9:10〜16:30（11〜12月）。休園日：12月31日〜1月1日。",
   "municipalityId": "Hokkaido:biei",
   "status": "published",
   "travelEstimate": {
@@ -86,7 +86,7 @@
       "notes": "Admission ¥600 (adult) in season; tractor tours available. Best June-September.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Flower park: 8:40–16:30 (Jan); 9:10–17:00 (Feb–Apr); 8:40–17:00 (May, Oct); 8:40–17:30 (Jun–Sep); 9:10–16:30 (Nov–Dec). Closed Dec 31–Jan 1."
     },
     "ja": {
       "name": "四季彩の丘",
@@ -95,7 +95,7 @@
       "notes": "シーズン中の入園料は大人600円、トラクターツアーあり。6月〜9月が最適です。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "花畑・園内：8:40〜16:30（1月）、9:10〜17:00（2〜4月）、8:40〜17:00（5月・10月）、8:40〜17:30（6〜9月）、9:10〜16:30（11〜12月）。休園日：12月31日〜1月1日。"
     }
   },
   "editorial": {
@@ -180,5 +180,10 @@
     "summer": 10,
     "autumn": 7,
     "winter": 3
+  },
+  "openingHours": "Flower park: 8:40–16:30 (Jan); 9:10–17:00 (Feb–Apr); 8:40–17:00 (May, Oct); 8:40–17:30 (Jun–Sep); 9:10–16:30 (Nov–Dec). Closed Dec 31–Jan 1.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.shikisainooka.jp/"
   }
 }

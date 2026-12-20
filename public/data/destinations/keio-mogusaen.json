@@ -9,18 +9,18 @@
       "description": "A historic Edo-period hillside garden famous for 300-year-old plum trees, autumn maples, and panoramic views of Hino City. Its quiet bamboo groves and teahouse were frequented by famous Japanese poets including Bokusui Wakayama.",
       "highlights": ["Nature", "Garden", "Views"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "No reservation needed; tickets are sold on site.",
       "parking": "Park parking lot available on site.",
-      "openingHours": "24 Hours (Open access)"
+      "openingHours": "09:00–17:00 (09:00–16:30 in Nov–Dec); closed Wednesdays (or next day if holiday) & Dec 30–Jan 3; open daily during festivals"
     },
     "ja": {
       "name": "京王百草園",
       "description": "江戸時代から続く多摩丘陵の伝統ある庭園で、樹齢数百年の白梅や秋の紅葉が見事です。若山牧水などの文人に愛された茅葺きの松連庵と高台からの眺望が魅力です。",
       "highlights": ["京王百草園の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "事前予約不要。当日券を現地でご購入ください。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "散策自由（24時間開放）"
+      "openingHours": "9:00〜17:00（11〜12月は9:00〜16:30）。水曜定休（祝日の場合は翌日）、12/30〜1/3休園（催事期間中は無休）"
     }
   },
   "prefecture": "Tokyo",
@@ -81,7 +81,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "No reservation needed; tickets are sold on site.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -151,7 +151,7 @@
     "confidence": "low"
   },
   "officialWebsite": "https://keio-mogusaen.jp/",
-  "businessHours": "09:00 - 17:00 (closed Wednesdays and year-end/New Year holidays; see official calendar)",
+  "businessHours": "09:00–17:00 (09:00–16:30 in Nov–Dec); closed Wednesdays (or next day if holiday) & Dec 30–Jan 3; open daily during festivals",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mogusaen_st.jpg",
   "imageMetadata": {
     "source": "Wikimedia Commons",
@@ -160,9 +160,9 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mogusaen_st.jpg"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "事前予約不要。当日券を現地でご購入ください。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHoursJa": "09:30-17:00 (seasonal)",
+  "openingHoursJa": "9:00〜17:00（11〜12月は9:00〜16:30）。水曜定休（祝日の場合は翌日）、12/30〜1/3休園（催事期間中は無休）",
   "municipalityId": "Tokyo:hino",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -225,6 +225,7 @@
   "wikidataId": "Q6631424",
   "openingHoursMetadata": {
     "sourceUrl": "https://keio-mogusaen.jp/",
-    "verifiedAt": "2026-09-05"
-  }
+    "verifiedAt": "2026-12-20"
+  },
+  "openingHours": "09:00–17:00 (09:00–16:30 in Nov–Dec); closed Wednesdays (or next day if holiday) & Dec 30–Jan 3; open daily during festivals"
 }

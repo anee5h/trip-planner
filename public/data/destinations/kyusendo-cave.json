@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyusen_do_20160829141937_(31352377344).jpg"
   },
   "officialWebsite": "https://kyusendo.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Cave 09:00–17:00 (last entry 16:30 standard course, 16:00 exploration course); open daily except New Year holidays",
+  "openingHoursJa": "鍾乳洞9:00〜17:00（最終受付 一般16:30、探検16:00）。年中無休（年末年始休業あり）",
   "municipalityId": "Kumamoto:kuma",
   "status": "published",
   "travelEstimate": {
@@ -77,7 +77,7 @@
       "notes": "Admission ¥1,100 (adult); a shuttle bus links the entrance and exit. Pair with the Hitoyoshi river boats nearby.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Cave 09:00–17:00 (last entry 16:30 standard course, 16:00 exploration course); open daily except New Year holidays"
     },
     "ja": {
       "name": "球泉洞",
@@ -86,7 +86,7 @@
       "notes": "大人1,100円。入口と出口は連絡バスで移動。近隣の人吉下り船と合わせて訪れるのがおすすめ。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "鍾乳洞9:00〜17:00（最終受付 一般16:30、探検16:00）。年中無休（年末年始休業あり）"
     }
   },
   "editorial": {
@@ -171,5 +171,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Cave 09:00–17:00 (last entry 16:30 standard course, 16:00 exploration course); open daily except New Year holidays",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://kyusendo.jp/"
   }
 }

@@ -80,8 +80,8 @@
   "notesJa": "【見どころ】吉備津神社は中国地方の観光スポットです。訪問前に公式サイトで最新の営業情報をご確認ください。",
   "reservationJa": "【予約】最新の予約・受付情報は公式サイトをご確認ください。",
   "parkingJa": "【駐車場】公式サイトで最新の駐車場情報をご確認ください。",
-  "openingHoursJa": "開門5:00〜閉門18:00（参拝自由）／御祈祷・御朱印受付は9:00〜14:00頃。",
-  "businessHours": "Grounds open 05:00–18:00 daily; prayer/goshuin office approx 09:00–14:00",
+  "openingHoursJa": "開門5:00〜18:00、授与所9:00〜16:00、ご祈祷受付9:00〜14:30",
+  "businessHours": "Grounds 05:00–18:00; shrine office 09:00–16:00; prayer reception 09:00–14:30",
   "officialWebsite": "https://www.kibitujinja.com/",
   "content": {
     "en": {
@@ -91,7 +91,8 @@
         "Walk the 398m covered corridor, one of Japan's longest shrine corridors",
         "View the National Treasure main hall, sole survivor of the kibi-zukuri style",
         "See hydrangeas (mid-June) and peonies (late April–early May) in the grounds"
-      ]
+      ],
+      "openingHours": "Grounds 05:00–18:00; shrine office 09:00–16:00; prayer reception 09:00–14:30"
     },
     "ja": {
       "name": "吉備津神社",
@@ -100,7 +101,8 @@
         "全長約398mの廻廊を歩く",
         "吉備津造唯一の遺構である国宝本殿を見学",
         "境内のあじさい（6月中旬）とぼたん（4月下旬〜5月上旬）を鑑賞"
-      ]
+      ],
+      "openingHours": "開門5:00〜18:00、授与所9:00〜16:00、ご祈祷受付9:00〜14:30"
     }
   },
   "editorial": {
@@ -219,5 +221,10 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kibitsu_Shrine_(Bitch%C5%AB)",
   "wikipediaPageId": 31686405,
-  "wikidataId": "Q712824"
+  "wikidataId": "Q712824",
+  "openingHours": "Grounds 05:00–18:00; shrine office 09:00–16:00; prayer reception 09:00–14:30",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kibitujinja.com/"
+  }
 }

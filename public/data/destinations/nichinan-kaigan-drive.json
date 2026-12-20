@@ -52,8 +52,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aoshima_Island_20170318.jpg"
   },
   "officialWebsite": "https://www.mlit.go.jp/road/sisaku/fukeikaidou/contents/route.html?route=9_1",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Scenic road open 24 hours; roadside facilities and viewpoints have individual hours.",
+  "openingHoursJa": "道路は終日通行可能（24時間）。沿線の観光施設や展望所は各施設ごとに営業時間が異なります。",
   "municipalityId": "Miyazaki:nichinan",
   "status": "published",
   "travelEstimate": {
@@ -79,7 +79,7 @@
       "notes": "Free road; car is essential. The classic drive runs Miyazaki to Aoshima to Udo Shrine to Cape Toi.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Scenic road open 24 hours; roadside facilities and viewpoints have individual hours."
     },
     "ja": {
       "name": "日南海岸きらめきライン",
@@ -88,7 +88,7 @@
       "notes": "無料の道路。車が必須。定番は宮崎→青島→鵜戸神宮→都井岬。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "道路は終日通行可能（24時間）。沿線の観光施設や展望所は各施設ごとに営業時間が異なります。"
     }
   },
   "editorial": {
@@ -198,5 +198,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Scenic road open 24 hours; roadside facilities and viewpoints have individual hours.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.mlit.go.jp/road/sisaku/fukeikaidou/contents/route.html?route=9_1"
   }
 }

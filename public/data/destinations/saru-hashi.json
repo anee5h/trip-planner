@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saruhashi_Bridge_@_Hike_to_Mount_Ougiyama_&_Mount_Momokurasan_@_Yamanashi_Prefecture_(13469680933).jpg"
   },
   "officialWebsite": "https://www.city.otsuki.yamanashi.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Bridge open 24 hours daily for viewing and walking.",
+  "openingHoursJa": "見学・通行とも毎日24時間開放。",
   "municipalityId": "Yamanashi:otsuki",
   "status": "published",
   "travelEstimate": {
@@ -77,7 +77,7 @@
       "notes": "Free to cross; a riverside viewing path offers the classic profile. About 10 min from Otsuki Station by car.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Bridge open 24 hours daily for viewing and walking."
     },
     "ja": {
       "name": "猿橋",
@@ -90,7 +90,7 @@
       "notes": "渡るのは無料。川沿いの遊歩道から定番の姿を望める。大月駅から車で約10分。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "見学・通行とも毎日24時間開放。"
     }
   },
   "editorial": {
@@ -166,5 +166,10 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Saruhashi_Bridge",
   "wikipediaPageId": 60805964,
-  "wikidataId": "Q4329112"
+  "wikidataId": "Q4329112",
+  "openingHours": "Bridge open 24 hours daily for viewing and walking.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.otsuki.yamanashi.jp/"
+  }
 }

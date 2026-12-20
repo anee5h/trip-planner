@@ -7,12 +7,14 @@
     "en": {
       "name": "Osaka Museum of Housing and Living",
       "description": "A museum that recreates Osaka streetscapes from the late Edo period, letting visitors explore the city’s homes, shops, and daily life.",
-      "highlights": ["Museum"]
+      "highlights": ["Museum"],
+      "openingHours": "10:00–17:00 (last entry 16:30). Closed Tuesdays (or following weekday if a holiday) and Dec 29–Jan 3."
     },
     "ja": {
       "name": "大阪くらしの今昔館",
       "description": "大阪くらしの今昔館は、江戸時代後期の大阪の町並みを再現し、住まいや商店、当時の暮らしを体験できる博物館です。",
-      "highlights": ["博物館"]
+      "highlights": ["博物館"],
+      "openingHours": "10:00〜17:00（最終入館16:30）。休館日：火曜日（祝日の場合は翌平日）、年末年始（12月29日〜1月3日）。"
     }
   },
   "prefecture": "Osaka",
@@ -162,12 +164,12 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "businessHours": "10:00-17:00 (last entry 16:30), closed Tuesdays",
+  "businessHours": "10:00–17:00 (last entry 16:30). Closed Tuesdays (or following weekday if a holiday) and Dec 29–Jan 3.",
   "nearHubs": ["osaka-city"],
   "notesJa": "【見どころ】大阪くらしの今昔館は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】専用駐車場は無いため、公共交通機関をご利用ください。",
-  "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+  "openingHoursJa": "10:00〜17:00（最終入館16:30）。休館日：火曜日（祝日の場合は翌平日）、年末年始（12月29日〜1月3日）。",
   "municipalityId": "Osaka:osaka",
   "durationMetadata": {
     "method": "model",
@@ -222,5 +224,10 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHours": "10:00–17:00 (last entry 16:30). Closed Tuesdays (or following weekday if a holiday) and Dec 29–Jan 3.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.osaka-angenet.jp/konjyakukan/"
   }
 }

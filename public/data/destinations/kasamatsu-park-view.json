@@ -16,7 +16,7 @@
   "reservationJa": "【予約】事前予約不要です。",
   "parking": "Paid parking at cable car station",
   "parkingJa": "【駐車場】ケーブルカー乗り場近くに有料駐車場あり。",
-  "openingHoursJa": "08:00 - 17:30",
+  "openingHoursJa": "ケーブルカー9:00〜18:00（3〜10月）、9:00〜17:30（11月・2月）、9:00〜17:00（12〜1月）。リフト9:00〜16:00（3〜11月）、10:00〜16:00（12〜2月、1/6〜2月末は土日祝のみ運行）。原則無休",
   "coordinates": {
     "lat": 35.5802,
     "lng": 135.1958
@@ -58,12 +58,14 @@
         "Matanoki Upside-Down View",
         "Amanohashidate Cable Car",
         "Kasamatsu Sky Deck"
-      ]
+      ],
+      "openingHours": "Cable car 09:00–18:00 (Mar–Oct), 09:00–17:30 (Nov & Feb), 09:00–17:00 (Dec–Jan); Chairlift 09:00–16:00 (Mar–Nov), 10:00–16:00 (Dec–Feb; weekends/holidays only Jan 6–end Feb); open year-round"
     },
     "ja": {
       "name": "傘松公園",
       "description": "天橋立を北側から一望できる絶景台で、「股のぞき」発祥の地として知られます。股のぞき台から見ると、天橋立が昇り龍（昇龍観）のように天へ駆け上がる姿を鑑賞できます。",
-      "highlights": ["股のぞき台", "ケーブルカー・リフト", "スカイデッキ"]
+      "highlights": ["股のぞき台", "ケーブルカー・リフト", "スカイデッキ"],
+      "openingHours": "ケーブルカー9:00〜18:00（3〜10月）、9:00〜17:30（11月・2月）、9:00〜17:00（12〜1月）。リフト9:00〜16:00（3〜11月）、10:00〜16:00（12〜2月、1/6〜2月末は土日祝のみ運行）。原則無休"
     }
   },
   "relationships": {
@@ -147,9 +149,10 @@
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%82%98%E6%9D%BE%E5%85%AC%E5%9C%92",
   "wikipediaPageId": 959604,
   "wikidataId": "Q11387301",
-  "businessHours": "09:00 – 18:00 (Mar–Nov); 09:00 – 17:30 (Feb); 09:00 – 17:00 (Dec–Jan); no closed days",
+  "businessHours": "Cable car 09:00–18:00 (Mar–Oct), 09:00–17:30 (Nov & Feb), 09:00–17:00 (Dec–Jan); Chairlift 09:00–16:00 (Mar–Nov), 10:00–16:00 (Dec–Feb; weekends/holidays only Jan 6–end Feb); open year-round",
   "openingHoursMetadata": {
-    "sourceUrl": "https://www.amanohashidate.jp/spot/kasamatsu/",
-    "verifiedAt": "2026-09-05"
-  }
+    "sourceUrl": "https://www.tankai.jp/trip/cable/",
+    "verifiedAt": "2026-12-20"
+  },
+  "openingHours": "Cable car 09:00–18:00 (Mar–Oct), 09:00–17:30 (Nov & Feb), 09:00–17:00 (Dec–Jan); Chairlift 09:00–16:00 (Mar–Nov), 10:00–16:00 (Dec–Feb; weekends/holidays only Jan 6–end Feb); open year-round"
 }

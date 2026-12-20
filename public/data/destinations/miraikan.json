@@ -15,7 +15,7 @@
       "notes": "Check current special exhibition schedules and arrive 15 minutes before opening.",
       "reservation": "Online advance ticket reservation recommended on weekends.",
       "parking": "Facility parking structure available.",
-      "openingHours": "10:00-17:00, closed Tue"
+      "openingHours": "Regular hours 10:00–17:00 (last entry 16:30); closed Tuesdays (open if holiday) & Dec 28–Jan 1 (renovations Oct 1, 2026–Apr 22, 2027)"
     },
     "ja": {
       "name": "日本科学未来館",
@@ -27,7 +27,7 @@
       ],
       "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "10:00〜17:00（火曜休館）"
+      "openingHours": "通常10:00〜17:00（最終入館16:30）。火曜休館（祝日の場合は開館）、12/28〜1/1休館（2026/10/1〜2027/4/22は施設整備休館）"
     }
   },
   "prefecture": "Tokyo",
@@ -169,11 +169,11 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "businessHours": "10:00 - 17:00 (Closed Tuesdays)",
+  "businessHours": "Regular hours 10:00–17:00 (last entry 16:30); closed Tuesdays (open if holiday) & Dec 28–Jan 1 (renovations Oct 1, 2026–Apr 22, 2027)",
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:30 - 17:00 (Last admission 16:30)",
-  "openingHoursJa": "09:30 - 17:00（最終入館 16:30）",
+  "openingHours": "Regular hours 10:00–17:00 (last entry 16:30); closed Tuesdays (open if holiday) & Dec 28–Jan 1 (renovations Oct 1, 2026–Apr 22, 2027)",
+  "openingHoursJa": "通常10:00〜17:00（最終入館16:30）。火曜休館（祝日の場合は開館）、12/28〜1/1休館（2026/10/1〜2027/4/22は施設整備休館）",
   "municipalityId": "Tokyo:koto",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -234,5 +234,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.miraikan.jst.go.jp/"
   }
 }

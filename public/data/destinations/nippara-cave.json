@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nippara_Cave_Shirataekyo.jpg"
   },
   "officialWebsite": "http://www.nippara.com/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Cave: 9:00–17:00 (Apr–Nov; last entry 16:30); 9:00–16:30 (Dec–Mar; last entry 16:00). Closed Dec 30–Jan 3.",
+  "openingHoursJa": "鍾乳洞：9:00〜17:00（4〜11月、最終入場16:30）、9:00〜16:30（12〜3月、最終入場16:00）。年末年始（12月30日〜1月3日）休業。",
   "municipalityId": "Tokyo:okutama",
   "status": "published",
   "travelEstimate": {
@@ -77,7 +77,7 @@
       "notes": "Admission ¥700 (adult). Closed some winter weekdays; access by bus from Okutama Station (road reopened after 2019 typhoon damage).",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Cave: 9:00–17:00 (Apr–Nov; last entry 16:30); 9:00–16:30 (Dec–Mar; last entry 16:00). Closed Dec 30–Jan 3."
     },
     "ja": {
       "name": "日原鍾乳洞",
@@ -86,7 +86,7 @@
       "notes": "入場料は大人700円。冬期は一部平日閉館。奥多摩駅からバスでアクセス（2019年の台風被害後、道路は復旧済み）。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "鍾乳洞：9:00〜17:00（4〜11月、最終入場16:30）、9:00〜16:30（12〜3月、最終入場16:00）。年末年始（12月30日〜1月3日）休業。"
     }
   },
   "editorial": {
@@ -156,5 +156,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Cave: 9:00–17:00 (Apr–Nov; last entry 16:30); 9:00–16:30 (Dec–Mar; last entry 16:00). Closed Dec 30–Jan 3.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://ohtamakanko.jp/"
   }
 }

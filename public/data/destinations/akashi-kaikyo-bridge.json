@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG"
   },
   "officialWebsite": "https://www.jb-honshi.co.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Maiko Marine Promenade: 09:00–18:00 (last entry 17:30); Golden Week & summer 09:00–19:00 (last entry 18:30). Closed 2nd Mon of Oct–Mar and Dec 29–31.",
+  "openingHoursJa": "舞子海上プロムナード：09:00〜18:00（最終入館17:30）、GW・夏期は09:00〜19:00（最終入館18:30）。休館日：10月〜3月の第2月曜、12月29日〜31日。",
   "municipalityId": "Hyogo:kobe",
   "status": "published",
   "travelEstimate": {
@@ -77,7 +77,7 @@
       "notes": "Toll road; the Marine Promenade on the Kobe side (¥300, ¥250 weekdays) lets you walk beneath the deck.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Maiko Marine Promenade: 09:00–18:00 (last entry 17:30); Golden Week & summer 09:00–19:00 (last entry 18:30). Closed 2nd Mon of Oct–Mar and Dec 29–31."
     },
     "ja": {
       "name": "明石海峡大橋",
@@ -90,7 +90,7 @@
       "notes": "有料道路です。神戸側の舞子海上プロムナード（300円、平日250円）は橋の下を歩けます。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "舞子海上プロムナード：09:00〜18:00（最終入館17:30）、GW・夏期は09:00〜19:00（最終入館18:30）。休館日：10月〜3月の第2月曜、12月29日〜31日。"
     }
   },
   "editorial": {
@@ -191,5 +191,10 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge",
   "wikipediaPageId": 141008,
-  "wikidataId": "Q184213"
+  "wikidataId": "Q184213",
+  "openingHours": "Maiko Marine Promenade: 09:00–18:00 (last entry 17:30); Golden Week & summer 09:00–19:00 (last entry 18:30). Closed 2nd Mon of Oct–Mar and Dec 29–31.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://hyogo-maikopark.jp/"
+  }
 }

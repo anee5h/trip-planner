@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ファーム富田_FARM_TOMITA_-_panoramio.jpg"
   },
   "officialWebsite": "https://www.farm-tomita.co.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Farm grounds & shops: typically 10:00–16:00 (varies by season and facility; extended in peak summer). Check official calendar before visiting.",
+  "openingHoursJa": "園内・各施設：通常10:00〜16:00（季節・施設により異なり、夏期ピーク時は延長）。来園前に公式サイトでご確認ください。",
   "municipalityId": "Hokkaido:nakafurano",
   "status": "published",
   "travelEstimate": {
@@ -77,7 +77,7 @@
       "notes": "Free entry; lavender peaks early-to-mid July. About 25 min by car from Furano Station.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Farm grounds & shops: typically 10:00–16:00 (varies by season and facility; extended in peak summer). Check official calendar before visiting."
     },
     "ja": {
       "name": "ファーム富田",
@@ -90,7 +90,7 @@
       "notes": "入場無料。ラベンダーの見頃は7月上旬〜中旬。富良野駅から車で約25分。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "園内・各施設：通常10:00〜16:00（季節・施設により異なり、夏期ピーク時は延長）。来園前に公式サイトでご確認ください。"
     }
   },
   "editorial": {
@@ -168,5 +168,10 @@
     "summer": 10,
     "autumn": 6,
     "winter": 3
+  },
+  "openingHours": "Farm grounds & shops: typically 10:00–16:00 (varies by season and facility; extended in peak summer). Check official calendar before visiting.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.farm-tomita.co.jp/"
   }
 }

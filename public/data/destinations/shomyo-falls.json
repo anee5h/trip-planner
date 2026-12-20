@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shomyo-daki_1.jpg"
   },
   "officialWebsite": "https://www.info-toyama.com/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Access gate (Katsuradai): 07:00–18:00 (Apr–Jun, Sep–Nov), 06:00–19:00 (Jul–Aug); closed during winter (mid-Nov to late Apr).",
+  "openingHoursJa": "桂台ゲート：07:00〜18:00（4〜6月・9〜11月）、06:00〜19:00（7〜8月）。冬季閉鎖（11月中旬〜4月下旬）。",
   "municipalityId": "Toyama:tateyama",
   "status": "published",
   "travelEstimate": {
@@ -77,7 +77,7 @@
       "notes": "Free viewpoint at the trailhead; the Shomyo Gorge trail is snow-free June-October.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Access gate (Katsuradai): 07:00–18:00 (Apr–Jun, Sep–Nov), 06:00–19:00 (Jul–Aug); closed during winter (mid-Nov to late Apr)."
     },
     "ja": {
       "name": "称名滝",
@@ -86,7 +86,7 @@
       "notes": "登山口に無料展望所があります。称名渓谷の遊歩道は6月〜10月は雪がなく歩けます。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "桂台ゲート：07:00〜18:00（4〜6月・9〜11月）、06:00〜19:00（7〜8月）。冬季閉鎖（11月中旬〜4月下旬）。"
     }
   },
   "editorial": {
@@ -162,5 +162,10 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sh%C5%8Dmy%C5%8D_Falls",
   "wikipediaPageId": 15884078,
-  "wikidataId": "Q731954"
+  "wikidataId": "Q731954",
+  "openingHours": "Access gate (Katsuradai): 07:00–18:00 (Apr–Jun, Sep–Nov), 06:00–19:00 (Jul–Aug); closed during winter (mid-Nov to late Apr).",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.info-toyama.com/"
+  }
 }

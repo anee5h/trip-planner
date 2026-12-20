@@ -63,8 +63,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hokuto_Yamanashi_Yamatakajindaizakura_1.jpg"
   },
   "officialWebsite": "https://www.hokuto-kanko.jp/spot/sakura_jindai/",
-  "businessHours": "Open access (temple grounds)",
-  "openingHoursJa": "實相寺境内、自由に見学できます。",
+  "businessHours": "Jissoji Temple grounds: 08:30–17:00 during cherry blossom viewing season (last entry 16:30). Goshuin stamp reception: 08:30–16:30.",
+  "openingHoursJa": "實相寺境内：観桜期間は08:30〜17:00（最終受付16:30）。御朱印受付：08:30〜16:30。",
   "municipalityId": "Yamanashi:hokuto",
   "collections": [
     {
@@ -87,7 +87,7 @@
       "notes": "Free to view. About 35 min by car from Kofu City.",
       "reservation": "None required",
       "parking": "Temple parking",
-      "openingHours": "Open access"
+      "openingHours": "Jissoji Temple grounds: 08:30–17:00 during cherry blossom viewing season (last entry 16:30). Goshuin stamp reception: 08:30–16:30."
     },
     "ja": {
       "name": "山高神代桜",
@@ -96,7 +96,7 @@
       "notes": "見学無料。甲府市から車で約35分。",
       "reservation": "予約不要",
       "parking": "寺の駐車場あり",
-      "openingHours": "境内自由"
+      "openingHours": "實相寺境内：観桜期間は08:30〜17:00（最終受付16:30）。御朱印受付：08:30〜16:30。"
     }
   },
   "editorial": {
@@ -196,5 +196,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Jissoji Temple grounds: 08:30–17:00 during cherry blossom viewing season (last entry 16:30). Goshuin stamp reception: 08:30–16:30.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.jindaizakura.com/"
   }
 }

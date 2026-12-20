@@ -52,8 +52,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inujima_Seirensho_Art_Museum_(8917495397).jpg"
   },
   "officialWebsite": "https://benesse-artsite.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Art facilities: Seirensho Art Museum 09:00–16:30 and Art House Project 10:00–16:30 (last entry 16:00). Closed Tue–Thu (Mar–Nov, open on holidays) and Dec–Feb.",
+  "openingHoursJa": "アート施設：犬島精錬所美術館 09:00〜16:30、犬島「家プロジェクト」 10:00〜16:30（いずれも最終入館16:00）。休館日：3月〜11月の火曜〜木曜（祝日の場合は開館）、12月〜2月は連日休館。",
   "municipalityId": "Okayama:okayama",
   "status": "published",
   "travelEstimate": {
@@ -81,7 +81,7 @@
       "notes": "Ferry from Okayama's Hoden port (~20 min) or Takamatsu; museum admission ¥2,100 (combined tickets available).",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Art facilities: Seirensho Art Museum 09:00–16:30 and Art House Project 10:00–16:30 (last entry 16:00). Closed Tue–Thu (Mar–Nov, open on holidays) and Dec–Feb."
     },
     "ja": {
       "name": "犬島",
@@ -94,7 +94,7 @@
       "notes": "岡山の宝伝港からフェリーで約20分、高松からもアクセス可能。入館料は2,100円（共通券あり）。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "アート施設：犬島精錬所美術館 09:00〜16:30、犬島「家プロジェクト」 10:00〜16:30（いずれも最終入館16:00）。休館日：3月〜11月の火曜〜木曜（祝日の場合は開館）、12月〜2月は連日休館。"
     }
   },
   "editorial": {
@@ -206,5 +206,10 @@
     "method": "source-verified",
     "confidence": "medium",
     "basis": "Official operator/access evidence verifies the ferry corridor and the listed crossing duration; fare remains unavailable by design."
+  },
+  "openingHours": "Art facilities: Seirensho Art Museum 09:00–16:30 and Art House Project 10:00–16:30 (last entry 16:00). Closed Tue–Thu (Mar–Nov, open on holidays) and Dec–Feb.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://benesse-artsite.jp/"
   }
 }

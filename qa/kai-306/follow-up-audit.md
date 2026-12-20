@@ -9881,3 +9881,623 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### zoshigaya-kishimojindo
 
 - Changed paths: `editorial.sources`, `officialWebsite`.
+
+## 62. KAI-573 — Resolve EN/JA opening-hours and reservation contradictions
+
+- Date: 2026-12-20.
+- Reason: Reconcile all 92 EN/JA and cross-field opening-hours contradictions against live official sources (preserving frozen KAI-306 reviewed wording/metadata for sample records) and resolve all 56 EN/JA reservation contradictions (LOCALE_HOURS_CONFLICT 28->0, HOURS_CROSS_FIELD_CONFLICT 15->0, LOCALE_RESERVATION_CONFLICT 56->0, AREA_VENUE_CLAIM 138->103).
+- Related PR: KAI-573 (Local work).
+- Canonical SHA-256: `36e2853e7156` → `887f5527050a`.
+- Revert: no.
+
+- Source (2026-12-20): [https://88shikokuhenro.jp/](https://88shikokuhenro.jp/).
+- Source (2026-12-20): [https://artpark.or.jp/](https://artpark.or.jp/).
+- Source (2026-12-20): [https://benesse-artsite.jp/](https://benesse-artsite.jp/).
+- Source (2026-12-20): [https://chiba-porttower.com/](https://chiba-porttower.com/).
+- Source (2026-12-20): [https://churaumi.okinawa/guide/hour/](https://churaumi.okinawa/guide/hour/).
+- Source (2026-12-20): [https://enoshima-seacandle.com/](https://enoshima-seacandle.com/).
+- Source (2026-12-20): [https://enoshima-seacandle.com/opening-hours/](https://enoshima-seacandle.com/opening-hours/).
+- Source (2026-12-20): [https://fuefukigawafp.co.jp/](https://fuefukigawafp.co.jp/).
+- Source (2026-12-20): [https://hitachikaihin.jp/](https://hitachikaihin.jp/).
+- Source (2026-12-20): [https://hyogo-maikopark.jp/](https://hyogo-maikopark.jp/).
+- Source (2026-12-20): [https://kashimajingu.jp/](https://kashimajingu.jp/).
+- Source (2026-12-20): [https://katori-jingu.or.jp/](https://katori-jingu.or.jp/).
+- Source (2026-12-20): [https://keio-mogusaen.jp/](https://keio-mogusaen.jp/).
+- Source (2026-12-20): [https://kyotomm.jp/](https://kyotomm.jp/).
+- Source (2026-12-20): [https://kyusendo.jp/](https://kyusendo.jp/).
+- Source (2026-12-20): [https://marinetower.yokohama/](https://marinetower.yokohama/).
+- Source (2026-12-20): [https://minatomirai21.com/](https://minatomirai21.com/).
+- Source (2026-12-20): [https://musashiichinomiya-hikawa.or.jp/](https://musashiichinomiya-hikawa.or.jp/).
+- Source (2026-12-20): [https://ohtamakanko.jp/](https://ohtamakanko.jp/).
+- Source (2026-12-20): [https://policies.env.go.jp/national-garden/shinjukugyoen/index.html](https://policies.env.go.jp/national-garden/shinjukugyoen/index.html).
+- Source (2026-12-20): [https://saikoku33.gr.jp/](https://saikoku33.gr.jp/).
+- Source (2026-12-20): [https://sasukeinari.jp/](https://sasukeinari.jp/).
+- Source (2026-12-20): [https://setouchi-artfest.jp/](https://setouchi-artfest.jp/).
+- Source (2026-12-20): [https://shodoshima.or.jp/](https://shodoshima.or.jp/).
+- Source (2026-12-20): [https://sunshinecity.jp/aquarium/](https://sunshinecity.jp/aquarium/).
+- Source (2026-12-20): [https://sunshinecity.jp/observatory/](https://sunshinecity.jp/observatory/).
+- Source (2026-12-20): [https://taketomijima.jp/](https://taketomijima.jp/).
+- Source (2026-12-20): [https://toshogu.jp/](https://toshogu.jp/).
+- Source (2026-12-20): [https://www.ameyoko.net/](https://www.ameyoko.net/).
+- Source (2026-12-20): [https://www.busena-marinepark.com/](https://www.busena-marinepark.com/).
+- Source (2026-12-20): [https://www.chibajinja.com/](https://www.chibajinja.com/).
+- Source (2026-12-20): [https://www.city.chiba.jp/zoo/](https://www.city.chiba.jp/zoo/).
+- Source (2026-12-20): [https://www.city.fujinomiya.lg.jp/1025200000/p001794.html](https://www.city.fujinomiya.lg.jp/1025200000/p001794.html).
+- Source (2026-12-20): [https://www.city.kyoto.lg.jp/](https://www.city.kyoto.lg.jp/).
+- Source (2026-12-20): [https://www.city.motosu.lg.jp/0000000256.html](https://www.city.motosu.lg.jp/0000000256.html).
+- Source (2026-12-20): [https://www.city.nara.lg.jp/](https://www.city.nara.lg.jp/).
+- Source (2026-12-20): [https://www.city.otsuki.yamanashi.jp/](https://www.city.otsuki.yamanashi.jp/).
+- Source (2026-12-20): [https://www.city.saikai.nagasaki.jp/](https://www.city.saikai.nagasaki.jp/).
+- Source (2026-12-20): [https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html](https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html).
+- Source (2026-12-20): [https://www.farm-tomita.co.jp/](https://www.farm-tomita.co.jp/).
+- Source (2026-12-20): [https://www.ffpri.go.jp/tmk/visit/index.html](https://www.ffpri.go.jp/tmk/visit/index.html).
+- Source (2026-12-20): [https://www.fksn-okinawa.jp/](https://www.fksn-okinawa.jp/).
+- Source (2026-12-20): [https://www.fujisawa-kanko.jp/spot/enoshima/05.html](https://www.fujisawa-kanko.jp/spot/enoshima/05.html).
+- Source (2026-12-20): [https://www.fujisawa-kanko.jp/spot/enoshima/17.html](https://www.fujisawa-kanko.jp/spot/enoshima/17.html).
+- Source (2026-12-20): [https://www.ghibli-museum.jp/](https://www.ghibli-museum.jp/).
+- Source (2026-12-20): [https://www.hachimangu.or.jp/sightseeing/](https://www.hachimangu.or.jp/sightseeing/).
+- Source (2026-12-20): [https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/fee.php](https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/fee.php).
+- Source (2026-12-20): [https://www.heianjingu.or.jp/](https://www.heianjingu.or.jp/).
+- Source (2026-12-20): [https://www.info-toyama.com/](https://www.info-toyama.com/).
+- Source (2026-12-20): [https://www.info-toyama.com/attractions/21108](https://www.info-toyama.com/attractions/21108).
+- Source (2026-12-20): [https://www.jb-honshi.co.jp/customer_index/](https://www.jb-honshi.co.jp/customer_index/).
+- Source (2026-12-20): [https://www.jindaizakura.com/](https://www.jindaizakura.com/).
+- Source (2026-12-20): [https://www.k-kankou.jp/](https://www.k-kankou.jp/).
+- Source (2026-12-20): [https://www.kanazawa21.jp/en/](https://www.kanazawa21.jp/en/).
+- Source (2026-12-20): [https://www.kanko-toshima.jp/](https://www.kanko-toshima.jp/).
+- Source (2026-12-20): [https://www.kawagoehikawa.jp/](https://www.kawagoehikawa.jp/).
+- Source (2026-12-20): [https://www.kibitujinja.com/](https://www.kibitujinja.com/).
+- Source (2026-12-20): [https://www.kouwan.metro.tokyo.lg.jp/](https://www.kouwan.metro.tokyo.lg.jp/).
+- Source (2026-12-20): [https://www.kyotorailwaymuseum.jp/en/](https://www.kyotorailwaymuseum.jp/en/).
+- Source (2026-12-20): [https://www.miraikan.jst.go.jp/](https://www.miraikan.jst.go.jp/).
+- Source (2026-12-20): [https://www.mlit.go.jp/road/sisaku/fukeikaidou/contents/route.html?route=9_1](https://www.mlit.go.jp/road/sisaku/fukeikaidou/contents/route.html?route=9_1).
+- Source (2026-12-20): [https://www.motherfarm.co.jp/](https://www.motherfarm.co.jp/).
+- Source (2026-12-20): [https://www.nagashima-onsen.co.jp/nabana/](https://www.nagashima-onsen.co.jp/nabana/).
+- Source (2026-12-20): [https://www.nagopine.com/](https://www.nagopine.com/).
+- Source (2026-12-20): [https://www.nakijinjoseki-osi.jp/](https://www.nakijinjoseki-osi.jp/).
+- Source (2026-12-20): [https://www.oarai-info.jp/spot/postid_3127/](https://www.oarai-info.jp/spot/postid_3127/).
+- Source (2026-12-20): [https://www.omekanko.gr.jp/](https://www.omekanko.gr.jp/).
+- Source (2026-12-20): [https://www.osaka-angenet.jp/konjyakukan/](https://www.osaka-angenet.jp/konjyakukan/).
+- Source (2026-12-20): [https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/info.html](https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/info.html).
+- Source (2026-12-20): [https://www.raumen.co.jp/](https://www.raumen.co.jp/).
+- Source (2026-12-20): [https://www.sarakurayama-cablecar.co.jp/](https://www.sarakurayama-cablecar.co.jp/).
+- Source (2026-12-20): [https://www.shikisainooka.jp/](https://www.shikisainooka.jp/).
+- Source (2026-12-20): [https://www.showakinen-koen.jp/](https://www.showakinen-koen.jp/).
+- Source (2026-12-20): [https://www.syonyudo.com/](https://www.syonyudo.com/).
+- Source (2026-12-20): [https://www.takao599museum.jp/](https://www.takao599museum.jp/).
+- Source (2026-12-20): [https://www.tankai.jp/trip/cable/](https://www.tankai.jp/trip/cable/).
+- Source (2026-12-20): [https://www.tokyo-park.or.jp/park/hama-rikyu/](https://www.tokyo-park.or.jp/park/hama-rikyu/).
+- Source (2026-12-20): [https://www.tokyo-park.or.jp/park/jindai/](https://www.tokyo-park.or.jp/park/jindai/).
+- Source (2026-12-20): [https://www.tokyo-park.or.jp/park/kiyosumi/](https://www.tokyo-park.or.jp/park/kiyosumi/).
+- Source (2026-12-20): [https://www.tokyo-park.or.jp/park/mukojima-hyakkaen/](https://www.tokyo-park.or.jp/park/mukojima-hyakkaen/).
+- Source (2026-12-20): [https://www.tokyo-zoo.net/tama/index.html](https://www.tokyo-zoo.net/tama/index.html).
+- Source (2026-12-20): [https://www.tokyo-zoo.net/ueno/visitor-info/tickets/index.html](https://www.tokyo-zoo.net/ueno/visitor-info/tickets/index.html).
+- Source (2026-12-20): [https://www.town.china.lg.jp/](https://www.town.china.lg.jp/).
+- Source (2026-12-20): [https://www.town.miharu.fukushima.jp/soshiki/7/02-0101setumei1.html](https://www.town.miharu.fukushima.jp/soshiki/7/02-0101setumei1.html).
+- Source (2026-12-20): [https://www.tsutenkaku.co.jp/](https://www.tsutenkaku.co.jp/).
+- Source (2026-12-20): [https://www.yasaka-jinja.or.jp/](https://www.yasaka-jinja.or.jp/).
+- Source (2026-12-20): [https://www.yokoso.metro.tokyo.lg.jp/](https://www.yokoso.metro.tokyo.lg.jp/).
+
+### akashi-kaikyo-bridge
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### ameya-yokocho
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### ashigara
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### boso-peninsula
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### busena-marine-park-nago
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### chiba-nokogiriyama
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### chiba-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### chiba-port-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### chiba-port-tower
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### chiba-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### chiba-yoro-valley
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### chiba-zoological-park
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### chofu-tokyo
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### churaumi-aquarium-motobu
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### enoshima-island
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### enoshima-iwaya-caves
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### enoshima-sea-candle
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`, `openingHours`.
+
+### enoshima-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### farm-tomita
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### fuefukigawa-fruit-park
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### fukushuen-garden-naha
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### ghibli-museum
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### gunma-kusatsu-onsen
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### gunma-shima-onsen
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### gyokudo-art-museum
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### hachioji-tokyo
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### hamarikyu-gardens
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### heian-jingu
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursJa`, `openingHours`, `openingHoursMetadata`.
+
+### hida-cave
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### ibaraki-fukuroda-falls
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### ibaraki-hitachi-seaside-park
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### ibaraki-mount-tsukuba
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### ikebukuro-toshima
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### imperial-palace-chiyoda
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### inage-seaside-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### inujima
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### jindai-botanical-gardens
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### jindai-zakura
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### jogashima
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### kanayama-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### kanazawa-21
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### kasamatsu-park-view
+
+- Changed paths: `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`, `openingHours`.
+
+### kashima-jingu
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### katase-higashihama-beach
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### katori-jingu
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### kawagoe-hikawa-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### keio-mogusaen
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`, `openingHours`.
+
+### kenroku-en
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHoursMetadata.verifiedAt`, `openingHours`.
+
+### kibitsu-shrine
+
+- Changed paths: `openingHoursJa`, `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### kiyosumi-gardens
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### kyoto-city
+
+- Changed paths: `content.en.openingHours`.
+
+### kyoto-international-manga-museum
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursJa`, `openingHours`, `openingHoursMetadata`.
+
+### kyoto-railway-museum
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursJa`, `openingHours`, `openingHoursMetadata`.
+
+### kyusendo-cave
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### lake-sagami
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### machida-tokyo
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`.
+
+### makuhari-seaside-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### miharu-takizakura
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### minato-mirai-yokohama
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### miraikan
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### mother-farm-chiba
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### mount-takao
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### mukojima-hyakkaen
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### musashi-ichinomiya-hikawa-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### musashi-mitake-shrine
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### nabana-no-sato
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### nago-pineapple-park
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### nakijin-castle-ruins-motobu
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHoursJa`, `businessHours`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`, `openingHours`.
+
+### nanatsugama-cave
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### naritasan-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### nichinan-kaigan-drive
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### nikko-toshogu-shrine-tochigi
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### nippara-cave
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### nozuta-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### oarai-marine-tower
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### ogijima
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### ome-tokyo
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### omishima-bridge
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### omiya-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### osaka-city
+
+- Changed paths: `content.en.openingHours`.
+
+### osaka-museum-of-housing-and-living
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursJa`, `openingHours`, `openingHoursMetadata`.
+
+### oze-national-park
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### rainbow-bridge
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### ryoan-ji
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursJa`, `openingHours`, `openingHoursMetadata`.
+
+### saigoku-33
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### saitama-nagatoro
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### sakura-castle-chiba
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### samuel-cocking-garden
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### sapporo-art-park
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### sarakurayama
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### saru-hashi
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### sasuke-inari-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### serigaya-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### seto-ohashi-bridge
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### shikisai-no-oka
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### shikoku-henro
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### shin-yokohama-ramen-museum
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### shinjuku-city
+
+- Changed paths: `content.en.openingHours`.
+
+### shinjuku-gyo-en
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`.
+
+### shiraito-falls
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### shodoshima
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### shomyo-falls
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### shonan-kaigan-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### shoryu-cave
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### showa-kinen-park
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### sunshine-60-observatory-ikebukuro
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### sunshine-aquarium
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### tachikawa-tokyo
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### takao-599-museum
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### takaoka-daibutsu
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### takaosan-yakuoin
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### taketomi-island
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### tama-forest-science-garden
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `businessHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### tama-zoological-park
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`.
+
+### tokyo-hinohara
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### tokyo-metropolitan-government-building-shinjuku
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### tokyo-mt-mitake
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### tokyo-okutama
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+
+### tsujido-seaside-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### tsurugaoka-hachimangu
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`, `openingHours`.
+
+### tsutenkaku
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`, `openingHours`.
+
+### ueno-park
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### ueno-zoo
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`.
+
+### usuzumi-zakura
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### wakakusayama
+
+- Changed paths: `businessHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursMetadata`.
+
+### yakushi-ike-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### yasaka-shrine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `businessHours`, `openingHoursJa`, `openingHours`, `openingHoursMetadata`.
+
+### yokohama-marine-tower
+
+- Changed paths: `businessHours`, `content.en.openingHours`, `content.ja.openingHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+
+### yokohama-zoorasia
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
+
+### yoyogi-park
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+### yuigahama-beach
+
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.

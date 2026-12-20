@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hida_Great_Limestone_Cave.jpg"
   },
   "officialWebsite": "https://www.syonyudo.com/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Cave admission: 08:00–17:00 (Apr–Oct, closes 17:30); 09:00–16:00 (Nov–Mar, closes 16:30). Open daily (seasonal/year-end exceptions may apply).",
+  "openingHoursJa": "入場時間：08:00〜17:00（4月〜10月、閉館17:30）、09:00〜16:00（11月〜3月、閉館16:30）。年中無休（年末年始等は変更の場合あり）。",
   "municipalityId": "Gifu:takayama",
   "status": "published",
   "travelEstimate": {
@@ -79,7 +79,7 @@
       "notes": "Admission is ¥1,100 for high school students and adults, and ¥550 for elementary and junior high school students.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Cave admission: 08:00–17:00 (Apr–Oct, closes 17:30); 09:00–16:00 (Nov–Mar, closes 16:30). Open daily (seasonal/year-end exceptions may apply)."
     },
     "ja": {
       "name": "飛騨大鍾乳洞",
@@ -88,7 +88,7 @@
       "notes": "入場料は高校生以上1,100円、小中学生550円です。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "入場時間：08:00〜17:00（4月〜10月、閉館17:30）、09:00〜16:00（11月〜3月、閉館16:30）。年中無休（年末年始等は変更の場合あり）。"
     }
   },
   "editorial": {
@@ -175,5 +175,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Cave admission: 08:00–17:00 (Apr–Oct, closes 17:30); 09:00–16:00 (Nov–Mar, closes 16:30). Open daily (seasonal/year-end exceptions may apply).",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.syonyudo.com/"
   }
 }

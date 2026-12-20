@@ -9,18 +9,18 @@
       "description": "Two wave-carved caves on Enoshima's southern shore, long connected to the island's Benzaiten worship and the Chigogafuchi abyss legend. Pilgrims have visited for centuries, and the caves form part of the scenic walk around the island.",
       "highlights": ["Nature"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "No reservation needed; tickets are sold on site.",
       "parking": "Park parking lot available on site.",
-      "openingHours": "24 Hours (Open access)"
+      "openingHours": "09:00–17:00 (seasonal variations; may close at 16:00 in winter). Open daily, weather permitting."
     },
     "ja": {
       "name": "江の島岩屋",
       "description": "江の島南岸の波で削られた洞窟。島の弁財天信仰や稚児ヶ淵の伝説と結びつき、古くから参拝者が訪れた霊場。江の島を巡る散策コースの見どころの一つ。",
       "highlights": ["江の島の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "事前予約不要。当日券を現地でご購入ください。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "散策自由（24時間開放）"
+      "openingHours": "09:00〜17:00（季節により変動あり、冬季等は16:00まで）。年中無休（荒天時は臨時閉鎖の場合あり）。"
     }
   },
   "prefecture": "Kanagawa",
@@ -80,7 +80,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "No reservation needed; tickets are sold on site.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -174,12 +174,12 @@
     "confidence": "low"
   },
   "officialWebsite": "https://www.fujisawa-kanko.jp/spot/enoshima/17.html",
-  "businessHours": "~08:30-17:00 (seasonal)",
+  "businessHours": "09:00–17:00 (seasonal variations; may close at 16:00 in winter). Open daily, weather permitting.",
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "事前予約不要。当日券を現地でご購入ください。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "~08:30-17:00 (seasonal)",
-  "openingHoursJa": "~08:30-17:00 (seasonal)",
+  "openingHours": "09:00–17:00 (seasonal variations; may close at 16:00 in winter). Open daily, weather permitting.",
+  "openingHoursJa": "09:00〜17:00（季節により変動あり、冬季等は16:00まで）。年中無休（荒天時は臨時閉鎖の場合あり）。",
   "municipalityId": "Kanagawa:fujisawa",
   "transportZoneId": "mainland-honshu",
   "transportMetadata": {
@@ -247,5 +247,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.fujisawa-kanko.jp/spot/enoshima/17.html"
   }
 }

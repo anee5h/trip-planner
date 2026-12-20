@@ -64,8 +64,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kenrokuen_garden_2.jpg"
   },
   "officialWebsite": "https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/",
-  "businessHours": "07:00–18:00 (Mar 1–Oct 15) / 08:00–17:00 (Oct 16–end Feb)",
-  "openingHoursJa": "3月1日〜10月15日 7:00〜18:00、10月16日〜2月末日 8:00〜17:00。",
+  "businessHours": "07:00–18:00 (Mar 1–Oct 15; last entry 17:30), 08:00–17:00 (Oct 16–end Feb; last entry 16:30); open year-round",
+  "openingHoursJa": "7:00〜18:00（3/1〜10/15、最終入園17:30）、8:00〜17:00（10/16〜2月末、最終入園16:30）。年中無休",
   "municipalityId": "Ishikawa:kanazawa",
   "collections": [
     {
@@ -95,7 +95,7 @@
       "notes": "Admission adults ¥320 (65+ free, 6-18 ¥100). Open 7:00-18:00 Mar-Oct, 8:00-17:00 Nov-Feb.",
       "reservation": "None required",
       "parking": "Paid parking at nearby municipal lots",
-      "openingHours": "07:00–18:00 (Mar–Oct) / 08:00–17:00 (Nov–Feb)"
+      "openingHours": "07:00–18:00 (Mar 1–Oct 15; last entry 17:30), 08:00–17:00 (Oct 16–end Feb; last entry 16:30); open year-round"
     },
     "ja": {
       "name": "兼六園",
@@ -108,7 +108,7 @@
       "notes": "入園料：大人320円（65歳以上無料、6歳〜18歳未満100円）。開園時間：3月1日〜10月15日 7:00〜18:00、10月16日〜2月末日 8:00〜17:00。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場をご利用ください",
-      "openingHours": "3月〜10月 7:00〜18:00 / 11月〜2月 8:00〜17:00"
+      "openingHours": "7:00〜18:00（3/1〜10/15、最終入園17:30）、8:00〜17:00（10/16〜2月末、最終入園16:30）。年中無休"
     }
   },
   "editorial": {
@@ -212,7 +212,7 @@
   "wikidataId": "Q998239",
   "openingHoursMetadata": {
     "sourceUrl": "https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/info.html",
-    "verifiedAt": "2026-09-05"
+    "verifiedAt": "2026-12-20"
   },
   "bestSeason": "Spring",
   "bestMonths": [3, 4, 5],
@@ -221,5 +221,6 @@
     "summer": 5,
     "autumn": 6,
     "winter": 4
-  }
+  },
+  "openingHours": "07:00–18:00 (Mar 1–Oct 15; last entry 17:30), 08:00–17:00 (Oct 16–end Feb; last entry 16:30); open year-round"
 }
