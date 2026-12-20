@@ -34,10 +34,10 @@
   ],
   "notes": "Its exhibition focuses on the history of the city of Yokohama.",
   "notesJa": "横浜市歴史博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid lot: 19 spaces (incl. 2 accessible), ¥100 per 30 min, height limit 2.0 m.",
+  "parkingJa": "有料駐車場19台（うち障害者等区画2台）。30分100円、高さ制限2.0m。",
+  "openingHours": "09:00–17:00 (ticket sales end 16:30); closed Mondays (next weekday if holiday) and year-end/New Year.",
+  "openingHoursJa": "9:00〜17:00（券売は16:30まで）、公園部分（大塚遺跡を除く）は24時間開放。休館日：月曜日（祝日の場合は翌平日）、年末年始。",
   "content": {
     "en": {
       "name": "Yokohama History Museum",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Its exhibition focuses on the history of the city of Yokohama.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Paid lot: 19 spaces (incl. 2 accessible), ¥100 per 30 min, height limit 2.0 m.",
+      "openingHours": "09:00–17:00 (ticket sales end 16:30); closed Mondays (next weekday if holiday) and year-end/New Year."
     },
     "ja": {
       "name": "横浜市歴史博物館",
@@ -61,12 +60,11 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "横浜市歴史博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "有料駐車場19台（うち障害者等区画2台）。30分100円、高さ制限2.0m。",
+      "openingHours": "9:00〜17:00（券売は16:30まで）、公園部分（大塚遺跡を除く）は24時間開放。休館日：月曜日（祝日の場合は翌平日）、年末年始。"
     }
   },
-  "officialWebsite": "https://www.rekihaku.city.yokohama.jp/",
+  "officialWebsite": "https://rekihaku.yokohama-history.org/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Yokohama_History_Museum_20150201.jpg/1280px-Yokohama_History_Museum_20150201.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Yokohama_History_Museum_20150201.jpg/1280px-Yokohama_History_Museum_20150201.jpg",
@@ -132,16 +130,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 400,
+      "max": 400
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official visitor info page (https://rekihaku.yokohama-history.org/visit/info/) lists permanent exhibition adult general admission as ¥400 (special/temporary exhibitions priced separately; Otsuka-Saikachido Ruins Park is free).",
+    "sourceUrls": ["https://rekihaku.yokohama-history.org/visit/info/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +161,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Yokohama History Museum in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +182,18 @@
         "url": "https://en.wikipedia.org/wiki/Yokohama_History_Museum",
         "title": "English Wikipedia: Yokohama History Museum",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://rekihaku.yokohama-history.org/",
+        "title": "Yokohama History Museum official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://rekihaku.yokohama-history.org/visit/info/",
+        "title": "Yokohama History Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +260,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.rekihaku.city.yokohama.jp/",
-          "title": "Yokohama History Museum official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://rekihaku.yokohama-history.org/visit/info/",
+          "title": "Yokohama History Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +298,14 @@
           "title": "English Wikipedia: Yokohama History Museum",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://rekihaku.yokohama-history.org/visit/info/",
+          "title": "Yokohama History Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +320,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://rekihaku.yokohama-history.org/visit/info/"
   }
 }

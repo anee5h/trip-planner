@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Setagaya Hachimangu Shrine before planning a visit.",
   "notesJa": "世田谷八幡宮の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Visitor parking available (limited spaces; public transit recommended during festivals and busy periods)",
+  "parkingJa": "参拝者用駐車場あり（台数に限りあり、祭事・混雑時は公共交通機関推奨）",
+  "openingHours": "Shrine grounds open for worship; amulet/goshuin counter (juyosho) 9:30–16:00 (may vary during autumn festival and New Year); phone inquiries 9:00–17:00",
+  "openingHoursJa": "参拝自由（授与所 9:30～16:00、秋季大祭・正月は変更あり。電話受付 9:00～17:00）",
   "content": {
     "en": {
       "name": "Setagaya Hachimangu Shrine",
@@ -47,9 +47,8 @@
         "Check the official website for seasonal events"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Setagaya Hachimangu Shrine before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Visitor parking available (limited spaces; public transit recommended during festivals and busy periods)",
+      "openingHours": "Shrine grounds open for worship; amulet/goshuin counter (juyosho) 9:30–16:00 (may vary during autumn festival and New Year); phone inquiries 9:00–17:00"
     },
     "ja": {
       "name": "世田谷八幡宮",
@@ -60,9 +59,8 @@
         "公式サイトで季節の行事を確認"
       ],
       "notes": "世田谷八幡宮の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "参拝者用駐車場あり（台数に限りあり、祭事・混雑時は公共交通機関推奨）",
+      "openingHours": "参拝自由（授与所 9:30～16:00、秋季大祭・正月は変更あり。電話受付 9:00～17:00）"
     }
   },
   "officialWebsite": "https://80000.or.jp/",
@@ -131,16 +129,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Setagaya Hachimangu Shrine website shows open shrine grounds with no admission fee; goshuin and amulets are optional paid items (¥500).",
+    "sourceUrls": ["https://80000.or.jp/", "https://80000.or.jp/access.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +159,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Setagaya Hachimangu Shrine in Setagaya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +174,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE",
         "title": "Japanese Wikipedia: 世田谷八幡宮",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://80000.or.jp/access.html",
+        "title": "Setagaya Hachimangu Shrine official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +228,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://80000.or.jp/",
-          "title": "Setagaya Hachimangu Shrine official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://80000.or.jp/access.html",
+          "title": "Setagaya Hachimangu Shrine official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +254,20 @@
           "title": "Japanese Wikipedia: 世田谷八幡宮",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://80000.or.jp/",
+          "title": "Setagaya Hachimangu Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://80000.or.jp/access.html",
+          "title": "Setagaya Hachimangu Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +282,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://80000.or.jp/access.html"
   }
 }

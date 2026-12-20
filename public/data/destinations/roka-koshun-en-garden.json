@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Roka Koshun-en Garden before planning a visit.",
   "notesJa": "なお、都市計画上の名称は「東京都市計画公園第7・4・8号芦花公園」で、最寄駅の名称も「芦花公園駅」である。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking available 24 hours (42 spaces incl. 3 accessible; standard car: ¥400 for first 1 hour, ¥200 per 30 min after, ¥1,600 max per 12 hours)",
+  "parkingJa": "有料駐車場あり・24時間営業（42台・うち障害者用3台。普通車：1時間まで400円、以後30分毎200円、入庫後12時間最大1,600円）",
+  "openingHours": "09:00–16:30 (Koshun-en garden); Tokutomi Roka former residence & memorial hall 09:00–16:00 (closed year-end/New Year).",
+  "openingHoursJa": "常時開園（恒春園区域 9:00～16:30、徳冨蘆花旧宅・蘆花記念館 9:00～16:00、年末年始休業）",
   "content": {
     "en": {
       "name": "Roka Koshun-en Garden",
@@ -48,9 +48,9 @@
         "Check the official website for opening days and admission"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Roka Koshun-en Garden before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for park entry (meeting hall requires advance reservation)",
+      "parking": "Paid parking available 24 hours (42 spaces incl. 3 accessible; standard car: ¥400 for first 1 hour, ¥200 per 30 min after, ¥1,600 max per 12 hours)",
+      "openingHours": "09:00–16:30 (Koshun-en garden); Tokutomi Roka former residence & memorial hall 09:00–16:00 (closed year-end/New Year)."
     },
     "ja": {
       "name": "蘆花恒春園",
@@ -61,12 +61,12 @@
         "公式サイトで開園日・料金を確認"
       ],
       "notes": "なお、都市計画上の名称は「東京都市計画公園第7・4・8号芦花公園」で、最寄駅の名称も「芦花公園駅」である。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "入園の予約不要（集会場は要予約）",
+      "parking": "有料駐車場あり・24時間営業（42台・うち障害者用3台。普通車：1時間まで400円、以後30分毎200円、入庫後12時間最大1,600円）",
+      "openingHours": "常時開園（恒春園区域 9:00～16:30、徳冨蘆花旧宅・蘆花記念館 9:00～16:00、年末年始休業）"
     }
   },
-  "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index007.html",
+  "officialWebsite": "https://www.tokyo-park.or.jp/park/rokakoshun-en/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rokakosyunen.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rokakosyunen.jpg",
@@ -132,16 +132,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "open_area",
+    "basis": "Official Tokyo Metropolitan Park Association page states 入園料 無料（集会場は有料） (park grounds and memorial area are free; rental meeting room is paid).",
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/rokakoshun-en/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Roka Koshun-en Garden in Setagaya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +177,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E8%98%86%E8%8A%B1%E6%81%92%E6%98%A5%E5%9C%92",
         "title": "Japanese Wikipedia: 蘆花恒春園",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.tokyo-park.or.jp/park/rokakoshun-en/",
+        "title": "Roka Koshun-en Garden official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +231,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.tokyo-park.or.jp/park/format/index007.html",
-          "title": "Roka Koshun-en Garden official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.tokyo-park.or.jp/park/rokakoshun-en/",
+          "title": "Roka Koshun-en Garden official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +257,14 @@
           "title": "Japanese Wikipedia: 蘆花恒春園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/rokakoshun-en/",
+          "title": "Roka Koshun-en Garden official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +279,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.tokyo-park.or.jp/park/rokakoshun-en/"
+  },
+  "reservation": "Not required for park entry (meeting hall requires advance reservation)",
+  "reservationJa": "入園の予約不要（集会場は要予約）"
 }

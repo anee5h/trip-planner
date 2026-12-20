@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Honmoku Sancho Park before planning a visit.",
   "notesJa": "本牧山頂公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "196 spaces; ¥300 for the first 60 minutes, then ¥100 per 20 minutes. Full fee waiver for disability certificate holders.",
+  "parkingJa": "196台。60分まで300円、以降20分ごとに100円（障がい者手帳所持者は全額減免）。",
+  "openingHours": "Open daily (public park). Management office & rest house: 9:00-17:00 (excluding New Year's).",
+  "openingHoursJa": "常時開園（公共公園）。管理事務所・レストハウス：9:00〜17:00（年末年始を除く）。",
   "content": {
     "en": {
       "name": "Honmoku Sancho Park",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Honmoku Sancho Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for park entry. BBQ and camping areas are reservation-only.",
+      "parking": "196 spaces; ¥300 for the first 60 minutes, then ¥100 per 20 minutes. Full fee waiver for disability certificate holders.",
+      "openingHours": "Open daily (public park). Management office & rest house: 9:00-17:00 (excluding New Year's)."
     },
     "ja": {
       "name": "本牧山頂公園",
@@ -61,9 +61,9 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "本牧山頂公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "公園入園は予約不要。バーベキュー・キャンプ場は完全予約制。",
+      "parking": "196台。60分まで300円、以降20分ごとに100円（障がい者手帳所持者は全額減免）。",
+      "openingHours": "常時開園（公共公園）。管理事務所・レストハウス：9:00〜17:00（年末年始を除く）。"
     }
   },
   "officialWebsite": "https://sancho-yokohamaueki.com/",
@@ -132,16 +132,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Public municipal park with free entry; parking and reservation-only BBQ/camping facilities incur separate fees. Official site: https://sancho-yokohamaueki.com/.",
+    "sourceUrls": [
+      "https://sancho-yokohamaueki.com/",
+      "https://sancho-yokohamaueki.com/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +165,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Honmoku Sancho Park in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +180,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E7%89%A7%E5%B1%B1%E9%A0%82%E5%85%AC%E5%9C%92",
         "title": "Japanese Wikipedia: 本牧山頂公園",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://sancho-yokohamaueki.com/access/",
+        "title": "Honmoku Sancho Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +234,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://sancho-yokohamaueki.com/",
-          "title": "Honmoku Sancho Park official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://sancho-yokohamaueki.com/access/",
+          "title": "Honmoku Sancho Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +260,20 @@
           "title": "Japanese Wikipedia: 本牧山頂公園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://sancho-yokohamaueki.com/",
+          "title": "Honmoku Sancho Park official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://sancho-yokohamaueki.com/access/",
+          "title": "Honmoku Sancho Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +288,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://sancho-yokohamaueki.com/access/"
+  },
+  "reservation": "Not required for park entry. BBQ and camping areas are reservation-only.",
+  "reservationJa": "公園入園は予約不要。バーベキュー・キャンプ場は完全予約制。"
 }

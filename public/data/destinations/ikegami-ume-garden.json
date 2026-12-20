@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ikegami Ume Garden before planning a visit.",
   "notesJa": "池上梅園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "6 spaces (incl. 1 accessible), ¥100 per 30 min (no disability discount). Parking closed on weekends/holidays during peak plum season (Feb–early Mar).",
+  "parkingJa": "6台（うち障害者用1台）、30分100円（障害者割引なし）。梅の見頃（2月・3月上旬）の土日祝は駐車場利用不可",
+  "openingHours": "9:00–16:30 (last entry 16:00); closed Mondays except Feb & Mar (or next weekday if holiday) and Dec 29–Jan 3. Open daily in Feb & Mar.",
+  "openingHoursJa": "9:00～16:30（入園は16:00まで）。2月・3月を除く毎週月曜（祝休日の場合は翌平日）、年末年始（12/29～1/3）休園。2月・3月は無休",
   "content": {
     "en": {
       "name": "Ikegami Ume Garden",
@@ -48,9 +48,8 @@
         "Check the official website for opening days and admission"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ikegami Ume Garden before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "6 spaces (incl. 1 accessible), ¥100 per 30 min (no disability discount). Parking closed on weekends/holidays during peak plum season (Feb–early Mar).",
+      "openingHours": "9:00–16:30 (last entry 16:00); closed Mondays except Feb & Mar (or next weekday if holiday) and Dec 29–Jan 3. Open daily in Feb & Mar."
     },
     "ja": {
       "name": "池上梅園",
@@ -61,9 +60,8 @@
         "公式サイトで開園日・料金を確認"
       ],
       "notes": "池上梅園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "6台（うち障害者用1台）、30分100円（障害者割引なし）。梅の見頃（2月・3月上旬）の土日祝は駐車場利用不可",
+      "openingHours": "9:00～16:30（入園は16:00まで）。2月・3月を除く毎週月曜（祝休日の場合は翌平日）、年末年始（12/29～1/3）休園。2月・3月は無休"
     }
   },
   "officialWebsite": "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html",
@@ -132,16 +130,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 100,
+      "max": 100
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Ota City park page lists 入園料 大人（16歳以上65歳未満）100円 (child 6–15 ¥20; free for under 6, 65+, and qualifying disability/care certificate holders).",
+    "sourceUrls": [
+      "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +163,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Ikegami Ume Garden in Ota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -226,8 +227,8 @@
         {
           "type": "official",
           "url": "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html",
-          "title": "Ikegami Ume Garden official website",
-          "accessedAt": "2026-12-19"
+          "title": "Ikegami Ume Garden official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +252,14 @@
           "title": "Japanese Wikipedia: 池上梅園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html",
+          "title": "Ikegami Ume Garden official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +274,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html"
   }
 }

@@ -159,15 +159,25 @@ describe("KAI-562 city coverage PR 1", () => {
       expect(place.addedAt, id).toBe("2026-12-19");
       expect(place.editorial?.lifecycle, id).toBe("published");
       expect(place.editorial?.sources.length, id).toBeGreaterThan(0);
-      expect(place.officialWebsite, id).toMatch(/^https?:\/\//);
+      expect(place.officialWebsite, id).toMatch(/^https:\/\//);
       expect(place.officialWebsite, id).not.toContain("wikipedia.org");
-      expect(place.admission, id).toMatchObject({
-        state: "unavailable",
-        provenance: "none",
-        reasonCode: "source_missing",
-        cost: { kind: "unavailable", reason: "source_missing" },
-      });
-      expect(place.editorial?.fieldSources?.admission, id).toBeUndefined();
+      expect(place.openingHours, id).not.toContain(
+        "See the official website for current opening hours",
+      );
+      expect(place.openingHoursMetadata?.sourceUrl, id).toMatch(/^https:\/\//);
+      expect(place.openingHoursMetadata?.verifiedAt, id).toBe("2026-12-20");
+      expect(place.admission?.reasonCode, id).not.toBe("source_missing");
+      if (place.admission?.state === "unavailable") {
+        expect(place.admission.reasonCode, id).toBe("temporarily_closed");
+        expect(place.recommendationEligible, id).toBe(false);
+      } else {
+        expect(place.admission?.provenance, id).toBe("verified_source");
+      }
+      expect(place.admission?.sourceUrls?.length, id).toBeGreaterThan(0);
+      expect(
+        place.editorial?.fieldSources?.admission?.length,
+        id,
+      ).toBeGreaterThan(0);
       expect(place.imageMetadata?.sourceUrl, id).toContain(
         "commons.wikimedia.org",
       );

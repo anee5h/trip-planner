@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Shobunuma Park before planning a visit.",
   "notesJa": "しょうぶ沼公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No parking available (visitors are asked not to come by car).",
+  "parkingJa": "駐車場なし（車での来園はご遠慮くださいと案内あり）。",
+  "openingHours": "Open 24 hours",
+  "openingHoursJa": "常時開園",
   "content": {
     "en": {
       "name": "Shobunuma Park",
@@ -48,9 +48,8 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Shobunuma Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No parking available (visitors are asked not to come by car).",
+      "openingHours": "Open 24 hours"
     },
     "ja": {
       "name": "しょうぶ沼公園",
@@ -61,12 +60,11 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "しょうぶ沼公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "駐車場なし（車での来園はご遠慮くださいと案内あり）。",
+      "openingHours": "常時開園"
     }
   },
-  "officialWebsite": "https://www.city.adachi.tokyo.jp/t-iji/shisetsu/koen/010.html",
+  "officialWebsite": "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Shoubunuma_Park.jpg/1280px-Shoubunuma_Park.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Shoubunuma_Park.jpg/1280px-Shoubunuma_Park.jpg",
@@ -132,16 +130,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
-    "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "general_entry",
+    "basis": "FREE_ENTRY: Official Adachi City Shobunuma Park page explicitly states 「入園料：無料」.",
+    "sourceUrls": [
+      "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +163,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Shobunuma Park in Adachi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +178,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%82%87%E3%81%86%E3%81%B6%E6%B2%BC%E5%85%AC%E5%9C%92",
         "title": "Japanese Wikipedia: しょうぶ沼公園",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html",
+        "title": "Shobunuma Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +232,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.adachi.tokyo.jp/t-iji/shisetsu/koen/010.html",
-          "title": "Shobunuma Park official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html",
+          "title": "Shobunuma Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +258,14 @@
           "title": "Japanese Wikipedia: しょうぶ沼公園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html",
+          "title": "Shobunuma Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +280,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html"
   }
 }

@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yokohama Port Opening Memorial Hall before planning a visit.",
   "notesJa": "横浜市開港記念会館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No parking or bicycle parking available.",
+  "parkingJa": "駐車場・駐輪場はありません。",
+  "openingHours": "Facility: 9:00-22:00 (reception until 21:00). Closed 2nd Wednesday of each month (following day if holiday) and Dec 29-Jan 3.",
+  "openingHoursJa": "開館時間：9:00〜22:00（受付は21:00まで）。休館日：毎月第2水曜日（祝休日の場合は翌平日）、年末年始（12月29日〜1月3日）。",
   "content": {
     "en": {
       "name": "Yokohama Port Opening Memorial Hall",
@@ -47,9 +47,9 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yokohama Port Opening Memorial Hall before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general viewing. Advance application required for meeting room and hall rentals.",
+      "parking": "No parking or bicycle parking available.",
+      "openingHours": "Facility: 9:00-22:00 (reception until 21:00). Closed 2nd Wednesday of each month (following day if holiday) and Dec 29-Jan 3."
     },
     "ja": {
       "name": "横浜市開港記念会館",
@@ -60,12 +60,12 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "横浜市開港記念会館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般見学は予約不要。講堂・会議室等の貸室利用は事前申込が必要。",
+      "parking": "駐車場・駐輪場はありません。",
+      "openingHours": "開館時間：9:00〜22:00（受付は21:00まで）。休館日：毎月第2水曜日（祝休日の場合は翌平日）、年末年始（12月29日〜1月3日）。"
     }
   },
-  "officialWebsite": "https://www.city.yokohama.lg.jp/naka/madoguchi-shisetsu/riyoshisetsu/kaikokinenkaikan/",
+  "officialWebsite": "https://www.kaikokinenkaikan.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Yokohama_Port_Opening_Memorial_Hall_2009.jpg/1280px-Yokohama_Port_Opening_Memorial_Hall_2009.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Yokohama_Port_Opening_Memorial_Hall_2009.jpg/1280px-Yokohama_Port_Opening_Memorial_Hall_2009.jpg",
@@ -131,16 +131,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "FREE_ENTRY: public historic hall operated by Yokohama City with free general interior viewing (room rentals are billed separately). Official site: https://www.kaikokinenkaikan.com/guide/.",
+    "sourceUrls": ["https://www.kaikokinenkaikan.com/guide/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Yokohama Port Opening Memorial Hall in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +177,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%96%8B%E6%B8%AF%E8%A8%98%E5%BF%B5%E4%BC%9A%E9%A4%A8",
         "title": "Japanese Wikipedia: 横浜市開港記念会館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kaikokinenkaikan.com/",
+        "title": "Yokohama Port Opening Memorial Hall official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kaikokinenkaikan.com/guide/",
+        "title": "Yokohama Port Opening Memorial Hall official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +237,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.yokohama.lg.jp/naka/madoguchi-shisetsu/riyoshisetsu/kaikokinenkaikan/",
-          "title": "Yokohama Port Opening Memorial Hall official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.kaikokinenkaikan.com/guide/",
+          "title": "Yokohama Port Opening Memorial Hall official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +263,14 @@
           "title": "Japanese Wikipedia: 横浜市開港記念会館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kaikokinenkaikan.com/guide/",
+          "title": "Yokohama Port Opening Memorial Hall official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +285,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kaikokinenkaikan.com/guide/"
+  },
+  "reservation": "Not required for general viewing. Advance application required for meeting room and hall rentals.",
+  "reservationJa": "一般見学は予約不要。講堂・会議室等の貸室利用は事前申込が必要。"
 }

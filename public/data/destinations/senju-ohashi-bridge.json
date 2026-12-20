@@ -33,10 +33,8 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Senju Ohashi Bridge before planning a visit.",
   "notesJa": "千住大橋の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHours": "Open public bridge (accessible 24 hours)",
+  "openingHoursJa": "常時通行可能（公道橋）",
   "content": {
     "en": {
       "name": "Senju Ohashi Bridge",
@@ -47,9 +45,7 @@
         "Check the official website for access notes"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Senju Ohashi Bridge before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "openingHours": "Open public bridge (accessible 24 hours)"
     },
     "ja": {
       "name": "千住大橋",
@@ -60,12 +56,10 @@
         "公式サイトでアクセス情報を確認"
       ],
       "notes": "千住大橋の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "openingHours": "常時通行可能（公道橋）"
     }
   },
-  "officialWebsite": "https://www.city.adachi.tokyo.jp/",
+  "officialWebsite": "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Senju%C5%8Dhashi_-01.jpg/1280px-Senju%C5%8Dhashi_-01.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Senju%C5%8Dhashi_-01.jpg/1280px-Senju%C5%8Dhashi_-01.jpg",
@@ -131,16 +125,18 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Arakawa City tourism page describes Senju Ohashi as a historic public road bridge over the Sumida River (no admission product).",
+    "sourceUrls": [
+      "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +157,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Senju Ohashi Bridge in Adachi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +172,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
         "title": "Japanese Wikipedia: 千住大橋",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html",
+        "title": "Senju Ohashi Bridge official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +226,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.adachi.tokyo.jp/",
-          "title": "Senju Ohashi Bridge municipal information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html",
+          "title": "Senju Ohashi Bridge official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -244,6 +246,14 @@
           "title": "Japanese Wikipedia: 千住大橋",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html",
+          "title": "Senju Ohashi Bridge official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -258,5 +268,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html"
   }
 }

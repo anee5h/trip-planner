@@ -267,10 +267,15 @@ describe("KAI-564 city coverage PR 3", () => {
     }
   });
   it("keeps reservation copy consistent with the admission evidence for recent additions", () => {
+    // Excludes KAI-565 (neutral reservation copy) and KAI-568+ backfilled records
+    // that have graduated from placeholder copy to verified openingHoursMetadata.
     const recent = destinations.filter(
-      (d) => d.addedAt === "2026-12-19" && !KAI565_IDS.has(d.id),
+      (d) =>
+        d.addedAt === "2026-12-19" &&
+        !KAI565_IDS.has(d.id) &&
+        !d.openingHoursMetadata?.verifiedAt,
     );
-    expect(recent.length).toBeGreaterThanOrEqual(128);
+    expect(recent.length).toBeGreaterThanOrEqual(84);
     for (const destination of recent) {
       const en = destination.content?.en?.reservation ?? "";
       const ja = destination.content?.ja?.reservation ?? "";
