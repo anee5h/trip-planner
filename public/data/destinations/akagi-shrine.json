@@ -3,7 +3,7 @@
   "name": "Akagi Shrine",
   "nameJa": "赤城神社",
   "aliases": ["Akagi Jinja", "Akagi Shrine at Lake Onuma"],
-  "officialWebsite": "https://www.akagijinja.jp/",
+  "officialWebsite": "https://www.maebashi-cvb.com/spot/1053",
   "officialWebsiteRequirement": "required",
   "municipalityId": "Gunma:maebashi",
   "kind": "shrine",
@@ -101,10 +101,10 @@
     "lifecycle": "approved",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.akagijinja.jp/",
-        "title": "Akagi Shrine official website",
-        "accessedAt": "2026-08-31"
+        "type": "tourism_board",
+        "url": "https://www.maebashi-cvb.com/spot/1053",
+        "title": "Akagi Shrine — www.maebashi-cvb.com (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "calculated",

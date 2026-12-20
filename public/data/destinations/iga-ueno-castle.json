@@ -49,7 +49,7 @@
     "attribution": "z tanuki, CC BY 3.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iga_Ueno_Castle,_伊賀上野城_-_panoramio_(15).jpg"
   },
-  "officialWebsite": "https://www.igaueno-castle.jp/",
+  "officialWebsite": "https://www.kankomie.or.jp/spot/3156",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Mie:iga",
@@ -101,10 +101,10 @@
     "reviewedBy": "Meguruto editorial",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.igaueno-castle.jp/",
-        "title": "Iga Ueno Castle official page",
-        "accessedAt": "2026-08-12"
+        "type": "tourism_board",
+        "url": "https://www.kankomie.or.jp/spot/3156",
+        "title": "Iga Ueno Castle — www.kankomie.or.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",

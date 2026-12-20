@@ -72,7 +72,7 @@
       "openingHours": "公園は毎日開園。博物館や歴史的建造物は別途の開館時間です。"
     }
   },
-  "officialWebsite": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+  "officialWebsite": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Asukayama_Park.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Asukayama_Park.jpg",
@@ -215,10 +215,10 @@
     "changeSummary": "KAI-560: added Asukayama Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
-        "title": "Asukayama Park official website",
-        "accessedAt": "2026-12-18"
+        "type": "government",
+        "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
+        "title": "Asukayama Park — www.city.kita.lg.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",

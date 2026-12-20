@@ -77,7 +77,7 @@
       "openingHours": "境内は昼間に毎日拝観可能。寺務所や堂宇は別途の対応時間があります。"
     }
   },
-  "officialWebsite": "https://www.tokyo-daibutsu.com/",
+  "officialWebsite": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Jyorenji_hondo.jpg/1280px-Jyorenji_hondo.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Jyorenji_hondo.jpg/1280px-Jyorenji_hondo.jpg",
@@ -210,10 +210,10 @@
     "changeSummary": "KAI-560: added Tokyo Daibutsu at Jorenji to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.tokyo-daibutsu.com/",
-        "title": "Tokyo Daibutsu at Jorenji official website",
-        "accessedAt": "2026-12-18"
+        "type": "government",
+        "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
+        "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {

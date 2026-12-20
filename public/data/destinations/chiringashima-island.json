@@ -114,9 +114,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.ibusuki.or.jp/en/spot/chiringashima/",
-        "title": "Chiringashima Island Official Website",
-        "accessedAt": "2026-08-05"
+        "url": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
+        "title": "Chiringashima Island — www.ibusuki.or.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -157,7 +157,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.ibusuki.or.jp/en/spot/chiringashima/",
+  "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
   "municipalityId": "Kagoshima:ibusuki",
   "durationMetadata": {
     "method": "model",

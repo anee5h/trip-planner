@@ -112,9 +112,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.ibusuki.or.jp/en/spot/lake-ikeda/",
-        "title": "Lake Ikeda Official Website",
-        "accessedAt": "2026-08-05"
+        "url": "https://www.ibusuki.or.jp/tourism/view/ikedalake/",
+        "title": "Lake Ikeda — www.ibusuki.or.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -155,7 +155,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.ibusuki.or.jp/en/spot/lake-ikeda/",
+  "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/ikedalake/",
   "municipalityId": "Kagoshima:ibusuki",
   "transportMetadata": {
     "method": "legacy-fallback",

@@ -112,9 +112,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://oidehita.com/archives/51821",
-        "title": "Onta Pottery Village Official Website",
-        "accessedAt": "2026-08-05"
+        "url": "https://oidehita.com/archives/304",
+        "title": "Onta Pottery Village — oidehita.com (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -171,7 +171,7 @@
       ]
     }
   },
-  "officialWebsite": "https://oidehita.com/archives/51821",
+  "officialWebsite": "https://oidehita.com/archives/304",
   "municipalityId": "Oita:hita",
   "bestSeason": "All Year (indoor)",
   "seasonMetadata": {

@@ -108,9 +108,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.ibusuki.or.jp/en/spot/saraku/",
-        "title": "Sand Bath Hall Saraku Official Website",
-        "accessedAt": "2026-08-05"
+        "url": "https://www.ibusuki-saraku.jp/ja",
+        "title": "Sand Bath Hall Saraku — www.ibusuki-saraku.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -143,7 +143,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.ibusuki.or.jp/en/spot/saraku/",
+  "officialWebsite": "https://www.ibusuki-saraku.jp/ja",
   "municipalityId": "Kagoshima:ibusuki",
   "crowdMetadata": {
     "method": "unknown",

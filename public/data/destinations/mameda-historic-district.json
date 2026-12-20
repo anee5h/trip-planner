@@ -108,9 +108,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.oidehita.com/en/spot/mameda/",
-        "title": "Mameda Historic District Official Website",
-        "accessedAt": "2026-08-05"
+        "url": "https://oidehita.com/archives/29493",
+        "title": "Mameda Historic District — oidehita.com (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -151,7 +151,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.oidehita.com/en/spot/mameda/",
+  "officialWebsite": "https://oidehita.com/archives/29493",
   "municipalityId": "Oita:hita",
   "seasonMetadata": {
     "method": "unknown",

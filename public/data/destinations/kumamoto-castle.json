@@ -106,6 +106,14 @@
           "title": "walking-model-v1; template metre value 8000 replaced by walk-share estimate (FIX_UNIT): 50% of 5h visit",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://castle.kumamoto-guide.jp/info/",
+          "title": "Kumamoto Castle — admission: ¥800 listed on page; content read 2026-12-20",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -178,9 +186,9 @@
     "basis": "The current official Kumamoto Castle viewing guide lists ordinary individual admission for high-school age and older at ¥800. Group, child, exemption, annual, and shared tickets are excluded; separate Kumamoto Museum exhibitions do not replace the castle admission.",
     "sourceUrls": [
       "https://castle.kumamoto-guide.jp/info/",
-      "https://castle.kumamoto-guide.jp/ticket/"
+      "https://castle.kumamoto-guide.jp/en/info/"
     ],
-    "checkedAt": "2026-08-29",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

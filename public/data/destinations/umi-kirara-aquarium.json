@@ -113,9 +113,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.pearlsea.jp/en/aquarium/",
-        "title": "Umi Kirara Aquarium Official Website",
-        "accessedAt": "2026-08-05"
+        "url": "https://www.umikirara.jp/en/",
+        "title": "Umi Kirara Aquarium — www.umikirara.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -164,7 +164,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.pearlsea.jp/en/aquarium/",
+  "officialWebsite": "https://www.umikirara.jp/en/",
   "municipalityId": "Nagasaki:sasebo",
   "transportMetadata": {
     "method": "legacy-fallback",

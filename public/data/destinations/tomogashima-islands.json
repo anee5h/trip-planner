@@ -23,7 +23,7 @@
     "lat": 34.2831,
     "lng": 135.0042
   },
-  "officialWebsite": "https://www.city.wakayama.wakayama.jp/kankou/tomogashima/",
+  "officialWebsite": "https://visitwakayama.jp/en/attractions/detail_577.html",
   "rating": 4.8,
   "editorial": {
     "rating": 4.8,
@@ -32,10 +32,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.city.wakayama.wakayama.jp/kankou/tomogashima/",
-        "title": "Tomogashima Islands (Laputa Island)",
-        "accessedAt": "2026-08-13"
+        "type": "tourism_board",
+        "url": "https://visitwakayama.jp/en/attractions/detail_577.html",
+        "title": "Tomogashima Islands (Laputa Island) — visitwakayama.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",

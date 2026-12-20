@@ -49,7 +49,7 @@
     "attribution": "長岡外史, CC BY-SA 3.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keep_tower_of_Okazaki_Castle.jpg"
   },
-  "officialWebsite": "https://okazakipark.com/",
+  "officialWebsite": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Aichi:okazaki",
@@ -97,10 +97,10 @@
     "reviewedBy": "Meguruto editorial",
     "sources": [
       {
-        "type": "official",
-        "url": "https://okazakipark.com/",
-        "title": "Okazaki Castle official page",
-        "accessedAt": "2026-08-12"
+        "type": "tourism_board",
+        "url": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top",
+        "title": "Okazaki Castle — okazaki-kanko.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",

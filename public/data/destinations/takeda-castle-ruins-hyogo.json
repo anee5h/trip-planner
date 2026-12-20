@@ -72,7 +72,7 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "https://www.city.asago.hyogo.jp/site/takeda-castle/",
+  "officialWebsite": "https://www.city.asago.hyogo.jp/site/takeda/",
   "businessHours": "09:00 - 17:00 (Daily)",
   "nearHubs": ["asago-city"],
   "editorial": {
@@ -82,10 +82,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.city.asago.hyogo.jp/site/takeda-castle/",
-        "title": "Takeda Castle Ruins",
-        "accessedAt": "2026-08-13"
+        "type": "government",
+        "url": "https://www.city.asago.hyogo.jp/site/takeda/",
+        "title": "Takeda Castle Ruins — www.city.asago.hyogo.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",

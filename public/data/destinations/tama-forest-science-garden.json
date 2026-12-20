@@ -97,10 +97,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
-        "url": "https://www.hkc.or.jp/eng/",
-        "title": "Hachioji City official visitor guide",
-        "accessedAt": "2026-08-02"
+        "type": "government",
+        "url": "https://www.ffpri.go.jp/tmk/en/",
+        "title": "Tama Forest Science Garden — www.ffpri.go.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-08-02",
@@ -132,7 +132,7 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "officialWebsite": "https://www.hkc.or.jp/eng/",
+  "officialWebsite": "https://www.ffpri.go.jp/tmk/en/",
   "businessHours": "09:30 - 16:00 (Last entry 15:30; opens 09:00 in April); closed Mondays (unless public holiday) and Dec 26 - Jan 6",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TAMA_FOREST_SCIENCE_GARDEN.JPG/1920px-TAMA_FOREST_SCIENCE_GARDEN.JPG",
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",

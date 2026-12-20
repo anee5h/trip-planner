@@ -49,7 +49,7 @@
     "attribution": "InvictusOU812 from USA, CC BY 2.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:N2_Shiraito_Falls_2.jpg"
   },
-  "officialWebsite": "https://www.city.fujinomiya.shizuoka.jp/",
+  "officialWebsite": "https://www.city.fujinomiya.lg.jp/1025200000/p001794.html",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Shizuoka:fujinomiya",
@@ -101,10 +101,10 @@
     "reviewedBy": "Meguruto editorial",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.city.fujinomiya.shizuoka.jp/",
-        "title": "Shiraito Falls official page",
-        "accessedAt": "2026-08-12"
+        "type": "government",
+        "url": "https://www.city.fujinomiya.lg.jp/1025200000/p001794.html",
+        "title": "Shiraito Falls — www.city.fujinomiya.lg.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-08-12",

@@ -147,6 +147,14 @@
           "title": "duration-model-v1; kind band 'garden'",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.senganen.jp/",
+          "title": "Sengan-en Garden — openingHours: 09:00–17:00 listed on page; content read 2026-12-20",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -155,8 +163,8 @@
   "openingHours": "09:00–17:00",
   "openingHoursJa": "09:00～17:00",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.senganen.jp/en/"
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.senganen.jp/"
   },
   "notesJa": "庭園越しに桜島を望む借景が見どころです。",
   "seasonMetadata": {

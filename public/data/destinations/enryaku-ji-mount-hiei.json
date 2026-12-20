@@ -22,7 +22,7 @@
     "lat": 35.0706,
     "lng": 135.8411
   },
-  "officialWebsite": "https://www.hieizan.or.jp/en/",
+  "officialWebsite": "https://www.hieizan.or.jp/",
   "rating": 4.8,
   "editorial": {
     "rating": 4.8,
@@ -32,9 +32,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.hieizan.or.jp/en/",
-        "title": "Enryaku-ji Mount Hiei Monastery",
-        "accessedAt": "2026-08-13"
+        "url": "https://www.hieizan.or.jp/",
+        "title": "Enryaku-ji Mount Hiei Monastery — www.hieizan.or.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",

@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "osaka-city"
   },
-  "officialWebsite": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+  "officialWebsite": "https://www.tennoji-park.jp/",
   "officialWebsiteRequirement": "none",
   "categories": ["Nature", "History"],
   "tags": ["Nature", "History", "Osaka City"],
@@ -97,9 +97,9 @@
       },
       {
         "type": "official",
-        "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
-        "title": "Tennoji Park official website",
-        "accessedAt": "2026-07-29"
+        "url": "https://www.tennoji-park.jp/",
+        "title": "Tennoji Park — www.tennoji-park.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",

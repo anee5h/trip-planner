@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "kyoto-city"
   },
-  "officialWebsite": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
+  "officialWebsite": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Kyoto City"],
@@ -96,10 +96,10 @@
         "accessedAt": "2026-07-29"
       },
       {
-        "type": "official",
-        "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
-        "title": "Kyoto Imperial Palace official website",
-        "accessedAt": "2026-07-29"
+        "type": "government",
+        "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
+        "title": "Kyoto Imperial Palace — kyoto-gosho.kunaicho.go.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",

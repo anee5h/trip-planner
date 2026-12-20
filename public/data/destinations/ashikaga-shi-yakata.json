@@ -50,7 +50,7 @@
     "attribution": "Yoshio Kohara, CC BY 3.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banna-ji_Temple_-_panoramio.jpg"
   },
-  "officialWebsite": "https://www.ashikaga-bannaji.org/",
+  "officialWebsite": "https://www.ashikaga-kankou.jp/spot/bannaji",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Tochigi:ashikaga",
@@ -105,10 +105,10 @@
     "reviewedBy": "Meguruto editorial",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.ashikaga-bannaji.org/",
-        "title": "Ashikaga-shi Yakata (Banna-ji) official page",
-        "accessedAt": "2026-08-12"
+        "type": "tourism_board",
+        "url": "https://www.ashikaga-kankou.jp/spot/bannaji",
+        "title": "Ashikaga-shi Yakata (Banna-ji) — www.ashikaga-kankou.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",

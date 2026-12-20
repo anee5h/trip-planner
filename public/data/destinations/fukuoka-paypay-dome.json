@@ -111,9 +111,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://e-zo.jp/",
-        "title": "Fukuoka PayPay Dome & BOSS E-ZO Official Website",
-        "accessedAt": "2026-08-04"
+        "url": "https://e-zofukuoka.com/",
+        "title": "Mizuho PayPay Dome Fukuoka & BOSS E-ZO — e-zofukuoka.com (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -170,7 +170,7 @@
       ]
     }
   },
-  "officialWebsite": "https://e-zo.jp/",
+  "officialWebsite": "https://e-zofukuoka.com/",
   "municipalityId": "Fukuoka:fukuoka",
   "openingHours": "Event times vary (Tours 10:00–17:00)",
   "openingHoursJa": "イベントにより異なる（ツアーは10:00～17:00）",

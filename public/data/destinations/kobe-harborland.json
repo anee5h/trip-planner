@@ -24,7 +24,7 @@
   "relationships": {
     "parentDestinationId": "kobe-city"
   },
-  "officialWebsite": "https://www.harborland.co.jp/en/",
+  "officialWebsite": "https://harborland.co.jp/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Kobe City"],

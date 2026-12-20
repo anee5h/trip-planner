@@ -31,7 +31,7 @@
   "relationships": {
     "parentDestinationId": "kawasaki-city"
   },
-  "officialWebsite": "https://www.city.kawasaki.jp/shisetsu/category/30-11-0-0-0-0-0-0-0-0.html",
+  "officialWebsite": "https://kawasaki-todoroki-park.co.jp/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Kawasaki City"],
@@ -108,9 +108,9 @@
       },
       {
         "type": "official",
-        "url": "https://www.city.kawasaki.jp/shisetsu/category/30-11-0-0-0-0-0-0-0-0.html",
-        "title": "Todoroki Ryokuchi official website",
-        "accessedAt": "2026-07-29"
+        "url": "https://kawasaki-todoroki-park.co.jp/",
+        "title": "Todoroki Ryokuchi — kawasaki-todoroki-park.co.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-08-02",

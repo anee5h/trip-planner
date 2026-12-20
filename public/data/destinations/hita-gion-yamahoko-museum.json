@@ -118,9 +118,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.oidehita.com/en/spot/yamahoko/",
-        "title": "Hita Gion Yamahoko Museum Official Website",
-        "accessedAt": "2026-08-05"
+        "url": "https://oidehita.com/archives/365",
+        "title": "Hita Gion Yamahoko Museum — oidehita.com (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -161,7 +161,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.oidehita.com/en/spot/yamahoko/",
+  "officialWebsite": "https://oidehita.com/archives/365",
   "municipalityId": "Oita:hita",
   "durationMetadata": {
     "method": "model",

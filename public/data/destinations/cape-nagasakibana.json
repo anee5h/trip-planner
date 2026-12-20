@@ -112,9 +112,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.ibusuki.or.jp/en/spot/nagasakibana/",
-        "title": "Cape Nagasakibana Official Website",
-        "accessedAt": "2026-08-05"
+        "url": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/",
+        "title": "Cape Nagasakibana — www.ibusuki.or.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -155,7 +155,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.ibusuki.or.jp/en/spot/nagasakibana/",
+  "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/",
   "municipalityId": "Kagoshima:ibusuki",
   "transportMetadata": {
     "method": "legacy-fallback",

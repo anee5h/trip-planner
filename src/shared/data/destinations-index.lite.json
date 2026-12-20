@@ -7703,7 +7703,7 @@
       "lat": 43.063944444444445,
       "lng": 141.348
     },
-    "officialWebsite": "http://www.pref.hokkaido.lg.jp/sm/sum/sk/akarenga.htm",
+    "officialWebsite": "https://www.hokkaido-redbrick.jp/en/",
     "officialWebsiteRequirement": "optional",
     "status": "beta",
     "seasonMetadata": {
@@ -10103,7 +10103,7 @@
       "lat": 35.4339,
       "lng": 136.7821
     },
-    "officialWebsite": "https://www.city.gifu.lg.jp/kanko/gifucastle/",
+    "officialWebsite": "https://www.gifucvb.or.jp/sightseeing/gifu-castle.php",
     "status": "verified",
     "season": {
       "spring": 7,
@@ -19257,7 +19257,7 @@
       "lat": 36.5645,
       "lng": 136.6592
     },
-    "officialWebsite": "https://www.pref.ishikawa.jp/kanko/castle/",
+    "officialWebsite": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/",
     "status": "verified",
     "season": {
       "spring": 10,
@@ -22799,7 +22799,7 @@
       "lat": 34.67905556,
       "lng": 135.18180556
     },
-    "officialWebsite": "https://www.harborland.co.jp/en/",
+    "officialWebsite": "https://harborland.co.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -24406,9 +24406,9 @@
       "basis": "The current official Kumamoto Castle viewing guide lists ordinary individual admission for high-school age and older at ¥800. Group, child, exemption, annual, and shared tickets are excluded; separate Kumamoto Museum exhibitions do not replace the castle admission.",
       "sourceUrls": [
         "https://castle.kumamoto-guide.jp/info/",
-        "https://castle.kumamoto-guide.jp/ticket/"
+        "https://castle.kumamoto-guide.jp/en/info/"
       ],
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -25544,7 +25544,7 @@
       "lat": 35.025278,
       "lng": 135.762222
     },
-    "officialWebsite": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
+    "officialWebsite": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -26198,7 +26198,7 @@
       "lat": 39.723,
       "lng": 140.6589
     },
-    "officialWebsite": "https://www.tazawako.org/",
+    "officialWebsite": "https://tazawako-kakunodate.com/spots/6000/",
     "status": "beta",
     "season": {
       "spring": 8,
@@ -29975,7 +29975,7 @@
       "lat": 34.4116,
       "lng": 131.0617
     },
-    "officialWebsite": "https://nanavi.jp/sightseeing/motonosumijinja/",
+    "officialWebsite": "https://nanavi.jp/sightseeing/motonosumiinarijinja/",
     "status": "beta",
     "seasonMetadata": {
       "method": "unknown",
@@ -36286,7 +36286,7 @@
       "lat": 36.3115,
       "lng": 140.5732
     },
-    "officialWebsite": "https://oarai-mt.jp/",
+    "officialWebsite": "https://www.oarai-info.jp/spot/postid_3127/",
     "status": "published",
     "season": {
       "spring": 8,
@@ -41721,7 +41721,7 @@
       "lat": 35.7208,
       "lng": 140.2185
     },
-    "officialWebsite": "https://www.city.sakura.lg.jp/soshiki/sakuranooshiro/",
+    "officialWebsite": "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html",
     "status": "published",
     "season": {
       "spring": 10,
@@ -45146,7 +45146,7 @@
       "lat": 40.4688,
       "lng": 140.1264
     },
-    "officialWebsite": "https://www.pref.aomori.lg.jp/soshiki/kankyo/kankyo/shirakami.html",
+    "officialWebsite": "https://www.env.go.jp/nature/isan/worldheritage/english/shirakami.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -47669,7 +47669,7 @@
       "lat": 35.3005,
       "lng": 134.8294
     },
-    "officialWebsite": "https://www.city.asago.hyogo.jp/site/takeda-castle/",
+    "officialWebsite": "https://www.city.asago.hyogo.jp/site/takeda/",
     "status": "published",
     "season": {
       "spring": 8,
@@ -48471,7 +48471,7 @@
       "lat": 34.6562,
       "lng": 135.431
     },
-    "officialWebsite": "http://www.senyo.co.jp/tempozan/",
+    "officialWebsite": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -48685,7 +48685,7 @@
       "lat": 34.65,
       "lng": 135.51
     },
-    "officialWebsite": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+    "officialWebsite": "https://www.tennoji-park.jp/",
     "officialWebsiteRequirement": "none",
     "status": "published",
     "seasonMetadata": {
@@ -49230,7 +49230,7 @@
       "lat": 35.5861,
       "lng": 139.65
     },
-    "officialWebsite": "https://www.city.kawasaki.jp/shisetsu/category/30-11-0-0-0-0-0-0-0-0.html",
+    "officialWebsite": "https://kawasaki-todoroki-park.co.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -51712,7 +51712,7 @@
       "lat": 35.64416666666666,
       "lng": 139.7836111111111
     },
-    "officialWebsite": "https://www.shijou.metro.tokyo.lg.jp/toyosu/",
+    "officialWebsite": "https://www.toyosu-market.or.jp/en/",
     "officialWebsiteRequirement": "none",
     "status": "published",
     "seasonMetadata": {
@@ -55335,12 +55335,9 @@
         "reason": "temporarily_closed"
       },
       "scope": "general_entry",
-      "basis": "The current official Sky Garden notice states that the 69th-floor observation deck is temporarily closed because of the Landmark Tower large-scale repair work and that reopening is planned for 2028 or later, with details still undecided. The official facility and guide/PDF paths were checked, but no currently sellable ordinary adult admission product exists; pre-closure prices are historical and are not restored. Paid, free, and variable states are inappropriate while the canonical observation deck is closed and no reopening price is defined; N/A is inappropriate because this is a defined admission attraction, not an open area or hub. Hidden from recommendations (recommendationEligible: false) while closed.",
-      "sourceUrls": [
-        "https://yokohama-landmark.jp/skygarden/",
-        "https://yokohama-landmark.jp/skygarden/skygarden_news/detail.php?id=62613"
-      ],
-      "checkedAt": "2026-08-29",
+      "basis": "The official Sky Garden page (yokohama-landmark.jp/skygarden/) states that the 69th-floor observation deck is temporarily closed because of the Landmark Tower large-scale repair work and that reopening is planned for 2028 or later, with details still undecided. The official facility and guide/PDF paths were checked, but no currently sellable ordinary adult admission product exists; pre-closure prices are historical and are not restored. Paid, free, and variable states are inappropriate while the canonical observation deck is closed and no reopening price is defined; N/A is inappropriate because this is a defined admission attraction, not an open area or hub. Hidden from recommendations (recommendationEligible: false) while closed.",
+      "sourceUrls": ["https://yokohama-landmark.jp/skygarden/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -58834,7 +58831,7 @@
       "lat": 35.7205,
       "lng": 139.7141
     },
-    "officialWebsite": "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html",
+    "officialWebsite": "https://www.homyoji.or.jp/kishimojin/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -58955,7 +58952,7 @@
       "lat": 35.7355,
       "lng": 139.7364
     },
-    "officialWebsite": "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html",
+    "officialWebsite": "https://sugamo.or.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "seasonMetadata": {
@@ -59641,7 +59638,7 @@
       "lat": 35.6252,
       "lng": 139.2436
     },
-    "officialWebsite": "https://www.hkc.or.jp/eng/",
+    "officialWebsite": "https://www.hkc.or.jp/en/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "seasonMetadata": {
@@ -59752,7 +59749,7 @@
       "lat": 35.6255,
       "lng": 139.2508
     },
-    "officialWebsite": "https://www.hkc.or.jp/eng/",
+    "officialWebsite": "https://www.takaosan.or.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -59875,7 +59872,7 @@
       "lat": 35.6321,
       "lng": 139.2691
     },
-    "officialWebsite": "https://www.hkc.or.jp/eng/",
+    "officialWebsite": "https://www.takao599museum.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -59998,7 +59995,7 @@
       "lat": 35.6453,
       "lng": 139.2786
     },
-    "officialWebsite": "https://www.hkc.or.jp/eng/",
+    "officialWebsite": "https://www.ffpri.go.jp/tmk/en/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "seasonMetadata": {
@@ -62440,7 +62437,7 @@
       "lat": 34.6934,
       "lng": 135.505
     },
-    "officialWebsite": "https://osaka-chuokokaido.jp/english/",
+    "officialWebsite": "https://osaka-chuokokaido.com/en",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -62672,7 +62669,7 @@
       "lat": 34.3993,
       "lng": 132.4665
     },
-    "officialWebsite": "https://shukkeien.jp/en/",
+    "officialWebsite": "https://shukkeien.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "beta",
     "seasonMetadata": {
@@ -63792,7 +63789,7 @@
       "lat": 34.8364,
       "lng": 134.6892
     },
-    "officialWebsite": "https://www.himeji-machishin.jp/kokoen/",
+    "officialWebsite": "https://www.himeji-machishin.jp/ryokka/kokoen/en/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -64540,7 +64537,7 @@
       "lat": 35.0706,
       "lng": 135.8411
     },
-    "officialWebsite": "https://www.hieizan.or.jp/en/",
+    "officialWebsite": "https://www.hieizan.or.jp/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -64636,7 +64633,7 @@
       "lat": 35.1097,
       "lng": 135.9189
     },
-    "officialWebsite": "https://www.biwako-visitors.jp/spot/detail/109/",
+    "officialWebsite": "https://www.biwako-visitors.jp/spot/detail/91/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -65474,7 +65471,7 @@
       "lat": 34.5086,
       "lng": 136.7886
     },
-    "officialWebsite": "https://www.isekanko.jp/spot/1283/",
+    "officialWebsite": "https://futamiokitamajinja.or.jp/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -65678,7 +65675,7 @@
       "lat": 34.1814,
       "lng": 135.1764
     },
-    "officialWebsite": "https://www.wakayamakanko.com/spot/detail.php?id=38",
+    "officialWebsite": "https://www.wakayama-kanko.or.jp/spots/detail_53.html",
     "status": "published",
     "season": {
       "spring": 7,
@@ -66454,7 +66451,7 @@
       "lat": 35.0381,
       "lng": 135.8458
     },
-    "officialWebsite": "https://www.hieizan-way.com/",
+    "officialWebsite": "https://hieizan-way.com/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -66737,7 +66734,7 @@
       "lat": 34.2831,
       "lng": 135.0042
     },
-    "officialWebsite": "https://www.city.wakayama.wakayama.jp/kankou/tomogashima/",
+    "officialWebsite": "https://visitwakayama.jp/en/attractions/detail_577.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -72017,7 +72014,7 @@
       "lat": 33.5903,
       "lng": 130.3701
     },
-    "officialWebsite": "https://e-zo.jp/",
+    "officialWebsite": "https://e-zofukuoka.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73046,7 +73043,7 @@
       "lat": 33.1608,
       "lng": 129.6819
     },
-    "officialWebsite": "https://www.pearlsea.jp/en/aquarium/",
+    "officialWebsite": "https://www.umikirara.jp/en/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73446,7 +73443,7 @@
       "lat": 31.2358,
       "lng": 130.6433
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/saraku/",
+    "officialWebsite": "https://www.ibusuki-saraku.jp/ja",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73554,7 +73551,7 @@
       "lat": 31.2386,
       "lng": 130.5708
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/lake-ikeda/",
+    "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/ikedalake/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73657,7 +73654,7 @@
       "lat": 31.2117,
       "lng": 130.5933
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/chiringashima/",
+    "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73761,7 +73758,7 @@
       "lat": 31.2183,
       "lng": 130.5731
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/nagasakibana/",
+    "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73864,7 +73861,7 @@
       "lat": 31.1806,
       "lng": 130.5283
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/mount-kaimon/",
+    "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/kaimondake/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -74060,7 +74057,7 @@
       "lat": 31.6291,
       "lng": 131.3503
     },
-    "officialWebsite": "https://www.kankou-nichinan.jp/en/spot/obi/",
+    "officialWebsite": "https://www.kankou-nichinan.jp/tourisms/375/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -74174,7 +74171,7 @@
       "lat": 31.6492,
       "lng": 131.4661
     },
-    "officialWebsite": "https://www.kankou-nichinan.jp/en/spot/udo-jingu/",
+    "officialWebsite": "https://www.kankou-nichinan.jp/tourisms/209/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -74475,7 +74472,7 @@
       "lat": 33.3214,
       "lng": 130.9358
     },
-    "officialWebsite": "https://www.oidehita.com/en/spot/mameda/",
+    "officialWebsite": "https://oidehita.com/archives/29493",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -74578,7 +74575,7 @@
       "lat": 33.3228,
       "lng": 130.9381
     },
-    "officialWebsite": "https://www.oidehita.com/en/spot/kangien/",
+    "officialWebsite": "https://www.city.hita.oita.jp/site/kangien/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -74681,7 +74678,7 @@
       "lat": 33.3231,
       "lng": 130.9367
     },
-    "officialWebsite": "https://www.oidehita.com/en/spot/yamahoko/",
+    "officialWebsite": "https://oidehita.com/archives/365",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -74787,7 +74784,7 @@
       "lat": 33.4072,
       "lng": 130.9328
     },
-    "officialWebsite": "https://oidehita.com/archives/51821",
+    "officialWebsite": "https://oidehita.com/archives/304",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -87238,7 +87235,7 @@
       "lat": 35.6321,
       "lng": 136.6089
     },
-    "officialWebsite": "https://www.city.motosu.lg.jp/category/1-4-1-0-0.html",
+    "officialWebsite": "https://www.city.motosu.lg.jp/0000000256.html",
     "status": "published",
     "season": {
       "spring": 10,
@@ -88439,7 +88436,7 @@
       "lat": 36.3375,
       "lng": 139.4522
     },
-    "officialWebsite": "https://www.ashikaga-bannaji.org/",
+    "officialWebsite": "https://www.ashikaga-kankou.jp/spot/bannaji",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -90127,7 +90124,7 @@
       "lat": 34.9564,
       "lng": 137.1589
     },
-    "officialWebsite": "https://okazakipark.com/",
+    "officialWebsite": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top",
     "status": "published",
     "season": {
       "spring": 10,
@@ -90346,7 +90343,7 @@
       "lat": 34.7701,
       "lng": 136.1271
     },
-    "officialWebsite": "https://www.igaueno-castle.jp/",
+    "officialWebsite": "https://www.kankomie.or.jp/spot/3156",
     "status": "published",
     "season": {
       "spring": 6,
@@ -91283,7 +91280,7 @@
       "lat": 34.4294,
       "lng": 135.8268
     },
-    "officialWebsite": "https://sightseeing.takatori.info/",
+    "officialWebsite": "https://sightseeing2.takatori.info/takatorijyou-d/",
     "status": "published",
     "season": {
       "spring": 6,
@@ -92343,7 +92340,7 @@
       "lat": 34.0633,
       "lng": 133.0068
     },
-    "officialWebsite": "https://museum.city.imabari.ehime.jp/",
+    "officialWebsite": "https://www.city.imabari.ehime.jp/museum/imabarijo/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -97975,7 +97972,7 @@
       "lat": 38.15,
       "lng": 140.45
     },
-    "officialWebsite": "https://www.pref.miyagi.jp/soshiki/sizenhogo/zao.html",
+    "officialWebsite": "https://www.pref.miyagi.jp/soshiki/sizenhogo/kouen-top.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -98677,7 +98674,7 @@
       "lat": 35.63,
       "lng": 139.25
     },
-    "officialWebsite": "https://www.kankyo.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html",
+    "officialWebsite": "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -100115,7 +100112,7 @@
       "lat": 35,
       "lng": 136.4
     },
-    "officialWebsite": "https://www.kankomie.or.jp/special/nationalpark/index.html",
+    "officialWebsite": "https://www.kankomie.or.jp/special/nationalpark/suzuka/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -100215,7 +100212,7 @@
       "lat": 34.62,
       "lng": 136.13
     },
-    "officialWebsite": "https://www.kankomie.or.jp/special/nationalpark/index.html",
+    "officialWebsite": "https://www.kankomie.or.jp/special/nationalpark/murou/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -101007,7 +101004,7 @@
       "lat": 34.21,
       "lng": 135.58
     },
-    "officialWebsite": "https://www.pref.wakayama.lg.jp/prefg/032000/032500/shizen/park/koyaryujin.html",
+    "officialWebsite": "https://www.pref.wakayama.lg.jp/prefg/032600/nature/park/koyaryujin.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -105035,7 +105032,7 @@
       "lat": 35.31,
       "lng": 138.589
     },
-    "officialWebsite": "https://www.city.fujinomiya.shizuoka.jp/",
+    "officialWebsite": "https://www.city.fujinomiya.lg.jp/1025200000/p001794.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -112754,10 +112751,7 @@
       },
       "scope": "general_entry",
       "basis": "FREE_ENTRY: Suganuma Gassho village: free to enter village (Gokayama tourism official); museums ¥300 combined (no admission fee)",
-      "sourceUrls": [
-        "https://gokayama-info.jp/en/archives/1270",
-        "http://gokayama-info.jp/en/archives/3510"
-      ],
+      "sourceUrls": ["https://gokayama-info.jp/en/archives/1270"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -113962,7 +113956,7 @@
       "lat": 33.7322978,
       "lng": 135.9836823
     },
-    "officialWebsite": "https://www.shinguu.jp/en/spots/detail/A0001",
+    "officialWebsite": "https://kumanohayatama.jp/",
     "officialWebsiteRequirement": "required",
     "status": "verified",
     "season": {
@@ -117238,7 +117232,7 @@
       "lat": 36.2307236,
       "lng": 138.140291
     },
-    "officialWebsite": "https://www.utsukushi2034.jp/",
+    "officialWebsite": "https://visitmatsumoto.com/spot/detail_1034.html",
     "officialWebsiteRequirement": "required",
     "status": "verified",
     "seasonMetadata": {
@@ -119135,7 +119129,7 @@
       "lat": 36.5439,
       "lng": 139.1838
     },
-    "officialWebsite": "https://www.akagijinja.jp/",
+    "officialWebsite": "https://www.maebashi-cvb.com/spot/1053",
     "officialWebsiteRequirement": "required",
     "status": "verified",
     "seasonMetadata": {
@@ -144349,7 +144343,7 @@
       "lat": 35.75056,
       "lng": 139.73889
     },
-    "officialWebsite": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+    "officialWebsite": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
@@ -145090,7 +145084,7 @@
       "lat": 35.78180556,
       "lng": 139.64411111
     },
-    "officialWebsite": "https://www.tokyo-daibutsu.com/",
+    "officialWebsite": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {

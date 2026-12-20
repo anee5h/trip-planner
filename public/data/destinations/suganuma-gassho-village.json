@@ -282,10 +282,7 @@
     },
     "scope": "general_entry",
     "basis": "FREE_ENTRY: Suganuma Gassho village: free to enter village (Gokayama tourism official); museums ¥300 combined (no admission fee)",
-    "sourceUrls": [
-      "https://gokayama-info.jp/en/archives/1270",
-      "http://gokayama-info.jp/en/archives/3510"
-    ],
+    "sourceUrls": ["https://gokayama-info.jp/en/archives/1270"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

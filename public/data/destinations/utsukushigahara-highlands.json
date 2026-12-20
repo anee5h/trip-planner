@@ -3,7 +3,7 @@
   "name": "Utsukushigahara Highlands",
   "nameJa": "美ヶ原高原",
   "aliases": ["Utsukushigahara", "Utsukushigahara Plateau"],
-  "officialWebsite": "https://www.utsukushi2034.jp/",
+  "officialWebsite": "https://visitmatsumoto.com/spot/detail_1034.html",
   "officialWebsiteRequirement": "required",
   "municipalityId": "Nagano:ueda",
   "kind": "mountain",
@@ -101,10 +101,10 @@
     "lifecycle": "approved",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.utsukushi2034.jp/",
-        "title": "Utsukushigahara Tourism Association",
-        "accessedAt": "2026-08-31"
+        "type": "tourism_board",
+        "url": "https://visitmatsumoto.com/spot/detail_1034.html",
+        "title": "Utsukushigahara Highlands — visitmatsumoto.com (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "calculated",

@@ -22,7 +22,7 @@
     "lat": 35.1097,
     "lng": 135.9189
   },
-  "officialWebsite": "https://www.biwako-visitors.jp/spot/detail/109/",
+  "officialWebsite": "https://www.biwako-visitors.jp/spot/detail/91/",
   "rating": 4.6,
   "editorial": {
     "rating": 4.6,
@@ -31,10 +31,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.biwako-visitors.jp/spot/detail/109/",
-        "title": "Ukimido Mangetsu-ji Floating Temple",
-        "accessedAt": "2026-08-13"
+        "type": "tourism_board",
+        "url": "https://www.biwako-visitors.jp/spot/detail/91/",
+        "title": "Ukimido Mangetsu-ji Floating Temple — www.biwako-visitors.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",

@@ -97,10 +97,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
-        "url": "https://www.hkc.or.jp/eng/",
-        "title": "Hachioji City official visitor guide",
-        "accessedAt": "2026-08-02"
+        "type": "official",
+        "url": "https://www.hkc.or.jp/en/",
+        "title": "Mount Takao — www.hkc.or.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-08-02",
@@ -132,7 +132,7 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "officialWebsite": "https://www.hkc.or.jp/eng/",
+  "officialWebsite": "https://www.hkc.or.jp/en/",
   "businessHours": "Open access",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Takao-san_hike_during_winter.jpg/1920px-Takao-san_hike_during_winter.jpg",
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",

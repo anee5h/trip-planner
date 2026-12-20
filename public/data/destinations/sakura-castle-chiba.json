@@ -86,16 +86,16 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "https://www.city.sakura.lg.jp/soshiki/sakuranooshiro/",
+  "officialWebsite": "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html",
   "businessHours": "Park grounds open; castle museum 09:00-16:30 (closed year-end)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.city.sakura.lg.jp/soshiki/sakuranooshiro/",
-        "title": "Sakura Castle Park & Ruins official website",
-        "accessedAt": "2026-08-02"
+        "type": "government",
+        "url": "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html",
+        "title": "Sakura Castle Park & Ruins — www.city.sakura.lg.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",

@@ -22,7 +22,7 @@
     "lat": 35.0381,
     "lng": 135.8458
   },
-  "officialWebsite": "https://www.hieizan-way.com/",
+  "officialWebsite": "https://hieizan-way.com/",
   "rating": 4.7,
   "editorial": {
     "rating": 4.7,
@@ -32,9 +32,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.hieizan-way.com/",
-        "title": "Mount Hiei Driveway & Yumemi Observatory",
-        "accessedAt": "2026-08-13"
+        "url": "https://hieizan-way.com/",
+        "title": "Mount Hiei Driveway & Yumemi Observatory — hieizan-way.com (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",

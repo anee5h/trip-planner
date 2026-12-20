@@ -62,7 +62,7 @@
     "attribution": "Alpsdake, CC BY-SA 4.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Usuzumi_zakura.jpg"
   },
-  "officialWebsite": "https://www.city.motosu.lg.jp/category/1-4-1-0-0.html",
+  "officialWebsite": "https://www.city.motosu.lg.jp/0000000256.html",
   "businessHours": "Open access (park)",
   "openingHoursJa": "淡墨公園内、自由に見学できます。",
   "municipalityId": "Gifu:motosu",
@@ -103,10 +103,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.city.motosu.lg.jp/category/1-4-1-0-0.html",
-        "title": "Motosu City official page: Neodani Usuzumi-zakura",
-        "accessedAt": "2026-08-12"
+        "type": "government",
+        "url": "https://www.city.motosu.lg.jp/0000000256.html",
+        "title": "Usuzumi-zakura (Neodani Usuzumi Cherry) — www.city.motosu.lg.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",

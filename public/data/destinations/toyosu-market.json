@@ -35,7 +35,7 @@
   "relationships": {
     "parentDestinationId": "koto-city"
   },
-  "officialWebsite": "https://www.shijou.metro.tokyo.lg.jp/toyosu/",
+  "officialWebsite": "https://www.toyosu-market.or.jp/en/",
   "officialWebsiteRequirement": "none",
   "categories": ["Food"],
   "tags": ["Food", "Koto City"],
@@ -109,9 +109,9 @@
       },
       {
         "type": "official",
-        "url": "https://www.shijou.metro.tokyo.lg.jp/toyosu/",
-        "title": "Toyosu Market official website",
-        "accessedAt": "2026-07-29"
+        "url": "https://www.toyosu-market.or.jp/en/",
+        "title": "Toyosu Market — www.toyosu-market.or.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-08-02",

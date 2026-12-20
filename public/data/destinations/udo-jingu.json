@@ -111,10 +111,10 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.kankou-nichinan.jp/en/spot/udo-jingu/",
-        "title": "Udo Jingu Official Website",
-        "accessedAt": "2026-08-05"
+        "type": "tourism_board",
+        "url": "https://www.kankou-nichinan.jp/tourisms/209/",
+        "title": "Udo Jingu — www.kankou-nichinan.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -155,7 +155,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.kankou-nichinan.jp/en/spot/udo-jingu/",
+  "officialWebsite": "https://www.kankou-nichinan.jp/tourisms/209/",
   "municipalityId": "Miyazaki:nichinan",
   "transportMetadata": {
     "method": "legacy-fallback",

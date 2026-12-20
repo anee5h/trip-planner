@@ -53,7 +53,7 @@
     "attribution": "Reggaeman, CC BY-SA 3.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imabari_Castle_01.JPG"
   },
-  "officialWebsite": "https://museum.city.imabari.ehime.jp/",
+  "officialWebsite": "https://www.city.imabari.ehime.jp/museum/imabarijo/",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Ehime:imabari",
@@ -105,10 +105,10 @@
     "reviewedBy": "Meguruto editorial",
     "sources": [
       {
-        "type": "official",
-        "url": "https://museum.city.imabari.ehime.jp/",
-        "title": "Imabari Castle official page",
-        "accessedAt": "2026-08-12"
+        "type": "government",
+        "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/",
+        "title": "Imabari Castle — www.city.imabari.ehime.jp (link reachable; content not verified)",
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",
