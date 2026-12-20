@@ -344717,7 +344717,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "9746238cdfb7cc73f24d0aa2c0f25e62be54c6aa34f04190f99476608a138212",
-      "afterCanonicalSha256": "1aed03a86f8227491356cbda497b542d77e80c46023e010bdae1543f697bdb12",
+      "afterCanonicalSha256": "db696caebd29356ca72dbafaf6bae0fd984cb1a7e2d0a06fbbf4b5a72f840901",
       "records": [
         {
           "id": "akagi-shrine",
@@ -344767,13 +344767,6 @@
                   "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
                   "accessedAt": "2026-08-31"
                 }
-              ],
-              "beforeParentKeys": ["lifecycle", "sources", "fieldSources"],
-              "afterParentKeys": [
-                "lifecycle",
-                "sources",
-                "fieldSources",
-                "checkedAt"
               ]
             },
             {
@@ -344859,13 +344852,6 @@
                   "accessedAt": "2026-08-31"
                 }
               ]
-            },
-            {
-              "path": ["editorial", "checkedAt"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": "2026-12-20"
             }
           ]
         },
@@ -348615,13 +348601,6 @@
                   "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
                   "accessedAt": "2026-08-31"
                 }
-              ],
-              "beforeParentKeys": ["lifecycle", "sources", "fieldSources"],
-              "afterParentKeys": [
-                "lifecycle",
-                "sources",
-                "fieldSources",
-                "checkedAt"
               ]
             },
             {
@@ -348707,13 +348686,6 @@
                   "accessedAt": "2026-08-31"
                 }
               ]
-            },
-            {
-              "path": ["editorial", "checkedAt"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": "2026-12-20"
             }
           ]
         },
