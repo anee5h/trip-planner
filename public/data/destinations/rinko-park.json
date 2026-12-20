@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Rinko Park before planning a visit.",
   "notesJa": "臨港パークの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Nearest lot is Pacifico Yokohama Rinko Park Parking (P2) and Minato Mirai Public Parking (P1).",
+  "parkingJa": "最寄りはパシフィコ横浜の臨港パーク駐車場（P2）およびみなとみらい公共駐車場（P1）。",
+  "openingHours": "Open 24 hours (public waterfront park).",
+  "openingHoursJa": "終日開放（公共公園）。",
   "content": {
     "en": {
       "name": "Rinko Park",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Rinko Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for park entry.",
+      "parking": "Nearest lot is Pacifico Yokohama Rinko Park Parking (P2) and Minato Mirai Public Parking (P1).",
+      "openingHours": "Open 24 hours (public waterfront park)."
     },
     "ja": {
       "name": "臨港パーク",
@@ -61,12 +61,12 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "臨港パークの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "入園の予約不要。",
+      "parking": "最寄りはパシフィコ横浜の臨港パーク駐車場（P2）およびみなとみらい公共駐車場（P1）。",
+      "openingHours": "終日開放（公共公園）。"
     }
   },
-  "officialWebsite": "https://www.pacifico.co.jp/english/floorguide/outdoor/tabid/513/Default.aspx",
+  "officialWebsite": "https://www.pacifico.co.jp/outdoor/rinko-park",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Rinkoh_Park_01.jpg/1280px-Rinkoh_Park_01.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Rinkoh_Park_01.jpg/1280px-Rinkoh_Park_01.jpg",
@@ -132,16 +132,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Open waterfront public park managed by Pacifico Yokohama; no admission ticket. Official page: https://www.pacifico.co.jp/outdoor/rinko-park.",
+    "sourceUrls": [
+      "https://www.pacifico.co.jp/outdoor/rinko-park",
+      "https://www.pacifico.co.jp/access/parking"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +165,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Rinko Park in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +180,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E8%87%A8%E6%B8%AF%E3%83%91%E3%83%BC%E3%82%AF",
         "title": "Japanese Wikipedia: 臨港パーク",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.pacifico.co.jp/outdoor/rinko-park",
+        "title": "Rinko Park official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.pacifico.co.jp/access/parking",
+        "title": "Rinko Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +240,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.pacifico.co.jp/english/floorguide/outdoor/tabid/513/Default.aspx",
-          "title": "Rinko Park official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.pacifico.co.jp/outdoor/rinko-park",
+          "title": "Rinko Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +266,20 @@
           "title": "Japanese Wikipedia: 臨港パーク",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.pacifico.co.jp/outdoor/rinko-park",
+          "title": "Rinko Park official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.pacifico.co.jp/access/parking",
+          "title": "Rinko Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +294,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.pacifico.co.jp/outdoor/rinko-park"
+  },
+  "reservation": "Not required for park entry.",
+  "reservationJa": "入園の予約不要。"
 }

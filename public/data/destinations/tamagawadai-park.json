@@ -34,10 +34,8 @@
   ],
   "notes": "It contains a number of cherry blossom trees . It is also well known for its large number of hydrangea trees.",
   "notesJa": "多摩川台公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHours": "Open park grounds; gated areas open 9:00–17:00 (Jan–Feb, Oct–Dec), 9:00–18:00 (Mar, Sep), 9:00–19:00 (Apr–Aug); closed nights & year-end/New Year. Tumulus Exhibition Room: 9:00–16:30 (last entry 16:00), closed Mon (open if holiday) & Dec 29–Jan 3",
+  "openingHoursJa": "公園一部エリア開閉時間：9:00～17:00（1・2・10～12月）、9:00～18:00（3・9月）、9:00～19:00（4～8月）。夜間・年末年始閉鎖。古墳展示室は9:00～16:30（入室16:00まで）、月曜（祝日は開室）・12/29～1/3休館",
   "content": {
     "en": {
       "name": "Tamagawadai Park",
@@ -48,9 +46,7 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "It contains a number of cherry blossom trees . It is also well known for its large number of hydrangea trees.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "openingHours": "Open park grounds; gated areas open 9:00–17:00 (Jan–Feb, Oct–Dec), 9:00–18:00 (Mar, Sep), 9:00–19:00 (Apr–Aug); closed nights & year-end/New Year. Tumulus Exhibition Room: 9:00–16:30 (last entry 16:00), closed Mon (open if holiday) & Dec 29–Jan 3"
     },
     "ja": {
       "name": "多摩川台公園",
@@ -61,9 +57,7 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "多摩川台公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "openingHours": "公園一部エリア開閉時間：9:00～17:00（1・2・10～12月）、9:00～18:00（3・9月）、9:00～19:00（4～8月）。夜間・年末年始閉鎖。古墳展示室は9:00～16:30（入室16:00まで）、月曜（祝日は開室）・12/29～1/3休館"
     }
   },
   "officialWebsite": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html",
@@ -132,16 +126,18 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Ota City park page lists open public park grounds with seasonal gate hours and no admission fee or ticket gate.",
+    "sourceUrls": [
+      "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Tamagawadai Park in Setagaya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -250,8 +246,8 @@
         {
           "type": "official",
           "url": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html",
-          "title": "Tamagawadai Park official website",
-          "accessedAt": "2026-12-19"
+          "title": "Tamagawadai Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +283,14 @@
           "title": "English Wikipedia: Tamagawadai Park",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html",
+          "title": "Tamagawadai Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +305,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html"
   }
 }

@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ojima Komatsugawa Park before planning a visit.",
   "notesJa": "大島小松川公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid lot (97 spaces incl. 2 accessible; overflow lot available), open 24h. Cars: ¥400 first 1 hr, ¥200 per 30 min after (max ¥1,600 per 12 hrs, repeating). Buses: ¥1,000 first 1 hr, ¥500 per 30 min after (advance reservation required).",
+  "parkingJa": "有料（97台・障害者用2台含む、臨時駐車場あり）、24時間営業。普通車: 1時間まで400円、以降30分毎200円（入庫後12時間最大1,600円・繰り返し適用）。バス: 1時間まで1,000円、以降30分毎500円（大型バスは要予約）。",
+  "openingHours": "Open 24 hours (grounds); service center and sports facilities operate on separate schedules.",
+  "openingHoursJa": "常時開園（サービスセンター・各施設は年末年始休業）",
   "content": {
     "en": {
       "name": "Ojima Komatsugawa Park",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ojima Komatsugawa Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "No reservation required for general park entry. Advance reservation required for large bus parking.",
+      "parking": "Paid lot (97 spaces incl. 2 accessible; overflow lot available), open 24h. Cars: ¥400 first 1 hr, ¥200 per 30 min after (max ¥1,600 per 12 hrs, repeating). Buses: ¥1,000 first 1 hr, ¥500 per 30 min after (advance reservation required).",
+      "openingHours": "Open 24 hours (grounds); service center and sports facilities operate on separate schedules."
     },
     "ja": {
       "name": "大島小松川公園",
@@ -61,12 +61,12 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "大島小松川公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般入園は予約不要。大型バスの駐車利用は要予約。",
+      "parking": "有料（97台・障害者用2台含む、臨時駐車場あり）、24時間営業。普通車: 1時間まで400円、以降30分毎200円（入庫後12時間最大1,600円・繰り返し適用）。バス: 1時間まで1,000円、以降30分毎500円（大型バスは要予約）。",
+      "openingHours": "常時開園（サービスセンター・各施設は年末年始休業）"
     }
   },
-  "officialWebsite": "https://tokyo-eastpark.com/ohjima/",
+  "officialWebsite": "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ojima_komatsugawa_park_2009.JPG/1280px-Ojima_komatsugawa_park_2009.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ojima_komatsugawa_park_2009.JPG/1280px-Ojima_komatsugawa_park_2009.JPG",
@@ -132,16 +132,18 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Tokyo Metropolitan Park Association page states 「入園料 無料（一部有料施設あり）」 (free entry to the open park, with optional paid facilities such as sports fields and parking).",
+    "sourceUrls": [
+      "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +164,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Ojima Komatsugawa Park in Edogawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +185,12 @@
         "url": "https://en.wikipedia.org/wiki/%C5%8Cjima_Komatsugawa_Park",
         "title": "English Wikipedia: Ōjima Komatsugawa Park",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html",
+        "title": "Ojima Komatsugawa Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +257,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://tokyo-eastpark.com/ohjima/",
-          "title": "Ojima Komatsugawa Park official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html",
+          "title": "Ojima Komatsugawa Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +295,14 @@
           "title": "English Wikipedia: Ōjima Komatsugawa Park",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html",
+          "title": "Ojima Komatsugawa Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +317,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html"
+  },
+  "reservation": "No reservation required for general park entry. Advance reservation required for large bus parking.",
+  "reservationJa": "一般入園は予約不要。大型バスの駐車利用は要予約。"
 }

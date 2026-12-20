@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yokohama Bay Side Marina before planning a visit.",
   "notesJa": "横浜ベイサイドマリーナの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Marina lots (No. 1 multi-story, No. 2, East House front): ¥1,000/day. Center House front is temporary loading/drop-off only.",
+  "parkingJa": "第1駐車場（立体）・第2駐車場・イーストハウス前駐車場：1,000円/日。センターハウス前駐車場は荷降ろし等の一時駐車のみ。",
+  "openingHours": "Open marina grounds; marina office and visitor facilities 09:00–17:00 (09:00–18:00 Jul–Aug weekends/holidays; individual facility hours vary).",
+  "openingHoursJa": "マリーナ散策自由（管理事務所・各施設は9:00〜17:00、7〜8月土日祝は18:00まで。施設により異なる）。",
   "content": {
     "en": {
       "name": "Yokohama Bay Side Marina",
@@ -47,9 +47,9 @@
         "Check the official website for access and facilities"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yokohama Bay Side Marina before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "No reservation required to walk the marina grounds (boat rentals and visitor berths by prior arrangement).",
+      "parking": "Marina lots (No. 1 multi-story, No. 2, East House front): ¥1,000/day. Center House front is temporary loading/drop-off only.",
+      "openingHours": "Open marina grounds; marina office and visitor facilities 09:00–17:00 (09:00–18:00 Jul–Aug weekends/holidays; individual facility hours vary)."
     },
     "ja": {
       "name": "横浜ベイサイドマリーナ",
@@ -60,12 +60,12 @@
         "公式サイトでアクセス・施設を確認"
       ],
       "notes": "横浜ベイサイドマリーナの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "場内散策は予約不要（レンタル・ビジターバース等は事前申込制）。",
+      "parking": "第1駐車場（立体）・第2駐車場・イーストハウス前駐車場：1,000円/日。センターハウス前駐車場は荷降ろし等の一時駐車のみ。",
+      "openingHours": "マリーナ散策自由（管理事務所・各施設は9:00〜17:00、7〜8月土日祝は18:00まで。施設により異なる）。"
     }
   },
-  "officialWebsite": "http://www.ybmarina.com/",
+  "officialWebsite": "https://www.ybmarina.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yokohama_Bay_Side_Marina_01.JPG/1280px-Yokohama_Bay_Side_Marina_01.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Yokohama_Bay_Side_Marina_01.JPG/1280px-Yokohama_Bay_Side_Marina_01.JPG",
@@ -131,16 +131,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Open marina waterfront area with no general admission ticket; boat rentals, mini cruises, visitor berths, and adjacent outlet shopping incur separate fees. Official site: https://www.ybmarina.com/marina/.",
+    "sourceUrls": [
+      "https://www.ybmarina.com/marina/",
+      "https://www.ybmarina.com/marina/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +164,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Yokohama Bay Side Marina in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +179,24 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A",
         "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ybmarina.com/",
+        "title": "Yokohama Bay Side Marina official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ybmarina.com/marina/",
+        "title": "Yokohama Bay Side Marina official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ybmarina.com/marina/access/",
+        "title": "Yokohama Bay Side Marina official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +245,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.ybmarina.com/",
-          "title": "Yokohama Bay Side Marina official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.ybmarina.com/marina/",
+          "title": "Yokohama Bay Side Marina official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +271,20 @@
           "title": "Japanese Wikipedia: 横浜ベイサイドマリーナ",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.ybmarina.com/marina/",
+          "title": "Yokohama Bay Side Marina official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.ybmarina.com/marina/access/",
+          "title": "Yokohama Bay Side Marina official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +299,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.ybmarina.com/marina/"
+  },
+  "reservation": "No reservation required to walk the marina grounds (boat rentals and visitor berths by prior arrangement).",
+  "reservationJa": "場内散策は予約不要（レンタル・ビジターバース等は事前申込制）。"
 }

@@ -147239,7 +147239,7 @@
       "lat": 35.6252,
       "lng": 139.6619
     },
-    "officialWebsite": "https://www.tef.or.jp/kopgp/",
+    "officialWebsite": "https://www.tokyo-park.or.jp/park/komazawa-olympic/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -147273,16 +147273,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Tokyo Metropolitan Park Association page states 入園料 無料（一部有料施設あり） (park grounds are open access and free; optional sports facilities are paid).",
+      "sourceUrls": [
+        "https://www.tokyo-park.or.jp/park/komazawa-olympic/index.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -147296,7 +147298,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (grounds); service center and sports facilities operate on separate schedules.",
     "relationships": {
       "parentDestinationId": "setagaya-city",
       "nearbyDestinationIds": [
@@ -147348,7 +147350,7 @@
       "lat": 35.66222222,
       "lng": 139.61138889
     },
-    "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index007.html",
+    "officialWebsite": "https://www.tokyo-park.or.jp/park/rokakoshun-en/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -147382,16 +147384,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Official Tokyo Metropolitan Park Association page states 入園料 無料（集会場は有料） (park grounds and memorial area are free; rental meeting room is paid).",
+      "sourceUrls": ["https://www.tokyo-park.or.jp/park/rokakoshun-en/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -147405,7 +147407,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–16:30 (Koshun-en garden); Tokutomi Roka former residence & memorial hall 09:00–16:00 (closed year-end/New Year).",
     "relationships": {
       "parentDestinationId": "setagaya-city",
       "nearbyDestinationIds": [
@@ -147491,16 +147493,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "exhibition_dependent_pricing",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Setagaya Literary Museum outline page lists Collection Exhibition adult ¥220 (revised Oct 1, 2025), while Special Exhibitions (企画展) vary by exhibition (企画内容によって観覧料が異なります).",
+      "sourceUrls": ["https://www.setabun.or.jp/outline/index.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -147514,7 +147516,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00–18:00 (last admission & museum shop 17:30); closed Mondays (or next weekday if holiday), Dec 29–Jan 3, and exhibition changeover periods",
     "relationships": {
       "parentDestinationId": "setagaya-city",
       "nearbyDestinationIds": [
@@ -147600,16 +147602,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Ota City park page lists open public park grounds with seasonal gate hours and no admission fee or ticket gate.",
+      "sourceUrls": [
+        "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -147623,7 +147627,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open park grounds; gated areas open 9:00–17:00 (Jan–Feb, Oct–Dec), 9:00–18:00 (Mar, Sep), 9:00–19:00 (Apr–Aug); closed nights & year-end/New Year. Tumulus Exhibition Room: 9:00–16:30 (last entry 16:00), closed Mon (open if holiday) & Dec 29–Jan 3",
     "relationships": {
       "parentDestinationId": "setagaya-city",
       "nearbyDestinationIds": [
@@ -147708,16 +147712,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Setagaya Hachimangu Shrine website shows open shrine grounds with no admission fee; goshuin and amulets are optional paid items (¥500).",
+      "sourceUrls": ["https://80000.or.jp/", "https://80000.or.jp/access.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -147731,7 +147735,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Shrine grounds open for worship; amulet/goshuin counter (juyosho) 9:30–16:00 (may vary during autumn festival and New Year); phone inquiries 9:00–17:00",
     "relationships": {
       "parentDestinationId": "setagaya-city",
       "nearbyDestinationIds": [
@@ -147783,7 +147787,7 @@
       "lat": 35.73711,
       "lng": 139.63611
     },
-    "officialWebsite": "https://www.neribun.or.jp/eng/museum.html",
+    "officialWebsite": "https://www.neribun.or.jp/museum.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -147817,16 +147821,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "exhibition_dependent_pricing",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Nerima Art Museum page confirms museum is currently open (holding exhibition 2026-10-31 to 2026-12-27) and admission depends on the exhibition (some exhibitions are free, others ticketed at the counter).",
+      "sourceUrls": [
+        "https://www.neribun.or.jp/museum.html",
+        "https://www.neribun.or.jp/event/museum.cgi"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -147840,7 +147847,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00–18:00 (last admission 17:30); closed Mondays (or next weekday if holiday), Dec 29–Jan 3, and exhibition preparation periods. NOTE: Currently OPEN (rebuilding/demolition deferred).",
     "relationships": {
       "parentDestinationId": "nerima-city",
       "nearbyDestinationIds": [
@@ -147925,16 +147932,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Historic castle ruins site (Tokyo Metropolitan Historic Site) situated inside open-access Shakujii Park; official park page states 入園料 無料（一部有料施設あり）.",
+      "sourceUrls": [
+        "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b007.html",
+        "https://www.tokyo-park.or.jp/park/shakujii/index.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -147948,7 +147958,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (ruins inside Tokyo Metropolitan Shakujii Park; park service center has separate hours).",
     "relationships": {
       "parentDestinationId": "nerima-city",
       "nearbyDestinationIds": [
@@ -148034,16 +148044,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Open municipal park managed by Nerima City with optional paid boat rental (adults ¥200/30 min, ¥400/60 min).",
+      "sourceUrls": [
+        "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/kunai/omonakoen/musashiseki.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -148057,7 +148069,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (grounds); seasonal boat rental operates 09:30–16:30 on operating days.",
     "relationships": {
       "parentDestinationId": "nerima-city",
       "nearbyDestinationIds": [
@@ -148077,6 +148089,7 @@
     "role": "poi",
     "importance": "standard",
     "placeType": "destination",
+    "recommendationEligible": false,
     "municipalityId": "Tokyo:ota",
     "aliases": ["大田区立郷土博物館"],
     "prefecture": "Tokyo",
@@ -148145,14 +148158,18 @@
     "admission": {
       "state": "unavailable",
       "provenance": "none",
-      "reasonCode": "source_missing",
+      "reasonCode": "temporarily_closed",
       "cost": {
         "kind": "unavailable",
-        "reason": "source_missing"
+        "reason": "temporarily_closed"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Ota City page states museum is closed for lighting renovation from Nov 30, 2026 to Mar 31, 2027 (planned). When open, permanent exhibition admission is free (入館は無料です).",
+      "sourceUrls": [
+        "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
+        "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/R8_kyoudohakubutsukan_annai.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -148166,7 +148183,7 @@
       "rainFriendly": 6,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "TEMPORARILY CLOSED Nov 30, 2026–Mar 31, 2027 (planned) for lighting renovation. Usual hours: 9:00–17:00; closed Mondays (open if holiday), Dec 29–Jan 3, exhibition changeovers",
     "relationships": {
       "parentDestinationId": "ota-city",
       "nearbyDestinationIds": [
@@ -148186,6 +148203,7 @@
     "role": "poi",
     "importance": "standard",
     "placeType": "destination",
+    "recommendationEligible": false,
     "municipalityId": "Tokyo:ota",
     "aliases": ["大森貝塚"],
     "prefecture": "Tokyo",
@@ -148253,14 +148271,18 @@
     "admission": {
       "state": "unavailable",
       "provenance": "none",
-      "reasonCode": "source_missing",
+      "reasonCode": "temporarily_closed",
       "cost": {
         "kind": "unavailable",
-        "reason": "source_missing"
+        "reason": "temporarily_closed"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Shinagawa City Historical Museum page states Omori Shell Mounds Site Garden is closed for major renovation from Nov 5, 2026 to end of March 2027 (planned).",
+      "sourceUrls": [
+        "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+        "https://shinagawa-kanko.or.jp/spot/oomorikaizuka/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -148274,7 +148296,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "TEMPORARILY CLOSED Nov 5, 2026–end of Mar 2027 (planned) for major renovation. Usual hours: 9:00–18:00 (Jul–Aug), 9:00–16:00 (Nov–Feb), 9:00–17:00 (other months)",
     "relationships": {
       "parentDestinationId": "ota-city",
       "nearbyDestinationIds": [
@@ -148360,16 +148382,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 100,
+        "max": 100
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Ota City park page lists 入園料 大人（16歳以上65歳未満）100円 (child 6–15 ¥20; free for under 6, 65+, and qualifying disability/care certificate holders).",
+      "sourceUrls": [
+        "https://www.city.ota.tokyo.jp/shisetsu/park/ikegamibaien.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -148383,7 +148408,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–16:30 (last entry 16:00); closed Mondays except Feb & Mar (or next weekday if holiday) and Dec 29–Jan 3. Open daily in Feb & Mar.",
     "relationships": {
       "parentDestinationId": "ota-city",
       "nearbyDestinationIds": [
@@ -148435,7 +148460,7 @@
       "lat": 35.69241667,
       "lng": 139.84688889
     },
-    "officialWebsite": "https://tokyo-eastpark.com/ohjima/",
+    "officialWebsite": "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -148469,16 +148494,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Tokyo Metropolitan Park Association page states 「入園料 無料（一部有料施設あり）」 (free entry to the open park, with optional paid facilities such as sports fields and parking).",
+      "sourceUrls": [
+        "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -148492,7 +148519,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (grounds); service center and sports facilities operate on separate schedules.",
     "relationships": {
       "parentDestinationId": "edogawa-city",
       "nearbyDestinationIds": [
@@ -148544,7 +148571,7 @@
       "lat": 35.71586111,
       "lng": 139.89908333
     },
-    "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index025.html",
+    "officialWebsite": "https://www.tokyo-park.or.jp/park/shinozaki/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -148578,16 +148605,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Tokyo Metropolitan Park Association page states 「入園料 無料（一部有料施設あり）」 (free entry to the open park, with optional paid facilities and parking).",
+      "sourceUrls": ["https://www.tokyo-park.or.jp/park/shinozaki/index.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -148601,7 +148628,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (grounds); service center and sports facilities operate on separate schedules.",
     "relationships": {
       "parentDestinationId": "edogawa-city",
       "nearbyDestinationIds": [
@@ -148653,7 +148680,7 @@
       "lat": 35.6734062,
       "lng": 139.8771539
     },
-    "officialWebsite": "https://www.city.edogawa.tokyo.jp/",
+    "officialWebsite": "https://www.city.edogawa.tokyo.jp/e066/kuseijoho/gaiyo/shisetsuguide/bunya/koendobutsuen/shinkawasenbonzakura/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -148687,16 +148714,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Edogawa City page describes Shinkawa Senbonzakura as a 3 km public riverside promenade lined with cherry trees (no admission product).",
+      "sourceUrls": [
+        "https://www.city.edogawa.tokyo.jp/e066/kuseijoho/gaiyo/shisetsuguide/bunya/koendobutsuen/shinkawasenbonzakura/index.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -148710,7 +148739,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open public riverside promenade (always accessible; adjacent Shinkawa Sakurakan has separate facility hours)",
     "relationships": {
       "parentDestinationId": "edogawa-city",
       "nearbyDestinationIds": [
@@ -148762,7 +148791,7 @@
       "lat": 35.78452778,
       "lng": 139.84161111
     },
-    "officialWebsite": "https://www.city.adachi.tokyo.jp/hakubutsukan/index.html",
+    "officialWebsite": "https://www.city.adachi.tokyo.jp/hakubutsukan/shisetsu/toshokan/019.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -148796,16 +148825,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 200,
+        "max": 200
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Adachi City Local History Museum guide page states 「一般200円（高校生以上）」 (free for junior high and under, age 70+, disability cardholders + 1 caregiver, and on 2nd/3rd Saturdays and select holidays).",
+      "sourceUrls": [
+        "https://www.city.adachi.tokyo.jp/hakubutsukan/shisetsu/toshokan/019.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -148819,7 +148851,7 @@
       "rainFriendly": 6,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–17:00 (last entry 16:30). Closed Mondays (or next weekday if Mon is a holiday), Dec 29–Jan 3, and exhibition-change/disinfection days.",
     "relationships": {
       "parentDestinationId": "adachi-city",
       "nearbyDestinationIds": [
@@ -148870,7 +148902,7 @@
       "lat": 35.73944444,
       "lng": 139.7975
     },
-    "officialWebsite": "https://www.city.adachi.tokyo.jp/",
+    "officialWebsite": "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -148904,16 +148936,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Arakawa City tourism page describes Senju Ohashi as a historic public road bridge over the Sumida River (no admission product).",
+      "sourceUrls": [
+        "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -148927,7 +148961,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open public bridge (accessible 24 hours)",
     "relationships": {
       "parentDestinationId": "adachi-city",
       "nearbyDestinationIds": [
@@ -148979,7 +149013,7 @@
       "lat": 35.77588,
       "lng": 139.83108
     },
-    "officialWebsite": "https://www.city.adachi.tokyo.jp/t-iji/shisetsu/koen/010.html",
+    "officialWebsite": "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -149013,16 +149047,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "general_entry",
+      "basis": "FREE_ENTRY: Official Adachi City Shobunuma Park page explicitly states 「入園料：無料」.",
+      "sourceUrls": [
+        "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -149036,7 +149073,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours",
     "relationships": {
       "parentDestinationId": "adachi-city",
       "nearbyDestinationIds": [
@@ -149088,7 +149125,7 @@
       "lat": 35.7855,
       "lng": 139.64322222
     },
-    "officialWebsite": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/",
+    "officialWebsite": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/annai/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -149122,16 +149159,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: Official Itabashi City Historical Museum visitor guide page explicitly states 「入館料 入館無料」.",
+      "sourceUrls": [
+        "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/annai/index.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -149145,7 +149185,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30–17:00 (last entry 16:30). Closed Mondays (or next weekday if Mon is a holiday), year-end/New Year (Dec 28–Jan 4 for 2026–2027), and maintenance/exhibition-change days.",
     "relationships": {
       "parentDestinationId": "itabashi-city",
       "nearbyDestinationIds": [
@@ -149197,7 +149237,7 @@
       "lat": 35.78491667,
       "lng": 139.6565
     },
-    "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index005.html",
+    "officialWebsite": "https://www.tokyo-park.or.jp/park/akatsuka/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -149231,16 +149271,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Tokyo Metropolitan Park Association page states 「入園料 無料（一部有料施設あり）」 (free entry to the open park, with optional paid facilities and parking).",
+      "sourceUrls": ["https://www.tokyo-park.or.jp/park/akatsuka/index.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -149254,7 +149294,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (grounds); park service center and sports facilities have separate hours.",
     "relationships": {
       "parentDestinationId": "itabashi-city",
       "nearbyDestinationIds": [
@@ -149306,7 +149346,7 @@
       "lat": 35.68591667,
       "lng": 139.64541667
     },
-    "officialWebsite": "https://www.city.suginami.tokyo.jp/histmus/",
+    "officialWebsite": "https://www.city.suginami.tokyo.jp/histmus/2123.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -149340,16 +149380,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 100,
+        "max": 100
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Suginami City Local History Museum page states 「観覧料 100円」（中学生以下無料、障害者手帳提示者・付き添い無料、20名以上団体80円）.",
+      "sourceUrls": ["https://www.city.suginami.tokyo.jp/histmus/2123.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -149363,7 +149404,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–17:00. Closed Mondays, 3rd Thursday of each month (open if a holiday, closed next weekday), and Dec 28–Jan 4.",
     "relationships": {
       "parentDestinationId": "suginami-city",
       "nearbyDestinationIds": [
@@ -149415,7 +149456,7 @@
       "lat": 35.41694444,
       "lng": 139.65888889
     },
-    "officialWebsite": "https://www.sankeien.or.jp/",
+    "officialWebsite": "https://www.sankeien.or.jp/price-service/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -149449,16 +149490,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 900,
+        "max": 900
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Sankeien Garden price-service page states 「個人 大人（高校生以上） 900円」（2023年10月1日からの料金; 小中学生200円）.",
+      "sourceUrls": ["https://www.sankeien.or.jp/price-service/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -149472,7 +149514,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–17:00 (last entry 16:30). Closed Dec 26–31. Hours may change for events.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -149524,7 +149566,7 @@
       "lat": 35.45711667,
       "lng": 139.63067222
     },
-    "officialWebsite": "https://yokohama.art.museum/",
+    "officialWebsite": "https://yokohama.art.museum/visit/info/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -149558,16 +149600,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "exhibition_dependent_pricing",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Yokohama Museum of Art visit info page states 「観覧料 展覧会ごとに異なります」. As of 2026-12-20, no special exhibition is open; the current collection exhibition (2026-08-01 to 2027-02-11, reopened after Nov 24–Dec 10 gallery closure) is ¥500 adults, and the Jiyu Area (Grand Gallery) is free.",
+      "sourceUrls": [
+        "https://yokohama.art.museum/visit/info/",
+        "https://yokohama.art.museum/exhibition/202608_collection/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -149581,7 +149626,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00–18:00 (last entry 17:30). Closed Thursdays and year-end/New Year (2026-12-29 to 2027-01-03). Reopened after renovation; hours may vary by exhibition.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -149666,16 +149711,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Osanbashi FAQ (https://osanbashi.jp/faq) states there is no admission fee for the terminal or rooftop deck; parking, shops, and some events carry separate charges.",
+      "sourceUrls": ["https://osanbashi.jp/faq"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -149689,7 +149734,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Rooftop deck (Whale's Back): Open 24 hours; 2F lobby: 9:00–21:30 (shops and restaurants vary by tenant).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -149775,16 +149820,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "City of Yokohama official park page lists Yokohama Park as a public comprehensive park with open grounds (no general admission product).",
+      "sourceUrls": [
+        "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen012.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -149798,7 +149845,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Public park (open access).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -149884,16 +149931,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "City of Yokohama official park page describes Harbor View Park as a 24-hour open public scenic park containing separately operated cultural facilities.",
+      "sourceUrls": [
+        "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/kouen007.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -149907,7 +149956,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (France-yama area gated at night: Apr–Sep 6:00–19:00, Oct–Nov & Feb–Mar 7:00–18:00, Dec–Jan 7:00–17:00).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -149992,16 +150041,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Public shopping street with independent stores; no single admission product applies.",
+      "sourceUrls": [
+        "https://www.motomachi.or.jp/",
+        "https://www.motomachi.or.jp/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150015,7 +150067,7 @@
       "rainFriendly": 6,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open street; individual store hours vary. Pedestrian-only zone: Sat, Sun & holidays 12:00–18:00 (11:00–18:00 during Charming Sale).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -150066,7 +150118,7 @@
       "lat": 35.43763889,
       "lng": 139.65072222
     },
-    "officialWebsite": "http://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
+    "officialWebsite": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -150100,16 +150152,20 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: Yokohama Yamate Seiyoukan official FAQ (https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/faq.php) explicitly states admission is free (入館は無料です。).",
+      "sourceUrls": [
+        "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/about/outline.php",
+        "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/faq.php"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150123,7 +150179,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30–17:00. Closed: 2nd Wednesday of each month (next day if national holiday), Dec 29–Jan 3.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -150209,16 +150265,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 300,
+        "max": 300
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official visitor guide (https://www.shiden.yokohama/access/) lists adult (high school and above) general admission as ¥300.",
+      "sourceUrls": ["https://www.shiden.yokohama/access/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150232,7 +150289,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Weekdays 10:00–16:00 (last entry 15:30); Sat, Sun, holidays & summer break 9:30–17:00 (last entry 16:30). Closed: Wed & Thu (open if holiday, no substitute closure), Dec 29–Jan 3; open daily during Yokohama municipal elementary school spring/summer/winter breaks.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -150284,7 +150341,7 @@
       "lat": 35.550086,
       "lng": 139.578179
     },
-    "officialWebsite": "https://www.rekihaku.city.yokohama.jp/",
+    "officialWebsite": "https://rekihaku.yokohama-history.org/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -150318,16 +150375,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 400,
+        "max": 400
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official visitor info page (https://rekihaku.yokohama-history.org/visit/info/) lists permanent exhibition adult general admission as ¥400 (special/temporary exhibitions priced separately; Otsuka-Saikachido Ruins Park is free).",
+      "sourceUrls": ["https://rekihaku.yokohama-history.org/visit/info/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150341,7 +150399,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–17:00 (ticket sales end 16:30); closed Mondays (next weekday if holiday) and year-end/New Year.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -150427,16 +150485,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Memorial park grounds are open access; boarding Sail Training Ship Nippon Maru requires a ticket (¥400 adult, or ¥800 combined with Yokohama Port Museum per https://www.nippon-maru.or.jp/userguide/).",
+      "sourceUrls": ["https://www.nippon-maru.or.jp/userguide/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150450,7 +150508,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Park grounds open daily; Sail Training Ship Nippon Maru interior 10:00–17:00 (last entry 16:30; closed Mondays, Dec 28–Jan 4, and maintenance Jan 28–Mar 1, 2027).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -150536,16 +150594,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 500,
+        "max": 500
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official visitor guide (https://www.nippon-maru.or.jp/userguide/) lists adult general admission to Yokohama Port Museum (incl. Ryohei Yanagihara Art Museum) as ¥500 (combined ticket with Nippon Maru is ¥800).",
+      "sourceUrls": ["https://www.nippon-maru.or.jp/userguide/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150559,7 +150618,7 @@
       "rainFriendly": 8,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00–17:00 (last entry 16:30; opens 9:30 on sail-spreading days). Closed: Mondays (next weekday if holiday), Dec 28, 2026–Jan 4, 2027, maintenance Jan 28–Feb 4, 2027.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -150645,16 +150704,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 2200,
+        "max": 2800
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official ticket/hours page (https://www.yokohama-anpanman.jp/guide/) lists 2F–3F museum admission (ages 1+) as ¥2,200–¥2,800 (tax incl., date-variable; 1F area is free to enter).",
+      "sourceUrls": ["https://www.yokohama-anpanman.jp/guide/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150668,7 +150729,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Hours vary by date per the official calendar (last entry to 2F–3F museum 16:00). Closed: Dec 31, 2026–Jan 2, 2027 (plus occasional maintenance closures).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -150720,7 +150781,7 @@
       "lat": 35.455861,
       "lng": 139.629889
     },
-    "officialWebsite": "https://www.mhi.com/expertise/museum/minatomirai",
+    "officialWebsite": "https://www.mhi.com/jp/company/overview/museum/minatomirai",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -150754,16 +150815,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 500,
+        "max": 500
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official opening info page (https://www.mhi.com/jp/company/overview/museum/minatomirai/about_museum/opening_day.html) lists adult general admission as ¥500 (cash only).",
+      "sourceUrls": [
+        "https://www.mhi.com/jp/company/overview/museum/minatomirai/about_museum/opening_day.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150777,7 +150841,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Weekdays 10:00–15:00 (last entry 14:30); Sat, Sun & holidays 10:00–16:00 (last entry 15:30). Closed: Tue & Wed (next weekday if holiday), New Year holidays & designated closure days.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -150862,16 +150926,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/welcome.php states 料金 無料 (free admission). Note: scheduled to close for renovation from Jan 7, 2027 (open as of 2026-12-20).",
+      "sourceUrls": [
+        "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/welcome.php"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150885,7 +150952,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 3
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30-16:30 (last entry 16:00). Closed Mondays (following day if Monday is a national holiday) and Dec 29-Jan 1. Scheduled to close for renovation starting Jan 7, 2027 (until 2029).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -150970,16 +151037,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Open Shinto shrine grounds with free general worship; no general admission ticket (optional prayers/charms are separate). Official site: https://www.iseyama.jp/gokitou/.",
+      "sourceUrls": ["https://www.iseyama.jp/gokitou/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -150993,7 +151060,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "General worship: 9:00-17:00. Prayer reception: 9:00-16:30. Open daily.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -151045,7 +151112,7 @@
       "lat": 35.34394444,
       "lng": 139.62869444
     },
-    "officialWebsite": "https://www.pen-kanagawa.ed.jp/kanazawabunko/kanazawa.htm",
+    "officialWebsite": "https://www.pen-kanagawa.ed.jp/kanazawabunko/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -151079,16 +151146,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "exhibition_dependent_pricing",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "https://www.pen-kanagawa.ed.jp/kanazawabunko/riyouannai/riyouannai.html states 常設展料金はございません (no permanent exhibition fee); feature exhibitions are ¥250 for ages 20+ (¥150 group of 20+) and special exhibition fees vary by exhibition.",
+      "sourceUrls": [
+        "https://www.pen-kanagawa.ed.jp/kanazawabunko/riyouannai/riyouannai.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -151102,7 +151171,7 @@
       "rainFriendly": 8,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00-16:30 (last entry 16:00). Closed Mondays (open on national holidays), the day after a national holiday (open Sat/Sun), Dec 28-Jan 4, and exhibition changeovers or maintenance.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -151188,16 +151257,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Public municipal park with free entry; parking and reservation-only BBQ/camping facilities incur separate fees. Official site: https://sancho-yokohamaueki.com/.",
+      "sourceUrls": [
+        "https://sancho-yokohamaueki.com/",
+        "https://sancho-yokohamaueki.com/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -151211,7 +151283,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open daily (public park). Management office & rest house: 9:00-17:00 (excluding New Year's).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -151297,16 +151369,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 400,
+        "max": 400
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "https://www.doll-museum.jp/guide lists permanent exhibition adult (high school and older) individual admission おとな（高校生以上）個人 400円 (group 350円; seniors 65+ ¥50 off). Special exhibitions require a separate fee.",
+      "sourceUrls": ["https://www.doll-museum.jp/guide"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -151320,7 +151393,7 @@
       "rainFriendly": 8,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30-17:00 (last entry 16:30). Shop 10:00-17:00; cafe 11:00-19:00. Closed Mondays (next day if Monday is a national holiday) and New Year's.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -151372,7 +151445,7 @@
       "lat": 35.44916667,
       "lng": 139.64244444
     },
-    "officialWebsite": "https://www.customs.go.jp/yokohama/",
+    "officialWebsite": "https://www.customs.go.jp/yokohama/museum/tenjishitsu.htm",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -151406,16 +151479,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: https://www.customs.go.jp/yokohama/museum/tenjishitsu.htm states 入場料 無料 (free admission).",
+      "sourceUrls": [
+        "https://www.customs.go.jp/yokohama/museum/tenjishitsu.htm"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -151429,7 +151505,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00-16:00. Closed Dec 29-Jan 3 and facility inspection days (next scheduled: Jan 7, 2027).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -151480,7 +151556,7 @@
       "lat": 35.447648,
       "lng": 139.641359
     },
-    "officialWebsite": "https://www.city.yokohama.lg.jp/naka/madoguchi-shisetsu/riyoshisetsu/kaikokinenkaikan/",
+    "officialWebsite": "https://www.kaikokinenkaikan.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -151514,16 +151590,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: public historic hall operated by Yokohama City with free general interior viewing (room rentals are billed separately). Official site: https://www.kaikokinenkaikan.com/guide/.",
+      "sourceUrls": ["https://www.kaikokinenkaikan.com/guide/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -151537,7 +151614,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Facility: 9:00-22:00 (reception until 21:00). Closed 2nd Wednesday of each month (following day if holiday) and Dec 29-Jan 3.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -151588,7 +151665,7 @@
       "lat": 35.4529248,
       "lng": 139.6347003
     },
-    "officialWebsite": "https://www.city.yokohama.lg.jp/",
+    "officialWebsite": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/zentai/kisyamiti.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -151622,16 +151699,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Public waterfront promenade along the former Yokohama Rinko railway line; no admission ticket. Official city page: https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/zentai/kisyamiti.html.",
+      "sourceUrls": [
+        "https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/zentai/kisyamiti.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -151645,7 +151724,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (public waterfront promenade).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -151697,7 +151776,7 @@
       "lat": 35.46102778,
       "lng": 139.63738889
     },
-    "officialWebsite": "https://www.pacifico.co.jp/english/floorguide/outdoor/tabid/513/Default.aspx",
+    "officialWebsite": "https://www.pacifico.co.jp/outdoor/rinko-park",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -151731,16 +151810,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Open waterfront public park managed by Pacifico Yokohama; no admission ticket. Official page: https://www.pacifico.co.jp/outdoor/rinko-park.",
+      "sourceUrls": [
+        "https://www.pacifico.co.jp/outdoor/rinko-park",
+        "https://www.pacifico.co.jp/access/parking"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -151754,7 +151836,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (public waterfront park).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -151805,7 +151887,7 @@
       "lat": 35.454378,
       "lng": 139.673907
     },
-    "officialWebsite": "https://www.shutoko.jp/fun/lightup/baybridge/",
+    "officialWebsite": "https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/kengaku/sw201905.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -151839,16 +151921,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Yokohama City official page https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/kengaku/sw201905.html states Skywalk 入館料 無料 (free entry). The bridge roadway itself is a toll expressway.",
+      "sourceUrls": [
+        "https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/kengaku/sw201905.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -151862,7 +151946,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Skywalk: Sat, Sun & national holidays 11:00-18:00 (last entry 17:30); closed Dec 29-Jan 3 and in severe weather. Roof repair work on non-open weekdays from Nov 2026 may partially obscure some views.",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [
@@ -151913,7 +151997,7 @@
       "lat": 35.38027778,
       "lng": 139.64777778
     },
-    "officialWebsite": "http://www.ybmarina.com/",
+    "officialWebsite": "https://www.ybmarina.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -151947,16 +152031,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Open marina waterfront area with no general admission ticket; boat rentals, mini cruises, visitor berths, and adjacent outlet shopping incur separate fees. Official site: https://www.ybmarina.com/marina/.",
+      "sourceUrls": [
+        "https://www.ybmarina.com/marina/",
+        "https://www.ybmarina.com/marina/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -151970,7 +152057,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open marina grounds; marina office and visitor facilities 09:00–17:00 (09:00–18:00 Jul–Aug weekends/holidays; individual facility hours vary).",
     "relationships": {
       "parentDestinationId": "yokohama-city",
       "nearbyDestinationIds": [

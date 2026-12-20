@@ -1244,12 +1244,6 @@ for (const [ticket, id, name, description] of [
   ],
   [
     "KAI-562",
-    "omori-shell-mounds",
-    "Omori Shell Mounds",
-    /Omori Shell Mounds is a historic site in Ota City/,
-  ],
-  [
-    "KAI-562",
     "shinkawa-senbonzakura",
     "Shinkawa Senbonzakura",
     /Shinkawa Senbonzakura is a public park in Edogawa City/,
@@ -1495,3 +1489,13 @@ for (const [ticket, id, name, description] of [
     },
   );
 }
+
+test("KAI-562 Omori Shell Mounds stays out of search during renovation", async ({
+  page,
+}) => {
+  await page.goto("/destinations?q=Omori");
+  await expect(page.locator("main input").first()).toHaveValue("Omori");
+  await expect(
+    page.locator('main a[href="/destinations/omori-shell-mounds"]'),
+  ).toHaveCount(0);
+});

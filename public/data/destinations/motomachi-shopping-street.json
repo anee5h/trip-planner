@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Motomachi Shopping Street before planning a visit.",
   "notesJa": "元町商店街の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "7 affiliated nearby paid parking lots (6 open 24 hours; China Parking 9:00–23:00). Motomachi SS Association parking vouchers accepted at participating stores.",
+  "parkingJa": "周辺に提携有料駐車場7か所あり（うち6か所は24時間営業、チャイナパーキングは9:00〜23:00）。対象店舗で元町SS会発行の駐車券が利用可。",
+  "openingHours": "Open street; individual store hours vary. Pedestrian-only zone: Sat, Sun & holidays 12:00–18:00 (11:00–18:00 during Charming Sale).",
+  "openingHoursJa": "街路は常時通行可（営業時間は各店舗により異なる）。歩行者天国：土日祝 12:00〜18:00（チャーミングセール期間中は11:00〜18:00）。",
   "content": {
     "en": {
       "name": "Motomachi Shopping Street",
@@ -47,9 +47,8 @@
         "Check individual shop hours before visiting"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Motomachi Shopping Street before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "7 affiliated nearby paid parking lots (6 open 24 hours; China Parking 9:00–23:00). Motomachi SS Association parking vouchers accepted at participating stores.",
+      "openingHours": "Open street; individual store hours vary. Pedestrian-only zone: Sat, Sun & holidays 12:00–18:00 (11:00–18:00 during Charming Sale)."
     },
     "ja": {
       "name": "元町商店街",
@@ -60,9 +59,8 @@
         "各店舗の営業時間を確認"
       ],
       "notes": "元町商店街の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "周辺に提携有料駐車場7か所あり（うち6か所は24時間営業、チャイナパーキングは9:00〜23:00）。対象店舗で元町SS会発行の駐車券が利用可。",
+      "openingHours": "街路は常時通行可（営業時間は各店舗により異なる）。歩行者天国：土日祝 12:00〜18:00（チャーミングセール期間中は11:00〜18:00）。"
     }
   },
   "officialWebsite": "https://www.motomachi.or.jp/",
@@ -131,16 +129,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Public shopping street with independent stores; no single admission product applies.",
+    "sourceUrls": [
+      "https://www.motomachi.or.jp/",
+      "https://www.motomachi.or.jp/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Motomachi Shopping Street in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +177,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%95%86%E5%BA%97%E8%A1%97",
         "title": "Japanese Wikipedia: 元町商店街",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.motomachi.or.jp/access/",
+        "title": "Motomachi Shopping Street official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +231,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.motomachi.or.jp/",
-          "title": "Motomachi Shopping Street municipal information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.motomachi.or.jp/access/",
+          "title": "Motomachi Shopping Street official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -244,6 +251,20 @@
           "title": "Japanese Wikipedia: 元町商店街",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.motomachi.or.jp/",
+          "title": "Motomachi Shopping Street official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.motomachi.or.jp/access/",
+          "title": "Motomachi Shopping Street official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -258,5 +279,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.motomachi.or.jp/access/"
   }
 }

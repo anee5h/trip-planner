@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Suginami City Local History Museum before planning a visit.",
   "notesJa": "本館は、2016年（平成27年）3月28日に、リニューアルオープンしている。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No museum parking (paid coin parking available 5–10 min walk away; wheelchair users may call in advance).",
+  "parkingJa": "博物館に駐車場なし（徒歩5〜10分圏内に有料駐車場あり。車椅子利用等の事情がある場合は事前に電話相談可）。",
+  "openingHours": "9:00–17:00. Closed Mondays, 3rd Thursday of each month (open if a holiday, closed next weekday), and Dec 28–Jan 4.",
+  "openingHoursJa": "9:00〜17:00。休館: 毎週月曜日・毎月第3木曜日（祝日と重なった場合は開館し翌平日休館）、12月28日〜1月4日。",
   "content": {
     "en": {
       "name": "Suginami City Local History Museum",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Suginami City Local History Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No museum parking (paid coin parking available 5–10 min walk away; wheelchair users may call in advance).",
+      "openingHours": "9:00–17:00. Closed Mondays, 3rd Thursday of each month (open if a holiday, closed next weekday), and Dec 28–Jan 4."
     },
     "ja": {
       "name": "杉並区立郷土博物館",
@@ -61,12 +60,11 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "本館は、2016年（平成27年）3月28日に、リニューアルオープンしている。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "博物館に駐車場なし（徒歩5〜10分圏内に有料駐車場あり。車椅子利用等の事情がある場合は事前に電話相談可）。",
+      "openingHours": "9:00〜17:00。休館: 毎週月曜日・毎月第3木曜日（祝日と重なった場合は開館し翌平日休館）、12月28日〜1月4日。"
     }
   },
-  "officialWebsite": "https://www.city.suginami.tokyo.jp/histmus/",
+  "officialWebsite": "https://www.city.suginami.tokyo.jp/histmus/2123.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Suginami_Historical_Museum_2024-12-22.jpg/1280px-Suginami_Historical_Museum_2024-12-22.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Suginami_Historical_Museum_2024-12-22.jpg/1280px-Suginami_Historical_Museum_2024-12-22.jpg",
@@ -132,16 +130,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 100,
+      "max": 100
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Suginami City Local History Museum page states 「観覧料 100円」（中学生以下無料、障害者手帳提示者・付き添い無料、20名以上団体80円）.",
+    "sourceUrls": ["https://www.city.suginami.tokyo.jp/histmus/2123.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +161,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Suginami City Local History Museum in Suginami City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +176,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
         "title": "Japanese Wikipedia: 杉並区立郷土博物館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.suginami.tokyo.jp/histmus/2123.html",
+        "title": "Suginami City Local History Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +230,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.suginami.tokyo.jp/histmus/",
-          "title": "Suginami City Local History Museum official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.suginami.tokyo.jp/histmus/2123.html",
+          "title": "Suginami City Local History Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +256,14 @@
           "title": "Japanese Wikipedia: 杉並区立郷土博物館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.suginami.tokyo.jp/histmus/2123.html",
+          "title": "Suginami City Local History Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +278,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.suginami.tokyo.jp/histmus/2123.html"
   }
 }

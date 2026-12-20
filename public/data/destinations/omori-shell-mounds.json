@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Omori Shell Mounds before planning a visit.",
   "notesJa": "大森貝塚の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No parking at the garden",
+  "parkingJa": "公園に駐車スペースなし",
+  "openingHours": "TEMPORARILY CLOSED Nov 5, 2026–end of Mar 2027 (planned) for major renovation. Usual hours: 9:00–18:00 (Jul–Aug), 9:00–16:00 (Nov–Feb), 9:00–17:00 (other months)",
+  "openingHoursJa": "【臨時閉園中】大規模改修工事のため2026年11月5日～2027年3月末（予定）まで閉園。通常：7・8月 9:00～18:00、11～2月 9:00～16:00、その他 9:00～17:00",
   "content": {
     "en": {
       "name": "Omori Shell Mounds",
@@ -47,9 +47,8 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Omori Shell Mounds before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No parking at the garden",
+      "openingHours": "TEMPORARILY CLOSED Nov 5, 2026–end of Mar 2027 (planned) for major renovation. Usual hours: 9:00–18:00 (Jul–Aug), 9:00–16:00 (Nov–Feb), 9:00–17:00 (other months)"
     },
     "ja": {
       "name": "大森貝塚",
@@ -60,9 +59,8 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "大森貝塚の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "公園に駐車スペースなし",
+      "openingHours": "【臨時閉園中】大規模改修工事のため2026年11月5日～2027年3月末（予定）まで閉園。通常：7・8月 9:00～18:00、11～2月 9:00～16:00、その他 9:00～17:00"
     }
   },
   "officialWebsite": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
@@ -133,14 +131,18 @@
   "admission": {
     "state": "unavailable",
     "provenance": "none",
-    "reasonCode": "source_missing",
+    "reasonCode": "temporarily_closed",
     "cost": {
       "kind": "unavailable",
-      "reason": "source_missing"
+      "reason": "temporarily_closed"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Shinagawa City Historical Museum page states Omori Shell Mounds Site Garden is closed for major renovation from Nov 5, 2026 to end of March 2027 (planned).",
+    "sourceUrls": [
+      "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+      "https://shinagawa-kanko.or.jp/spot/oomorikaizuka/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +163,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Omori Shell Mounds in Ota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -182,6 +184,12 @@
         "url": "https://en.wikipedia.org/wiki/Omori_Shell_Mounds",
         "title": "English Wikipedia: Omori Shell Mounds",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://shinagawa-kanko.or.jp/spot/oomorikaizuka/",
+        "title": "Omori Shell Mounds official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,8 +257,8 @@
         {
           "type": "official",
           "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
-          "title": "Omori Shell Mounds municipal information",
-          "accessedAt": "2026-12-19"
+          "title": "Omori Shell Mounds official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -280,6 +288,20 @@
           "title": "English Wikipedia: Omori Shell Mounds",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
+          "title": "Omori Shell Mounds official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://shinagawa-kanko.or.jp/spot/oomorikaizuka/",
+          "title": "Omori Shell Mounds official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -294,5 +316,10 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html"
+  },
+  "recommendationEligible": false
 }

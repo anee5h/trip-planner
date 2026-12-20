@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yokohama Doll Museum before planning a visit.",
   "notesJa": "施設は横浜市が保有し、指定管理者として丹青社・東急コミュニティー共同事業体が運営をしている。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "24-hour attached parking available. Passenger cars cannot be reserved; tour bus parking (19 spaces) can be reserved online (1 hour free for groups of 20+ visiting the museum).",
+  "parkingJa": "併設駐車場あり（24時間営業）。普通車は予約不可。大型観光バスは19台・ネット予約可（20名以上の団体入館で1時間無料）。",
+  "openingHours": "9:30-17:00 (last entry 16:30). Shop 10:00-17:00; cafe 11:00-19:00. Closed Mondays (next day if Monday is a national holiday) and New Year's.",
+  "openingHoursJa": "9:30〜17:00（入館は16:30まで）。ショップ10:00〜17:00、カフェ11:00〜19:00。休館日：毎週月曜日（祝日の場合は翌日）、年末年始。",
   "content": {
     "en": {
       "name": "Yokohama Doll Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Yokohama Doll Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual entry. Advance booking available for groups of 20+ and tour bus parking.",
+      "parking": "24-hour attached parking available. Passenger cars cannot be reserved; tour bus parking (19 spaces) can be reserved online (1 hour free for groups of 20+ visiting the museum).",
+      "openingHours": "9:30-17:00 (last entry 16:30). Shop 10:00-17:00; cafe 11:00-19:00. Closed Mondays (next day if Monday is a national holiday) and New Year's."
     },
     "ja": {
       "name": "横浜人形の家",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "施設は横浜市が保有し、指定管理者として丹青社・東急コミュニティー共同事業体が運営をしている。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人入館は予約不要。20名以上の団体・大型観光バス駐車場は事前予約可。",
+      "parking": "併設駐車場あり（24時間営業）。普通車は予約不可。大型観光バスは19台・ネット予約可（20名以上の団体入館で1時間無料）。",
+      "openingHours": "9:30〜17:00（入館は16:30まで）。ショップ10:00〜17:00、カフェ11:00〜19:00。休館日：毎週月曜日（祝日の場合は翌日）、年末年始。"
     }
   },
   "officialWebsite": "https://www.doll-museum.jp/",
@@ -132,16 +132,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 400,
+      "max": 400
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "https://www.doll-museum.jp/guide lists permanent exhibition adult (high school and older) individual admission おとな（高校生以上）個人 400円 (group 350円; seniors 65+ ¥50 off). Special exhibitions require a separate fee.",
+    "sourceUrls": ["https://www.doll-museum.jp/guide"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +163,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Yokohama Doll Museum in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +178,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E4%BA%BA%E5%BD%A2%E3%81%AE%E5%AE%B6",
         "title": "Japanese Wikipedia: 横浜人形の家",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.doll-museum.jp/guide",
+        "title": "Yokohama Doll Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +232,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.doll-museum.jp/",
-          "title": "Yokohama Doll Museum official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.doll-museum.jp/guide",
+          "title": "Yokohama Doll Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +258,14 @@
           "title": "Japanese Wikipedia: 横浜人形の家",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.doll-museum.jp/guide",
+          "title": "Yokohama Doll Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +280,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.doll-museum.jp/guide"
+  },
+  "reservation": "Not required for individual entry. Advance booking available for groups of 20+ and tour bus parking.",
+  "reservationJa": "個人入館は予約不要。20名以上の団体・大型観光バス駐車場は事前予約可。"
 }

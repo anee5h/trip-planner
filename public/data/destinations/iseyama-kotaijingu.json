@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Iseyama Kotaijingu before planning a visit.",
   "notesJa": "神社本庁に属する神社で初めて破産宣告を受けた神社でもある。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "On-site parking available; cannot be entered from the Kanagawa Prefectural Youth Center or Library side.",
+  "parkingJa": "境内駐車場あり（県立青少年センター・県立図書館側からは進入不可）。",
+  "openingHours": "General worship: 9:00-17:00. Prayer reception: 9:00-16:30. Open daily.",
+  "openingHoursJa": "通常参拝：9:00〜17:00。ご祈願受付：9:00〜16:30。年中無休。",
   "content": {
     "en": {
       "name": "Iseyama Kotaijingu",
@@ -47,9 +47,9 @@
         "Check the official website for seasonal events"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Iseyama Kotaijingu before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general worship. Advance reservation available for corporate/group prayers and shrine weddings.",
+      "parking": "On-site parking available; cannot be entered from the Kanagawa Prefectural Youth Center or Library side.",
+      "openingHours": "General worship: 9:00-17:00. Prayer reception: 9:00-16:30. Open daily."
     },
     "ja": {
       "name": "伊勢山皇大神宮",
@@ -60,9 +60,9 @@
         "公式サイトで季節の行事を確認"
       ],
       "notes": "神社本庁に属する神社で初めて破産宣告を受けた神社でもある。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般参拝は予約不要。法人祈願・神前結婚式は予約可。",
+      "parking": "境内駐車場あり（県立青少年センター・県立図書館側からは進入不可）。",
+      "openingHours": "通常参拝：9:00〜17:00。ご祈願受付：9:00〜16:30。年中無休。"
     }
   },
   "officialWebsite": "https://www.iseyama.jp/",
@@ -131,16 +131,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Open Shinto shrine grounds with free general worship; no general admission ticket (optional prayers/charms are separate). Official site: https://www.iseyama.jp/gokitou/.",
+    "sourceUrls": ["https://www.iseyama.jp/gokitou/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +161,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Iseyama Kotaijingu in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +176,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
         "title": "Japanese Wikipedia: 伊勢山皇大神宮",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iseyama.jp/gokitou/",
+        "title": "Iseyama Kotaijingu official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +230,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.iseyama.jp/",
-          "title": "Iseyama Kotaijingu municipal information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.iseyama.jp/gokitou/",
+          "title": "Iseyama Kotaijingu official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -244,6 +250,14 @@
           "title": "Japanese Wikipedia: 伊勢山皇大神宮",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.iseyama.jp/gokitou/",
+          "title": "Iseyama Kotaijingu official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -258,5 +272,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.iseyama.jp/gokitou/"
+  },
+  "reservation": "Not required for general worship. Advance reservation available for corporate/group prayers and shrine weddings.",
+  "reservationJa": "一般参拝は予約不要。法人祈願・神前結婚式は予約可。"
 }

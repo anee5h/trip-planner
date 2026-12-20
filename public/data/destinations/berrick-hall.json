@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Berrick Hall before planning a visit.",
   "notesJa": "ベーリック・ホールの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated parking; use public transit or nearby paid lots.",
+  "parkingJa": "駐車場なし（公共交通機関または近隣の有料駐車場を利用）。",
+  "openingHours": "9:30–17:00. Closed: 2nd Wednesday of each month (next day if national holiday), Dec 29–Jan 3.",
+  "openingHoursJa": "9:30〜17:00。休館日：第2水曜日（祝日の場合は翌日）、年末年始（12/29〜1/3）。",
   "content": {
     "en": {
       "name": "Berrick Hall",
@@ -47,9 +47,8 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Berrick Hall before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No dedicated parking; use public transit or nearby paid lots.",
+      "openingHours": "9:30–17:00. Closed: 2nd Wednesday of each month (next day if national holiday), Dec 29–Jan 3."
     },
     "ja": {
       "name": "ベーリック・ホール",
@@ -60,12 +59,11 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "ベーリック・ホールの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "駐車場なし（公共交通機関または近隣の有料駐車場を利用）。",
+      "openingHours": "9:30〜17:00。休館日：第2水曜日（祝日の場合は翌日）、年末年始（12/29〜1/3）。"
     }
   },
-  "officialWebsite": "http://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
+  "officialWebsite": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Berrick_hall_2024.jpg/1280px-Berrick_hall_2024.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Berrick_hall_2024.jpg/1280px-Berrick_hall_2024.jpg",
@@ -131,16 +129,20 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "FREE_ENTRY: Yokohama Yamate Seiyoukan official FAQ (https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/faq.php) explicitly states admission is free (入館は無料です。).",
+    "sourceUrls": [
+      "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/about/outline.php",
+      "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/faq.php"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +163,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Berrick Hall in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +178,24 @@
         "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%BC%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB",
         "title": "Japanese Wikipedia: ベーリック・ホール",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
+        "title": "Berrick Hall official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/about/outline.php",
+        "title": "Berrick Hall official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/faq.php",
+        "title": "Berrick Hall official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +244,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/",
-          "title": "Berrick Hall official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/about/outline.php",
+          "title": "Berrick Hall official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +270,20 @@
           "title": "Japanese Wikipedia: ベーリック・ホール",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/about/outline.php",
+          "title": "Berrick Hall official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/faq.php",
+          "title": "Berrick Hall official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +298,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/about/outline.php"
   }
 }

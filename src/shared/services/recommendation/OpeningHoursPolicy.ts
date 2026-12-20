@@ -1,3 +1,4 @@
+import { renovationClosures } from "@/shared/data/renovationClosures";
 import type { Destination } from "@/shared/types/destination";
 import { resolvePlanningCategory } from "./VisitDurationPolicy";
 
@@ -178,10 +179,20 @@ function scheduleStatusFor(
   return "descriptive";
 }
 
+export function isClosedForRenovation(id: string, date: string): boolean {
+  const period = renovationClosures[id];
+  return (
+    !!period &&
+    date >= period.closedFrom &&
+    (!period.reopensOn || date < period.reopensOn)
+  );
+}
+
 export function isOpeningHoursClosedOnDate(
   destination: Destination,
   isoDate: string,
 ): boolean {
+  if (isClosedForRenovation(destination.id, isoDate)) return true;
   const window = getOpeningHoursWindow(destination, isoDate);
   if (!window || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return false;
   const date = new Date(`${isoDate}T12:00:00Z`);

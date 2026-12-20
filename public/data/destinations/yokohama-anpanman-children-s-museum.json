@@ -34,10 +34,10 @@
   ],
   "notes": "It is a complex facility combining a participatory museum and shopping mall themed around 'Anpanman'. Dedicated to Takashi Yanase's popular Anpanman franchise. It is one of five such complexes in Japan (the others being in Kobe, Sendai, Nagoya and Fukuoka).",
   "notesJa": "事業主体は日本テレビ音楽株式会社、運営主体は株式会社ACM。 2007年4月20日、同地区の48街区に開館。 その後、2019年7月7日に現在の場所に移転リニューアルオープンした。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "B1 First Parking (128 cars, height limit 2.3 m / partially 2.1 m): ¥600 first 1 hour, ¥400 per 30 min thereafter. No right-turn entry allowed.",
+  "parkingJa": "地下1階 第一駐車場（128台、高さ制限2.3m／一部2.1m）。最初の1時間600円、以降30分400円。右折入庫不可。",
+  "openingHours": "Hours vary by date per the official calendar (last entry to 2F–3F museum 16:00). Closed: Dec 31, 2026–Jan 2, 2027 (plus occasional maintenance closures).",
+  "openingHoursJa": "営業時間は日により異なる（公式営業カレンダー参照、2・3Fミュージアム最終入館16:00）。休業日：2026年12月31日〜2027年1月2日ほか臨時休業日あり。",
   "content": {
     "en": {
       "name": "Yokohama Anpanman Children's Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "It is a complex facility combining a participatory museum and shopping mall themed around 'Anpanman'. Dedicated to Takashi Yanase's popular Anpanman franchise. It is one of five such complexes in Japan (the others being in Kobe, Sendai, Nagoya and Fukuoka).",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Advance dated/timed web ticket required via Asoview! for 2F–3F museum admission. 1F shop & food area is free to enter without reservation (Premium Birthday Plan requires separate reservation).",
+      "parking": "B1 First Parking (128 cars, height limit 2.3 m / partially 2.1 m): ¥600 first 1 hour, ¥400 per 30 min thereafter. No right-turn entry allowed.",
+      "openingHours": "Hours vary by date per the official calendar (last entry to 2F–3F museum 16:00). Closed: Dec 31, 2026–Jan 2, 2027 (plus occasional maintenance closures)."
     },
     "ja": {
       "name": "横浜アンパンマンこどもミュージアム",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "事業主体は日本テレビ音楽株式会社、運営主体は株式会社ACM。 2007年4月20日、同地区の48街区に開館。 その後、2019年7月7日に現在の場所に移転リニューアルオープンした。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "2・3Fミュージアム入館にはアソビュー！での日時指定WEBチケット事前購入が必須。1Fショップ＆フード・レストランは入場無料・予約不要（プレミアムバースデープランは別途予約必要）。",
+      "parking": "地下1階 第一駐車場（128台、高さ制限2.3m／一部2.1m）。最初の1時間600円、以降30分400円。右折入庫不可。",
+      "openingHours": "営業時間は日により異なる（公式営業カレンダー参照、2・3Fミュージアム最終入館16:00）。休業日：2026年12月31日〜2027年1月2日ほか臨時休業日あり。"
     }
   },
   "officialWebsite": "https://www.yokohama-anpanman.jp/",
@@ -132,16 +132,18 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 2200,
+      "max": 2800
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official ticket/hours page (https://www.yokohama-anpanman.jp/guide/) lists 2F–3F museum admission (ages 1+) as ¥2,200–¥2,800 (tax incl., date-variable; 1F area is free to enter).",
+    "sourceUrls": ["https://www.yokohama-anpanman.jp/guide/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +164,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Yokohama Anpanman Children's Museum in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +185,12 @@
         "url": "https://en.wikipedia.org/wiki/Yokohama_Anpanman_Children's_Museum_%26_Mall",
         "title": "English Wikipedia: Yokohama Anpanman Children's Museum & Mall",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.yokohama-anpanman.jp/guide/",
+        "title": "Yokohama Anpanman Children's Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +257,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.yokohama-anpanman.jp/",
-          "title": "Yokohama Anpanman Children's Museum official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.yokohama-anpanman.jp/guide/",
+          "title": "Yokohama Anpanman Children's Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +295,14 @@
           "title": "English Wikipedia: Yokohama Anpanman Children's Museum & Mall",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.yokohama-anpanman.jp/guide/",
+          "title": "Yokohama Anpanman Children's Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +317,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.yokohama-anpanman.jp/guide/"
+  },
+  "reservation": "Advance dated/timed web ticket required via Asoview! for 2F–3F museum admission. 1F shop & food area is free to enter without reservation (Premium Birthday Plan requires separate reservation).",
+  "reservationJa": "2・3Fミュージアム入館にはアソビュー！での日時指定WEBチケット事前購入が必須。1Fショップ＆フード・レストランは入場無料・予約不要（プレミアムバースデープランは別途予約必要）。"
 }

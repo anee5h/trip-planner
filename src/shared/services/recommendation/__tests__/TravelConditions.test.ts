@@ -669,3 +669,20 @@ describe("day trip vs 2D1N date count", () => {
     expect(weekend.dates).toEqual(["2026-11-14", "2026-11-15"]);
   });
 });
+
+it("keeps trips with open days and excludes trips wholly inside renovation", () => {
+  const dest = makeDestination({ id: "nogeyama-zoo" });
+  const run = (day1?: string) =>
+    runRecommendationPipeline([dest], {
+      vibe: "any",
+      budget: 200000,
+      carMode: "none",
+      publicModes: ["train"],
+      partySize: 2,
+      visitedIds: [],
+      travelDates: day1 ? deriveTripDates(day1, "2d1n") : undefined,
+    }).map((r) => r.id);
+  expect(run()).toContain(dest.id);
+  expect(run("2027-01-06")).toContain(dest.id);
+  expect(run("2027-01-07")).toEqual([]);
+});

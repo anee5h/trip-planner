@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nerima Art Museum before planning a visit.",
   "notesJa": "「美術品を保管・展示するだけでなく、区民が美術に対する理解を深め、発展させ、主体的に参加できる、開かれた美術館とする」として設立されたこともあり、区民への展示室の貸し出しや各種講座を開講するなど広く文化拠点として利用されている。 また、練馬区内の公立小中学校生の中から選ばれた優秀な書き初め作品、絵画作品も展示する。 建物は練馬区立貫井図書館と合築されており、1Fが図書館、2・3Fが美術館となっている。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated parking; use public transit (inquire directly for accessible parking)",
+  "parkingJa": "専用駐車場なし（公共交通機関推奨。障害者用駐車場は要問い合わせ）",
+  "openingHours": "10:00–18:00 (last admission 17:30); closed Mondays (or next weekday if holiday), Dec 29–Jan 3, and exhibition preparation periods. NOTE: Currently OPEN (rebuilding/demolition deferred).",
+  "openingHoursJa": "10:00～18:00（入館は原則17:30まで）。月曜休館（祝休日の場合は翌平日）、年末年始（12/29～1/3）、展示準備期間。※建て替え見送りにより通常開館中",
   "content": {
     "en": {
       "name": "Nerima Art Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nerima Art Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "No advance reservation required; buy tickets at the counter on the day (free exhibitions allow direct entry)",
+      "parking": "No dedicated parking; use public transit (inquire directly for accessible parking)",
+      "openingHours": "10:00–18:00 (last admission 17:30); closed Mondays (or next weekday if holiday), Dec 29–Jan 3, and exhibition preparation periods. NOTE: Currently OPEN (rebuilding/demolition deferred)."
     },
     "ja": {
       "name": "練馬区立美術館",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "「美術品を保管・展示するだけでなく、区民が美術に対する理解を深め、発展させ、主体的に参加できる、開かれた美術館とする」として設立されたこともあり、区民への展示室の貸し出しや各種講座を開講するなど広く文化拠点として利用されている。 また、練馬区内の公立小中学校生の中から選ばれた優秀な書き初め作品、絵画作品も展示する。 建物は練馬区立貫井図書館と合築されており、1Fが図書館、2・3Fが美術館となっている。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "事前予約不要（当日チケットカウンターで購入。無料展は直接展示室へ）",
+      "parking": "専用駐車場なし（公共交通機関推奨。障害者用駐車場は要問い合わせ）",
+      "openingHours": "10:00～18:00（入館は原則17:30まで）。月曜休館（祝休日の場合は翌平日）、年末年始（12/29～1/3）、展示準備期間。※建て替え見送りにより通常開館中"
     }
   },
-  "officialWebsite": "https://www.neribun.or.jp/eng/museum.html",
+  "officialWebsite": "https://www.neribun.or.jp/museum.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Nerima_art_museum.JPG/1280px-Nerima_art_museum.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Nerima_art_museum.JPG/1280px-Nerima_art_museum.JPG",
@@ -132,16 +132,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Nerima Art Museum page confirms museum is currently open (holding exhibition 2026-10-31 to 2026-12-27) and admission depends on the exhibition (some exhibitions are free, others ticketed at the counter).",
+    "sourceUrls": [
+      "https://www.neribun.or.jp/museum.html",
+      "https://www.neribun.or.jp/event/museum.cgi"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +165,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Nerima Art Museum in Nerima City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +180,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E7%B7%B4%E9%A6%AC%E5%8C%BA%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
         "title": "Japanese Wikipedia: 練馬区立美術館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.neribun.or.jp/museum.html",
+        "title": "Nerima Art Museum official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.neribun.or.jp/event/museum.cgi",
+        "title": "Nerima Art Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +240,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.neribun.or.jp/eng/museum.html",
-          "title": "Nerima Art Museum official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.neribun.or.jp/museum.html",
+          "title": "Nerima Art Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +266,20 @@
           "title": "Japanese Wikipedia: 練馬区立美術館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.neribun.or.jp/museum.html",
+          "title": "Nerima Art Museum official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.neribun.or.jp/event/museum.cgi",
+          "title": "Nerima Art Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +294,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.neribun.or.jp/museum.html"
+  },
+  "reservation": "No advance reservation required; buy tickets at the counter on the day (free exhibitions allow direct entry)",
+  "reservationJa": "事前予約不要（当日チケットカウンターで購入。無料展は直接展示室へ）"
 }

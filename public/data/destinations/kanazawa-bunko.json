@@ -34,10 +34,10 @@
   ],
   "notes": "It features a collection of traditional Japanese and Chinese art objects, many dating from the Kamakura period.",
   "notesJa": "所在地は神奈川県横浜市金沢区金沢町142番地。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No general parking (accessible spaces only). Free outdoor bicycle/moped parking for 5 vehicles.",
+  "parkingJa": "一般用駐車場なし（障がい者用のみ）。屋外に無料の原付・自転車駐輪場あり（5台分）。",
+  "openingHours": "9:00-16:30 (last entry 16:00). Closed Mondays (open on national holidays), the day after a national holiday (open Sat/Sun), Dec 28-Jan 4, and exhibition changeovers or maintenance.",
+  "openingHoursJa": "9:00〜16:30（入館は閉館の30分前まで）。休館日：毎週月曜日（祝祭日は開館）、祝日の翌日（土・日は開館）、年末年始（12月28日〜1月4日）、展示替え・館内整備による臨時休館。",
   "content": {
     "en": {
       "name": "Kanazawa Bunko",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "It features a collection of traditional Japanese and Chinese art objects, many dating from the Kamakura period.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No general parking (accessible spaces only). Free outdoor bicycle/moped parking for 5 vehicles.",
+      "openingHours": "9:00-16:30 (last entry 16:00). Closed Mondays (open on national holidays), the day after a national holiday (open Sat/Sun), Dec 28-Jan 4, and exhibition changeovers or maintenance."
     },
     "ja": {
       "name": "金沢文庫",
@@ -61,12 +60,11 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "所在地は神奈川県横浜市金沢区金沢町142番地。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "一般用駐車場なし（障がい者用のみ）。屋外に無料の原付・自転車駐輪場あり（5台分）。",
+      "openingHours": "9:00〜16:30（入館は閉館の30分前まで）。休館日：毎週月曜日（祝祭日は開館）、祝日の翌日（土・日は開館）、年末年始（12月28日〜1月4日）、展示替え・館内整備による臨時休館。"
     }
   },
-  "officialWebsite": "https://www.pen-kanagawa.ed.jp/kanazawabunko/kanazawa.htm",
+  "officialWebsite": "https://www.pen-kanagawa.ed.jp/kanazawabunko/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kanazawabunko_museum.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kanazawabunko_museum.jpg",
@@ -132,16 +130,18 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "https://www.pen-kanagawa.ed.jp/kanazawabunko/riyouannai/riyouannai.html states 常設展料金はございません (no permanent exhibition fee); feature exhibitions are ¥250 for ages 20+ (¥150 group of 20+) and special exhibition fees vary by exhibition.",
+    "sourceUrls": [
+      "https://www.pen-kanagawa.ed.jp/kanazawabunko/riyouannai/riyouannai.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-562: added Kanazawa Bunko in Yokohama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-568: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +183,18 @@
         "url": "https://en.wikipedia.org/wiki/Kanazawa_Bunko",
         "title": "English Wikipedia: Kanazawa Bunko",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/",
+        "title": "Kanazawa Bunko official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/riyouannai/riyouannai.html",
+        "title": "Kanazawa Bunko official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +261,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/kanazawa.htm",
-          "title": "Kanazawa Bunko official website",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/riyouannai/riyouannai.html",
+          "title": "Kanazawa Bunko official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +299,14 @@
           "title": "English Wikipedia: Kanazawa Bunko",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/riyouannai/riyouannai.html",
+          "title": "Kanazawa Bunko official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +321,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.pen-kanagawa.ed.jp/kanazawabunko/riyouannai/riyouannai.html"
   }
 }
