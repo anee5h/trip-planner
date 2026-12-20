@@ -286,5 +286,10 @@
     "sourceUrl": "https://www.kidsplaza.or.jp/info/"
   },
   "reservation": "Not required for individual visitors; school groups and groups of 20 or more book by phone in advance.",
-  "reservationJa": "個人利用は予約不要。学校団体および20名以上の団体は事前の電話申込制。"
+  "reservationJa": "個人利用は予約不要。学校団体および20名以上の団体は事前の電話申込制。",
+  "wikipediaTitle": "キッズプラザ大阪",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%83%E3%82%BA%E3%83%97%E3%83%A9%E3%82%B6%E5%A4%A7%E9%98%AA",
+  "wikipediaPageId": 41148,
+  "wikidataId": "Q11296794"
 }

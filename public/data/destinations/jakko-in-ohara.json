@@ -283,5 +283,10 @@
     "detail": "Canonical arrival Kyoto Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
-  }
+  },
+  "wikipediaTitle": "寂光院",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%82%E5%85%89%E9%99%A2",
+  "wikipediaPageId": 83466,
+  "wikidataId": "Q911985"
 }

@@ -13360,3 +13360,87 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### gero-onsen
 
 - Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 67. KAI-576 (3/N) — Add verified Japanese Wikipedia identities (batch 2/6)
+
+- Date: 2026-12-20.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 15 places whose Japanese name matches a Japanese Wikipedia article title and whose article coordinates are within 25 km of the catalogue coordinates.
+- Related PR: KAI-576 (3/N) (Local work).
+- Canonical SHA-256: `0c91b43988e3` → `1c1f92c924fd`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%8A%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%81%94%E3%81%97%E3%81%BE%E6%B0%B4%E6%97%8F%E9%A4%A8](https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%8A%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%81%94%E3%81%97%E3%81%BE%E6%B0%B4%E6%97%8F%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E7%BE%8A%E3%83%B6%E4%B8%98%E5%B1%95%E6%9C%9B%E5%8F%B0](https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E7%BE%8A%E3%83%B6%E4%B8%98%E5%B1%95%E6%9C%9B%E5%8F%B0).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%89%E3%81%8B%E3%81%9F%E3%83%91%E3%83%BC%E3%82%AF](https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%89%E3%81%8B%E3%81%9F%E3%83%91%E3%83%BC%E3%82%AF).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%83%E3%82%BA%E3%83%97%E3%83%A9%E3%82%B6%E5%A4%A7%E9%98%AA](https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%83%E3%82%BA%E3%83%97%E3%83%A9%E3%82%B6%E5%A4%A7%E9%98%AA).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%B8%82](https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%B8%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E5%8D%8A%E5%B3%B6](https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E5%8D%8A%E5%B3%B6).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B8%82](https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B8%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B8%82](https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B8%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8C%97%E5%90%91%E8%A6%B3%E9%9F%B3](https://ja.wikipedia.org/wiki/%E5%8C%97%E5%90%91%E8%A6%B3%E9%9F%B3).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE](https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%92%B8%E5%AE%9C%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%92%B8%E5%AE%9C%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E8%B0%B7%E9%87%8E%E7%8C%BF%E5%85%AC%E8%8B%91](https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E8%B0%B7%E9%87%8E%E7%8C%BF%E5%85%AC%E8%8B%91).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AF%82%E5%85%89%E9%99%A2](https://ja.wikipedia.org/wiki/%E5%AF%82%E5%85%89%E9%99%A2).
+
+### hakodate-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hirakata-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hiroshima-museum-art
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hitsujigaoka-observation-hill
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hokkaido-jingu
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### horikiri-irish-garden
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### ito-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### izu
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### izumo-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### jakko-in-ohara
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### jigokudani-monkey-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### kagoshima-city-aquarium
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### kangien-academy
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### kids-plaza-osaka
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### kitamuki-kannon
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.

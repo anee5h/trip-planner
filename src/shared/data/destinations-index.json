@@ -24506,7 +24506,12 @@
           "函館朝市の海鮮グルメ"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "函館市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B8%82",
+    "wikipediaPageId": 21116,
+    "wikidataId": "Q26418"
   },
   {
     "id": "hakodate-night-view",
@@ -28708,7 +28713,12 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "北海道神宮",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE",
+    "wikipediaPageId": 96949,
+    "wikidataId": "Q710826"
   },
   {
     "id": "hokkaido-museum-of-modern-art",
@@ -33006,7 +33016,12 @@
           "伊豆半島の温泉リゾート体験"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "伊東市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%B8%82",
+    "wikipediaPageId": 77949,
+    "wikidataId": "Q721163"
   },
   {
     "id": "iwakuni-city",
@@ -33868,7 +33883,12 @@
           "スキューバなどアクティブな海洋体験"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "伊豆半島",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E5%8D%8A%E5%B3%B6",
+    "wikipediaPageId": 26878,
+    "wikidataId": "Q822822"
   },
   {
     "id": "izumo-city",
@@ -34029,7 +34049,12 @@
           "出雲ならではの地域グルメ"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "出雲市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B8%82",
+    "wikipediaPageId": 29792,
+    "wikidataId": "Q825166"
   },
   {
     "id": "izumo-taisha",
@@ -124128,7 +124153,12 @@
       "detail": "Canonical arrival Hiroshima Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "wikipediaTitle": "ひろしま美術館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 307218,
+    "wikidataId": "Q63828"
   },
   {
     "id": "mitaki-dera",
@@ -139056,7 +139086,12 @@
       "detail": "Canonical arrival Kagoshima-Chuo Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "wikipediaTitle": "いおワールドかごしま水族館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%8A%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8B%E3%81%94%E3%81%97%E3%81%BE%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "wikipediaPageId": 715036,
+    "wikidataId": "Q11259022"
   },
   {
     "id": "nakadake-crater-aso",
@@ -148665,7 +148700,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "咸宜園",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%92%B8%E5%AE%9C%E5%9C%92",
+    "wikipediaPageId": 341891,
+    "wikidataId": "Q11418297"
   },
   {
     "id": "hita-gion-yamahoko-museum",
@@ -213023,7 +213063,12 @@
       "detail": "Canonical arrival Kyoto Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "wikipediaTitle": "寂光院",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%82%E5%85%89%E9%99%A2",
+    "wikipediaPageId": 83466,
+    "wikidataId": "Q911985"
   },
   {
     "id": "gekkeikan-okura-sake-museum",
@@ -218927,7 +218972,12 @@
       "kind": "unavailable",
       "reason": "other"
     },
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg",
+    "wikipediaTitle": "ひらかたパーク",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%89%E3%81%8B%E3%81%9F%E3%83%91%E3%83%BC%E3%82%AF",
+    "wikipediaPageId": 45265,
+    "wikidataId": "Q302897"
   },
   {
     "id": "ghibli-park-nagakute",
@@ -234472,7 +234522,12 @@
       "summer": 3,
       "autumn": 7,
       "winter": 10
-    }
+    },
+    "wikipediaTitle": "地獄谷野猿公苑",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E8%B0%B7%E9%87%8E%E7%8C%BF%E5%85%AC%E8%8B%91",
+    "wikipediaPageId": 207965,
+    "wikidataId": "Q5302436"
   },
   {
     "id": "togakushi-shrine",
@@ -242761,7 +242816,12 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.bessho-spa.jp/sight/temple.html"
-    }
+    },
+    "wikipediaTitle": "北向観音",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%90%91%E8%A6%B3%E9%9F%B3",
+    "wikipediaPageId": 79027,
+    "wikidataId": "Q11401298"
   },
   {
     "id": "yanagimachi-street-ueda",
@@ -298669,7 +298729,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "堀切菖蒲園",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
+    "wikipediaPageId": 207765,
+    "wikidataId": "Q11427321"
   },
   {
     "id": "shinagawa-aquarium",
@@ -356234,7 +356299,12 @@
       "sourceUrl": "https://www.kidsplaza.or.jp/info/"
     },
     "reservation": "Not required for individual visitors; school groups and groups of 20 or more book by phone in advance.",
-    "reservationJa": "個人利用は予約不要。学校団体および20名以上の団体は事前の電話申込制。"
+    "reservationJa": "個人利用は予約不要。学校団体および20名以上の団体は事前の電話申込制。",
+    "wikipediaTitle": "キッズプラザ大阪",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%83%E3%82%BA%E3%83%97%E3%83%A9%E3%82%B6%E5%A4%A7%E9%98%AA",
+    "wikipediaPageId": 41148,
+    "wikidataId": "Q11296794"
   },
   {
     "id": "america-mura",
@@ -363421,7 +363491,12 @@
       "sourceUrl": "https://www.hitsujigaoka.jp/business_information/"
     },
     "reservation": "Not required for general admission.",
-    "reservationJa": "一般入場は予約不要。"
+    "reservationJa": "一般入場は予約不要。",
+    "wikipediaTitle": "さっぽろ羊ヶ丘展望台",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E7%BE%8A%E3%83%B6%E4%B8%98%E5%B1%95%E6%9C%9B%E5%8F%B0",
+    "wikipediaPageId": 122415,
+    "wikidataId": "Q3348373"
   },
   {
     "id": "moerenuma-park",
