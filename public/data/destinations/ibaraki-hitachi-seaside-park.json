@@ -55,7 +55,7 @@
   "bestSeason": "Spring",
   "weatherDependence": "high",
   "tags": ["Flowers", "Hill Views", "Photogenic", "Biking"],
-  "reservation": "Open access; no reservation required.",
+  "reservation": "No reservation needed; tickets are sold on site.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -117,7 +117,7 @@
         "Dune Garden"
       ],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no reservation required.",
+      "reservation": "No reservation needed; tickets are sold on site.",
       "parking": "Park parking lot available on site.",
       "openingHours": "Park hours: 09:30–17:00 (standard); 09:30–18:00 (Jul 21–Aug 31); 09:30–16:30 (Nov–Feb). Closed Tuesdays (or next weekday if holiday), Dec 31–Jan 1, and early Feb maintenance."
     },
@@ -126,7 +126,7 @@
       "description": "Hitachi Seaside公園は茨城県の豊かな自然と美しい景観が広がる名所です。四季折々の花々や静かな散策路があり、心地よい休日を過ごせます。",
       "highlights": ["国営ひたち海浜公園の名所", "庭園散策"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "散策自由。事前予約は不要です。",
+      "reservation": "事前予約不要。当日券を現地でご購入ください。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "開園時間：09:30〜17:00（通常）、09:30〜18:00（7月21日〜8月31日）、09:30〜16:30（11月〜2月）。休園日：火曜（祝日の場合は翌平日）、12月31日〜1月1日、2月のメンテナンス期間。"
     }
@@ -137,7 +137,7 @@
     "confidence": "high"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "散策自由。事前予約は不要です。",
+  "reservationJa": "事前予約不要。当日券を現地でご購入ください。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "Park hours: 09:30–17:00 (standard); 09:30–18:00 (Jul 21–Aug 31); 09:30–16:30 (Nov–Feb). Closed Tuesdays (or next weekday if holiday), Dec 31–Jan 1, and early Feb maintenance.",
   "openingHoursJa": "開園時間：09:30〜17:00（通常）、09:30〜18:00（7月21日〜8月31日）、09:30〜16:30（11月〜2月）。休園日：火曜（祝日の場合は翌平日）、12月31日〜1月1日、2月のメンテナンス期間。",

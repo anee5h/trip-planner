@@ -41,7 +41,7 @@
     "Shinobazu Pond Waterfront Aviary"
   ],
   "description": "Japan's oldest zoo located in Ueno Park, home to giant pandas, historic 5-story pagoda backdrop, and 300+ animal species.",
-  "reservation": "Open access; no reservation required.",
+  "reservation": "No reservation needed; tickets are sold on site.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -63,7 +63,7 @@
     "max": 4
   },
   "officialWebsite": "https://www.tokyo-zoo.net/zoo/ueno/",
-  "businessHours": "09:30 - 17:00 (Closed Mondays)",
+  "businessHours": "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays.",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -109,7 +109,7 @@
         "Shinobazu Pond Waterfront Aviary"
       ],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no reservation required.",
+      "reservation": "No reservation needed; tickets are sold on site.",
       "parking": "Park parking lot available on site."
     },
     "ja": {
@@ -121,7 +121,7 @@
         "不忍池の水鳥舎"
       ],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "散策自由。事前予約は不要です。",
+      "reservation": "事前予約不要。当日券を現地でご購入ください。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。"
     }
   },
@@ -131,10 +131,10 @@
     "confidence": "high"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "散策自由。事前予約は不要です。",
+  "reservationJa": "事前予約不要。当日券を現地でご購入ください。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:30-17:00, closed Mon (Dec 29-Jan 1), last entry 16:00",
-  "openingHoursJa": "09:30〜17:00（月曜休園・12/29〜1/1、最終入園16:00）",
+  "openingHours": "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays.",
+  "openingHoursJa": "09:30〜17:00（最終入園16:00）。休園日：月曜（祝日の場合は翌平日）、12月29日〜1月1日（一部の月曜は開園する場合あり）。",
   "municipalityId": "Tokyo:taito",
   "durationMetadata": {
     "method": "model",
@@ -193,8 +193,8 @@
   "wikipediaPageId": 1015733,
   "wikidataId": "Q162722",
   "openingHoursMetadata": {
-    "sourceUrl": "https://www.tokyo-zoo.net/zoo/ueno/",
-    "verifiedAt": "2026-09-05"
+    "sourceUrl": "https://www.tokyo-zoo.net/ueno/visitor-info/tickets/index.html",
+    "verifiedAt": "2026-12-20"
   },
   "closurePeriods": [
     {

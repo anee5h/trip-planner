@@ -41,7 +41,7 @@
     "Vast Natural Park Setting"
   ],
   "description": "One of Japan's largest state-of-the-art zoos in Yokohama, reproducing natural habitats across 8 global ecological zones.",
-  "reservation": "Open access; no reservation required.",
+  "reservation": "No reservation needed; tickets are sold on site.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -109,7 +109,7 @@
         "Vast Natural Park Setting"
       ],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no reservation required.",
+      "reservation": "No reservation needed; tickets are sold on site.",
       "parking": "Park parking lot available on site.",
       "openingHours": "09:30–16:30 (last entry 16:00); closed Tue (except public holidays) and Dec 29–Jan 1."
     },
@@ -122,7 +122,7 @@
         "広大な自然公園環境"
       ],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "散策自由。事前予約は不要です。",
+      "reservation": "事前予約不要。当日券を現地でご購入ください。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "09:30〜16:30（最終入園16:00）。火曜休園（祝日の場合は翌平日休園）、12/29〜1/1休園。"
     }
@@ -133,7 +133,7 @@
     "confidence": "high"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "散策自由。事前予約は不要です。",
+  "reservationJa": "事前予約不要。当日券を現地でご購入ください。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "09:30–16:30 (last entry 16:00); closed Tue (except public holidays) and Dec 29–Jan 1.",
   "openingHoursJa": "09:30〜16:30（最終入園16:00）。火曜休園（祝日の場合は翌平日休園）、12/29〜1/1休園。",

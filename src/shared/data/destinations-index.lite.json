@@ -53018,8 +53018,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 5
     },
-    "businessHours": "09:30 - 17:00 (Closed Mondays)",
-    "openingHours": "09:30-17:00, closed Mon (Dec 29-Jan 1), last entry 16:00",
+    "businessHours": "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays.",
+    "openingHours": "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays.",
     "closurePeriods": [
       {
         "start": "12-29",

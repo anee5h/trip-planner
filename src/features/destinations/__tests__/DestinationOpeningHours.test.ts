@@ -12,10 +12,10 @@ describe("destination opening-hours projection", () => {
   it("projects Ueno's verified canonical hours in English and Japanese", () => {
     expect(ueno).toBeDefined();
     expect(getLocalizedOpeningHours(ueno!, "en")).toBe(
-      "09:30 - 17:00 (Closed Mondays)",
+      "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays.",
     );
     expect(getLocalizedOpeningHours(ueno!, "ja")).toBe(
-      "09:30〜17:00（月曜休園・12/29〜1/1、最終入園16:00）",
+      "09:30〜17:00（最終入園16:00）。休園日：月曜（祝日の場合は翌平日）、12月29日〜1月1日（一部の月曜は開園する場合あり）。",
     );
   });
 
@@ -31,10 +31,10 @@ describe("destination opening-hours projection", () => {
     } as Destination;
 
     expect(getLocalizedOpeningHours(staleLocalizedCopy, "en")).toBe(
-      "09:30 - 17:00 (Closed Mondays)",
+      "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays.",
     );
     expect(getLocalizedOpeningHours(staleLocalizedCopy, "ja")).toBe(
-      "09:30〜17:00（月曜休園・12/29〜1/1、最終入園16:00）",
+      "09:30〜17:00（最終入園16:00）。休園日：月曜（祝日の場合は翌平日）、12月29日〜1月1日（一部の月曜は開園する場合あり）。",
     );
   });
 });

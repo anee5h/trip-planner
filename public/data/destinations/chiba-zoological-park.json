@@ -9,7 +9,7 @@
       "description": "A city zoo in Chiba with animal exhibits, outdoor paths, and direct access from the Chiba Monorail.",
       "highlights": ["Nature"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no reservation required.",
+      "reservation": "No reservation needed; tickets are sold on site.",
       "parking": "Park parking lot available on site.",
       "openingHours": "Park hours: 09:30–16:30 (last entry 16:00). Closed Wednesdays (or next weekday if holiday) and Dec 29–Jan 1."
     },
@@ -18,7 +18,7 @@
       "description": "千葉市動物公園は、動物展示や園内散策を楽しめ、千葉都市モノレールからもアクセスしやすい市立動物園です。",
       "highlights": ["千葉市動物公園の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "散策自由。事前予約は不要です。",
+      "reservation": "事前予約不要。当日券を現地でご購入ください。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "開園時間：09:30〜16:30（最終入園16:00）。休園日：水曜（祝日の場合は翌平日）、12月29日〜1月1日。"
     }
@@ -82,7 +82,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no reservation required.",
+  "reservation": "No reservation needed; tickets are sold on site.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -199,7 +199,7 @@
   },
   "businessHours": "Park hours: 09:30–16:30 (last entry 16:00). Closed Wednesdays (or next weekday if holiday) and Dec 29–Jan 1.",
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "散策自由。事前予約は不要です。",
+  "reservationJa": "事前予約不要。当日券を現地でご購入ください。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "Park hours: 09:30–16:30 (last entry 16:00). Closed Wednesdays (or next weekday if holiday) and Dec 29–Jan 1.",
   "openingHoursJa": "開園時間：09:30〜16:30（最終入園16:00）。休園日：水曜（祝日の場合は翌平日）、12月29日〜1月1日。",

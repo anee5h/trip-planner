@@ -9,7 +9,7 @@
       "description": "Tokyo's premier botanical park featuring Japan's largest rose garden with 5,200 bushes across 400 varieties, along with expansive greenhouses and azalea hills. It offers colorful seasonal flower displays year-round.",
       "highlights": ["Nature", "Garden", "Seasonal"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no reservation required.",
+      "reservation": "No reservation needed; tickets are sold on site.",
       "parking": "Park parking lot available on site.",
       "openingHours": "09:30–17:00 (last entry 16:00). Closed Mondays (or next weekday if holiday) and Dec 29–Jan 1."
     },
@@ -18,7 +18,7 @@
       "description": "約400品種・5,200株のバラが咲き誇る都内最大級のバラ園を擁する植物公園です。大温室やつつじ園、梅園など、年間を通じて多彩な植物の美しさを鑑賞できます。",
       "highlights": ["神代植物公園の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "散策自由。事前予約は不要です。",
+      "reservation": "事前予約不要。当日券を現地でご購入ください。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "09:30〜17:00（最終入園16:00）。休園日：月曜（祝日の場合は翌平日）、12月29日〜1月1日。"
     }
@@ -83,7 +83,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no reservation required.",
+  "reservation": "No reservation needed; tickets are sold on site.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -142,7 +142,7 @@
   "businessHours": "09:30–17:00 (last entry 16:00). Closed Mondays (or next weekday if holiday) and Dec 29–Jan 1.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Jindai_Botanical_Garden-8.jpg/1920px-Jindai_Botanical_Garden-8.jpg",
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "散策自由。事前予約は不要です。",
+  "reservationJa": "事前予約不要。当日券を現地でご購入ください。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "09:30–17:00 (last entry 16:00). Closed Mondays (or next weekday if holiday) and Dec 29–Jan 1.",
   "openingHoursJa": "09:30〜17:00（最終入園16:00）。休園日：月曜（祝日の場合は翌平日）、12月29日〜1月1日。",

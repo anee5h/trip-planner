@@ -9887,7 +9887,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-20.
 - Reason: Reconcile all 92 EN/JA and cross-field opening-hours contradictions against live official sources (preserving frozen KAI-306 reviewed wording/metadata for sample records) and resolve all 56 EN/JA reservation contradictions (LOCALE_HOURS_CONFLICT 28->0, HOURS_CROSS_FIELD_CONFLICT 15->0, LOCALE_RESERVATION_CONFLICT 56->0, AREA_VENUE_CLAIM 138->103).
 - Related PR: KAI-573 (Local work).
-- Canonical SHA-256: `36e2853e7156` → `826197219a59`.
+- Canonical SHA-256: `36e2853e7156` → `887f5527050a`.
 - Revert: no.
 
 - Source (2026-12-20): [https://88shikokuhenro.jp/](https://88shikokuhenro.jp/).
@@ -9971,6 +9971,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-20): [https://www.tokyo-park.or.jp/park/kiyosumi/](https://www.tokyo-park.or.jp/park/kiyosumi/).
 - Source (2026-12-20): [https://www.tokyo-park.or.jp/park/mukojima-hyakkaen/](https://www.tokyo-park.or.jp/park/mukojima-hyakkaen/).
 - Source (2026-12-20): [https://www.tokyo-zoo.net/tama/index.html](https://www.tokyo-zoo.net/tama/index.html).
+- Source (2026-12-20): [https://www.tokyo-zoo.net/ueno/visitor-info/tickets/index.html](https://www.tokyo-zoo.net/ueno/visitor-info/tickets/index.html).
 - Source (2026-12-20): [https://www.town.china.lg.jp/](https://www.town.china.lg.jp/).
 - Source (2026-12-20): [https://www.town.miharu.fukushima.jp/soshiki/7/02-0101setumei1.html](https://www.town.miharu.fukushima.jp/soshiki/7/02-0101setumei1.html).
 - Source (2026-12-20): [https://www.tsutenkaku.co.jp/](https://www.tsutenkaku.co.jp/).
@@ -10467,7 +10468,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### ueno-zoo
 
-- Changed paths: `reservation`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`.
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.ja.reservation`, `reservationJa`, `openingHours`, `openingHoursJa`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`.
 
 ### usuzumi-zakura
 

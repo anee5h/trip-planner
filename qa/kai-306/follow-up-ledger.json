@@ -347633,6 +347633,10 @@
           "checkedOn": "2026-12-20"
         },
         {
+          "url": "https://www.tokyo-zoo.net/ueno/visitor-info/tickets/index.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
           "url": "https://www.town.china.lg.jp/",
           "checkedOn": "2026-12-20"
         },
@@ -347655,7 +347659,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "36e2853e715624fb37b2192620872ba5b6775ecb3c30c49bf19819e0010921cb",
-      "afterCanonicalSha256": "826197219a591860cb76032b50f4e66e544aa1c930d942c557029f6036db67e8",
+      "afterCanonicalSha256": "887f5527050ae77200182d42ca11684b83e00ea0094a140a7de5372ce772b423",
       "records": [
         {
           "id": "akashi-kaikyo-bridge",
@@ -348672,7 +348676,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -348686,7 +348690,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -348700,7 +348704,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["businessHours"],
@@ -348714,7 +348718,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -348853,7 +348857,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -348867,7 +348871,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -348881,7 +348885,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required.",
+              "after": "No reservation needed; tickets are sold on site.",
               "beforeParentKeys": [
                 "id",
                 "name",
@@ -349024,7 +349028,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -350078,7 +350082,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -350092,7 +350096,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -350106,7 +350110,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required.",
+              "after": "No reservation needed; tickets are sold on site.",
               "beforeParentKeys": [
                 "id",
                 "name",
@@ -350251,7 +350255,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -350689,28 +350693,28 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "reservation"],
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "ja", "reservation"],
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["reservationJa"],
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             }
           ]
         },
@@ -350722,7 +350726,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required.",
+              "after": "No reservation needed; tickets are sold on site.",
               "beforeParentKeys": [
                 "id",
                 "name",
@@ -350853,7 +350857,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -350867,7 +350871,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -350881,7 +350885,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -351321,7 +351325,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -351335,7 +351339,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -351349,7 +351353,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["businessHours"],
@@ -351363,7 +351367,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -352596,7 +352600,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -352610,7 +352614,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -352624,7 +352628,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required.",
+              "after": "No reservation needed; tickets are sold on site.",
               "beforeParentKeys": [
                 "id",
                 "name",
@@ -352765,7 +352769,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHoursJa"],
@@ -353138,7 +353142,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -353152,7 +353156,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -353166,7 +353170,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["businessHours"],
@@ -353180,7 +353184,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -354323,7 +354327,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required.",
+              "after": "No reservation needed; tickets are sold on site.",
               "beforeParentKeys": [
                 "id",
                 "name",
@@ -354456,7 +354460,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -354470,7 +354474,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -354484,7 +354488,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -354553,7 +354557,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -354567,7 +354571,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -354581,7 +354585,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["businessHours"],
@@ -354595,7 +354599,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -359533,7 +359537,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -359547,7 +359551,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -359561,7 +359565,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["businessHours"],
@@ -359575,7 +359579,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -360454,7 +360458,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["businessHours"],
@@ -360468,7 +360472,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -360482,7 +360486,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -360496,7 +360500,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
@@ -361217,28 +361221,63 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
+            },
+            {
+              "path": ["businessHours"],
+              "beforePresent": true,
+              "before": "09:30 - 17:00 (Closed Mondays)",
+              "afterPresent": true,
+              "after": "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays."
             },
             {
               "path": ["content", "en", "reservation"],
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "ja", "reservation"],
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["reservationJa"],
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
+            },
+            {
+              "path": ["openingHours"],
+              "beforePresent": true,
+              "before": "09:30-17:00, closed Mon (Dec 29-Jan 1), last entry 16:00",
+              "afterPresent": true,
+              "after": "09:30–17:00 (last entry 16:00); closed Mondays (or next weekday if holiday) and Dec 29–Jan 1; may open on some Mondays."
+            },
+            {
+              "path": ["openingHoursJa"],
+              "beforePresent": true,
+              "before": "09:30〜17:00（月曜休園・12/29〜1/1、最終入園16:00）",
+              "afterPresent": true,
+              "after": "09:30〜17:00（最終入園16:00）。休園日：月曜（祝日の場合は翌平日）、12月29日〜1月1日（一部の月曜は開園する場合あり）。"
+            },
+            {
+              "path": ["openingHoursMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://www.tokyo-zoo.net/zoo/ueno/",
+              "afterPresent": true,
+              "after": "https://www.tokyo-zoo.net/ueno/visitor-info/tickets/index.html"
+            },
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-09-05",
+              "afterPresent": true,
+              "after": "2026-12-20"
             }
           ]
         },
@@ -361904,7 +361943,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["businessHours"],
@@ -361918,7 +361957,7 @@
               "beforePresent": true,
               "before": "Open access; no entrance reservation required.",
               "afterPresent": true,
-              "after": "Open access; no reservation required."
+              "after": "No reservation needed; tickets are sold on site."
             },
             {
               "path": ["content", "en", "openingHours"],
@@ -361932,7 +361971,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["content", "ja", "openingHours"],
@@ -361946,7 +361985,7 @@
               "beforePresent": true,
               "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
               "afterPresent": true,
-              "after": "散策自由。事前予約は不要です。"
+              "after": "事前予約不要。当日券を現地でご購入ください。"
             },
             {
               "path": ["openingHours"],
