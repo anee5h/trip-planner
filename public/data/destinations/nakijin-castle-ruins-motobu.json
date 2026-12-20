@@ -63,7 +63,7 @@
       ],
       "reservationInfo": "Tickets purchased at ticket office at entrance.",
       "parkingInfo": "Free visitor parking available on site.",
-      "openingHours": "08:00 - 18:00 (May to August until 19:00)."
+      "openingHours": "8:00–18:00 (Jan–Apr, Sep–Dec; last entry 17:30); 8:00–19:00 (May–Aug; last entry 18:30). Open year-round."
     },
     "ja": {
       "name": "今帰仁城跡",
@@ -75,7 +75,7 @@
       ],
       "reservationInfo": "現地チケット売場にて購入（歴史文化センター共通券）。",
       "parkingInfo": "無料駐車場あり。",
-      "openingHours": "08:00〜18:00（5月〜8月は19:00まで）。"
+      "openingHours": "8:00〜18:00（1〜4月・9〜12月、最終入場17:30）、8:00〜19:00（5〜8月、最終入場18:30）。年中無休。"
     }
   },
   "coordinates": {
@@ -141,7 +141,7 @@
   "notesJa": "世界遺産の城跡。1月下旬には沖縄で最も早い桜が見られます。",
   "transportZoneId": "okinawa-main",
   "description": "A 14th-century World Heritage fortress of the Hokuzan Kingdom featuring undulating Ryukyu limestone walls snake-like along mountain ridges with sweeping East China Sea ocean views.",
-  "openingHoursJa": "08:30〜17:30（夏季 18:30まで、最終入場は閉園30分前）",
+  "openingHoursJa": "8:00〜18:00（1〜4月・9〜12月、最終入場17:30）、8:00〜19:00（5〜8月、最終入場18:30）。年中無休。",
   "durationMetadata": {
     "method": "model",
     "modelVersion": "duration-model-v1",
@@ -187,10 +187,11 @@
     "kind": "unavailable",
     "reason": "other"
   },
-  "businessHours": "08:30 - 17:30 (Apr-Sep to 18:30; entry until 30 min before close); open year-round",
+  "businessHours": "8:00–18:00 (Jan–Apr, Sep–Dec; last entry 17:30); 8:00–19:00 (May–Aug; last entry 18:30). Open year-round.",
   "officialWebsite": "https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html",
   "openingHoursMetadata": {
-    "sourceUrl": "https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html",
-    "verifiedAt": "2026-09-05"
-  }
+    "sourceUrl": "https://www.nakijinjoseki-osi.jp/",
+    "verifiedAt": "2026-12-20"
+  },
+  "openingHours": "8:00–18:00 (Jan–Apr, Sep–Dec; last entry 17:30); 8:00–19:00 (May–Aug; last entry 18:30). Open year-round."
 }

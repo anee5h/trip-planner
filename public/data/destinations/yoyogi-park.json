@@ -9,7 +9,7 @@
       "description": "A vast, lively urban park adjacent to Harajuku, popular for weekend picnicking, street performances, and seasonal cherry blossom viewing. It features expansive lawns, wooded walking trails, and peaceful fountains.",
       "highlights": ["Nature", "Park", "Relaxation"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "Open access; no reservation required.",
       "parking": "Park parking lot available on site.",
       "openingHours": "24 Hours (Open access)"
     },
@@ -18,7 +18,7 @@
       "description": "原宿に隣接する広大な都立公園で、ピクニックやストリートパフォーマンス、お花見の名所として親しまれています。緑豊かな木々や広場、美しい池が広がる市民の憩いの場です。",
       "highlights": ["代々木公園の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "散策自由。事前予約は不要です。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "散策自由（24時間開放）"
     }
@@ -77,7 +77,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "Open access; no reservation required.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -136,7 +136,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fountain_Yoyogipark.JPG"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "散策自由。事前予約は不要です。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "24 Hours (Open access)",
   "openingHoursJa": "散策自由（24時間開放）",

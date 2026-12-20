@@ -9,18 +9,18 @@
       "description": "A pristine botanical research forest featuring over 1,500 cherry trees representing 250 species across Japan. Its quiet woodland trails offer rare botanical views and birdwatching throughout the seasons.",
       "highlights": ["Nature", "Science", "Walking"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "Open access; no reservation required.",
       "parking": "Park parking lot available on site.",
-      "openingHours": "24 Hours (Open access)"
+      "openingHours": "Garden grounds: 09:30–16:00 (last entry 15:30; opens 09:00 in Apr); closed Mon (except public holidays) and Dec 26–Jan 6."
     },
     "ja": {
       "name": "多摩森林科学園",
       "description": "日本全国から集められた約250種類・1,500本のサクラを保存・研究する森林総合研究所の庭園です。豊かな自然林の散策路で、四季の貴重な植物と野鳥観察を楽しめます。",
       "highlights": ["多摩森林科学園の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "散策自由。事前予約は不要です。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "散策自由（24時間開放）"
+      "openingHours": "園内：09:30〜16:00（最終入園15:30、4月は09:00開園）。月曜休園（祝日の場合は翌平日休園）、12/26〜1/6休園。"
     }
   },
   "prefecture": "Tokyo",
@@ -83,7 +83,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "Open access; no reservation required.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -133,13 +133,13 @@
     "confidence": "low"
   },
   "officialWebsite": "https://www.ffpri.go.jp/tmk/en/",
-  "businessHours": "09:30 - 16:00 (Last entry 15:30; opens 09:00 in April); closed Mondays (unless public holiday) and Dec 26 - Jan 6",
+  "businessHours": "Garden grounds: 09:30–16:00 (last entry 15:30; opens 09:00 in Apr); closed Mon (except public holidays) and Dec 26–Jan 6.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TAMA_FOREST_SCIENCE_GARDEN.JPG/1920px-TAMA_FOREST_SCIENCE_GARDEN.JPG",
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "散策自由。事前予約は不要です。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:30-16:00, closed Mon (Dec 29-Jan 4)",
-  "openingHoursJa": "09:30-16:00, closed Mon (Dec 29-Jan 4)",
+  "openingHours": "Garden grounds: 09:30–16:00 (last entry 15:30; opens 09:00 in Apr); closed Mon (except public holidays) and Dec 26–Jan 6.",
+  "openingHoursJa": "園内：09:30〜16:00（最終入園15:30、4月は09:00開園）。月曜休園（祝日の場合は翌平日休園）、12/26〜1/6休園。",
   "municipalityId": "Tokyo:hachioji",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -202,7 +202,7 @@
   "wikidataId": "Q5788556",
   "openingHoursMetadata": {
     "sourceUrl": "https://www.ffpri.go.jp/tmk/visit/index.html",
-    "verifiedAt": "2026-09-05"
+    "verifiedAt": "2026-12-20"
   },
   "closurePeriods": [
     {

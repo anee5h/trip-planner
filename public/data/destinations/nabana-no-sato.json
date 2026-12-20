@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nabana_no_Sato_(Winter_Illumination),_Kuwana,_Mie,_Japan,_なばなの里,_三重,_三重県_-_panoramio.jpg"
   },
   "officialWebsite": "https://www.nagashima-onsen.co.jp/nabana/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Park typically 10:00–21:00 or 10:00–22:00 (seasonal, last entry 30 min before close); maintenance closures in Jan & Jul",
+  "openingHoursJa": "園内は通常10:00〜21:00または10:00〜22:00（時期・曜日により変動、最終受付は閉園30分前）。1月・7月にメンテナンス休業あり",
   "municipalityId": "Mie:kuwana",
   "status": "published",
   "travelEstimate": {
@@ -79,7 +79,7 @@
       "notes": "Admission varies by season (¥2,500+ incl. illumination); the winter lights run October-May.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Park typically 10:00–21:00 or 10:00–22:00 (seasonal, last entry 30 min before close); maintenance closures in Jan & Jul"
     },
     "ja": {
       "name": "なばなの里",
@@ -92,7 +92,7 @@
       "notes": "入場料は季節により異なります（イルミネーション込みで2,500円〜）。冬のイルミネーションは10月〜5月まで。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "園内は通常10:00〜21:00または10:00〜22:00（時期・曜日により変動、最終受付は閉園30分前）。1月・7月にメンテナンス休業あり"
     }
   },
   "editorial": {
@@ -177,5 +177,10 @@
     "summer": 5,
     "autumn": 8,
     "winter": 10
+  },
+  "openingHours": "Park typically 10:00–21:00 or 10:00–22:00 (seasonal, last entry 30 min before close); maintenance closures in Jan & Jul",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.nagashima-onsen.co.jp/nabana/"
   }
 }

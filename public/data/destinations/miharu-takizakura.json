@@ -64,8 +64,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miharu_Takizakura_02.jpg"
   },
   "officialWebsite": "https://www.town.miharu.fukushima.jp/soshiki/7/02-0101setumei1.html",
-  "businessHours": "Open access (tree park); seasonal viewing fee and night illumination during bloom",
-  "openingHoursJa": "見頃の時期のみ有料（観桜料500円、中学生以下無料）。夜間ライトアップあり。",
+  "businessHours": "Bloom season viewing 06:00–18:00, night illumination 18:00–21:00 (off-season free access)",
+  "openingHoursJa": "開花時期の観桜時間6:00〜18:00、夜桜ライトアップ18:00〜21:00（期間外は自由見学）",
   "municipalityId": "Fukushima:miharu",
   "collections": [
     {
@@ -88,7 +88,7 @@
       "notes": "Viewing fee ¥500 in season. About 15 min by bus from Miharu Station.",
       "reservation": "None required",
       "parking": "Paid parking in season",
-      "openingHours": "Open access in season"
+      "openingHours": "Bloom season viewing 06:00–18:00, night illumination 18:00–21:00 (off-season free access)"
     },
     "ja": {
       "name": "三春滝桜",
@@ -97,7 +97,7 @@
       "notes": "見頃の時期のみ観桜料500円（中学生以下無料）。三春駅からバス約15分。",
       "reservation": "予約不要",
       "parking": "見頃時期は有料駐車場あり",
-      "openingHours": "シーズン中は開放"
+      "openingHours": "開花時期の観桜時間6:00〜18:00、夜桜ライトアップ18:00〜21:00（期間外は自由見学）"
     }
   },
   "editorial": {
@@ -199,5 +199,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Bloom season viewing 06:00–18:00, night illumination 18:00–21:00 (off-season free access)",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.town.miharu.fukushima.jp/soshiki/7/02-0101setumei1.html"
   }
 }

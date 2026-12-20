@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:NanatugamaEntrance.JPG"
   },
   "officialWebsite": "https://www.city.saikai.nagasaki.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Cave: 9:00–18:00 (Apr–Sep; last entry 17:30); 9:00–17:00 (Oct–Mar; last entry 16:30). Closed Dec 30–Jan 2.",
+  "openingHoursJa": "鍾乳洞：9:00〜18:00（4〜9月、最終受付17:30）、9:00〜17:00（10〜3月、最終受付16:30）。年末年始（12月30日〜1月2日）休洞。",
   "municipalityId": "Nagasaki:saikai",
   "status": "published",
   "travelEstimate": {
@@ -77,7 +77,7 @@
       "notes": "Admission ¥700 (adult). Located near the Yokoo coast; car access is easiest.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Cave: 9:00–18:00 (Apr–Sep; last entry 17:30); 9:00–17:00 (Oct–Mar; last entry 16:30). Closed Dec 30–Jan 2."
     },
     "ja": {
       "name": "七ツ釜鍾乳洞",
@@ -86,7 +86,7 @@
       "notes": "大人700円。横尾海岸の近くにあり、車でのアクセスが便利。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "鍾乳洞：9:00〜18:00（4〜9月、最終受付17:30）、9:00〜17:00（10〜3月、最終受付16:30）。年末年始（12月30日〜1月2日）休洞。"
     }
   },
   "editorial": {
@@ -156,5 +156,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Cave: 9:00–18:00 (Apr–Sep; last entry 17:30); 9:00–17:00 (Oct–Mar; last entry 16:30). Closed Dec 30–Jan 2.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.saikai.nagasaki.jp/"
   }
 }

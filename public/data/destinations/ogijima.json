@@ -52,8 +52,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogijima_island.jpg"
   },
   "officialWebsite": "https://setouchi-artfest.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Island accessible daily by ferry (departures from Takamatsu Port 8:00–18:10); local shops and art venues vary.",
+  "openingHoursJa": "フェリーで毎日渡島可能（高松港発 8:00〜18:10）。島内の施設・店舗は個別に営業時間が異なります。",
   "municipalityId": "Kagawa:takamatsu",
   "status": "published",
   "travelEstimate": {
@@ -81,7 +81,7 @@
       "notes": "Ferry from Takamatsu (~40 min); artworks change with the festival editions — check setouchi-artfest.jp.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Island accessible daily by ferry (departures from Takamatsu Port 8:00–18:10); local shops and art venues vary."
     },
     "ja": {
       "name": "男木島",
@@ -94,7 +94,7 @@
       "notes": "高松からフェリーで約40分。作品は芸術祭ごとに変わります。setouchi-artfest.jpでご確認ください。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "フェリーで毎日渡島可能（高松港発 8:00〜18:10）。島内の施設・店舗は個別に営業時間が異なります。"
     }
   },
   "editorial": {
@@ -205,5 +205,10 @@
     "method": "source-verified",
     "confidence": "medium",
     "basis": "Official operator/access evidence verifies the ferry corridor and the listed crossing duration; fare remains unavailable by design."
+  },
+  "openingHours": "Island accessible daily by ferry (departures from Takamatsu Port 8:00–18:10); local shops and art venues vary.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://setouchi-artfest.jp/"
   }
 }

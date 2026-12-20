@@ -51,7 +51,7 @@
       ],
       "reservationInfo": "Tickets purchased at entrance.",
       "parkingInfo": "Paid parking available at adjacent Matsuyama Park lot.",
-      "openingHours": "09:00 - 18:00 (Closed Wednesdays)."
+      "openingHours": "09:00–21:00 (daytime 09:00–18:00, evening 18:00–21:00; last entry 20:30). Closed Wednesdays (or next day if holiday)."
     },
     "ja": {
       "name": "福州園",
@@ -63,7 +63,7 @@
       ],
       "reservationInfo": "現地窓口でチケット購入。",
       "parkingInfo": "近隣の松山公園駐車場等を利用。",
-      "openingHours": "09:00〜18:00（水曜定休）。"
+      "openingHours": "09:00〜21:00（昼の部09:00〜18:00、夜の部18:00〜21:00、最終入園20:30）。休園日：水曜（祝日の場合は翌日）。"
     }
   },
   "coordinates": {
@@ -118,8 +118,8 @@
   "notesJa": "那覇の中心部近くにある静かな中国式庭園。福州との姉妹都市提携記念。",
   "transportZoneId": "okinawa-main",
   "description": "A serene traditional Chinese landscape garden constructed in Naha's Kumemura district using granite and wood imported from Fuzhou, China.",
-  "openingHours": "~08:30-17:30 (seasonal)",
-  "openingHoursJa": "〜08:30〜17:30（季節により変動）",
+  "openingHours": "09:00–21:00 (daytime 09:00–18:00, evening 18:00–21:00; last entry 20:30). Closed Wednesdays (or next day if holiday).",
+  "openingHoursJa": "09:00〜21:00（昼の部09:00〜18:00、夜の部18:00〜21:00、最終入園20:30）。休園日：水曜（祝日の場合は翌日）。",
   "crowdMetadata": {
     "method": "unknown",
     "modelVersion": "crowd-model-v1",
@@ -165,5 +165,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukush%C5%ABen",
   "wikipediaPageId": 18663904,
-  "wikidataId": "Q5507745"
+  "wikidataId": "Q5507745",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.fksn-okinawa.jp/"
+  }
 }

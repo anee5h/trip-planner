@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Night_view_from_Sarakurayama.jpg"
   },
   "officialWebsite": "https://www.sarakurayama-cablecar.co.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Cable car: 10:00–22:00 (Apr–Oct; last upbound 21:20); 10:00–20:00 (Nov–Mar; last upbound 19:20). Closed Tuesdays (except holidays) and annual maintenance.",
+  "openingHoursJa": "ケーブルカー：10:00〜22:00（4〜10月、上り最終21:20）、10:00〜20:00（11〜3月、上り最終19:20）。運休日：毎週火曜日（祝日除く）および年次点検期間。",
   "municipalityId": "Fukuoka:kitakyushu",
   "status": "published",
   "travelEstimate": {
@@ -79,7 +79,7 @@
       "notes": "Ropeway/cable car round trip ¥1,250. The night view is best on clear evenings; the summit has a restaurant and viewpoint.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Cable car: 10:00–22:00 (Apr–Oct; last upbound 21:20); 10:00–20:00 (Nov–Mar; last upbound 19:20). Closed Tuesdays (except holidays) and annual maintenance."
     },
     "ja": {
       "name": "皿倉山",
@@ -92,7 +92,7 @@
       "notes": "ケーブルカー往復1,250円。夜景は晴れた夜がおすすめ。山頂にはレストランと展望台があります。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "ケーブルカー：10:00〜22:00（4〜10月、上り最終21:20）、10:00〜20:00（11〜3月、上り最終19:20）。運休日：毎週火曜日（祝日除く）および年次点検期間。"
     }
   },
   "editorial": {
@@ -167,5 +167,10 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sarakura",
   "wikipediaPageId": 43348141,
-  "wikidataId": "Q11581132"
+  "wikidataId": "Q11581132",
+  "openingHours": "Cable car: 10:00–22:00 (Apr–Oct; last upbound 21:20); 10:00–20:00 (Nov–Mar; last upbound 19:20). Closed Tuesdays (except holidays) and annual maintenance.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.sarakurayama-cablecar.co.jp/"
+  }
 }

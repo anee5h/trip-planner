@@ -7,12 +7,14 @@
     "en": {
       "name": "Kyoto Railway Museum",
       "description": "A Kyoto museum where visitors can explore Japan’s railway history through preserved vehicles, engineering exhibits, and hands-on displays.",
-      "highlights": ["Museum"]
+      "highlights": ["Museum"],
+      "openingHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (except holidays/school breaks) & Dec 30–Jan 1"
     },
     "ja": {
       "name": "京都鉄道博物館",
       "description": "京都鉄道博物館は、保存車両や鉄道技術の展示、体験型の設備を通して日本の鉄道の歴史を学べる博物館です。",
-      "highlights": ["博物館"]
+      "highlights": ["博物館"],
+      "openingHours": "10:00〜17:00（最終入館16:30）。水曜休館（祝日・春/夏休み等は開館）、12/30〜1/1休館"
     }
   },
   "prefecture": "Kyoto",
@@ -162,12 +164,12 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "businessHours": "10:00-17:00 (last entry 16:30), closed Wednesdays",
+  "businessHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (except holidays/school breaks) & Dec 30–Jan 1",
   "nearHubs": ["kyoto-city"],
   "notesJa": "【見どころ】京都鉄道博物館は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】専用駐車場は無いため、公共交通機関をご利用ください。",
-  "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+  "openingHoursJa": "10:00〜17:00（最終入館16:30）。水曜休館（祝日・春/夏休み等は開館）、12/30〜1/1休館",
   "municipalityId": "Kyoto:kyoto",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -228,5 +230,10 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHours": "10:00–17:00 (last entry 16:30); closed Wednesdays (except holidays/school breaks) & Dec 30–Jan 1",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kyotorailwaymuseum.jp/en/"
   }
 }

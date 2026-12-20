@@ -7,12 +7,14 @@
     "en": {
       "name": "Ryoan-ji",
       "description": "A Kyoto Zen temple famous for its restrained rock garden, temple grounds, and the quiet atmosphere of its historic precincts.",
-      "highlights": ["History"]
+      "highlights": ["History"],
+      "openingHours": "8:00–17:00 (Mar–Nov); 8:30–16:30 (Dec–Feb). Open year-round."
     },
     "ja": {
       "name": "京都市",
       "description": "龍安寺は簡素な石庭で知られる京都の禅寺で、歴史ある境内の静かな雰囲気を味わえます。",
-      "highlights": ["歴史"]
+      "highlights": ["歴史"],
+      "openingHours": "8:00〜17:00（3〜11月）、8:30〜16:30（12〜2月）。年中無休。"
     }
   },
   "prefecture": "Kyoto",
@@ -169,12 +171,12 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "businessHours": "08:00 - 17:00 (Dec-Feb: 08:30 - 16:30)",
+  "businessHours": "8:00–17:00 (Mar–Nov); 8:30–16:30 (Dec–Feb). Open year-round.",
   "nearHubs": ["kyoto-city"],
   "notesJa": "【見どころ】京都市は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】専用駐車場は無いため、公共交通機関をご利用ください。",
-  "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+  "openingHoursJa": "8:00〜17:00（3〜11月）、8:30〜16:30（12〜2月）。年中無休。",
   "municipalityId": "Kyoto:kyoto",
   "comfortMetadata": {
     "method": "model",
@@ -224,5 +226,10 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHours": "8:00–17:00 (Mar–Nov); 8:30–16:30 (Dec–Feb). Open year-round.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.kyoto.lg.jp/"
   }
 }

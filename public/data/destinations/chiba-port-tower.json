@@ -84,7 +84,7 @@
   "placeType": "destination",
   "areaId": "chiba-port",
   "officialWebsite": "https://chiba-porttower.com/",
-  "businessHours": "09:00-21:00 (Jun-Sep), 09:00-19:00/20:00 (Oct-May); last entry 30 min before close",
+  "businessHours": "Jun–Sep: 09:00–21:00. Oct–May: 09:00–19:00 (Mon–Fri), 09:00–20:00 (Sat, Sun & holidays). Last entry 30 min before close. Closed 4th Mon of even months and Dec 28–31.",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -140,7 +140,7 @@
       ],
       "reservation": "No advance reservation required; tickets available on arrival.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00-21:00 (Jun-Sep), 09:00-19:00/20:00 (Oct-May); last entry 30 min before close"
+      "openingHours": "Jun–Sep: 09:00–21:00. Oct–May: 09:00–19:00 (Mon–Fri), 09:00–20:00 (Sat, Sun & holidays). Last entry 30 min before close. Closed 4th Mon of even months and Dec 28–31."
     },
     "ja": {
       "name": "千葉ポートタワー",
@@ -153,7 +153,7 @@
       ],
       "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00〜21:00（6〜9月）、09:00〜19:00/20:00（10〜5月）"
+      "openingHours": "6月〜9月：09:00〜21:00。10月〜5月：09:00〜19:00（平日）、09:00〜20:00（土日祝）。最終入館は閉館30分前。休館日：偶数月の第4月曜、12月28日〜31日。"
     }
   },
   "ratingMetadata": {
@@ -163,8 +163,8 @@
   },
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Jun–Sep: 09:00–21:00. Oct–May: 09:00–19:00 (Mon–Fri), 09:00–20:00 (Sat, Sun & holidays). Last entry 30 min before close. Closed 4th Mon of even months and Dec 28–31.",
+  "openingHoursJa": "6月〜9月：09:00〜21:00。10月〜5月：09:00〜19:00（平日）、09:00〜20:00（土日祝）。最終入館は閉館30分前。休館日：偶数月の第4月曜、12月28日〜31日。",
   "municipalityId": "Chiba:chiba",
   "seasonMetadata": {
     "method": "model",
@@ -219,5 +219,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chiba_Port_Tower",
   "wikipediaPageId": 9087885,
-  "wikidataId": "Q5095310"
+  "wikidataId": "Q5095310",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://chiba-porttower.com/"
+  }
 }

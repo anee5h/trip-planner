@@ -77,7 +77,7 @@
     "min": 6,
     "max": 12
   },
-  "businessHours": "09:00 - 17:00 (Daily)",
+  "businessHours": "City area open daily; commercial and venue hours vary",
   "kind": "city",
   "editorial": {
     "lifecycle": "published",
@@ -127,7 +127,7 @@
       "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
       "reservation": "No advance reservation required; tickets available on arrival.",
       "parking": "Commercial district paid parking garages available nearby.",
-      "openingHours": "10:00 - 20:00"
+      "openingHours": "City area open daily; commercial and venue hours vary"
     },
     "ja": {
       "name": "町田市",
@@ -135,7 +135,7 @@
       "highlights": ["庭園散策", "公園散策", "町田市の名所"],
       "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "10:00 - 20:00（店舗により異なる）"
+      "openingHours": "市内エリアは終日通行可（各店舗・施設の営業時間は異なります）"
     }
   },
   "ratingMetadata": {
@@ -145,8 +145,8 @@
   },
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "10:00 - 20:00",
-  "openingHoursJa": "10:00 - 20:00（店舗により異なる）",
+  "openingHours": "City area open daily; commercial and venue hours vary",
+  "openingHoursJa": "市内エリアは終日通行可（各店舗・施設の営業時間は異なります）",
   "municipalityId": "Tokyo:machida",
   "imageMetadata": {
     "source": "Wikimedia Commons",

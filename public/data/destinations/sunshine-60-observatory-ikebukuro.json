@@ -79,7 +79,7 @@
     "max": 4
   },
   "officialWebsite": "https://sunshinecity.jp/observatory/",
-  "businessHours": "11:00 - 21:00 (Last admission 20:00)",
+  "businessHours": "11:00–21:00 (last entry 20:00).",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -134,7 +134,7 @@
       ],
       "reservation": "No advance reservation required; tickets available on arrival.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "11:00-21:00 (last entry 20:00)"
+      "openingHours": "11:00–21:00 (last entry 20:00)."
     },
     "ja": {
       "name": "サンシャイン60展望台 てんぼうパーク",
@@ -146,7 +146,7 @@
       ],
       "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "11:00〜21:00（最終入場 20:00）"
+      "openingHours": "11:00〜21:00（最終入場20:00）。"
     }
   },
   "ratingMetadata": {
@@ -156,8 +156,8 @@
   },
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "11:00–21:00 (last entry 20:00).",
+  "openingHoursJa": "11:00〜21:00（最終入場20:00）。",
   "municipalityId": "Tokyo:toshima",
   "seasonMetadata": {
     "method": "model",
@@ -208,5 +208,9 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://sunshinecity.jp/observatory/"
   }
 }

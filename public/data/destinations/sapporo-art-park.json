@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SAKURAKO_-_SAPPORO_ART_PARK._(33696175123).jpg"
   },
   "officialWebsite": "https://artpark.or.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Park: 9:45–17:00 (Sep–May); 9:45–17:30 (Jun–Aug). Open daily Apr 29–Nov 3; closed Mondays Nov 4–Apr 28 (or next weekday if a holiday) and Dec 29–Jan 3.",
+  "openingHoursJa": "園内：9:45〜17:00（9〜5月）、9:45〜17:30（6〜8月）。4月29日〜11月3日は無休、11月4日〜4月28日は月曜休園（祝日の場合は翌平日）および12月29日〜1月3日休園。",
   "municipalityId": "Hokkaido:sapporo",
   "status": "published",
   "travelEstimate": {
@@ -79,7 +79,7 @@
       "notes": "Park admission free; museum ¥900 (adult). About 40 min by bus from Sapporo Station.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Park: 9:45–17:00 (Sep–May); 9:45–17:30 (Jun–Aug). Open daily Apr 29–Nov 3; closed Mondays Nov 4–Apr 28 (or next weekday if a holiday) and Dec 29–Jan 3."
     },
     "ja": {
       "name": "札幌芸術の森",
@@ -92,7 +92,7 @@
       "notes": "公園入場無料、美術館は大人900円。札幌駅からバスで約40分。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "園内：9:45〜17:00（9〜5月）、9:45〜17:30（6〜8月）。4月29日〜11月3日は無休、11月4日〜4月28日は月曜休園（祝日の場合は翌平日）および12月29日〜1月3日休園。"
     }
   },
   "editorial": {
@@ -166,5 +166,10 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sapporo_Art_Park",
   "wikipediaPageId": 66169753,
-  "wikidataId": "Q11249476"
+  "wikidataId": "Q11249476",
+  "openingHours": "Park: 9:45–17:00 (Sep–May); 9:45–17:30 (Jun–Aug). Open daily Apr 29–Nov 3; closed Mondays Nov 4–Apr 28 (or next weekday if a holiday) and Dec 29–Jan 3.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://artpark.or.jp/"
+  }
 }

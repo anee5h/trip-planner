@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wakakusa,_Mountain_Trail_001.jpg"
   },
   "officialWebsite": "https://www.city.nara.lg.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Hiking gates: 09:00–17:00 (3rd Sat in Mar to 2nd Sun in Dec); closed in winter.",
+  "openingHoursJa": "登山ゲート：09:00〜17:00（3月第3土曜〜12月第2日曜）。冬季閉山。",
   "municipalityId": "Nara:nara",
   "status": "published",
   "travelEstimate": {
@@ -79,7 +79,7 @@
       "notes": "Admission ¥150 (adult) for the hill; the night view over Nara and the Great Buddha Hall is the draw.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Hiking gates: 09:00–17:00 (3rd Sat in Mar to 2nd Sun in Dec); closed in winter."
     },
     "ja": {
       "name": "若草山",
@@ -92,7 +92,7 @@
       "notes": "入山料は大人150円。奈良の街並みや大仏殿を望む夜景が魅力です。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "登山ゲート：09:00〜17:00（3月第3土曜〜12月第2日曜）。冬季閉山。"
     }
   },
   "editorial": {
@@ -167,5 +167,10 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Wakakusa",
   "wikipediaPageId": 10283905,
-  "wikidataId": "Q2428328"
+  "wikidataId": "Q2428328",
+  "openingHours": "Hiking gates: 09:00–17:00 (3rd Sat in Mar to 2nd Sun in Dec); closed in winter.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.nara.lg.jp/"
+  }
 }

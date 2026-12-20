@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okinoerabu_Shoryudo01.jpg"
   },
   "officialWebsite": "https://www.town.china.lg.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Cave: 09:00–17:00 (last entry 16:30); closed Tue and during severe weather.",
+  "openingHoursJa": "鍾乳洞：09:00〜17:00（最終受付16:30）。火曜・悪天候時は休洞。",
   "municipalityId": "Kagoshima:china",
   "status": "published",
   "travelEstimate": {
@@ -77,7 +77,7 @@
       "notes": "Admission ¥600 (adult). Reach the island by ferry from Kagoshima; the cave is near China town.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Cave: 09:00–17:00 (last entry 16:30); closed Tue and during severe weather."
     },
     "ja": {
       "name": "昇竜洞",
@@ -86,7 +86,7 @@
       "notes": "大人600円。鹿児島からフェリーで島へ。洞窟は知名町の近くにある。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "鍾乳洞：09:00〜17:00（最終受付16:30）。火曜・悪天候時は休洞。"
     }
   },
   "editorial": {
@@ -157,5 +157,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Cave: 09:00–17:00 (last entry 16:30); closed Tue and during severe weather.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.town.china.lg.jp/"
   }
 }

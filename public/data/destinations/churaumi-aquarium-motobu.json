@@ -68,7 +68,7 @@
       ],
       "reservationInfo": "Tickets available online or convenience stores with discount, and at park entrance.",
       "parkingInfo": "Free P7 multi-story parking lot closest to aquarium entrance.",
-      "openingHours": "08:30 - 18:30 (Peak season until 20:00)."
+      "openingHours": "08:30–18:30 (last entry 17:30). Extended hours during peak seasons (until 20:00 or 21:00; check official schedule)."
     },
     "ja": {
       "name": "沖縄美ら海水族館",
@@ -80,7 +80,7 @@
       ],
       "reservationInfo": "現地窓口、WEBチケット、道の駅許田等で前売り券購入可能。",
       "parkingInfo": "水族館に最も近いP7立体駐車場（無料）が便利。",
-      "openingHours": "08:30〜18:30（繁忙期は20:00まで開館）。"
+      "openingHours": "08:30〜18:30（最終入館17:30）。繁忙期（夏期・GW等）は20:00または21:00まで延長開館（要公式サイト確認）。"
     }
   },
   "coordinates": {
@@ -135,8 +135,8 @@
   "notesJa": "ジンベエザメが見られる世界有数の大水槽。混雑を避けるなら午前中の到着がおすすめ。",
   "transportZoneId": "okinawa-main",
   "description": "One of the world's largest aquariums located inside Ocean Expo Park, world-renowned for its colossal 7,500m³ 'Kuroshio Sea' tank holding multiple whale sharks and reef manta rays.",
-  "openingHours": "08:30-18:30 (last entry 17:30; Jul 18-31 to 20:00, Aug to 21:00)",
-  "openingHoursJa": "08:30〜18:30（最終入場 17:30；7/18〜31 20:00、8月 21:00まで）",
+  "openingHours": "08:30–18:30 (last entry 17:30). Extended hours during peak seasons (until 20:00 or 21:00; check official schedule).",
+  "openingHoursJa": "08:30〜18:30（最終入館17:30）。繁忙期（夏期・GW等）は20:00または21:00まで延長開館（要公式サイト確認）。",
   "bestSeason": "Summer",
   "seasonMetadata": {
     "method": "model",
@@ -188,6 +188,6 @@
   "wikidataId": "Q1445750",
   "openingHoursMetadata": {
     "sourceUrl": "https://churaumi.okinawa/guide/hour/",
-    "verifiedAt": "2026-09-05"
+    "verifiedAt": "2026-12-20"
   }
 }

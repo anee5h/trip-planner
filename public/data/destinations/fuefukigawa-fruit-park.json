@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_Fruit_park_the_view_of_Kofu_basin_and_Mt._Fuji.jpg"
   },
   "officialWebsite": "https://fuefukigawafp.co.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Outdoor park area is open daily. Indoor facilities (Kudamono-kan & Wanpaku Dome): 09:00–17:00 (Nov–Mar and weekdays Apr–Oct), 09:00–18:00 (weekends & holidays Apr–Oct).",
+  "openingHoursJa": "屋外エリアは年中開放。屋内施設（くだもの館・わんぱくドーム）：09:00〜17:00（11月〜3月および4月〜10月の平日）、09:00〜18:00（4月〜10月の土日祝）。",
   "municipalityId": "Yamanashi:yamanashi",
   "status": "published",
   "travelEstimate": {
@@ -77,7 +77,7 @@
       "notes": "Free entry; the observation deck and seasonal illumination are the highlights. Combine with a daytime fruit-picking visit.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Outdoor park area is open daily. Indoor facilities (Kudamono-kan & Wanpaku Dome): 09:00–17:00 (Nov–Mar and weekdays Apr–Oct), 09:00–18:00 (weekends & holidays Apr–Oct)."
     },
     "ja": {
       "name": "笛吹川フルーツ公園",
@@ -90,7 +90,7 @@
       "notes": "入園無料。展望台と季節のイルミネーションが見どころ。日中はフルーツ狩りと組み合わせるのがおすすめです。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "屋外エリアは年中開放。屋内施設（くだもの館・わんぱくドーム）：09:00〜17:00（11月〜3月および4月〜10月の平日）、09:00〜18:00（4月〜10月の土日祝）。"
     }
   },
   "editorial": {
@@ -174,5 +174,10 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%AC%9B%E5%90%B9%E5%B7%9D%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E5%85%AC%E5%9C%92",
   "wikipediaPageId": 325406,
-  "wikidataId": "Q15506069"
+  "wikidataId": "Q15506069",
+  "openingHours": "Outdoor park area is open daily. Indoor facilities (Kudamono-kan & Wanpaku Dome): 09:00–17:00 (Nov–Mar and weekdays Apr–Oct), 09:00–18:00 (weekends & holidays Apr–Oct).",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://fuefukigawafp.co.jp/"
+  }
 }

@@ -9,18 +9,18 @@
       "description": "A tranquil Japanese stroll garden renowned for its expansive pond, stepping stones, and rare landscape rocks collected from across Japan. Built by Mitsubishi founder Iwasaki Yataro, it is an oasis of calm in eastern Tokyo.",
       "highlights": ["Nature", "Garden", "Relaxation"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "Open access; no reservation required.",
       "parking": "Park parking lot available on site.",
-      "openingHours": "24 Hours (Open access)"
+      "openingHours": "09:00–17:00 (last entry 16:30); closed Dec 29–Jan 1"
     },
     "ja": {
       "name": "清澄庭園",
       "description": "日本全国から集められた名石と大泉水が美しい静寂な回遊式林泉庭園です。三菱創業者・岩崎弥太郎によって造園され、四季折々の野鳥や水鏡に映る景色を堪能できます。",
       "highlights": ["清澄庭園の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "散策自由。事前予約は不要です。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "散策自由（24時間開放）"
+      "openingHours": "9:00〜17:00（最終入園16:30）。12/29〜1/1休園"
     }
   },
   "prefecture": "Tokyo",
@@ -77,7 +77,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "Open access; no reservation required.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -127,7 +127,7 @@
     "confidence": "low"
   },
   "officialWebsite": "https://www.gotokyo.org/en/destinations/eastern-tokyo/kiyosumi-shirakawa/index.html",
-  "businessHours": "09:00 - 17:00 (Last entry 16:30; closed Dec 29 - Jan 1)",
+  "businessHours": "09:00–17:00 (last entry 16:30); closed Dec 29–Jan 1",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Kiyosumi-4.JPG/1920px-Kiyosumi-4.JPG",
   "imageMetadata": {
     "source": "Wikimedia Commons",
@@ -136,10 +136,10 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiyosumi-4.JPG"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "散策自由。事前予約は不要です。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00-17:00",
-  "openingHoursJa": "09:00-17:00",
+  "openingHours": "09:00–17:00 (last entry 16:30); closed Dec 29–Jan 1",
+  "openingHoursJa": "9:00〜17:00（最終入園16:30）。12/29〜1/1休園",
   "municipalityId": "Tokyo:koto",
   "seasonMetadata": {
     "method": "unknown",
@@ -198,7 +198,7 @@
   "wikidataId": "Q4388146",
   "openingHoursMetadata": {
     "sourceUrl": "https://www.tokyo-park.or.jp/park/kiyosumi/",
-    "verifiedAt": "2026-09-05"
+    "verifiedAt": "2026-12-20"
   },
   "closurePeriods": [
     {

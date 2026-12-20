@@ -9,18 +9,18 @@
       "description": "A massive 180-hectare national park featuring vibrant ginkgo tree avenues, vast cosmos fields, boating lakes, and a traditional Japanese garden. It is Tachikawa's premier green space for outdoor recreation and seasonal flower festivals.",
       "highlights": ["Nature", "Park", "Seasonal"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "Open access; no reservation required.",
       "parking": "Park parking lot available on site.",
-      "openingHours": "24 Hours (Open access)"
+      "openingHours": "Park grounds: 09:30–17:00 (Mar–Oct), 09:30–18:00 (Apr–Sep Sat/Sun/holidays), 09:30–16:30 (Nov–Feb); closed Dec 31–Jan 1 and 3rd Mon–Fri of Jan."
     },
     "ja": {
       "name": "国営昭和記念公園",
       "description": "立川市に広がる180ヘクタールの国営公園で、黄金色のイチョウ並木やコスモスの大花畑、ボート池が人気です。四季の花まつりや日本庭園など、一日中楽しめる都内有数の公園です。",
       "highlights": ["国営昭和記念公園の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "散策自由。事前予約は不要です。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "散策自由（24時間開放）"
+      "openingHours": "園内：09:30〜17:00（3〜10月）、09:30〜18:00（4〜9月の土日祝）、09:30〜16:30（11〜2月）。12/31〜1/1および1月第3月曜〜金曜休園。"
     }
   },
   "prefecture": "Tokyo",
@@ -82,7 +82,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "Open access; no reservation required.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -138,13 +138,13 @@
     "confidence": "low"
   },
   "officialWebsite": "https://www.showakinen-koen.jp/",
-  "businessHours": "09:30 - 17:00 (Mar–Oct), 09:30 - 16:30 (Nov–Feb), closed Dec 31 - Jan 1 + February maintenance period; extended hours during festivals (see official calendar)",
+  "businessHours": "Park grounds: 09:30–17:00 (Mar–Oct), 09:30–18:00 (Apr–Sep Sat/Sun/holidays), 09:30–16:30 (Nov–Feb); closed Dec 31–Jan 1 and 3rd Mon–Fri of Jan.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Japanese_Garden_%40_Showa_Kinen_Park_%40_Tachikawa_%2810605877954%29.jpg/1920px-Japanese_Garden_%40_Showa_Kinen_Park_%40_Tachikawa_%2810605877954%29.jpg",
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "散策自由。事前予約は不要です。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:30-17:00 (Mar-Oct), 09:30-16:30 (Nov-Feb), closed Dec 31-Jan 1 + Feb maintenance",
-  "openingHoursJa": "09:30-17:00 (Mar-Oct), 09:30-16:30 (Nov-Feb), closed Dec 31-Jan 1 + Feb maintenance",
+  "openingHours": "Park grounds: 09:30–17:00 (Mar–Oct), 09:30–18:00 (Apr–Sep Sat/Sun/holidays), 09:30–16:30 (Nov–Feb); closed Dec 31–Jan 1 and 3rd Mon–Fri of Jan.",
+  "openingHoursJa": "園内：09:30〜17:00（3〜10月）、09:30〜18:00（4〜9月の土日祝）、09:30〜16:30（11〜2月）。12/31〜1/1および1月第3月曜〜金曜休園。",
   "municipalityId": "Tokyo:tachikawa",
   "seasonMetadata": {
     "method": "unknown",
@@ -201,7 +201,7 @@
   "wikidataId": "Q3915473",
   "openingHoursMetadata": {
     "sourceUrl": "https://www.showakinen-koen.jp/",
-    "verifiedAt": "2026-09-05"
+    "verifiedAt": "2026-12-20"
   },
   "closurePeriods": [
     {

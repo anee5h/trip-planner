@@ -74,7 +74,7 @@
     "max": 4
   },
   "officialWebsite": "https://www.raumen.co.jp/",
-  "businessHours": "11:00 - 21:00 (Weekends from 10:30)",
+  "businessHours": "11:00–21:00 (weekdays); 10:30–21:00 (weekends and holidays; last order 20:30). Closed Dec 31–Jan 1.",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -124,7 +124,7 @@
       "highlights": ["Museum", "Food", "Indoor"],
       "reservation": "No advance reservation required; tickets available on arrival.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "11:00-21:00 weekdays, 10:30-21:00 weekends"
+      "openingHours": "11:00–21:00 (weekdays); 10:30–21:00 (weekends and holidays; last order 20:30). Closed Dec 31–Jan 1."
     },
     "ja": {
       "name": "新横浜ラーメン博物館",
@@ -132,7 +132,7 @@
       "highlights": ["新横浜ラーメン博物館の名所"],
       "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "平日 11:00〜21:00、土日祝 10:30〜21:00"
+      "openingHours": "11:00〜21:00（平日）、10:30〜21:00（土日祝、ラストオーダー20:30）。休館日：年末年始（12月31日〜1月1日）。"
     }
   },
   "ratingMetadata": {
@@ -142,8 +142,8 @@
   },
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "11:00–21:00 (weekdays); 10:30–21:00 (weekends and holidays; last order 20:30). Closed Dec 31–Jan 1.",
+  "openingHoursJa": "11:00〜21:00（平日）、10:30〜21:00（土日祝、ラストオーダー20:30）。休館日：年末年始（12月31日〜1月1日）。",
   "municipalityId": "Kanagawa:yokohama",
   "seasonMetadata": {
     "method": "model",
@@ -203,5 +203,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Shin-Yokohama_Ramen_Museum",
   "wikipediaPageId": 148861,
-  "wikidataId": "Q864499"
+  "wikidataId": "Q864499",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.raumen.co.jp/"
+  }
 }

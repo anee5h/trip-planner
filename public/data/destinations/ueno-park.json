@@ -13,16 +13,16 @@
         "Tokyo National Museum & Art Galleries"
       ],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "Open access; no reservation required.",
       "parking": "Park parking lot available on site.",
-      "openingHours": "The park grounds are always open; individual facilities have separate hours."
+      "openingHours": "Park grounds are always open; facilities have separate hours."
     },
     "ja": {
       "name": "上野恩賜公園",
       "description": "日本初の公立公園。上野動物園、不忍池の蓮、東京国立博物館、国立西洋美術館、春の約800本の桜並木が多くの訪客を迎えます。",
       "highlights": ["桜と不忍池", "上野公園の文化・自然散策"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "散策自由。事前予約は不要です。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "公園は常時開園（各施設の営業時間は異なります）。"
     }
@@ -89,7 +89,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "Open access; no reservation required.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "schemaVersion": 2,
@@ -176,7 +176,7 @@
   },
   "businessHours": "Park grounds are always open; facilities have separate hours.",
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "散策自由。事前予約は不要です。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "Park grounds are always open; facilities have separate hours.",
   "openingHoursJa": "公園は常時開園（各施設の営業時間は異なります）。",

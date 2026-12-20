@@ -14,7 +14,7 @@
       ],
       "reservation": "No advance reservation required; tickets available on arrival.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:30-21:00 (last entry 20:00)"
+      "openingHours": "Spring/Summer: 10:00–19:00 weekdays (last entry 18:30), 09:30–20:00 weekends/holidays (last entry 19:30). Fall/Winter: 10:00–18:00 weekdays, 09:30–18:00 weekends/holidays (last entry 17:30)."
     },
     "ja": {
       "name": "サンシャイン水族館",
@@ -22,7 +22,7 @@
       "highlights": ["in散策", "サンシャイン水族館の名所"],
       "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:30〜21:00（最終入場 20:00）"
+      "openingHours": "春夏：平日10:00〜19:00（最終入場18:30）、土日祝09:30〜20:00（最終入場19:30）。秋冬：平日10:00〜18:00、土日祝09:30〜18:00（最終入場17:30）。"
     }
   },
   "prefecture": "Tokyo",
@@ -163,11 +163,11 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "businessHours": "09:00 - 20:00 (Last admission 19:30)",
+  "businessHours": "Spring/Summer: 10:00–19:00 weekdays (last entry 18:30), 09:30–20:00 weekends/holidays (last entry 19:30). Fall/Winter: 10:00–18:00 weekdays, 09:30–18:00 weekends/holidays (last entry 17:30).",
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Spring/Summer: 10:00–19:00 weekdays (last entry 18:30), 09:30–20:00 weekends/holidays (last entry 19:30). Fall/Winter: 10:00–18:00 weekdays, 09:30–18:00 weekends/holidays (last entry 17:30).",
+  "openingHoursJa": "春夏：平日10:00〜19:00（最終入場18:30）、土日祝09:30〜20:00（最終入場19:30）。秋冬：平日10:00〜18:00、土日祝09:30〜18:00（最終入場17:30）。",
   "municipalityId": "Tokyo:toshima",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -226,7 +226,7 @@
   "wikidataId": "Q11250698",
   "openingHoursMetadata": {
     "sourceUrl": "https://sunshinecity.jp/aquarium/",
-    "verifiedAt": "2026-09-05"
+    "verifiedAt": "2026-12-20"
   },
   "seasonMetadata": {
     "method": "unknown",

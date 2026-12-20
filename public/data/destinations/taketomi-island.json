@@ -75,8 +75,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Village_in_Taketomi_Island_-_located_at_southwest_Japan.jpg"
   },
   "officialWebsite": "https://taketomijima.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "Island area: open access; individual venue hours vary.",
+  "openingHoursJa": "島内：散策自由。各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Okinawa:taketomi",
   "status": "published",
   "travelEstimate": {
@@ -102,7 +102,7 @@
       "notes": "Ferry from Ishigaki takes ~10 min; rent a bicycle (¥500+) to tour the village and beaches.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "Island area: open access; individual venue hours vary."
     },
     "ja": {
       "name": "竹富島",
@@ -111,7 +111,7 @@
       "notes": "石垣島からフェリーで約10分。レンタサイクル（500円〜）で集落やビーチを巡れます。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "島内：散策自由。各施設の営業時間は施設ごとに異なります。"
     }
   },
   "editorial": {
@@ -200,5 +200,10 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Taketomi_Island",
   "wikipediaPageId": 1646995,
-  "wikidataId": "Q474560"
+  "wikidataId": "Q474560",
+  "openingHours": "Island area: open access; individual venue hours vary.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://taketomijima.jp/"
+  }
 }

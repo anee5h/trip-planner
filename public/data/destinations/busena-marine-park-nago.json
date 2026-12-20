@@ -60,7 +60,7 @@
       ],
       "reservationInfo": "Tickets purchased at park reception.",
       "parkingInfo": "Park visitor parking available inside Busena Resort grounds.",
-      "openingHours": "09:00 - 17:30 (April to October until 18:00)."
+      "openingHours": "Underwater Observatory: 09:00–18:00 (Apr–Oct, last entry 17:30), 09:00–17:30 (Nov–Mar, last entry 17:00). May suspend in rough weather."
     },
     "ja": {
       "name": "ブセナ海中公園・海中展望塔",
@@ -72,7 +72,7 @@
       ],
       "reservationInfo": "公園発券窓口にて当日券購入。",
       "parkingInfo": "敷地内（ザ・ブセナテラス隣接）専用駐車場あり。",
-      "openingHours": "09:00〜17:30（4月〜10月は18:00まで）。"
+      "openingHours": "海中展望塔：09:00〜18:00（4月〜10月、最終入場17:30）、09:00〜17:30（11月〜3月、最終入場17:00）。荒天時は中止の場合あり。"
     }
   },
   "coordinates": {
@@ -127,8 +127,8 @@
   "notesJa": "海中展望塔からサンゴと熱帯魚を眺められます。グラスボートも。",
   "transportZoneId": "okinawa-main",
   "description": "Okinawa's premier marine facility on Busena Cape, offering a 360-degree underwater observation tower and whale-shaped glass-bottom boat tours over coral reefs.",
-  "openingHours": "Park area ~08:00-18:30; underwater observatory has its own hours",
-  "openingHoursJa": "公園エリア 〜08:00〜18:30；海中展望塔は別途時間",
+  "openingHours": "Underwater Observatory: 09:00–18:00 (Apr–Oct, last entry 17:30), 09:00–17:30 (Nov–Mar, last entry 17:00). May suspend in rough weather.",
+  "openingHoursJa": "海中展望塔：09:00〜18:00（4月〜10月、最終入場17:30）、09:00〜17:30（11月〜3月、最終入場17:00）。荒天時は中止の場合あり。",
   "transportMetadata": {
     "method": "legacy-fallback",
     "modelVersion": "transport-access-v1",
@@ -175,5 +175,9 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.busena-marinepark.com/"
   }
 }

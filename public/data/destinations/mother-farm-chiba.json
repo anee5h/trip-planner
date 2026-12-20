@@ -41,7 +41,7 @@
   "bestSeason": "Spring",
   "weatherDependence": "high",
   "tags": ["Animals", "Farm", "Family"],
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "Open access; no reservation required.",
   "parking": "Park parking lot available on site.",
   "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
   "coordinates": {
@@ -72,7 +72,7 @@
     "max": 9
   },
   "officialWebsite": "https://www.motherfarm.co.jp/",
-  "businessHours": "Winter 10:00-16:00 weekdays / 9:30-16:00 weekends; summer longer; irregular closures",
+  "businessHours": "Feb–Nov: 09:30–16:30 weekdays, 09:00–17:00 weekends/holidays; Dec–Jan: 10:00–16:00 weekdays, 09:30–16:00 weekends/holidays; irregular closures in Dec–Jan weekdays",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -106,18 +106,18 @@
       "description": "Sprawling 250-hectare mountain farm overlooking Tokyo Bay with alpaca feeding, sheep shearing shows, and flower fields.",
       "highlights": ["Sheep Shearing Show", "Alpaca Farm", "Flower Fields"],
       "notes": "Best visited during clear weather for relaxing walking tours and seasonal foliage photos.",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "Open access; no reservation required.",
       "parking": "Park parking lot available on site.",
-      "openingHours": "24 Hours (Open access)"
+      "openingHours": "Feb–Nov: 09:30–16:30 weekdays, 09:00–17:00 weekends/holidays; Dec–Jan: 10:00–16:00 weekdays, 09:30–16:00 weekends/holidays; irregular closures in Dec–Jan weekdays"
     },
     "ja": {
       "name": "マザー牧場",
       "description": "Mother Farmは千葉県の豊かな自然と美しい景観が広がる名所です。四季折々の花々や静かな散策路があり、心地よい休日を過ごせます。",
       "highlights": ["マザー牧場の名所"],
       "notes": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "散策自由。事前予約は不要です。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "散策自由（24時間開放）"
+      "openingHours": "2〜11月：平日9:30〜16:30・土日祝9:00〜17:00、12〜1月：平日10:00〜16:00・土日祝9:30〜16:00（12〜1月平日に不定休あり）"
     }
   },
   "ratingMetadata": {
@@ -126,10 +126,10 @@
     "confidence": "high"
   },
   "notesJa": "天気の良い日に訪問し、四季折々の自然景観と散策を楽しむのがおすすめです。",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "散策自由。事前予約は不要です。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "Winter 10:00-16:00 weekdays / 9:30-16:00 weekends; summer longer; irregular closures",
-  "openingHoursJa": "Winter 10:00-16:00 weekdays / 9:30-16:00 weekends; summer longer; irregular closures",
+  "openingHours": "Feb–Nov: 09:30–16:30 weekdays, 09:00–17:00 weekends/holidays; Dec–Jan: 10:00–16:00 weekdays, 09:30–16:00 weekends/holidays; irregular closures in Dec–Jan weekdays",
+  "openingHoursJa": "2〜11月：平日9:30〜16:30・土日祝9:00〜17:00、12〜1月：平日10:00〜16:00・土日祝9:30〜16:00（12〜1月平日に不定休あり）",
   "municipalityId": "Chiba:futtsu",
   "imageMetadata": {
     "source": "Unsplash",
@@ -180,5 +180,9 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B6%E3%83%BC%E7%89%A7%E5%A0%B4",
   "wikipediaPageId": 505055,
-  "wikidataId": "Q575499"
+  "wikidataId": "Q575499",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.motherfarm.co.jp/"
+  }
 }

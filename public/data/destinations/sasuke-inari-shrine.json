@@ -11,7 +11,7 @@
       "notes": "Early morning visits provide a serene experience before tour groups arrive.",
       "reservation": "No reservation required for general temple ground visits.",
       "parking": "Temple visitor parking available on site.",
-      "openingHours": "08:30 - 16:30"
+      "openingHours": "Grounds open daily (daytime visits recommended). Shrine office: 9:00–17:00 (Mar–Oct); 9:00–16:00 (Nov–Feb)."
     },
     "ja": {
       "name": "佐助稲荷神社",
@@ -20,7 +20,7 @@
       "notes": "観光客で混雑する前の早朝の参拝が、最も静寂で洗練された雰囲気を体験できます。",
       "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "08:30 - 16:30（境内自由）"
+      "openingHours": "境内は終日参拝可能（日中の参拝推奨）。社務所：9:00〜17:00（3〜10月）、9:00〜16:00（11〜2月）。"
     }
   },
   "prefecture": "Kanagawa",
@@ -158,12 +158,12 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
+  "businessHours": "Grounds open daily (daytime visits recommended). Shrine office: 9:00–17:00 (Mar–Oct); 9:00–16:00 (Nov–Feb).",
   "notesJa": "観光客で混雑する前の早朝の参拝が、最も静寂で洗練された雰囲気を体験できます。",
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "08:30 - 16:30",
-  "openingHoursJa": "08:30 - 16:30（境内自由）",
+  "openingHours": "Grounds open daily (daytime visits recommended). Shrine office: 9:00–17:00 (Mar–Oct); 9:00–16:00 (Nov–Feb).",
+  "openingHoursJa": "境内は終日参拝可能（日中の参拝推奨）。社務所：9:00〜17:00（3〜10月）、9:00〜16:00（11〜2月）。",
   "municipalityId": "Kanagawa:kamakura",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -227,5 +227,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://sasukeinari.jp/"
   }
 }

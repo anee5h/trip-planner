@@ -59,8 +59,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takaoka_Daibutsu_1.jpg"
   },
   "officialWebsite": "https://www.info-toyama.com/attractions/21108",
-  "businessHours": "Open access (temple grounds)",
-  "openingHoursJa": "境内は自由に見学できます。",
+  "businessHours": "Inner corridor and office: 09:00–17:00; outdoor statue viewable from outside at any time.",
+  "openingHoursJa": "台座回廊・寺務所：09:00〜17:00。大仏外観は常時拝観可能。",
   "municipalityId": "Toyama:takaoka",
   "collections": [
     {
@@ -87,7 +87,7 @@
       "notes": "Free to view. About 20 min on foot from Takaoka Station.",
       "reservation": "None required",
       "parking": "Free temple parking",
-      "openingHours": "Open access"
+      "openingHours": "Inner corridor and office: 09:00–17:00; outdoor statue viewable from outside at any time."
     },
     "ja": {
       "name": "高岡大仏",
@@ -96,7 +96,7 @@
       "notes": "見学無料。高岡駅から徒歩約20分。",
       "reservation": "予約不要",
       "parking": "無料の寺駐車場あり",
-      "openingHours": "境内自由"
+      "openingHours": "台座回廊・寺務所：09:00〜17:00。大仏外観は常時拝観可能。"
     }
   },
   "editorial": {
@@ -172,5 +172,10 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "openingHours": "Inner corridor and office: 09:00–17:00; outdoor statue viewable from outside at any time.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.info-toyama.com/attractions/21108"
   }
 }

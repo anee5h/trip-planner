@@ -69,7 +69,7 @@
     "max": 7
   },
   "officialWebsite": "https://www.ghibli-museum.jp/",
-  "businessHours": "10:00-18:00, closed Tuesdays (reservation-only)",
+  "businessHours": "10:00–18:00 (advance reservation required). Closed Tuesdays and during scheduled maintenance/New Year holidays.",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -158,7 +158,7 @@
       ],
       "reservation": "Advance reservation required. Tickets are not sold at the museum.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "10:00-18:00 (closed Tuesdays; reservation-only)"
+      "openingHours": "10:00–18:00 (advance reservation required). Closed Tuesdays and during scheduled maintenance/New Year holidays."
     },
     "ja": {
       "name": "三鷹の森ジブリ美術館",
@@ -166,7 +166,7 @@
       "highlights": ["三鷹の森ジブリ美術館の名所"],
       "reservation": "入場は事前予約制です。美術館の窓口ではチケットを販売していません。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "10:00〜18:00（火曜休館・予約制）"
+      "openingHours": "10:00〜18:00（日時指定の予約制）。休館日：火曜、およびメンテナンス・年末年始期間。"
     }
   },
   "ratingMetadata": {
@@ -176,8 +176,8 @@
   },
   "reservationJa": "入場は事前予約制です。美術館の窓口ではチケットを販売していません。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "10:00-18:00",
-  "openingHoursJa": "10:00〜18:00（火曜休館・予約制）",
+  "openingHours": "10:00–18:00 (advance reservation required). Closed Tuesdays and during scheduled maintenance/New Year holidays.",
+  "openingHoursJa": "10:00〜18:00（日時指定の予約制）。休館日：火曜、およびメンテナンス・年末年始期間。",
   "municipalityId": "Tokyo:mitaka",
   "seasonMetadata": {
     "method": "model",
@@ -232,5 +232,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ghibli_Museum",
   "wikipediaPageId": 1958732,
-  "wikidataId": "Q947907"
+  "wikidataId": "Q947907",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.ghibli-museum.jp/"
+  }
 }
