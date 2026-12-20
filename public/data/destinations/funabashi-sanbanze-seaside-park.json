@@ -134,7 +134,7 @@
     },
     "scope": "open_area",
     "basis": "Public seaside park with free entry; optional paid facilities include clam digging, BBQ area, tennis courts, baseball field, and Environmental Learning Museum.",
-    "sourceUrls": ["https://www.sambanze.jp/"],
+    "sourceUrls": ["https://www.sambanze.jp/information/info_park.html"],
     "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
@@ -255,7 +255,7 @@
       "admission": [
         {
           "type": "official",
-          "url": "https://www.sambanze.jp/",
+          "url": "https://www.sambanze.jp/information/info_park.html",
           "title": "Funabashi Sanbanze Seaside Park official admission source",
           "accessedAt": "2026-12-20"
         }

@@ -133,7 +133,7 @@
     },
     "scope": "open_area",
     "basis": "Highway parking area with free entry and free parking; Tokyo Bay Aqua-Line toll applies to access by vehicle and shops/dining are charged separately.",
-    "sourceUrls": ["https://www.umihotaru.com/"],
+    "sourceUrls": ["https://www.umihotaru.com/guide/"],
     "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
@@ -243,7 +243,7 @@
       "admission": [
         {
           "type": "official",
-          "url": "https://www.umihotaru.com/",
+          "url": "https://www.umihotaru.com/guide/",
           "title": "Umihotaru official admission source",
           "accessedAt": "2026-12-20"
         }

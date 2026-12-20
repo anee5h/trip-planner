@@ -134,7 +134,7 @@
     },
     "scope": "open_area",
     "basis": "Public coastal sand dunes with free access and free adjacent park parking.",
-    "sourceUrls": ["https://www.nakatajima-sakyu.org/"],
+    "sourceUrls": ["https://www.nakatajima-sakyu.org/nakatajima-sakyu/"],
     "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
@@ -291,7 +291,7 @@
       "admission": [
         {
           "type": "official",
-          "url": "https://www.nakatajima-sakyu.org/",
+          "url": "https://www.nakatajima-sakyu.org/nakatajima-sakyu/",
           "title": "Nakatajima Sand Dunes official admission source",
           "accessedAt": "2026-12-20"
         }

@@ -303320,11 +303320,31 @@
         {
           "url": "https://www.visit-shizuoka.com/feature/detail_19.html",
           "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.umihotaru.com/guide/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.sambanze.jp/information/info_park.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.toyota-stadium.co.jp/visit/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nakatajima-sakyu.org/nakatajima-sakyu/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kanzanji.gr.jp/onsen",
+          "checkedOn": "2026-12-20"
         }
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "90600d94c705f58883ded9200060ad8c7181e4e4bbbc5e2fd3e8ae830c600c9a",
-      "afterCanonicalSha256": "05c789d578ae207261f3873221dc6d4257ac42a888977e70c4e844dcde4134a3",
+      "afterCanonicalSha256": "f824ec5c0ca1e3e673d5a50ad43c2d626c573a5e0c6c000440787febac9bdaba",
       "records": [
         {
           "id": "umihotaru",
@@ -303514,13 +303534,6 @@
               "after": "Highway parking area with free entry and free parking; Tokyo Bay Aqua-Line toll applies to access by vehicle and shops/dining are charged separately."
             },
             {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.umihotaru.com/guide/"],
-              "afterPresent": true,
-              "after": ["https://www.umihotaru.com/"]
-            },
-            {
               "path": ["admission", "checkedAt"],
               "beforePresent": true,
               "before": "2026-12-19",
@@ -303587,7 +303600,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.umihotaru.com/",
+                  "url": "https://www.umihotaru.com/guide/",
                   "title": "Umihotaru official admission source",
                   "accessedAt": "2026-12-20"
                 }
@@ -304530,13 +304543,6 @@
               "after": "Public seaside park with free entry; optional paid facilities include clam digging, BBQ area, tennis courts, baseball field, and Environmental Learning Museum."
             },
             {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.sambanze.jp/information/info_park.html"],
-              "afterPresent": true,
-              "after": ["https://www.sambanze.jp/"]
-            },
-            {
               "path": ["admission", "checkedAt"],
               "beforePresent": true,
               "before": "2026-12-19",
@@ -304642,7 +304648,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.sambanze.jp/",
+                  "url": "https://www.sambanze.jp/information/info_park.html",
                   "title": "Funabashi Sanbanze Seaside Park official admission source",
                   "accessedAt": "2026-12-20"
                 }
@@ -308970,7 +308976,7 @@
               "beforePresent": true,
               "before": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
               "afterPresent": true,
-              "after": "Multi-purpose stadium where entry depends on matches and events; guided stadium tours are ¥500 adult / ¥100 elementary–junior high / preschool free by prior arrangement."
+              "after": "Entry depends on the match or event. Guided stadium tours require separate payment and fees vary by course."
             },
             {
               "path": ["admission", "checkedAt"],
@@ -308984,7 +308990,7 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": ["https://www.toyota-stadium.co.jp/"]
+              "after": ["https://www.toyota-stadium.co.jp/visit/"]
             },
             {
               "path": ["editorial", "checkedAt"],
@@ -309097,7 +309103,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.toyota-stadium.co.jp/",
+                  "url": "https://www.toyota-stadium.co.jp/visit/",
                   "title": "Toyota Stadium official admission source",
                   "accessedAt": "2026-12-20"
                 }
@@ -311489,7 +311495,7 @@
               "beforePresent": true,
               "before": ["https://hamamatsu-daisuki.net/keyword10/dune.html"],
               "afterPresent": true,
-              "after": ["https://www.nakatajima-sakyu.org/"]
+              "after": ["https://www.nakatajima-sakyu.org/nakatajima-sakyu/"]
             },
             {
               "path": ["admission", "checkedAt"],
@@ -311609,7 +311615,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.nakatajima-sakyu.org/",
+                  "url": "https://www.nakatajima-sakyu.org/nakatajima-sakyu/",
                   "title": "Nakatajima Sand Dunes official admission source",
                   "accessedAt": "2026-12-20"
                 }
@@ -311840,7 +311846,7 @@
               "beforePresent": true,
               "before": ["https://www.kanzanji.gr.jp/access"],
               "afterPresent": true,
-              "after": ["https://www.kanzanji.gr.jp/"]
+              "after": ["https://www.kanzanji.gr.jp/onsen"]
             },
             {
               "path": ["admission", "checkedAt"],
@@ -311948,7 +311954,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.kanzanji.gr.jp/",
+                  "url": "https://www.kanzanji.gr.jp/onsen",
                   "title": "Kanzanji Onsen official admission source",
                   "accessedAt": "2026-12-20"
                 }

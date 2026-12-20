@@ -8570,7 +8570,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-20.
 - Reason: Replace placeholder opening hours and parking, missing openingHoursMetadata, remaining 6 source_missing admissions, 8 generic municipal root URLs, 5 HTTP-only URLs, and hamamatsu-castle maintenance redirect across all 42 Chiba, Shizuoka, Aichi, Gifu, and Niigata places added in KAI-564 using live HTTP-200 official pages checked on 2026-12-20. Mark funabashi-city-museum (closed July 1, 2026–late March 2027 for interior renovation) as temporarily_closed with recommendationEligible: false.
 - Related PR: KAI-570 (Local work).
-- Canonical SHA-256: `90600d94c705` → `05c789d578ae`.
+- Canonical SHA-256: `90600d94c705` → `f824ec5c0ca1`.
 - Revert: no.
 
 - Source (2026-12-20): [https://asuke.info/korankei/](https://asuke.info/korankei/).
@@ -8649,10 +8649,15 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-20): [https://www.ukaimuseum.jp/guide](https://www.ukaimuseum.jp/guide).
 - Source (2026-12-20): [https://www.umihotaru.com/](https://www.umihotaru.com/).
 - Source (2026-12-20): [https://www.visit-shizuoka.com/feature/detail_19.html](https://www.visit-shizuoka.com/feature/detail_19.html).
+- Source (2026-12-20): [https://www.umihotaru.com/guide/](https://www.umihotaru.com/guide/).
+- Source (2026-12-20): [https://www.sambanze.jp/information/info_park.html](https://www.sambanze.jp/information/info_park.html).
+- Source (2026-12-20): [https://www.toyota-stadium.co.jp/visit/](https://www.toyota-stadium.co.jp/visit/).
+- Source (2026-12-20): [https://www.nakatajima-sakyu.org/nakatajima-sakyu/](https://www.nakatajima-sakyu.org/nakatajima-sakyu/).
+- Source (2026-12-20): [https://www.kanzanji.gr.jp/onsen](https://www.kanzanji.gr.jp/onsen).
 
 ### umihotaru
 
-- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.basis`, `admission.checkedAt`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
 
 ### kisarazu-city-museum
 
@@ -8664,7 +8669,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### funabashi-sanbanze-seaside-park
 
-- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.reasonCode`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.reasonCode`, `admission.basis`, `admission.checkedAt`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
 
 ### funabashi-daijingu
 
