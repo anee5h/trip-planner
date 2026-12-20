@@ -10507,7 +10507,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-20.
 - Reason: Resolve 14 2026-08-31 source_missing admissions against official fee/access sources (preserving frozen KAI-323 pilot baseline for zenkoji-temple), add verified EN/JA opening hours + openingHoursMetadata for 49 non-hubs missing hours (preserving KAI-338 open-access natural landmarks fukiware-falls/lake-haruna/lake-okushima), add live HTTPS officialWebsite for all 36 non-hubs missing a website, and replace 49 generic municipal root URLs with dedicated live HTTPS facility/tourism pages across 130 places.
 - Related PR: KAI-574 (Local work).
-- Canonical SHA-256: `b7801f52d7d0` → `eb20d69f49b1`.
+- Canonical SHA-256: `887f5527050a` → `e24957b63b87`.
 - Revert: no.
 
 - Source (2026-12-20): [https://amanoiwato-jinja.jp/](https://amanoiwato-jinja.jp/).
@@ -10523,6 +10523,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-20): [https://ganshoin.com/](https://ganshoin.com/).
 - Source (2026-12-20): [https://gotokuji.jp/](https://gotokuji.jp/).
 - Source (2026-12-20): [https://h.park-miyazaki.jp/](https://h.park-miyazaki.jp/).
+- Source (2026-12-20): [https://higashiyamaskytower.jp/](https://higashiyamaskytower.jp/).
 - Source (2026-12-20): [https://higashiyamaskytower.jp/price](https://higashiyamaskytower.jp/price).
 - Source (2026-12-20): [https://himi-banya.jp/](https://himi-banya.jp/).
 - Source (2026-12-20): [https://hirugamionsen.jp/](https://hirugamionsen.jp/).
@@ -10930,7 +10931,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### myogi-shrine
 
-- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`, `admission.currency`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `admission.state`, `admission.reasonCode`, `admission.scope`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.reviewIntervalMonths`, `admission.currency`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
 
 ### nagashino-castle
 
@@ -11046,7 +11047,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### shiretoko-national-park-hokkaido
 
-- Changed paths: `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+- Changed paths: `notes`, `openingHours`, `openingHoursJa`.
 
 ### shorinzan-darumaji
 

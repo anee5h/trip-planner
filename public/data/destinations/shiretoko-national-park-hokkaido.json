@@ -27,7 +27,7 @@
   "tags": ["UNESCO World Heritage", "Shiretoko", "Hokkaido"],
   "reservation": "Not required (guided access to the Shiretoko Five Lakes in bear season)",
   "parking": "Parking at Utoro, Rausu and major trailheads",
-  "notes": "Designated 1964 (38,954 ha). Entry to the Five Lakes area is guided in bear season; the Utoro visitor center is the gateway.",
+  "notes": "Designated 1964 (38,954 ha). Entry to the Five Lakes area is guided in bear season; the Utoro visitor center is the gateway. Shiretoko Nature Center: Apr 20–Oct 20 08:00–17:30; Oct 21–Apr 19 09:00–16:00; closed Wednesdays in December and year-end/New Year holidays.",
   "coordinates": {
     "lat": 44.06,
     "lng": 145.02
@@ -112,10 +112,6 @@
     "kind": "unavailable",
     "reason": "other"
   },
-  "openingHours": "Shiretoko Nature Center: Apr 20–Oct 20 08:00–17:30; Oct 21–Apr 19 09:00–16:00. Closed Wednesdays in December and year-end/New Year holidays.",
-  "openingHoursJa": "知床自然センター：4/20〜10/20 08:00〜17:30、10/21〜4/19 09:00〜16:00。休館日：12月の毎週水曜・年末年始。",
-  "openingHoursMetadata": {
-    "verifiedAt": "2026-12-20",
-    "sourceUrl": "https://center.shiretoko.or.jp/about/"
-  }
+  "openingHours": "No fixed opening hours (natural site)",
+  "openingHoursJa": "営業時間の設定なし（自然エリア）"
 }

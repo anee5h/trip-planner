@@ -362097,7 +362097,8 @@
           "npm run audit:kai-306 verified the 63-entry follow-up ledger."
         ],
         "manual": [
-          "Live-verified every emitted officialWebsite, openingHoursMetadata.sourceUrl, and admission.sourceUrls returns HTTP 200 HTTPS on 2026-12-20."
+          "Live-verified every emitted officialWebsite, openingHoursMetadata.sourceUrl, and admission.sourceUrls returns HTTP 200 HTTPS on 2026-12-20.",
+          "Shiretoko National Park is recorded as an open-access natural site; the Shiretoko Nature Center schedule is in notes. Higashiyama Sky Tower hours cite the official homepage that displays the opening-hours and closed-day block."
         ]
       },
       "sources": [
@@ -362151,6 +362152,10 @@
         },
         {
           "url": "https://h.park-miyazaki.jp/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://higashiyamaskytower.jp/",
           "checkedOn": "2026-12-20"
         },
         {
@@ -362603,8 +362608,8 @@
         }
       ],
       "kind": "catalogue-maintenance",
-      "beforeCanonicalSha256": "b7801f52d7d073d846a9e129fcda0eea84db163d61435fc5353e77ef08403608",
-      "afterCanonicalSha256": "eb20d69f49b16f4560ff6de0cd33bf74fb4d3e03b52b257db7a95042bef6cc27",
+      "beforeCanonicalSha256": "887f5527050ae77200182d42ca11684b83e00ea0094a140a7de5372ce772b423",
+      "afterCanonicalSha256": "e24957b63b8728bc74080529cc1a3837432e7aaf10842226c2b8c892e733df7d",
       "records": [
         {
           "id": "akabane-ichibangai",
@@ -364874,7 +364879,7 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": "09:00–21:30 (last entry 21:00). Closed Mondays (or next weekday if holiday) and Dec 29–Jan 1.",
+              "after": "09:00–21:30 (last entry 21:00). Closed Mondays (or next weekday if holiday) and year-end/New Year holidays.",
               "beforeParentKeys": [
                 "id",
                 "name",
@@ -364972,7 +364977,7 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": "09:00〜21:30（最終入館21:00）。休館日：毎週月曜（祝日の場合は翌平日）、年末年始（12/29〜1/1）。"
+              "after": "09:00〜21:30（最終入館21:00）。休館日：毎週月曜（祝日の場合は翌平日）、年末年始。"
             },
             {
               "path": ["openingHoursMetadata"],
@@ -364981,7 +364986,7 @@
               "afterPresent": true,
               "after": {
                 "verifiedAt": "2026-12-20",
-                "sourceUrl": "https://higashiyamaskytower.jp/price"
+                "sourceUrl": "https://higashiyamaskytower.jp/"
               }
             }
           ]
@@ -368996,13 +369001,6 @@
               "after": ["https://myougi.jp/"]
             },
             {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-20"
-            },
-            {
               "path": ["admission", "reviewIntervalMonths"],
               "beforePresent": true,
               "before": 12,
@@ -371281,11 +371279,11 @@
           "id": "shiretoko-national-park-hokkaido",
           "changes": [
             {
-              "path": ["openingHours"],
-              "beforePresent": false,
-              "before": null,
+              "path": ["notes"],
+              "beforePresent": true,
+              "before": "Designated 1964 (38,954 ha). Entry to the Five Lakes area is guided in bear season; the Utoro visitor center is the gateway.",
               "afterPresent": true,
-              "after": "Shiretoko Nature Center: Apr 20–Oct 20 08:00–17:30; Oct 21–Apr 19 09:00–16:00. Closed Wednesdays in December and year-end/New Year holidays.",
+              "after": "Designated 1964 (38,954 ha). Entry to the Five Lakes area is guided in bear season; the Utoro visitor center is the gateway. Shiretoko Nature Center: Apr 20–Oct 20 08:00–17:30; Oct 21–Apr 19 09:00–16:00; closed Wednesdays in December and year-end/New Year holidays.",
               "beforeParentKeys": [
                 "id",
                 "name",
@@ -371356,26 +371354,22 @@
                 "admission",
                 "localTransport",
                 "openingHours",
-                "openingHoursJa",
-                "openingHoursMetadata"
+                "openingHoursJa"
               ]
+            },
+            {
+              "path": ["openingHours"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "No fixed opening hours (natural site)"
             },
             {
               "path": ["openingHoursJa"],
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": "知床自然センター：4/20〜10/20 08:00〜17:30、10/21〜4/19 09:00〜16:00。休館日：12月の毎週水曜・年末年始。"
-            },
-            {
-              "path": ["openingHoursMetadata"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": {
-                "verifiedAt": "2026-12-20",
-                "sourceUrl": "https://center.shiretoko.or.jp/about/"
-              }
+              "after": "営業時間の設定なし（自然エリア）"
             }
           ]
         },

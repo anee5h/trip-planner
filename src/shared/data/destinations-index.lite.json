@@ -13399,7 +13399,7 @@
       "rainFriendly": 8,
       "walkingIntensity": 5
     },
-    "openingHours": "09:00–21:30 (last entry 21:00). Closed Mondays (or next weekday if holiday) and Dec 29–Jan 1.",
+    "openingHours": "09:00–21:30 (last entry 21:00). Closed Mondays (or next weekday if holiday) and year-end/New Year holidays.",
     "relationships": {
       "parentDestinationId": "nagoya-city"
     }
@@ -45459,7 +45459,7 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "openingHours": "Shiretoko Nature Center: Apr 20–Oct 20 08:00–17:30; Oct 21–Apr 19 09:00–16:00. Closed Wednesdays in December and year-end/New Year holidays.",
+    "openingHours": "No fixed opening hours (natural site)",
     "relationships": {
       "gatewayHubId": "abashiri-city"
     }
