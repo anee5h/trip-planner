@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kanzanji Onsen before planning a visit.",
   "notesJa": "舘山寺温泉の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free public Kanzanji Onsen Tourism Association parking (approx. 180 standard spaces, 4 accessible, 7 large buses; 24-hour entry/exit, restrooms, EV quick charger). Additional free Monzen-dori public lot (approx. 8 spaces).",
+  "parkingJa": "舘山寺温泉観光協会駐車場（公共・無料：普通車約180台、身障者用4台、大型バス7台、24時間出入庫可、トイレ・EV急速充電器あり）。門前通り公共駐車場（無料・約8台）もあり。",
+  "openingHours": "Open 24 hours (public hot spring town area). Individual ryokan, day-use bathhouses, shops, and Lake Hamana attractions set their own operating hours.",
+  "openingHoursJa": "温泉街の散策は終日可能。旅館・日帰り入浴施設・飲食店・周辺観光施設の営業時間は各施設により異なる。",
   "content": {
     "en": {
       "name": "Kanzanji Onsen",
@@ -47,9 +47,9 @@
         "Check the official website for access and facilities"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kanzanji Onsen before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for strolling the hot spring town; advance booking applies to overnight stays, certain day-use bath plans, and boat/ropeway charters.",
+      "parking": "Free public Kanzanji Onsen Tourism Association parking (approx. 180 standard spaces, 4 accessible, 7 large buses; 24-hour entry/exit, restrooms, EV quick charger). Additional free Monzen-dori public lot (approx. 8 spaces).",
+      "openingHours": "Open 24 hours (public hot spring town area). Individual ryokan, day-use bathhouses, shops, and Lake Hamana attractions set their own operating hours."
     },
     "ja": {
       "name": "舘山寺温泉",
@@ -60,12 +60,12 @@
         "公式サイトでアクセス・施設を確認"
       ],
       "notes": "舘山寺温泉の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "温泉街の散策は予約不要。宿泊・一部日帰り入浴プラン・団体利用等は各施設へ事前予約。",
+      "parking": "舘山寺温泉観光協会駐車場（公共・無料：普通車約180台、身障者用4台、大型バス7台、24時間出入庫可、トイレ・EV急速充電器あり）。門前通り公共駐車場（無料・約8台）もあり。",
+      "openingHours": "温泉街の散策は終日可能。旅館・日帰り入浴施設・飲食店・周辺観光施設の営業時間は各施設により異なる。"
     }
   },
-  "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
+  "officialWebsite": "https://www.kanzanji.gr.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kanzanji-hotspring.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kanzanji-hotspring.jpg",
@@ -132,9 +132,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Kanzanji Onsen Tourism Association access guide lists free public parking for the onsen district; the district is a walkable hot-spring area with individual ryokan/bath fees separate and no single gate admission product.",
-    "sourceUrls": ["https://www.kanzanji.gr.jp/access"],
-    "checkedAt": "2026-12-19",
+    "basis": "Open hot spring resort district with no single admission ticket; day-use baths, accommodations, dining, and nearby attractions are priced individually.",
+    "sourceUrls": ["https://www.kanzanji.gr.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -155,9 +155,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Kanzanji Onsen in Hamamatsu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -170,6 +170,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E8%88%98%E5%B1%B1%E5%AF%BA%E6%B8%A9%E6%B3%89",
         "title": "Japanese Wikipedia: 舘山寺温泉",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kanzanji.gr.jp/",
+        "title": "Kanzanji Onsen official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -218,9 +224,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.hamamatsu.shizuoka.jp/",
-          "title": "Kanzanji Onsen official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.kanzanji.gr.jp/",
+          "title": "Kanzanji Onsen official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -244,6 +250,14 @@
           "title": "Japanese Wikipedia: 舘山寺温泉",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kanzanji.gr.jp/",
+          "title": "Kanzanji Onsen official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +278,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kanzanji.gr.jp/"
+  },
+  "reservation": "Not required for strolling the hot spring town; advance booking applies to overnight stays, certain day-use bath plans, and boat/ropeway charters.",
+  "reservationJa": "温泉街の散策は予約不要。宿泊・一部日帰り入浴プラン・団体利用等は各施設へ事前予約。"
 }

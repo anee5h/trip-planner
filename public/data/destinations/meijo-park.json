@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Meijo Park before planning a visit.",
   "notesJa": "名城公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Public transit recommended (directly adjacent to Meijo Koen Station Exit 4); paid park parking available nearby.",
+  "parkingJa": "公共交通機関の利用推奨（地下鉄名城公園駅4番出入口すぐ）。周辺に有料駐車場あり。",
+  "openingHours": "Park grounds are freely open year-round for strolling. The on-site Meijo Park Flower Plaza operates 9:00–16:30.",
+  "openingHoursJa": "公園敷地内は終日入園自由。園内の名城公園フラワープラザは9:00～16:30（月曜・第3水曜・12/29～1/3休館）。",
   "content": {
     "en": {
       "name": "Meijo Park",
@@ -48,9 +48,8 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Meijo Park before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Public transit recommended (directly adjacent to Meijo Koen Station Exit 4); paid park parking available nearby.",
+      "openingHours": "Park grounds are freely open year-round for strolling. The on-site Meijo Park Flower Plaza operates 9:00–16:30."
     },
     "ja": {
       "name": "名城公園",
@@ -61,12 +60,11 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "名城公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "公共交通機関の利用推奨（地下鉄名城公園駅4番出入口すぐ）。周辺に有料駐車場あり。",
+      "openingHours": "公園敷地内は終日入園自由。園内の名城公園フラワープラザは9:00～16:30（月曜・第3水曜・12/29～1/3休館）。"
     }
   },
-  "officialWebsite": "http://www.meijyo-fp.com/",
+  "officialWebsite": "https://www.meijyo-fp.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Meijo_Park.jpg/1280px-Meijo_Park.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Meijo_Park.jpg/1280px-Meijo_Park.jpg",
@@ -133,9 +131,12 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Meijo Park guidance page lists 利用料金 入館料 無料 (admission free); optional facility rentals and events are separate.",
-    "sourceUrls": ["https://www.meijyo-fp.com/guidance/usage_fee/index.html"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Meijo Park & Flower Plaza website lists free park entry and Flower Plaza access; optional commercial facilities (tonarino) and sports rentals carry separate fees.",
+    "sourceUrls": [
+      "https://www.meijyo-fp.com/",
+      "https://www.meijyo-fp.com/access/index.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +157,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Meijo Park in Nagoya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +178,18 @@
         "url": "https://en.wikipedia.org/wiki/Meij%C5%8D_Park",
         "title": "English Wikipedia: Meijō Park",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.meijyo-fp.com/",
+        "title": "Meijo Park official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.meijyo-fp.com/access/index.html",
+        "title": "Meijo Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -243,9 +256,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.meijyo-fp.com/",
-          "title": "Meijo Park official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.meijyo-fp.com/",
+          "title": "Meijo Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -281,6 +294,20 @@
           "title": "English Wikipedia: Meijō Park",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.meijyo-fp.com/",
+          "title": "Meijo Park official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.meijyo-fp.com/access/index.html",
+          "title": "Meijo Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +328,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.meijyo-fp.com/"
   }
 }

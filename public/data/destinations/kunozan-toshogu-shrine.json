@@ -33,10 +33,10 @@
   ],
   "notes": "It is the original burial place of the first shōgun of the Tokugawa shogunate, Tokugawa Ieyasu, and is thus the oldest of the Tōshō-gū shrines in the country.",
   "notesJa": "駿河湾に面した久能山の南斜面に設けられた表参道（1159段の曲がりくねった石段）を登った上に神社がある。 江戸時代には20年に一度、明治時代以降では50年に一度、社殿を始めとした諸建造物の漆塗り替えが行われており、近年では2006年（平成18年）に社殿の塗り替えが完了した。 2010年（平成22年）12月に、本殿、石の間、拝殿が国宝に指定された。 2015年（平成27年）には鎮座400年を迎え、様々な催し物が企画、開催された。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No direct vehicle access to the shrine. From Nihondaira side: free parking at Nihondaira Ropeway summit station (200 spaces; ropeway round-trip ¥1,250 adult / ¥630 child, 09:10–16:45 outbound). From Kunozan base side: paid private lots near the 1,159-step stone stairway.",
+  "parkingJa": "神社への直接の車乗り入れ不可。日本平側は山頂の無料駐車場（200台）を利用し日本平ロープウェイで移動（往復 大人1,250円・小人630円）。久能山下側は表参道1,159段の石段麓に民間有料駐車場あり。",
+  "openingHours": "09:00–17:00 (last admission 16:50); open daily year-round.",
+  "openingHoursJa": "9:00〜17:00（受付終了16:50）。年中無休。",
   "content": {
     "en": {
       "name": "Kunozan Toshogu Shrine",
@@ -47,9 +47,9 @@
         "Check the official website for seasonal events"
       ],
       "notes": "It is the original burial place of the first shōgun of the Tokugawa shogunate, Tokugawa Ieyasu, and is thus the oldest of the Tōshō-gū shrines in the country.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual worship or museum entry; advance contact applies to groups of 15+ and formal prayers.",
+      "parking": "No direct vehicle access to the shrine. From Nihondaira side: free parking at Nihondaira Ropeway summit station (200 spaces; ropeway round-trip ¥1,250 adult / ¥630 child, 09:10–16:45 outbound). From Kunozan base side: paid private lots near the 1,159-step stone stairway.",
+      "openingHours": "09:00–17:00 (last admission 16:50); open daily year-round."
     },
     "ja": {
       "name": "久能山東照宮",
@@ -60,9 +60,9 @@
         "公式サイトで季節の行事を確認"
       ],
       "notes": "駿河湾に面した久能山の南斜面に設けられた表参道（1159段の曲がりくねった石段）を登った上に神社がある。 江戸時代には20年に一度、明治時代以降では50年に一度、社殿を始めとした諸建造物の漆塗り替えが行われており、近年では2006年（平成18年）に社殿の塗り替えが完了した。 2010年（平成22年）12月に、本殿、石の間、拝殿が国宝に指定された。 2015年（平成27年）には鎮座400年を迎え、様々な催し物が企画、開催された。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人参拝・博物館入館は予約不要。15名以上の団体拝観・ご祈祷等は事前連絡制。",
+      "parking": "神社への直接の車乗り入れ不可。日本平側は山頂の無料駐車場（200台）を利用し日本平ロープウェイで移動（往復 大人1,250円・小人630円）。久能山下側は表参道1,159段の石段麓に民間有料駐車場あり。",
+      "openingHours": "9:00〜17:00（受付終了16:50）。年中無休。"
     }
   },
   "officialWebsite": "https://www.toshogu.or.jp/english/",
@@ -130,12 +130,15 @@
     "cost": {
       "kind": "bounded",
       "min": 700,
-      "max": 700
+      "max": 1200
     },
     "scope": "general_entry",
-    "basis": "Official Kunozan Toshogu English admission page: Adults Shrine 700 yen (Shrine and museum 1,200 yen; children 300/500 yen).",
-    "sourceUrls": ["https://www.toshogu.or.jp/english/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Adults (high school+): Shrine ¥700, Museum ¥600, Combined Shrine + Museum ¥1,200. Children (elem/JHS): Shrine ¥300, Museum ¥300, Combined ¥500. Group (15+) and disability discounts available. Nihondaira Ropeway fare is separate.",
+    "sourceUrls": [
+      "https://www.toshogu.or.jp/worship/fees.php",
+      "https://www.toshogu.or.jp/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +159,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Kunozan Toshogu Shrine in Shizuoka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +180,18 @@
         "url": "https://en.wikipedia.org/wiki/Kun%C5%8Dzan_T%C5%8Dsh%C5%8D-g%C5%AB",
         "title": "English Wikipedia: Kunōzan Tōshō-gū",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.toshogu.or.jp/access/",
+        "title": "Kunozan Toshogu Shrine official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.toshogu.or.jp/worship/fees.php",
+        "title": "Kunozan Toshogu Shrine official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -243,9 +258,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.toshogu.or.jp/english/",
-          "title": "Kunozan Toshogu Shrine official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.toshogu.or.jp/access/",
+          "title": "Kunozan Toshogu Shrine official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -281,6 +296,20 @@
           "title": "English Wikipedia: Kunōzan Tōshō-gū",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.toshogu.or.jp/worship/fees.php",
+          "title": "Kunozan Toshogu Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.toshogu.or.jp/access/",
+          "title": "Kunozan Toshogu Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +330,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.toshogu.or.jp/access/"
+  },
+  "reservation": "Not required for individual worship or museum entry; advance contact applies to groups of 15+ and formal prayers.",
+  "reservationJa": "個人参拝・博物館入館は予約不要。15名以上の団体拝観・ご祈祷等は事前連絡制。"
 }

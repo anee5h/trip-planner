@@ -33,10 +33,10 @@
   ],
   "notes": "It can also be written as 丸子宿 (Mariko-juku).",
   "notesJa": "鞠子宿の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No single dedicated town-wide lot; visitors often use the free parking at nearby Sunpu Takumishuku or individual restaurant lots.",
+  "parkingJa": "宿場町専用の統一駐車場はなし（近隣の駿府の工房 匠宿の無料駐車場や各店舗の駐車場を利用）。",
+  "openingHours": "Outdoor historic post-town district freely viewable year-round; individual restaurants (such as Chojiya), temples, and nearby craft facilities set their own hours.",
+  "openingHoursJa": "屋外の歴史的宿場町エリアのため終日散策可能（丁子屋などの飲食店・寺院・近隣施設は各店舗の営業時間に準ずる）。",
   "content": {
     "en": {
       "name": "Mariko-juku",
@@ -47,9 +47,8 @@
         "Check the official website for visiting information"
       ],
       "notes": "It can also be written as 丸子宿 (Mariko-juku).",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No single dedicated town-wide lot; visitors often use the free parking at nearby Sunpu Takumishuku or individual restaurant lots.",
+      "openingHours": "Outdoor historic post-town district freely viewable year-round; individual restaurants (such as Chojiya), temples, and nearby craft facilities set their own hours."
     },
     "ja": {
       "name": "鞠子宿",
@@ -60,12 +59,11 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "鞠子宿の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "宿場町専用の統一駐車場はなし（近隣の駿府の工房 匠宿の無料駐車場や各店舗の駐車場を利用）。",
+      "openingHours": "屋外の歴史的宿場町エリアのため終日散策可能（丁子屋などの飲食店・寺院・近隣施設は各店舗の営業時間に準ずる）。"
     }
   },
-  "officialWebsite": "https://www.city.shizuoka.lg.jp/",
+  "officialWebsite": "https://www.visit-shizuoka.com/feature/detail_19.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tokaido53_Mariko.jpg/1280px-Tokaido53_Mariko.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tokaido53_Mariko.jpg/1280px-Tokaido53_Mariko.jpg",
@@ -132,11 +130,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Japan Heritage (Agency for Cultural Affairs) story describes Mariko-juku as a historic post-town streetscape; the streets are open to walk with no single gate admission product. Paid museums, experiences and parking are separate.",
-    "sourceUrls": [
-      "https://japan-heritage.bunka.go.jp/ja/stories/story094/index.html"
-    ],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Shizuoka City Tourism Navigation feature page covers Mariko-juku as an open historic post town along the former Tokaido road with free street strolling; meals, temples, and craft workshops are optional paid components.",
+    "sourceUrls": ["https://www.visit-shizuoka.com/feature/detail_19.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +153,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Mariko-juku in Shizuoka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -178,6 +174,12 @@
         "url": "https://en.wikipedia.org/wiki/Mariko-juku",
         "title": "English Wikipedia: Mariko-juku",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.visit-shizuoka.com/feature/detail_19.html",
+        "title": "Mariko-juku official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -244,9 +246,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.shizuoka.lg.jp/",
-          "title": "Mariko-juku official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.visit-shizuoka.com/feature/detail_19.html",
+          "title": "Mariko-juku official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -282,6 +284,14 @@
           "title": "English Wikipedia: Mariko-juku",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.visit-shizuoka.com/feature/detail_19.html",
+          "title": "Mariko-juku official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -302,5 +312,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.visit-shizuoka.com/feature/detail_19.html"
   }
 }

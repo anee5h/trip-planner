@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi Sanbanze Seaside Park before planning a visit.",
   "notesJa": "三番瀬の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking open 09:00–19:00 (last entry 18:30); ~400 spaces (~1,100 during clam-digging season). Standard cars ¥500/entry; large buses/microbuses ¥2,200 (by prior arrangement).",
+  "parkingJa": "有料駐車場（9:00〜19:00、入場18:30まで）。約400台（潮干狩り開催時は約1,100台）。普通車1回500円、大型車（マイクロバス含む）2,200円（要予約）。",
+  "openingHours": "09:00–17:00 (hours vary by facility); closed Dec 29–Jan 3.",
+  "openingHoursJa": "9:00〜17:00（施設により異なります）。休園日：12月29日〜1月3日。",
   "content": {
     "en": {
       "name": "Funabashi Sanbanze Seaside Park",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal conditions"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi Sanbanze Seaside Park before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general park entry; BBQ area, sports facilities, large-bus parking, and select workshops by prior arrangement.",
+      "parking": "Paid parking open 09:00–19:00 (last entry 18:30); ~400 spaces (~1,100 during clam-digging season). Standard cars ¥500/entry; large buses/microbuses ¥2,200 (by prior arrangement).",
+      "openingHours": "09:00–17:00 (hours vary by facility); closed Dec 29–Jan 3."
     },
     "ja": {
       "name": "三番瀬",
@@ -61,12 +61,12 @@
         "公式サイトで季節の状況を確認"
       ],
       "notes": "三番瀬の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般入園は予約不要。バーベキュー場、スポーツ施設、大型バス駐車、一部ワークショップは事前申込制。",
+      "parking": "有料駐車場（9:00〜19:00、入場18:30まで）。約400台（潮干狩り開催時は約1,100台）。普通車1回500円、大型車（マイクロバス含む）2,200円（要予約）。",
+      "openingHours": "9:00〜17:00（施設により異なります）。休園日：12月29日〜1月3日。"
     }
   },
-  "officialWebsite": "https://www.city.funabashi.lg.jp/",
+  "officialWebsite": "https://www.sambanze.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sanbanze_ichikawa.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sanbanze_ichikawa.jpg",
@@ -128,14 +128,14 @@
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Funabashi Sanbanze Seaside Park usage guide lists fees only for optional activities and parking (shell gathering, tennis, baseball, BBQ, parking); no gate admission fee is listed for park entry. Optional facilities and events are separate.",
-    "sourceUrls": ["https://www.sambanze.jp/information/info_park.html"],
-    "checkedAt": "2026-12-19",
+    "basis": "Public seaside park with free entry; optional paid facilities include clam digging, BBQ area, tennis courts, baseball field, and Environmental Learning Museum.",
+    "sourceUrls": ["https://www.sambanze.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Funabashi Sanbanze Seaside Park in Funabashi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -171,6 +171,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%95%AA%E7%80%AC",
         "title": "Japanese Wikipedia: 三番瀬",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sambanze.jp/",
+        "title": "Funabashi Sanbanze Seaside Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -219,9 +225,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.funabashi.lg.jp/",
-          "title": "Funabashi Sanbanze Seaside Park official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.sambanze.jp/",
+          "title": "Funabashi Sanbanze Seaside Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -245,6 +251,14 @@
           "title": "Japanese Wikipedia: 三番瀬",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.sambanze.jp/",
+          "title": "Funabashi Sanbanze Seaside Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +279,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.sambanze.jp/"
+  },
+  "reservation": "Not required for general park entry; BBQ area, sports facilities, large-bus parking, and select workshops by prior arrangement.",
+  "reservationJa": "一般入園は予約不要。バーベキュー場、スポーツ施設、大型バス駐車、一部ワークショップは事前申込制。"
 }

@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ryotanji Temple before planning a visit.",
   "notesJa": "龍潭寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free temple parking across multiple lots: Main Lot (40 standard, 12 large buses), East Lot (19 standard), Second Lot (27 standard), and Accessible Lot (4 standard).",
+  "parkingJa": "無料駐車場あり（大駐車場：普通車40台・大型バス12台、東駐車場：普通車19台、第二駐車場：普通車27台、障害者駐車場：4台）。",
+  "openingHours": "09:00–16:00 (gate closes 16:30); closed Aug 15 and Dec 22–27, plus occasional temple events or severe weather alerts.",
+  "openingHoursJa": "9:00〜16:00（16:30閉門）。休観日：毎年8月15日、12月22日〜27日、寺行事・気象警報等による臨時休観あり。",
   "content": {
     "en": {
       "name": "Ryotanji Temple",
@@ -47,9 +47,9 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ryotanji Temple before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; groups of 30 or more should arrange in advance for group discounts.",
+      "parking": "Free temple parking across multiple lots: Main Lot (40 standard, 12 large buses), East Lot (19 standard), Second Lot (27 standard), and Accessible Lot (4 standard).",
+      "openingHours": "09:00–16:00 (gate closes 16:30); closed Aug 15 and Dec 22–27, plus occasional temple events or severe weather alerts."
     },
     "ja": {
       "name": "龍潭寺",
@@ -60,12 +60,12 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "龍潭寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人拝観は予約不要。30名以上の団体割引利用は事前予約制。",
+      "parking": "無料駐車場あり（大駐車場：普通車40台・大型バス12台、東駐車場：普通車19台、第二駐車場：普通車27台、障害者駐車場：4台）。",
+      "openingHours": "9:00〜16:00（16:30閉門）。休観日：毎年8月15日、12月22日〜27日、寺行事・気象警報等による臨時休観あり。"
     }
   },
-  "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
+  "officialWebsite": "https://ryotanji.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ryotan_Temple_Gate.JPG/1280px-Ryotan_Temple_Gate.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ryotan_Temple_Gate.JPG/1280px-Ryotan_Temple_Gate.JPG",
@@ -133,9 +133,12 @@
       "max": 700
     },
     "scope": "general_entry",
-    "basis": "Official Ryotanji 拝観案内: 拝観料金 一般 大人(高校生以上) 700円 (child 300 yen); optional set tickets/experiences separate.",
-    "sourceUrls": ["https://www.ryotanji.com/annai/index.html"],
-    "checkedAt": "2026-12-19",
+    "basis": "General temple and garden admission: Adults (high school+) ¥700; elementary/junior high ¥300. Disability certificate holder ¥350 (1 adult attendant ¥630). Group discounts available for 30+.",
+    "sourceUrls": [
+      "https://ryotanji.com/",
+      "https://ryotanji.com/pdf/Rhaikan.pdf"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +159,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Ryotanji Temple in Hamamatsu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -171,6 +174,24 @@
         "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%BD%AD%E5%AF%BA_(%E6%B5%9C%E6%9D%BE%E5%B8%82)",
         "title": "Japanese Wikipedia: 龍潭寺 (浜松市)",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://ryotanji.com/",
+        "title": "Ryotanji Temple official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://ryotanji.com/annai/access.html",
+        "title": "Ryotanji Temple official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://ryotanji.com/pdf/Rhaikan.pdf",
+        "title": "Ryotanji Temple official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -219,9 +240,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.hamamatsu.shizuoka.jp/",
-          "title": "Ryotanji Temple official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://ryotanji.com/annai/access.html",
+          "title": "Ryotanji Temple official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -245,6 +266,20 @@
           "title": "Japanese Wikipedia: 龍潭寺 (浜松市)",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://ryotanji.com/",
+          "title": "Ryotanji Temple official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://ryotanji.com/pdf/Rhaikan.pdf",
+          "title": "Ryotanji Temple official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +300,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://ryotanji.com/annai/access.html"
+  },
+  "reservation": "Not required for individual visits; groups of 30 or more should arrange in advance for group discounts.",
+  "reservationJa": "個人拝観は予約不要。30名以上の団体割引利用は事前予約制。"
 }

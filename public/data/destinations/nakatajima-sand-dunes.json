@@ -34,10 +34,10 @@
   ],
   "notes": "The sand dune area measures approximately 0. 6 km from north to south and 4. 0 km from east to west. It is considered one of Japan's three largest sand dune areas along with the Tottori Sand Dunes in Tottori Prefecture and Kujyūkurihama in Chiba Prefecture.",
   "notesJa": "中田島砂丘の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking at adjacent Enshunada Seaside Park (Windmill Park), approx. 150–300 standard spaces with large-bus spaces. Gates close at 17:30 (Oct–Mar) or 19:00 (Apr–Sep); exit before gate closure.",
+  "parkingJa": "隣接の遠州灘海浜公園（風車公園）駐車場が無料（普通車約150〜300台、大型車スペースあり）。閉門時間（10〜3月 17:30／4〜9月 19:00）を過ぎると出庫不可となるため注意。",
+  "openingHours": "Open 24 hours (outdoor sand dune area). Adjacent Enshunada Seaside Park (Windmill Park) parking operates 08:30–17:30 (Oct–Mar) and 08:30–19:00 (Apr–Sep).",
+  "openingHoursJa": "終日開放（砂丘エリア）。隣接する遠州灘海浜公園（風車公園）駐車場は10月〜3月 8:30〜17:30、4月〜9月 8:30〜19:00。",
   "content": {
     "en": {
       "name": "Nakatajima Sand Dunes",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal conditions"
       ],
       "notes": "The sand dune area measures approximately 0. 6 km from north to south and 4. 0 km from east to west. It is considered one of Japan's three largest sand dune areas along with the Tottori Sand Dunes in Tottori Prefecture and Kujyūkurihama in Chiba Prefecture.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for visiting the sand dunes.",
+      "parking": "Free parking at adjacent Enshunada Seaside Park (Windmill Park), approx. 150–300 standard spaces with large-bus spaces. Gates close at 17:30 (Oct–Mar) or 19:00 (Apr–Sep); exit before gate closure.",
+      "openingHours": "Open 24 hours (outdoor sand dune area). Adjacent Enshunada Seaside Park (Windmill Park) parking operates 08:30–17:30 (Oct–Mar) and 08:30–19:00 (Apr–Sep)."
     },
     "ja": {
       "name": "中田島砂丘",
@@ -61,12 +61,12 @@
         "公式サイトで季節の状況を確認"
       ],
       "notes": "中田島砂丘の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "砂丘の見学は予約不要。",
+      "parking": "隣接の遠州灘海浜公園（風車公園）駐車場が無料（普通車約150〜300台、大型車スペースあり）。閉門時間（10〜3月 17:30／4〜9月 19:00）を過ぎると出庫不可となるため注意。",
+      "openingHours": "終日開放（砂丘エリア）。隣接する遠州灘海浜公園（風車公園）駐車場は10月〜3月 8:30〜17:30、4月〜9月 8:30〜19:00。"
     }
   },
-  "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
+  "officialWebsite": "https://www.nakatajima-sakyu.org/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nakatajima_Sand_Dunes_%26_Magome_River_2009-04-30.jpg/1280px-Nakatajima_Sand_Dunes_%26_Magome_River_2009-04-30.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nakatajima_Sand_Dunes_%26_Magome_River_2009-04-30.jpg/1280px-Nakatajima_Sand_Dunes_%26_Magome_River_2009-04-30.jpg",
@@ -128,14 +128,14 @@
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Hamamatsu/Hamanako Tourism Bureau page presents Nakatajima Sand Dunes as an open coastal sightseeing area; there is no single gate admission product. Parking, optional facilities and events are separate.",
-    "sourceUrls": ["https://hamamatsu-daisuki.net/keyword10/dune.html"],
-    "checkedAt": "2026-12-19",
+    "basis": "Public coastal sand dunes with free access and free adjacent park parking.",
+    "sourceUrls": ["https://www.nakatajima-sakyu.org/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Nakatajima Sand Dunes in Hamamatsu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +177,12 @@
         "url": "https://en.wikipedia.org/wiki/Nakatajima_Sand_Dunes",
         "title": "English Wikipedia: Nakatajima Sand Dunes",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.nakatajima-sakyu.org/",
+        "title": "Nakatajima Sand Dunes official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -243,9 +249,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.hamamatsu.shizuoka.jp/",
-          "title": "Nakatajima Sand Dunes official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.nakatajima-sakyu.org/",
+          "title": "Nakatajima Sand Dunes official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -281,6 +287,14 @@
           "title": "English Wikipedia: Nakatajima Sand Dunes",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.nakatajima-sakyu.org/",
+          "title": "Nakatajima Sand Dunes official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +315,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.nakatajima-sakyu.org/"
+  },
+  "reservation": "Not required for visiting the sand dunes.",
+  "reservationJa": "砂丘の見学は予約不要。"
 }

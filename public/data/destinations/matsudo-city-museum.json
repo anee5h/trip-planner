@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Matsudo City Museum before planning a visit.",
   "notesJa": "2026年1月より、館内空調工事のため8月まで閉館する。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated museum parking. Use adjacent paid lots at 21st Century Forest and Square (East lot, etc.) or Mori no Hall 21.",
+  "parkingJa": "専用駐車場なし。隣接する21世紀の森と広場（東駐車場等）または森のホール21の有料駐車場を利用。",
+  "openingHours": "09:30–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), 4th Friday of each month, Dec 28–Jan 4, and temporary changeover/fumigation days.",
+  "openingHoursJa": "9:30〜17:00（入館は16:30まで）。休館日：毎週月曜日（祝日の場合は翌平日）、毎月第4金曜日（館内整理日）、年末年始（12月28日〜1月4日）、臨時休館日。",
   "content": {
     "en": {
       "name": "Matsudo City Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Matsudo City Museum before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; groups of 20 or more by prior arrangement.",
+      "parking": "No dedicated museum parking. Use adjacent paid lots at 21st Century Forest and Square (East lot, etc.) or Mori no Hall 21.",
+      "openingHours": "09:30–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), 4th Friday of each month, Dec 28–Jan 4, and temporary changeover/fumigation days."
     },
     "ja": {
       "name": "松戸市立博物館",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "2026年1月より、館内空調工事のため8月まで閉館する。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人利用は予約不要。20名以上の団体は事前申込制。",
+      "parking": "専用駐車場なし。隣接する21世紀の森と広場（東駐車場等）または森のホール21の有料駐車場を利用。",
+      "openingHours": "9:30〜17:00（入館は16:30まで）。休館日：毎週月曜日（祝日の場合は翌平日）、毎月第4金曜日（館内整理日）、年末年始（12月28日〜1月4日）、臨時休館日。"
     }
   },
-  "officialWebsite": "http://www.city.matsudo.chiba.jp/m_muse/",
+  "officialWebsite": "https://www.city.matsudo.chiba.jp/m_muse/index.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Matsudo_museum_01.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Matsudo_museum_01.jpg",
@@ -134,9 +134,9 @@
       "max": 310
     },
     "scope": "general_entry",
-    "basis": "Official Matsudo City Museum guide page: 観覧料 一般 310円 (adult 310 yen; junior high and younger free).",
-    "sourceUrls": ["http://www.city.matsudo.chiba.jp/m_muse/guide/index.html"],
-    "checkedAt": "2026-12-19",
+    "basis": "General admission ¥310 (high school/university ¥150, junior high and under free). Special exhibitions may charge separate fees.",
+    "sourceUrls": ["https://www.city.matsudo.chiba.jp/m_muse/index.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +157,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Matsudo City Museum in Matsudo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -172,6 +172,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%88%B8%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
         "title": "Japanese Wikipedia: 松戸市立博物館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.matsudo.chiba.jp/m_muse/index.html",
+        "title": "Matsudo City Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -220,9 +226,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.city.matsudo.chiba.jp/m_muse/",
-          "title": "Matsudo City Museum official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.matsudo.chiba.jp/m_muse/index.html",
+          "title": "Matsudo City Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -246,6 +252,14 @@
           "title": "Japanese Wikipedia: 松戸市立博物館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.matsudo.chiba.jp/m_muse/index.html",
+          "title": "Matsudo City Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -266,5 +280,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.matsudo.chiba.jp/m_muse/index.html"
+  },
+  "reservation": "Not required for individual visits; groups of 20 or more by prior arrangement.",
+  "reservationJa": "個人利用は予約不要。20名以上の団体は事前申込制。"
 }

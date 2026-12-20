@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Arimatsu Shibori Museum before planning a visit.",
   "notesJa": "有松・鳴海絞会館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking for 5 large buses located 2–3 minutes away on foot; general visitors use nearby paid coin parking.",
+  "parkingJa": "徒歩2～3分の場所に大型バス5台用の無料駐車場あり。一般車は周辺のコインパーキングを利用。",
+  "openingHours": "9:30–17:00 (live tie-dyeing demonstrations until 16:30). Closed New Year holidays and occasional temporary closure days.",
+  "openingHoursJa": "9:30～17:00（絞り実演は16:30まで）。休館日：年末年始、その他臨時休館日。",
   "content": {
     "en": {
       "name": "Arimatsu Shibori Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Arimatsu Shibori Museum before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Tie-dyeing workshops require advance reservation; the 2nd-floor exhibition room and 1st-floor shop welcome walk-in visitors.",
+      "parking": "Free parking for 5 large buses located 2–3 minutes away on foot; general visitors use nearby paid coin parking.",
+      "openingHours": "9:30–17:00 (live tie-dyeing demonstrations until 16:30). Closed New Year holidays and occasional temporary closure days."
     },
     "ja": {
       "name": "有松・鳴海絞会館",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "有松・鳴海絞会館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "絞り体験教室は事前予約が必要。2階展示室見学・1階売場は当日来館可。",
+      "parking": "徒歩2～3分の場所に大型バス5台用の無料駐車場あり。一般車は周辺のコインパーキングを利用。",
+      "openingHours": "9:30～17:00（絞り実演は16:30まで）。休館日：年末年始、その他臨時休館日。"
     }
   },
-  "officialWebsite": "https://www.shibori-kaikan.com/",
+  "officialWebsite": "https://shibori-kaikan.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Arimatsu-Narumi_Shibori_Center%2C_Arimatsu_Midori_Ward_Nagoya_2020.jpg/1280px-Arimatsu-Narumi_Shibori_Center%2C_Arimatsu_Midori_Ward_Nagoya_2020.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Arimatsu-Narumi_Shibori_Center%2C_Arimatsu_Midori_Ward_Nagoya_2020.jpg/1280px-Arimatsu-Narumi_Shibori_Center%2C_Arimatsu_Midori_Ward_Nagoya_2020.jpg",
@@ -134,9 +134,12 @@
       "max": 300
     },
     "scope": "general_entry",
-    "basis": "Official Arimatsu Narumi Shibori Kaikan information: 資料室・ビデオ 大人 300円 (adult 300 yen; shogi experience separate).",
-    "sourceUrls": ["https://www.shibori-kaikan.com/information"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official information page lists exhibition room, video, and live artisan demonstration admission ¥300 adult (¥100 elementary/junior/high school; 10% group discount for 20+). Optional tie-dyeing workshops are priced separately (¥1,500–¥5,500 including materials and shipping).",
+    "sourceUrls": [
+      "https://shibori-kaikan.com/information",
+      "https://shibori-kaikan.com/information/access"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Arimatsu Shibori Museum in Nagoya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -172,6 +175,24 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%9D%BE%E3%83%BB%E9%B3%B4%E6%B5%B7%E7%B5%9E%E4%BC%9A%E9%A4%A8",
         "title": "Japanese Wikipedia: 有松・鳴海絞会館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://shibori-kaikan.com/",
+        "title": "Arimatsu Shibori Museum official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://shibori-kaikan.com/information",
+        "title": "Arimatsu Shibori Museum official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://shibori-kaikan.com/information/access",
+        "title": "Arimatsu Shibori Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -220,9 +241,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.shibori-kaikan.com/",
-          "title": "Arimatsu Shibori Museum official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://shibori-kaikan.com/information",
+          "title": "Arimatsu Shibori Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -246,6 +267,20 @@
           "title": "Japanese Wikipedia: 有松・鳴海絞会館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://shibori-kaikan.com/information",
+          "title": "Arimatsu Shibori Museum official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://shibori-kaikan.com/information/access",
+          "title": "Arimatsu Shibori Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -266,5 +301,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://shibori-kaikan.com/information"
+  },
+  "reservation": "Tie-dyeing workshops require advance reservation; the 2nd-floor exhibition room and 1st-floor shop welcome walk-in visitors.",
+  "reservationJa": "絞り体験教室は事前予約が必要。2階展示室見学・1階売場は当日来館可。"
 }

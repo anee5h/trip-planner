@@ -33,10 +33,10 @@
   ],
   "notes": "It was opened on July 13, 2000, and contains over 200 stores. The mall is managed by Mitsubishi Estate Simon Co. , Ltd. , a joint venture between Mitsubishi Estate and Simon Property Group.",
   "notesJa": "三菱地所グループの三菱地所・サイモンが運営する。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking across on-site multi-story garages, surface lots, and temporary lots; select main lots (e.g., P2, P4, P5) open from 08:00.",
+  "parkingJa": "無料駐車場あり（立体・平面・臨時駐車場を含む）。主要駐車場は8:00から順次開場。",
+  "openingHours": "Mar–Nov: 10:00–20:00; Dec–Feb: 10:00–19:00. Closed once a year (typically in February); hours may vary by season and individual store.",
+  "openingHoursJa": "3月〜11月：10:00〜20:00／12月〜2月：10:00〜19:00。休館日：年1回（例年2月）。季節や店舗により営業時間が異なる場合あり。",
   "content": {
     "en": {
       "name": "Gotemba Premium Outlets",
@@ -47,9 +47,9 @@
         "Check individual shop hours before visiting"
       ],
       "notes": "It was opened on July 13, 2000, and contains over 200 stores. The mall is managed by Mitsubishi Estate Simon Co. , Ltd. , a joint venture between Mitsubishi Estate and Simon Property Group.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for shopping complex entry; select restaurants and tour packages operate by prior arrangement.",
+      "parking": "Free parking across on-site multi-story garages, surface lots, and temporary lots; select main lots (e.g., P2, P4, P5) open from 08:00.",
+      "openingHours": "Mar–Nov: 10:00–20:00; Dec–Feb: 10:00–19:00. Closed once a year (typically in February); hours may vary by season and individual store."
     },
     "ja": {
       "name": "御殿場プレミアム・アウトレット",
@@ -60,9 +60,9 @@
         "各店舗の営業時間を確認"
       ],
       "notes": "三菱地所グループの三菱地所・サイモンが運営する。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "施設への入場は予約不要。一部のレストランやツアーは事前申込制。",
+      "parking": "無料駐車場あり（立体・平面・臨時駐車場を含む）。主要駐車場は8:00から順次開場。",
+      "openingHours": "3月〜11月：10:00〜20:00／12月〜2月：10:00〜19:00。休館日：年1回（例年2月）。季節や店舗により営業時間が異なる場合あり。"
     }
   },
   "officialWebsite": "https://www.premiumoutlets.co.jp/gotemba/",
@@ -132,9 +132,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Gotemba Premium Outlets FAQ states parking is free (無料) and the complex is an open shopping center with no gate admission product; shops, dining, attractions and events are separate.",
-    "sourceUrls": ["https://www.premiumoutlets.co.jp/faq/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Outdoor outlet shopping complex with free public entry; shopping and dining are charged separately.",
+    "sourceUrls": ["https://www.premiumoutlets.co.jp/gotemba/information/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -150,9 +150,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Gotemba Premium Outlets in Gotemba City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -171,6 +171,12 @@
         "url": "https://en.wikipedia.org/wiki/Gotemba_Premium_Outlets",
         "title": "English Wikipedia: Gotemba Premium Outlets",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.premiumoutlets.co.jp/gotemba/information/",
+        "title": "Gotemba Premium Outlets official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -237,9 +243,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.premiumoutlets.co.jp/gotemba/",
-          "title": "Gotemba Premium Outlets official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.premiumoutlets.co.jp/gotemba/information/",
+          "title": "Gotemba Premium Outlets official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -275,6 +281,14 @@
           "title": "English Wikipedia: Gotemba Premium Outlets",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.premiumoutlets.co.jp/gotemba/information/",
+          "title": "Gotemba Premium Outlets official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -295,5 +309,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.premiumoutlets.co.jp/gotemba/information/"
+  },
+  "reservation": "Not required for shopping complex entry; select restaurants and tour packages operate by prior arrangement.",
+  "reservationJa": "施設への入場は予約不要。一部のレストランやツアーは事前申込制。"
 }

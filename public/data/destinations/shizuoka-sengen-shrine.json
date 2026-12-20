@@ -33,10 +33,10 @@
   ],
   "notes": "These shrines are the Kanbe Jinja (神部神社), Asama Jinja (浅間神社), and Ōtoshimioya Jinja (大歳御祖神社). The main festival of the shrine is held annually on April 5. It is the sōja shrine of Suruga Province.",
   "notesJa": "静岡浅間神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free shrine parking (approx. 90 standard spaces; short-term worship parking recommended; crowded during New Year and festivals).",
+  "parkingJa": "無料駐車場あり（普通車約90台）。正月・祭礼・七五三期は混雑するため公共交通機関や近隣有料駐車場の利用を推奨。",
+  "openingHours": "06:00–18:00 (shrine grounds); 08:00–17:00 (amulet & goshuin counter); open daily year-round.",
+  "openingHoursJa": "参拝 6:00〜18:00、授与所 8:00〜17:00。年中無休。",
   "content": {
     "en": {
       "name": "Shizuoka Sengen Shrine",
@@ -47,9 +47,9 @@
         "Check the official website for seasonal events"
       ],
       "notes": "These shrines are the Kanbe Jinja (神部神社), Asama Jinja (浅間神社), and Ōtoshimioya Jinja (大歳御祖神社). The main festival of the shrine is held annually on April 5. It is the sōja shrine of Suruga Province.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general shrine visits; advance booking applies to group prayers during New Year.",
+      "parking": "Free shrine parking (approx. 90 standard spaces; short-term worship parking recommended; crowded during New Year and festivals).",
+      "openingHours": "06:00–18:00 (shrine grounds); 08:00–17:00 (amulet & goshuin counter); open daily year-round."
     },
     "ja": {
       "name": "静岡浅間神社",
@@ -60,12 +60,12 @@
         "公式サイトで季節の行事を確認"
       ],
       "notes": "静岡浅間神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般参拝は予約不要。正月の団体祈祷等は事前予約可。",
+      "parking": "無料駐車場あり（普通車約90台）。正月・祭礼・七五三期は混雑するため公共交通機関や近隣有料駐車場の利用を推奨。",
+      "openingHours": "参拝 6:00〜18:00、授与所 8:00〜17:00。年中無休。"
     }
   },
-  "officialWebsite": "http://www.shizuokasengen.net/",
+  "officialWebsite": "https://visit-suruga.com/spots/history-culture/shizuokasengenjinja/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Shizuoka-sengen-jinja_ohaiden.JPG/1280px-Shizuoka-sengen-jinja_ohaiden.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Shizuoka-sengen-jinja_ohaiden.JPG/1280px-Shizuoka-sengen-jinja_ohaiden.JPG",
@@ -132,9 +132,12 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Shizuoka Sengen Shrine guide describes the shrine grounds and worship halls; no gate admission fee is listed for general grounds visiting, while optional prayers, amulets and events are separate.",
-    "sourceUrls": ["http://www.shizuokasengen.net/guide.html"],
-    "checkedAt": "2026-12-19",
+    "basis": "Shrine grounds are free to enter. Optional Main Hall (Honden) inner visit is ¥500; formal prayers are ¥5,000+ (individual) or ¥10,000+ (group). Cash only. (Note: shrine's legacy domain http://www.shizuokasengen.net/ is HTTP-only; using live HTTPS Visit Suruga official guide.)",
+    "sourceUrls": [
+      "https://visit-suruga.com/spots/history-culture/shizuokasengenjinja/",
+      "https://visit-suruga.com/en/spots/history-culture/shizuokasengenjinja/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -155,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Shizuoka Sengen Shrine in Shizuoka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +179,18 @@
         "url": "https://en.wikipedia.org/wiki/Shizuoka_Sengen_Shrine",
         "title": "English Wikipedia: Shizuoka Sengen Shrine",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://visit-suruga.com/spots/history-culture/shizuokasengenjinja/",
+        "title": "Shizuoka Sengen Shrine official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://visit-suruga.com/en/spots/history-culture/shizuokasengenjinja/",
+        "title": "Shizuoka Sengen Shrine official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -242,9 +257,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.shizuokasengen.net/",
-          "title": "Shizuoka Sengen Shrine official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://visit-suruga.com/spots/history-culture/shizuokasengenjinja/",
+          "title": "Shizuoka Sengen Shrine official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -280,6 +295,20 @@
           "title": "English Wikipedia: Shizuoka Sengen Shrine",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://visit-suruga.com/spots/history-culture/shizuokasengenjinja/",
+          "title": "Shizuoka Sengen Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://visit-suruga.com/en/spots/history-culture/shizuokasengenjinja/",
+          "title": "Shizuoka Sengen Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -300,5 +329,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://visit-suruga.com/spots/history-culture/shizuokasengenjinja/"
+  },
+  "reservation": "Not required for general shrine visits; advance booking applies to group prayers during New Year.",
+  "reservationJa": "一般参拝は予約不要。正月の団体祈祷等は事前予約可。"
 }

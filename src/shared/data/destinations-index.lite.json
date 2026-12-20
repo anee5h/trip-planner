@@ -156752,9 +156752,9 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Umihotaru guide lists 入場無料 (free admission) for its observation/theater facilities and 屋内無料休憩所; expressway tolls, parking, dining, shops and attractions are separate.",
-      "sourceUrls": ["https://www.umihotaru.com/guide/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Highway parking area with free entry and free parking; Tokyo Bay Aqua-Line toll applies to access by vehicle and shops/dining are charged separately.",
+      "sourceUrls": ["https://www.umihotaru.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -156768,7 +156768,7 @@
       "rainFriendly": 5,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Parking, restrooms, and observation decks are open 24 hours daily. Shops, restaurants, and cafes operate on individual schedules (generally morning through evening, with some 24-hour facilities).",
     "relationships": {
       "parentDestinationId": "kisarazu-city",
       "nearbyDestinationIds": ["kisarazu-city-museum"]
@@ -156815,7 +156815,7 @@
       "lat": 35.3795,
       "lng": 139.93816667
     },
-    "officialWebsite": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
+    "officialWebsite": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2993.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -156857,11 +156857,11 @@
         "max": 0
       },
       "scope": "general_entry",
-      "basis": "FREE_ENTRY: Official Kisarazu City page: 令和6年(2024年)4月から常設展示の観覧料が無料 (permanent exhibition admission free since April 2024).",
+      "basis": "FREE_ENTRY: Permanent exhibition is free for all visitors. Special exhibitions may charge up to ¥1,000 per exhibition.",
       "sourceUrls": [
-        "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html"
+        "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2993.html"
       ],
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -156875,7 +156875,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 28–Jan 4, and temporary maintenance/changeover days.",
     "relationships": {
       "parentDestinationId": "kisarazu-city",
       "nearbyDestinationIds": ["umihotaru"]
@@ -156890,6 +156890,7 @@
     "role": "poi",
     "importance": "standard",
     "placeType": "destination",
+    "recommendationEligible": false,
     "municipalityId": "Chiba:funabashi",
     "aliases": ["船橋市郷土資料館"],
     "prefecture": "Chiba",
@@ -156956,19 +156957,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "verified_free",
-      "provenance": "verified_source",
+      "state": "unavailable",
+      "provenance": "none",
+      "reasonCode": "temporarily_closed",
       "cost": {
-        "kind": "bounded",
-        "min": 0,
-        "max": 0
+        "kind": "unavailable",
+        "reason": "temporarily_closed"
       },
       "scope": "general_entry",
-      "basis": "FREE_ENTRY: Official Funabashi City page for the museum: 入館料 無料 (admission free).",
+      "basis": "Temporarily closed for interior renovation from July 1, 2026 through late March 2027 (normally free admission).",
       "sourceUrls": [
         "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0001/p011081.html"
       ],
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -156982,7 +156983,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Temporarily closed for interior renovation from July 1, 2026 to late March 2027 (outdoor D51 125 steam locomotive cab viewing remains open Sat/Sun/holidays 10:00–16:00, excluding rain and New Year). Standard hours: 09:00–17:00 (last admission 16:30); closed Mondays, the day after holidays (except Sat/Sun/holidays), Dec 29–Jan 3, and temporary maintenance days.",
     "relationships": {
       "parentDestinationId": "funabashi-city",
       "nearbyDestinationIds": [
@@ -157034,7 +157035,7 @@
       "lat": 35.65694444,
       "lng": 139.95694444
     },
-    "officialWebsite": "https://www.city.funabashi.lg.jp/",
+    "officialWebsite": "https://www.sambanze.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -157070,14 +157071,14 @@
     "admission": {
       "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Funabashi Sanbanze Seaside Park usage guide lists fees only for optional activities and parking (shell gathering, tennis, baseball, BBQ, parking); no gate admission fee is listed for park entry. Optional facilities and events are separate.",
-      "sourceUrls": ["https://www.sambanze.jp/information/info_park.html"],
-      "checkedAt": "2026-12-19",
+      "basis": "Public seaside park with free entry; optional paid facilities include clam digging, BBQ area, tennis courts, baseball field, and Environmental Learning Museum.",
+      "sourceUrls": ["https://www.sambanze.jp/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -157091,7 +157092,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–17:00 (hours vary by facility); closed Dec 29–Jan 3.",
     "relationships": {
       "parentDestinationId": "funabashi-city",
       "nearbyDestinationIds": [
@@ -157142,7 +157143,7 @@
       "lat": 35.69622222,
       "lng": 139.99297222
     },
-    "officialWebsite": "https://www.city.funabashi.lg.jp/",
+    "officialWebsite": "https://maruchiba.jp/spot/detail_10076.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -157176,16 +157177,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
+      "state": "verified_free",
       "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "scope": "open_area",
-      "basis": "Official Funabashi Daijingu (Ofuhi Shrine) worship guide states 一般個人でご参拝の方は、ご予約は不要です (general individual worship requires no reservation) and describes open shrine grounds; optional prayers, talismans and paid parking nearby are separate.",
-      "sourceUrls": ["http://www.oohijinja.jp/sanpai.html"],
-      "checkedAt": "2026-12-19",
+      "scope": "general_entry",
+      "basis": "FREE_ENTRY: Shrine grounds are free to visit year-round; optional prayer offerings, amulets, and goshuin carry separate fees.",
+      "sourceUrls": ["https://maruchiba.jp/spot/detail_10076.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -157199,7 +157201,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Precinct open year-round (telephone reception 09:00–17:00; amulet office and prayer reception hours typically 09:00–16:00).",
     "relationships": {
       "parentDestinationId": "funabashi-city",
       "nearbyDestinationIds": [
@@ -157285,17 +157287,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "verified_paid",
+      "state": "variable_price",
       "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
       "cost": {
         "kind": "bounded",
-        "min": 100,
+        "min": 0,
         "max": 100
       },
       "scope": "general_entry",
-      "basis": "Official Funabashi Racecourse guide: 入場料 船橋競馬開催中 100円; 場外発売中 入場料無料. Recorded standard race-day admission (100 yen) for adults.",
-      "sourceUrls": ["https://www.f-keiba.com/guide/"],
-      "checkedAt": "2026-12-19",
+      "basis": "General admission is ¥100 on Funabashi race days and free on off-track betting days; reserved seating is charged separately.",
+      "sourceUrls": ["https://www.f-keiba.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -157309,7 +157312,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Varies by racing schedule (typically 14:00–21:00 for Heartbeat Nighter race days, 10:00–17:00 for daytime race days, and 12:30–16:00 on off-track betting days).",
     "relationships": {
       "parentDestinationId": "funabashi-city",
       "nearbyDestinationIds": [
@@ -157396,16 +157399,17 @@
     "admission": {
       "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
+      "reasonCode": "no_single_admission_product",
       "cost": {
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official LaLaport Tokyo-Bay access/guide presents the complex as an open shopping mall with no gate admission product; shops, dining, parking and events are separate.",
+      "basis": "Commercial shopping complex with free public entry; dining, retail, and cinema tickets are purchased individually.",
       "sourceUrls": [
+        "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
         "https://mitsui-shopping-park.com/lalaport/tokyo-bay/access/"
       ],
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -157419,7 +157423,7 @@
       "rainFriendly": 5,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Shops and services: 10:00–20:00 (weekdays), 10:00–21:00 (Sat/Sun/holidays). Restaurants and food courts: 11:00–21:00 (weekdays), 11:00–22:00 (Sat/Sun/holidays); some shops and cinema hours vary.",
     "relationships": {
       "parentDestinationId": "funabashi-city",
       "nearbyDestinationIds": [
@@ -157505,16 +157509,21 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 200
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "General admission is ¥200 on live race days (free for under 15) and free on ParkWINS off-track days; reserved seating is charged separately.",
+      "sourceUrls": [
+        "https://www.jra.go.jp/facilities/race/nakayama/",
+        "https://www.jra.go.jp/facilities/race/nakayama/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -157528,7 +157537,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Race days: 09:00–17:00 (gates typically open 09:00; betting from 09:30). ParkWINS off-track days: gates typically open 09:15 (betting from 09:30). Weekday payout windows: 10:00–12:00 and 13:00–16:00 (closed Mon/Tue/holidays/New Year).",
     "relationships": {
       "parentDestinationId": "funabashi-city",
       "nearbyDestinationIds": [
@@ -157580,7 +157589,7 @@
       "lat": 35.80094444,
       "lng": 139.9395
     },
-    "officialWebsite": "http://www.city.matsudo.chiba.jp/m_muse/",
+    "officialWebsite": "https://www.city.matsudo.chiba.jp/m_muse/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -157622,11 +157631,9 @@
         "max": 310
       },
       "scope": "general_entry",
-      "basis": "Official Matsudo City Museum guide page: 観覧料 一般 310円 (adult 310 yen; junior high and younger free).",
-      "sourceUrls": [
-        "http://www.city.matsudo.chiba.jp/m_muse/guide/index.html"
-      ],
-      "checkedAt": "2026-12-19",
+      "basis": "General admission ¥310 (high school/university ¥150, junior high and under free). Special exhibitions may charge separate fees.",
+      "sourceUrls": ["https://www.city.matsudo.chiba.jp/m_muse/index.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -157640,7 +157647,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:30–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), 4th Friday of each month, Dec 28–Jan 4, and temporary changeover/fumigation days.",
     "relationships": {
       "parentDestinationId": "matsudo-city",
       "nearbyDestinationIds": [
@@ -157692,7 +157699,7 @@
       "lat": 35.802222,
       "lng": 139.939444
     },
-    "officialWebsite": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/index.html",
+    "officialWebsite": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/riyouannnai/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -157733,11 +157740,12 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Matsudo City park guide presents 21st Century Forest and Square as a public park; its fee page lists paid parking only, with no gate admission fee for park entry. Optional facilities and events are separate.",
+      "basis": "Public municipal park with free entry; optional paid components include parking, BBQ area, and adjacent Matsudo City Museum.",
       "sourceUrls": [
+        "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/riyouannnai/index.html",
         "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/koutuu.html"
       ],
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -157751,7 +157759,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Park/facility hours: 09:00–17:00 (Mar 1–Jul 20, Aug 21–Oct 31), 09:00–18:30 (Jul 21–Aug 20), 09:00–16:30 (Nov 1–end of Feb); closed Dec 30–Jan 1. Individual facility hours vary.",
     "relationships": {
       "parentDestinationId": "matsudo-city",
       "nearbyDestinationIds": [
@@ -157836,16 +157844,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
+      "state": "verified_free",
       "provenance": "verified_source",
-      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "scope": "open_area",
-      "basis": "Official Matsudo Shrine visitor guide describes worship procedures and open shrine grounds; no gate admission fee is listed, while optional prayers, amulets and events are separate.",
-      "sourceUrls": ["https://www.matsudojinja.com/visitors"],
-      "checkedAt": "2026-12-19",
+      "scope": "general_entry",
+      "basis": "FREE_ENTRY: Shrine grounds are free to enter; optional prayers, amulets, and goshuin carry separate fees.",
+      "sourceUrls": ["https://www.matsudojinja.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -157859,7 +157868,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Precinct accessible 24 hours; shrine office and amulet/prayer reception 08:30–17:00.",
     "relationships": {
       "parentDestinationId": "matsudo-city",
       "nearbyDestinationIds": [
@@ -157951,9 +157960,9 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Gotemba Premium Outlets FAQ states parking is free (無料) and the complex is an open shopping center with no gate admission product; shops, dining, attractions and events are separate.",
-      "sourceUrls": ["https://www.premiumoutlets.co.jp/faq/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Outdoor outlet shopping complex with free public entry; shopping and dining are charged separately.",
+      "sourceUrls": ["https://www.premiumoutlets.co.jp/gotemba/information/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -157967,7 +157976,7 @@
       "rainFriendly": 5,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Mar–Nov: 10:00–20:00; Dec–Feb: 10:00–19:00. Closed once a year (typically in February); hours may vary by season and individual store.",
     "relationships": {
       "parentDestinationId": "gotemba-city",
       "nearbyDestinationIds": []
@@ -158013,7 +158022,7 @@
       "lat": 35.131841666,
       "lng": 137.313369444
     },
-    "officialWebsite": "https://www.city.toyota.aichi.jp/",
+    "officialWebsite": "https://asuke.info/korankei/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -158047,17 +158056,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "verified_free",
+      "state": "not_applicable",
       "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "bounded",
-        "min": 0,
-        "max": 0
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "FREE_ENTRY: Official Toyota City Tourism page for Korankei lists 料金 無料 and 終日見学可 (admission free, open all day); parking is separately paid (香嵐渓駐車場).",
-      "sourceUrls": ["https://www.tourismtoyota.jp/spots/detail/22/"],
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Public river gorge and hiking area with free access; parking and adjacent facilities such as Sanshu Asuke Yashiki charge separately.",
+      "sourceUrls": ["https://asuke.info/korankei/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -158071,7 +158079,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (gorge walking area). Autumn foliage illumination during the Korankei Momiji Festival (Nov 1–30) runs sunset–21:00.",
     "relationships": {
       "parentDestinationId": "toyota-city",
       "nearbyDestinationIds": [
@@ -158123,7 +158131,7 @@
       "lat": 35.0802,
       "lng": 137.152
     },
-    "officialWebsite": "https://www.museum.toyota.aichi.jp",
+    "officialWebsite": "https://www.museum.toyota.aichi.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -158159,15 +158167,16 @@
     "admission": {
       "state": "verified_paid",
       "provenance": "verified_source",
+      "reasonCode": "exhibition_dependent_pricing",
       "cost": {
         "kind": "bounded",
         "min": 300,
         "max": 300
       },
       "scope": "general_entry",
-      "basis": "Official Toyota Municipal Museum of Art admission page: 常設展 一般 300円 (permanent exhibition adult 300 yen; high school/university 200 yen).",
+      "basis": "Permanent collection (incl. Takahashi Setsuro Gallery): Adult ¥300, HS/University ¥200, JHS and under free. Special exhibitions are priced separately per exhibition.",
       "sourceUrls": ["https://www.museum.toyota.aichi.jp/visit/admission.html"],
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -158181,7 +158190,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00–17:30 (last admission 17:00); closed Mondays (open if a national holiday), Year-End/New Year holidays, and exhibition changeover/maintenance days.",
     "relationships": {
       "parentDestinationId": "toyota-city",
       "nearbyDestinationIds": [
@@ -158232,7 +158241,7 @@
       "lat": 35.12967778,
       "lng": 137.31393333
     },
-    "officialWebsite": "http://asukeyashiki.jp/",
+    "officialWebsite": "https://asukeyashiki.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -158274,9 +158283,9 @@
         "max": 300
       },
       "scope": "general_entry",
-      "basis": "Official Sanshu Asuke Yashiki admission page: 入館料 一般大人 300円 (general adult 300 yen; child 100 yen).",
-      "sourceUrls": ["http://asukeyashiki.jp/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Adult ¥300, Child/Student (elementary through high school) ¥100, preschool free. 10% group discount for 20+. Free for Toyota City residents/students meeting city criteria.",
+      "sourceUrls": ["https://asukeyashiki.jp/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -158290,7 +158299,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–17:00 (last admission 16:30); closed Thursdays (next Friday if a holiday) and Dec 25–Jan 2. Open daily Apr 29–May 5 and throughout November.",
     "relationships": {
       "parentDestinationId": "toyota-city",
       "nearbyDestinationIds": [
@@ -158376,16 +158385,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "venue",
+      "basis": "Multi-purpose stadium where entry depends on matches and events; guided stadium tours are ¥500 adult / ¥100 elementary–junior high / preschool free by prior arrangement.",
+      "sourceUrls": ["https://www.toyota-stadium.co.jp/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -158399,7 +158408,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Facility hours vary by event and interior venue (sports plaza, pool, restaurant). Closed Dec 28–Jan 4 (subject to change).",
     "relationships": {
       "parentDestinationId": "toyota-city",
       "nearbyDestinationIds": [
@@ -158493,9 +158502,9 @@
         "max": 460
       },
       "scope": "general_entry",
-      "basis": "Official Gifu City Museum of History guide: 常設観覧料 一般（高校生以上）460円 (permanent exhibition adult 460 yen).",
+      "basis": "Permanent exhibition: Adult (HS+) ¥460 (group ¥370), Elementary/JHS ¥230 (group ¥140). Combined ticket with Kato Eizo-Toichi Memorial Art Museum branch: ¥660 adult / ¥330 child. Special exhibitions priced separately (up to ¥680).",
       "sourceUrls": ["https://www.rekihaku.gifu.gifu.jp/guide/"],
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -158509,7 +158518,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–17:00 (last admission 16:30); closed Mondays (next day if a holiday), days following holidays, and Dec 28–Jan 3.",
     "relationships": {
       "parentDestinationId": "gifu-city",
       "nearbyDestinationIds": [
@@ -158602,9 +158611,9 @@
         "max": 600
       },
       "scope": "general_entry",
-      "basis": "Official Nagaragawa Ukai Museum guide: 観覧料（一般）大人 600円 (adult 600 yen; child 300 yen).",
+      "basis": "Revised April 1, 2025: Adult (15+) ¥600, Child (4–14) ¥300, under 4 free. 20+ group discounts available.",
       "sourceUrls": ["https://www.ukaimuseum.jp/guide"],
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -158618,7 +158627,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "May 1–Oct 15: 09:00–19:00 (last entry 18:30), open daily except designated days. Oct 16–Apr 30: 09:00–17:00 (last entry 16:30); closed Tuesdays (next weekday if a holiday) and Dec 29–Jan 3.",
     "relationships": {
       "parentDestinationId": "gifu-city",
       "nearbyDestinationIds": [
@@ -158668,7 +158677,7 @@
       "lat": 35.432416,
       "lng": 136.771903
     },
-    "officialWebsite": "https://www.gifu-daibutsu.com/wp/?page_id=148",
+    "officialWebsite": "https://gifu-daibutsu.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -158710,9 +158719,9 @@
         "max": 300
       },
       "scope": "general_entry",
-      "basis": "Official Shoho-ji notice: 拝観料 大人（高校生以上）300円 (from 2026-04-01; child 150 yen).",
-      "sourceUrls": ["https://www.gifu-daibutsu.com/wp/?p=420"],
-      "checkedAt": "2026-12-19",
+      "basis": "Revised April 1, 2026: Adult (HS+) ¥300 (group 30+ ¥250), Child (elementary+) ¥150.",
+      "sourceUrls": ["https://gifu-daibutsu.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -158726,7 +158735,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–17:00; open daily.",
     "relationships": {
       "parentDestinationId": "gifu-city",
       "nearbyDestinationIds": [
@@ -158777,7 +158786,7 @@
       "lat": 34.7118,
       "lng": 137.725
     },
-    "officialWebsite": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
+    "officialWebsite": "https://hamamatsu-daisuki.net/ieyasu/place/spot/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -158811,16 +158820,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 200,
+        "max": 200
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Castle keep and gate combined: Adult (HS+) ¥200; JHS and under, ages 70+, and disability certificate holders free. Operator site entetsuassist-dms.com/hamamatsu-jyo/ currently redirects to maintenance.html.",
+      "sourceUrls": ["https://hamamatsu-daisuki.net/ieyasu/place/spot/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -158834,7 +158844,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "08:30–16:30 (last admission 16:20); closed Dec 29–31.",
     "relationships": {
       "parentDestinationId": "hamamatsu-city",
       "nearbyDestinationIds": [
@@ -158922,15 +158932,16 @@
     "admission": {
       "state": "verified_paid",
       "provenance": "verified_source",
+      "reasonCode": "seasonal_pricing",
       "cost": {
         "kind": "bounded",
-        "min": 500,
-        "max": 500
+        "min": 0,
+        "max": 1200
       },
       "scope": "general_entry",
-      "basis": "Official Hamamatsu Flower Park site: 入園料 大人 500円 (adult 500 yen; elementary/junior high free).",
-      "sourceUrls": ["https://e-flowerpark.com/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Admission varies seasonally by blooming conditions (Adult ¥0–¥1,200, Elem/JHS ¥0–¥600, preschool free). Dec 1–28, 2026 rate: Adult ¥500 (incl. ¥200 shopping voucher), Elem/JHS free; combined Zoo set ticket ¥850.",
+      "sourceUrls": ["https://e-flowerpark.com/price/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -158944,7 +158955,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Seasonal hours (last admission 30 min before close): Mar–Sep 09:00–17:00, Oct–Nov 09:00–16:30, Dec–Feb 10:00–16:30 (evening illumination Dec 1–28, 2026: weekdays 10:00–20:00, weekends 10:00–20:30, Dec 24–25 until 20:30). Closed Dec 29–31.",
     "relationships": {
       "parentDestinationId": "hamamatsu-city",
       "nearbyDestinationIds": [
@@ -158995,7 +159006,7 @@
       "lat": 34.76472222,
       "lng": 137.63055556
     },
-    "officialWebsite": "https://hamazoo.net/",
+    "officialWebsite": "https://www.hamazoo.net/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -159037,9 +159048,9 @@
         "max": 500
       },
       "scope": "general_entry",
-      "basis": "Official Hamamatsu City Zoo information: 通常入園料 大人(高校生以上) 500円 (junior high and younger free).",
-      "sourceUrls": ["https://hamazoo.net/information.php"],
-      "checkedAt": "2026-12-19",
+      "basis": "Adult (HS+) ¥500; JHS and under, ages 70+ (with ID), and disability/rehabilitation certificate holders plus 1 caregiver free. Annual pass ¥1,500.",
+      "sourceUrls": ["https://www.hamazoo.net/information.php"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -159053,7 +159064,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 3
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Standard hours: 09:00–16:30 (last entry 16:00); closed Dec 29–31. Limited winter entry Dec 1, 2026–Feb 28, 2027: 10:00–16:00. Temporary closure scheduled Mar 1–19, 2027.",
     "relationships": {
       "parentDestinationId": "hamamatsu-city",
       "nearbyDestinationIds": [
@@ -159105,7 +159116,7 @@
       "lat": 34.66055556,
       "lng": 137.73972222
     },
-    "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
+    "officialWebsite": "https://www.nakatajima-sakyu.org/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -159141,14 +159152,14 @@
     "admission": {
       "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Hamamatsu/Hamanako Tourism Bureau page presents Nakatajima Sand Dunes as an open coastal sightseeing area; there is no single gate admission product. Parking, optional facilities and events are separate.",
-      "sourceUrls": ["https://hamamatsu-daisuki.net/keyword10/dune.html"],
-      "checkedAt": "2026-12-19",
+      "basis": "Public coastal sand dunes with free access and free adjacent park parking.",
+      "sourceUrls": ["https://www.nakatajima-sakyu.org/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -159162,7 +159173,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (outdoor sand dune area). Adjacent Enshunada Seaside Park (Windmill Park) parking operates 08:30–17:30 (Oct–Mar) and 08:30–19:00 (Apr–Sep).",
     "relationships": {
       "parentDestinationId": "hamamatsu-city",
       "nearbyDestinationIds": [
@@ -159213,7 +159224,7 @@
       "lat": 34.761611,
       "lng": 137.615917
     },
-    "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
+    "officialWebsite": "https://www.kanzanji.gr.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -159254,9 +159265,9 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Kanzanji Onsen Tourism Association access guide lists free public parking for the onsen district; the district is a walkable hot-spring area with individual ryokan/bath fees separate and no single gate admission product.",
-      "sourceUrls": ["https://www.kanzanji.gr.jp/access"],
-      "checkedAt": "2026-12-19",
+      "basis": "Open hot spring resort district with no single admission ticket; day-use baths, accommodations, dining, and nearby attractions are priced individually.",
+      "sourceUrls": ["https://www.kanzanji.gr.jp/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -159270,7 +159281,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (public hot spring town area). Individual ryokan, day-use bathhouses, shops, and Lake Hamana attractions set their own operating hours.",
     "relationships": {
       "parentDestinationId": "hamamatsu-city",
       "nearbyDestinationIds": [
@@ -159321,7 +159332,7 @@
       "lat": 34.82863889,
       "lng": 137.66813889
     },
-    "officialWebsite": "https://www.city.hamamatsu.shizuoka.jp/",
+    "officialWebsite": "https://ryotanji.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -159363,9 +159374,12 @@
         "max": 700
       },
       "scope": "general_entry",
-      "basis": "Official Ryotanji 拝観案内: 拝観料金 一般 大人(高校生以上) 700円 (child 300 yen); optional set tickets/experiences separate.",
-      "sourceUrls": ["https://www.ryotanji.com/annai/index.html"],
-      "checkedAt": "2026-12-19",
+      "basis": "General temple and garden admission: Adults (high school+) ¥700; elementary/junior high ¥300. Disability certificate holder ¥350 (1 adult attendant ¥630). Group discounts available for 30+.",
+      "sourceUrls": [
+        "https://ryotanji.com/",
+        "https://ryotanji.com/pdf/Rhaikan.pdf"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -159379,7 +159393,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–16:00 (gate closes 16:30); closed Aug 15 and Dec 22–27, plus occasional temple events or severe weather alerts.",
     "relationships": {
       "parentDestinationId": "hamamatsu-city",
       "nearbyDestinationIds": [
@@ -159472,9 +159486,12 @@
         "max": 500
       },
       "scope": "general_entry",
-      "basis": "Official Daijuji 拝観・アクセス案内: 宝物殿・大方丈拝観 大人 500円 (child 300 yen); grounds/optional parking separate.",
-      "sourceUrls": ["https://daijuji.jp/access/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Treasure Hall (Homotsuden) and Main Hall (Daihojo) admission: Adults ¥500 (¥400 for groups of 15+); elementary/junior high ¥300; preschool children free. Outer temple grounds are accessible without fee.",
+      "sourceUrls": [
+        "https://daijuji.jp/access/",
+        "https://daijuji.jp/parking/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -159488,7 +159505,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–16:00 (last admission 15:50); open daily year-round except during special temple events.",
     "relationships": {
       "parentDestinationId": "okazaki-city",
       "nearbyDestinationIds": [
@@ -159539,7 +159556,7 @@
       "lat": 34.958254,
       "lng": 137.15268
     },
-    "officialWebsite": "https://www.kakukyu.jp/",
+    "officialWebsite": "https://www.kakukyu.jp/facilities_tours.asp",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -159573,16 +159590,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: Free entry and free guided factory/storehouse tour (approx. 30–50 min, including miso soup tasting). On-site dining and shop purchases are separate.",
+      "sourceUrls": ["https://www.kakukyu.jp/facilities_tours.asp"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -159596,7 +159614,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–17:00 (museum, shop, and facility); guided factory tours run every hour 10:00–16:00 on weekdays (every 30 min on weekends/holidays); closed year-end/New Year holidays.",
     "relationships": {
       "parentDestinationId": "okazaki-city",
       "nearbyDestinationIds": [
@@ -159681,16 +159699,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "exhibition_dependent_pricing",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Admission varies by exhibition. Okazaki elementary/junior high students and disability certificate holders (plus 1 attendant) are free.",
+      "sourceUrls": [
+        "https://www.city.okazaki.lg.jp/museum/raikan/1010135.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -159704,7 +159724,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 28–Jan 3, and exhibition changeover periods.",
     "relationships": {
       "parentDestinationId": "okazaki-city",
       "nearbyDestinationIds": [
@@ -159793,12 +159813,15 @@
       "cost": {
         "kind": "bounded",
         "min": 700,
-        "max": 700
+        "max": 1200
       },
       "scope": "general_entry",
-      "basis": "Official Kunozan Toshogu English admission page: Adults Shrine 700 yen (Shrine and museum 1,200 yen; children 300/500 yen).",
-      "sourceUrls": ["https://www.toshogu.or.jp/english/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Adults (high school+): Shrine ¥700, Museum ¥600, Combined Shrine + Museum ¥1,200. Children (elem/JHS): Shrine ¥300, Museum ¥300, Combined ¥500. Group (15+) and disability discounts available. Nihondaira Ropeway fare is separate.",
+      "sourceUrls": [
+        "https://www.toshogu.or.jp/worship/fees.php",
+        "https://www.toshogu.or.jp/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -159812,7 +159835,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–17:00 (last admission 16:50); open daily year-round.",
     "relationships": {
       "parentDestinationId": "shizuoka-city",
       "nearbyDestinationIds": [
@@ -159863,7 +159886,7 @@
       "lat": 34.97377278,
       "lng": 138.46574
     },
-    "officialWebsite": "https://nihondairakankou.jp/",
+    "officialWebsite": "https://nihondaira-yume-terrace.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -159904,9 +159927,9 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Nihondaira tourism site presents the summit area as an open scenic viewpoint with no single gate admission product; ropeway, parking and attractions are separate paid options.",
-      "sourceUrls": ["https://nihondairakankou.jp/about/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Nihondaira plateau and the outdoor observation corridor at Yume Terrace are free. Optional Nihondaira Yume Terrace indoor observation facility is ¥100 adult/HS, ¥50 elem/JHS (preschool and disability certificate holders + 1 attendant free). Ropeway to Kunozan Toshogu is separate.",
+      "sourceUrls": ["https://nihondaira-yume-terrace.jp/guide"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -159920,7 +159943,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Nihondaira Yume Terrace: Sun–Fri 09:00–17:00 (last admission 16:30), Sat 09:00–21:00 (last admission 20:30); closed 2nd Tuesday (next weekday if a holiday) and Dec 26–31. Outdoor observation corridor remains accessible outside building hours.",
     "relationships": {
       "parentDestinationId": "shizuoka-city",
       "nearbyDestinationIds": [
@@ -159971,7 +159994,7 @@
       "lat": 34.98363889,
       "lng": 138.37533333
     },
-    "officialWebsite": "http://www.shizuokasengen.net/",
+    "officialWebsite": "https://visit-suruga.com/spots/history-culture/shizuokasengenjinja/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -160012,9 +160035,12 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Shizuoka Sengen Shrine guide describes the shrine grounds and worship halls; no gate admission fee is listed for general grounds visiting, while optional prayers, amulets and events are separate.",
-      "sourceUrls": ["http://www.shizuokasengen.net/guide.html"],
-      "checkedAt": "2026-12-19",
+      "basis": "Shrine grounds are free to enter. Optional Main Hall (Honden) inner visit is ¥500; formal prayers are ¥5,000+ (individual) or ¥10,000+ (group). Cash only. (Note: shrine's legacy domain http://www.shizuokasengen.net/ is HTTP-only; using live HTTPS Visit Suruga official guide.)",
+      "sourceUrls": [
+        "https://visit-suruga.com/spots/history-culture/shizuokasengenjinja/",
+        "https://visit-suruga.com/en/spots/history-culture/shizuokasengenjinja/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -160028,7 +160054,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "06:00–18:00 (shrine grounds); 08:00–17:00 (amulet & goshuin counter); open daily year-round.",
     "relationships": {
       "parentDestinationId": "shizuoka-city",
       "nearbyDestinationIds": [
@@ -160114,16 +160140,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "exhibition_dependent_pricing",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Exhibition admission varies by exhibition; the museum's Exchange Zone (lobby) and shop are free to enter.",
+      "sourceUrls": [
+        "https://shizubi.jp/museum_guide/about/",
+        "https://shizubi.jp/museum_guide/parking/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -160137,7 +160166,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00–19:00 (last exhibition admission 18:30); closed Mondays (or next weekday if a holiday), year-end/New Year holidays, and exhibition changeover periods.",
     "relationships": {
       "parentDestinationId": "shizuoka-city",
       "nearbyDestinationIds": [
@@ -160188,7 +160217,7 @@
       "lat": 34.94916667,
       "lng": 138.34277778
     },
-    "officialWebsite": "https://www.city.shizuoka.lg.jp/",
+    "officialWebsite": "https://www.visit-shizuoka.com/feature/detail_19.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -160229,11 +160258,9 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Japan Heritage (Agency for Cultural Affairs) story describes Mariko-juku as a historic post-town streetscape; the streets are open to walk with no single gate admission product. Paid museums, experiences and parking are separate.",
-      "sourceUrls": [
-        "https://japan-heritage.bunka.go.jp/ja/stories/story094/index.html"
-      ],
-      "checkedAt": "2026-12-19",
+      "basis": "Official Shizuoka City Tourism Navigation feature page covers Mariko-juku as an open historic post town along the former Tokaido road with free street strolling; meals, temples, and craft workshops are optional paid components.",
+      "sourceUrls": ["https://www.visit-shizuoka.com/feature/detail_19.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -160247,7 +160274,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Outdoor historic post-town district freely viewable year-round; individual restaurants (such as Chojiya), temples, and nearby craft facilities set their own hours.",
     "relationships": {
       "parentDestinationId": "shizuoka-city",
       "nearbyDestinationIds": [
@@ -160341,9 +160368,12 @@
         "max": 1500
       },
       "scope": "general_entry",
-      "basis": "Official Niigata City Aquarium Marinepia Nihonkai admission page: 大人（高校生以上）¥1,500 (adult 1,500 yen).",
-      "sourceUrls": ["https://www.marinepia.or.jp/info/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Official aquarium visitor info page lists individual adult (high school+) admission ¥1,500 (elementary/junior high ¥600; ages 4+ ¥200; ages 3 and under free).",
+      "sourceUrls": [
+        "https://www.marinepia.or.jp/info/",
+        "https://www.marinepia.or.jp/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -160357,7 +160387,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 3
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–17:00 (last ticket sale 16:30); schedule changes may apply during New Year, Golden Week, and summer holidays. Closed Dec 29–Jan 1 and the first Thursday of March and the following day.",
     "relationships": {
       "parentDestinationId": "niigata-city",
       "nearbyDestinationIds": [
@@ -160408,7 +160438,7 @@
       "lat": 37.86636111,
       "lng": 139.02016667
     },
-    "officialWebsite": "https://www.city.niigata.lg.jp/",
+    "officialWebsite": "https://furusatomura.pref.niigata.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -160449,9 +160479,12 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Niigata Furusato Village facility guide states 利用料金 無料 (use fee free; sales commissions separate) and presents the complex as a public roadside market/cultural facility; shops, meals, experiences and events are separate.",
-      "sourceUrls": ["https://furusatomura.pref.niigata.jp/use/facility"],
-      "checkedAt": "2026-12-19",
+      "basis": "Official Niigata Furusato Village site describes a free-entry roadside station complex with Bazaar Hall shopping/dining, exhibition hall, and seasonal gardens; dining, shopping, and workshops are optional paid components.",
+      "sourceUrls": [
+        "https://furusatomura.pref.niigata.jp/",
+        "https://furusatomura.pref.niigata.jp/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -160465,7 +160498,7 @@
       "rainFriendly": 5,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Bazaar Hall 9:30–17:30; Five One Iine! Niigata Hall 9:00–17:00 (extended hours during peak holiday periods). Open year-round. Note: Five One Iine! Niigata Hall is closed Dec 15, 2026–Feb 28, 2027 for facility construction (Bazaar Hall and Green House remain open).",
     "relationships": {
       "parentDestinationId": "niigata-city",
       "nearbyDestinationIds": [
@@ -160517,7 +160550,7 @@
       "lat": 37.92841667,
       "lng": 139.04172222
     },
-    "officialWebsite": "http://www.ncam.jp/",
+    "officialWebsite": "https://www.ncam.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -160559,9 +160592,12 @@
         "max": 260
       },
       "scope": "general_entry",
-      "basis": "Official Niigata City Art Museum usage page: コレクション展 一般 260円 (collection exhibition adult 260 yen).",
-      "sourceUrls": ["http://www.ncam.jp/usage/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Official usage guide lists collection exhibition general adult admission (コレクション展 一般) ¥260 (high school/university ¥190; elementary/junior high ¥130, free Sat/Sun/holidays). Special exhibitions are priced separately and include collection exhibition entry.",
+      "sourceUrls": [
+        "https://www.ncam.jp/usage/",
+        "https://www.ncam.jp/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -160575,7 +160611,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30–17:00 (ticket sales end 30 minutes before closing, 16:30). Closed Mondays (open on national or substitute holidays), exhibition changeover periods, and New Year holidays.",
     "relationships": {
       "parentDestinationId": "niigata-city",
       "nearbyDestinationIds": [
@@ -160669,9 +160705,12 @@
         "max": 2030
       },
       "scope": "general_entry",
-      "basis": "Official Port of Nagoya Public Aquarium fee page: 大人 2,030円 (adult 2,030 yen).",
-      "sourceUrls": ["https://nagoyaaqua.jp/fee/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Official ticket page lists standard aquarium general adult/high school admission ¥2,030 (elementary/junior high ¥1,010; ages 4+ ¥500). Discounted evening admission (from 17:00 on night-opening days: adult ¥1,620) and 4-facility combined tickets are also sold.",
+      "sourceUrls": [
+        "https://nagoyaaqua.jp/fee/",
+        "https://nagoyaaqua.jp/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -160685,7 +160724,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 3
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30–17:30 (last admission 1 hour before closing); winter hours 9:30–17:00 and extended evening hours until 20:00 during Golden Week and summer holidays. Closed Mondays (except national holidays and peak holiday periods) and winter maintenance days.",
     "relationships": {
       "parentDestinationId": "nagoya-city",
       "nearbyDestinationIds": [
@@ -160736,7 +160775,7 @@
       "lat": 35.174975,
       "lng": 136.8923875
     },
-    "officialWebsite": "https://www.city.nagoya.jp/kankobunkakoryu/page/0000080120.html",
+    "officialWebsite": "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -160777,11 +160816,11 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Nagoya City page presents Shikemichi as a historic street/district; the streets are open to walk with no single gate admission product. Shops, dining and paid facilities are separate.",
+      "basis": "Official Nagoya City historic street preservation district page describes public streets lined with kura storehouses and townhouses; street strolling is free and dining/shopping at private venues is optional.",
       "sourceUrls": [
-        "https://www.city.nagoya.jp/kankobunkakoryu/page/0000080120.html"
+        "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html"
       ],
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -160795,7 +160834,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Outdoor historic street preservation district freely viewable year-round; individual shops, cafés, and restaurants along the lanes keep their own hours.",
     "relationships": {
       "parentDestinationId": "nagoya-city",
       "nearbyDestinationIds": [
@@ -160888,9 +160927,12 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Tsuruma Park page lists 入園時間 24時間自由 (park entry freely open 24 hours); paid parking, venue rentals and events are separate.",
-      "sourceUrls": ["https://tsurumapark.info/access/"],
-      "checkedAt": "2026-12-19",
+      "basis": "Official Tsuruma Park website confirms free year-round park entry; optional paid facilities, sports venues, and cafes exist within the park grounds.",
+      "sourceUrls": [
+        "https://tsurumapark.info/",
+        "https://tsurumapark.info/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -160904,7 +160946,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Park grounds are freely open year-round for strolling. The on-site Nagoya City Ryokka Center operates 9:00–16:30.",
     "relationships": {
       "parentDestinationId": "nagoya-city",
       "nearbyDestinationIds": [
@@ -160956,7 +160998,7 @@
       "lat": 35.18930556,
       "lng": 136.90163889
     },
-    "officialWebsite": "http://www.meijyo-fp.com/",
+    "officialWebsite": "https://www.meijyo-fp.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -160997,9 +161039,12 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Official Meijo Park guidance page lists 利用料金 入館料 無料 (admission free); optional facility rentals and events are separate.",
-      "sourceUrls": ["https://www.meijyo-fp.com/guidance/usage_fee/index.html"],
-      "checkedAt": "2026-12-19",
+      "basis": "Official Meijo Park & Flower Plaza website lists free park entry and Flower Plaza access; optional commercial facilities (tonarino) and sports rentals carry separate fees.",
+      "sourceUrls": [
+        "https://www.meijyo-fp.com/",
+        "https://www.meijyo-fp.com/access/index.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -161013,7 +161058,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Park grounds are freely open year-round for strolling. The on-site Meijo Park Flower Plaza operates 9:00–16:30.",
     "relationships": {
       "parentDestinationId": "nagoya-city",
       "nearbyDestinationIds": [
@@ -161065,7 +161110,7 @@
       "lat": 35.066342,
       "lng": 136.970983
     },
-    "officialWebsite": "https://www.shibori-kaikan.com/",
+    "officialWebsite": "https://shibori-kaikan.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -161107,9 +161152,12 @@
         "max": 300
       },
       "scope": "general_entry",
-      "basis": "Official Arimatsu Narumi Shibori Kaikan information: 資料室・ビデオ 大人 300円 (adult 300 yen; shogi experience separate).",
-      "sourceUrls": ["https://www.shibori-kaikan.com/information"],
-      "checkedAt": "2026-12-19",
+      "basis": "Official information page lists exhibition room, video, and live artisan demonstration admission ¥300 adult (¥100 elementary/junior/high school; 10% group discount for 20+). Optional tie-dyeing workshops are priced separately (¥1,500–¥5,500 including materials and shipping).",
+      "sourceUrls": [
+        "https://shibori-kaikan.com/information",
+        "https://shibori-kaikan.com/information/access"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -161123,7 +161171,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30–17:00 (live tie-dyeing demonstrations until 16:30). Closed New Year holidays and occasional temporary closure days.",
     "relationships": {
       "parentDestinationId": "nagoya-city",
       "nearbyDestinationIds": [
@@ -161216,11 +161264,11 @@
         "max": 0
       },
       "scope": "general_entry",
-      "basis": "FREE_ENTRY: Official Nagoya City page for the Municipal Archives: 入館料 無料 (admission free).",
+      "basis": "FREE_ENTRY: Official Nagoya City Archives facility guide states 入館料 無料 (free general admission to the Important Cultural Property former Nagoya Court of Appeals building and archives exhibits).",
       "sourceUrls": [
         "https://www.city.nagoya.jp/kankou/rekishi/1004614/1004627/1016058.html"
       ],
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -161234,7 +161282,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–17:00. Closed Mondays (or the following weekday if a holiday), 3rd Thursdays (4th Thursday if a holiday), and Dec 29–Jan 3.",
     "relationships": {
       "parentDestinationId": "nagoya-city",
       "nearbyDestinationIds": [

@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Niigata City Art Museum before planning a visit.",
   "notesJa": "新潟市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "On-site free parking available with limited spaces (use nearby paid parking when full; public transit recommended).",
+  "parkingJa": "敷地内駐車場あり（台数に限りあり。満車時は周辺の有料駐車場を利用推奨）。",
+  "openingHours": "9:30–17:00 (ticket sales end 30 minutes before closing, 16:30). Closed Mondays (open on national or substitute holidays), exhibition changeover periods, and New Year holidays.",
+  "openingHoursJa": "9:30～17:00（観覧券の販売は閉館30分前まで）。休館日：月曜（祝日・振替休日の場合は開館）、展示替え期間、年末年始。",
   "content": {
     "en": {
       "name": "Niigata City Art Museum",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Niigata City Art Museum before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "On-site free parking available with limited spaces (use nearby paid parking when full; public transit recommended).",
+      "openingHours": "9:30–17:00 (ticket sales end 30 minutes before closing, 16:30). Closed Mondays (open on national or substitute holidays), exhibition changeover periods, and New Year holidays."
     },
     "ja": {
       "name": "新潟市美術館",
@@ -61,12 +60,11 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "新潟市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "敷地内駐車場あり（台数に限りあり。満車時は周辺の有料駐車場を利用推奨）。",
+      "openingHours": "9:30～17:00（観覧券の販売は閉館30分前まで）。休館日：月曜（祝日・振替休日の場合は開館）、展示替え期間、年末年始。"
     }
   },
-  "officialWebsite": "http://www.ncam.jp/",
+  "officialWebsite": "https://www.ncam.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Niigata_City_Art_Museum.jpg/1280px-Niigata_City_Art_Museum.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Niigata_City_Art_Museum.jpg/1280px-Niigata_City_Art_Museum.jpg",
@@ -134,9 +132,9 @@
       "max": 260
     },
     "scope": "general_entry",
-    "basis": "Official Niigata City Art Museum usage page: コレクション展 一般 260円 (collection exhibition adult 260 yen).",
-    "sourceUrls": ["http://www.ncam.jp/usage/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official usage guide lists collection exhibition general adult admission (コレクション展 一般) ¥260 (high school/university ¥190; elementary/junior high ¥130, free Sat/Sun/holidays). Special exhibitions are priced separately and include collection exhibition entry.",
+    "sourceUrls": ["https://www.ncam.jp/usage/", "https://www.ncam.jp/access/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +155,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Niigata City Art Museum in Niigata City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -172,6 +170,24 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
         "title": "Japanese Wikipedia: 新潟市美術館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ncam.jp/",
+        "title": "Niigata City Art Museum official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ncam.jp/usage/",
+        "title": "Niigata City Art Museum official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ncam.jp/access/",
+        "title": "Niigata City Art Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -220,9 +236,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.ncam.jp/",
-          "title": "Niigata City Art Museum official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.ncam.jp/usage/",
+          "title": "Niigata City Art Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -246,6 +262,20 @@
           "title": "Japanese Wikipedia: 新潟市美術館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.ncam.jp/usage/",
+          "title": "Niigata City Art Museum official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.ncam.jp/access/",
+          "title": "Niigata City Art Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -266,5 +296,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.ncam.jp/usage/"
   }
 }

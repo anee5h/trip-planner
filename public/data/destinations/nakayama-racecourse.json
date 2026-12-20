@@ -34,10 +34,10 @@
   ],
   "notes": "It is operated and administered by the Japan Racing Association, and is considered one of Japan's four major racecourses. Among the Grade 1 races held at Nakayama are the Satsuki Shō, Sprinters Stakes, and the Arima Kinen.",
   "notesJa": "1996年の有馬記念の馬券売上約875億円は1レースの売上過去最高額であり、ギネス世界記録に登録されている。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "JRA-operated paid parking: ¥2,000/day on live race days, ¥1,000/day on ParkWINS off-track days. Limited capacity and heavy congestion; public transit (JR Funabashi-Hoten Station) is strongly recommended.",
+  "parkingJa": "JRA直営有料駐車場：競馬開催日2,000円/日、パークウインズ時1,000円/日。混雑するため公共交通機関（JR船橋法典駅）の利用を強く推奨。",
+  "openingHours": "Race days: 09:00–17:00 (gates typically open 09:00; betting from 09:30). ParkWINS off-track days: gates typically open 09:15 (betting from 09:30). Weekday payout windows: 10:00–12:00 and 13:00–16:00 (closed Mon/Tue/holidays/New Year).",
+  "openingHoursJa": "競馬開催日：9:00〜17:00（原則開門9:00、発売開始9:30）。パークウインズ時：原則開門9:15（発売開始9:30）。平日払戻：10:00〜12:00・13:00〜16:00（月・火・祝日・年末年始等除く）。",
   "content": {
     "en": {
       "name": "Nakayama Racecourse",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "It is operated and administered by the Japan Racing Association, and is considered one of Japan's four major racecourses. Among the Grade 1 races held at Nakayama are the Satsuki Shō, Sprinters Stakes, and the Arima Kinen.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for standard general admission; reserved seating operates by prior arrangement (major G1 race days may require advance ticket purchase).",
+      "parking": "JRA-operated paid parking: ¥2,000/day on live race days, ¥1,000/day on ParkWINS off-track days. Limited capacity and heavy congestion; public transit (JR Funabashi-Hoten Station) is strongly recommended.",
+      "openingHours": "Race days: 09:00–17:00 (gates typically open 09:00; betting from 09:30). ParkWINS off-track days: gates typically open 09:15 (betting from 09:30). Weekday payout windows: 10:00–12:00 and 13:00–16:00 (closed Mon/Tue/holidays/New Year)."
     },
     "ja": {
       "name": "中山競馬場",
@@ -61,9 +61,9 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "1996年の有馬記念の馬券売上約875億円は1レースの売上過去最高額であり、ギネス世界記録に登録されている。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "通常一般入場は予約不要。指定席は事前申込制（G1開催日等は入場券も事前購入が必要な場合あり）。",
+      "parking": "JRA直営有料駐車場：競馬開催日2,000円/日、パークウインズ時1,000円/日。混雑するため公共交通機関（JR船橋法典駅）の利用を強く推奨。",
+      "openingHours": "競馬開催日：9:00〜17:00（原則開門9:00、発売開始9:30）。パークウインズ時：原則開門9:15（発売開始9:30）。平日払戻：10:00〜12:00・13:00〜16:00（月・火・祝日・年末年始等除く）。"
     }
   },
   "officialWebsite": "https://www.jra.go.jp/facilities/race/nakayama/",
@@ -126,16 +126,21 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 200
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "General admission is ¥200 on live race days (free for under 15) and free on ParkWINS off-track days; reserved seating is charged separately.",
+    "sourceUrls": [
+      "https://www.jra.go.jp/facilities/race/nakayama/",
+      "https://www.jra.go.jp/facilities/race/nakayama/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +161,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Nakayama Racecourse in Funabashi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +182,12 @@
         "url": "https://en.wikipedia.org/wiki/Nakayama_Racecourse",
         "title": "English Wikipedia: Nakayama Racecourse",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.jra.go.jp/facilities/race/nakayama/access/",
+        "title": "Nakayama Racecourse official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -244,8 +255,8 @@
         {
           "type": "official",
           "url": "https://www.jra.go.jp/facilities/race/nakayama/",
-          "title": "Nakayama Racecourse official information",
-          "accessedAt": "2026-12-19"
+          "title": "Nakayama Racecourse official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -281,6 +292,20 @@
           "title": "English Wikipedia: Nakayama Racecourse",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.jra.go.jp/facilities/race/nakayama/",
+          "title": "Nakayama Racecourse official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jra.go.jp/facilities/race/nakayama/access/",
+          "title": "Nakayama Racecourse official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +326,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.jra.go.jp/facilities/race/nakayama/"
+  },
+  "reservation": "Not required for standard general admission; reserved seating operates by prior arrangement (major G1 race days may require advance ticket purchase).",
+  "reservationJa": "通常一般入場は予約不要。指定席は事前申込制（G1開催日等は入場券も事前購入が必要な場合あり）。"
 }

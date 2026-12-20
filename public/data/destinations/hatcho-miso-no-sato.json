@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hatcho Miso no Sato before planning a visit.",
   "notesJa": "八丁味噌の郷の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking on site: 40 standard car spaces and 10 bus spaces.",
+  "parkingJa": "無料駐車場あり（普通車40台、バス10台）。",
+  "openingHours": "09:00–17:00 (museum, shop, and facility); guided factory tours run every hour 10:00–16:00 on weekdays (every 30 min on weekends/holidays); closed year-end/New Year holidays.",
+  "openingHoursJa": "9:00〜17:00（史料館・売店等）。ガイド付き工場見学は平日10:00〜16:00毎時00分、土日祝は毎時00分・30分開始（一部休止回あり）。定休日：年末年始。",
   "content": {
     "en": {
       "name": "Hatcho Miso no Sato",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hatcho Miso no Sato before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual factory tours (register at the shop counter on arrival); advance booking applies to groups of 8 or more and group meals.",
+      "parking": "Free parking on site: 40 standard car spaces and 10 bus spaces.",
+      "openingHours": "09:00–17:00 (museum, shop, and facility); guided factory tours run every hour 10:00–16:00 on weekdays (every 30 min on weekends/holidays); closed year-end/New Year holidays."
     },
     "ja": {
       "name": "八丁味噌の郷",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "八丁味噌の郷の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人での工場見学は予約不要（当日売店受付にて申込）。8名以上の団体見学・団体食事は事前予約制。",
+      "parking": "無料駐車場あり（普通車40台、バス10台）。",
+      "openingHours": "9:00〜17:00（史料館・売店等）。ガイド付き工場見学は平日10:00〜16:00毎時00分、土日祝は毎時00分・30分開始（一部休止回あり）。定休日：年末年始。"
     }
   },
-  "officialWebsite": "https://www.kakukyu.jp/",
+  "officialWebsite": "https://www.kakukyu.jp/facilities_tours.asp",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hatcho-Miso-Kakukyu-1.jpg/1280px-Hatcho-Miso-Kakukyu-1.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hatcho-Miso-Kakukyu-1.jpg/1280px-Hatcho-Miso-Kakukyu-1.jpg",
@@ -126,16 +126,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "FREE_ENTRY: Free entry and free guided factory/storehouse tour (approx. 30–50 min, including miso soup tasting). On-site dining and shop purchases are separate.",
+    "sourceUrls": ["https://www.kakukyu.jp/facilities_tours.asp"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -155,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Hatcho Miso no Sato in Okazaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -170,6 +171,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%AF%E3%82%AD%E3%83%A5%E3%83%BC",
         "title": "Japanese Wikipedia: カクキュー",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kakukyu.jp/facilities_tours.asp",
+        "title": "Hatcho Miso no Sato official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -218,9 +225,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.kakukyu.jp/",
-          "title": "Hatcho Miso no Sato official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.kakukyu.jp/facilities_tours.asp",
+          "title": "Hatcho Miso no Sato official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -244,6 +251,14 @@
           "title": "Japanese Wikipedia: カクキュー",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kakukyu.jp/facilities_tours.asp",
+          "title": "Hatcho Miso no Sato official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +279,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kakukyu.jp/facilities_tours.asp"
+  },
+  "reservation": "Not required for individual factory tours (register at the shop counter on arrival); advance booking applies to groups of 8 or more and group meals.",
+  "reservationJa": "個人での工場見学は予約不要（当日売店受付にて申込）。8名以上の団体見学・団体食事は事前予約制。"
 }

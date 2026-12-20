@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi Daijingu (Ofuhi Shrine) before planning a visit.",
   "notesJa": "意富比神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Limited on-site parking available (closed overnight and during peak New Year/festival periods). Public transit or nearby paid parking is recommended.",
+  "parkingJa": "境内駐車場あり（台数限定、夜間および正月期間等は駐車不可）。公共交通機関または近隣有料駐車場の利用を推奨。",
+  "openingHours": "Precinct open year-round (telephone reception 09:00–17:00; amulet office and prayer reception hours typically 09:00–16:00).",
+  "openingHoursJa": "境内参拝は年中無休（電話受付9:00〜17:00。御朱印・授与所・祈祷受付は通常9:00〜16:00）。",
   "content": {
     "en": {
       "name": "Funabashi Daijingu (Ofuhi Shrine)",
@@ -47,9 +47,9 @@
         "Check the official website for seasonal events"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi Daijingu (Ofuhi Shrine) before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for shrine visits.",
+      "parking": "Limited on-site parking available (closed overnight and during peak New Year/festival periods). Public transit or nearby paid parking is recommended.",
+      "openingHours": "Precinct open year-round (telephone reception 09:00–17:00; amulet office and prayer reception hours typically 09:00–16:00)."
     },
     "ja": {
       "name": "意富比神社",
@@ -60,12 +60,12 @@
         "公式サイトで季節の行事を確認"
       ],
       "notes": "意富比神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "参拝は予約不要。",
+      "parking": "境内駐車場あり（台数限定、夜間および正月期間等は駐車不可）。公共交通機関または近隣有料駐車場の利用を推奨。",
+      "openingHours": "境内参拝は年中無休（電話受付9:00〜17:00。御朱印・授与所・祈祷受付は通常9:00〜16:00）。"
     }
   },
-  "officialWebsite": "https://www.city.funabashi.lg.jp/",
+  "officialWebsite": "https://maruchiba.jp/spot/detail_10076.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Oohijinjya3.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Oohijinjya3.jpg",
@@ -125,16 +125,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_free",
     "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
-    "scope": "open_area",
-    "basis": "Official Funabashi Daijingu (Ofuhi Shrine) worship guide states 一般個人でご参拝の方は、ご予約は不要です (general individual worship requires no reservation) and describes open shrine grounds; optional prayers, talismans and paid parking nearby are separate.",
-    "sourceUrls": ["http://www.oohijinja.jp/sanpai.html"],
-    "checkedAt": "2026-12-19",
+    "scope": "general_entry",
+    "basis": "FREE_ENTRY: Shrine grounds are free to visit year-round; optional prayer offerings, amulets, and goshuin carry separate fees.",
+    "sourceUrls": ["https://maruchiba.jp/spot/detail_10076.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -155,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Funabashi Daijingu (Ofuhi Shrine) in Funabashi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -170,6 +171,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E5%AF%8C%E6%AF%94%E7%A5%9E%E7%A4%BE",
         "title": "Japanese Wikipedia: 意富比神社",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://maruchiba.jp/spot/detail_10076.html",
+        "title": "Funabashi Daijingu (Ofuhi Shrine) official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -218,9 +225,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.funabashi.lg.jp/",
-          "title": "Funabashi Daijingu (Ofuhi Shrine) official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://maruchiba.jp/spot/detail_10076.html",
+          "title": "Funabashi Daijingu (Ofuhi Shrine) official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -244,6 +251,14 @@
           "title": "Japanese Wikipedia: 意富比神社",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://maruchiba.jp/spot/detail_10076.html",
+          "title": "Funabashi Daijingu (Ofuhi Shrine) official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +279,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://maruchiba.jp/spot/detail_10076.html"
+  },
+  "reservation": "Not required for shrine visits.",
+  "reservationJa": "参拝は予約不要。"
 }

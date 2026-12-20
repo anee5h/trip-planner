@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, access and temporary closures for Shikemichi before planning a visit.",
   "notesJa": "四間道の見どころや最新の営業時間・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated visitor parking; use nearby paid coin parking lots or public transit (about 5 min walk from Kokusai Center Station).",
+  "parkingJa": "専用駐車場なし（周辺のコインパーキングまたは地下鉄国際センター駅からの徒歩アクセス推奨）。",
+  "openingHours": "Outdoor historic street preservation district freely viewable year-round; individual shops, cafés, and restaurants along the lanes keep their own hours.",
+  "openingHoursJa": "屋外の歴史的町並み保存地区のため終日散策可能（沿道の店舗・カフェ等は各店の営業時間に準ずる）。",
   "content": {
     "en": {
       "name": "Shikemichi",
@@ -47,9 +47,8 @@
         "Check the official website for access notes"
       ],
       "notes": "Check the official website for current opening hours, access and temporary closures for Shikemichi before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "No dedicated visitor parking; use nearby paid coin parking lots or public transit (about 5 min walk from Kokusai Center Station).",
+      "openingHours": "Outdoor historic street preservation district freely viewable year-round; individual shops, cafés, and restaurants along the lanes keep their own hours."
     },
     "ja": {
       "name": "四間道",
@@ -60,12 +59,11 @@
         "公式サイトでアクセス情報を確認"
       ],
       "notes": "四間道の見どころや最新の営業時間・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "専用駐車場なし（周辺のコインパーキングまたは地下鉄国際センター駅からの徒歩アクセス推奨）。",
+      "openingHours": "屋外の歴史的町並み保存地区のため終日散策可能（沿道の店舗・カフェ等は各店の営業時間に準ずる）。"
     }
   },
-  "officialWebsite": "https://www.city.nagoya.jp/kankobunkakoryu/page/0000080120.html",
+  "officialWebsite": "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Stone_monument_of_Shikemichi.jpg/1280px-Stone_monument_of_Shikemichi.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Stone_monument_of_Shikemichi.jpg/1280px-Stone_monument_of_Shikemichi.jpg",
@@ -132,11 +130,11 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Nagoya City page presents Shikemichi as a historic street/district; the streets are open to walk with no single gate admission product. Shops, dining and paid facilities are separate.",
+    "basis": "Official Nagoya City historic street preservation district page describes public streets lined with kura storehouses and townhouses; street strolling is free and dining/shopping at private venues is optional.",
     "sourceUrls": [
-      "https://www.city.nagoya.jp/kankobunkakoryu/page/0000080120.html"
+      "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html"
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +155,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Shikemichi in Nagoya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -172,6 +170,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E9%96%93%E9%81%93",
         "title": "Japanese Wikipedia: 四間道",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html",
+        "title": "Shikemichi official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -220,9 +224,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.nagoya.jp/kankobunkakoryu/page/0000080120.html",
-          "title": "Shikemichi official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html",
+          "title": "Shikemichi official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -246,6 +250,14 @@
           "title": "Japanese Wikipedia: 四間道",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html",
+          "title": "Shikemichi official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -266,5 +278,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html"
   }
 }
