@@ -233,15 +233,17 @@ describe("KAI-564 city coverage PR 3", () => {
     }
   });
   it("keeps reservation copy consistent with the admission evidence for recent additions", () => {
-    // All KAI-562/563/564 records are now verified by KAI-568/569/570; confirm none
-    // still carry placeholder reservation copy or claim 無料 without verified_free.
+    // KAI-568 through KAI-570 cover the first three batches (44 + 42 + 42).
     const verified = destinations.filter(
       (d) =>
         d.addedAt === "2026-12-19" &&
         !KAI565_IDS.has(d.id) &&
         Boolean(d.openingHoursMetadata?.verifiedAt),
     );
-    expect(verified.length).toBeGreaterThanOrEqual(128);
+    expect(verified).toHaveLength(128);
+    const batchIds = new Set<string>(NEW_IDS);
+    const currentBatch = verified.filter((d) => batchIds.has(d.id));
+    expect(currentBatch.map((d) => d.id).sort()).toEqual([...NEW_IDS].sort());
     for (const destination of verified) {
       const en = destination.content?.en?.reservation ?? "";
       const ja = destination.content?.ja?.reservation ?? "";

@@ -1244,12 +1244,6 @@ for (const [ticket, id, name, description] of [
   ],
   [
     "KAI-562",
-    "omori-shell-mounds",
-    "Omori Shell Mounds",
-    /Omori Shell Mounds is a historic site in Ota City/,
-  ],
-  [
-    "KAI-562",
     "shinkawa-senbonzakura",
     "Shinkawa Senbonzakura",
     /Shinkawa Senbonzakura is a public park in Edogawa City/,
@@ -1278,12 +1272,6 @@ for (const [ticket, id, name, description] of [
     "southern-beach-chigasaki",
     "Southern Beach Chigasaki",
     /Southern Beach Chigasaki is a beach in Chigasaki City/,
-  ],
-  [
-    "KAI-563",
-    "chigasaki-city-museum-of-art",
-    "Chigasaki City Museum of Art",
-    /Chigasaki City Museum of Art is a museum in Chigasaki City/,
   ],
   [
     "KAI-563",
@@ -1463,6 +1451,10 @@ for (const [ticket, id, name, description] of [
       await card.click();
       await expect(page.getByRole("heading", { level: 1 })).toContainText(name);
       await expect(page.getByText(description).first()).toBeVisible();
+      if (id === "sagamihara-city-museum")
+        await expect(
+          page.getByText("General entry free", { exact: true }).first(),
+        ).toBeVisible();
 
       const save = page.getByRole("button", { name: "Save", exact: true });
       await save.click();
@@ -1495,3 +1487,25 @@ for (const [ticket, id, name, description] of [
     },
   );
 }
+
+test("KAI-562 Omori Shell Mounds stays out of search during renovation", async ({
+  page,
+}) => {
+  await page.goto("/destinations?q=Omori");
+  await expect(page.locator("main input").first()).toHaveValue("Omori");
+  await expect(
+    page.locator('main a[href="/destinations/omori-shell-mounds"]'),
+  ).toHaveCount(0);
+});
+
+test("KAI-563 Chigasaki search excludes the art museum under renovation", async ({
+  page,
+}) => {
+  await page.goto("/destinations?q=Chigasaki");
+  await expect(
+    page.locator('main a[href="/destinations/chigasaki-city-museum"]').first(),
+  ).toBeVisible();
+  await expect(
+    page.locator('main a[href="/destinations/chigasaki-city-museum-of-art"]'),
+  ).toHaveCount(0);
+});
