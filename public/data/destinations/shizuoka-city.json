@@ -134,5 +134,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "駿府城公園や日本平からの富士山眺望、緑茶の産地として知られる静岡県の県庁所在地です。",
+  "content": {
+    "ja": {
+      "description": "駿府城公園や日本平からの富士山眺望、緑茶の産地として知られる静岡県の県庁所在地です。",
+      "highlights": [
+        "駿府城公園の歴史と緑",
+        "日本平からの富士山眺望",
+        "地域を代表する緑茶の文化"
+      ]
+    }
   }
 }

@@ -120,5 +120,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "新幹線でのアクセスに優れ、雪景色とスキーを楽しめる新潟県の人気スノーリゾートです。",
+  "content": {
+    "ja": {
+      "description": "新幹線でのアクセスに優れ、雪景色とスキーを楽しめる新潟県の人気スノーリゾートです。",
+      "highlights": [
+        "新幹線で直結する快適なアクセス",
+        "多彩なスキーコースと雪景色",
+        "日帰りで満喫する冬の山時間"
+      ]
+    }
   }
 }

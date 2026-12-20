@@ -171,5 +171,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "水深423メートルを誇る日本一深い湖で、冬でも凍らない神秘的なコバルトブルーの水面が特徴です。湖畔に佇む黄金のたつこ像は秋田を象徴する風景です。",
+  "content": {
+    "ja": {
+      "description": "水深423メートルを誇る日本一深い湖で、冬でも凍らない神秘的なコバルトブルーの水面が特徴です。湖畔に佇む黄金のたつこ像は秋田を象徴する風景です。",
+      "highlights": [
+        "湖畔に佇む黄金のたつこ像",
+        "コバルトブルーに輝く日本一深い湖",
+        "湖畔を巡るサイクリングルート",
+        "乳頭温泉郷への玄関口"
+      ]
+    }
   }
 }

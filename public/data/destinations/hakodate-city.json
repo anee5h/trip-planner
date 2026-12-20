@@ -137,5 +137,16 @@
   "heroImageSubject": {
     "en": "Mount Hakodate Night View",
     "ja": "函館山"
+  },
+  "descriptionJa": "函館山の夜景や星形城郭の五稜郭、活気ある朝市で知られる北海道南部の港町です。",
+  "content": {
+    "ja": {
+      "description": "函館山の夜景や星形城郭の五稜郭、活気ある朝市で知られる北海道南部の港町です。",
+      "highlights": [
+        "函館山から望む夜景",
+        "五稜郭の星形城郭",
+        "函館朝市の海鮮グルメ"
+      ]
+    }
   }
 }

@@ -148,5 +148,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "平和記念公園や原爆ドーム、広島風お好み焼きで知られる平和と復興の街です。",
+  "content": {
+    "ja": {
+      "description": "平和記念公園や原爆ドーム、広島風お好み焼きで知られる平和と復興の街です。",
+      "highlights": [
+        "広島平和記念公園",
+        "原爆ドームの遺産景観",
+        "本場の広島風お好み焼き"
+      ]
+    }
   }
 }

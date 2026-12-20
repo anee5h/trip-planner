@@ -113,5 +113,16 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://owasekankou.com/"
+  },
+  "descriptionJa": "東紀州の雨が多く緑豊かな海辺の街で、杉の香りが移る名物の魚料理で知られています。",
+  "content": {
+    "ja": {
+      "description": "東紀州の雨が多く緑豊かな海辺の街で、杉の香りが移る名物の魚料理で知られています。",
+      "highlights": [
+        "杉板焼きの風味を生かした名物の魚料理",
+        "入り江を見下ろす段々状の街並み",
+        "波に洗われる大沼の断崖景観"
+      ]
+    }
   }
 }

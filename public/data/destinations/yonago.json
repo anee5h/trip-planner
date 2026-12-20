@@ -118,5 +118,16 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.yonago-navi.jp/"
+  },
+  "descriptionJa": "山陰の活気ある玄関口。城跡を抱く丘陵や商店街のグルメ、近郊の境港の水辺の景観が魅力です。",
+  "content": {
+    "ja": {
+      "description": "山陰の活気ある玄関口。城跡を抱く丘陵や商店街のグルメ、近郊の境港の水辺の景観が魅力です。",
+      "highlights": [
+        "米子城跡から望む海岸パノラマ",
+        "がいな商店街での食べ歩き",
+        "境港のブロンズ像が並ぶ漫画ストリート"
+      ]
+    }
   }
 }

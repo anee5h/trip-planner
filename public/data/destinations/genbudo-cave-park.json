@@ -16,8 +16,8 @@
   "reservationJa": "【予約】事前予約不要です。",
   "parking": "Free parking available",
   "parkingJa": "【駐車場】無料駐車場あり。",
-  "openingHours": "09:00 - 17:00 (Last entry 16:30)",
-  "openingHoursJa": "09:00 - 17:00 (最終入園 16:30)",
+  "openingHours": "Facility hours: 09:00 - 17:00 (Last entry 16:30)",
+  "openingHoursJa": "施設営業時間：09:00 - 17:00 (最終入園 16:30)",
   "coordinates": {
     "lat": 35.6178,
     "lng": 134.8058

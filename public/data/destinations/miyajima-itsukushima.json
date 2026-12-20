@@ -160,5 +160,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "満潮時に瀬戸内海の海上に浮かぶように立つ朱色の大鳥居で、世界的に知られる宮島の神社です。",
+  "content": {
+    "ja": {
+      "description": "満潮時に瀬戸内海の海上に浮かぶように立つ朱色の大鳥居で、世界的に知られる宮島の神社です。",
+      "highlights": [
+        "満潮時に海に浮かぶ朱色の大鳥居",
+        "瀬戸内海を背にした神聖な社殿",
+        "宮島の伝統文化と景観"
+      ]
+    }
   }
 }

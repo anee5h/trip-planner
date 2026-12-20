@@ -134,5 +134,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "浜名湖や中田島砂丘、浜松餃子で知られる、産業と音楽の街です。",
+  "content": {
+    "ja": {
+      "description": "浜名湖や中田島砂丘、浜松餃子で知られる、産業と音楽の街です。",
+      "highlights": [
+        "浜名湖の湖畔エリア",
+        "中田島砂丘の広大な風景",
+        "ご当地グルメの浜松餃子"
+      ]
+    }
   }
 }

@@ -136,5 +136,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "日本最古級で最も重要な神社の一つである出雲大社を擁する、神話ゆかりの地です。",
+  "content": {
+    "ja": {
+      "description": "日本最古級で最も重要な神社の一つである出雲大社を擁する、神話ゆかりの地です。",
+      "highlights": [
+        "神話の舞台・出雲大社への参拝",
+        "古来より続く信仰と歴史文化",
+        "出雲ならではの地域グルメ"
+      ]
+    }
   }
 }

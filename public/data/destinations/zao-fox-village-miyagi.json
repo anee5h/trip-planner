@@ -120,5 +120,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "宮城県の山間に広がる放し飼い施設で、6種類・100匹以上のキツネが森の中を自由に歩き回っています。日本でも珍しい動物との触れ合いスポットとして親しまれています。",
+  "content": {
+    "ja": {
+      "description": "宮城県の山間に広がる放し飼い施設で、6種類・100匹以上のキツネが森の中を自由に歩き回っています。日本でも珍しい動物との触れ合いスポットとして親しまれています。",
+      "highlights": [
+        "100匹以上の放し飼いのキツネ",
+        "ホッキョクギツネを含む6種類の展示",
+        "季節限定の子ギツネ抱っこ体験",
+        "園内に鎮座するキツネの神社"
+      ]
+    }
   }
 }

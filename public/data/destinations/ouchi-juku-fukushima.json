@@ -160,5 +160,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "会津西街道の旧宿場町で、茅葺き屋根の民家が一直線に並ぶ江戸時代の面影を色濃く残す集落。ネギを丸ごと1本使って食べる名物の「ねぎそば」でも知られています。",
+  "content": {
+    "ja": {
+      "description": "会津西街道の旧宿場町で、茅葺き屋根の民家が一直線に並ぶ江戸時代の面影を色濃く残す集落。ネギを丸ごと1本使って食べる名物の「ねぎそば」でも知られています。",
+      "highlights": [
+        "茅葺き屋根が並ぶ宿場町の街並み",
+        "丸ごとネギで味わう名物ねぎそば",
+        "集落全体を見渡せる高台の展望スポット",
+        "冬に雪を纏う幻想的な集落風景"
+      ]
+    }
   }
 }

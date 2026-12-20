@@ -440,7 +440,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "nishiarai-daishi",
@@ -655,8 +655,8 @@
       "rainFriendly": 7,
       "walkingIntensity": 5
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "Facility hours: 09:00 - 17:00 (Daily)",
+    "openingHours": "Facility hours: 09:00 - 17:00",
     "relationships": {
       "parentDestinationId": "minato-city"
     },
@@ -761,8 +761,8 @@
       "rainFriendly": 6,
       "walkingIntensity": 8
     },
-    "businessHours": "10:00-20:00 (varies by shop)",
-    "openingHours": "10:00 - 20:00",
+    "businessHours": "Facility hours: 10:00-20:00 (varies by shop)",
+    "openingHours": "Facility hours: 10:00 - 20:00",
     "relationships": {
       "parentDestinationId": "chiyoda-city"
     },
@@ -1731,7 +1731,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "arakawa-yuen",
@@ -2381,8 +2381,8 @@
       "rainFriendly": 2,
       "walkingIntensity": 7
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "Facility hours: 09:00 - 17:00 (Daily)",
+    "openingHours": "Facility hours: 09:00 - 17:00",
     "relationships": {
       "parentDestinationId": "taito-city"
     },
@@ -2592,7 +2592,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "ashikaga-flower-park-tochigi",
@@ -3915,7 +3915,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "nezu-shrine",
@@ -4146,7 +4146,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "chiba-shrine",
@@ -5382,7 +5382,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
@@ -5485,7 +5485,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "southern-beach-chigasaki",
@@ -5592,7 +5592,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "akihabara-chiyoda",
@@ -5817,7 +5817,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "inubosaki-lighthouse-choshi",
@@ -5923,7 +5923,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "ginza-urban",
@@ -7016,7 +7016,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "kasai-rinkai-park",
@@ -8301,7 +8301,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "yugyo-ji",
@@ -8523,7 +8523,7 @@
       "rainFriendly": 5,
       "walkingIntensity": 8
     },
-    "businessHours": "09:30 - 17:00 (Closed Mondays)",
+    "businessHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "ichijodani-castle",
@@ -9306,7 +9306,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "funabashi-andersen-park",
@@ -10957,7 +10957,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "shinjuku-city"
     },
@@ -11513,7 +11513,7 @@
       "rainFriendly": 6
     },
     "businessHours": "Walk-in onsen district; ryokan and public bath facilities set their own hours and fees",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Facility hours: 09:00 - 17:00",
     "relationships": {},
     "editorialLifecycle": "published"
   },
@@ -13948,7 +13948,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "tama-zoological-park",
@@ -16682,7 +16682,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "tokyo-daibutsu-jorenji",
@@ -18207,7 +18207,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "shinjuku-city"
     },
@@ -18420,7 +18420,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "shinjuku-city"
     },
@@ -18879,7 +18879,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "tsurugaoka-hachimangu",
@@ -19210,7 +19210,7 @@
       "rainFriendly": 6,
       "walkingIntensity": 8
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
+    "businessHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "kenroku-en",
@@ -19992,7 +19992,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": []
     },
@@ -20202,7 +20202,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "shibamata-taishakuten",
@@ -20436,7 +20436,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "kashiya-yokocho",
@@ -20764,7 +20764,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "kawaguchi-city-green-center",
@@ -20876,7 +20876,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "ikuta-ryokuchi",
@@ -21689,7 +21689,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Walk-in onsen district; ryokan and public bath facilities set their own hours and fees",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Facility hours: 09:00 - 17:00",
     "relationships": {
       "parentDestinationId": "nikko-city",
       "nearbyDestinationIds": [
@@ -21901,7 +21901,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": ["umihotaru", "kisarazu-city-museum"],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
@@ -22105,7 +22105,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "asukayama-park",
@@ -23661,7 +23661,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "kamakura-city"
     },
@@ -23973,7 +23973,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "miraikan",
@@ -25084,7 +25084,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": ["gunma-kusatsu-onsen"],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
@@ -27376,7 +27376,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "tojo-tei-matsudo",
@@ -28240,7 +28240,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "ryusenji-meguro-fudoson",
@@ -28460,7 +28460,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
@@ -28564,7 +28564,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "roppongi-hills-tokyo-city-view",
@@ -29229,7 +29229,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": ["art-tower-mito"],
       "nearbyDestinationIds": [
@@ -32895,7 +32895,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "tetsugakudo-park",
@@ -33884,7 +33884,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "narita-airport-observation-decks",
@@ -34540,7 +34540,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "harry-potter-studio",
@@ -35131,7 +35131,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "nikko-toshogu-shrine-tochigi",
@@ -36493,8 +36493,8 @@
       "rainFriendly": 6,
       "walkingIntensity": 10
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "Individual venue hours vary.",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "koto-city",
       "featuredDestinationIds": []
@@ -36598,7 +36598,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "kanagawa-prefectural-museum-of-natural-history"
@@ -39457,7 +39457,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "ikegami-honmonji",
@@ -41032,7 +41032,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": ["sagamihara-city-museum", "sagamihara-park"],
       "nearbyDestinationIds": ["hakone-town", "yokohama-city", "fujisawa-city"]
@@ -41145,7 +41145,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "omiya-bonsai-village",
@@ -41381,7 +41381,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "saitama-city"
     },
@@ -43783,7 +43783,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "gotoku-ji",
@@ -43901,7 +43901,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "10:00 - 20:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "shibuya-sky-shibuya",
@@ -44352,7 +44352,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "shinagawa-aquarium",
@@ -44470,7 +44470,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access (riverbank); boat cruise schedule varies",
-    "openingHours": "09:30 - 17:00 (Last admission 16:30)",
+    "openingHours": "Facility hours: 09:30 - 17:00 (Last admission 16:30)",
     "relationships": {
       "parentDestinationId": "kawagoe-city"
     },
@@ -46004,7 +46004,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "otaguro-park",
@@ -46120,7 +46120,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "tokyo-skytree-sumida",
@@ -46800,7 +46800,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "kawagoe-city"
     },
@@ -46903,7 +46903,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "national-museum-western-art-tokyo",
@@ -47322,8 +47322,8 @@
       "rainFriendly": 8,
       "walkingIntensity": 3
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
-    "openingHours": "09:00 - 17:00",
+    "businessHours": "Facility hours: 09:00 - 17:00 (Daily)",
+    "openingHours": "Facility hours: 09:00 - 17:00",
     "relationships": {
       "parentDestinationId": "minato-city"
     },
@@ -49775,7 +49775,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "tokorozawa-aviation-museum",
@@ -51257,7 +51257,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "ikebukuro-toshima",
@@ -52225,7 +52225,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "ibaraki-mount-tsukuba",
@@ -53455,7 +53455,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [],
       "nearbyDestinationIds": ["chiba-city", "narita-city"]
@@ -53665,7 +53665,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "utsunomiya-oya",
@@ -55100,7 +55100,7 @@
       "walkingIntensity": 8
     },
     "businessHours": "Open access",
-    "openingHours": "10:00 - 20:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": [
         "yokohama-landmark-tower-sky-garden",
@@ -55806,7 +55806,7 @@
       "walkingIntensity": 3
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "featuredDestinationIds": ["yokosuka-museum-of-art", "mikasa-park"],
       "nearbyDestinationIds": [
@@ -56682,7 +56682,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access (coastal town); individual facilities have their own hours",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Facility hours: 09:00 - 17:00",
     "relationships": {
       "gatewayHubId": "yokosuka-city"
     },
@@ -57143,7 +57143,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "10:00 - 20:00",
+    "openingHours": "Facility hours: 10:00 - 20:00",
     "relationships": {
       "parentDestinationId": "shibuya-city"
     },
@@ -57509,7 +57509,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "10:00 - 20:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "chuo-city"
     },
@@ -59043,7 +59043,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "10:00 - 20:00",
+    "openingHours": "Facility hours: 10:00 - 20:00",
     "relationships": {
       "parentDestinationId": "toshima-city"
     },
@@ -61141,7 +61141,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "chofu-tokyo"
     },
@@ -61587,7 +61587,7 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
+    "openingHours": "Individual venue hours vary.",
     "relationships": {
       "parentDestinationId": "ome-tokyo"
     },
@@ -64153,7 +64153,7 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "openingHours": "09:00 - 17:00 (Last entry 16:30)",
+    "openingHours": "Facility hours: 09:00 - 17:00 (Last entry 16:30)",
     "relationships": {
       "parentDestinationId": "toyooka-city"
     },
@@ -81228,7 +81228,7 @@
       "rainFriendly": 8,
       "walkingIntensity": 2
     },
-    "businessHours": "9:00–17:00 (last entry 16:00); closed 2nd & 4th Friday Dec–Mar; event-period extensions possible",
+    "businessHours": "Facility hours: 9:00–17:00 (last entry 16:00); closed 2nd & 4th Friday Dec–Mar; event-period extensions possible",
     "relationships": {
       "parentDestinationId": "matsue-city"
     },
@@ -84954,7 +84954,7 @@
       "rainFriendly": 4,
       "walkingIntensity": 8
     },
-    "businessHours": "09:00 - 17:00 (Last entry 16:00; winter Dec–Feb weekends/holidays only per official calendar)",
+    "businessHours": "Facility hours: 09:00 - 17:00 (Last entry 16:00; winter Dec–Feb weekends/holidays only per official calendar)",
     "relationships": {
       "gatewayHubId": "morioka-city"
     },
@@ -130018,7 +130018,7 @@
       "rainFriendly": 6,
       "walkingIntensity": 2
     },
-    "openingHours": "08:30–17:00 (last entry 16:30). Closed Mondays (open daily March–November), year-end/New Year, and posted winter dates: December 7, 14, 21 and 28, 2026; January 1–4, 12, 18 and 25, 2027; February 1, 8, 15 and 22, 2027. From December 15–31, 2026 only the Toki Resource Exhibition Hall is open and the cooperation fee is waived; check latest notices for changes.",
+    "openingHours": "Facility hours: 08:30–17:00 (last entry 16:30). Closed Mondays (open daily March–November), year-end/New Year, and posted winter dates: December 7, 14, 21 and 28, 2026; January 1–4, 12, 18 and 25, 2027; February 1, 8, 15 and 22, 2027. From December 15–31, 2026 only the Toki Resource Exhibition Hall is open and the cooperation fee is waived; check latest notices for changes.",
     "relationships": {
       "nearbyDestinationIds": [
         "sado-island",

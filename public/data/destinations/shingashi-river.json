@@ -11,15 +11,19 @@
       "notes": "Check current special exhibition schedules and arrive 15 minutes before opening.",
       "reservation": "Online advance ticket reservation recommended on weekends.",
       "parking": "Facility parking structure available.",
-      "openingHours": "09:30 - 17:00 (Last admission 16:30)"
+      "openingHours": "Facility hours: 09:30 - 17:00 (Last admission 16:30)"
     },
     "ja": {
       "name": "新河岸川",
       "description": "川越の市街を流れる川。江戸時代には川越と江戸を結ぶ物資輸送の要路として栄え、現在は川沿いの散策が楽しめる。歴史ある町並みの散策とあわせて訪れたい。",
-      "highlights": ["新河岸川の名所"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "江戸と川越を結んだ舟運の歴史",
+        "水辺をたどる川沿いの遊歩道",
+        "蔵造りの街並みと合わせた観光ルート"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:30 - 17:00（最終入館 16:30）"
+      "openingHours": "施設営業時間：09:30 - 17:00（最終入館 16:30）"
     }
   },
   "prefecture": "Saitama",
@@ -166,10 +170,10 @@
   },
   "officialWebsite": "https://koedo.or.jp/",
   "businessHours": "Open access (riverbank); boat cruise schedule varies",
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:30 - 17:00 (Last admission 16:30)",
-  "openingHoursJa": "09:30 - 17:00（最終入館 16:30）",
+  "openingHours": "Facility hours: 09:30 - 17:00 (Last admission 16:30)",
+  "openingHoursJa": "施設営業時間：09:30 - 17:00（最終入館 16:30）",
   "municipalityId": "Saitama:kawagoe",
   "transportMetadata": {
     "method": "legacy-fallback",

@@ -129,5 +129,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "河口湖や大石公園、富士五湖エリアを中心とした、富士山眺望の代表的なリゾート地です。",
+  "content": {
+    "ja": {
+      "description": "河口湖や大石公園、富士五湖エリアを中心とした、富士山眺望の代表的なリゾート地です。",
+      "highlights": [
+        "河口湖畔からの富士山眺望",
+        "大石公園の景観",
+        "富士五湖エリアの自然環境"
+      ]
+    }
   }
 }

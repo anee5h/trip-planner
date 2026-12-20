@@ -181,5 +181,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "角館の南に位置する自然豊かな渓谷で、切り立った岩壁の間をターコイズブルーの清流が流れます。春の桜や秋の鮮やかな紅葉に彩られる、秋田の隠れた景勝地として知られています。",
+  "content": {
+    "ja": {
+      "description": "角館の南に位置する自然豊かな渓谷で、切り立った岩壁の間をターコイズブルーの清流が流れます。春の桜や秋の鮮やかな紅葉に彩られる、秋田の隠れた景勝地として知られています。",
+      "highlights": [
+        "ターコイズブルーの渓谷清流",
+        "春の桜が彩る岩壁の風景",
+        "水面に映える秋の紅葉",
+        "回顧の滝の景観"
+      ]
+    }
   }
 }

@@ -132,5 +132,16 @@
   "heroImageSubject": {
     "en": "Inuyama Castle (National Treasure Keep)",
     "ja": "犬山城（国宝天守）"
+  },
+  "descriptionJa": "木曽川を見下ろす国宝・犬山城をシンボルに持つ、歴史情緒あふれる城下町です。",
+  "content": {
+    "ja": {
+      "description": "木曽川を見下ろす国宝・犬山城をシンボルに持つ、歴史情緒あふれる城下町です。",
+      "highlights": [
+        "木曽川を望む国宝・犬山城",
+        "江戸情緒が残る城下町の町並み",
+        "犬山ならではの郷土文化と食"
+      ]
+    }
   }
 }

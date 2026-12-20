@@ -13,7 +13,7 @@
         "Moss-covered ancient cedars & boulders",
         "Variety of trails from 1h to 4h"
       ],
-      "openingHours": "08:30–16:30 (Administration building)"
+      "openingHours": "Facility hours: 08:30–16:30 (Administration building)"
     },
     "ja": {
       "name": "白谷雲水峡",
@@ -23,7 +23,7 @@
         "苔に覆われた屋久杉と巨岩の絶景",
         "1時間〜4時間の多様なトレッキングコース"
       ],
-      "openingHours": "08:30～16:30（管理棟）"
+      "openingHours": "施設営業時間：08:30～16:30（管理棟）"
     }
   },
   "prefecture": "Kagoshima",
@@ -137,7 +137,7 @@
   },
   "officialWebsite": "https://y-rekumori.com/shiratani_text/",
   "municipalityId": "Kagoshima:yakushima",
-  "openingHoursJa": "08:30～16:30（管理棟）",
+  "openingHoursJa": "施設営業時間：08:30～16:30（管理棟）",
   "notesJa": "苔むす森はジブリ『もののけ姫』のインスピレーション源です。",
   "seasonMetadata": {
     "method": "unknown",

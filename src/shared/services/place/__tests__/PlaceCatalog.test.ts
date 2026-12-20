@@ -162,12 +162,18 @@ describe("PlaceCatalog", () => {
   });
 
   it("does not expose English prose for partial Japanese content", () => {
-    // abukuma-cave-fukushima has Japanese name (nameJa) but English description & highlights
-    const place = getFullPlaces().find(
+    const basePlace = getFullPlaces().find(
       (item) => item.id === "abukuma-cave-fukushima",
-    );
-    expect(place).toBeTruthy();
-    const localized = getLocalizedPlace(place!, "ja");
+    )!;
+    const partialJaPlace = {
+      ...basePlace,
+      descriptionJa: undefined,
+      content: {
+        en: basePlace.content.en,
+        ja: { name: "あぶくま洞", description: "", highlights: [] },
+      },
+    };
+    const localized = getLocalizedPlace(partialJaPlace, "ja");
     expect(localized.name).toBe("あぶくま洞");
     expect(localized.description).toBe("");
     expect(localized.highlights).toEqual([]);
@@ -180,10 +186,17 @@ describe("PlaceCatalog", () => {
   });
 
   it("does not expose English prose for legacy records without Japanese content", () => {
-    // abashiri-city has no Japanese editorial content
-    const place = getFullPlaces().find((item) => item.id === "abashiri-city");
-    expect(place).toBeTruthy();
-    const localized = getLocalizedPlace(place!, "ja");
+    const basePlace = getFullPlaces().find(
+      (item) => item.id === "abashiri-city",
+    )!;
+    const noJaPlace = {
+      ...basePlace,
+      descriptionJa: undefined,
+      content: {
+        en: basePlace.content.en,
+      },
+    };
+    const localized = getLocalizedPlace(noJaPlace, "ja");
     expect(localized.description).toBe("");
     expect(localized.highlights).toEqual([]);
   });

@@ -187,5 +187,16 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sendai",
   "wikipediaPageId": 329655,
-  "wikidataId": "Q46747"
+  "wikidataId": "Q46747",
+  "descriptionJa": "豊かな地域の歴史と活気ある食市場、高速鉄道網の拠点機能を備えた、政令指定都市の一つです。",
+  "content": {
+    "ja": {
+      "description": "豊かな地域の歴史と活気ある食市場、高速鉄道網の拠点機能を備えた、政令指定都市の一つです。",
+      "highlights": [
+        "交通拠点となる中心駅の広場",
+        "地域の歴史を伝える博物館群",
+        "食文化が集まる中心部のグルメ街"
+      ]
+    }
+  }
 }

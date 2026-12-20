@@ -133,5 +133,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "日本一高い石垣と、現存12天守の一つで知られる築城400年の山城です。",
+  "content": {
+    "ja": {
+      "description": "日本一高い石垣と、現存12天守の一つで知られる築城400年の山城です。",
+      "highlights": [
+        "日本一の高さを誇る石垣",
+        "現存12天守の一つ",
+        "築400年の歴史ある山城景観"
+      ]
+    }
   }
 }

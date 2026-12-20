@@ -142,5 +142,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "金華山山頂にそびえる織田信長ゆかりの岐阜城と、長良川の鵜飼で知られる歴史ある川の街です。",
+  "content": {
+    "ja": {
+      "description": "金華山山頂にそびえる織田信長ゆかりの岐阜城と、長良川の鵜飼で知られる歴史ある川の街です。",
+      "highlights": [
+        "金華山山頂の岐阜城",
+        "長良川の伝統的な鵜飼",
+        "歴史息づく城下町の文化とグルメ"
+      ]
+    }
   }
 }

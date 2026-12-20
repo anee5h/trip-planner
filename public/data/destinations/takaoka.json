@@ -138,5 +138,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "大仏やドラえもんゆかりのスポット、伝統工芸で知られる富山県の都市。充実した日帰り旅におすすめの街です。",
+  "content": {
+    "ja": {
+      "description": "大仏やドラえもんゆかりのスポット、伝統工芸で知られる富山県の都市。充実した日帰り旅におすすめの街です。",
+      "highlights": [
+        "高岡の大仏と市内の見どころ",
+        "ドラえもんゆかりの文化スポット",
+        "受け継がれる伝統工芸と郷土料理"
+      ]
+    }
   }
 }

@@ -132,5 +132,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "瀬戸内海を見下ろす風光明媚な坂の港町。千光寺や寺社巡り、しまなみ海道サイクリングの拠点として人気です。",
+  "content": {
+    "ja": {
+      "description": "瀬戸内海を見下ろす風光明媚な坂の港町。千光寺や寺社巡り、しまなみ海道サイクリングの拠点として人気です。",
+      "highlights": [
+        "尾道水道を望む千光寺と坂の風景",
+        "歴史ある寺院が連なる風情ある町並み",
+        "しまなみ海道サイクリングの玄関口"
+      ]
+    }
   }
 }

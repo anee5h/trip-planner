@@ -178,5 +178,16 @@
   "heroImageSubject": {
     "en": "Bank of Iwate Red Brick Building",
     "ja": "岩手銀行赤レンガ館"
+  },
+  "descriptionJa": "北上川と中津川が合流する地に開けた城下町であり、岩手県の県庁所在地です。",
+  "content": {
+    "ja": {
+      "description": "北上川と中津川が合流する地に開けた城下町であり、岩手県の県庁所在地です。",
+      "highlights": [
+        "盛岡城跡公園の歴史と緑",
+        "盛岡ならではの多彩な麺文化",
+        "北上川と中津川沿いの水辺の風景"
+      ]
+    }
   }
 }

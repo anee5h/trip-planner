@@ -141,5 +141,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "1888年の噴火によって五色沼などの湖沼群を生み出した福島県の活火山。山頂からは猪苗代湖や会津盆地を一望できます。",
+  "content": {
+    "ja": {
+      "description": "1888年の噴火によって五色沼などの湖沼群を生み出した福島県の活火山。山頂からは猪苗代湖や会津盆地を一望できます。",
+      "highlights": [
+        "猪苗代湖と会津盆地を望む山頂絶景",
+        "1888年噴火の火山地形と地質遺産",
+        "所要4〜6時間の多彩な登山コース",
+        "近隣の磐梯吾妻スカイラインの景色"
+      ]
+    }
   }
 }

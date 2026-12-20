@@ -118,5 +118,16 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.nasukogen.org/"
+  },
+  "descriptionJa": "茶臼岳を戴く火山性高原で、野生のツツジが咲く花畑や噴火口の景観、自然歩道が魅力です。",
+  "content": {
+    "ja": {
+      "description": "茶臼岳を戴く火山性高原で、野生のツツジが咲く花畑や噴火口の景観、自然歩道が魅力です。",
+      "highlights": [
+        "ロープウェイから噴火口へ向かうハイキング",
+        "6月に見頃を迎える那須のツツジ群落",
+        "噴煙を上げる茶臼岳の火口景観"
+      ]
+    }
   }
 }

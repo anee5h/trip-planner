@@ -44,7 +44,7 @@
   "transportOptions": {
     "train": 21
   },
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "status": "published",
   "travelEstimate": {
@@ -117,17 +117,21 @@
         "Tora-san Museum",
         "Mizumoto Water Park"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "葛飾区",
       "description": "『男はつらいよ』の舞台・柴又帝釈天や矢切の渡し、都内最大級の水郷公園・水元公園など、人情味あふれる下町文化の街です。",
-      "highlights": ["寺散策", "-美術館散策", "公園散策"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "柴又帝釈天の参道と本堂",
+        "寅さん記念館の昭和レトロ展示",
+        "水元公園の水辺と自然風景"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "ratingMetadata": {
@@ -135,10 +139,10 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Tokyo:katsushika",
   "imageMetadata": {
     "source": "Wikimedia Commons",

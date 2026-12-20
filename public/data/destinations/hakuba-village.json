@@ -127,5 +127,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "世界的に知られる日本アルプスの山岳リゾート。八方池や白馬岩岳マウンテンリゾートなど、多彩な展望スポットと自然を満喫できます。",
+  "content": {
+    "ja": {
+      "description": "世界的に知られる日本アルプスの山岳リゾート。八方池や白馬岩岳マウンテンリゾートなど、多彩な展望スポットと自然を満喫できます。",
+      "highlights": [
+        "八方池のトレッキングと水鏡",
+        "白馬岩岳からのパノラマ絶景",
+        "雄大な北アルプスの山岳景観"
+      ]
+    }
   }
 }

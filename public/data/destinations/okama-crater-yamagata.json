@@ -171,5 +171,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "蔵王山にある活火山の火口湖。硫黄成分によって神秘的なエメラルドグリーンに輝き、天候によって青や緑へと色を変えることから「五色沼」とも呼ばれています。",
+  "content": {
+    "ja": {
+      "description": "蔵王山にある活火山の火口湖。硫黄成分によって神秘的なエメラルドグリーンに輝き、天候によって青や緑へと色を変えることから「五色沼」とも呼ばれています。",
+      "highlights": [
+        "エメラルドグリーンに輝く火口湖",
+        "天候や時間帯で変化する湖水の色",
+        "蔵王エコーラインからのアクセス",
+        "山頂付近からのパノラマ眺望"
+      ]
+    }
   }
 }

@@ -44,7 +44,7 @@
   "transportOptions": {
     "train": 46
   },
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "status": "published",
   "travelEstimate": {
@@ -119,17 +119,21 @@
         "Tsurugaoka Hachimangu Shrine",
         "Hasedera Temple & Hydrangeas"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "鎌倉",
       "description": "源頼朝が幕府を開いた古都。高徳院の大仏、長谷寺、鶴岡八幡宮などの名刹と、湘南の海やハイキングコースを楽しめます。",
-      "highlights": ["of散策", "神社散策", "寺 &散策"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "高徳院の鎌倉大仏",
+        "鶴岡八幡宮の参道と本殿",
+        "長谷寺の境内と季節のあじさい"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "ratingMetadata": {
@@ -137,10 +141,10 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Kanagawa:kamakura",
   "transportMetadata": {
     "method": "legacy-fallback",

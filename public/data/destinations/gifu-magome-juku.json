@@ -128,5 +128,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "中山道沿いの急な斜面に広がる宿場町。整備された石畳や水車、開放的な山の谷あいの眺望が魅力です。",
+  "content": {
+    "ja": {
+      "description": "中山道沿いの急な斜面に広がる宿場町。整備された石畳や水車、開放的な山の谷あいの眺望が魅力です。",
+      "highlights": [
+        "風情ある馬籠の水車小屋",
+        "島崎藤村ゆかりの藤村記念館",
+        "山並みを望む馬籠展望所",
+        "歴史を感じる中山道の石畳"
+      ]
+    }
   }
 }

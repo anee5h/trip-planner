@@ -166,5 +166,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "福島県西部に位置する歴史ある城下町。鶴ヶ城や武家文化の遺産、会津の伝統工芸で知られています。",
+  "content": {
+    "ja": {
+      "description": "福島県西部に位置する歴史ある城下町。鶴ヶ城や武家文化の遺産、会津の伝統工芸で知られています。",
+      "highlights": [
+        "鶴ヶ城の城郭景観",
+        "武家文化と歴史遺産",
+        "伝統工芸の会津漆器"
+      ]
+    }
   }
 }

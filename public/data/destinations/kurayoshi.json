@@ -119,5 +119,16 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.kurayoshi-kankou.jp/"
+  },
+  "descriptionJa": "「山陰の小京都」と称される、白壁土蔵群や赤瓦の屋根、酒蔵、現代アートの空間が水路沿いに続く商人の街です。",
+  "content": {
+    "ja": {
+      "description": "「山陰の小京都」と称される、白壁土蔵群や赤瓦の屋根、酒蔵、現代アートの空間が水路沿いに続く商人の街です。",
+      "highlights": [
+        "白壁と赤瓦が並ぶ土蔵群の街並み",
+        "大正時代の建物を活かしたギャラリー",
+        "鯉が泳ぐ玉川沿いの水路風景"
+      ]
+    }
   }
 }

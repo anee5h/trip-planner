@@ -136,5 +136,17 @@
     "detail": "Canonical arrival Niigata Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "descriptionJa": "朱鷺メッセ31階（地上140.5m）に位置する、日本海側で最も高い無料展望室。360度の大パノラマが広がります。",
+  "content": {
+    "ja": {
+      "description": "朱鷺メッセ31階（地上140.5m）に位置する、日本海側で最も高い無料展望室。360度の大パノラマが広がります。",
+      "highlights": [
+        "地上140.5mの無料展望デッキ",
+        "信濃川河口のパノラマ眺望",
+        "晴天時に望む佐渡島の水平線",
+        "ホテル日航新潟のラウンジ空間"
+      ]
+    }
   }
 }

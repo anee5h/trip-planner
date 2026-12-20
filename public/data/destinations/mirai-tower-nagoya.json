@@ -141,5 +141,17 @@
     "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "descriptionJa": "1954年に日本初のテレビ塔として完成した、久屋大通公園内にそびえる高さ180mの登録有形文化財です。屋外展望台やプロジェクションマッピングアートなどの見どころがあります。",
+  "content": {
+    "ja": {
+      "description": "1954年に日本初のテレビ塔として完成した、久屋大通公園内にそびえる高さ180mの登録有形文化財です。屋外展望台やプロジェクションマッピングアートなどの見どころがあります。",
+      "highlights": [
+        "地上90mの屋内スカイデッキ",
+        "地上100mの屋外スカイバルコニー",
+        "久屋大通公園のにぎわいエリア",
+        "ザ タワーホテル ナゴヤ"
+      ]
+    }
   }
 }

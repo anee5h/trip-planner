@@ -133,5 +133,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "柳並木の運河沿いに倉敷美観地区や大原美術館が広がる、歴史的な街並みを保存した運河の町です。",
+  "content": {
+    "ja": {
+      "description": "柳並木の運河沿いに倉敷美観地区や大原美術館が広がる、歴史的な街並みを保存した運河の町です。",
+      "highlights": [
+        "倉敷美観地区の白壁の街並み",
+        "柳並木が続く運河風景",
+        "大原美術館のコレクション鑑賞"
+      ]
+    }
   }
 }

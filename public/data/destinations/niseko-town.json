@@ -130,5 +130,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "「蝦夷富士」と呼ばれる羊蹄山を望み、世界有数のパウダースノーを誇る北海道のスキーリゾートタウンです。",
+  "content": {
+    "ja": {
+      "description": "「蝦夷富士」と呼ばれる羊蹄山を望み、世界有数のパウダースノーを誇る北海道のスキーリゾートタウンです。",
+      "highlights": [
+        "世界から注目される極上のパウダースノー",
+        "そびえ立つ羊蹄山の雄大なシルエット",
+        "四季を通じて楽しめる高原リゾート文化"
+      ]
+    }
   }
 }

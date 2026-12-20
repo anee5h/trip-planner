@@ -44,7 +44,7 @@
   "transportOptions": {
     "train": 22
   },
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "status": "published",
   "travelEstimate": {
@@ -119,17 +119,17 @@
         "Kita-Senju Shopping Streets",
         "Toneri Park"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Individual venue hours vary."
     },
     "ja": {
       "name": "足立区",
       "description": "荒川の河川敷や歴史ある宿場町の面影を残す北千住周辺を中心に、下町情緒溢れる商店街と親水公園が広がる東京北部のエリアです。",
       "highlights": ["荒川河川敷公園", "北千住宿場町商店街", "舎人公園"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "各施設の営業時間は施設ごとに異なります。"
     }
   },
   "ratingMetadata": {
@@ -137,10 +137,10 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Individual venue hours vary.",
+  "openingHoursJa": "各施設の営業時間は施設ごとに異なります。",
   "municipalityId": "Tokyo:adachi",
   "imageMetadata": {
     "source": "Wikimedia Commons",

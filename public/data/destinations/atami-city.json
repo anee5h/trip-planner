@@ -128,5 +128,12 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "伊豆半島にある海辺の温泉リゾート都市。海上の花火大会やMOA美術館で広く知られています。",
+  "content": {
+    "ja": {
+      "description": "伊豆半島にある海辺の温泉リゾート都市。海上の花火大会やMOA美術館で広く知られています。",
+      "highlights": ["海辺に広がる温泉街", "海上花火大会", "MOA美術館の鑑賞"]
+    }
   }
 }

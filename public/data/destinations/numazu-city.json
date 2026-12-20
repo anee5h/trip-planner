@@ -131,5 +131,16 @@
     "license": "CC BY-SA 4.0",
     "attribution": "Joli Rumi",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Suruga_Bay_and_Numazu_Alps_from_Mishima_Skywalk,_Hakone,_Japan1.jpg"
+  },
+  "descriptionJa": "沼津港深海水族館や新鮮な駿河湾の海の幸で知られる、風光明媚な港町です。",
+  "content": {
+    "ja": {
+      "description": "沼津港深海水族館や新鮮な駿河湾の海の幸で知られる、風光明媚な港町です。",
+      "highlights": [
+        "沼津港深海水族館の展示",
+        "駿河湾の新鮮な海鮮グルメ",
+        "港町ならではの海辺の風景"
+      ]
+    }
   }
 }

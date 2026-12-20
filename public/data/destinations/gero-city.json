@@ -133,5 +133,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "飛騨川沿いに広がる、日本三名泉の一つに数えられる名湯の温泉地です。",
+  "content": {
+    "ja": {
+      "description": "飛騨川沿いに広がる、日本三名泉の一つに数えられる名湯の温泉地です。",
+      "highlights": [
+        "日本三名泉に数えられる名湯",
+        "飛騨川沿いの温泉街の風情",
+        "地元の文化と飛騨の郷土料理"
+      ]
+    }
   }
 }

@@ -133,5 +133,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "ファーム富田の一面に広がる紫のラベンダー畑や冬のスキー場で知られる、北海道中央部の花と自然の盆地です。",
+  "content": {
+    "ja": {
+      "description": "ファーム富田の一面に広がる紫のラベンダー畑や冬のスキー場で知られる、北海道中央部の花と自然の盆地です。",
+      "highlights": [
+        "ファーム富田のラベンダー畑",
+        "冬季のスキーリゾート",
+        "北海道中央部の盆地景観"
+      ]
+    }
   }
 }

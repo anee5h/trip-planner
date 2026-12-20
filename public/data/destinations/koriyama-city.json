@@ -171,5 +171,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "福島県中部に位置する交通・商業の拠点都市で、猪苗代湖や磐梯エリアへのアクセスに便利です。",
+  "content": {
+    "ja": {
+      "description": "福島県中部に位置する交通・商業の拠点都市で、猪苗代湖や磐梯エリアへのアクセスに便利です。",
+      "highlights": [
+        "地域の歴史を伝える安積疏水",
+        "猪苗代湖への好アクセス",
+        "磐梯エリア観光の玄関口"
+      ]
+    }
   }
 }

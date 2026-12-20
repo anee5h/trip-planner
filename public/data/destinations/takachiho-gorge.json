@@ -12,7 +12,7 @@
         "80m moss-covered basalt cliffs",
         "Mythological setting of Amaterasu legend"
       ],
-      "openingHours": "08:30–17:00 (Boat rentals)"
+      "openingHours": "Facility hours: 08:30–17:00 (Boat rentals)"
     },
     "ja": {
       "name": "高千穂峡",
@@ -22,7 +22,7 @@
         "高さ80mの苔むす柱状節理の断崖",
         "天照大神・天岩戸神話ゆかりの地"
       ],
-      "openingHours": "08:30～17:00（貸しボート）"
+      "openingHours": "施設営業時間：08:30～17:00（貸しボート）"
     }
   },
   "prefecture": "Miyazaki",
@@ -157,7 +157,7 @@
   },
   "officialWebsite": "https://takachiho-kanko.info/",
   "municipalityId": "Miyazaki:takachiho",
-  "openingHoursJa": "08:30～17:00（貸しボート）",
+  "openingHoursJa": "施設営業時間：08:30～17:00（貸しボート）",
   "notesJa": "ボートは予約不可のため週末は早朝の到着がおすすめです。",
   "seasonMetadata": {
     "method": "unknown",

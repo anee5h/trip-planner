@@ -138,5 +138,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "島根県にあるユネスコ世界遺産で、その顕著な普遍的価値から文化的・歴史的景観として高く評価されています。",
+  "content": {
+    "ja": {
+      "description": "島根県にあるユネスコ世界遺産で、その顕著な普遍的価値から文化的・歴史的景観として高く評価されています。",
+      "highlights": [
+        "ユネスコ世界遺産の銀山遺跡",
+        "自然と調和した文化的景観",
+        "往時の繁栄を伝える歴史遺産"
+      ]
+    }
   }
 }

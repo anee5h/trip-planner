@@ -138,5 +138,16 @@
     "detail": "Canonical arrival Niigata Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "descriptionJa": "日本に20ある政令指定都市の一つで、豊かな地域史や活気ある食の市場、高速鉄道による優れた交通網を備えています。",
+  "content": {
+    "ja": {
+      "description": "日本に20ある政令指定都市の一つで、豊かな地域史や活気ある食の市場、高速鉄道による優れた交通網を備えています。",
+      "highlights": [
+        "交通拠点の新潟駅前広場",
+        "地域史を伝える文化施設",
+        "新鮮な味覚が集う中心部の食エリア"
+      ]
+    }
   }
 }

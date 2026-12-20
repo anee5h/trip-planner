@@ -140,5 +140,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "1611年に完成した国宝五城の一つ。黒い下見板張りの外観から「千鳥城」の別名でも親しまれています。",
+  "content": {
+    "ja": {
+      "description": "1611年に完成した国宝五城の一つ。黒い下見板張りの外観から「千鳥城」の別名でも親しまれています。",
+      "highlights": [
+        "1611年築の国宝指定天守",
+        "黒塗りの板張りが印象的な外観",
+        "歴史的な城郭の佇まい"
+      ]
+    }
   }
 }

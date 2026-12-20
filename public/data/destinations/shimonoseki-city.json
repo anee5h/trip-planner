@@ -136,5 +136,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "本州最西端の海峡に面した港町で、唐戸市場やふぐ料理で世界的に知られています。",
+  "content": {
+    "ja": {
+      "description": "本州最西端の海峡に面した港町で、唐戸市場やふぐ料理で世界的に知られています。",
+      "highlights": [
+        "活気あふれる唐戸市場",
+        "本場の下関ふぐ料理",
+        "海峡に面した港町の景観"
+      ]
+    }
   }
 }

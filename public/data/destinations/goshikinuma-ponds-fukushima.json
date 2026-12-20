@@ -182,5 +182,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "磐梯山の山麓に連なる火山性の湖沼群で、ミネラル濃度の違いによってコバルトブルーやエメラルドグリーン、ターコイズなど多彩な色合いに輝きます。東北でも屈指の写真映えする自然散策コースです。",
+  "content": {
+    "ja": {
+      "description": "磐梯山の山麓に連なる火山性の湖沼群で、ミネラル濃度の違いによってコバルトブルーやエメラルドグリーン、ターコイズなど多彩な色合いに輝きます。東北でも屈指の写真映えする自然散策コースです。",
+      "highlights": [
+        "多彩な色合いに輝く火山性湖沼群",
+        "湖沼を結ぶ約3.6kmの自然探勝路",
+        "毘沙門沼・るり沼の見どころ",
+        "磐梯山を望む背景の景観"
+      ]
+    }
   }
 }

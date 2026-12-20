@@ -169,5 +169,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "青森県南東部に位置する太平洋側の港町。新鮮な魚介類や朝市、種差海岸へのアクセスで知られています。",
+  "content": {
+    "ja": {
+      "description": "青森県南東部に位置する太平洋側の港町。新鮮な魚介類や朝市、種差海岸へのアクセスで知られています。",
+      "highlights": [
+        "活気あふれる八戸の朝市",
+        "豊かな自然が広がる種差海岸",
+        "港町ならではの新鮮な海の幸"
+      ]
+    }
   }
 }

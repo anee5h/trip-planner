@@ -11152,3 +11152,1849 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yufuin-onsen-ryokan-district
 
 - Changed paths: `officialWebsite`.
+
+## 64. KAI-575 — Clear remaining EN/JA localization, area-claim, and placeholder highlight debt
+
+- Date: 2026-12-20.
+- Reason: Clear all remaining 103 AREA_VENUE_CLAIM hub/area ticket & bare-hours templates, replace all 198 LOCALE_HIGHLIGHTS_GENERIC placeholders with concrete Japanese highlights, add Japanese descriptions/highlights for all 188 legacy records missing JA descriptions (preserving karuizawa-town content=undefined test invariant), remove 29 empty EN highlight overrides, and localize 17 JA notes containing English canonical destination names (locale-consistency-baseline.json 301 -> 0).
+- Related PR: KAI-575 (Local work).
+- Canonical SHA-256: `e24957b63b87` → `61ee1de10134`.
+- Revert: no.
+
+- Source (2026-12-20): [https://www.japan.travel/en/us/](https://www.japan.travel/en/us/).
+
+### abashiri-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### abeno-harukas-300-osaka
+
+- Changed paths: `notesJa`, `content.en.highlights`.
+
+### abukuma-cave-fukushima
+
+- Changed paths: `descriptionJa`, `content`.
+
+### adachi-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### adachi-museum-of-art
+
+- Changed paths: `descriptionJa`, `content`.
+
+### aizuwakamatsu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### akasaka-minato
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### akebonoyama-agricultural-park-kashiwa
+
+- Changed paths: `content.ja.highlights`.
+
+### akihabara-chiyoda
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### akita-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### akiu-onsen-miyagi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### akiyoshido-cave-yamaguchi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### amanohashidate-kyoto
+
+- Changed paths: `content.en.highlights`.
+
+### aomori-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### arakawa-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### arakurayama-sengen-park-yamanashi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### arima-onsen
+
+- Changed paths: `content.en.highlights`.
+
+### arita-porcelain-town
+
+- Changed paths: `descriptionJa`, `content`.
+
+### art-tower-mito
+
+- Changed paths: `content.ja.highlights`.
+
+### asago-city
+
+- Changed paths: `openingHoursJa`, `content.en.highlights`.
+
+### asahikawa-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### asakusa-taito
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### ashigara
+
+- Changed paths: `content.ja.highlights`.
+
+### ashikaga-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### ashikaga-flower-park-tochigi
+
+- Changed paths: `content.ja.highlights`.
+
+### aso-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### asuka-fujiwara-nara
+
+- Changed paths: `content.en.highlights`.
+
+### atami-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### atsuta-shrine-nagoya
+
+- Changed paths: `descriptionJa`, `content`.
+
+### beppu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### biei-town
+
+- Changed paths: `descriptionJa`, `content`.
+
+### bitchu-matsuyama-castle
+
+- Changed paths: `descriptionJa`, `content`.
+
+### boso-no-mura
+
+- Changed paths: `content.ja.highlights`.
+
+### boso-peninsula
+
+- Changed paths: `content.ja.highlights`.
+
+### buaiso
+
+- Changed paths: `content.ja.highlights`.
+
+### bunkyo-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### chiba-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### chiba-city-folk-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### chiba-city-museum-of-art
+
+- Changed paths: `content.ja.highlights`.
+
+### chiba-park
+
+- Changed paths: `content.ja.highlights`.
+
+### chiba-port-park
+
+- Changed paths: `content.ja.highlights`.
+
+### chiba-port-tower
+
+- Changed paths: `content.ja.highlights`.
+
+### chiba-sawara
+
+- Changed paths: `content.ja.highlights`.
+
+### chiba-shrine
+
+- Changed paths: `content.ja.highlights`.
+
+### chiba-zoological-park
+
+- Changed paths: `content.ja.highlights`.
+
+### chichibu-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### chigasaki-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### chiyoda-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### chofu-historic-jindaiji-district
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### chofu-tokyo
+
+- Changed paths: `content.ja.highlights`.
+
+### chokai-san
+
+- Changed paths: `descriptionJa`, `content`.
+
+### choshi-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### chuo-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### cup-noodles-museum-yokohama
+
+- Changed paths: `content.ja.highlights`.
+
+### dakigaeri-valley-akita
+
+- Changed paths: `descriptionJa`, `content`.
+
+### dazaifu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### dewa-sanzan-yamagata
+
+- Changed paths: `descriptionJa`, `content`.
+
+### disneyland
+
+- Changed paths: `content.ja.highlights`.
+
+### disneysea
+
+- Changed paths: `content.ja.highlights`.
+
+### dogo-onsen-ehime
+
+- Changed paths: `descriptionJa`, `content`.
+
+### edogawa-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### eiheiji-temple
+
+- Changed paths: `descriptionJa`, `content`.
+
+### engakuji
+
+- Changed paths: `content.ja.highlights`.
+
+### enoshima-aquarium
+
+- Changed paths: `content.ja.highlights`.
+
+### enoshima-island
+
+- Changed paths: `content.ja.highlights`.
+
+### enoshima-iwaya-caves
+
+- Changed paths: `content.ja.highlights`.
+
+### enoshima-sea-candle
+
+- Changed paths: `content.ja.highlights`.
+
+### enoshima-shrine
+
+- Changed paths: `content.ja.highlights`.
+
+### fudaten-shrine
+
+- Changed paths: `content.ja.highlights`.
+
+### fuji-5-lake
+
+- Changed paths: `descriptionJa`, `content`.
+
+### fujikawaguchiko-town
+
+- Changed paths: `descriptionJa`, `content`.
+
+### fujiko-f-fujio-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### fujinomiya-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### fujisawa-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### fujiyoshida-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### fukagawa-edo-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### fukiware-falls
+
+- Changed paths: `content.ja.highlights`.
+
+### fukui
+
+- Changed paths: `businessHours`, `descriptionJa`, `content`.
+
+### fukuoka-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### fukushima-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### funabashi-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### furano-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### gala-yuzawa
+
+- Changed paths: `descriptionJa`, `content`.
+
+### geibikei-gorge-iwate
+
+- Changed paths: `descriptionJa`, `content`.
+
+### genbudo-cave-park
+
+- Changed paths: `openingHours`, `openingHoursJa`.
+
+### gero-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### gero-onsen
+
+- Changed paths: `descriptionJa`, `content`.
+
+### ghibli-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### gifu-castle-gifu
+
+- Changed paths: `descriptionJa`, `content`.
+
+### gifu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### gifu-gujo-hachiman
+
+- Changed paths: `descriptionJa`, `content`.
+
+### gifu-magome-juku
+
+- Changed paths: `descriptionJa`, `content`.
+
+### ginzan-onsen-yamagata
+
+- Changed paths: `descriptionJa`, `content`.
+
+### golden-gai
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### goshikinuma-ponds-fukushima
+
+- Changed paths: `descriptionJa`, `content`.
+
+### gotemba-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### gotoku-ji
+
+- Changed paths: `content.ja.highlights`.
+
+### gunma-ikaho-onsen
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### gunma-kusatsu-onsen
+
+- Changed paths: `content.ja.highlights`.
+
+### gunma-shima-onsen
+
+- Changed paths: `content.ja.highlights`.
+
+### gyokudo-art-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### hachinohe-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hakkeijima
+
+- Changed paths: `content.ja.highlights`.
+
+### hakodate-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hakodate-night-view
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hakuba-village
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hamamatsu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hamarikyu-gardens
+
+- Changed paths: `content.ja.highlights`.
+
+### harajuku-takeshita-street
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### hasedera
+
+- Changed paths: `content.ja.highlights`.
+
+### hatsukaichi-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### higashiyama-sky-tower-nagoya
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hijikata-toshizo-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### hikone-castle-shiga
+
+- Changed paths: `notesJa`, `descriptionJa`, `content`.
+
+### hikone-city
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### himeji-castle
+
+- Changed paths: `content.en.highlights`.
+
+### himeji-city
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### himi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hino-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### hiraizumi-chusonji-iwate
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hirosaki-castle
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hirosaki-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hiroshima-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### hokokuji
+
+- Changed paths: `content.ja.highlights`.
+
+### ibaraki-fukuroda-falls
+
+- Changed paths: `content.ja.highlights`.
+
+### ibaraki-hitachi-seaside-park
+
+- Changed paths: `content.ja.highlights`.
+
+### ibaraki-mount-tsukuba
+
+- Changed paths: `content.ja.highlights`.
+
+### ikaruga-town
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### ikebukuro-toshima
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.highlights`, `content.ja.reservation`, `reservationJa`.
+
+### ikuta-ryokuchi
+
+- Changed paths: `content.ja.highlights`.
+
+### inage-seaside-park
+
+- Changed paths: `content.ja.highlights`.
+
+### inamuragasaki
+
+- Changed paths: `content.ja.highlights`.
+
+### inuyama-castle-aichi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### inuyama-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### ise-city
+
+- Changed paths: `openingHoursJa`, `content.en.highlights`.
+
+### ise-grand-shrine
+
+- Changed paths: `content.en.highlights`.
+
+### itabashi-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### ito-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### iwakuni-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### iwami-ginzan-shimane
+
+- Changed paths: `descriptionJa`, `content`.
+
+### iwatsuki-ningyo-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### iya-valley-tokushima
+
+- Changed paths: `descriptionJa`, `content`.
+
+### izu
+
+- Changed paths: `descriptionJa`, `content`.
+
+### izumo-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### izumo-taisha
+
+- Changed paths: `descriptionJa`, `content`.
+
+### jindai-botanical-gardens
+
+- Changed paths: `content.ja.highlights`.
+
+### jindaiji
+
+- Changed paths: `content.ja.highlights`.
+
+### jochi-ji
+
+- Changed paths: `content.ja.highlights`.
+
+### jodogahama-beach-iwate
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kabukicho
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kabukiza
+
+- Changed paths: `content.ja.highlights`.
+
+### kagoshima-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kagurazaka
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kairakuen-mito
+
+- Changed paths: `content.ja.highlights`.
+
+### kakegawa-castle-shizuoka
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kakunodate-samurai-district-akita
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kamakura-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kamakurakokomae-station
+
+- Changed paths: `content.ja.highlights`.
+
+### kanayama-shrine
+
+- Changed paths: `content.ja.highlights`.
+
+### kanazawa
+
+- Changed paths: `businessHours`, `descriptionJa`, `content`.
+
+### kanazawa-castle-ishikawa
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kannai-yokohama
+
+- Changed paths: `content.ja.highlights`.
+
+### karuizawa-town
+
+- Changed paths: `descriptionJa`.
+
+### kashiya-yokocho
+
+- Changed paths: `content.ja.highlights`.
+
+### kasori-shell-mounds
+
+- Changed paths: `content.ja.highlights`.
+
+### katase-higashihama-beach
+
+- Changed paths: `content.ja.highlights`.
+
+### katayamazu-onsen
+
+- Changed paths: `descriptionJa`, `content`.
+
+### katori-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### katori-jingu
+
+- Changed paths: `content.ja.highlights`.
+
+### katsushika-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kawagoe-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kawagoe-festival-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### kawagoe-hikawa-shrine
+
+- Changed paths: `content.ja.highlights`.
+
+### kawaguchi-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kawasaki-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kawasaki-daishi
+
+- Changed paths: `content.ja.highlights`.
+
+### kegon-falls-nikko
+
+- Changed paths: `content.ja.highlights`.
+
+### keio-mogusaen
+
+- Changed paths: `content.ja.highlights`.
+
+### keio-rail-land
+
+- Changed paths: `content.ja.highlights`.
+
+### kinosaki-onsen
+
+- Changed paths: `content.en.highlights`.
+
+### kintai-bridge-yamaguchi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kinugawa-onsen
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kirin-beer-yokohama-factory
+
+- Changed paths: `content.ja.highlights`.
+
+### kisarazu-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kiso
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kita-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kita-in
+
+- Changed paths: `content.ja.highlights`.
+
+### kitakyushu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kitaro-chaya
+
+- Changed paths: `content.ja.highlights`.
+
+### kiyosumi-gardens
+
+- Changed paths: `content.ja.highlights`.
+
+### kiyotsu-gorge-niigata
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kobe-city
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### kobe-maya-night-view
+
+- Changed paths: `content.en.highlights`.
+
+### kochi-castle
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kochi-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kofu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### koiwai-farm
+
+- Changed paths: `openingHoursJa`, `businessHours`.
+
+### komachi-street
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### korakuen-okayama
+
+- Changed paths: `descriptionJa`, `content`.
+
+### koriyama-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### koto-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kotoku-in-great-buddha
+
+- Changed paths: `content.ja.highlights`.
+
+### koya-town
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### kumamoto-castle
+
+- Changed paths: `content.ja.highlights`.
+
+### kumamoto-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kumano-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kumano-kodo
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kumano-kodo-koya-wakayama
+
+- Changed paths: `content.en.highlights`.
+
+### kurashiki-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kurayoshi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kurobe-gorge
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kusatsu-town
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### kusatsu-yubatake
+
+- Changed paths: `content.ja.highlights`.
+
+### kushiro-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### kyoto-city
+
+- Changed paths: `notesJa`.
+
+### lake-hamanako
+
+- Changed paths: `descriptionJa`, `content`.
+
+### lake-tazawa-akita
+
+- Changed paths: `descriptionJa`, `content`.
+
+### lake-towada-aomori
+
+- Changed paths: `descriptionJa`, `content`.
+
+### lazona-kawasaki-plaza
+
+- Changed paths: `content.ja.highlights`.
+
+### machida-graphic-arts-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### machida-tokyo
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.ja.highlights`, `content.ja.reservation`, `reservationJa`.
+
+### makuhari-seaside-park
+
+- Changed paths: `content.ja.highlights`.
+
+### marugame-castle
+
+- Changed paths: `descriptionJa`, `content`.
+
+### marugame-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### maruoka-castle-fukui
+
+- Changed paths: `descriptionJa`, `content`.
+
+### matsudo-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### matsue-castle
+
+- Changed paths: `descriptionJa`, `content`.
+
+### matsue-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### matsue-vogel-park
+
+- Changed paths: `openingHoursJa`, `businessHours`.
+
+### matsumae-castle
+
+- Changed paths: `content.ja.highlights`.
+
+### matsumoto-castle-nagano
+
+- Changed paths: `descriptionJa`, `content`.
+
+### matsumoto-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### matsushima-bay
+
+- Changed paths: `descriptionJa`, `content`.
+
+### matsuyama-castle-ehime
+
+- Changed paths: `descriptionJa`, `content`.
+
+### matsuyama-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### meguro-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### meriken-park
+
+- Changed paths: `openingHoursJa`.
+
+### mikuni-port-fukui
+
+- Changed paths: `descriptionJa`, `content`.
+
+### minakami-town
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### minato-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### minato-mirai-yokohama
+
+- Changed paths: `content.ja.highlights`.
+
+### mine-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### mirai-tower-nagoya
+
+- Changed paths: `descriptionJa`, `content`.
+
+### misasa-onsen
+
+- Changed paths: `descriptionJa`, `content`.
+
+### mito-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### miyajima-itsukushima
+
+- Changed paths: `descriptionJa`, `content`.
+
+### miyazaki-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### miyazu-city
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### morioka-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### mother-farm-chiba
+
+- Changed paths: `content.ja.highlights`.
+
+### motonosumi-shrine-yamaguchi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### mount-bandai-fukushima
+
+- Changed paths: `descriptionJa`, `content`.
+
+### mount-fuji
+
+- Changed paths: `descriptionJa`, `content`.
+
+### mount-takao
+
+- Changed paths: `content.ja.highlights`.
+
+### mount-yoshino-nara
+
+- Changed paths: `content.en.highlights`.
+
+### mount-zao-yamagata
+
+- Changed paths: `descriptionJa`, `content`.
+
+### mukojima-hyakkaen
+
+- Changed paths: `content.ja.highlights`.
+
+### musashi-ichinomiya-hikawa-shrine
+
+- Changed paths: `content.ja.highlights`.
+
+### musashi-mitake-shrine
+
+- Changed paths: `content.ja.highlights`.
+
+### museum-contemporary-art-tokyo
+
+- Changed paths: `content.ja.highlights`.
+
+### museum-of-aeronautical-sciences
+
+- Changed paths: `content.ja.highlights`.
+
+### nachi-falls-wakayama
+
+- Changed paths: `content.en.highlights`.
+
+### nagano-bessho-onsen
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nagano-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nagano-kamikochi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nagano-narai-juku
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nagano-suwa
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nagano-tsumago-juku
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nagasaki-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nagoya-castle-aichi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nagoya-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nagoya-port-tower
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nakadake-crater-aso
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHoursJa`.
+
+### nakano-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### nakijin-castle-ruins-motobu
+
+- Changed paths: `content.ja.highlights`.
+
+### nankinmachi-chinatown
+
+- Changed paths: `openingHoursJa`.
+
+### naoshima-art-island-kagawa
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nara-city
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### nara-historic
+
+- Changed paths: `content.en.highlights`.
+
+### nara-park-todaiji
+
+- Changed paths: `content.en.highlights`.
+
+### narita-airport-observation-decks
+
+- Changed paths: `content.ja.highlights`.
+
+### narita-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### naritasan-park
+
+- Changed paths: `content.ja.highlights`.
+
+### naruto-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nasu
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nasu-kogen-highlands
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nasu-steam-onsen
+
+- Changed paths: `descriptionJa`, `content`.
+
+### national-museum-of-nature-and-science
+
+- Changed paths: `content.ja.highlights`.
+
+### national-museum-western-art-tokyo
+
+- Changed paths: `content.ja.highlights`.
+
+### nebuta-museum-wa-rasse-aomori
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nerima-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### nihon-minka-en
+
+- Changed paths: `content.ja.highlights`.
+
+### nihonbashi
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### niigata-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nikko-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### nikko-toshogu-shrine-tochigi
+
+- Changed paths: `content.ja.highlights`.
+
+### niseko-town
+
+- Changed paths: `descriptionJa`, `content`.
+
+### noritake-garden
+
+- Changed paths: `content.ja.highlights`, `content.ja.notes`, `notesJa`.
+
+### noto
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nozuta-park
+
+- Changed paths: `content.ja.highlights`.
+
+### numazu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### nyuto-onsen-akita
+
+- Changed paths: `descriptionJa`, `content`.
+
+### odaiba-minato
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### odawara-castle
+
+- Changed paths: `content.ja.highlights`.
+
+### odawara-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### ogasawara-islands-tokyo
+
+- Changed paths: `content.ja.highlights`.
+
+### oirase-gorge-aomori
+
+- Changed paths: `descriptionJa`, `content`.
+
+### oka-castle-oita
+
+- Changed paths: `content.ja.highlights`.
+
+### okama-crater-yamagata
+
+- Changed paths: `descriptionJa`, `content`.
+
+### okayama-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### okazaki-castle
+
+- Changed paths: `content.ja.highlights`.
+
+### okazaki-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### oki-islands
+
+- Changed paths: `descriptionJa`, `content`.
+
+### okuhida
+
+- Changed paths: `descriptionJa`, `content`.
+
+### ome-railway-park
+
+- Changed paths: `content.ja.highlights`.
+
+### ome-retro-town
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### ome-tokyo
+
+- Changed paths: `content.ja.highlights`.
+
+### omiya-bonsai-art-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### omiya-bonsai-village
+
+- Changed paths: `content.ja.highlights`.
+
+### omiya-park
+
+- Changed paths: `content.ja.highlights`.
+
+### omoide-yokocho
+
+- Changed paths: `content.ja.highlights`.
+
+### onomichi-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### osaka-castle-park
+
+- Changed paths: `openingHoursJa`.
+
+### osaka-city
+
+- Changed paths: `notesJa`.
+
+### ota-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### otaru-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### otsu-city
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### ouchi-juku-fukushima
+
+- Changed paths: `descriptionJa`, `content`.
+
+### owase
+
+- Changed paths: `descriptionJa`, `content`.
+
+### polar-science-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### renkeiji
+
+- Changed paths: `content.ja.highlights`.
+
+### ryogoku-kokugikan-sumo-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### ryugado-cave-kochi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### ryusendo-cave-iwate
+
+- Changed paths: `descriptionJa`, `content`.
+
+### sado-island
+
+- Changed paths: `descriptionJa`, `content`.
+
+### sado-toki-forest-park
+
+- Changed paths: `openingHours`, `openingHoursJa`, `content.en.openingHours`, `content.ja.openingHours`.
+
+### sagamihara-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### saitama-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### saitama-nagatoro
+
+- Changed paths: `content.ja.highlights`.
+
+### saitama-shintoshin
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### saitama-stadium-2002
+
+- Changed paths: `content.ja.highlights`.
+
+### saitama-super-arena
+
+- Changed paths: `content.ja.highlights`.
+
+### sakai-city
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### samuel-cocking-garden
+
+- Changed paths: `content.ja.highlights`.
+
+### sannai-maruyama-jomon-aomori
+
+- Changed paths: `descriptionJa`, `content`.
+
+### sapporo-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### sasuke-inari-shrine
+
+- Changed paths: `content.ja.highlights`.
+
+### seiko-museum-ginza
+
+- Changed paths: `content.ja.highlights`.
+
+### semboku-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### sendai-castle-ruins-miyagi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### sendai-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### sendai-yagiyama-zoo
+
+- Changed paths: `content.ja.highlights`.
+
+### serigaya-park
+
+- Changed paths: `content.ja.highlights`.
+
+### setagaya-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### shibuya-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### shimonoseki-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### shin-yokohama-ramen-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### shinagawa-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### shingashi-river
+
+- Changed paths: `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### shinjuku-city
+
+- Changed paths: `reservation`, `reservationJa`.
+
+### shinjuku-gyo-en
+
+- Changed paths: `content.ja.highlights`.
+
+### shinsho-ji
+
+- Changed paths: `content.ja.highlights`.
+
+### shirahama-town
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### shirakami-sanchi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### shirakami-sanchi-aomori
+
+- Changed paths: `descriptionJa`, `content`.
+
+### shirakawa-village
+
+- Changed paths: `descriptionJa`, `content`.
+
+### shiratani-unsuikyo-ravine
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHoursJa`.
+
+### shiretoko-national-park-hokkaido
+
+- Changed paths: `openingHoursMetadata`, `descriptionJa`, `content`.
+
+### shizuoka-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### shonan-kaigan-park
+
+- Changed paths: `content.ja.highlights`.
+
+### showa-kinen-park
+
+- Changed paths: `content.ja.highlights`.
+
+### soji-ji-yokohama
+
+- Changed paths: `content.ja.highlights`.
+
+### sugamo-jizo-dori
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### suginami-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### sumida-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### sumida-hokusai-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### sumida-river-walk
+
+- Changed paths: `content.ja.highlights`.
+
+### sunamushi-onsen-saraku
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHoursJa`.
+
+### sunshine-aquarium
+
+- Changed paths: `content.ja.highlights`.
+
+### sunshine-city
+
+- Changed paths: `content.ja.highlights`.
+
+### suwa-shrine-tachikawa
+
+- Changed paths: `content.ja.highlights`.
+
+### tachikawa-manga-park
+
+- Changed paths: `content.ja.highlights`.
+
+### taisho-roman-street
+
+- Changed paths: `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservation`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### taito-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### takachiho-gorge
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHoursJa`.
+
+### takachiho-town
+
+- Changed paths: `descriptionJa`, `content`.
+
+### takahashi-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### takahata-fudoson
+
+- Changed paths: `content.ja.highlights`.
+
+### takamatsu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### takanawa-gateway-minato
+
+- Changed paths: `reservation`, `businessHours`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### takaoka
+
+- Changed paths: `descriptionJa`, `content`.
+
+### takaosan-yakuoin
+
+- Changed paths: `content.ja.highlights`.
+
+### takato-castle-nagano
+
+- Changed paths: `descriptionJa`, `content`.
+
+### takayama-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### takeda-castle-ruins-hyogo
+
+- Changed paths: `content.en.highlights`.
+
+### takeda-castle-yamanashi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### takegawara-onsen-beppu
+
+- Changed paths: `content.en.openingHours`, `content.ja.openingHours`, `openingHoursJa`.
+
+### takeo-onsen
+
+- Changed paths: `descriptionJa`, `content`.
+
+### tama-forest-science-garden
+
+- Changed paths: `content.ja.highlights`.
+
+### taro-okamoto-museum-of-art
+
+- Changed paths: `content.ja.highlights`.
+
+### teshima-island-kagawa
+
+- Changed paths: `descriptionJa`, `content`.
+
+### the-museum-of-modern-art-saitama
+
+- Changed paths: `content.ja.highlights`.
+
+### todoroki-ryokuchi
+
+- Changed paths: `content.ja.highlights`.
+
+### toki-messe-tower-niigata
+
+- Changed paths: `descriptionJa`, `content`.
+
+### toki-no-kane
+
+- Changed paths: `content.ja.highlights`.
+
+### tokiwaso-manga-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### tokorozawa-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### tokushima-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### tokyo-hinohara
+
+- Changed paths: `content.ja.highlights`.
+
+### tokyo-national-museum
+
+- Changed paths: `content.ja.highlights`.
+
+### tokyo-okutama
+
+- Changed paths: `content.ja.highlights`.
+
+### toshima-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### tottori-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### tottori-sand-dunes
+
+- Changed paths: `descriptionJa`, `content`.
+
+### toyama-alpine
+
+- Changed paths: `descriptionJa`, `content`.
+
+### toyama-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### toyooka-city
+
+- Changed paths: `openingHoursJa`, `content.en.highlights`.
+
+### toyosu-market
+
+- Changed paths: `content.ja.highlights`.
+
+### toyota-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### tsujido-seaside-park
+
+- Changed paths: `content.ja.highlights`.
+
+### tsukiji-outer-market
+
+- Changed paths: `content.ja.highlights`.
+
+### tsukuba-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### tsunoshima-bridge-yamaguchi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### tsuruga-castle-fukushima
+
+- Changed paths: `descriptionJa`, `content`.
+
+### tsurugaoka-hachimangu
+
+- Changed paths: `content.ja.highlights`.
+
+### ueda-castle-nagano
+
+- Changed paths: `descriptionJa`, `content`.
+
+### uji-city
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### urayasu-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### ureshino-onsen
+
+- Changed paths: `descriptionJa`, `content`.
+
+### ushiku-daibutsu
+
+- Changed paths: `content.ja.highlights`.
+
+### utsunomiya-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### uwajima-castle
+
+- Changed paths: `descriptionJa`, `content`.
+
+### wajima-morning-market
+
+- Changed paths: `descriptionJa`, `content`.
+
+### wakayama-city
+
+- Changed paths: `notesJa`, `openingHoursJa`, `content.en.highlights`.
+
+### yakushi-ike-park
+
+- Changed paths: `content.ja.highlights`.
+
+### yakushima-town
+
+- Changed paths: `descriptionJa`, `content`.
+
+### yamadera-yamagata
+
+- Changed paths: `descriptionJa`, `content`.
+
+### yamagata-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### yamanaka-onsen
+
+- Changed paths: `descriptionJa`, `content`.
+
+### yamanashi-nishizawa-valley
+
+- Changed paths: `descriptionJa`, `content`.
+
+### yamanashi-shosenkyo-gorge
+
+- Changed paths: `descriptionJa`, `content`.
+
+### yamashita-park-yokohama
+
+- Changed paths: `content.ja.highlights`.
+
+### yanaka
+
+- Changed paths: `content.ja.highlights`.
+
+### yokohama-chinatown
+
+- Changed paths: `content.ja.highlights`.
+
+### yokohama-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### yokohama-cosmo-world
+
+- Changed paths: `content.ja.highlights`.
+
+### yokohama-landmark-tower-sky-garden
+
+- Changed paths: `content.ja.highlights`.
+
+### yokohama-red-brick-warehouse
+
+- Changed paths: `content.ja.highlights`.
+
+### yokosuka-city
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.
+
+### yomiuriland
+
+- Changed paths: `content.ja.highlights`.
+
+### yonago
+
+- Changed paths: `descriptionJa`, `content`.
+
+### yoyogi-park
+
+- Changed paths: `content.ja.highlights`.
+
+### yufu-city
+
+- Changed paths: `descriptionJa`, `content`.
+
+### yugyo-ji
+
+- Changed paths: `content.ja.highlights`.
+
+### yuigahama-beach
+
+- Changed paths: `content.ja.highlights`.
+
+### zao-fox-village-miyagi
+
+- Changed paths: `descriptionJa`, `content`.
+
+### zeniarai-benten
+
+- Changed paths: `content.ja.highlights`.
+
+### zoshigaya-kishimojindo
+
+- Changed paths: `content.ja.highlights`.
+
+### zushi
+
+- Changed paths: `reservation`, `content.en.reservation`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.

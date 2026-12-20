@@ -131,5 +131,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "現代的な改修を禁じることで江戸時代の木造の商店や旅籠、石畳の道をそのまま残した、中山道の歴史ある宿場町です。",
+  "content": {
+    "ja": {
+      "description": "現代的な改修を禁じることで江戸時代の木造の商店や旅籠、石畳の道をそのまま残した、中山道の歴史ある宿場町です。",
+      "highlights": [
+        "脇本陣奥谷の歴史的建築",
+        "再現された妻籠宿本陣",
+        "静かな佇まいの光徳寺",
+        "妻籠〜馬籠を結ぶ中山道トレイル"
+      ]
+    }
   }
 }

@@ -134,5 +134,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "瀬戸内海に面した四国の玄関口で、特別名勝・栗林公園や讃岐うどんで広く知られています。",
+  "content": {
+    "ja": {
+      "description": "瀬戸内海に面した四国の玄関口で、特別名勝・栗林公園や讃岐うどんで広く知られています。",
+      "highlights": [
+        "回遊式大名庭園の栗林公園",
+        "本場で味わう讃岐うどん",
+        "瀬戸内海に面した四国の玄関口"
+      ]
+    }
   }
 }

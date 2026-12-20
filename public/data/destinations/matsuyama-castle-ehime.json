@@ -143,5 +143,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "全国に12城しか残っていない現存天守の一つ。リフトやロープウェイで登る山頂の壮麗な山城です。",
+  "content": {
+    "ja": {
+      "description": "全国に12城しか残っていない現存天守の一つ。リフトやロープウェイで登る山頂の壮麗な山城です。",
+      "highlights": [
+        "現存12天守に数えられる貴重な天守",
+        "ロープウェイやリフトでの空中散歩",
+        "山頂から望む松山市街の景色"
+      ]
+    }
   }
 }

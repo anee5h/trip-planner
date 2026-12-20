@@ -162,5 +162,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "世界最大級の活火山カルデラである阿蘇山カルデラの内部に広がる火山盆地の都市です。",
+  "content": {
+    "ja": {
+      "description": "世界最大級の活火山カルデラである阿蘇山カルデラの内部に広がる火山盆地の都市です。",
+      "highlights": [
+        "世界最大級の阿蘇カルデラ地形",
+        "火山盆地ならではの雄大な景観",
+        "地域の文化と郷土グルメ"
+      ]
+    }
   }
 }

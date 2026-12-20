@@ -160,5 +160,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "角館の武家屋敷地区と田沢湖を擁する、秋田県内陸部の広大な都市です。",
+  "content": {
+    "ja": {
+      "description": "角館の武家屋敷地区と田沢湖を擁する、秋田県内陸部の広大な都市です。",
+      "highlights": [
+        "江戸の面影を残す角館の武家屋敷",
+        "深い青が美しい田沢湖",
+        "秋田内陸部の歴史と自然"
+      ]
+    }
   }
 }

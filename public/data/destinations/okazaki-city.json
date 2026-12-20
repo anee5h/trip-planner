@@ -122,5 +122,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "徳川家康の生誕地で、岡崎城や八丁味噌の蔵元で知られています。",
+  "content": {
+    "ja": {
+      "description": "徳川家康の生誕地で、岡崎城や八丁味噌の蔵元で知られています。",
+      "highlights": [
+        "徳川家康ゆかりの岡崎城",
+        "伝統が息づく八丁味噌の蔵元",
+        "城下町の歴史文化とグルメ"
+      ]
+    }
   }
 }

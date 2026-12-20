@@ -155,5 +155,17 @@
     "kind": "unavailable",
     "reason": "other"
   },
-  "municipalityId": "Fukui:sakai"
+  "municipalityId": "Fukui:sakai",
+  "descriptionJa": "1576年に築かれた丸岡城は現存12天守の一つで、日本最古級の天守建築様式と珍しい石瓦の屋根を今に伝えています。",
+  "content": {
+    "ja": {
+      "description": "1576年に築かれた丸岡城は現存12天守の一つで、日本最古級の天守建築様式と珍しい石瓦の屋根を今に伝えています。",
+      "highlights": [
+        "1576年築の現存二層木造天守",
+        "全国でも珍しい笏谷石の石瓦",
+        "角度67度の急な木製階段",
+        "霞ヶ城公園の緑と歴史景観"
+      ]
+    }
+  }
 }

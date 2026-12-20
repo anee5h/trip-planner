@@ -169,5 +169,16 @@
     "license": "CC BY-SA 3.0",
     "attribution": "Purplepumpkins",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukushima_City_with_a_view_of_Fukushima_Station.jpg"
+  },
+  "descriptionJa": "山々に囲まれた盆地に広がる福島県の県庁所在地です。果物栽培や温泉地で広く知られています。",
+  "content": {
+    "ja": {
+      "description": "山々に囲まれた盆地に広がる福島県の県庁所在地です。果物栽培や温泉地で広く知られています。",
+      "highlights": [
+        "盆地の豊かな果樹園",
+        "飯坂温泉の湯めぐり",
+        "吾妻連峰の山岳景観"
+      ]
+    }
   }
 }

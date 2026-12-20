@@ -133,5 +133,17 @@
     "kind": "unavailable",
     "reason": "other"
   },
-  "municipalityId": "Ishikawa:kanazawa"
+  "municipalityId": "Ishikawa:kanazawa",
+  "descriptionJa": "加賀藩前田家の居城として栄えた壮大な城跡です。精緻に復元された木造櫓や白い鉛瓦の屋根、兼六園に隣接する玉泉院丸庭園などが魅力です。",
+  "content": {
+    "ja": {
+      "description": "加賀藩前田家の居城として栄えた壮大な城跡です。精緻に復元された木造櫓や白い鉛瓦の屋根、兼六園に隣接する玉泉院丸庭園などが魅力です。",
+      "highlights": [
+        "復元された菱櫓",
+        "五十間長屋の木造建築",
+        "大名庭園の玉泉院丸庭園",
+        "歴史ある石川門"
+      ]
+    }
+  }
 }

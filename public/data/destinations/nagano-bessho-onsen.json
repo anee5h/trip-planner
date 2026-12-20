@@ -128,5 +128,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "「信州の鎌倉」の別名を持つ長野最古の温泉地で、歴史ある寺院と効能豊かな硫黄泉が魅力です。",
+  "content": {
+    "ja": {
+      "description": "「信州の鎌倉」の別名を持つ長野最古の温泉地で、歴史ある寺院と効能豊かな硫黄泉が魅力です。",
+      "highlights": [
+        "八角三重塔で知られる安楽寺",
+        "北向観音堂の参拝",
+        "歴史情緒ある共同浴場・大湯",
+        "別所の静かな森林トレイル"
+      ]
+    }
   }
 }

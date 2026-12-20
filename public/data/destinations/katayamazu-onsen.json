@@ -110,5 +110,16 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
+  },
+  "descriptionJa": "加賀温泉郷の中で最も新しい温泉地で、柴山潟の湖畔に広がる街並みと白山みらい展望台からの眺めが魅力です。",
+  "content": {
+    "ja": {
+      "description": "加賀温泉郷の中で最も新しい温泉地で、柴山潟の湖畔に広がる街並みと白山みらい展望台からの眺めが魅力です。",
+      "highlights": [
+        "柴山潟を望む湖畔の温泉入浴",
+        "金沢方面を結ぶ観光列車での移動",
+        "白山みらい展望台から見る夕景"
+      ]
+    }
   }
 }

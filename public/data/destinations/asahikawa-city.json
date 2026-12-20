@@ -139,5 +139,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "旭山動物園や醤油ラーメンで知られる北海道第二の都市です。大雪山国立公園への玄関口としても親しまれています。",
+  "content": {
+    "ja": {
+      "description": "旭山動物園や醤油ラーメンで知られる北海道第二の都市です。大雪山国立公園への玄関口としても親しまれています。",
+      "highlights": [
+        "旭山動物園の観察体験",
+        "名物の旭川醤油ラーメン",
+        "大雪山国立公園への拠点"
+      ]
+    }
   }
 }

@@ -137,5 +137,17 @@
     "kind": "unavailable",
     "reason": "fare_not_found"
   },
-  "recommendationEligible": false
+  "recommendationEligible": false,
+  "descriptionJa": "標高329mの金華山山頂にそびえる岐阜城は、織田信長が築いた堅固な山城の拠点でした。天守からは長良川と濃尾平野を一望する大パノラマが広がります。",
+  "content": {
+    "ja": {
+      "description": "標高329mの金華山山頂にそびえる岐阜城は、織田信長が築いた堅固な山城の拠点でした。天守からは長良川と濃尾平野を一望する大パノラマが広がります。",
+      "highlights": [
+        "金華山ロープウェーでの登頂",
+        "天守から望む長良川の大パノラマ",
+        "織田信長居館跡の歴史遺構",
+        "ぎふ金華山リス村"
+      ]
+    }
+  }
 }

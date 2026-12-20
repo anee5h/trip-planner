@@ -161,5 +161,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "砂鉄川沿いにそびえる約100mの石灰岩の断崖を、船頭が伝統の民謡を歌いながら竿で操る舟で進む壮大な渓谷です。岩手県でも指折りの情緒あふれる自然景観として知られています。",
+  "content": {
+    "ja": {
+      "description": "砂鉄川沿いにそびえる約100mの石灰岩の断崖を、船頭が伝統の民謡を歌いながら竿で操る舟で進む壮大な渓谷です。岩手県でも指折りの情緒あふれる自然景観として知られています。",
+      "highlights": [
+        "竿で進む平底舟の渓谷下り",
+        "船頭が歌う伝統の民謡",
+        "高さ約100mの石灰岩の断崖",
+        "運玉を投げる雲水岩の願掛け"
+      ]
+    }
   }
 }

@@ -125,5 +125,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "日本海を見下ろす断崖沿いに123基の朱色の鳥居が連なる、山口県の印象的な海辺の神社です。",
+  "content": {
+    "ja": {
+      "description": "日本海を見下ろす断崖沿いに123基の朱色の鳥居が連なる、山口県の印象的な海辺の神社です。",
+      "highlights": [
+        "断崖に連なる123基の朱色鳥居",
+        "日本海を一望する海辺の絶景",
+        "鳥居と海が織りなす色彩のコントラスト"
+      ]
+    }
   }
 }

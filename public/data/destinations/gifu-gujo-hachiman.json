@@ -130,5 +130,17 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "清らかな水路と歴史的な街並み、夏に30夜以上にわたって続く郡上おどりで知られる街です。",
+  "content": {
+    "ja": {
+      "description": "清らかな水路と歴史的な街並み、夏に30夜以上にわたって続く郡上おどりで知られる街です。",
+      "highlights": [
+        "郡上八幡城の佇まい",
+        "宗祇水をはじめとする水路の風景",
+        "柳町の歴史的な町並み",
+        "郡上おどりに関する展示施設"
+      ]
+    }
   }
 }

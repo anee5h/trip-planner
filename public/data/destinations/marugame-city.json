@@ -127,5 +127,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "全国に12城のみ残る現存天守の一つ、丸亀城を中心に栄える瀬戸内海の都市です。",
+  "content": {
+    "ja": {
+      "description": "全国に12城のみ残る現存天守の一つ、丸亀城を中心に栄える瀬戸内海の都市です。",
+      "highlights": [
+        "貴重な現存天守を持つ丸亀城",
+        "美しい曲線を描く高さ日本一の石垣",
+        "本場で味わう香川の讃岐うどん"
+      ]
+    }
   }
 }

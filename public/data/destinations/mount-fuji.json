@@ -146,5 +146,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "本州に位置する活火山の成層火山で、山頂の標高は3,776.24メートルです。",
+  "content": {
+    "ja": {
+      "description": "本州に位置する活火山の成層火山で、山頂の標高は3,776.24メートルです。",
+      "highlights": [
+        "標高3,776.24mの雄大な成層火山",
+        "山麓エリアの地域文化と名産品",
+        "自然を満喫するアクティブな滞在"
+      ]
+    }
   }
 }

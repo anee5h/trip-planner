@@ -131,5 +131,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "富士山本宮浅間大社や白糸の滝を有する、富士山の玄関口となる街です。",
+  "content": {
+    "ja": {
+      "description": "富士山本宮浅間大社や白糸の滝を有する、富士山の玄関口となる街です。",
+      "highlights": [
+        "富士山本宮浅間大社",
+        "白糸の滝の景観",
+        "富士山麓の地域文化とグルメ"
+      ]
+    }
   }
 }

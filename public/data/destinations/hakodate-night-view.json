@@ -132,5 +132,16 @@
     "detail": "Canonical arrival Shin-Hakodate-Hokuto Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "descriptionJa": "津軽海峡と函館湾に挟まれてくびれた砂州の半島を望む、日本三大夜景の一つとして知られる眺望スポットです。",
+  "content": {
+    "ja": {
+      "description": "津軽海峡と函館湾に挟まれてくびれた砂州の半島を望む、日本三大夜景の一つとして知られる眺望スポットです。",
+      "highlights": [
+        "日本三大夜景に数えられる夜景",
+        "津軽海峡と函館湾のくびれた地形",
+        "山頂展望エリアからのパノラマ眺望"
+      ]
+    }
   }
 }

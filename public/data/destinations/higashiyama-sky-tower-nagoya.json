@@ -146,5 +146,17 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://higashiyamaskytower.jp/"
+  },
+  "descriptionJa": "東山動植物園内の標高80mの丘に建つ高さ134mの展望タワー。標高214mの展望室からは中央アルプスまで望む大パノラマが広がります。",
+  "content": {
+    "ja": {
+      "description": "東山動植物園内の標高80mの丘に建つ高さ134mの展望タワー。標高214mの展望室からは中央アルプスまで望む大パノラマが広がります。",
+      "highlights": [
+        "高さ134mのスリムな展望タワー",
+        "隣接する東山動植物園の自然",
+        "展望レストラン「NAGOYA758」",
+        "日本夜景遺産にも選ばれる夜景"
+      ]
+    }
   }
 }

@@ -47,7 +47,7 @@
     "Sumida River Cruises"
   ],
   "description": "Tokyo's historic cultural heart, centered on Senso-ji Temple, Nakamise shopping street, and traditional rickshaw tours.",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "imageMetadata": {
@@ -73,7 +73,7 @@
     "max": 6
   },
   "officialWebsite": "https://e-asakusa.jp/",
-  "businessHours": "09:00 - 17:00 (Daily)",
+  "businessHours": "Facility hours: 09:00 - 17:00 (Daily)",
   "editorial": {
     "lifecycle": "published",
     "sources": [
@@ -110,17 +110,17 @@
         "Nakamise Shopping Street",
         "Sumida River Cruises"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Facility hours: 09:00 - 17:00"
     },
     "ja": {
       "name": "浅草",
       "description": "都内最古の寺院・浅草寺と雷門、伝統工芸品や和菓子が並ぶ仲見世商店街を中心に、江戸の歴史文化を体感できる観光地です。",
       "highlights": ["浅草寺と雷門", "仲見世商店街", "隅田川水上バス"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "施設営業時間：09:00 - 17:00"
     }
   },
   "ratingMetadata": {
@@ -128,10 +128,10 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Facility hours: 09:00 - 17:00",
+  "openingHoursJa": "施設営業時間：09:00 - 17:00",
   "municipalityId": "Tokyo:taito",
   "crowdMetadata": {
     "method": "unknown",

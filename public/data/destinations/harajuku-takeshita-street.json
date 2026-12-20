@@ -9,17 +9,21 @@
       "description": "The global epicenter of youth fashion and modern pop culture, lined with colorful boutiques, crepe stands, and unique vintage shops. It offers a vibrant sensory experience drawing visitors from around the world.",
       "highlights": ["Culture", "Shopping", "Food"],
       "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Commercial district paid parking garages available nearby.",
-      "openingHours": "10:00 - 20:00"
+      "openingHours": "Facility hours: 10:00 - 20:00"
     },
     "ja": {
       "name": "原宿・竹下通り",
       "description": "日本のポップカルチャーと原宿ファッションの発信地であり、カラフルな衣料品店やクレープショップが立ち並びます。世界中から若者や観光客が集まる賑やかな商店街です。",
-      "highlights": ["原宿・竹下通りの名所"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "最先端の若者ファッションとポップカルチャー",
+        "色鮮やかなブティックと古着屋",
+        "クレープ店などが並ぶ賑やかな通り"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "10:00 - 20:00（店舗により異なる）"
+      "openingHours": "施設営業時間：10:00 - 20:00（店舗により異なる）"
     }
   },
   "prefecture": "Tokyo",
@@ -76,7 +80,7 @@
   },
   "ratingsSchemaVersion": 2,
   "weatherDependence": "moderate",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Commercial district paid parking garages available nearby.",
   "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
   "schemaVersion": 2,
@@ -134,10 +138,10 @@
     "attribution": "Intforce",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takeshita_Street_in_December_2018.jpg"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "10:00 - 20:00",
-  "openingHoursJa": "10:00 - 20:00（店舗により異なる）",
+  "openingHours": "Facility hours: 10:00 - 20:00",
+  "openingHoursJa": "施設営業時間：10:00 - 20:00（店舗により異なる）",
   "municipalityId": "Tokyo:shibuya",
   "transportMetadata": {
     "method": "legacy-fallback",

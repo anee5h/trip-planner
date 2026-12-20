@@ -113,5 +113,21 @@
     "reason": "other"
   },
   "openingHours": "No fixed opening hours (natural site)",
-  "openingHoursJa": "営業時間の設定なし（自然エリア）"
+  "openingHoursJa": "営業時間の設定なし（自然エリア）",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://center.shiretoko.or.jp/about/"
+  },
+  "descriptionJa": "北海道東部の知床半島に位置する国立公園（1964年指定）で、流氷やヒグマ、オオワシ、滝、原生林など豊かな自然が広がります。その自然価値から2005年にユネスコ世界自然遺産に登録されました。",
+  "content": {
+    "ja": {
+      "description": "北海道東部の知床半島に位置する国立公園（1964年指定）で、流氷やヒグマ、オオワシ、滝、原生林など豊かな自然が広がります。その自然価値から2005年にユネスコ世界自然遺産に登録されました。",
+      "highlights": [
+        "冬の流氷と知床五湖の風景",
+        "ヒグマやオオワシなどの野生生物",
+        "手つかずの原生林と迫力ある滝",
+        "世界自然遺産の半島の大自然"
+      ]
+    }
+  }
 }

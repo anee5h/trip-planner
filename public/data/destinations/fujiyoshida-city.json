@@ -138,5 +138,16 @@
   "localTransport": {
     "kind": "not_applicable",
     "reason": "canonical_arrival_hub_record_itself"
+  },
+  "descriptionJa": "新倉山浅間公園の忠霊塔をはじめ、富士山の定番の眺望スポットを有する富士麓の街です。",
+  "content": {
+    "ja": {
+      "description": "新倉山浅間公園の忠霊塔をはじめ、富士山の定番の眺望スポットを有する富士麓の街です。",
+      "highlights": [
+        "新倉山浅間公園からの眺望",
+        "忠霊塔と富士山の構図",
+        "富士の麓に広がる景観"
+      ]
+    }
   }
 }

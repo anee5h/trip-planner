@@ -119,5 +119,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "中山道の面影を残す宿場町や妻籠宿など、歴史と自然が調和する長野県の人気エリアです。",
+  "content": {
+    "ja": {
+      "description": "中山道の面影を残す宿場町や妻籠宿など、歴史と自然が調和する長野県の人気エリアです。",
+      "highlights": [
+        "往時の姿を残す中山道の宿場町",
+        "妻籠宿をはじめとする木造の町並み",
+        "山あいの自然と地域の郷土文化"
+      ]
+    }
   }
 }

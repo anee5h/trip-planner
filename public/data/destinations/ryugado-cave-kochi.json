@@ -124,5 +124,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "約1億7,500万年の歳月をかけて形成された鍾乳洞で、鍾乳石や弥生時代の痕跡、岩に一体化して取り込まれた土器が見どころです。",
+  "content": {
+    "ja": {
+      "description": "約1億7,500万年の歳月をかけて形成された鍾乳洞で、鍾乳石や弥生時代の痕跡、岩に一体化して取り込まれた土器が見どころです。",
+      "highlights": [
+        "1億7,500万年の時が刻む鍾乳石",
+        "洞内に残る弥生時代の生活痕",
+        "石灰岩と一体化した貴重な神壺"
+      ]
+    }
   }
 }

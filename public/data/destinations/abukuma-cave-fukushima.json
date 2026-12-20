@@ -175,5 +175,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "福島県に広がる壮大な石灰岩の鍾乳洞です。高さ29メートルの広大な鍾乳石のホールや、ライトアップされた水晶の結晶など幻想的な地下空間が魅力です。",
+  "content": {
+    "ja": {
+      "description": "福島県に広がる壮大な石灰岩の鍾乳洞です。高さ29メートルの広大な鍾乳石のホールや、ライトアップされた水晶の結晶など幻想的な地下空間が魅力です。",
+      "highlights": [
+        "高さ29メートルの鍾乳石ホール",
+        "ライトアップされた結晶の造形美",
+        "福島の地下に広がる鍾乳洞空間"
+      ]
+    }
   }
 }

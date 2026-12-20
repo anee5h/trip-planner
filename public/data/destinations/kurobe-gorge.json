@@ -138,5 +138,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "トロッコ列車や深い渓谷、温泉を楽しめる富山県有数の景勝地。アクティブな日帰り旅におすすめです。",
+  "content": {
+    "ja": {
+      "description": "トロッコ列車や深い渓谷、温泉を楽しめる富山県有数の景勝地。アクティブな日帰り旅におすすめです。",
+      "highlights": [
+        "渓谷を走るトロッコ列車の景観",
+        "迫力ある岩壁と峡谷の自然",
+        "峡谷沿いに点在する温泉"
+      ]
+    }
   }
 }

@@ -123,5 +123,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "山口県本土と角島を結び、エメラルドブルーに輝く海原を渡る全長1,780mの絶景の海上橋です。",
+  "content": {
+    "ja": {
+      "description": "山口県本土と角島を結び、エメラルドブルーに輝く海原を渡る全長1,780mの絶景の海上橋です。",
+      "highlights": [
+        "全長1,780mにわたる海上大橋の景観",
+        "エメラルドブルーの透明な海と島影",
+        "ドライブで楽しむ山口の海辺の絶景"
+      ]
+    }
   }
 }

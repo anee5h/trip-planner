@@ -163,5 +163,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "樹齢を重ねた屋久杉の森や苔むした渓谷が広がる、世界自然遺産・屋久島への玄関口の町です。",
+  "content": {
+    "ja": {
+      "description": "樹齢を重ねた屋久杉の森や苔むした渓谷が広がる、世界自然遺産・屋久島への玄関口の町です。",
+      "highlights": [
+        "世界自然遺産の豊かな島内環境",
+        "古代の面影を残す屋久杉の森",
+        "神秘的な苔むした渓谷"
+      ]
+    }
   }
 }

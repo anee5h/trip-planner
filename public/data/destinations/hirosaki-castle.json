@@ -205,5 +205,16 @@
     "method": "calculated",
     "confidence": "medium",
     "basis": "Official access evidence verifies the destination gateway/mode; the listed value is a deterministic regional fallback duration, not a personalized origin estimate or fare."
+  },
+  "descriptionJa": "日本最北の現存天守を持つ弘前城。2,600本以上の桜に囲まれ、春を代表する風景として広く親しまれています。",
+  "content": {
+    "ja": {
+      "description": "日本最北の現存天守を持つ弘前城。2,600本以上の桜に囲まれ、春を代表する風景として広く親しまれています。",
+      "highlights": [
+        "日本最北端の貴重な現存天守",
+        "2,600本超の桜が彩る春の城址",
+        "津軽の歴史を感じる城郭と石垣"
+      ]
+    }
   }
 }

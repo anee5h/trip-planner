@@ -126,5 +126,16 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "descriptionJa": "桜に囲まれた五重塔の忠霊塔越しに富士山を望む、日本を象徴する絶景スポットです。",
+  "content": {
+    "ja": {
+      "description": "桜に囲まれた五重塔の忠霊塔越しに富士山を望む、日本を象徴する絶景スポットです。",
+      "highlights": [
+        "忠霊塔と富士山の絶景",
+        "春を彩る公園の桜並木",
+        "新倉山展望台からの眺望"
+      ]
+    }
   }
 }

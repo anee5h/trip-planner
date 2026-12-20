@@ -71,7 +71,7 @@
     ]
   },
   "weatherDependence": "moderate",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "reservation": "Area open for walking; individual facility reservation policies vary.",
   "parking": "Paid public parking options available nearby.",
   "walkingIntensity": "high",
   "role": "standalone",
@@ -127,17 +127,21 @@
         "Enjoy regional specialties and local culture",
         "Perfect for a active day out"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Area open for walking; individual facility reservation policies vary.",
       "parking": "Paid public parking options available nearby.",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "Facility hours: 09:00 - 17:00"
     },
     "ja": {
       "name": "鬼怒川温泉",
       "description": "Kinugawa Onsenは栃木県にある人気の高い観光スポットです。固有の魅力と充実した見どころが揃い、充実した行程を彩ります。",
-      "highlights": ["-散策", "鬼怒川温泉の名所", "a散策"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "highlights": [
+        "鬼怒川温泉エリアの湯めぐり",
+        "江戸ワンダーランドの体験観光",
+        "地域の文化とご当地グルメ"
+      ],
+      "reservation": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-      "openingHours": "09:00 - 17:00"
+      "openingHours": "施設営業時間：09:00 - 17:00"
     }
   },
   "ratingMetadata": {
@@ -145,10 +149,10 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "エリア内は自由に散策可能（各施設の予約要否は施設ごとに異なります）。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-  "openingHours": "09:00 - 17:00",
-  "openingHoursJa": "09:00 - 17:00",
+  "openingHours": "Facility hours: 09:00 - 17:00",
+  "openingHoursJa": "施設営業時間：09:00 - 17:00",
   "municipalityId": "Tochigi:nikko",
   "seasonMetadata": {
     "method": "unknown",
