@@ -5,6 +5,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { getDistance } from "@/shared/utils/distance";
 import destinationsIndex from "@/shared/data/destinations-index.json";
 import type { Destination } from "@/shared/types/destination";
 import { useTripRecommendations } from "../useTripRecommendations";
@@ -77,6 +78,17 @@ function canonicalBody(body: {
   target: { id: string; lat: number; lng: number };
   direction: string;
 }) {
+  // The first ranked candidate varies. Keep the mock drive physically
+  // plausible so provider validation can cache both directions.
+  const distanceKm = Math.max(
+    1,
+    getDistance(
+      body.origin.lat,
+      body.origin.lng,
+      body.target.lat,
+      body.target.lng,
+    ) * (body.direction === "outbound" ? 1.3 : 1.25),
+  );
   return {
     availability: "available",
     origin: body.origin,
@@ -88,8 +100,8 @@ function canonicalBody(body: {
     provider: "car-route-api",
     direction: body.direction,
     retrievedAt: new Date().toISOString(),
-    distanceKm: body.direction === "outbound" ? 24.6 : 23.9,
-    durationMinutes: body.direction === "outbound" ? 40 : 38,
+    distanceKm,
+    durationMinutes: Math.ceil(distanceKm * 1.5),
     toll: { state: "unknown", basis: "unspecified" },
     confidence: "verified",
     completeness: "complete",

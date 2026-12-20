@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import {
   DEFAULT_DESTINATION_EXPLORER_STATE,
   applyTripContextBudgetToExplorerState,
@@ -685,6 +685,15 @@ describe("KAI-279 Explore budget hydration from TripContext", () => {
 });
 
 describe("applyTripContextToExplorerState", () => {
+  beforeEach(() => {
+    // Inherited travel dates expire. Keep both fixture dates in the future.
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-15T03:00:00Z"));
+    return () => {
+      vi.useRealTimers();
+    };
+  });
+
   it("inherits party size and date when the URL omits them", () => {
     const parsed = parseDestinationSearchParams(new URLSearchParams(""));
     const hydrated = applyTripContextToExplorerState(
