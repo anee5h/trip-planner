@@ -61447,7 +61447,12 @@
           "別所の静かな森林トレイル"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "別所温泉",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%88%A5%E6%89%80%E6%B8%A9%E6%B3%89",
+    "wikipediaPageId": 40420,
+    "wikidataId": "Q11396788"
   },
   {
     "id": "nagano-city",
@@ -63024,7 +63029,12 @@
           "活気あふれる大須商店街"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "名古屋市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82",
+    "wikipediaPageId": 8587,
+    "wikidataId": "Q11751"
   },
   {
     "id": "nagoya-city-art-museum",
@@ -63476,7 +63486,12 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "名古屋市科学館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%A7%91%E5%AD%A6%E9%A4%A8",
+    "wikipediaPageId": 145323,
+    "wikidataId": "Q11415016"
   },
   {
     "id": "nagoya-port-tower",
@@ -69130,7 +69145,12 @@
           "四季を通じて楽しめる高原リゾート文化"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "ニセコ町",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%BB%E3%82%B3%E7%94%BA",
+    "wikipediaPageId": 59656,
+    "wikidataId": "Q1204586"
   },
   {
     "id": "nishiki-market",
@@ -70792,7 +70812,12 @@
           "伝統的な混浴文化"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "乳頭温泉郷",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B9%B3%E9%A0%AD%E6%B8%A9%E6%B3%89%E9%83%B7",
+    "wikipediaPageId": 129466,
+    "wikidataId": "Q11370596"
   },
   {
     "id": "oarai-marine-tower",
@@ -71696,7 +71721,12 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "大通公園",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 55396,
+    "wikidataId": "Q3107971"
   },
   {
     "id": "ogasawara-islands-tokyo",
@@ -74783,7 +74813,12 @@
           "しまなみ海道サイクリングの玄関口"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "尾道市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82",
+    "wikipediaPageId": 13585,
+    "wikidataId": "Q696694"
   },
   {
     "id": "osaka-aquarium-kaiyukan",
@@ -216233,7 +216268,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "国立歴史民俗博物館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 19887,
+    "wikidataId": "Q3330690"
   },
   {
     "id": "inubosaki-lighthouse-choshi",
@@ -220200,7 +220240,12 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "wikipediaTitle": "ノリタケの森",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%AA%E3%82%BF%E3%82%B1%E3%81%AE%E6%A3%AE",
+    "wikipediaPageId": 135886,
+    "wikidataId": "Q7051341"
   },
   {
     "id": "shirotori-garden",
@@ -220796,7 +220841,12 @@
       "detail": "Canonical arrival Shin-Kobe Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "wikipediaTitle": "六甲山",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%94%B2%E5%B1%B1",
+    "wikipediaPageId": 19995,
+    "wikidataId": "Q462120"
   },
   {
     "id": "hakutsuru-sake-brewery-museum",
@@ -315012,7 +315062,12 @@
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html"
     },
-    "recommendationEligible": false
+    "recommendationEligible": false,
+    "wikipediaTitle": "大森貝塚",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+    "wikipediaPageId": 97198,
+    "wikidataId": "Q11436418"
   },
   {
     "id": "ikegami-ume-garden",
@@ -331503,7 +331558,12 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.kawasaki-sym-hall.jp/visit/access/"
-    }
+    },
+    "wikipediaTitle": "ミューザ川崎シンフォニーホール",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B6%E5%B7%9D%E5%B4%8E%E3%82%B7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%8B%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB",
+    "wikipediaPageId": 131009,
+    "wikidataId": "Q4589156"
   },
   {
     "id": "kawasaki-art-center",
@@ -341213,7 +341273,12 @@
       "sourceUrl": "https://www.jra.go.jp/facilities/race/nakayama/"
     },
     "reservation": "Not required for standard general admission; reserved seating operates by prior arrangement (major G1 race days may require advance ticket purchase).",
-    "reservationJa": "通常一般入場は予約不要。指定席は事前申込制（G1開催日等は入場券も事前購入が必要な場合あり）。"
+    "reservationJa": "通常一般入場は予約不要。指定席は事前申込制（G1開催日等は入場券も事前購入が必要な場合あり）。",
+    "wikipediaTitle": "中山競馬場",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B4",
+    "wikipediaPageId": 8452,
+    "wikidataId": "Q1055536"
   },
   {
     "id": "matsudo-city-museum",
@@ -353089,7 +353154,12 @@
       "sourceUrl": "https://www.sakai-tcb.or.jp/spot/detail/121"
     },
     "reservation": "Not required for individual visits.",
-    "reservationJa": "個人拝観は予約不要。"
+    "reservationJa": "個人拝観は予約不要。",
+    "wikipediaTitle": "南宗寺",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%AE%97%E5%AF%BA",
+    "wikipediaPageId": 184251,
+    "wikidataId": "Q11407716"
   },
   {
     "id": "myokokuji-temple",
@@ -365229,7 +365299,12 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://okurayama-jump.jp/guide/"
-    }
+    },
+    "wikipediaTitle": "大倉山ジャンプ競技場",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%80%89%E5%B1%B1%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E7%AB%B6%E6%8A%80%E5%A0%B4",
+    "wikipediaPageId": 179567,
+    "wikidataId": "Q385351"
   },
   {
     "id": "koriyama-city-museum-of-art",

@@ -332,5 +332,10 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://okurayama-jump.jp/guide/"
-  }
+  },
+  "wikipediaTitle": "大倉山ジャンプ競技場",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%80%89%E5%B1%B1%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E7%AB%B6%E6%8A%80%E5%A0%B4",
+  "wikipediaPageId": 179567,
+  "wikidataId": "Q385351"
 }

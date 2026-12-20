@@ -321,5 +321,10 @@
     "sourceUrl": "https://www.sakai-tcb.or.jp/spot/detail/121"
   },
   "reservation": "Not required for individual visits.",
-  "reservationJa": "個人拝観は予約不要。"
+  "reservationJa": "個人拝観は予約不要。",
+  "wikipediaTitle": "南宗寺",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%AE%97%E5%AF%BA",
+  "wikipediaPageId": 184251,
+  "wikidataId": "Q11407716"
 }
