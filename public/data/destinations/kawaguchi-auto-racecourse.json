@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawaguchi Auto Racecourse before planning a visit.",
   "notesJa": "川口オートレース場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking (1,132 spaces total; Lot 1-1 opens 7:00 for day races / 11:35 for night races; other general lots open 30 min before gates; fills quickly on race days, free shuttle bus from Nishikawaguchi Station recommended)",
+  "parkingJa": "無料駐車場あり（計1,132台。第1-1駐車場は午前7時開場・ナイターは11:35開場、その他一般駐車場は開門30分前開場。本場開催時は混雑するため西川口駅からの無料バス利用推奨）",
+  "openingHours": "Varies by race schedule and day/night meetings; check official race calendar. Off-day payout window: weekdays 10:00–14:00 (excluding weekends/holidays)",
+  "openingHoursJa": "開催日程（昼開催・ナイター等）により異なる。非開催日払戻しは平日10:00～14:00（土日祝除く）",
   "content": {
     "en": {
       "name": "Kawaguchi Auto Racecourse",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawaguchi Auto Racecourse before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Free parking (1,132 spaces total; Lot 1-1 opens 7:00 for day races / 11:35 for night races; other general lots open 30 min before gates; fills quickly on race days, free shuttle bus from Nishikawaguchi Station recommended)",
+      "openingHours": "Varies by race schedule and day/night meetings; check official race calendar. Off-day payout window: weekdays 10:00–14:00 (excluding weekends/holidays)"
     },
     "ja": {
       "name": "川口オートレース場",
@@ -61,12 +60,11 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "川口オートレース場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "無料駐車場あり（計1,132台。第1-1駐車場は午前7時開場・ナイターは11:35開場、その他一般駐車場は開門30分前開場。本場開催時は混雑するため西川口駅からの無料バス利用推奨）",
+      "openingHours": "開催日程（昼開催・ナイター等）により異なる。非開催日払戻しは平日10:00～14:00（土日祝除く）"
     }
   },
-  "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+  "officialWebsite": "https://www.kawaguchiauto.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kawaguchi_auto1.jpg/1280px-Kawaguchi_auto1.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kawaguchi_auto1.jpg/1280px-Kawaguchi_auto1.jpg",
@@ -132,16 +130,20 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "FREE_ENTRY: General entry to Kawaguchi Auto Racecourse is free (special viewing seats and Royal Room are optional paid upgrades).",
+    "sourceUrls": [
+      "https://www.kawaguchiauto.jp/",
+      "https://www.kawaguchiauto.jp/facilities/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +164,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Kawaguchi Auto Racecourse in Kawaguchi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +179,24 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E3%82%AA%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E5%A0%B4",
         "title": "Japanese Wikipedia: 川口オートレース場",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kawaguchiauto.jp/",
+        "title": "Kawaguchi Auto Racecourse official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kawaguchiauto.jp/info/faq/",
+        "title": "Kawaguchi Auto Racecourse official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kawaguchiauto.jp/facilities/access/",
+        "title": "Kawaguchi Auto Racecourse official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +245,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kawaguchi.lg.jp/",
-          "title": "Kawaguchi Auto Racecourse official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.kawaguchiauto.jp/info/faq/",
+          "title": "Kawaguchi Auto Racecourse official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +271,20 @@
           "title": "Japanese Wikipedia: 川口オートレース場",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kawaguchiauto.jp/",
+          "title": "Kawaguchi Auto Racecourse official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kawaguchiauto.jp/facilities/access/",
+          "title": "Kawaguchi Auto Racecourse official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +299,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kawaguchiauto.jp/info/faq/"
   }
 }

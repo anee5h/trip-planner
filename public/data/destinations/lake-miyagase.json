@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Lake Miyagase before planning a visit.",
   "notesJa": "宮ヶ瀬湖の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Public parking available (Mizu no Sato Lot, ~344 standard spaces, 10 large buses; 9:00–17:00). Free on weekdays for standard cars and motorcycles; weekends/holidays and summer break (Jul 21–Aug 31): free up to 30 min, ¥300 up to 2 hrs, ¥500 over 2 hrs (motorcycles ¥100); Golden Week flat ¥500 (motorcycles ¥100); special event rates may apply",
+  "parkingJa": "公営駐車場あり（水の郷駐車場 約344台・大型10台、9:00～17:00）。平日は普通車・二輪車とも無料。土日祝・夏休み期間（7/21～8/31）は30分以内無料、2時間まで300円、2時間以上500円（二輪100円）。GW期間は一律500円（二輪100円）。イベント開催時は特別料金の場合あり",
+  "openingHours": "Open 24 hours (lakeside park grounds); individual facilities, shops, sightseeing boats, and road train operate on separate schedules (parking lots open 9:00–17:00)",
+  "openingHoursJa": "園地は常時開放（各施設・売店・遊覧船・ロードトレインは個別営業時間、駐車場は9:00～17:00）",
   "content": {
     "en": {
       "name": "Lake Miyagase",
@@ -48,9 +48,8 @@
         "Check the official website for access and facilities"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Lake Miyagase before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Public parking available (Mizu no Sato Lot, ~344 standard spaces, 10 large buses; 9:00–17:00). Free on weekdays for standard cars and motorcycles; weekends/holidays and summer break (Jul 21–Aug 31): free up to 30 min, ¥300 up to 2 hrs, ¥500 over 2 hrs (motorcycles ¥100); Golden Week flat ¥500 (motorcycles ¥100); special event rates may apply",
+      "openingHours": "Open 24 hours (lakeside park grounds); individual facilities, shops, sightseeing boats, and road train operate on separate schedules (parking lots open 9:00–17:00)"
     },
     "ja": {
       "name": "宮ヶ瀬湖",
@@ -61,12 +60,11 @@
         "公式サイトでアクセス・施設を確認"
       ],
       "notes": "宮ヶ瀬湖の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "公営駐車場あり（水の郷駐車場 約344台・大型10台、9:00～17:00）。平日は普通車・二輪車とも無料。土日祝・夏休み期間（7/21～8/31）は30分以内無料、2時間まで300円、2時間以上500円（二輪100円）。GW期間は一律500円（二輪100円）。イベント開催時は特別料金の場合あり",
+      "openingHours": "園地は常時開放（各施設・売店・遊覧船・ロードトレインは個別営業時間、駐車場は9:00～17:00）"
     }
   },
-  "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+  "officialWebsite": "https://miyagasekankou.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/MiyagaseKo.jpg/1280px-MiyagaseKo.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/MiyagaseKo.jpg/1280px-MiyagaseKo.jpg",
@@ -132,16 +130,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Lakeside grounds and promenades are open public areas with no general admission; optional activities (sightseeing boat, road train, parking on weekends/events) are paid separately.",
+    "sourceUrls": ["https://miyagasekankou.com/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Lake Miyagase in Sagamihara City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +175,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
         "title": "Japanese Wikipedia: 宮ヶ瀬湖",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://miyagasekankou.com/",
+        "title": "Lake Miyagase official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +229,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.sagamihara.kanagawa.jp/",
-          "title": "Lake Miyagase official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://miyagasekankou.com/",
+          "title": "Lake Miyagase official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +255,14 @@
           "title": "Japanese Wikipedia: 宮ヶ瀬湖",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://miyagasekankou.com/",
+          "title": "Lake Miyagase official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +277,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://miyagasekankou.com/"
   }
 }

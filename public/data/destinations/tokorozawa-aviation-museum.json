@@ -34,10 +34,8 @@
   ],
   "notes": "It contains aircraft and other displays (many of which are interactive) and an IMAX theatre.",
   "notesJa": "所沢航空発祥記念館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHours": "Temporarily closed for large-scale exhibition renovation; scheduled to reopen May 1, 2027 (hours to be announced)",
+  "openingHoursJa": "展示の大規模改修工事のため臨時休館中。2027年5月1日（土）リニューアルオープン予定（詳細時間は後日発表）",
   "content": {
     "en": {
       "name": "Tokorozawa Aviation Museum",
@@ -48,9 +46,7 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "It contains aircraft and other displays (many of which are interactive) and an IMAX theatre.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "openingHours": "Temporarily closed for large-scale exhibition renovation; scheduled to reopen May 1, 2027 (hours to be announced)"
     },
     "ja": {
       "name": "所沢航空発祥記念館",
@@ -61,12 +57,10 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "所沢航空発祥記念館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "openingHours": "展示の大規模改修工事のため臨時休館中。2027年5月1日（土）リニューアルオープン予定（詳細時間は後日発表）"
     }
   },
-  "officialWebsite": "https://tam-web.jsf.or.jp/",
+  "officialWebsite": "https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tokorozawa_Aviation_Museum.JPG",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tokorozawa_Aviation_Museum.JPG",
@@ -134,14 +128,17 @@
   "admission": {
     "state": "unavailable",
     "provenance": "none",
-    "reasonCode": "source_missing",
+    "reasonCode": "temporarily_closed",
     "cost": {
       "kind": "unavailable",
-      "reason": "source_missing"
+      "reason": "temporarily_closed"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Saitama Prefecture press release (Oct 16, 2026) confirms Tokorozawa Aviation Museum is closed for large-scale renovation and scheduled to reopen on May 1, 2027. The former museum domain redirects to a maintenance page.",
+    "sourceUrls": [
+      "https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Tokorozawa Aviation Museum in Tokorozawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -182,6 +179,12 @@
         "url": "https://en.wikipedia.org/wiki/Tokorozawa_Aviation_Museum",
         "title": "English Wikipedia: Tokorozawa Aviation Museum",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html",
+        "title": "Tokorozawa Aviation Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -248,9 +251,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://tam-web.jsf.or.jp/",
-          "title": "Tokorozawa Aviation Museum official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html",
+          "title": "Tokorozawa Aviation Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -286,6 +289,14 @@
           "title": "English Wikipedia: Tokorozawa Aviation Museum",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html",
+          "title": "Tokorozawa Aviation Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -300,5 +311,10 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html"
+  },
+  "recommendationEligible": false
 }

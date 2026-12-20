@@ -152109,7 +152109,7 @@
       "lat": 35.31827778,
       "lng": 139.40383333
     },
-    "officialWebsite": "http://southernbeachchigasaki.com/",
+    "officialWebsite": "https://southernbeachchigasaki.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -152143,16 +152143,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Public sandy beach with free access; optional beach hut rentals, showers, and summer parking are charged separately.",
+      "sourceUrls": ["https://southernbeachchigasaki.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -152166,7 +152166,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (beach area); seasonal swimming beach facilities and lifeguard services operate during summer (typically early July to late August).",
     "relationships": {
       "parentDestinationId": "chigasaki-city",
       "nearbyDestinationIds": [
@@ -152184,6 +152184,7 @@
     "role": "poi",
     "importance": "standard",
     "placeType": "destination",
+    "recommendationEligible": false,
     "municipalityId": "Kanagawa:chigasaki",
     "aliases": ["茅ヶ崎市美術館"],
     "prefecture": "Kanagawa",
@@ -152252,14 +152253,15 @@
     "admission": {
       "state": "unavailable",
       "provenance": "none",
-      "reasonCode": "source_missing",
+      "reasonCode": "temporarily_closed",
       "cost": {
         "kind": "unavailable",
-        "reason": "source_missing"
+        "reason": "temporarily_closed"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Temporarily closed for interior renovation from November 9, 2026 through March 1, 2027 (normally varies by exhibition; high school students and under free).",
+      "sourceUrls": ["https://www.chigasaki-museum.jp/information/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -152273,7 +152275,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Temporarily closed for interior renovation from November 9, 2026 to March 1, 2027. Standard hours: 10:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 29–Jan 3, and maintenance/changeover days.",
     "relationships": {
       "parentDestinationId": "chigasaki-city",
       "nearbyDestinationIds": [
@@ -152323,7 +152325,7 @@
       "lat": 35.36330556,
       "lng": 139.41205556
     },
-    "officialWebsite": "https://www.city.chigasaki.kanagawa.jp/bunka_rekishi/1023599/index.html",
+    "officialWebsite": "https://chigamu.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -152357,16 +152359,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: Permanent exhibition is free for all visitors. Special exhibitions may charge up to ¥1,000 per exhibition.",
+      "sourceUrls": ["https://chigamu.jp/infoAccess/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -152380,7 +152383,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 27–Jan 4, and temporary maintenance days.",
     "relationships": {
       "parentDestinationId": "chigasaki-city",
       "nearbyDestinationIds": [
@@ -152464,16 +152467,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 450,
+        "max": 450
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Revised April 1, 2026: Collection & Taniuchi Rokuro Gallery ordinary adult ¥450 (group ¥360); high school/university/65+ ¥350; junior high and under free. Special exhibitions vary and include collection admission.",
+      "sourceUrls": ["https://www.yokosuka-moa.jp/outline/index.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -152487,7 +152491,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00–18:00 (rooftop plaza 09:00–19:00); closed first Monday of each month (open if a holiday), Dec 29–Jan 3, and full-museum changeover days.",
     "relationships": {
       "parentDestinationId": "yokosuka-city",
       "nearbyDestinationIds": ["mikasa-park", "verny-park", "dobuita-street"]
@@ -152534,7 +152538,7 @@
       "lat": 35.28519444,
       "lng": 139.67380556
     },
-    "officialWebsite": "https://www.kanagawaparks.com/verny-mikasa/mikasa/",
+    "officialWebsite": "https://www.kanagawaparks.com/mikasa/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -152568,16 +152572,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Public urban park with free entry; parking and adjacent attractions (such as Memorial Ship Mikasa or Sarushima ferry) are separate paid items.",
+      "sourceUrls": ["https://www.kanagawaparks.com/mikasa/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -152591,7 +152595,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Standard hours: Apr–Oct 08:00–21:00, Nov–Mar 09:00–20:00. During renewal construction (Apr 8, 2026 through late Mar 2027), earlier closing applies: Apr–Sep 18:00, Mar & Oct 17:30, Nov–Feb 17:00.",
     "relationships": {
       "parentDestinationId": "yokosuka-city",
       "nearbyDestinationIds": [
@@ -152642,7 +152646,7 @@
       "lat": 35.28365,
       "lng": 139.65868611
     },
-    "officialWebsite": "https://www.kanagawaparks.com/verny-mikasa/verny/",
+    "officialWebsite": "https://www.kanagawaparks.com/verny/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -152676,16 +152680,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Public waterside park with free entry; optional indoor museum exhibits, cafe/restaurant dining, and parking are separate.",
+      "sourceUrls": ["https://www.kanagawaparks.com/verny/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -152699,7 +152703,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (grounds); park office and indoor facilities such as the Verny Commemorative Hall and Thibaudier Residence have separate daytime hours.",
     "relationships": {
       "parentDestinationId": "yokosuka-city",
       "nearbyDestinationIds": [
@@ -152784,16 +152788,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Open public shopping street with no admission fee; dining and shopping are optional spending.",
+      "sourceUrls": ["https://dobuita-st.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -152807,7 +152811,7 @@
       "rainFriendly": 4,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (public street); individual shops, restaurants, and bars set their own operating hours.",
     "relationships": {
       "parentDestinationId": "yokosuka-city",
       "nearbyDestinationIds": [
@@ -152892,16 +152896,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 520,
+        "max": 520
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Permanent exhibition ¥520 for adults aged 20–64 (non-student); ¥300 for ages 15–19/students; ¥100 for high school/65+; junior high and under free. Special exhibitions are charged separately.",
+      "sourceUrls": ["https://nh.kanagawa-museum.jp/visit/information.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -152915,7 +152920,7 @@
       "rainFriendly": 6,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:00–16:30 (last admission 16:00); closed Mondays (or next weekday if a holiday), 2nd Tuesday monthly except Aug, Tuesdays in Dec–Feb, days after holidays (except Sat/Sun/holidays), New Year period, and fumigation periods.",
     "relationships": {
       "parentDestinationId": "odawara-city",
       "nearbyDestinationIds": ["odawara-castle"]
@@ -152996,16 +153001,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: Permanent exhibition is free. Planetarium/all-sky theater is ¥500 adult / ¥200 child; special exhibitions may be paid.",
+      "sourceUrls": ["https://sagamiharacitymuseum.jp/information/guide/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153019,7 +153025,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "09:30–17:00; closed Mondays (or next weekday if a holiday), days after national holidays (open if Sat/Sun/holiday), Dec 28–Jan 3, and designated maintenance days.",
     "relationships": {
       "parentDestinationId": "sagamihara-city",
       "nearbyDestinationIds": [
@@ -153071,7 +153077,7 @@
       "lat": 35.53197,
       "lng": 139.38841
     },
-    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsite": "https://www.kanagawa-park.or.jp/sagamihara/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -153105,16 +153111,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Prefectural public park with free entry; Central Parking and optional indoor greenhouse/facility fees are separate.",
+      "sourceUrls": [
+        "https://www.kanagawa-park.or.jp/sagamihara/",
+        "https://www.kanagawa-park.or.jp/sagamihara/access.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153128,7 +153137,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (grounds); management office operates 08:30–17:00 and indoor facilities such as the Sakata Seed Green House have separate daytime hours.",
     "relationships": {
       "parentDestinationId": "sagamihara-city",
       "nearbyDestinationIds": [
@@ -153180,7 +153189,7 @@
       "lat": 35.526806,
       "lng": 139.392167
     },
-    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsite": "https://www.kanagawaparks.com/asamizo/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -153214,16 +153223,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Public park with free entry and free parking; optional park amenities or paid events are separate.",
+      "sourceUrls": [
+        "https://www.kanagawaparks.com/asamizo/",
+        "https://www.kanagawaparks.com/asamizo/access.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153237,7 +153249,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (grounds); parking 06:00–20:00, management office 08:30–17:15, and Green Tower/petting zoo operate on separate seasonal hours.",
     "relationships": {
       "parentDestinationId": "sagamihara-city",
       "nearbyDestinationIds": [
@@ -153289,7 +153301,7 @@
       "lat": 35.52944444,
       "lng": 139.22916667
     },
-    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsite": "https://miyagasekankou.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -153323,16 +153335,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Lakeside grounds and promenades are open public areas with no general admission; optional activities (sightseeing boat, road train, parking on weekends/events) are paid separately.",
+      "sourceUrls": ["https://miyagasekankou.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153346,7 +153358,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (lakeside park grounds); individual facilities, shops, sightseeing boats, and road train operate on separate schedules (parking lots open 9:00–17:00)",
     "relationships": {
       "parentDestinationId": "sagamihara-city",
       "nearbyDestinationIds": [
@@ -153397,7 +153409,7 @@
       "lat": 35.5831474,
       "lng": 139.2788219
     },
-    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsite": "https://www.kanagawa-park.or.jp/tsukuikoshiroyama/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -153431,16 +153443,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Official Kanagawa Park Association page covers Prefectural Tsukuiko Shiroyama Park (Tsukui Castle ruins), where park grounds and castle ruins trail access are free open areas.",
+      "sourceUrls": ["https://www.kanagawa-park.or.jp/tsukuikoshiroyama/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153454,7 +153466,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Daytime park grounds and castle ruins access; parking lots open 8:00–19:00 (gates close at 19:00); Park Center open 8:30–17:00",
     "relationships": {
       "parentDestinationId": "sagamihara-city",
       "nearbyDestinationIds": [
@@ -153505,7 +153517,7 @@
       "lat": 35.581475,
       "lng": 139.36081111
     },
-    "officialWebsite": "https://www.city.sagamihara.kanagawa.jp/",
+    "officialWebsite": "https://www.hikawa-jinjya.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -153539,16 +153551,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "general_entry",
+      "basis": "FREE_ENTRY: General shrine worship and grounds entry are free; optional prayers (kitō) and goshuin/amulets have separate fees.",
+      "sourceUrls": ["https://www.hikawa-jinjya.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153562,7 +153575,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Grounds 5:00–22:00 (please be considerate in residential area during early morning/night); shrine office (goshuin/prayers) 10:00–16:00 (hours may vary seasonally)",
     "relationships": {
       "parentDestinationId": "sagamihara-city",
       "nearbyDestinationIds": [
@@ -153648,16 +153661,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Sagamiko MORI MORI tickets page directs visitors to the operating calendar for date-tiered general admission (ordinary adult entry only; excludes Free Pass ride wristbands, camping, BBQ, and onsen).",
+      "sourceUrls": ["https://www.sagamiko-resort.jp/tickets/index.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153671,7 +153684,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 3
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Typical hours: weekdays 10:00–16:00, weekends/holidays 9:00–17:00 (last entry 30 min before closing); extended evenings during Illumillion season; generally closed Wed–Thu (varies by season—check official operating calendar)",
     "relationships": {
       "parentDestinationId": "sagamihara-city",
       "nearbyDestinationIds": [
@@ -153756,16 +153769,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: Official Yumemigasaki Zoological Park and Kawasaki City pages state admission is free (入園料無料).",
+      "sourceUrls": ["https://www.yumemizoo.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153779,7 +153793,7 @@
       "rainFriendly": 4,
       "walkingIntensity": 3
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–16:00 (open daily, no scheduled closing days)",
     "relationships": {
       "parentDestinationId": "kawasaki-city",
       "nearbyDestinationIds": [
@@ -153831,7 +153845,7 @@
       "lat": 35.6085228,
       "lng": 139.5614082
     },
-    "officialWebsite": "https://www.city.kawasaki.jp/",
+    "officialWebsite": "https://www.nature-kawasaki.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -153865,16 +153879,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: Official Kawasaki Municipal Science Museum information confirms exhibition gallery admission is free (入館無料); optional planetarium shows require a separate ticket (¥400 general adult).",
+      "sourceUrls": ["https://www.nature-kawasaki.jp/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153888,7 +153903,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30–17:00; closed Mondays (or next weekday if holiday), days after holidays (except Sat/Sun/holidays), and year-end/New Year holidays",
     "relationships": {
       "parentDestinationId": "kawasaki-city",
       "nearbyDestinationIds": [
@@ -153940,7 +153955,7 @@
       "lat": 35.53236111,
       "lng": 139.71066667
     },
-    "officialWebsite": "http://www.kawasaki-keiba.jp",
+    "officialWebsite": "https://www.kawasaki-keiba.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -153974,16 +153989,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Kawasaki Racecourse information lists ¥100 ordinary adult admission on live Kawasaki racing days and J-PLACE days, and free entry on South Kanto off-track betting days (reserved seating is separate).",
+      "sourceUrls": ["https://www.kawasaki-keiba.jp/access/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -153997,7 +154012,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Gates typically open around 10:00 on live racing and off-track betting days (exact hours vary by race calendar; check official schedule)",
     "relationships": {
       "parentDestinationId": "kawasaki-city",
       "nearbyDestinationIds": [
@@ -154083,16 +154098,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Concert hall admission varies by performance and ticket category (some free community events exist).",
+      "sourceUrls": ["https://www.kawasaki-sym-hall.jp/visit/access/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -154106,7 +154121,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Ticket center counter 10:00–19:00 (phone 10:00–18:00); hall hours vary by performance. Closed Dec 29–Jan 3 and irregular maintenance days",
     "relationships": {
       "parentDestinationId": "kawasaki-city",
       "nearbyDestinationIds": [
@@ -154158,7 +154173,7 @@
       "lat": 35.60611111,
       "lng": 139.50575
     },
-    "officialWebsite": "http://kawasaki-ac.jp",
+    "officialWebsite": "https://kawasaki-ac.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -154192,16 +154207,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Theater and cinema ticket prices vary by performance, screening, and program.",
+      "sourceUrls": ["https://kawasaki-ac.jp/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -154215,7 +154230,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Reception 9:00–19:30 (facility/screening hours vary by program); closed 2nd Monday (or next weekday if holiday) and Dec 29–Jan 3. Arterio Cinema generally dark on Mondays and final Sunday screening",
     "relationships": {
       "parentDestinationId": "kawasaki-city",
       "nearbyDestinationIds": [
@@ -154267,7 +154282,7 @@
       "lat": 35.58553611,
       "lng": 139.65269722
     },
-    "officialWebsite": "https://www.city.kawasaki.jp/",
+    "officialWebsite": "https://kawasaki-todoroki-park.co.jp/guide/track-and-field/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -154301,16 +154316,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Stadium admission depends on the match, event, and seating category.",
+      "sourceUrls": [
+        "https://kawasaki-todoroki-park.co.jp/guide/track-and-field/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -154324,7 +154341,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Hours vary by match/event and public facility booking schedule (check official Kawasaki Todoroki Park calendar)",
     "relationships": {
       "parentDestinationId": "kawasaki-city",
       "nearbyDestinationIds": [
@@ -154375,7 +154392,7 @@
       "lat": 35.6074577,
       "lng": 139.6053408
     },
-    "officialWebsite": "https://www.city.kawasaki.jp/",
+    "officialWebsite": "https://www.seseragikan.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -154409,16 +154426,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Historic canal promenade is an open public area with free walking access.",
+      "sourceUrls": ["https://www.seseragikan.com/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -154432,7 +154449,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Open 24 hours (outdoor canal promenade); Nikaryo Seseragikan visitor center operates on its own daytime schedule",
     "relationships": {
       "parentDestinationId": "kawasaki-city",
       "nearbyDestinationIds": [
@@ -154484,7 +154501,7 @@
       "lat": 35.84586111,
       "lng": 139.72627778
     },
-    "officialWebsite": "https://greencenter.1110city.com",
+    "officialWebsite": "https://greencenter.1110city.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -154518,16 +154535,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 310,
+        "max": 310
       },
-      "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "general_entry",
+      "basis": "Official Kawaguchi City Green Center guide lists 入園料 一般 310円 (high school ¥100 with ID, ages 4–junior high ¥100, ages 3 and under free; free for Kawaguchi residents 68+ and disability certificate holders with 1 caregiver).",
+      "sourceUrls": ["https://greencenter.1110city.com/info.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -154541,7 +154559,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Gated botanical park: 09:00–17:00 (last entry 16:00); closed Tuesdays (open on national holidays, closed next weekday) and Dec 25–Jan 4.",
     "relationships": {
       "parentDestinationId": "kawaguchi-city",
       "nearbyDestinationIds": [
@@ -154593,7 +154611,7 @@
       "lat": 35.82733333,
       "lng": 139.71991667
     },
-    "officialWebsite": "http://www.kawaguchi.science.museum/",
+    "officialWebsite": "https://www.kawaguchi.science.museum/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -154627,16 +154645,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 300,
+        "max": 300
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Kawaguchi Science Museum guide lists Science Exhibition Room (科学展示入場料) general adult (high school+) ¥300 (elementary/junior high ¥150, preschool free). Optional Planetarium is separate (adult ¥500; suspended Jan 5–Mar 19, 2027).",
+      "sourceUrls": ["https://www.kawaguchi.science.museum/about/guide.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -154650,7 +154669,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30–17:00 (last entry 16:30); closed Mondays (or next weekday if holiday), Dec 29–Jan 3, and maintenance/special inventory periods. Planetarium suspended Jan 5–Mar 19, 2027 for equipment renewal",
     "relationships": {
       "parentDestinationId": "kawaguchi-city",
       "nearbyDestinationIds": [
@@ -154702,7 +154721,7 @@
       "lat": 35.80097222,
       "lng": 139.71847222
     },
-    "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+    "officialWebsite": "https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -154736,16 +154755,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Mixed-use public plaza and commercial complex (Cupola Kawaguchi / 川口キュポラ) adjacent to Kawaguchi Station East Exit; entry to the complex and plaza is free with optional shopping, dining, and public facilities.",
+      "sourceUrls": [
+        "https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01140/010/cupola/index.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -154759,7 +154781,7 @@
       "rainFriendly": 6,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Varies by tenant (most retail shops 10:00–21:00; Italian Tomato Cafe Jr. Bakery 9:00–21:00; clinics, salons, and schools have separate schedules)",
     "relationships": {
       "parentDestinationId": "kawaguchi-city",
       "nearbyDestinationIds": [
@@ -154810,7 +154832,7 @@
       "lat": 35.79819444,
       "lng": 139.72269444
     },
-    "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+    "officialWebsite": "https://kawagutijinja.sakura.ne.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -154844,16 +154866,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Shinto shrine grounds with no admission fee listed on the official Kawaguchi Shrine website; prayers and amulets are optional paid offerings.",
+      "sourceUrls": ["https://kawagutijinja.sakura.ne.jp/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -154867,7 +154889,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Award office (juyosho) 9:00–12:00, 13:00–17:00; prayer reception 9:00–12:00, 13:00–16:00 (no prayers on Butsumetsu days except Sundays, and festival days)",
     "relationships": {
       "parentDestinationId": "kawaguchi-city",
       "nearbyDestinationIds": [
@@ -154918,7 +154940,7 @@
       "lat": 35.85030556,
       "lng": 139.74691667
     },
-    "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+    "officialWebsite": "https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -154952,16 +154974,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Prefectural historic site ruins (赤山城跡 / 赤山陣屋敷址) documented on the official Kawaguchi City Cultural Properties Center page; outdoor remains with no admission gate or entry fee listed.",
+      "sourceUrls": [
+        "https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/04010/040/42165.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -154975,7 +155000,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Outdoor historic site; no fixed gate hours listed on the official Cultural Properties Center page",
     "relationships": {
       "parentDestinationId": "kawaguchi-city",
       "nearbyDestinationIds": [
@@ -155027,7 +155052,7 @@
       "lat": 35.81744444,
       "lng": 139.72502778
     },
-    "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+    "officialWebsite": "https://www.kawaguchiauto.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -155061,16 +155086,20 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: General entry to Kawaguchi Auto Racecourse is free (special viewing seats and Royal Room are optional paid upgrades).",
+      "sourceUrls": [
+        "https://www.kawaguchiauto.jp/",
+        "https://www.kawaguchiauto.jp/facilities/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155084,7 +155113,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Varies by race schedule and day/night meetings; check official race calendar. Off-day payout window: weekdays 10:00–14:00 (excluding weekends/holidays)",
     "relationships": {
       "parentDestinationId": "kawaguchi-city",
       "nearbyDestinationIds": [
@@ -155104,6 +155133,7 @@
     "role": "poi",
     "importance": "standard",
     "placeType": "destination",
+    "recommendationEligible": false,
     "municipalityId": "Saitama:tokorozawa",
     "aliases": ["所沢航空発祥記念館"],
     "prefecture": "Saitama",
@@ -155136,7 +155166,7 @@
       "lat": 35.799037,
       "lng": 139.471806
     },
-    "officialWebsite": "https://tam-web.jsf.or.jp/",
+    "officialWebsite": "https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -155172,14 +155202,17 @@
     "admission": {
       "state": "unavailable",
       "provenance": "none",
-      "reasonCode": "source_missing",
+      "reasonCode": "temporarily_closed",
       "cost": {
         "kind": "unavailable",
-        "reason": "source_missing"
+        "reason": "temporarily_closed"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Saitama Prefecture press release (Oct 16, 2026) confirms Tokorozawa Aviation Museum is closed for large-scale renovation and scheduled to reopen on May 1, 2027. The former museum domain redirects to a maintenance page.",
+      "sourceUrls": [
+        "https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155193,7 +155226,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Temporarily closed for large-scale exhibition renovation; scheduled to reopen May 1, 2027 (hours to be announced)",
     "relationships": {
       "parentDestinationId": "tokorozawa-city",
       "nearbyDestinationIds": [
@@ -155244,7 +155277,7 @@
       "lat": 35.7971734,
       "lng": 139.5073314
     },
-    "officialWebsite": "https://tokorozawa-sakuratown.jp/",
+    "officialWebsite": "https://tokorozawa-sakuratown.com/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -155278,16 +155311,20 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Tokorozawa Sakura Town is an open cultural and commercial complex with free grounds entry; individual attractions such as Kadokawa Culture Museum require paid tickets.",
+      "sourceUrls": [
+        "https://tokorozawa-sakuratown.com/",
+        "https://tokorozawa-sakuratown.com/guide/hours.html",
+        "https://tokorozawa-sakuratown.com/access.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155301,7 +155338,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Varies by facility/tenant (e.g., Kadokawa Culture Museum 10:00–18:00, closed Tuesdays unless holiday; Musashino Reiwa Shrine 10:00–17:00 Apr–Sep / 10:00–16:30 Oct–Mar, later on weekends/holidays, closed Tuesdays unless holiday; Kadokawa Shokudo 11:00–17:00)",
     "relationships": {
       "parentDestinationId": "tokorozawa-city",
       "nearbyDestinationIds": [
@@ -155352,7 +155389,7 @@
       "lat": 35.76830556,
       "lng": 139.44219444
     },
-    "officialWebsite": "https://www.seibuen-yuuenchi.jp/",
+    "officialWebsite": "https://www.seibuen-amusement-park.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -155386,16 +155423,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 4900,
+        "max": 4900
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Seibuen Amusement Park ticket page lists the standard 1-Day Leisure Pass (1日レヂャー切符, entry + unlimited rides) for adults at ¥4,900 (junior/senior high ¥4,200, elementary ¥3,600, preschool ages 3+ ¥1,900). Select special experiences require separate tickets.",
+      "sourceUrls": ["https://www.seibuen-amusement-park.jp/ticket/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155409,7 +155447,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 3
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Varies by date and season (typically 10:00–17:00 or 10:00–18:00 in Dec 2026, with select Wednesday closures); check official calendar",
     "relationships": {
       "parentDestinationId": "tokorozawa-city",
       "nearbyDestinationIds": [
@@ -155493,16 +155531,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Shinto shrine grounds with no admission fee listed on the official Tokorozawa Shinmei Shrine website; prayers and amulets are optional paid offerings.",
+      "sourceUrls": [
+        "https://www.shinmeisha.or.jp/",
+        "https://www.shinmeisha.or.jp/access/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155516,7 +155557,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Office/reception hours 8:30–17:00 (as listed on official website)",
     "relationships": {
       "parentDestinationId": "tokorozawa-city",
       "nearbyDestinationIds": [
@@ -155601,16 +155642,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 300,
+        "max": 300
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official museum hours/fees page lists permanent exhibition general adult admission (常設展 一般) ¥300 (high school/university students ¥150; junior high and under and disability cardholders + 1 caregiver free; feature exhibitions ¥400 and special exhibitions ¥600 include permanent exhibition).",
+      "sourceUrls": [
+        "https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155624,7 +155668,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–16:30 (last admission 16:00); July 1–Aug 31: 9:00–17:00 (last admission 16:30). Closed Mondays (except national holidays, substitute holidays, Golden Week, and Saitama Citizens' Day Nov 14), Dec 29–Jan 1, and occasional temporary closures.",
     "relationships": {
       "parentDestinationId": "saitama-city",
       "nearbyDestinationIds": [
@@ -155675,7 +155719,7 @@
       "lat": 35.95134722,
       "lng": 139.71023889
     },
-    "officialWebsite": "https://www.city.saitama.jp/",
+    "officialWebsite": "https://www.city.saitama.lg.jp/004/006/003/003/p033549.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -155709,16 +155753,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Official VISIT SAITAMA CITY listing (https://visitsaitamacity.jp/spots/54) states 料金 無料 for park grounds; baseball field and tennis courts on Saitama City page are optional paid municipal facilities.",
+      "sourceUrls": [
+        "https://www.city.saitama.lg.jp/004/006/003/003/p033549.html",
+        "https://visitsaitamacity.jp/spots/54"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155732,7 +155779,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Park grounds accessible year-round with no regular closing days.",
     "relationships": {
       "parentDestinationId": "saitama-city",
       "nearbyDestinationIds": [
@@ -155783,7 +155830,7 @@
       "lat": 35.8622478,
       "lng": 139.7102545
     },
-    "officialWebsite": "https://www.city.saitama.jp/",
+    "officialWebsite": "https://visitsaitamacity.jp/spots/34",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -155817,16 +155864,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "open_area",
+      "basis": "Official VISIT SAITAMA CITY spot page states 開館時間 見学自由 / 料金 無料 (outdoor historic canal site with free viewing).",
+      "sourceUrls": ["https://visitsaitamacity.jp/spots/34"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155840,7 +155887,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Outdoor historic site freely viewable year-round. Nearby Suzuki Residence annex opens Sat–Sun 10:00–16:00.",
     "relationships": {
       "parentDestinationId": "saitama-city",
       "nearbyDestinationIds": [
@@ -155892,7 +155939,7 @@
       "lat": 35.87722222,
       "lng": 139.62188889
     },
-    "officialWebsite": "https://www.saf.or.jp/arthall/",
+    "officialWebsite": "https://visitsaitamacity.jp/spots/47",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -155926,16 +155973,16 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_product",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Performing arts theater with four dedicated halls; admission depends on individual scheduled performances. Note: saf.or.jp had an expired TLS certificate / timeout on 2026-12-20, so VISIT SAITAMA CITY official spot page is used as live HTTPS source.",
+      "sourceUrls": ["https://visitsaitamacity.jp/spots/47"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155949,7 +155996,7 @@
       "rainFriendly": 6,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–22:00 (ticket/performance schedules vary by event). Closed Dec 29–Jan 3 and temporary closure days.",
     "relationships": {
       "parentDestinationId": "saitama-city",
       "nearbyDestinationIds": [
@@ -156001,7 +156048,7 @@
       "lat": 36.06577778,
       "lng": 140.12980556
     },
-    "officialWebsite": "https://www.jaxa.jp/about/centers/tksc/",
+    "officialWebsite": "https://visit-tsukuba.jaxa.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -156035,16 +156082,21 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: Official JAXA Tsukuba Space Center reservation page (https://visit-tsukuba.jaxa.jp/reservation.html) explicitly lists 【無料】展示館・プラネットキューブ（企画展示・売店）・ロケット広場のご見学 (Space Dome, Planet Cube, and Rocket Square are free; optional guided tours are paid).",
+      "sourceUrls": [
+        "https://visit-tsukuba.jaxa.jp/",
+        "https://visit-tsukuba.jaxa.jp/reservation.html",
+        "https://visit-tsukuba.jaxa.jp/access.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -156058,7 +156110,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "10:00–17:00 (check the official opening calendar for irregular closures, facility inspections, and year-end/New Year holidays).",
     "relationships": {
       "parentDestinationId": "tsukuba-city",
       "nearbyDestinationIds": ["ibaraki-mount-tsukuba", "tsukuba-expo-center"]
@@ -156105,7 +156157,7 @@
       "lat": 36.08669444,
       "lng": 140.11061111
     },
-    "officialWebsite": "http://www.expocenter.or.jp/",
+    "officialWebsite": "https://www.expocenter.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -156139,16 +156191,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 600,
+        "max": 600
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official price list page lists exhibition-only adult (18+) general admission (入館券（展示場のみ） 一般 おとな) ¥600 (ages 4–17 ¥300; age 3 and under free; planetarium programs are optional extra).",
+      "sourceUrls": ["https://www.expocenter.or.jp/information/price_list/"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -156162,7 +156215,7 @@
       "rainFriendly": 7,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:50–17:00 (last entry 16:30); Dec weekdays (excl. Dec 25): 9:50–16:00 (last entry 15:30); Dec 28: 9:50–15:00 (last entry 14:30). Closed Mondays (or next weekday if holiday; Mon & Tue in Dec–Jan), Dec 29–Jan 3, and temporary closures.",
     "relationships": {
       "parentDestinationId": "tsukuba-city",
       "nearbyDestinationIds": [
@@ -156211,7 +156264,7 @@
       "lat": 36.55444444,
       "lng": 139.88583333
     },
-    "officialWebsite": "https://www.city.utsunomiya.tochigi.jp/citypromotion/kanko/meisho/jyiousi/1007275.html",
+    "officialWebsite": "https://www.utsunomiya-cvb.org/spot/detail_10010.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -156245,16 +156298,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "FREE_ENTRY: Official Utsunomiya Convention & Visitors Bureau page states 料金 無料 for park grounds, restored yagura structures, and Seimeikan. Note: previous city.utsunomiya.tochigi.jp URL failed TLS certificate check on 2026-12-20, replaced with live HTTPS CVB page.",
+      "sourceUrls": ["https://www.utsunomiya-cvb.org/spot/detail_10010.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -156268,7 +156322,7 @@
       "rainFriendly": 3,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Park grounds accessible year-round; restored historic yagura structures 9:00–19:00; exhibition facilities (Seimeikan) 9:00–17:00 (closed year-end/New Year holidays).",
     "relationships": {
       "parentDestinationId": "utsunomiya-city",
       "nearbyDestinationIds": [
@@ -156354,16 +156408,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official Hachimanyama Park site covers free open park grounds; optional Utsunomiya Tower observation deck and go-karts are separately priced.",
+      "sourceUrls": [
+        "https://hatimanyama.jp/",
+        "https://hatimanyama.jp/%e6%96%bd%e8%a8%ad%e8%a9%b3%e7%b4%b0/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -156377,7 +156434,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "Park grounds open year-round. Utsunomiya Tower: 9:00–16:30; Go-karts: 9:00–16:00 (closed Mondays, or next day if holiday, and Dec 29–Jan 3).",
     "relationships": {
       "parentDestinationId": "utsunomiya-city",
       "nearbyDestinationIds": [
@@ -156429,7 +156486,7 @@
       "lat": 36.559429,
       "lng": 139.8604446
     },
-    "officialWebsite": "http://www.muse.pref.tochigi.lg.jp/",
+    "officialWebsite": "https://www.muse.pref.tochigi.lg.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -156463,16 +156520,20 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_paid",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 260,
+        "max": 260
       },
       "scope": "general_entry",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "basis": "Official hours/fees page (https://www.muse.pref.tochigi.lg.jp/info/open.html) lists general adult admission (一般観覧料) ¥260 (high school/university students ¥120; junior high and under free; disability cardholders free; special exhibitions priced separately; free on 2nd Sat/Sun of June, June 15 Prefectural Day, and Nov 3).",
+      "sourceUrls": [
+        "https://www.muse.pref.tochigi.lg.jp/info/open.html",
+        "https://www.muse.pref.tochigi.lg.jp/info/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -156486,7 +156547,7 @@
       "rainFriendly": 8,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:30–17:00 (last entry 16:30). Closed Mondays (open if holiday), day after holidays (open if Sat/Sun), Dec 28–Jan 4, and temporary fumigation closures.",
     "relationships": {
       "parentDestinationId": "utsunomiya-city",
       "nearbyDestinationIds": [
@@ -156537,7 +156598,7 @@
       "lat": 35.49694444,
       "lng": 139.76333333
     },
-    "officialWebsite": "https://www.city.kawasaki.jp/",
+    "officialWebsite": "https://www.kawasakiport.or.jp/",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "seasonMetadata": {
@@ -156571,16 +156632,21 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "unavailable",
-      "provenance": "none",
-      "reasonCode": "source_missing",
+      "state": "verified_free",
+      "provenance": "verified_source",
       "cost": {
-        "kind": "unavailable",
-        "reason": "source_missing"
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
       },
-      "scope": "open_area",
-      "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-      "checkedAt": "2026-12-19",
+      "scope": "general_entry",
+      "basis": "FREE_ENTRY: Kawasaki Marien (Kawasaki Port Promotion Hall) provides free general admission to the 10F observatory and exhibition rooms; optional sports courts, gym, training room, BBQ, and meeting rooms are separately paid.",
+      "sourceUrls": [
+        "https://www.kawasakiport.or.jp/",
+        "https://www.kawasakiport.or.jp/about/index.html",
+        "https://www.kawasakiport.or.jp/outdoor/parking.html"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -156594,7 +156660,7 @@
       "rainFriendly": 2,
       "walkingIntensity": 2
     },
-    "openingHours": "See the official website for current opening hours and closure days.",
+    "openingHours": "9:00–21:00 (reception 8:45–20:00). Closed Dec 29–Jan 3.",
     "relationships": {
       "parentDestinationId": "kawasaki-city",
       "nearbyDestinationIds": [

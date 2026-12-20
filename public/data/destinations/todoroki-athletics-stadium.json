@@ -34,10 +34,10 @@
   ],
   "notes": "k. a. formerly the Kawasaki Todoroki Stadium, is a multi-purpose stadium located in Todoroki Ryokuchi in Kawasaki, Kanagawa Prefecture, Japan. It is currently used mostly for football matches and is the home stadium of Kawasaki Frontale.",
   "notesJa": "同じ川崎市中原区に本社を置き、川崎フロンターレのオフィシャルスポンサーでもある富士通が命名権を取得し、2024年2月1日から「Uvanceとどろきスタジアム by Fujitsu」（ユーバンス ～ バイ ふじつう、略称「U等々力」）の名称が使用されている（詳細は後述）。 施設は川崎市が所有し、2023年度から東急や富士通をはじめとする企業グループ「Todoroki Park and Link」が設立した特定目的会社（SPC）である川崎とどろきパーク株式会社が指定管理者として運営管理を行っている。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Todoroki Ryokuchi paid lots available on non-match days: East Lot (~155 spaces, 5:00–22:00, ¥240 first 60 min + ¥120/30 min; restricted on J.League match days), Civic Museum Lot (~297 spaces, 5:00–22:00, ¥300 first 60 min + ¥150/30 min), South Lot (~101 spaces, 24h, ¥300 first 60 min + ¥150/30 min). Public transit strongly recommended on match days",
+  "parkingJa": "等々力緑地内に有料駐車場あり（東駐車場 約155台 5:00～22:00 最初の60分240円・以降30分120円※Jリーグ開催時は関係者専用、市民ミュージアム前 約297台 5:00～22:00 最初の60分300円・以降30分150円、南駐車場 約101台 24時間 最初の60分300円・以降30分150円）。試合開催日は公共交通機関を強く推奨",
+  "openingHours": "Hours vary by match/event and public facility booking schedule (check official Kawasaki Todoroki Park calendar)",
+  "openingHoursJa": "利用・開場時間は試合・イベントおよび施設予約スケジュールにより異なる（川崎とどろきパーク公式要確認）",
   "content": {
     "en": {
       "name": "Todoroki Athletics Stadium",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "k. a. formerly the Kawasaki Todoroki Stadium, is a multi-purpose stadium located in Todoroki Ryokuchi in Kawasaki, Kanagawa Prefecture, Japan. It is currently used mostly for football matches and is the home stadium of Kawasaki Frontale.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Todoroki Ryokuchi paid lots available on non-match days: East Lot (~155 spaces, 5:00–22:00, ¥240 first 60 min + ¥120/30 min; restricted on J.League match days), Civic Museum Lot (~297 spaces, 5:00–22:00, ¥300 first 60 min + ¥150/30 min), South Lot (~101 spaces, 24h, ¥300 first 60 min + ¥150/30 min). Public transit strongly recommended on match days",
+      "openingHours": "Hours vary by match/event and public facility booking schedule (check official Kawasaki Todoroki Park calendar)"
     },
     "ja": {
       "name": "等々力陸上競技場",
@@ -61,12 +60,11 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "同じ川崎市中原区に本社を置き、川崎フロンターレのオフィシャルスポンサーでもある富士通が命名権を取得し、2024年2月1日から「Uvanceとどろきスタジアム by Fujitsu」（ユーバンス ～ バイ ふじつう、略称「U等々力」）の名称が使用されている（詳細は後述）。 施設は川崎市が所有し、2023年度から東急や富士通をはじめとする企業グループ「Todoroki Park and Link」が設立した特定目的会社（SPC）である川崎とどろきパーク株式会社が指定管理者として運営管理を行っている。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "等々力緑地内に有料駐車場あり（東駐車場 約155台 5:00～22:00 最初の60分240円・以降30分120円※Jリーグ開催時は関係者専用、市民ミュージアム前 約297台 5:00～22:00 最初の60分300円・以降30分150円、南駐車場 約101台 24時間 最初の60分300円・以降30分150円）。試合開催日は公共交通機関を強く推奨",
+      "openingHours": "利用・開場時間は試合・イベントおよび施設予約スケジュールにより異なる（川崎とどろきパーク公式要確認）"
     }
   },
-  "officialWebsite": "https://www.city.kawasaki.jp/",
+  "officialWebsite": "https://kawasaki-todoroki-park.co.jp/guide/track-and-field/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Todoroki_15031401.JPG/1280px-Todoroki_15031401.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Todoroki_15031401.JPG/1280px-Todoroki_15031401.JPG",
@@ -132,16 +130,18 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Stadium admission depends on the match, event, and seating category.",
+    "sourceUrls": [
+      "https://kawasaki-todoroki-park.co.jp/guide/track-and-field/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Todoroki Athletics Stadium in Kawasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +183,12 @@
         "url": "https://en.wikipedia.org/wiki/Uvance_Todoroki_Stadium_by_Fujitsu",
         "title": "English Wikipedia: Uvance Todoroki Stadium by Fujitsu",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://kawasaki-todoroki-park.co.jp/guide/track-and-field/",
+        "title": "Todoroki Athletics Stadium official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +255,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kawasaki.jp/",
-          "title": "Todoroki Athletics Stadium official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://kawasaki-todoroki-park.co.jp/guide/track-and-field/",
+          "title": "Todoroki Athletics Stadium official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +293,14 @@
           "title": "English Wikipedia: Uvance Todoroki Stadium by Fujitsu",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://kawasaki-todoroki-park.co.jp/guide/track-and-field/",
+          "title": "Todoroki Athletics Stadium official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +315,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://kawasaki-todoroki-park.co.jp/guide/track-and-field/"
   }
 }

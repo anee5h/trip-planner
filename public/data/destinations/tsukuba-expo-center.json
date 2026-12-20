@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsukuba Expo Center before planning a visit.",
   "notesJa": "つくばエキスポセンターの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Weekdays generally free for passenger cars; Sat/Sun/holidays & peak school-break seasons: ¥500 per entry for standard cars (cash only; ¥1,000 oversized; buses ¥1,000–¥2,000 with advance booking by 12:00 day prior).",
+  "parkingJa": "平日普通車は原則無料、土日祝・繁忙期は1回普通車500円（現金のみ、大型車1,000円）。バスは1,000円～2,000円（前日12:00までに要予約）。※2027年2月1日より運営・料金等変更予定あり。",
+  "openingHours": "9:50–17:00 (last entry 16:30); Dec weekdays (excl. Dec 25): 9:50–16:00 (last entry 15:30); Dec 28: 9:50–15:00 (last entry 14:30). Closed Mondays (or next weekday if holiday; Mon & Tue in Dec–Jan), Dec 29–Jan 3, and temporary closures.",
+  "openingHoursJa": "9:50～17:00（最終入館16:30）。12月平日（25日除く）は9:50～16:00（最終入館15:30）、12/28は9:50～15:00（最終入館14:30）。休館日：月曜（祝日の場合は翌平日、12・1月は月・火曜）、年末年始（2026/12/29～2027/1/3）、臨時休館あり。",
   "content": {
     "en": {
       "name": "Tsukuba Expo Center",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsukuba Expo Center before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Same-day tickets sold at the counter only (cash only, no advance individual sales; groups of 20+ arrange ahead).",
+      "parking": "Weekdays generally free for passenger cars; Sat/Sun/holidays & peak school-break seasons: ¥500 per entry for standard cars (cash only; ¥1,000 oversized; buses ¥1,000–¥2,000 with advance booking by 12:00 day prior).",
+      "openingHours": "9:50–17:00 (last entry 16:30); Dec weekdays (excl. Dec 25): 9:50–16:00 (last entry 15:30); Dec 28: 9:50–15:00 (last entry 14:30). Closed Mondays (or next weekday if holiday; Mon & Tue in Dec–Jan), Dec 29–Jan 3, and temporary closures."
     },
     "ja": {
       "name": "つくばエキスポセンター",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "つくばエキスポセンターの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人は当日券のみ窓口販売（現金のみ・事前販売なし）。20名以上の団体は要事前予約。",
+      "parking": "平日普通車は原則無料、土日祝・繁忙期は1回普通車500円（現金のみ、大型車1,000円）。バスは1,000円～2,000円（前日12:00までに要予約）。※2027年2月1日より運営・料金等変更予定あり。",
+      "openingHours": "9:50～17:00（最終入館16:30）。12月平日（25日除く）は9:50～16:00（最終入館15:30）、12/28は9:50～15:00（最終入館14:30）。休館日：月曜（祝日の場合は翌平日、12・1月は月・火曜）、年末年始（2026/12/29～2027/1/3）、臨時休館あり。"
     }
   },
-  "officialWebsite": "http://www.expocenter.or.jp/",
+  "officialWebsite": "https://www.expocenter.or.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Tsukuba_%289975806953%29.jpg/1280px-Tsukuba_%289975806953%29.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Tsukuba_%289975806953%29.jpg/1280px-Tsukuba_%289975806953%29.jpg",
@@ -132,16 +132,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 600,
+      "max": 600
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official price list page lists exhibition-only adult (18+) general admission (入館券（展示場のみ） 一般 おとな) ¥600 (ages 4–17 ¥300; age 3 and under free; planetarium programs are optional extra).",
+    "sourceUrls": ["https://www.expocenter.or.jp/information/price_list/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -160,9 +161,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Tsukuba Expo Center in Tsukuba City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -175,6 +176,24 @@
         "url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%81%8F%E3%81%B0%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%9D%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
         "title": "Japanese Wikipedia: つくばエキスポセンター",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.expocenter.or.jp/",
+        "title": "Tsukuba Expo Center official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.expocenter.or.jp/information/opening/",
+        "title": "Tsukuba Expo Center official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.expocenter.or.jp/information/price_list/",
+        "title": "Tsukuba Expo Center official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -223,9 +242,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.expocenter.or.jp/",
-          "title": "Tsukuba Expo Center official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.expocenter.or.jp/information/opening/",
+          "title": "Tsukuba Expo Center official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -249,6 +268,14 @@
           "title": "Japanese Wikipedia: つくばエキスポセンター",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.expocenter.or.jp/information/price_list/",
+          "title": "Tsukuba Expo Center official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -263,5 +290,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.expocenter.or.jp/information/opening/"
+  },
+  "reservation": "Same-day tickets sold at the counter only (cash only, no advance individual sales; groups of 20+ arrange ahead).",
+  "reservationJa": "個人は当日券のみ窓口販売（現金のみ・事前販売なし）。20名以上の団体は要事前予約。"
 }

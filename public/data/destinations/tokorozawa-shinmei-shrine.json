@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tokorozawa Shinmei Shrine before planning a visit.",
   "notesJa": "6月第1日曜日に人形供養祭が行われる。 登記上の宗教法人名称は神明社（しんめいしゃ）。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "On-site parking available inside the shrine grounds (enter via the large east torii gate; no separate external parking)",
+  "parkingJa": "境内に駐車場あり（社殿東側の大鳥居より進入。外部専用駐車場なし）",
+  "openingHours": "Office/reception hours 8:30–17:00 (as listed on official website)",
+  "openingHoursJa": "社務所受付時間：8:30～17:00（公式サイト記載）",
   "content": {
     "en": {
       "name": "Tokorozawa Shinmei Shrine",
@@ -47,9 +47,8 @@
         "Check the official website for seasonal events"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tokorozawa Shinmei Shrine before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "On-site parking available inside the shrine grounds (enter via the large east torii gate; no separate external parking)",
+      "openingHours": "Office/reception hours 8:30–17:00 (as listed on official website)"
     },
     "ja": {
       "name": "所澤神明社",
@@ -60,9 +59,8 @@
         "公式サイトで季節の行事を確認"
       ],
       "notes": "6月第1日曜日に人形供養祭が行われる。 登記上の宗教法人名称は神明社（しんめいしゃ）。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "境内に駐車場あり（社殿東側の大鳥居より進入。外部専用駐車場なし）",
+      "openingHours": "社務所受付時間：8:30～17:00（公式サイト記載）"
     }
   },
   "officialWebsite": "https://www.shinmeisha.or.jp/",
@@ -131,16 +129,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Shinto shrine grounds with no admission fee listed on the official Tokorozawa Shinmei Shrine website; prayers and amulets are optional paid offerings.",
+    "sourceUrls": [
+      "https://www.shinmeisha.or.jp/",
+      "https://www.shinmeisha.or.jp/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -160,9 +161,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Tokorozawa Shinmei Shrine in Tokorozawa City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -181,6 +182,12 @@
         "url": "https://en.wikipedia.org/wiki/Tokorozawa_Shinmei_Shrine",
         "title": "English Wikipedia: Tokorozawa Shinmei Shrine",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.shinmeisha.or.jp/access/",
+        "title": "Tokorozawa Shinmei Shrine official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -248,8 +255,8 @@
         {
           "type": "official",
           "url": "https://www.shinmeisha.or.jp/",
-          "title": "Tokorozawa Shinmei Shrine official information",
-          "accessedAt": "2026-12-19"
+          "title": "Tokorozawa Shinmei Shrine official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -285,6 +292,20 @@
           "title": "English Wikipedia: Tokorozawa Shinmei Shrine",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.shinmeisha.or.jp/",
+          "title": "Tokorozawa Shinmei Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.shinmeisha.or.jp/access/",
+          "title": "Tokorozawa Shinmei Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -299,5 +320,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.shinmeisha.or.jp/"
   }
 }

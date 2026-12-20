@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Utsunomiya Castle Ruins Park before planning a visit.",
   "notesJa": "管轄は宇都宮市 都市計画部 公園緑地課。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking available (9 spaces on site; overflow at adjacent Utsunomiya City Hall parking).",
+  "parkingJa": "無料駐車場あり（9台。満車時は隣接の宇都宮市役所駐車場も利用可能）。",
+  "openingHours": "Park grounds accessible year-round; restored historic yagura structures 9:00–19:00; exhibition facilities (Seimeikan) 9:00–17:00 (closed year-end/New Year holidays).",
+  "openingHoursJa": "園内広場は常時開放。歴史建築物（櫓等）は9:00～19:00、展示施設は9:00～17:00（年末年始を除く無休）。",
   "content": {
     "en": {
       "name": "Utsunomiya Castle Ruins Park",
@@ -47,9 +47,8 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Utsunomiya Castle Ruins Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Free parking available (9 spaces on site; overflow at adjacent Utsunomiya City Hall parking).",
+      "openingHours": "Park grounds accessible year-round; restored historic yagura structures 9:00–19:00; exhibition facilities (Seimeikan) 9:00–17:00 (closed year-end/New Year holidays)."
     },
     "ja": {
       "name": "宇都宮城址公園",
@@ -60,12 +59,11 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "管轄は宇都宮市 都市計画部 公園緑地課。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "無料駐車場あり（9台。満車時は隣接の宇都宮市役所駐車場も利用可能）。",
+      "openingHours": "園内広場は常時開放。歴史建築物（櫓等）は9:00～19:00、展示施設は9:00～17:00（年末年始を除く無休）。"
     }
   },
-  "officialWebsite": "https://www.city.utsunomiya.tochigi.jp/citypromotion/kanko/meisho/jyiousi/1007275.html",
+  "officialWebsite": "https://www.utsunomiya-cvb.org/spot/detail_10010.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Utsunomiya_castle_ruins_Park_Panorama_2.jpg/1280px-Utsunomiya_castle_ruins_Park_Panorama_2.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Utsunomiya_castle_ruins_Park_Panorama_2.jpg/1280px-Utsunomiya_castle_ruins_Park_Panorama_2.jpg",
@@ -131,16 +129,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "FREE_ENTRY: Official Utsunomiya Convention & Visitors Bureau page states 料金 無料 for park grounds, restored yagura structures, and Seimeikan. Note: previous city.utsunomiya.tochigi.jp URL failed TLS certificate check on 2026-12-20, replaced with live HTTPS CVB page.",
+    "sourceUrls": ["https://www.utsunomiya-cvb.org/spot/detail_10010.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Utsunomiya Castle Ruins Park in Utsunomiya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -176,6 +175,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92",
         "title": "Japanese Wikipedia: 宇都宮城址公園",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.utsunomiya-cvb.org/spot/detail_10010.html",
+        "title": "Utsunomiya Castle Ruins Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -224,9 +229,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.utsunomiya.tochigi.jp/citypromotion/kanko/meisho/jyiousi/1007275.html",
-          "title": "Utsunomiya Castle Ruins Park official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10010.html",
+          "title": "Utsunomiya Castle Ruins Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +255,14 @@
           "title": "Japanese Wikipedia: 宇都宮城址公園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10010.html",
+          "title": "Utsunomiya Castle Ruins Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +277,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.utsunomiya-cvb.org/spot/detail_10010.html"
   }
 }

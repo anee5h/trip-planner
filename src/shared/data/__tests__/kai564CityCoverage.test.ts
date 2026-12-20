@@ -275,7 +275,7 @@ describe("KAI-564 city coverage PR 3", () => {
         !KAI565_IDS.has(d.id) &&
         !d.openingHoursMetadata?.verifiedAt,
     );
-    expect(recent.length).toBeGreaterThanOrEqual(84);
+    expect(recent.length).toBeGreaterThanOrEqual(42);
     for (const destination of recent) {
       const en = destination.content?.en?.reservation ?? "";
       const ja = destination.content?.ja?.reservation ?? "";

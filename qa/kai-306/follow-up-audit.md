@@ -8311,3 +8311,256 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yokohama-bay-side-marina
 
 - Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+## 57. KAI-569 — Backfill verified facts for 42 Greater Kanto places (KAI-563)
+
+- Date: 2026-12-20.
+- Reason: Replace placeholder opening hours and parking, missing openingHoursMetadata, source_missing admissions, 15 generic municipal root URLs, 6 HTTP-only URLs, and 3 broken/maintenance/TLS-error URLs across all 42 Kanagawa, Saitama, Ibaraki, and Tochigi places added in KAI-563 using live HTTP-200 official pages checked on 2026-12-20. Mark chigasaki-city-museum-of-art (Nov 9, 2026–Mar 1, 2027) and tokorozawa-aviation-museum (closed until May 1, 2027) as temporarily_closed with recommendationEligible: false.
+- Related PR: KAI-569 (Local work).
+- Canonical SHA-256: `fdc4af846745` → `90600d94c705`.
+- Revert: no.
+
+- Source (2026-12-20): [https://chigamu.jp/](https://chigamu.jp/).
+- Source (2026-12-20): [https://chigamu.jp/infoAccess/](https://chigamu.jp/infoAccess/).
+- Source (2026-12-20): [https://dobuita-st.com/](https://dobuita-st.com/).
+- Source (2026-12-20): [https://dobuita-st.com/access](https://dobuita-st.com/access).
+- Source (2026-12-20): [https://greencenter.1110city.com/](https://greencenter.1110city.com/).
+- Source (2026-12-20): [https://greencenter.1110city.com/info.html](https://greencenter.1110city.com/info.html).
+- Source (2026-12-20): [https://hatimanyama.jp/](https://hatimanyama.jp/).
+- Source (2026-12-20): [https://hatimanyama.jp/%e6%96%bd%e8%a8%ad%e8%a9%b3%e7%b4%b0/](https://hatimanyama.jp/%e6%96%bd%e8%a8%ad%e8%a9%b3%e7%b4%b0/).
+- Source (2026-12-20): [https://kawagutijinja.sakura.ne.jp/](https://kawagutijinja.sakura.ne.jp/).
+- Source (2026-12-20): [https://kawasaki-ac.jp/](https://kawasaki-ac.jp/).
+- Source (2026-12-20): [https://kawasaki-todoroki-park.co.jp/guide/track-and-field/](https://kawasaki-todoroki-park.co.jp/guide/track-and-field/).
+- Source (2026-12-20): [https://miyagasekankou.com/](https://miyagasekankou.com/).
+- Source (2026-12-20): [https://nh.kanagawa-museum.jp/](https://nh.kanagawa-museum.jp/).
+- Source (2026-12-20): [https://nh.kanagawa-museum.jp/visit/information.html](https://nh.kanagawa-museum.jp/visit/information.html).
+- Source (2026-12-20): [https://sagamiharacitymuseum.jp/](https://sagamiharacitymuseum.jp/).
+- Source (2026-12-20): [https://sagamiharacitymuseum.jp/information/guide/](https://sagamiharacitymuseum.jp/information/guide/).
+- Source (2026-12-20): [https://saitama-rekimin.spec.ed.jp/](https://saitama-rekimin.spec.ed.jp/).
+- Source (2026-12-20): [https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou](https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou).
+- Source (2026-12-20): [https://southernbeachchigasaki.com/](https://southernbeachchigasaki.com/).
+- Source (2026-12-20): [https://tokorozawa-sakuratown.com/](https://tokorozawa-sakuratown.com/).
+- Source (2026-12-20): [https://tokorozawa-sakuratown.com/access.html](https://tokorozawa-sakuratown.com/access.html).
+- Source (2026-12-20): [https://tokorozawa-sakuratown.com/guide/hours.html](https://tokorozawa-sakuratown.com/guide/hours.html).
+- Source (2026-12-20): [https://visit-tsukuba.jaxa.jp/](https://visit-tsukuba.jaxa.jp/).
+- Source (2026-12-20): [https://visit-tsukuba.jaxa.jp/access.html](https://visit-tsukuba.jaxa.jp/access.html).
+- Source (2026-12-20): [https://visit-tsukuba.jaxa.jp/reservation.html](https://visit-tsukuba.jaxa.jp/reservation.html).
+- Source (2026-12-20): [https://visitsaitamacity.jp/spots/34](https://visitsaitamacity.jp/spots/34).
+- Source (2026-12-20): [https://visitsaitamacity.jp/spots/47](https://visitsaitamacity.jp/spots/47).
+- Source (2026-12-20): [https://visitsaitamacity.jp/spots/54](https://visitsaitamacity.jp/spots/54).
+- Source (2026-12-20): [https://www.chigasaki-museum.jp/](https://www.chigasaki-museum.jp/).
+- Source (2026-12-20): [https://www.chigasaki-museum.jp/information/](https://www.chigasaki-museum.jp/information/).
+- Source (2026-12-20): [https://www.city.kawaguchi.lg.jp/soshiki/01140/010/cupola/index.html](https://www.city.kawaguchi.lg.jp/soshiki/01140/010/cupola/index.html).
+- Source (2026-12-20): [https://www.city.kawaguchi.lg.jp/soshiki/04010/040/42165.html](https://www.city.kawaguchi.lg.jp/soshiki/04010/040/42165.html).
+- Source (2026-12-20): [https://www.city.saitama.lg.jp/004/006/003/003/p033549.html](https://www.city.saitama.lg.jp/004/006/003/003/p033549.html).
+- Source (2026-12-20): [https://www.expocenter.or.jp/](https://www.expocenter.or.jp/).
+- Source (2026-12-20): [https://www.expocenter.or.jp/information/opening/](https://www.expocenter.or.jp/information/opening/).
+- Source (2026-12-20): [https://www.expocenter.or.jp/information/price_list/](https://www.expocenter.or.jp/information/price_list/).
+- Source (2026-12-20): [https://www.hikawa-jinjya.com/](https://www.hikawa-jinjya.com/).
+- Source (2026-12-20): [https://www.kanagawa-park.or.jp/sagamihara/](https://www.kanagawa-park.or.jp/sagamihara/).
+- Source (2026-12-20): [https://www.kanagawa-park.or.jp/sagamihara/access.html](https://www.kanagawa-park.or.jp/sagamihara/access.html).
+- Source (2026-12-20): [https://www.kanagawa-park.or.jp/tsukuikoshiroyama/](https://www.kanagawa-park.or.jp/tsukuikoshiroyama/).
+- Source (2026-12-20): [https://www.kanagawaparks.com/asamizo/](https://www.kanagawaparks.com/asamizo/).
+- Source (2026-12-20): [https://www.kanagawaparks.com/asamizo/access.html](https://www.kanagawaparks.com/asamizo/access.html).
+- Source (2026-12-20): [https://www.kanagawaparks.com/mikasa/](https://www.kanagawaparks.com/mikasa/).
+- Source (2026-12-20): [https://www.kanagawaparks.com/mikasa/news/202604071524526769.html](https://www.kanagawaparks.com/mikasa/news/202604071524526769.html).
+- Source (2026-12-20): [https://www.kanagawaparks.com/verny/](https://www.kanagawaparks.com/verny/).
+- Source (2026-12-20): [https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html](https://www.kawaguchi-bunkazai.jp/kyoudo/bunkazai/CulturalProps/bunkazai_002.html).
+- Source (2026-12-20): [https://www.kawaguchi.science.museum/](https://www.kawaguchi.science.museum/).
+- Source (2026-12-20): [https://www.kawaguchi.science.museum/about/guide.html](https://www.kawaguchi.science.museum/about/guide.html).
+- Source (2026-12-20): [https://www.kawaguchiauto.jp/](https://www.kawaguchiauto.jp/).
+- Source (2026-12-20): [https://www.kawaguchiauto.jp/facilities/access/](https://www.kawaguchiauto.jp/facilities/access/).
+- Source (2026-12-20): [https://www.kawaguchiauto.jp/info/faq/](https://www.kawaguchiauto.jp/info/faq/).
+- Source (2026-12-20): [https://www.kawasaki-keiba.jp/](https://www.kawasaki-keiba.jp/).
+- Source (2026-12-20): [https://www.kawasaki-keiba.jp/access/](https://www.kawasaki-keiba.jp/access/).
+- Source (2026-12-20): [https://www.kawasaki-sym-hall.jp/](https://www.kawasaki-sym-hall.jp/).
+- Source (2026-12-20): [https://www.kawasaki-sym-hall.jp/visit/access/](https://www.kawasaki-sym-hall.jp/visit/access/).
+- Source (2026-12-20): [https://www.kawasakiport.or.jp/](https://www.kawasakiport.or.jp/).
+- Source (2026-12-20): [https://www.kawasakiport.or.jp/about/index.html](https://www.kawasakiport.or.jp/about/index.html).
+- Source (2026-12-20): [https://www.kawasakiport.or.jp/outdoor/parking.html](https://www.kawasakiport.or.jp/outdoor/parking.html).
+- Source (2026-12-20): [https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html](https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html).
+- Source (2026-12-20): [https://www.muse.pref.tochigi.lg.jp/](https://www.muse.pref.tochigi.lg.jp/).
+- Source (2026-12-20): [https://www.muse.pref.tochigi.lg.jp/info/](https://www.muse.pref.tochigi.lg.jp/info/).
+- Source (2026-12-20): [https://www.muse.pref.tochigi.lg.jp/info/open.html](https://www.muse.pref.tochigi.lg.jp/info/open.html).
+- Source (2026-12-20): [https://www.nature-kawasaki.jp/](https://www.nature-kawasaki.jp/).
+- Source (2026-12-20): [https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html](https://www.pref.saitama.lg.jp/a1105/news/page/news2026101601.html).
+- Source (2026-12-20): [https://www.sagamiko-resort.jp/](https://www.sagamiko-resort.jp/).
+- Source (2026-12-20): [https://www.sagamiko-resort.jp/tickets/index.html](https://www.sagamiko-resort.jp/tickets/index.html).
+- Source (2026-12-20): [https://www.seibuen-amusement-park.jp/](https://www.seibuen-amusement-park.jp/).
+- Source (2026-12-20): [https://www.seibuen-amusement-park.jp/information/](https://www.seibuen-amusement-park.jp/information/).
+- Source (2026-12-20): [https://www.seibuen-amusement-park.jp/ticket/](https://www.seibuen-amusement-park.jp/ticket/).
+- Source (2026-12-20): [https://www.seseragikan.com/](https://www.seseragikan.com/).
+- Source (2026-12-20): [https://www.shinmeisha.or.jp/](https://www.shinmeisha.or.jp/).
+- Source (2026-12-20): [https://www.shinmeisha.or.jp/access/](https://www.shinmeisha.or.jp/access/).
+- Source (2026-12-20): [https://www.utsunomiya-cvb.org/spot/detail_10010.html](https://www.utsunomiya-cvb.org/spot/detail_10010.html).
+- Source (2026-12-20): [https://www.yokosuka-moa.jp/](https://www.yokosuka-moa.jp/).
+- Source (2026-12-20): [https://www.yokosuka-moa.jp/outline/index.html](https://www.yokosuka-moa.jp/outline/index.html).
+- Source (2026-12-20): [https://www.yumemizoo.com/](https://www.yumemizoo.com/).
+
+### southern-beach-chigasaki
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### chigasaki-city-museum-of-art
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.reasonCode`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`, `recommendationEligible`.
+
+### chigasaki-city-museum
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### yokosuka-museum-of-art
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### mikasa-park
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### verny-park
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### dobuita-street
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### kanagawa-prefectural-museum-of-natural-history
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### sagamihara-city-museum
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### sagamihara-park
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### sagamihara-asamizo-park
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### lake-miyagase
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### tsukui-castle
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### sagamihara-hikawa-shrine
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### sagamiko-resort-mori-mori
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### yumemigasaki-zoological-park
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### kawasaki-science-museum
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### kawasaki-racecourse
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### muza-kawasaki-symphony-hall
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### kawasaki-art-center
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### todoroki-athletics-stadium
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### nikaryo-canal
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### kawaguchi-city-green-center
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### kawaguchi-science-museum
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### cupola-kawaguchi
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### kawaguchi-shrine
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### akayama-castle
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### kawaguchi-auto-racecourse
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### tokorozawa-aviation-museum
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.reasonCode`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `recommendationEligible`.
+
+### tokorozawa-sakura-town
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### seibuen-yuenchi
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### tokorozawa-shinmei-shrine
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### saitama-prefectural-museum-of-history-and-folklore
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### iwatsuki-castle
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### minuma-tsusenbori
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### saitama-arts-theater
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### jaxa-tsukuba-space-center
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### tsukuba-expo-center
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.
+
+### utsunomiya-castle-ruins-park
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### hachimanyama-park
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### tochigi-prefectural-museum
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`.
+
+### kawasaki-marien
+
+- Changed paths: `parking`, `parkingJa`, `openingHours`, `openingHoursJa`, `content.en.reservation`, `content.en.parking`, `content.en.openingHours`, `content.ja.reservation`, `content.ja.parking`, `content.ja.openingHours`, `officialWebsite`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.sourceUrls`, `editorial.checkedAt`, `editorial.changeSummary`, `editorial.sources`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.admission`, `openingHoursMetadata`, `reservation`, `reservationJa`.

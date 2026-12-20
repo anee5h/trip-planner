@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Saitama Arts Theater before planning a visit.",
   "notesJa": "彩の国さいたま芸術劇場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking available (approx. 150 spaces; first 1 hour free, ¥310 per hour thereafter per VISIT SAITAMA CITY).",
+  "parkingJa": "有料駐車場あり（150台、1時間以内無料・以降1時間310円）。",
+  "openingHours": "9:00–22:00 (ticket/performance schedules vary by event). Closed Dec 29–Jan 3 and temporary closure days.",
+  "openingHoursJa": "9:00～22:00（公演・窓口時間は催事により異なる）。休館日：12/29～1/3、臨時休館日。",
   "content": {
     "en": {
       "name": "Saitama Arts Theater",
@@ -48,9 +48,9 @@
         "Check the official website for current programs"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Saitama Arts Theater before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Performance tickets depend on each event; check listings before visiting.",
+      "parking": "Paid parking available (approx. 150 spaces; first 1 hour free, ¥310 per hour thereafter per VISIT SAITAMA CITY).",
+      "openingHours": "9:00–22:00 (ticket/performance schedules vary by event). Closed Dec 29–Jan 3 and temporary closure days."
     },
     "ja": {
       "name": "彩の国さいたま芸術劇場",
@@ -61,12 +61,12 @@
         "公式サイトで最新プログラムを確認"
       ],
       "notes": "彩の国さいたま芸術劇場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "公演鑑賞は各公演のチケット購入が必要（公演スケジュールにより異なる）。",
+      "parking": "有料駐車場あり（150台、1時間以内無料・以降1時間310円）。",
+      "openingHours": "9:00～22:00（公演・窓口時間は催事により異なる）。休館日：12/29～1/3、臨時休館日。"
     }
   },
-  "officialWebsite": "https://www.saf.or.jp/arthall/",
+  "officialWebsite": "https://visitsaitamacity.jp/spots/47",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg/1280px-Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg/1280px-Japanese_Sai-no-Kuni_Saitama_Arts_Theater.jpg",
@@ -132,16 +132,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Performing arts theater with four dedicated halls; admission depends on individual scheduled performances. Note: saf.or.jp had an expired TLS certificate / timeout on 2026-12-20, so VISIT SAITAMA CITY official spot page is used as live HTTPS source.",
+    "sourceUrls": ["https://visitsaitamacity.jp/spots/47"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Saitama Arts Theater in Saitama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +177,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E3%81%AE%E5%9B%BD%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
         "title": "Japanese Wikipedia: 彩の国さいたま芸術劇場",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://visitsaitamacity.jp/spots/47",
+        "title": "Saitama Arts Theater official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +231,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.saf.or.jp/arthall/",
-          "title": "Saitama Arts Theater official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://visitsaitamacity.jp/spots/47",
+          "title": "Saitama Arts Theater official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +257,14 @@
           "title": "Japanese Wikipedia: 彩の国さいたま芸術劇場",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://visitsaitamacity.jp/spots/47",
+          "title": "Saitama Arts Theater official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +279,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://visitsaitamacity.jp/spots/47"
+  },
+  "reservation": "Performance tickets depend on each event; check listings before visiting.",
+  "reservationJa": "公演鑑賞は各公演のチケット購入が必要（公演スケジュールにより異なる）。"
 }

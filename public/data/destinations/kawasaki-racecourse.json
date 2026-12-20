@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawasaki Racecourse before planning a visit.",
   "notesJa": "浦和競馬場（埼玉県さいたま市）、船橋競馬場（千葉県船橋市）、大井競馬場（東京都品川区）と共に南関東公営競馬を構成する。 本項では、併設されている中央競馬の場外勝馬投票券発売所であるJ-PLACE川崎（ジェイプレイスかわさき）、およびショッピングセンターのマーケットスクエア川崎イースト（マーケットスクエアかわさきイースト）についても記述する。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking available (~700 spaces, height limit 3.8m; opens 1 hour before gates): ¥1,000 per entry on Kawasaki racing days and J-PLACE days, ¥2,000 during New Year meeting, free on South Kanto off-track betting days",
+  "parkingJa": "駐車場あり（約700台・車高3.8mまで、開門1時間前より利用可）。川崎競馬開催日・J-PLACE営業日：1回1,000円、正月開催時：1回2,000円、南関東場外発売日：無料",
+  "openingHours": "Gates typically open around 10:00 on live racing and off-track betting days (exact hours vary by race calendar; check official schedule)",
+  "openingHoursJa": "開門時間は開催日・場外発売日により異なる（通常の開催日は10:00開門が多い、公式開催カレンダー要確認）",
   "content": {
     "en": {
       "name": "Kawasaki Racecourse",
@@ -48,9 +48,8 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kawasaki Racecourse before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Paid parking available (~700 spaces, height limit 3.8m; opens 1 hour before gates): ¥1,000 per entry on Kawasaki racing days and J-PLACE days, ¥2,000 during New Year meeting, free on South Kanto off-track betting days",
+      "openingHours": "Gates typically open around 10:00 on live racing and off-track betting days (exact hours vary by race calendar; check official schedule)"
     },
     "ja": {
       "name": "川崎競馬場",
@@ -61,12 +60,11 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "浦和競馬場（埼玉県さいたま市）、船橋競馬場（千葉県船橋市）、大井競馬場（東京都品川区）と共に南関東公営競馬を構成する。 本項では、併設されている中央競馬の場外勝馬投票券発売所であるJ-PLACE川崎（ジェイプレイスかわさき）、およびショッピングセンターのマーケットスクエア川崎イースト（マーケットスクエアかわさきイースト）についても記述する。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "駐車場あり（約700台・車高3.8mまで、開門1時間前より利用可）。川崎競馬開催日・J-PLACE営業日：1回1,000円、正月開催時：1回2,000円、南関東場外発売日：無料",
+      "openingHours": "開門時間は開催日・場外発売日により異なる（通常の開催日は10:00開門が多い、公式開催カレンダー要確認）"
     }
   },
-  "officialWebsite": "http://www.kawasaki-keiba.jp",
+  "officialWebsite": "https://www.kawasaki-keiba.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kawasaki_Racecourse.JPG/1280px-Kawasaki_Racecourse.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kawasaki_Racecourse.JPG/1280px-Kawasaki_Racecourse.JPG",
@@ -132,16 +130,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Official Kawasaki Racecourse information lists ¥100 ordinary adult admission on live Kawasaki racing days and J-PLACE days, and free entry on South Kanto off-track betting days (reserved seating is separate).",
+    "sourceUrls": ["https://www.kawasaki-keiba.jp/access/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Kawasaki Racecourse in Kawasaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +181,18 @@
         "url": "https://en.wikipedia.org/wiki/Kawasaki_Racecourse",
         "title": "English Wikipedia: Kawasaki Racecourse",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kawasaki-keiba.jp/",
+        "title": "Kawasaki Racecourse official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kawasaki-keiba.jp/access/",
+        "title": "Kawasaki Racecourse official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +259,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.kawasaki-keiba.jp",
-          "title": "Kawasaki Racecourse official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.kawasaki-keiba.jp/access/",
+          "title": "Kawasaki Racecourse official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +297,14 @@
           "title": "English Wikipedia: Kawasaki Racecourse",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kawasaki-keiba.jp/access/",
+          "title": "Kawasaki Racecourse official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +319,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kawasaki-keiba.jp/access/"
   }
 }

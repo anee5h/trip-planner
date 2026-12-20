@@ -34,10 +34,8 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Cupola Kawaguchi before planning a visit.",
   "notesJa": "キュポ・ラの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "openingHours": "Varies by tenant (most retail shops 10:00–21:00; Italian Tomato Cafe Jr. Bakery 9:00–21:00; clinics, salons, and schools have separate schedules)",
+  "openingHoursJa": "店舗により異なる（主な物販店舗は10:00～21:00、イタリアン・トマトカフェジュニアベーカリーは9:00～21:00、美容室・クリニック・教室等は個別設定）",
   "content": {
     "en": {
       "name": "Cupola Kawaguchi",
@@ -48,9 +46,7 @@
         "Check the official website for current programs"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Cupola Kawaguchi before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "openingHours": "Varies by tenant (most retail shops 10:00–21:00; Italian Tomato Cafe Jr. Bakery 9:00–21:00; clinics, salons, and schools have separate schedules)"
     },
     "ja": {
       "name": "キュポ・ラ",
@@ -61,12 +57,10 @@
         "公式サイトで最新プログラムを確認"
       ],
       "notes": "キュポ・ラの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "openingHours": "店舗により異なる（主な物販店舗は10:00～21:00、イタリアン・トマトカフェジュニアベーカリーは9:00～21:00、美容室・クリニック・教室等は個別設定）"
     }
   },
-  "officialWebsite": "https://www.city.kawaguchi.lg.jp/",
+  "officialWebsite": "https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Cupola_Kawaguchi_ac.jpg/1280px-Cupola_Kawaguchi_ac.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Cupola_Kawaguchi_ac.jpg/1280px-Cupola_Kawaguchi_ac.jpg",
@@ -132,16 +126,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "open_area",
+    "basis": "Mixed-use public plaza and commercial complex (Cupola Kawaguchi / 川口キュポラ) adjacent to Kawaguchi Station East Exit; entry to the complex and plaza is free with optional shopping, dining, and public facilities.",
+    "sourceUrls": [
+      "https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html",
+      "https://www.city.kawaguchi.lg.jp/soshiki/01140/010/cupola/index.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +159,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-563: added Cupola Kawaguchi in Kawaguchi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-569: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +174,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A5%E3%83%9D%E3%83%BB%E3%83%A9",
         "title": "Japanese Wikipedia: キュポ・ラ",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html",
+        "title": "Cupola Kawaguchi official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.kawaguchi.lg.jp/soshiki/01140/010/cupola/index.html",
+        "title": "Cupola Kawaguchi official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +234,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kawaguchi.lg.jp/",
-          "title": "Cupola Kawaguchi official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html",
+          "title": "Cupola Kawaguchi official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +260,20 @@
           "title": "Japanese Wikipedia: キュポ・ラ",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html",
+          "title": "Cupola Kawaguchi official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.kawaguchi.lg.jp/soshiki/01140/010/cupola/index.html",
+          "title": "Cupola Kawaguchi official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +288,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html"
   }
 }
