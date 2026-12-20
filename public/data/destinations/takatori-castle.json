@@ -154,8 +154,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents the open Takatori Castle ruins/park/site, not one admission-controlled keep or museum; separate towers, museums, events, and transport are excluded.",
-    "sourceUrls": ["https://sightseeing2.takatori.info/takatorijyou-d/"],
-    "checkedAt": "2026-12-20",
+    "sourceUrls": ["https://sightseeing.takatori.info/"],
+    "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

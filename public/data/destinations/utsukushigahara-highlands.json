@@ -59,8 +59,8 @@
     },
     "scope": "open_area",
     "basis": "Official Utsukushigahara tourism source covers the open highland area; visitor-centre and facility services are separate products, with no mandatory highland admission identified.",
-    "sourceUrls": ["https://visitmatsumoto.com/spot/detail_1034.html"],
-    "checkedAt": "2026-12-20",
+    "sourceUrls": ["https://www.utsukushi2034.jp/"],
+    "checkedAt": "2026-09-09",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},
@@ -116,26 +116,26 @@
     "fieldSources": {
       "name": [
         {
-          "type": "tourism_board",
-          "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-          "title": "Utsukushigahara Highlands — visitmatsumoto.com",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "https://www.utsukushi2034.jp/",
+          "title": "Utsukushigahara Tourism Association",
+          "accessedAt": "2026-08-31"
         }
       ],
       "description": [
         {
-          "type": "tourism_board",
-          "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-          "title": "Utsukushigahara Highlands — visitmatsumoto.com",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "https://www.utsukushi2034.jp/",
+          "title": "Utsukushigahara Tourism Association",
+          "accessedAt": "2026-08-31"
         }
       ],
       "highlights": [
         {
-          "type": "tourism_board",
-          "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-          "title": "Utsukushigahara Highlands — visitmatsumoto.com",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "https://www.utsukushi2034.jp/",
+          "title": "Utsukushigahara Tourism Association",
+          "accessedAt": "2026-08-31"
         }
       ],
       "coordinates": [
@@ -156,10 +156,10 @@
       ],
       "relationships": [
         {
-          "type": "tourism_board",
-          "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-          "title": "Utsukushigahara Highlands — visitmatsumoto.com",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "https://www.utsukushi2034.jp/",
+          "title": "Utsukushigahara Tourism Association",
+          "accessedAt": "2026-08-31"
         }
       ],
       "walkingMin": [

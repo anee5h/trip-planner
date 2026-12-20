@@ -104,8 +104,8 @@
   "openingHours": "No fixed opening hours (city area)",
   "openingHoursJa": "営業時間の設定なし（市内エリア）",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-12-20",
-    "sourceUrl": "https://www.asocity-kanko.jp/en/"
+    "verifiedAt": "2026-08-05",
+    "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/aso-city/"
   },
   "transportMetadata": {
     "method": "legacy-fallback",

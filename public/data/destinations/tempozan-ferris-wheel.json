@@ -108,26 +108,26 @@
     "fieldSources": {
       "description": [
         {
-          "type": "tourism_board",
-          "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-          "title": "Tempozan Ferris Wheel — osaka-info.jp",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "http://www.senyo.co.jp/tempozan/",
+          "title": "Tempozan Ferris Wheel official website",
+          "accessedAt": "2026-08-13"
         }
       ],
       "content.en.description": [
         {
-          "type": "tourism_board",
-          "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-          "title": "Tempozan Ferris Wheel — osaka-info.jp",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "http://www.senyo.co.jp/tempozan/",
+          "title": "Tempozan Ferris Wheel official website",
+          "accessedAt": "2026-08-13"
         }
       ],
       "content.ja.description": [
         {
-          "type": "tourism_board",
-          "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-          "title": "Tempozan Ferris Wheel — osaka-info.jp",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "http://www.senyo.co.jp/tempozan/",
+          "title": "Tempozan Ferris Wheel official website",
+          "accessedAt": "2026-08-13"
         }
       ],
       "comfort": [
@@ -208,8 +208,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Tempozan Ferris Wheel as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://osaka-info.jp/en/spot/tempozan-ferris-wheel/"],
-    "checkedAt": "2026-12-20",
+    "sourceUrls": ["http://www.senyo.co.jp/tempozan/"],
+    "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

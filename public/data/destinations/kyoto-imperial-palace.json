@@ -109,25 +109,25 @@
       "description": [
         {
           "type": "official",
-          "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
+          "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
           "title": "Kyoto Imperial Palace official website",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-13"
         }
       ],
       "content.en.description": [
         {
           "type": "official",
-          "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
+          "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
           "title": "Kyoto Imperial Palace official website",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-13"
         }
       ],
       "content.ja.description": [
         {
           "type": "official",
-          "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
+          "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
           "title": "Kyoto Imperial Palace official website",
-          "accessedAt": "2026-12-20"
+          "accessedAt": "2026-08-13"
         }
       ],
       "comfort": [

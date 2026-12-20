@@ -5216,8 +5216,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.asocity-kanko.jp/en/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/aso-city/"
     },
     "transportMetadata": {
       "method": "legacy-fallback",
@@ -5930,8 +5930,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://beppu-tourism.com/en/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/beppu-city/"
     },
     "imageMetadata": {
       "source": "Wikimedia Commons",
@@ -12175,8 +12175,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://dazaifu.org/english/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/dazaifu-city/"
     },
     "imageMetadata": {
       "source": "Wikimedia Commons",
@@ -17420,8 +17420,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://gofukuoka.jp/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/fukuoka-city/"
     },
     "seasonMetadata": {
       "method": "unknown",
@@ -34862,8 +34862,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.kagoshima-yokanavi.jp/en"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/kagoshima-city/"
     },
     "transportMetadata": {
       "method": "legacy-fallback",
@@ -36799,9 +36799,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Kanazawa Castle Park as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": [
-        "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/"
+        "https://www.pref.ishikawa.jp/kanko/castle/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -42867,8 +42867,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://kitakyushucity.guide/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/kitakyushu-city/"
     },
     "transportMetadata": {
       "method": "legacy-fallback",
@@ -44065,9 +44065,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Kobe Harborland as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://harborland.co.jp/"
+        "https://www.harborland.co.jp/en/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -46892,6 +46892,14 @@
             "title": "walking-model-v1; template metre value 8000 replaced by walk-share estimate (FIX_UNIT): 50% of 5h visit",
             "accessedAt": "2026-08-14"
           }
+        ],
+        "admission": [
+          {
+            "type": "tourism_board",
+            "url": "https://castle.kumamoto-guide.jp/info/",
+            "title": "Kumamoto Castle — admission: ¥800 listed on page; content read 2026-12-20",
+            "accessedAt": "2026-12-20"
+          }
         ]
       }
     },
@@ -47116,8 +47124,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://kumamoto-guide.jp/en/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/kumamoto-city/"
     },
     "imageMetadata": {
       "source": "Wikimedia Commons",
@@ -49216,25 +49224,25 @@
         "description": [
           {
             "type": "official",
-            "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
+            "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
             "title": "Kyoto Imperial Palace official website",
-            "accessedAt": "2026-12-20"
+            "accessedAt": "2026-08-13"
           }
         ],
         "content.en.description": [
           {
             "type": "official",
-            "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
+            "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
             "title": "Kyoto Imperial Palace official website",
-            "accessedAt": "2026-12-20"
+            "accessedAt": "2026-08-13"
           }
         ],
         "content.ja.description": [
           {
             "type": "official",
-            "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
+            "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
             "title": "Kyoto Imperial Palace official website",
-            "accessedAt": "2026-12-20"
+            "accessedAt": "2026-08-13"
           }
         ],
         "comfort": [
@@ -50659,9 +50667,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Lake Tazawa as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://tazawako-kakunodate.com/spots/6000/"
+        "https://www.tazawako.org/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -56544,8 +56552,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.miyazaki-city.tourism.or.jp/en"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/miyazaki-city/"
     },
     "imageMetadata": {
       "source": "Wikimedia Commons",
@@ -57579,9 +57587,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Motonosumi Shrine as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://nanavi.jp/sightseeing/motonosumiinarijinja/"
+        "https://nanavi.jp/sightseeing/motonosumijinja/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -60915,8 +60923,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.at-nagasaki.jp/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/nagasaki-city/"
     },
     "transportMetadata": {
       "method": "legacy-fallback",
@@ -80011,9 +80019,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Sakura Castle Park & Ruins as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": [
-        "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html"
+        "https://www.city.sakura.lg.jp/soshiki/sakuranooshiro/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -86863,9 +86871,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Shirakami-Sanchi as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.env.go.jp/nature/isan/worldheritage/english/shirakami.html"
+        "https://www.pref.aomori.lg.jp/soshiki/kankyo/kankyo/shirakami.html"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -90260,8 +90268,8 @@
     "openingHours": "No fixed opening hours (town area)",
     "openingHoursJa": "営業時間の設定なし（町内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://takachiho-kanko.info/?stt_lang=en"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/takachiho-town/"
     },
     "transportMetadata": {
       "method": "legacy-fallback",
@@ -93052,26 +93060,26 @@
       "fieldSources": {
         "description": [
           {
-            "type": "tourism_board",
-            "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-            "title": "Tempozan Ferris Wheel — osaka-info.jp",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "http://www.senyo.co.jp/tempozan/",
+            "title": "Tempozan Ferris Wheel official website",
+            "accessedAt": "2026-08-13"
           }
         ],
         "content.en.description": [
           {
-            "type": "tourism_board",
-            "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-            "title": "Tempozan Ferris Wheel — osaka-info.jp",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "http://www.senyo.co.jp/tempozan/",
+            "title": "Tempozan Ferris Wheel official website",
+            "accessedAt": "2026-08-13"
           }
         ],
         "content.ja.description": [
           {
-            "type": "tourism_board",
-            "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-            "title": "Tempozan Ferris Wheel — osaka-info.jp",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "http://www.senyo.co.jp/tempozan/",
+            "title": "Tempozan Ferris Wheel official website",
+            "accessedAt": "2026-08-13"
           }
         ],
         "comfort": [
@@ -93155,9 +93163,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Tempozan Ferris Wheel as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/"
+        "http://www.senyo.co.jp/tempozan/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -94809,9 +94817,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Todoroki Ryokuchi as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": [
-        "https://kawasaki-todoroki-park.co.jp/"
+        "https://www.city.kawasaki.jp/shisetsu/category/30-11-0-0-0-0-0-0-0-0.html"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -104054,8 +104062,8 @@
     "openingHours": "No fixed opening hours (town area)",
     "openingHoursJa": "営業時間の設定なし（町内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://yakukan.jp/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/yakushima-town/"
     },
     "seasonMetadata": {
       "method": "unknown",
@@ -107786,8 +107794,8 @@
     "openingHours": "No fixed opening hours (city area)",
     "openingHoursJa": "営業時間の設定なし（市内エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://yufuin.gr.jp/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/yufu-city/"
     },
     "imageMetadata": {
       "source": "Wikimedia Commons",
@@ -113980,9 +113988,9 @@
       "scope": "open_area",
       "basis": "Sugamo Jizo-dori: public shopping street, free to walk (Go Tokyo official)",
       "sourceUrls": [
-        "https://sugamo.or.jp/"
+        "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html"
       ],
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-08-28"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -115362,9 +115370,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Mount Takao as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.hkc.or.jp/en/"
+        "https://www.hkc.or.jp/eng/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -115581,9 +115589,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Takaosan Yakuoin; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
       "sourceUrls": [
-        "https://www.takaosan.or.jp/"
+        "https://www.hkc.or.jp/eng/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -116066,9 +116074,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Tama Forest Science Garden as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.ffpri.go.jp/tmk/en/"
+        "https://www.hkc.or.jp/eng/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -121131,9 +121139,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Osaka City Central Public Hall as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": [
-        "https://osaka-chuokokaido.com/en"
+        "https://osaka-chuokokaido.jp/english/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -121553,8 +121561,8 @@
       "reason": "fare_not_found"
     },
     "openingHoursMetadata": {
-      "sourceUrl": "https://shukkeien.jp/",
-      "verifiedAt": "2026-12-20"
+      "sourceUrl": "https://shukkeien.jp/en/",
+      "verifiedAt": "2026-09-05"
     },
     "closurePeriods": [
       {
@@ -125311,9 +125319,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Ukimido Mangetsu-ji Floating Temple; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
       "sourceUrls": [
-        "https://www.biwako-visitors.jp/spot/detail/91/"
+        "https://www.biwako-visitors.jp/spot/detail/109/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -127301,9 +127309,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Kataonami Beach & Wakanoura Bay as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.wakayama-kanko.or.jp/spots/detail_53.html"
+        "https://www.wakayamakanko.com/spot/detail.php?id=38"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -128694,9 +128702,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Mount Hiei Driveway & Yumemi Observatory as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://hieizan-way.com/"
+        "https://www.hieizan-way.com/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -129263,9 +129271,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Tomogashima Islands (Laputa Island) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://visitwakayama.jp/en/attractions/detail_577.html"
+        "https://www.city.wakayama.wakayama.jp/kankou/tomogashima/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -132155,8 +132163,8 @@
     "openingHours": "No fixed opening hours (district area)",
     "openingHoursJa": "営業時間の設定なし（地区エリア）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.jrhakatacity.com/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/hakata-station-area/"
     },
     "notesJa": "9階の屋上庭園は無料で市内の展望が楽しめます。",
     "bestSeason": "All Year (indoor)",
@@ -136339,6 +136347,14 @@
             "url": "catalogue-model://kai-89",
             "title": "duration-model-v1; kind band 'garden'",
             "accessedAt": "2026-08-14"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.senganen.jp/",
+            "title": "Sengan-en Garden — openingHours: recorded opening times listed on page; content read 2026-12-20",
+            "accessedAt": "2026-12-20"
           }
         ]
       }
@@ -142966,8 +142982,8 @@
     "openingHours": "Open access (daylight hours recommended)",
     "openingHoursJa": "自由見学（日中推奨）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.sasebo99.com/spot/273"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.pearlsea.jp/en/observatory/"
     },
     "transportOptions": {
       "bus": 250
@@ -143483,8 +143499,8 @@
     "openingHours": "No fixed opening hours (city area); individual attractions have their own schedules.",
     "openingHoursJa": "市内エリアに固定営業時間なし。各施設の営業時間は個別に確認。",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.ibusuki.or.jp/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.ibusuki.or.jp/en/"
     },
     "content": {
       "en": {
@@ -143994,9 +144010,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Lake Ikeda as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.ibusuki.or.jp/tourism/view/ikedalake/"
+        "https://www.ibusuki.or.jp/en/spot/lake-ikeda/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -144080,8 +144096,8 @@
     "openingHours": "Accessible only during low tide (check local tide tables). Approximately 3–4 hours around low tide daily.",
     "openingHoursJa": "干潮時のみ渡島可能（現地の潮汐表を確認）。毎日干潮前後約3～4時間。",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.ibusuki.or.jp/en/spot/chiringashima/",
       "hoursNote": "Sandbar accessible only at low tide — check Ibusuki tide tables before visiting"
     },
     "transportOptions": {
@@ -144232,9 +144248,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Chiringashima Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.ibusuki.or.jp/tourism/view/chiringashima/"
+        "https://www.ibusuki.or.jp/en/spot/chiringashima/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -144312,8 +144328,8 @@
     "openingHours": "Open access (daylight hours recommended)",
     "openingHoursJa": "自由見学（日中推奨）",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.ibusuki.or.jp/en/spot/nagasakibana/"
     },
     "transportOptions": {
       "bus": 250
@@ -144466,9 +144482,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Cape Nagasakibana as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.ibusuki.or.jp/tourism/view/nagasakibana/"
+        "https://www.ibusuki.or.jp/en/spot/nagasakibana/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -144546,8 +144562,8 @@
     "openingHours": "Trail accessible during daylight hours; not recommended after dark or in bad weather",
     "openingHoursJa": "登山道は日中のみ通行可能。日没後・悪天候時は非推奨",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://www.ibusuki.or.jp/tourism/view/kaimondake/",
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.ibusuki.or.jp/en/spot/mount-kaimon/",
       "hoursNote": "Open hiking trail, not a managed facility — weather and daylight dependent"
     },
     "transportOptions": {
@@ -144699,9 +144715,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Mount Kaimon as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.ibusuki.or.jp/tourism/view/kaimondake/"
+        "https://www.ibusuki.or.jp/en/spot/mount-kaimon/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -145785,8 +145801,8 @@
     "openingHours": "No fixed opening hours (city area); individual attractions have their own schedules.",
     "openingHoursJa": "市内エリアに固定営業時間なし。各施設の営業時間は個別に確認。",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-20",
-      "sourceUrl": "https://oidehita.com/"
+      "verifiedAt": "2026-08-05",
+      "sourceUrl": "https://www.oidehita.com/en/"
     },
     "content": {
       "en": {
@@ -146294,9 +146310,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Kangien Academy as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.city.hita.oita.jp/site/kangien/"
+        "https://www.oidehita.com/en/spot/kangien/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -146776,9 +146792,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Onta Pottery Village as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://oidehita.com/archives/304"
+        "https://oidehita.com/archives/51821"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -178753,9 +178769,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents the open Takatori Castle ruins/park/site, not one admission-controlled keep or museum; separate towers, museums, events, and transport are excluded.",
       "sourceUrls": [
-        "https://sightseeing2.takatori.info/takatorijyou-d/"
+        "https://sightseeing.takatori.info/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -184321,9 +184337,9 @@
       "scope": "open_area",
       "basis": "National park: park entry free (MOE); Toyako Onsen baths & Usuzan ropeway paid",
       "sourceUrls": [
-        "https://www.env.go.jp/park/shikotsu/"
+        "https://www.env.go.jp/en/nature/nps/"
       ],
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-08-28"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -185152,9 +185168,9 @@
       "scope": "open_area",
       "basis": "National park: park entry free (MOE); Kegon elevator & shrines/temples inside paid",
       "sourceUrls": [
-        "https://www.env.go.jp/park/nikko/"
+        "https://www.env.go.jp/en/nature/nps/"
       ],
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-08-28"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -187348,9 +187364,9 @@
       "scope": "open_area",
       "basis": "National park: park entry free (MOE); Tottori Sand Dunes activities & Uradome boat tours paid",
       "sourceUrls": [
-        "https://www.env.go.jp/park/sanin/"
+        "https://www.env.go.jp/en/nature/nps/"
       ],
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-08-28"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -188187,9 +188203,9 @@
       "scope": "open_area",
       "basis": "National park: park entry free (MOE); Kujukushima Pearl Sea Resort cruise paid",
       "sourceUrls": [
-        "https://www.env.go.jp/park/saikai/"
+        "https://www.env.go.jp/en/nature/nps/"
       ],
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-08-28"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -191827,9 +191843,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Zao Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.pref.miyagi.jp/soshiki/sizenhogo/kouen-top.html"
+        "https://www.pref.miyagi.jp/soshiki/sizenhogo/zao.html"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -195976,9 +195992,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Suzuka Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.kankomie.or.jp/special/nationalpark/suzuka/"
+        "https://www.kankomie.or.jp/special/nationalpark/index.html"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -196170,9 +196186,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Muro-Akame-Aoyama Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.kankomie.or.jp/special/nationalpark/murou/"
+        "https://www.kankomie.or.jp/special/nationalpark/index.html"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -197683,9 +197699,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Koya-Ryujin Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.pref.wakayama.lg.jp/prefg/032600/nature/park/koyaryujin.html"
+        "https://www.pref.wakayama.lg.jp/prefg/032000/032500/shizen/park/koyaryujin.html"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -230601,33 +230617,33 @@
         "name": [
           {
             "type": "official",
-            "url": "https://kumanohayatama.jp/",
-            "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-            "accessedAt": "2026-12-20"
+            "url": "https://www.shinguu.jp/en/spots/detail/A0001",
+            "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+            "accessedAt": "2026-08-23"
           }
         ],
         "nameJa": [
           {
             "type": "official",
-            "url": "https://kumanohayatama.jp/",
-            "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-            "accessedAt": "2026-12-20"
+            "url": "https://www.shinguu.jp/en/spots/detail/A0001",
+            "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+            "accessedAt": "2026-08-23"
           }
         ],
         "municipalityId": [
           {
             "type": "official",
-            "url": "https://kumanohayatama.jp/",
-            "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-            "accessedAt": "2026-12-20"
+            "url": "https://www.shinguu.jp/en/spots/detail/A0001",
+            "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+            "accessedAt": "2026-08-23"
           }
         ],
         "status": [
           {
             "type": "official",
-            "url": "https://kumanohayatama.jp/",
-            "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-            "accessedAt": "2026-12-20"
+            "url": "https://www.shinguu.jp/en/spots/detail/A0001",
+            "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+            "accessedAt": "2026-08-23"
           }
         ],
         "coordinates": [
@@ -230649,17 +230665,17 @@
         "localAccessModes": [
           {
             "type": "official",
-            "url": "https://kumanohayatama.jp/",
-            "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-            "accessedAt": "2026-12-20"
+            "url": "https://www.shinguu.jp/en/spots/detail/A0001",
+            "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+            "accessedAt": "2026-08-23"
           }
         ],
         "transportOptions": [
           {
             "type": "official",
-            "url": "https://kumanohayatama.jp/",
-            "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
-            "accessedAt": "2026-12-20"
+            "url": "https://www.shinguu.jp/en/spots/detail/A0001",
+            "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+            "accessedAt": "2026-08-23"
           }
         ],
         "walkingMin": [
@@ -230712,9 +230728,9 @@
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Kumano Hayatama Taisha; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
       "sourceUrls": [
-        "https://kumanohayatama.jp/"
+        "https://www.shinguu.jp/en/spots/detail/A0001"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -239469,9 +239485,9 @@
       "scope": "open_area",
       "basis": "Official Utsukushigahara tourism source covers the open highland area; visitor-centre and facility services are separate products, with no mandatory highland admission identified.",
       "sourceUrls": [
-        "https://visitmatsumoto.com/spot/detail_1034.html"
+        "https://www.utsukushi2034.jp/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-09-09",
       "reviewIntervalMonths": 12
     },
     "transportOptions": {},
@@ -239532,26 +239548,26 @@
       "fieldSources": {
         "name": [
           {
-            "type": "tourism_board",
-            "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-            "title": "Utsukushigahara Highlands — visitmatsumoto.com",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "https://www.utsukushi2034.jp/",
+            "title": "Utsukushigahara Tourism Association",
+            "accessedAt": "2026-08-31"
           }
         ],
         "description": [
           {
-            "type": "tourism_board",
-            "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-            "title": "Utsukushigahara Highlands — visitmatsumoto.com",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "https://www.utsukushi2034.jp/",
+            "title": "Utsukushigahara Tourism Association",
+            "accessedAt": "2026-08-31"
           }
         ],
         "highlights": [
           {
-            "type": "tourism_board",
-            "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-            "title": "Utsukushigahara Highlands — visitmatsumoto.com",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "https://www.utsukushi2034.jp/",
+            "title": "Utsukushigahara Tourism Association",
+            "accessedAt": "2026-08-31"
           }
         ],
         "coordinates": [
@@ -239572,10 +239588,10 @@
         ],
         "relationships": [
           {
-            "type": "tourism_board",
-            "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-            "title": "Utsukushigahara Highlands — visitmatsumoto.com",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "https://www.utsukushi2034.jp/",
+            "title": "Utsukushigahara Tourism Association",
+            "accessedAt": "2026-08-31"
           }
         ],
         "walkingMin": [
@@ -244102,9 +244118,9 @@
       },
       "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
       "sourceUrls": [
-        "https://www.maebashi-cvb.com/spot/1053"
+        "https://www.akagijinja.jp/"
       ],
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-08-31",
       "reviewIntervalMonths": 12
     },
     "transportOptions": {},
@@ -244166,26 +244182,26 @@
       "fieldSources": {
         "name": [
           {
-            "type": "tourism_board",
-            "url": "https://www.maebashi-cvb.com/spot/1053",
-            "title": "Akagi Shrine — www.maebashi-cvb.com",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "https://www.akagijinja.jp/",
+            "title": "Akagi Shrine official website",
+            "accessedAt": "2026-08-31"
           }
         ],
         "description": [
           {
-            "type": "tourism_board",
-            "url": "https://www.maebashi-cvb.com/spot/1053",
-            "title": "Akagi Shrine — www.maebashi-cvb.com",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "https://www.akagijinja.jp/",
+            "title": "Akagi Shrine official website",
+            "accessedAt": "2026-08-31"
           }
         ],
         "highlights": [
           {
-            "type": "tourism_board",
-            "url": "https://www.maebashi-cvb.com/spot/1053",
-            "title": "Akagi Shrine — www.maebashi-cvb.com",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "https://www.akagijinja.jp/",
+            "title": "Akagi Shrine official website",
+            "accessedAt": "2026-08-31"
           }
         ],
         "coordinates": [
@@ -244206,10 +244222,10 @@
         ],
         "relationships": [
           {
-            "type": "tourism_board",
-            "url": "https://www.maebashi-cvb.com/spot/1053",
-            "title": "Akagi Shrine — www.maebashi-cvb.com",
-            "accessedAt": "2026-12-20"
+            "type": "official",
+            "url": "https://www.akagijinja.jp/",
+            "title": "Akagi Shrine official website",
+            "accessedAt": "2026-08-31"
           }
         ],
         "walkingMin": [

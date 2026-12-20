@@ -183,8 +183,8 @@
     "reason": "fare_not_found"
   },
   "openingHoursMetadata": {
-    "sourceUrl": "https://shukkeien.jp/",
-    "verifiedAt": "2026-12-20"
+    "sourceUrl": "https://shukkeien.jp/en/",
+    "verifiedAt": "2026-09-05"
   },
   "closurePeriods": [
     {

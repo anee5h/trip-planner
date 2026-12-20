@@ -56,8 +56,8 @@
   "openingHours": "Open access (daylight hours recommended)",
   "openingHoursJa": "自由見学（日中推奨）",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-12-20",
-    "sourceUrl": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/"
+    "verifiedAt": "2026-08-05",
+    "sourceUrl": "https://www.ibusuki.or.jp/en/spot/nagasakibana/"
   },
   "transportOptions": {
     "bus": 250
@@ -203,8 +203,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Cape Nagasakibana as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/nagasakibana/"],
-    "checkedAt": "2026-12-20",
+    "sourceUrls": ["https://www.ibusuki.or.jp/en/spot/nagasakibana/"],
+    "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

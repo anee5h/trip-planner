@@ -202,8 +202,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Osaka City Central Public Hall as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://osaka-chuokokaido.com/en"],
-    "checkedAt": "2026-12-20",
+    "sourceUrls": ["https://osaka-chuokokaido.jp/english/"],
+    "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

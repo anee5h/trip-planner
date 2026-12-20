@@ -124,8 +124,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Kanazawa Castle Park as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/"],
-    "checkedAt": "2026-12-20",
+    "sourceUrls": ["https://www.pref.ishikawa.jp/kanko/castle/"],
+    "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

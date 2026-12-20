@@ -172,10 +172,8 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Sakura Castle Park & Ruins as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": [
-      "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html"
-    ],
-    "checkedAt": "2026-12-20",
+    "sourceUrls": ["https://www.city.sakura.lg.jp/soshiki/sakuranooshiro/"],
+    "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

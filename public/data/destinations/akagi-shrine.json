@@ -59,8 +59,8 @@
       "kind": "unavailable"
     },
     "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-    "sourceUrls": ["https://www.maebashi-cvb.com/spot/1053"],
-    "checkedAt": "2026-12-20",
+    "sourceUrls": ["https://www.akagijinja.jp/"],
+    "checkedAt": "2026-08-31",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},
@@ -116,26 +116,26 @@
     "fieldSources": {
       "name": [
         {
-          "type": "tourism_board",
-          "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine — www.maebashi-cvb.com",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "https://www.akagijinja.jp/",
+          "title": "Akagi Shrine official website",
+          "accessedAt": "2026-08-31"
         }
       ],
       "description": [
         {
-          "type": "tourism_board",
-          "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine — www.maebashi-cvb.com",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "https://www.akagijinja.jp/",
+          "title": "Akagi Shrine official website",
+          "accessedAt": "2026-08-31"
         }
       ],
       "highlights": [
         {
-          "type": "tourism_board",
-          "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine — www.maebashi-cvb.com",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "https://www.akagijinja.jp/",
+          "title": "Akagi Shrine official website",
+          "accessedAt": "2026-08-31"
         }
       ],
       "coordinates": [
@@ -156,10 +156,10 @@
       ],
       "relationships": [
         {
-          "type": "tourism_board",
-          "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine — www.maebashi-cvb.com",
-          "accessedAt": "2026-12-20"
+          "type": "official",
+          "url": "https://www.akagijinja.jp/",
+          "title": "Akagi Shrine official website",
+          "accessedAt": "2026-08-31"
         }
       ],
       "walkingMin": [

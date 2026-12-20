@@ -147,6 +147,14 @@
           "title": "duration-model-v1; kind band 'garden'",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.senganen.jp/",
+          "title": "Sengan-en Garden — openingHours: recorded opening times listed on page; content read 2026-12-20",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },

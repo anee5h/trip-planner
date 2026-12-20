@@ -106,6 +106,14 @@
           "title": "walking-model-v1; template metre value 8000 replaced by walk-share estimate (FIX_UNIT): 50% of 5h visit",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://castle.kumamoto-guide.jp/info/",
+          "title": "Kumamoto Castle — admission: ¥800 listed on page; content read 2026-12-20",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
