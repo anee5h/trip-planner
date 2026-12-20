@@ -221,5 +221,10 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.manzaonsen.gr.jp/"
-  }
+  },
+  "wikipediaTitle": "万座温泉",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%87%E5%BA%A7%E6%B8%A9%E6%B3%89",
+  "wikipediaPageId": 141558,
+  "wikidataId": "Q11353839"
 }

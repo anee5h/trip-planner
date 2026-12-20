@@ -336,5 +336,10 @@
     "sourceUrl": "https://www.toshogu.or.jp/access/"
   },
   "reservation": "Not required for individual worship or museum entry; advance contact applies to groups of 15+ and formal prayers.",
-  "reservationJa": "個人参拝・博物館入館は予約不要。15名以上の団体拝観・ご祈祷等は事前連絡制。"
+  "reservationJa": "個人参拝・博物館入館は予約不要。15名以上の団体拝観・ご祈祷等は事前連絡制。",
+  "wikipediaTitle": "久能山東照宮",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B9%85%E8%83%BD%E5%B1%B1%E6%9D%B1%E7%85%A7%E5%AE%AE",
+  "wikipediaPageId": 51919,
+  "wikidataId": "Q712162"
 }

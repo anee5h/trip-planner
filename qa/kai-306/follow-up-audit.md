@@ -13444,3 +13444,87 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### kitamuki-kannon
 
 - Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 68. KAI-576 (4/N) — Add verified Japanese Wikipedia identities (batch 3/6)
+
+- Date: 2026-12-20.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 15 places whose Japanese name matches a Japanese Wikipedia article title and whose article coordinates are within 25 km of the catalogue coordinates.
+- Related PR: KAI-576 (4/N) (Local work).
+- Canonical SHA-256: `1c1f92c924fd` → `40f64fee2929`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%A8%E3%83%AC%E6%B2%BC%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%A8%E3%83%AC%E6%B2%BC%E5%85%AC%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%87%E5%BA%A7%E6%B8%A9%E6%B3%89](https://ja.wikipedia.org/wiki/%E4%B8%87%E5%BA%A7%E6%B8%A9%E6%B3%89).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BF%9D%E3%81%AE%E6%9D%BE%E5%8E%9F](https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BF%9D%E3%81%AE%E6%9D%BE%E5%8E%9F).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9C%9D%E6%B8%A9%E6%B3%89](https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9C%9D%E6%B8%A9%E6%B3%89).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%B8%E4%BA%80%E5%9F%8E](https://ja.wikipedia.org/wiki/%E4%B8%B8%E4%BA%80%E5%9F%8E).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B9%85%E8%83%BD%E5%B1%B1%E6%9D%B1%E7%85%A7%E5%AE%AE](https://ja.wikipedia.org/wiki/%E4%B9%85%E8%83%BD%E5%B1%B1%E6%9D%B1%E7%85%A7%E5%AE%AE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E5%B8%82](https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E5%B8%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%89%A3%E5%B1%B1](https://ja.wikipedia.org/wiki/%E5%89%A3%E5%B1%B1).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8D%81%E5%92%8C%E7%94%B0%E6%B9%96](https://ja.wikipedia.org/wiki/%E5%8D%81%E5%92%8C%E7%94%B0%E6%B9%96).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%90%8D%E5%9F%8E%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%90%8D%E5%9F%8E%E5%85%AC%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E](https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%9F%B3%E5%B7%9D%E5%BE%8C%E6%A5%BD%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%9F%B3%E5%B7%9D%E5%BE%8C%E6%A5%BD%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/21%E4%B8%96%E7%B4%80%E3%81%AE%E6%A3%AE%E3%81%A8%E5%BA%83%E5%A0%B4](https://ja.wikipedia.org/wiki/21%E4%B8%96%E7%B4%80%E3%81%AE%E6%A3%AE%E3%81%A8%E5%BA%83%E5%A0%B4).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/MOA%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/MOA%E7%BE%8E%E8%A1%93%E9%A4%A8).
+
+### koishikawa-korakuen
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### kokura-castle
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### kunozan-toshogu-shrine
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### kurashiki-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### lake-towada-aomori
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### manza-onsen
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### marugame-castle
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### matsudo-21st-century-forest-and-square
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### meijo-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### miho-no-matsubara
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### misasa-onsen
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### miyajima-itsukushima
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### moa-museum-of-art
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### moerenuma-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### mount-tsurugi-miyoshi
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
