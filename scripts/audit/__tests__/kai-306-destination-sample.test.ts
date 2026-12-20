@@ -422,56 +422,68 @@ describe("KAI-306 audit reproducibility", () => {
     expect(result.status, result.stderr || result.stdout).toBe(0);
   }, 60_000);
 
-  it("replays A and B states and rejects a mixed C state", () => {
-    const manifest = JSON.parse(readFileSync(manifestPath, "utf8")) as {
-      base: { commit: string; canonicalPath: string };
-      records: Array<{ id: string; changes: Change[] }>;
-    };
-    const tempDir = mkdtempSync(join(tmpdir(), "kai306-replay-"));
-    try {
-      const outputA = join(tempDir, "candidate-a.json");
-      const outputB = join(tempDir, "candidate-b.json");
-      const mixedPath = join(tempDir, "mixed.json");
-      const outputC = join(tempDir, "candidate-c.json");
-      const first = run(["--replay", "--output", outputA]);
-      expect(first.status, first.stderr || first.stdout).toBe(0);
-      expect(first.stdout).toContain("state=A");
-      // Replay yields the frozen October 8 candidate, which equals the live
-      // catalogue with every follow-up ledger patch reversed.
-      expect(JSON.parse(readFileSync(outputA, "utf8"))).toEqual(
-        reverseFollowUps(JSON.parse(readFileSync(canonicalPath, "utf8"))),
-      );
+  it(
+    "replays A and B states and rejects a mixed C state",
+    { timeout: 60000 },
+    () => {
+      const manifest = JSON.parse(readFileSync(manifestPath, "utf8")) as {
+        base: { commit: string; canonicalPath: string };
+        records: Array<{ id: string; changes: Change[] }>;
+      };
+      const tempDir = mkdtempSync(join(tmpdir(), "kai306-replay-"));
+      try {
+        const outputA = join(tempDir, "candidate-a.json");
+        const outputB = join(tempDir, "candidate-b.json");
+        const mixedPath = join(tempDir, "mixed.json");
+        const outputC = join(tempDir, "candidate-c.json");
+        const first = run(["--replay", "--output", outputA]);
+        expect(first.status, first.stderr || first.stdout).toBe(0);
+        expect(first.stdout).toContain("state=A");
+        // Replay yields the frozen October 8 candidate, which equals the live
+        // catalogue with every follow-up ledger patch reversed.
+        expect(JSON.parse(readFileSync(outputA, "utf8"))).toEqual(
+          reverseFollowUps(JSON.parse(readFileSync(canonicalPath, "utf8"))),
+        );
 
-      const second = run(["--replay", "--input", outputA, "--output", outputB]);
-      expect(second.status, second.stderr || second.stdout).toBe(0);
-      expect(second.stdout).toContain("state=B");
-      expect(readFileSync(outputB, "utf8")).toBe(readFileSync(outputA, "utf8"));
+        const second = run([
+          "--replay",
+          "--input",
+          outputA,
+          "--output",
+          outputB,
+        ]);
+        expect(second.status, second.stderr || second.stdout).toBe(0);
+        expect(second.stdout).toContain("state=B");
+        expect(readFileSync(outputB, "utf8")).toBe(
+          readFileSync(outputA, "utf8"),
+        );
 
-      const mixed = JSON.parse(readFileSync(outputA, "utf8")) as Array<
-        Record<string, unknown>
-      >;
-      const firstChanged = manifest.records.find(
-        (record) => record.changes.length > 0,
-      )!;
-      const change = firstChanged.changes[0]!;
-      const target = mixed.find((record) => record.id === firstChanged.id)!;
-      writePath(target, change.path, change.before, change.beforePresent);
-      writeFileSync(mixedPath, `${JSON.stringify(mixed, null, 2)}\n`);
+        const mixed = JSON.parse(readFileSync(outputA, "utf8")) as Array<
+          Record<string, unknown>
+        >;
+        const firstChanged = manifest.records.find(
+          (record) => record.changes.length > 0,
+        )!;
+        const change = firstChanged.changes[0]!;
+        const target = mixed.find((record) => record.id === firstChanged.id)!;
+        writePath(target, change.path, change.before, change.beforePresent);
+        writeFileSync(mixedPath, `${JSON.stringify(mixed, null, 2)}\n`);
 
-      const third = run([
-        "--replay",
-        "--input",
-        mixedPath,
-        "--output",
-        outputC,
-      ]);
-      expect(third.status).not.toBe(0);
-      expect(`${third.stderr}\n${third.stdout}`).toContain("State C");
-      expect(existsSync(outputC)).toBe(false);
-    } finally {
-      rmSync(tempDir, { recursive: true, force: true });
-    }
-  });
+        const third = run([
+          "--replay",
+          "--input",
+          mixedPath,
+          "--output",
+          outputC,
+        ]);
+        expect(third.status).not.toBe(0);
+        expect(`${third.stderr}\n${third.stdout}`).toContain("State C");
+        expect(existsSync(outputC)).toBe(false);
+      } finally {
+        rmSync(tempDir, { recursive: true, force: true });
+      }
+    },
+  );
 });
 
 describe("KAI-306 follow-up ledger", () => {

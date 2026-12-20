@@ -136,7 +136,8 @@
     "provenance": "verified_source",
     "reasonCode": "temporarily_closed",
     "cost": {
-      "kind": "unavailable"
+      "kind": "unavailable",
+      "reason": "temporarily_closed"
     },
     "scope": "general_entry",
     "basis": "Full museum building (including cafe) temporarily closed Apr 1, 2026–late Dec 2027 (scheduled) for major renovation. Normal permanent collection (Kunitomi Keizo Collection Room) fee was ¥210 adult (under 18 free); special exhibitions vary by exhibition.",

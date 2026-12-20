@@ -132,17 +132,15 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "bounded",
-      "min": 1200,
-      "max": 1200
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Paid factory-tour area: Adult (HS+) ¥1,200, Child (ages 4–JHS) ¥600, ages 3 and under free (¥200 discount for disability-handbook holders and 1 companion). Free areas (rose garden, shops, cafes) require no ticket; sweets workshops are charged separately.",
-    "sourceUrls": ["https://www.shiroikoibitopark.jp/"],
+    "scope": "open_area",
+    "basis": "The rose garden and shopping areas require no ticket. The factory tour and workshops are optional paid activities.",
+    "sourceUrls": ["https://www.shiroikoibitopark.jp/facility/counter.html"],
     "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
@@ -263,7 +261,7 @@
       "admission": [
         {
           "type": "official",
-          "url": "https://www.shiroikoibitopark.jp/",
+          "url": "https://www.shiroikoibitopark.jp/facility/counter.html",
           "title": "Shiroi Koibito Park official admission source",
           "accessedAt": "2026-12-20"
         }

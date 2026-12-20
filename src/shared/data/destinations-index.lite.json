@@ -156753,7 +156753,7 @@
       },
       "scope": "open_area",
       "basis": "Highway parking area with free entry and free parking; Tokyo Bay Aqua-Line toll applies to access by vehicle and shops/dining are charged separately.",
-      "sourceUrls": ["https://www.umihotaru.com/"],
+      "sourceUrls": ["https://www.umihotaru.com/guide/"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -157077,7 +157077,7 @@
       },
       "scope": "open_area",
       "basis": "Public seaside park with free entry; optional paid facilities include clam digging, BBQ area, tennis courts, baseball field, and Environmental Learning Museum.",
-      "sourceUrls": ["https://www.sambanze.jp/"],
+      "sourceUrls": ["https://www.sambanze.jp/information/info_park.html"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -158392,8 +158392,8 @@
         "kind": "not_applicable"
       },
       "scope": "venue",
-      "basis": "Multi-purpose stadium where entry depends on matches and events; guided stadium tours are ¥500 adult / ¥100 elementary–junior high / preschool free by prior arrangement.",
-      "sourceUrls": ["https://www.toyota-stadium.co.jp/"],
+      "basis": "Entry depends on the match or event. Guided stadium tours require separate payment and fees vary by course.",
+      "sourceUrls": ["https://www.toyota-stadium.co.jp/visit/"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -159158,7 +159158,7 @@
       },
       "scope": "open_area",
       "basis": "Public coastal sand dunes with free access and free adjacent park parking.",
-      "sourceUrls": ["https://www.nakatajima-sakyu.org/"],
+      "sourceUrls": ["https://www.nakatajima-sakyu.org/nakatajima-sakyu/"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -159266,7 +159266,7 @@
       },
       "scope": "open_area",
       "basis": "Open hot spring resort district with no single admission ticket; day-use baths, accommodations, dining, and nearby attractions are priced individually.",
-      "sourceUrls": ["https://www.kanzanji.gr.jp/"],
+      "sourceUrls": ["https://www.kanzanji.gr.jp/onsen"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -162040,7 +162040,8 @@
       "provenance": "verified_source",
       "reasonCode": "temporarily_closed",
       "cost": {
-        "kind": "unavailable"
+        "kind": "unavailable",
+        "reason": "temporarily_closed"
       },
       "scope": "general_entry",
       "basis": "Full museum building (including cafe) temporarily closed Apr 1, 2026–late Dec 2027 (scheduled) for major renovation. Normal permanent collection (Kunitomi Keizo Collection Room) fee was ¥210 adult (under 18 free); special exhibitions vary by exhibition.",
@@ -162152,7 +162153,7 @@
       "provenance": "verified_source",
       "reasonCode": "price_variable_by_date",
       "cost": {
-        "kind": "variable",
+        "kind": "bounded",
         "min": 4200,
         "max": 4600
       },
@@ -165120,17 +165121,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "verified_paid",
+      "state": "not_applicable",
       "provenance": "verified_source",
       "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "bounded",
-        "min": 1200,
-        "max": 1200
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Paid factory-tour area: Adult (HS+) ¥1,200, Child (ages 4–JHS) ¥600, ages 3 and under free (¥200 discount for disability-handbook holders and 1 companion). Free areas (rose garden, shops, cafes) require no ticket; sweets workshops are charged separately.",
-      "sourceUrls": ["https://www.shiroikoibitopark.jp/"],
+      "scope": "open_area",
+      "basis": "The rose garden and shopping areas require no ticket. The factory tour and workshops are optional paid activities.",
+      "sourceUrls": ["https://www.shiroikoibitopark.jp/facility/counter.html"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },

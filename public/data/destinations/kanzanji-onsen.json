@@ -133,7 +133,7 @@
     },
     "scope": "open_area",
     "basis": "Open hot spring resort district with no single admission ticket; day-use baths, accommodations, dining, and nearby attractions are priced individually.",
-    "sourceUrls": ["https://www.kanzanji.gr.jp/"],
+    "sourceUrls": ["https://www.kanzanji.gr.jp/onsen"],
     "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
@@ -254,7 +254,7 @@
       "admission": [
         {
           "type": "official",
-          "url": "https://www.kanzanji.gr.jp/",
+          "url": "https://www.kanzanji.gr.jp/onsen",
           "title": "Kanzanji Onsen official admission source",
           "accessedAt": "2026-12-20"
         }

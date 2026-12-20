@@ -133,8 +133,8 @@
       "kind": "not_applicable"
     },
     "scope": "venue",
-    "basis": "Multi-purpose stadium where entry depends on matches and events; guided stadium tours are ¥500 adult / ¥100 elementary–junior high / preschool free by prior arrangement.",
-    "sourceUrls": ["https://www.toyota-stadium.co.jp/"],
+    "basis": "Entry depends on the match or event. Guided stadium tours require separate payment and fees vary by course.",
+    "sourceUrls": ["https://www.toyota-stadium.co.jp/visit/"],
     "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
@@ -291,7 +291,7 @@
       "admission": [
         {
           "type": "official",
-          "url": "https://www.toyota-stadium.co.jp/",
+          "url": "https://www.toyota-stadium.co.jp/visit/",
           "title": "Toyota Stadium official admission source",
           "accessedAt": "2026-12-20"
         }

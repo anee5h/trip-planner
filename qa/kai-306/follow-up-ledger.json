@@ -303320,11 +303320,31 @@
         {
           "url": "https://www.visit-shizuoka.com/feature/detail_19.html",
           "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.umihotaru.com/guide/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.sambanze.jp/information/info_park.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.toyota-stadium.co.jp/visit/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.nakatajima-sakyu.org/nakatajima-sakyu/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.kanzanji.gr.jp/onsen",
+          "checkedOn": "2026-12-20"
         }
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "90600d94c705f58883ded9200060ad8c7181e4e4bbbc5e2fd3e8ae830c600c9a",
-      "afterCanonicalSha256": "05c789d578ae207261f3873221dc6d4257ac42a888977e70c4e844dcde4134a3",
+      "afterCanonicalSha256": "f824ec5c0ca1e3e673d5a50ad43c2d626c573a5e0c6c000440787febac9bdaba",
       "records": [
         {
           "id": "umihotaru",
@@ -303514,13 +303534,6 @@
               "after": "Highway parking area with free entry and free parking; Tokyo Bay Aqua-Line toll applies to access by vehicle and shops/dining are charged separately."
             },
             {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.umihotaru.com/guide/"],
-              "afterPresent": true,
-              "after": ["https://www.umihotaru.com/"]
-            },
-            {
               "path": ["admission", "checkedAt"],
               "beforePresent": true,
               "before": "2026-12-19",
@@ -303587,7 +303600,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.umihotaru.com/",
+                  "url": "https://www.umihotaru.com/guide/",
                   "title": "Umihotaru official admission source",
                   "accessedAt": "2026-12-20"
                 }
@@ -304530,13 +304543,6 @@
               "after": "Public seaside park with free entry; optional paid facilities include clam digging, BBQ area, tennis courts, baseball field, and Environmental Learning Museum."
             },
             {
-              "path": ["admission", "sourceUrls"],
-              "beforePresent": true,
-              "before": ["https://www.sambanze.jp/information/info_park.html"],
-              "afterPresent": true,
-              "after": ["https://www.sambanze.jp/"]
-            },
-            {
               "path": ["admission", "checkedAt"],
               "beforePresent": true,
               "before": "2026-12-19",
@@ -304642,7 +304648,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.sambanze.jp/",
+                  "url": "https://www.sambanze.jp/information/info_park.html",
                   "title": "Funabashi Sanbanze Seaside Park official admission source",
                   "accessedAt": "2026-12-20"
                 }
@@ -308970,7 +308976,7 @@
               "beforePresent": true,
               "before": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
               "afterPresent": true,
-              "after": "Multi-purpose stadium where entry depends on matches and events; guided stadium tours are ¥500 adult / ¥100 elementary–junior high / preschool free by prior arrangement."
+              "after": "Entry depends on the match or event. Guided stadium tours require separate payment and fees vary by course."
             },
             {
               "path": ["admission", "checkedAt"],
@@ -308984,7 +308990,7 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": ["https://www.toyota-stadium.co.jp/"]
+              "after": ["https://www.toyota-stadium.co.jp/visit/"]
             },
             {
               "path": ["editorial", "checkedAt"],
@@ -309097,7 +309103,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.toyota-stadium.co.jp/",
+                  "url": "https://www.toyota-stadium.co.jp/visit/",
                   "title": "Toyota Stadium official admission source",
                   "accessedAt": "2026-12-20"
                 }
@@ -311489,7 +311495,7 @@
               "beforePresent": true,
               "before": ["https://hamamatsu-daisuki.net/keyword10/dune.html"],
               "afterPresent": true,
-              "after": ["https://www.nakatajima-sakyu.org/"]
+              "after": ["https://www.nakatajima-sakyu.org/nakatajima-sakyu/"]
             },
             {
               "path": ["admission", "checkedAt"],
@@ -311609,7 +311615,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.nakatajima-sakyu.org/",
+                  "url": "https://www.nakatajima-sakyu.org/nakatajima-sakyu/",
                   "title": "Nakatajima Sand Dunes official admission source",
                   "accessedAt": "2026-12-20"
                 }
@@ -311840,7 +311846,7 @@
               "beforePresent": true,
               "before": ["https://www.kanzanji.gr.jp/access"],
               "afterPresent": true,
-              "after": ["https://www.kanzanji.gr.jp/"]
+              "after": ["https://www.kanzanji.gr.jp/onsen"]
             },
             {
               "path": ["admission", "checkedAt"],
@@ -311948,7 +311954,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.kanzanji.gr.jp/",
+                  "url": "https://www.kanzanji.gr.jp/onsen",
                   "title": "Kanzanji Onsen official admission source",
                   "accessedAt": "2026-12-20"
                 }
@@ -318912,11 +318918,15 @@
         {
           "url": "https://www.shiroikoibitopark.jp/",
           "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.shiroikoibitopark.jp/facility/counter.html",
+          "checkedOn": "2026-12-20"
         }
       ],
       "kind": "catalogue-maintenance",
-      "beforeCanonicalSha256": "05c789d578ae207261f3873221dc6d4257ac42a888977e70c4e844dcde4134a3",
-      "afterCanonicalSha256": "8cea87052b8a93ad4854c1a4f4d708f6ba6818af8c3086858fc2386ba19350f8",
+      "beforeCanonicalSha256": "f824ec5c0ca1e3e673d5a50ad43c2d626c573a5e0c6c000440787febac9bdaba",
+      "afterCanonicalSha256": "6890f0b56907c51f032b4a2c03e4bdf402b63c6e44ee6b5d3090b47550024647",
       "records": [
         {
           "id": "daisen-park",
@@ -321543,7 +321553,7 @@
               "afterPresent": true,
               "after": "unavailable",
               "beforeParentKeys": ["kind", "min", "max"],
-              "afterParentKeys": ["kind"]
+              "afterParentKeys": ["kind", "reason"]
             },
             {
               "path": ["admission", "cost", "min"],
@@ -321558,6 +321568,13 @@
               "before": 210,
               "afterPresent": false,
               "after": null
+            },
+            {
+              "path": ["admission", "cost", "reason"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "temporarily_closed"
             },
             {
               "path": ["admission", "basis"],
@@ -321926,13 +321943,6 @@
               "before": "最新の営業時間・休館日は公式サイトで確認してください。",
               "afterPresent": true,
               "after": "通常10:00〜17:00（冬季は10:00〜16:30等短縮営業の場合あり）。不定休（冬季は火・水曜休園日あり）。最新日程は公式営業カレンダーを確認。"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "bounded",
-              "afterPresent": true,
-              "after": "variable"
             },
             {
               "path": ["admission", "basis"],
@@ -331794,11 +331804,11 @@
               "after": "https://www.shiroikoibitopark.jp/"
             },
             {
-              "path": ["admission", "basis"],
+              "path": ["admission", "state"],
               "beforePresent": true,
-              "before": "Official Shiroi Koibito Park fee page: 有料エリア入館料 おとな（高校生以上）1,200円 (adult paid area 1,200 yen; child 600 yen).",
+              "before": "verified_paid",
               "afterPresent": true,
-              "after": "Paid factory-tour area: Adult (HS+) ¥1,200, Child (ages 4–JHS) ¥600, ages 3 and under free (¥200 discount for disability-handbook holders and 1 companion). Free areas (rose garden, shops, cafes) require no ticket; sweets workshops are charged separately.",
+              "after": "not_applicable",
               "beforeParentKeys": [
                 "state",
                 "provenance",
@@ -331822,13 +331832,52 @@
               ]
             },
             {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 1200,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 1200,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Shiroi Koibito Park fee page: 有料エリア入館料 おとな（高校生以上）1,200円 (adult paid area 1,200 yen; child 600 yen).",
+              "afterPresent": true,
+              "after": "The rose garden and shopping areas require no ticket. The factory tour and workshops are optional paid activities."
+            },
+            {
               "path": ["admission", "sourceUrls"],
               "beforePresent": true,
               "before": [
                 "http://www.shiroikoibitopark.jp/facility/counter.html"
               ],
               "afterPresent": true,
-              "after": ["https://www.shiroikoibitopark.jp/"]
+              "after": [
+                "https://www.shiroikoibitopark.jp/facility/counter.html"
+              ]
             },
             {
               "path": ["admission", "checkedAt"],
@@ -331943,7 +331992,7 @@
               "after": [
                 {
                   "type": "official",
-                  "url": "https://www.shiroikoibitopark.jp/",
+                  "url": "https://www.shiroikoibitopark.jp/facility/counter.html",
                   "title": "Shiroi Koibito Park official admission source",
                   "accessedAt": "2026-12-20"
                 }
