@@ -178,10 +178,22 @@ function scheduleStatusFor(
   return "descriptive";
 }
 
+// Nogeyama has announced a reopening year but no confirmed reopening day.
+export function isClosedForRenovation(id: string, date?: string): boolean {
+  if (id !== "nogeyama-zoo") return false;
+  const visit =
+    date ??
+    new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(
+      new Date(),
+    );
+  return visit >= "2027-01-07";
+}
+
 export function isOpeningHoursClosedOnDate(
   destination: Destination,
   isoDate: string,
 ): boolean {
+  if (isClosedForRenovation(destination.id, isoDate)) return true;
   const window = getOpeningHoursWindow(destination, isoDate);
   if (!window || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return false;
   const date = new Date(`${isoDate}T12:00:00Z`);

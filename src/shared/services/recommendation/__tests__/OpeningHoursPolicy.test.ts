@@ -302,3 +302,10 @@ describe("OpeningHoursPolicy", () => {
     });
   });
 });
+
+it("excludes Nogeyama from the first renovation day until reopening is confirmed", () => {
+  const zoo = { id: "nogeyama-zoo" } as Destination;
+  expect(isOpeningHoursClosedOnDate(zoo, "2027-01-06")).toBe(false);
+  expect(isOpeningHoursClosedOnDate(zoo, "2027-01-07")).toBe(true);
+  expect(isOpeningHoursClosedOnDate(zoo, "2028-05-05")).toBe(true);
+});

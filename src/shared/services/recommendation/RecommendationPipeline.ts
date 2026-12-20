@@ -1,3 +1,4 @@
+import { isClosedForRenovation } from "./OpeningHoursPolicy";
 import type { Destination } from "@/shared/types/destination";
 import { isOvernightDuration } from "@/shared/types/tripDuration";
 import {
@@ -196,7 +197,15 @@ export function runRecommendationPipeline(
     destinations,
   );
 
+  const dates = context.travelDates;
+  const lastDay =
+    dates?.endDate ??
+    dates?.days?.at(-1) ??
+    dates?.day3 ??
+    dates?.day2 ??
+    dates?.day1;
   const candidates = destinations
+    .filter((destination) => !isClosedForRenovation(destination.id, lastDay))
     .filter((destination) => destination.recommendationEligible !== false)
     .map((destination) => buildRecommendationCandidate(destination, context));
   const hasOrigin = hasPersonalizedOrigin(context);
