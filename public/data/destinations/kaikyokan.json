@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kaikyokan (Shimonoseki Marine Science Museum) before planning a visit.",
   "notesJa": "海響館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated aquarium parking lot; use nearby paid lots such as Mirai Park, Mirai Park 2, or Karato Market parking.",
+  "parkingJa": "専用駐車場なし。近隣の有料駐車場（みらいパーク、みらいパーク2、唐戸市場駐車場等）を利用。",
+  "openingHours": "09:30–17:30 (last admission 17:00). Open daily year-round (except occasional facility maintenance). Reopened August 1, 2025 following major renovation.",
+  "openingHoursJa": "9:30〜17:30（最終入館17:00）。年中無休（設備点検等による臨時休館を除く）。大規模改修工事を経て2025年8月1日にリニューアルオープン。",
   "content": {
     "en": {
       "name": "Kaikyokan (Shimonoseki Marine Science Museum)",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kaikyokan (Shimonoseki Marine Science Museum) before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general admission (same-day tickets and optional online tickets available); select hands-on programs may use advance booking.",
+      "parking": "No dedicated aquarium parking lot; use nearby paid lots such as Mirai Park, Mirai Park 2, or Karato Market parking.",
+      "openingHours": "09:30–17:30 (last admission 17:00). Open daily year-round (except occasional facility maintenance). Reopened August 1, 2025 following major renovation."
     },
     "ja": {
       "name": "海響館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "海響館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般入館は予約不要（当日券およびWEB入館券あり）。一部体験イベントは事前申込制の場合あり。",
+      "parking": "専用駐車場なし。近隣の有料駐車場（みらいパーク、みらいパーク2、唐戸市場駐車場等）を利用。",
+      "openingHours": "9:30〜17:30（最終入館17:00）。年中無休（設備点検等による臨時休館を除く）。大規模改修工事を経て2025年8月1日にリニューアルオープン。"
     }
   },
   "officialWebsite": "https://www.kaikyokan.com/",
@@ -140,9 +140,9 @@
       "max": 2500
     },
     "scope": "general_entry",
-    "basis": "Official Kaikyokan price page: 通常料金 一般 大人（高校生含む）2,500円 (adult 2,500 yen; child 1,200 yen).",
-    "sourceUrls": ["https://www.kaikyokan.com/price.php"],
-    "checkedAt": "2026-12-19",
+    "basis": "Post-renovation regular admission (from Aug 2025): Adult (HS+) ¥2,500, elementary/JHS ¥1,200, ages 3+ ¥500. Shimonoseki resident rates are lower with ID.",
+    "sourceUrls": ["https://www.kaikyokan.com/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +161,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Kaikyokan (Shimonoseki Marine Science Museum) in Shimonoseki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -225,8 +225,8 @@
         {
           "type": "official",
           "url": "https://www.kaikyokan.com/",
-          "title": "Kaikyokan (Shimonoseki Marine Science Museum) official information",
-          "accessedAt": "2026-12-19"
+          "title": "Kaikyokan (Shimonoseki Marine Science Museum) official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -250,6 +250,14 @@
           "title": "Japanese Wikipedia: 下関市立しものせき水族館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kaikyokan.com/",
+          "title": "Kaikyokan (Shimonoseki Marine Science Museum) official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +272,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.kaikyokan.com/"
+  },
+  "reservation": "Not required for general admission (same-day tickets and optional online tickets available); select hands-on programs may use advance booking.",
+  "reservationJa": "一般入館は予約不要（当日券およびWEB入館券あり）。一部体験イベントは事前申込制の場合あり。"
 }

@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for America-mura before planning a visit.",
   "notesJa": "アメリカ村の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated district parking lot; use nearby paid coin parking or commercial facility garages (e.g., Shinsaibashi BIG STEP).",
+  "parkingJa": "専用駐車場なし。周辺の有料コインパーキングや商業施設駐車場（心斎橋BIG STEP等）を利用。",
+  "openingHours": "District streets: open 24 hours. Individual shops and cafes vary (many operate roughly 11:00–20:00), while bars, clubs, and live houses stay open later.",
+  "openingHoursJa": "エリア散策：終日通行可能。各店舗・飲食店の営業時間は店舗により異なる（多くの物販店は11:00〜20:00頃、飲食店・ライブハウス等は深夜まで営業する店舗あり）。",
   "content": {
     "en": {
       "name": "America-mura",
@@ -47,9 +47,9 @@
         "Check the official website for access and facilities"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for America-mura before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for strolling the district; individual restaurants, live houses, and cinemas handle their own advance booking.",
+      "parking": "No dedicated district parking lot; use nearby paid coin parking or commercial facility garages (e.g., Shinsaibashi BIG STEP).",
+      "openingHours": "District streets: open 24 hours. Individual shops and cafes vary (many operate roughly 11:00–20:00), while bars, clubs, and live houses stay open later."
     },
     "ja": {
       "name": "アメリカ村",
@@ -60,12 +60,12 @@
         "公式サイトでアクセス・施設を確認"
       ],
       "notes": "アメリカ村の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "街の散策は予約不要。飲食店・ライブハウス・映画館等は各店舗の案内による。",
+      "parking": "専用駐車場なし。周辺の有料コインパーキングや商業施設駐車場（心斎橋BIG STEP等）を利用。",
+      "openingHours": "エリア散策：終日通行可能。各店舗・飲食店の営業時間は店舗により異なる（多くの物販店は11:00〜20:00頃、飲食店・ライブハウス等は深夜まで営業する店舗あり）。"
     }
   },
-  "officialWebsite": "https://www.americamura.jp/",
+  "officialWebsite": "https://americamura.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Amerikamura_2014.jpg/1280px-Amerikamura_2014.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Amerikamura_2014.jpg/1280px-Amerikamura_2014.jpg",
@@ -138,9 +138,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official America-mura shopping association site presents America-mura as an open public shopping/street district; shops, dining, events and parking are separate.",
-    "sourceUrls": ["https://www.americamura.jp/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Public urban shopping and youth-culture district with free street access; shopping, dining, and entertainment venues charge separately.",
+    "sourceUrls": ["https://americamura.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +161,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added America-mura in Osaka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -182,6 +182,12 @@
         "url": "https://en.wikipedia.org/wiki/Amerikamura",
         "title": "English Wikipedia: Amerikamura",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://americamura.jp/",
+        "title": "America-mura official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -248,9 +254,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.osaka.lg.jp/",
-          "title": "America-mura official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://americamura.jp/",
+          "title": "America-mura official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -286,6 +292,14 @@
           "title": "English Wikipedia: Amerikamura",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://americamura.jp/",
+          "title": "America-mura official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -300,5 +314,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://americamura.jp/"
+  },
+  "reservation": "Not required for strolling the district; individual restaurants, live houses, and cinemas handle their own advance booking.",
+  "reservationJa": "街の散策は予約不要。飲食店・ライブハウス・映画館等は各店舗の案内による。"
 }

@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hiroshima City Museum of Contemporary Art before planning a visit.",
   "notesJa": "広島市現代美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No general dedicated parking lot; use nearby Hijiyama Park or partner lots. Dedicated on-site accessible parking is available by prior phone inquiry (082-264-1121).",
+  "parkingJa": "一般来館者用の専用駐車場なし（比治山公園内駐車場等を利用）。配慮が必要な方向けの敷地内専用駐車場は事前連絡（082-264-1121）で利用可。",
+  "openingHours": "10:00–17:00 (last admission 16:30); closed Mondays (open if a holiday or Aug 6, closed next weekday) and Dec 27–Jan 1.",
+  "openingHoursJa": "10:00〜17:00（入館は閉館30分前まで）。休館日：月曜日（祝休日・8月6日の場合は開館し翌平日休館）、年末年始（12月27日〜1月1日）。",
   "content": {
     "en": {
       "name": "Hiroshima City Museum of Contemporary Art",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hiroshima City Museum of Contemporary Art before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general exhibition viewing; childcare service and select events use advance booking.",
+      "parking": "No general dedicated parking lot; use nearby Hijiyama Park or partner lots. Dedicated on-site accessible parking is available by prior phone inquiry (082-264-1121).",
+      "openingHours": "10:00–17:00 (last admission 16:30); closed Mondays (open if a holiday or Aug 6, closed next weekday) and Dec 27–Jan 1."
     },
     "ja": {
       "name": "広島市現代美術館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "広島市現代美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "通常観覧は予約不要。託児サービスや一部イベントは事前申込制。",
+      "parking": "一般来館者用の専用駐車場なし（比治山公園内駐車場等を利用）。配慮が必要な方向けの敷地内専用駐車場は事前連絡（082-264-1121）で利用可。",
+      "openingHours": "10:00〜17:00（入館は閉館30分前まで）。休館日：月曜日（祝休日・8月6日の場合は開館し翌平日休館）、年末年始（12月27日〜1月1日）。"
     }
   },
   "officialWebsite": "https://www.hiroshima-moca.jp/",
@@ -134,15 +134,16 @@
   "admission": {
     "state": "verified_paid",
     "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
       "kind": "bounded",
       "min": 350,
       "max": 350
     },
     "scope": "general_entry",
-    "basis": "Official Hiroshima MOCA guide: 観覧料 コレクション展 一般 350円 (adult collection exhibition 350 yen; special exhibitions vary).",
-    "sourceUrls": ["https://www.hiroshima-moca.jp/moca/guide/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Collection exhibition: Adult ¥350, university ¥250, HS/65+ ¥150, JHS and under free (free on 3rd Sunday each month). Special exhibitions are priced separately.",
+    "sourceUrls": ["https://www.hiroshima-moca.jp/moca/guide"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -163,9 +164,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Hiroshima City Museum of Contemporary Art in Hiroshima City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -184,6 +185,12 @@
         "url": "https://en.wikipedia.org/wiki/Hiroshima_City_Museum_of_Contemporary_Art",
         "title": "English Wikipedia: Hiroshima City Museum of Contemporary Art",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hiroshima-moca.jp/moca/guide",
+        "title": "Hiroshima City Museum of Contemporary Art official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -250,9 +257,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.hiroshima-moca.jp/",
-          "title": "Hiroshima City Museum of Contemporary Art official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.hiroshima-moca.jp/moca/guide",
+          "title": "Hiroshima City Museum of Contemporary Art official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -288,6 +295,14 @@
           "title": "English Wikipedia: Hiroshima City Museum of Contemporary Art",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.hiroshima-moca.jp/moca/guide",
+          "title": "Hiroshima City Museum of Contemporary Art official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -302,5 +317,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.hiroshima-moca.jp/moca/guide"
+  },
+  "reservation": "Not required for general exhibition viewing; childcare service and select events use advance booking.",
+  "reservationJa": "通常観覧は予約不要。託児サービスや一部イベントは事前申込制。"
 }

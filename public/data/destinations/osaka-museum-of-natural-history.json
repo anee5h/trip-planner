@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Osaka Museum of Natural History before planning a visit.",
   "notesJa": "大阪市立自然史博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated museum parking; use paid Nagai Park parking lots (closest is Nagai Botanical Garden South Lot).",
+  "parkingJa": "博物館専用駐車場なし。長居公園内の有料駐車場を利用（最寄りは長居植物園前／南駐車場）。",
+  "openingHours": "Mar–Oct: 09:30–17:00 (last admission 16:30); Nov–Feb: 09:30–16:30 (last admission 16:00). Closed Mondays (or next weekday if a holiday) and Dec 28–Jan 4.",
+  "openingHoursJa": "3〜10月：9:30〜17:00（入館16:30まで）。11〜2月：9:30〜16:30（入館16:00まで）。休館日：月曜日（祝日の場合は翌平日）、年末年始（12月28日〜1月4日）。",
   "content": {
     "en": {
       "name": "Osaka Museum of Natural History",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Osaka Museum of Natural History before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits.",
+      "parking": "No dedicated museum parking; use paid Nagai Park parking lots (closest is Nagai Botanical Garden South Lot).",
+      "openingHours": "Mar–Oct: 09:30–17:00 (last admission 16:30); Nov–Feb: 09:30–16:30 (last admission 16:00). Closed Mondays (or next weekday if a holiday) and Dec 28–Jan 4."
     },
     "ja": {
       "name": "大阪市立自然史博物館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "大阪市立自然史博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人観覧は予約不要。",
+      "parking": "博物館専用駐車場なし。長居公園内の有料駐車場を利用（最寄りは長居植物園前／南駐車場）。",
+      "openingHours": "3〜10月：9:30〜17:00（入館16:30まで）。11〜2月：9:30〜16:30（入館16:00まで）。休館日：月曜日（祝日の場合は翌平日）、年末年始（12月28日〜1月4日）。"
     }
   },
   "officialWebsite": "https://omnh.jp/",
@@ -140,9 +140,9 @@
       "max": 300
     },
     "scope": "general_entry",
-    "basis": "Official Osaka Museum of Natural History guide: 入場料 大人 300円 (adult 300 yen; high-school/university 200 yen; junior high and younger free).",
-    "sourceUrls": ["https://omnh.jp/guide_top/guide"],
-    "checkedAt": "2026-12-19",
+    "basis": "Permanent exhibition: Adult ¥300; High school/University ¥200; Junior high and under free (Osaka City residents 65+ and disability certificate holders free with ID). Museum ticket also grants entry to Nagai Botanical Garden except on museum closed/free days. Special exhibitions priced separately.",
+    "sourceUrls": ["https://omnh.jp/guide_top/guide", "https://omnh.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -163,9 +163,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Osaka Museum of Natural History in Osaka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -184,6 +184,12 @@
         "url": "https://en.wikipedia.org/wiki/Osaka_Museum_of_Natural_History",
         "title": "English Wikipedia: Osaka Museum of Natural History",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://omnh.jp/guide_top/guide",
+        "title": "Osaka Museum of Natural History official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -250,9 +256,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://omnh.jp/",
-          "title": "Osaka Museum of Natural History official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://omnh.jp/guide_top/guide",
+          "title": "Osaka Museum of Natural History official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -288,6 +294,20 @@
           "title": "English Wikipedia: Osaka Museum of Natural History",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://omnh.jp/guide_top/guide",
+          "title": "Osaka Museum of Natural History official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://omnh.jp/",
+          "title": "Osaka Museum of Natural History official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -302,5 +322,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://omnh.jp/guide_top/guide"
+  },
+  "reservation": "Not required for individual visits.",
+  "reservationJa": "個人観覧は予約不要。"
 }

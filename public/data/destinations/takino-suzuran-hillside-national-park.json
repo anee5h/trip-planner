@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Takino Suzuran Hillside National Park before planning a visit.",
   "notesJa": "滝野すずらん丘陵公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking (cash only, ~2,210 spaces across park gates): standard car ¥500, large vehicle/bus ¥1,300, motorcycle ¥200 per day. One-time payment covers movement between park lots on the same day.",
+  "parkingJa": "有料駐車場あり（現金のみ、各ゲート合計約2,210台）：普通車 500円、大型車（バス等） 1,300円、二輪車 200円（1日あたり）。利用当日に限り1回の支払いで各駐車場間の移動が可能。",
+  "openingHours": "Park grounds open seasonally (last entry 1 hour before closing): Spring (Apr 20–May 31) 9:00–17:00; Summer (Jun 1–Aug 31) 9:00–18:00; Autumn (Sep 1–Nov 10) 9:00–17:00; White Season / Takino Snow World (Dec 23–Mar 31) 9:00–16:00. Seasonal maintenance closures Apr 1–19 and Nov 11–Dec 22.",
+  "openingHoursJa": "公園敷地は季節営業（入園は閉園1時間前まで）：春（4月20日～5月31日）9:00～17:00、夏（6月1日～8月31日）9:00～18:00、秋（9月1日～11月10日）9:00～17:00、ホワイトシーズン（滝野スノーワールド、12月23日～3月31日）9:00～16:00。休園期間：4月1日～19日、11月11日～12月22日。",
   "content": {
     "en": {
       "name": "Takino Suzuran Hillside National Park",
@@ -48,9 +48,8 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Takino Suzuran Hillside National Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Paid parking (cash only, ~2,210 spaces across park gates): standard car ¥500, large vehicle/bus ¥1,300, motorcycle ¥200 per day. One-time payment covers movement between park lots on the same day.",
+      "openingHours": "Park grounds open seasonally (last entry 1 hour before closing): Spring (Apr 20–May 31) 9:00–17:00; Summer (Jun 1–Aug 31) 9:00–18:00; Autumn (Sep 1–Nov 10) 9:00–17:00; White Season / Takino Snow World (Dec 23–Mar 31) 9:00–16:00. Seasonal maintenance closures Apr 1–19 and Nov 11–Dec 22."
     },
     "ja": {
       "name": "滝野すずらん丘陵公園",
@@ -61,12 +60,11 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "滝野すずらん丘陵公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "有料駐車場あり（現金のみ、各ゲート合計約2,210台）：普通車 500円、大型車（バス等） 1,300円、二輪車 200円（1日あたり）。利用当日に限り1回の支払いで各駐車場間の移動が可能。",
+      "openingHours": "公園敷地は季節営業（入園は閉園1時間前まで）：春（4月20日～5月31日）9:00～17:00、夏（6月1日～8月31日）9:00～18:00、秋（9月1日～11月10日）9:00～17:00、ホワイトシーズン（滝野スノーワールド、12月23日～3月31日）9:00～16:00。休園期間：4月1日～19日、11月11日～12月22日。"
     }
   },
-  "officialWebsite": "https://www.takinopark.com/",
+  "officialWebsite": "https://takinopark.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg/1280px-%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg/1280px-%E6%BB%9D%E9%87%8E%E3%81%99%E3%81%9A%E3%82%89%E3%82%93%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92_%28Takino_national_government_park%29_-_panoramio_%2816%29.jpg",
@@ -141,9 +139,12 @@
       "max": 450
     },
     "scope": "general_entry",
-    "basis": "Official Takino Suzuran Hillside National Park fee page: グリーンシーズン（4/20～11/10）大人（15歳以上）通常料金 450円; ホワイトシーズン（12/23～3/31）入園料無料（駐車料金別途）. Bounded 0–450 yen covers seasonal range; winter free.",
-    "sourceUrls": ["https://takinopark.com/guide/fee/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Takino Park fee page lists Green Season (Apr 20–Nov 10) admission ¥450 for adults (15+), ¥210 for seniors (65+), and free for children under 15; White Season (Dec 23–Mar 31) park admission is free (parking is charged separately).",
+    "sourceUrls": [
+      "https://takinopark.com/guide/fee/",
+      "https://takinopark.com/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -164,9 +165,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Takino Suzuran Hillside National Park in Sapporo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -185,6 +186,18 @@
         "url": "https://en.wikipedia.org/wiki/Takino_Suzuran_Hillside_National_Government_Park",
         "title": "English Wikipedia: Takino Suzuran Hillside National Government Park",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://takinopark.com/",
+        "title": "Takino Suzuran Hillside National Park official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://takinopark.com/guide/fee/",
+        "title": "Takino Suzuran Hillside National Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -251,9 +264,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.takinopark.com/",
-          "title": "Takino Suzuran Hillside National Park official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://takinopark.com/guide/fee/",
+          "title": "Takino Suzuran Hillside National Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -289,6 +302,20 @@
           "title": "English Wikipedia: Takino Suzuran Hillside National Government Park",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://takinopark.com/guide/fee/",
+          "title": "Takino Suzuran Hillside National Park official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://takinopark.com/",
+          "title": "Takino Suzuran Hillside National Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -303,5 +330,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://takinopark.com/guide/fee/"
   }
 }

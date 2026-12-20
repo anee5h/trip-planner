@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hozenji Yokocho before planning a visit.",
   "notesJa": "法善寺横丁の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated parking lot (pedestrian-only alleyway); use nearby paid parking in Namba.",
+  "parkingJa": "専用駐車場なし（車両進入不可）。難波周辺の有料駐車場を利用。",
+  "openingHours": "Alleyway: open 24 hours for pedestrian strolling. Dining and shop hours vary by establishment (many restaurants open from late afternoon or evening).",
+  "openingHoursJa": "横丁の通行・散策：終日可能。各店舗の営業時間・定休日は店舗により異なる（夕方〜夜を中心に営業する飲食店が多い）。",
   "content": {
     "en": {
       "name": "Hozenji Yokocho",
@@ -48,9 +48,9 @@
         "Check individual shop hours before visiting"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hozenji Yokocho before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required to walk the alleyway; popular restaurants along the lane often recommend advance booking.",
+      "parking": "No dedicated parking lot (pedestrian-only alleyway); use nearby paid parking in Namba.",
+      "openingHours": "Alleyway: open 24 hours for pedestrian strolling. Dining and shop hours vary by establishment (many restaurants open from late afternoon or evening)."
     },
     "ja": {
       "name": "法善寺横丁",
@@ -61,9 +61,9 @@
         "各店舗の営業時間を確認"
       ],
       "notes": "法善寺横丁の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "横丁の散策は予約不要。人気飲食店は事前申込を推奨する場合あり。",
+      "parking": "専用駐車場なし（車両進入不可）。難波周辺の有料駐車場を利用。",
+      "openingHours": "横丁の通行・散策：終日可能。各店舗の営業時間・定休日は店舗により異なる（夕方〜夜を中心に営業する飲食店が多い）。"
     }
   },
   "officialWebsite": "https://osaka-info.jp/spot/hozenji-yokocho/",
@@ -139,9 +139,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Osaka Convention & Tourism Bureau page presents Hozenji Yokocho as an open stone-paved alley of shops and dining; shops, meals, temple offerings and events are separate.",
+    "basis": "Historic stone-paved pedestrian alleyway with free public access; dining and shopping are charged separately.",
     "sourceUrls": ["https://osaka-info.jp/spot/hozenji-yokocho/"],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Hozenji Yokocho in Osaka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +177,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%96%84%E5%AF%BA",
         "title": "Japanese Wikipedia: 法善寺",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://osaka-info.jp/spot/hozenji-yokocho/",
+        "title": "Hozenji Yokocho official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +231,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.osaka.lg.jp/",
-          "title": "Hozenji Yokocho official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://osaka-info.jp/spot/hozenji-yokocho/",
+          "title": "Hozenji Yokocho official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +257,14 @@
           "title": "Japanese Wikipedia: 法善寺",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://osaka-info.jp/spot/hozenji-yokocho/",
+          "title": "Hozenji Yokocho official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +279,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://osaka-info.jp/spot/hozenji-yokocho/"
+  },
+  "reservation": "Not required to walk the alleyway; popular restaurants along the lane often recommend advance booking.",
+  "reservationJa": "横丁の散策は予約不要。人気飲食店は事前申込を推奨する場合あり。"
 }

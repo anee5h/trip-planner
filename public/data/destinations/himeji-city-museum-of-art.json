@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Himeji City Museum of Art before planning a visit.",
   "notesJa": "姫路市立美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated museum parking; use nearby paid public parking lots around Himeji Castle.",
+  "parkingJa": "美術館専用駐車場なし。姫路城周辺の有料公営駐車場等を利用。",
+  "openingHours": "TEMPORARILY CLOSED for major HVAC/facility renovation from Apr 1, 2026 through late Dec 2027 (scheduled), including the museum cafe. Museum garden remains open 09:00–17:00 except Mondays (or next weekday if a holiday) and Dec 25–Jan 5. Normal museum hours: 10:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday) and Dec 25–Jan 5.",
+  "openingHoursJa": "館内空調設備等の大規模修繕のため全館長期休館中（2026年4月1日〜2027年12月末予定、館内カフェ含む）。庭園のみ開放：9:00〜17:00（月曜・祝日の翌平日、12/25〜1/5を除く）。通常開館時間：10:00〜17:00（入館16:30まで）。",
   "content": {
     "en": {
       "name": "Himeji City Museum of Art",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Himeji City Museum of Art before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not applicable during full-building renovation closure.",
+      "parking": "No dedicated museum parking; use nearby paid public parking lots around Himeji Castle.",
+      "openingHours": "TEMPORARILY CLOSED for major HVAC/facility renovation from Apr 1, 2026 through late Dec 2027 (scheduled), including the museum cafe. Museum garden remains open 09:00–17:00 except Mondays (or next weekday if a holiday) and Dec 25–Jan 5. Normal museum hours: 10:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday) and Dec 25–Jan 5."
     },
     "ja": {
       "name": "姫路市立美術館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "姫路市立美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "全館休館中のため利用不可。",
+      "parking": "美術館専用駐車場なし。姫路城周辺の有料公営駐車場等を利用。",
+      "openingHours": "館内空調設備等の大規模修繕のため全館長期休館中（2026年4月1日〜2027年12月末予定、館内カフェ含む）。庭園のみ開放：9:00〜17:00（月曜・祝日の翌平日、12/25〜1/5を除く）。通常開館時間：10:00〜17:00（入館16:30まで）。"
     }
   },
   "officialWebsite": "https://www.city.himeji.lg.jp/art/",
@@ -132,18 +132,21 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "verified_paid",
+    "state": "unavailable",
     "provenance": "verified_source",
+    "reasonCode": "temporarily_closed",
     "cost": {
-      "kind": "bounded",
-      "min": 210,
-      "max": 210
+      "kind": "unavailable",
+      "reason": "temporarily_closed"
     },
     "scope": "general_entry",
-    "basis": "Official Himeji City Museum of Art guidance: 國富奎三コレクション室 観覧料 一般 通常 210円 (collection gallery adult 210 yen; special exhibitions priced separately).",
-    "sourceUrls": ["https://www.city.himeji.lg.jp/art/0000007568.html"],
-    "checkedAt": "2026-12-19",
-    "reviewIntervalMonths": 12
+    "basis": "Full museum building (including cafe) temporarily closed Apr 1, 2026–late Dec 2027 (scheduled) for major renovation. Normal permanent collection (Kunitomi Keizo Collection Room) fee was ¥210 adult (under 18 free); special exhibitions vary by exhibition.",
+    "sourceUrls": [
+      "https://www.city.himeji.lg.jp/art/0000032163.html",
+      "https://www.city.himeji.lg.jp/art/0000007568.html"
+    ],
+    "checkedAt": "2026-12-20",
+    "reviewIntervalMonths": 6
   },
   "localTransport": {
     "kind": "unavailable",
@@ -163,9 +166,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Himeji City Museum of Art in Himeji City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -178,6 +181,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
         "title": "Japanese Wikipedia: 姫路市立美術館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.himeji.lg.jp/art/0000032163.html",
+        "title": "Himeji City Museum of Art official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.himeji.lg.jp/art/0000007568.html",
+        "title": "Himeji City Museum of Art official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -226,9 +241,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.himeji.lg.jp/art/",
-          "title": "Himeji City Museum of Art official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.himeji.lg.jp/art/0000032163.html",
+          "title": "Himeji City Museum of Art official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -252,6 +267,20 @@
           "title": "Japanese Wikipedia: 姫路市立美術館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.himeji.lg.jp/art/0000032163.html",
+          "title": "Himeji City Museum of Art official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.himeji.lg.jp/art/0000007568.html",
+          "title": "Himeji City Museum of Art official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -266,5 +295,12 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.himeji.lg.jp/art/0000032163.html"
+  },
+  "reservation": "Not applicable during full-building renovation closure.",
+  "reservationJa": "全館休館中のため利用不可。",
+  "recommendationEligible": false
 }

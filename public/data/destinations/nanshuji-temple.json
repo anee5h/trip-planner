@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nanshuji Temple before planning a visit.",
   "notesJa": "南宗寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking available (approx. 30 spaces).",
+  "parkingJa": "無料駐車場あり（約30台）。",
+  "openingHours": "09:00–16:00.",
+  "openingHoursJa": "9:00〜16:00。",
   "content": {
     "en": {
       "name": "Nanshuji Temple",
@@ -47,9 +47,9 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nanshuji Temple before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits.",
+      "parking": "Free parking available (approx. 30 spaces).",
+      "openingHours": "09:00–16:00."
     },
     "ja": {
       "name": "南宗寺",
@@ -60,12 +60,12 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "南宗寺の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人拝観は予約不要。",
+      "parking": "無料駐車場あり（約30台）。",
+      "openingHours": "9:00〜16:00。"
     }
   },
-  "officialWebsite": "https://www.city.sakai.lg.jp/",
+  "officialWebsite": "https://www.sakai-tcb.or.jp/spot/detail/121",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/130202_Nanshuji_Sakai_Osaka_pref_Japan07n.jpg/1280px-130202_Nanshuji_Sakai_Osaka_pref_Japan07n.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/130202_Nanshuji_Sakai_Osaka_pref_Japan07n.jpg/1280px-130202_Nanshuji_Sakai_Osaka_pref_Japan07n.jpg",
@@ -131,16 +131,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 400,
+      "max": 400
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Adult ¥400; Junior/Senior high school ¥300; Elementary school ¥200.",
+    "sourceUrls": ["https://www.sakai-tcb.or.jp/spot/detail/121"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Nanshuji Temple in Sakai City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -182,6 +183,12 @@
         "url": "https://en.wikipedia.org/wiki/Nansh%C5%AB-ji",
         "title": "English Wikipedia: Nanshū-ji",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sakai-tcb.or.jp/spot/detail/121",
+        "title": "Nanshuji Temple official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -248,9 +255,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.sakai.lg.jp/",
-          "title": "Nanshuji Temple official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.sakai-tcb.or.jp/spot/detail/121",
+          "title": "Nanshuji Temple official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -286,6 +293,14 @@
           "title": "English Wikipedia: Nanshū-ji",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.sakai-tcb.or.jp/spot/detail/121",
+          "title": "Nanshuji Temple official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -300,5 +315,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.sakai-tcb.or.jp/spot/detail/121"
+  },
+  "reservation": "Not required for individual visits.",
+  "reservationJa": "個人拝観は予約不要。"
 }

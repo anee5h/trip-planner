@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Osaka Museum of History before planning a visit.",
   "notesJa": "大阪歴史博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Basement (B2) paid parking (height limit 2.1 m), open 08:00–21:00. ¥500 for the first hour, then ¥200 per 30 min.",
+  "parkingJa": "地下2階に有料駐車場あり（車高制限2.1m）、営業時間8:00〜21:00。最初の1時間500円、以降30分ごと200円。",
+  "openingHours": "09:30–17:00 (last admission 16:30); closed Tuesdays (or next weekday if a holiday) and Dec 28–Jan 4.",
+  "openingHoursJa": "9:30〜17:00（入館は16:30まで）。休館日：毎週火曜日（祝日の場合は翌平日）、年末年始（12月28日〜1月4日）。",
   "content": {
     "en": {
       "name": "Osaka Museum of History",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Osaka Museum of History before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; online tickets are available.",
+      "parking": "Basement (B2) paid parking (height limit 2.1 m), open 08:00–21:00. ¥500 for the first hour, then ¥200 per 30 min.",
+      "openingHours": "09:30–17:00 (last admission 16:30); closed Tuesdays (or next weekday if a holiday) and Dec 28–Jan 4."
     },
     "ja": {
       "name": "大阪歴史博物館",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "大阪歴史博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人観覧は予約不要（Webチケット購入可）。",
+      "parking": "地下2階に有料駐車場あり（車高制限2.1m）、営業時間8:00〜21:00。最初の1時間500円、以降30分ごと200円。",
+      "openingHours": "9:30〜17:00（入館は16:30まで）。休館日：毎週火曜日（祝日の場合は翌平日）、年末年始（12月28日〜1月4日）。"
     }
   },
-  "officialWebsite": "http://www.mus-his.city.osaka.jp/",
+  "officialWebsite": "https://www.osakamushis.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg/1280px-140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg/1280px-140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg",
@@ -132,16 +132,20 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 600,
+      "max": 600
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Permanent exhibition: Adult ¥600; High school/University ¥400; Junior high and under free (Osaka City residents 65+ and disability certificate holders free with ID). Special exhibitions priced separately.",
+    "sourceUrls": [
+      "https://www.osakamushis.jp/visit/fee.html",
+      "https://www.osakamushis.jp/visit/access.html"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +166,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Osaka Museum of History in Osaka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +187,24 @@
         "url": "https://en.wikipedia.org/wiki/Osaka_Museum_of_History",
         "title": "English Wikipedia: Osaka Museum of History",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.osakamushis.jp/",
+        "title": "Osaka Museum of History official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.osakamushis.jp/visit/fee.html",
+        "title": "Osaka Museum of History official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.osakamushis.jp/visit/access.html",
+        "title": "Osaka Museum of History official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +271,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://www.mus-his.city.osaka.jp/",
-          "title": "Osaka Museum of History official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.osakamushis.jp/visit/fee.html",
+          "title": "Osaka Museum of History official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +309,20 @@
           "title": "English Wikipedia: Osaka Museum of History",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.osakamushis.jp/visit/fee.html",
+          "title": "Osaka Museum of History official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.osakamushis.jp/visit/access.html",
+          "title": "Osaka Museum of History official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +337,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.osakamushis.jp/visit/fee.html"
+  },
+  "reservation": "Not required for individual visits; online tickets are available.",
+  "reservationJa": "個人観覧は予約不要（Webチケット購入可）。"
 }

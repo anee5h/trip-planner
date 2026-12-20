@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Okayama Prefectural Museum before planning a visit.",
   "notesJa": "岡山県立博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Uses the adjacent paid Okayama Korakuen parking lot (standard cars ¥100 per 40 minutes / ~¥100 per hour).",
+  "parkingJa": "隣接する岡山後楽園の有料駐車場（共用）を利用（普通車40分100円等）。",
+  "openingHours": "Apr–Sep: 09:00–18:00; Oct–Mar: 09:30–17:00. Closed Mondays (next weekday if a holiday), Dec 28–31, and exhibition changeover periods.",
+  "openingHoursJa": "4月〜9月：9:00〜18:00／10月〜3月：9:30〜17:00。休館日：毎週月曜日（祝日の場合は翌平日）、年末年始（12月28日〜31日）、展示替え期間。",
   "content": {
     "en": {
       "name": "Okayama Prefectural Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Okayama Prefectural Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for permanent and regular exhibitions; special lectures or workshops may use advance application.",
+      "parking": "Uses the adjacent paid Okayama Korakuen parking lot (standard cars ¥100 per 40 minutes / ~¥100 per hour).",
+      "openingHours": "Apr–Sep: 09:00–18:00; Oct–Mar: 09:30–17:00. Closed Mondays (next weekday if a holiday), Dec 28–31, and exhibition changeover periods."
     },
     "ja": {
       "name": "岡山県立博物館",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "岡山県立博物館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "平常展・企画展の個人観覧は予約不要。講演会・ワークショップ等は事前申込制の場合あり。",
+      "parking": "隣接する岡山後楽園の有料駐車場（共用）を利用（普通車40分100円等）。",
+      "openingHours": "4月〜9月：9:00〜18:00／10月〜3月：9:30〜17:00。休館日：毎週月曜日（祝日の場合は翌平日）、年末年始（12月28日〜31日）、展示替え期間。"
     }
   },
-  "officialWebsite": "https://www.pref.okayama.jp/site/kenhaku/",
+  "officialWebsite": "https://www.pref.okayama.lg.jp/site/kenhaku/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/160702_Okayama_Prefectural_Museum_Okayama_Japan01s3.jpg/1280px-160702_Okayama_Prefectural_Museum_Okayama_Japan01s3.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/160702_Okayama_Prefectural_Museum_Okayama_Japan01s3.jpg/1280px-160702_Okayama_Prefectural_Museum_Okayama_Japan01s3.jpg",
@@ -132,16 +132,18 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 260,
+      "max": 260
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Regular exhibition: Adult ¥260 (group 30+ ¥210), senior 65+ ¥130, HS and under free. Special exhibitions are priced separately per exhibition.",
+    "sourceUrls": ["https://www.pref.okayama.lg.jp/site/kenhaku/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +164,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Okayama Prefectural Museum in Okayama City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -183,6 +185,12 @@
         "url": "https://en.wikipedia.org/wiki/Okayama_Prefectural_Museum",
         "title": "English Wikipedia: Okayama Prefectural Museum",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.pref.okayama.lg.jp/site/kenhaku/",
+        "title": "Okayama Prefectural Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -249,9 +257,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.pref.okayama.jp/site/kenhaku/",
-          "title": "Okayama Prefectural Museum official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.pref.okayama.lg.jp/site/kenhaku/",
+          "title": "Okayama Prefectural Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -287,6 +295,14 @@
           "title": "English Wikipedia: Okayama Prefectural Museum",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.pref.okayama.lg.jp/site/kenhaku/",
+          "title": "Okayama Prefectural Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +317,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.pref.okayama.lg.jp/site/kenhaku/"
+  },
+  "reservation": "Not required for permanent and regular exhibitions; special lectures or workshops may use advance application.",
+  "reservationJa": "平常展・企画展の個人観覧は予約不要。講演会・ワークショップ等は事前申込制の場合あり。"
 }

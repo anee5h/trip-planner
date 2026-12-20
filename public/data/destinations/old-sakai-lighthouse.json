@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Old Sakai Lighthouse before planning a visit.",
   "notesJa": "旧堺燈台の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated parking; use nearby paid coin parking or public transit (15-min walk from Nankai Sakai Station).",
+  "parkingJa": "専用駐車場なし。周辺の有料コインパーキングを利用するか公共交通機関推奨（南海「堺」駅徒歩約15分）。",
+  "openingHours": "Exterior viewing only; the interior is normally closed to the public, with occasional special openings during events.",
+  "openingHoursJa": "外観見学のみ可能。内部は通常非公開（イベント開催時等に特別公開される場合あり）。",
   "content": {
     "en": {
       "name": "Old Sakai Lighthouse",
@@ -47,9 +47,9 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Old Sakai Lighthouse before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for exterior viewing.",
+      "parking": "No dedicated parking; use nearby paid coin parking or public transit (15-min walk from Nankai Sakai Station).",
+      "openingHours": "Exterior viewing only; the interior is normally closed to the public, with occasional special openings during events."
     },
     "ja": {
       "name": "旧堺燈台",
@@ -60,12 +60,12 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "旧堺燈台の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "外観見学は予約不要。",
+      "parking": "専用駐車場なし。周辺の有料コインパーキングを利用するか公共交通機関推奨（南海「堺」駅徒歩約15分）。",
+      "openingHours": "外観見学のみ可能。内部は通常非公開（イベント開催時等に特別公開される場合あり）。"
     }
   },
-  "officialWebsite": "https://www.city.sakai.lg.jp/",
+  "officialWebsite": "https://www.sakai-tcb.or.jp/spot/detail/51",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1280px-Old_Sakai_Lighthouse.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Old_Sakai_Lighthouse.jpg/1280px-Old_Sakai_Lighthouse.jpg",
@@ -131,16 +131,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_free",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
-    "scope": "open_area",
-    "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "general_entry",
+    "basis": "FREE_ENTRY: Exterior viewing at Sakai Old Port is free.",
+    "sourceUrls": ["https://www.sakai-tcb.or.jp/spot/detail/51"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -161,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Old Sakai Lighthouse in Sakai City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -182,6 +183,12 @@
         "url": "https://en.wikipedia.org/wiki/Old_Sakai_Lighthouse",
         "title": "English Wikipedia: Old Sakai Lighthouse",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sakai-tcb.or.jp/spot/detail/51",
+        "title": "Old Sakai Lighthouse official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -248,9 +255,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.sakai.lg.jp/",
-          "title": "Old Sakai Lighthouse official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.sakai-tcb.or.jp/spot/detail/51",
+          "title": "Old Sakai Lighthouse official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -286,6 +293,14 @@
           "title": "English Wikipedia: Old Sakai Lighthouse",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.sakai-tcb.or.jp/spot/detail/51",
+          "title": "Old Sakai Lighthouse official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -300,5 +315,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.sakai-tcb.or.jp/spot/detail/51"
+  },
+  "reservation": "Not required for exterior viewing.",
+  "reservationJa": "外観見学は予約不要。"
 }

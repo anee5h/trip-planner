@@ -165,79 +165,83 @@ describe("KAI-565 city coverage PR 4", () => {
       expect(p.role, id).toBe("poi");
       expect(p.status, id).toBe("published");
       expect(p.addedAt, id).toBe("2026-12-19");
-      expect(p.officialWebsite, id).toMatch(/^https?:\/\//);
+      expect(p.officialWebsite, id).toMatch(/^https:\/\//);
       expect(p.officialWebsite, id).not.toContain("wikipedia.org");
       expect(p.ratings, id).toBeUndefined();
       expect(p.ratingMetadata, id).toBeUndefined();
       expect(p.ratingsSchemaVersion, id).toBeUndefined();
       expect(p.imageMetadata?.sourceUrl, id).toContain("commons.wikimedia.org");
-      // No verifiedAt claim for placeholder opening-hours copy.
-      expect(p.openingHoursMetadata, id).toBeUndefined();
+      expect(p.openingHours, id).not.toContain(
+        "See the official website for current opening hours",
+      );
+      expect(p.openingHoursMetadata?.sourceUrl, id).toMatch(/^https:\/\//);
+      expect(p.openingHoursMetadata?.verifiedAt, id).toBe("2026-12-20");
       expect(p.content?.en?.description, id).toBeTruthy();
       expect(p.content?.ja?.description?.length, id).toBeGreaterThan(10);
       const a = p.admission!;
+      expect(a.reasonCode, id).not.toBe("source_missing");
       if (a.state === "unavailable") {
-        expect(a, id).toMatchObject({
-          provenance: "none",
-          reasonCode: "source_missing",
-          cost: { kind: "unavailable", reason: "source_missing" },
-        });
-        expect(p.editorial?.fieldSources?.admission, id).toBeUndefined();
-      } else if (a.state === "not_applicable") {
-        expect(a, id).toMatchObject({
-          provenance: "verified_source",
-          cost: { kind: "not_applicable" },
-          scope: "open_area",
-        });
-        expect(a.sourceUrls?.length, id).toBeGreaterThan(0);
+        expect(a.reasonCode, id).toBe("temporarily_closed");
+        expect(p.recommendationEligible, id).toBe(false);
+      } else {
+        expect(a.provenance, id).toBe("verified_source");
+      }
+      expect(a.sourceUrls?.length, id).toBeGreaterThan(0);
+      for (const url of a.sourceUrls ?? [])
+        expect(new URL(url).protocol, id).toBe("https:");
+      if (a.state === "not_applicable") {
+        expect(a.scope, id).toBe("open_area");
+        expect(a.cost.kind, id).toBe("not_applicable");
         expect(
-          a.sourceUrls?.every((u) => u.startsWith("http")),
-          id,
-        ).toBe(true);
-        expect(
-          a.sourceUrls?.some((u) => {
-            const parsed = new URL(u);
-            return (
-              parsed.pathname !== "/" || !/\.lg\.jp$/i.test(parsed.hostname)
-            );
+          a.sourceUrls?.some((url) => {
+            const u = new URL(url);
+            return u.pathname !== "/" || !u.hostname.endsWith(".lg.jp");
           }),
           id,
         ).toBe(true);
-        expect(a.basis, id).toBeTruthy();
+      } else if (a.state === "unavailable") {
+        expect(a.cost, id).toEqual({
+          kind: "unavailable",
+          reason: "temporarily_closed",
+        });
       } else {
         expect(
-          ["verified_paid", "verified_free", "variable_price"],
+          ["verified_free", "verified_paid", "variable_price"],
           id,
         ).toContain(a.state);
-        expect(a.provenance, id).toBe("verified_source");
         expect(a.cost.kind, id).toBe("bounded");
         if (a.cost.kind === "bounded") {
-          expect(a.cost.min, id).toBeTypeOf("number");
-          expect(a.cost.max, id).toBeTypeOf("number");
+          expect(a.cost.min, id).toBeGreaterThanOrEqual(0);
+          expect(a.cost.max, id).toBeGreaterThanOrEqual(a.cost.min);
         }
-        expect(a.sourceUrls?.length, id).toBeGreaterThan(0);
-        expect(
-          a.sourceUrls?.every((u) => u.startsWith("http")),
-          id,
-        ).toBe(true);
-        expect(a.basis, id).toBeTruthy();
       }
+      expect(a.basis, id).toBeTruthy();
+      expect(p.editorial?.fieldSources?.admission?.length, id).toBeGreaterThan(
+        0,
+      );
     }
+  });
+  it("excludes the optional Shiroi Koibito factory tour from general admission", () => {
+    expect(record("shiroi-koibito-park").admission).toMatchObject({
+      state: "not_applicable",
+      reasonCode: "free_area_with_optional_paid_components",
+      cost: { kind: "not_applicable" },
+    });
   });
   it("keeps reservation copy consistent with admission evidence", () => {
     for (const id of NEW_IDS) {
       const p = record(id);
       const en = p.content?.en?.reservation ?? "";
       const ja = p.content?.ja?.reservation ?? "";
-      if (p.admission?.state === "not_applicable") {
-        expect(en, id).toContain("open public area");
-        expect(ja, id).toContain("予約不要");
-      } else {
-        expect(en, id).toContain("Check the official website");
-        expect(ja, id).toContain("公式サイト");
+      if (ja.includes("無料")) {
+        if (id === "shiroi-koibito-park")
+          expect(ja, id).toMatch(/^無料エリア.*有料エリア/);
+        else expect(p.admission?.state, id).toBe("verified_free");
       }
-      if (ja.includes("無料"))
-        expect(p.admission?.state, id).toBe("verified_free");
+      expect(en, id).not.toContain(
+        "Check the official website for admission and reservation",
+      );
+      expect(ja, id).not.toContain("最新の営業時間・休館日は");
     }
   });
   it("does not publish template season vectors for recent additions", () => {

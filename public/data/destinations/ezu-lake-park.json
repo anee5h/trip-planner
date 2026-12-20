@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ezu Lake Park before planning a visit.",
   "notesJa": "自然だけではなくレジャー施設もあるなど、住宅街に囲まれた緑豊かな場所で、市民の憩いの場ともなっている。 工場排水や周辺の宅地化などによって水質悪化が進んでいたが、現在は浄化の取り組みが進められている。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking across 5 lots within the park (3 in Kami-Ezu, 2 in Shimo-Ezu/Hiroki) for park visitors; gates generally open 09:00–20:00 (seasonal variation by lot).",
+  "parkingJa": "無料駐車場あり（園内計5か所：上江津地区3か所、下江津・広木地区2か所、公園利用者専用）。基本9:00〜20:00（冬季・地区により変更あり）。",
+  "openingHours": "Park grounds have no set entry hours or closing days; park parking lots generally operate 09:00–20:00 (some lots close earlier, e.g. 19:00 in winter).",
+  "openingHoursJa": "園内は入園時間・休園日の定めなし。駐車場の利用時間は基本9:00〜20:00（地区や時期により19:00閉門等あり）。",
   "content": {
     "en": {
       "name": "Ezu Lake Park",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ezu Lake Park before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general park entry or parking; sports fields and group facility use are by prior application.",
+      "parking": "Free parking across 5 lots within the park (3 in Kami-Ezu, 2 in Shimo-Ezu/Hiroki) for park visitors; gates generally open 09:00–20:00 (seasonal variation by lot).",
+      "openingHours": "Park grounds have no set entry hours or closing days; park parking lots generally operate 09:00–20:00 (some lots close earlier, e.g. 19:00 in winter)."
     },
     "ja": {
       "name": "江津湖",
@@ -61,12 +61,12 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "自然だけではなくレジャー施設もあるなど、住宅街に囲まれた緑豊かな場所で、市民の憩いの場ともなっている。 工場排水や周辺の宅地化などによって水質悪化が進んでいたが、現在は浄化の取り組みが進められている。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般入園・駐車場は予約不要。運動施設や団体利用等は事前申込制。",
+      "parking": "無料駐車場あり（園内計5か所：上江津地区3か所、下江津・広木地区2か所、公園利用者専用）。基本9:00〜20:00（冬季・地区により変更あり）。",
+      "openingHours": "園内は入園時間・休園日の定めなし。駐車場の利用時間は基本9:00〜20:00（地区や時期により19:00閉門等あり）。"
     }
   },
-  "officialWebsite": "https://www.city.kumamoto.jp/",
+  "officialWebsite": "https://www.ezuko-park.com/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kamiezuko-lake_kuwamizuhonmachi_1.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kamiezuko-lake_kuwamizuhonmachi_1.jpg",
@@ -132,16 +132,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Opening/admission was not verified against a specific primary page for this place; left unavailable rather than inferred from a municipal homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Public lakeside park with free entry and free parking; optional paid activities such as boat rentals and adjacent zoo (separate facility) are charged separately.",
+    "sourceUrls": ["https://www.ezuko-park.com/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +162,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Ezu Lake Park in Kumamoto City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +177,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B4%A5%E6%B9%96",
         "title": "Japanese Wikipedia: 江津湖",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ezuko-park.com/",
+        "title": "Ezu Lake Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +231,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kumamoto.jp/",
-          "title": "Ezu Lake Park official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.ezuko-park.com/",
+          "title": "Ezu Lake Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +257,14 @@
           "title": "Japanese Wikipedia: 江津湖",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.ezuko-park.com/",
+          "title": "Ezu Lake Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +279,11 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.ezuko-park.com/"
+  },
+  "reservation": "Not required for general park entry or parking; sports fields and group facility use are by prior application.",
+  "reservationJa": "一般入園・駐車場は予約不要。運動施設や団体利用等は事前申込制。"
 }

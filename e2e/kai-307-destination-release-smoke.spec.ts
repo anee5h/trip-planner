@@ -1413,12 +1413,6 @@ for (const [ticket, id, name, description] of [
   ],
   [
     "KAI-565",
-    "ishin-furusato-museum",
-    "Ishin Furusato Museum",
-    /Ishin Furusato Museum is a museum in Kagoshima City/,
-  ],
-  [
-    "KAI-565",
     "moerenuma-park",
     "Moerenuma Park",
     /Moerenuma Park is a public park in Sapporo City/,
@@ -1507,5 +1501,17 @@ test("KAI-563 Chigasaki search excludes the art museum under renovation", async 
   ).toBeVisible();
   await expect(
     page.locator('main a[href="/destinations/chigasaki-city-museum-of-art"]'),
+  ).toHaveCount(0);
+});
+
+test("KAI-565 Ishin Furusato Museum stays out of search during renovation", async ({
+  page,
+}) => {
+  await page.goto("/destinations?q=Ishin%20Furusato%20Museum");
+  await expect(page.locator("main input").first()).toHaveValue(
+    "Ishin Furusato Museum",
+  );
+  await expect(
+    page.locator('main a[href="/destinations/ishin-furusato-museum"]'),
   ).toHaveCount(0);
 });

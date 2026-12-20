@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ishin Furusato Museum before planning a visit.",
   "notesJa": "維新ふるさと館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free on-site parking (21 standard cars, 1 accessible space, 2 medium buses); present parking ticket at reception for validation when open.",
+  "parkingJa": "無料駐車場あり（普通車21台、身障者用1台、中型車2台）。開館時は館内受付で駐車券の認証処理が必要。",
+  "openingHours": "Temporarily closed for renovation from Nov 24, 2026 through Jan 22, 2027 (scheduled to reopen Jan 23, 2027). Standard hours: 09:00–17:00 (last admission 16:30); normally open year-round.",
+  "openingHoursJa": "館内リニューアル工事のため2026年11月24日（火）〜2027年1月22日（金）まで臨時休館中（2027年1月23日リニューアルオープン予定）。通常開館時間：9:00〜17:00（最終入館16:30）、通常年中無休。",
   "content": {
     "en": {
       "name": "Ishin Furusato Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Ishin Furusato Museum before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits when open.",
+      "parking": "Free on-site parking (21 standard cars, 1 accessible space, 2 medium buses); present parking ticket at reception for validation when open.",
+      "openingHours": "Temporarily closed for renovation from Nov 24, 2026 through Jan 22, 2027 (scheduled to reopen Jan 23, 2027). Standard hours: 09:00–17:00 (last admission 16:30); normally open year-round."
     },
     "ja": {
       "name": "維新ふるさと館",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "維新ふるさと館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "開館時の個人利用は予約不要。",
+      "parking": "無料駐車場あり（普通車21台、身障者用1台、中型車2台）。開館時は館内受付で駐車券の認証処理が必要。",
+      "openingHours": "館内リニューアル工事のため2026年11月24日（火）〜2027年1月22日（金）まで臨時休館中（2027年1月23日リニューアルオープン予定）。通常開館時間：9:00〜17:00（最終入館16:30）、通常年中無休。"
     }
   },
-  "officialWebsite": "https://www.city.kagoshima.lg.jp/",
+  "officialWebsite": "https://ishinfurusatokan.info/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Museum_of_Meiji_Restoration_with_Kotsuki-River.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Museum_of_Meiji_Restoration_with_Kotsuki-River.jpg",
@@ -134,14 +134,18 @@
   "admission": {
     "state": "unavailable",
     "provenance": "none",
-    "reasonCode": "source_missing",
+    "reasonCode": "temporarily_closed",
     "cost": {
       "kind": "unavailable",
-      "reason": "source_missing"
+      "reason": "temporarily_closed"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Temporarily closed for renovation from Nov 24, 2026 through Jan 22, 2027. Normal admission: Out-of-city Adult (HS+) ¥600, Elementary/JHS ¥300; Kagoshima City residents Adult ¥450, Elementary/JHS ¥220; preschoolers free.",
+    "sourceUrls": [
+      "https://ishinfurusatokan.info/",
+      "https://ishinfurusatokan.info/2026kyukan/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -162,9 +166,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-565: added Ishin Furusato Museum in Kagoshima City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-571: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +181,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E7%B6%AD%E6%96%B0%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
         "title": "Japanese Wikipedia: 維新ふるさと館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://ishinfurusatokan.info/",
+        "title": "Ishin Furusato Museum official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://ishinfurusatokan.info/2026kyukan/",
+        "title": "Ishin Furusato Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -225,9 +241,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kagoshima.lg.jp/",
-          "title": "Ishin Furusato Museum official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://ishinfurusatokan.info/2026kyukan/",
+          "title": "Ishin Furusato Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -251,6 +267,20 @@
           "title": "Japanese Wikipedia: 維新ふるさと館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://ishinfurusatokan.info/",
+          "title": "Ishin Furusato Museum official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://ishinfurusatokan.info/2026kyukan/",
+          "title": "Ishin Furusato Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +295,12 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://ishinfurusatokan.info/2026kyukan/"
+  },
+  "reservation": "Not required for individual visits when open.",
+  "reservationJa": "開館時の個人利用は予約不要。",
+  "recommendationEligible": false
 }
