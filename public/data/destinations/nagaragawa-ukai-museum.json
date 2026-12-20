@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nagaragawa Ukai Museum before planning a visit.",
   "notesJa": "長良川うかいミュージアムの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "67 standard cars, 6 buses, 2 accessible spaces; ¥100 per 30 min (discount/free validation available with exhibition admission or shop purchase; overnight cap ¥600 from 22:00–10:00).",
+  "parkingJa": "一般車67台、大型・中型バス6台、身障者用2台。30分100円（展示室観覧やショップ利用で割引・無料サービスあり、夜間22:00〜翌10:00は最大600円）。",
+  "openingHours": "May 1–Oct 15: 09:00–19:00 (last entry 18:30), open daily except designated days. Oct 16–Apr 30: 09:00–17:00 (last entry 16:30); closed Tuesdays (next weekday if a holiday) and Dec 29–Jan 3.",
+  "openingHoursJa": "5月1日〜10月15日：9:00〜19:00（入館締切18:30）、原則無休（一部指定日除く）。10月16日〜4月30日：9:00〜17:00（入館締切16:30）、休館日：毎週火曜日（祝日の場合は翌平日）、12月29日〜1月3日。",
   "content": {
     "en": {
       "name": "Nagaragawa Ukai Museum",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Nagaragawa Ukai Museum before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; discounted advance e-tickets are optionally sold via Webket.",
+      "parking": "67 standard cars, 6 buses, 2 accessible spaces; ¥100 per 30 min (discount/free validation available with exhibition admission or shop purchase; overnight cap ¥600 from 22:00–10:00).",
+      "openingHours": "May 1–Oct 15: 09:00–19:00 (last entry 18:30), open daily except designated days. Oct 16–Apr 30: 09:00–17:00 (last entry 16:30); closed Tuesdays (next weekday if a holiday) and Dec 29–Jan 3."
     },
     "ja": {
       "name": "長良川うかいミュージアム",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "長良川うかいミュージアムの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人観覧は予約不要。Webketで1割引の前売り電子チケット購入も可能。",
+      "parking": "一般車67台、大型・中型バス6台、身障者用2台。30分100円（展示室観覧やショップ利用で割引・無料サービスあり、夜間22:00〜翌10:00は最大600円）。",
+      "openingHours": "5月1日〜10月15日：9:00〜19:00（入館締切18:30）、原則無休（一部指定日除く）。10月16日〜4月30日：9:00〜17:00（入館締切16:30）、休館日：毎週火曜日（祝日の場合は翌平日）、12月29日〜1月3日。"
     }
   },
   "officialWebsite": "https://www.ukaimuseum.jp/",
@@ -134,9 +134,9 @@
       "max": 600
     },
     "scope": "general_entry",
-    "basis": "Official Nagaragawa Ukai Museum guide: 観覧料（一般）大人 600円 (adult 600 yen; child 300 yen).",
+    "basis": "Revised April 1, 2025: Adult (15+) ¥600, Child (4–14) ¥300, under 4 free. 20+ group discounts available.",
     "sourceUrls": ["https://www.ukaimuseum.jp/guide"],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Nagaragawa Ukai Museum in Gifu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -171,6 +171,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%89%AF%E5%B7%9D%E3%81%86%E3%81%8B%E3%81%84%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
         "title": "Japanese Wikipedia: 長良川うかいミュージアム",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ukaimuseum.jp/guide",
+        "title": "Nagaragawa Ukai Museum official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -219,9 +225,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.ukaimuseum.jp/",
-          "title": "Nagaragawa Ukai Museum official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.ukaimuseum.jp/guide",
+          "title": "Nagaragawa Ukai Museum official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -245,6 +251,14 @@
           "title": "Japanese Wikipedia: 長良川うかいミュージアム",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.ukaimuseum.jp/guide",
+          "title": "Nagaragawa Ukai Museum official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +279,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.ukaimuseum.jp/guide"
+  },
+  "reservation": "Not required for individual visits; discounted advance e-tickets are optionally sold via Webket.",
+  "reservationJa": "個人観覧は予約不要。Webketで1割引の前売り電子チケット購入も可能。"
 }

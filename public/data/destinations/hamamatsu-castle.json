@@ -34,10 +34,10 @@
   ],
   "notes": "It was the seat of various fudai daimyō who ruled over Hamamatsu Domain, Tōtōmi Province, in what is now central Hamamatsu, Shizuoka Prefecture, Japan under the Edo period Tokugawa shogunate.",
   "notesJa": "浜松城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Hamamatsu Castle Park Parking (approx. 220 spaces, 08:00–21:30): first 90 min free, then ¥100 per 30 min (weekend/holiday cap ¥520). Additional 60 min free with paid facility validation (e.g., castle keep).",
+  "parkingJa": "浜松城公園駐車場（約220台、8:00〜21:30）：最初の90分無料、以降30分100円（土日祝上限520円）。天守閣等の有料施設利用でさらに60分無料。",
+  "openingHours": "08:30–16:30 (last admission 16:20); closed Dec 29–31.",
+  "openingHoursJa": "8:30〜16:30（最終入場16:20）。休館日：12月29日〜31日。",
   "content": {
     "en": {
       "name": "Hamamatsu Castle",
@@ -48,9 +48,9 @@
         "Check the official website for hours and admission"
       ],
       "notes": "It was the seat of various fudai daimyō who ruled over Hamamatsu Domain, Tōtōmi Province, in what is now central Hamamatsu, Shizuoka Prefecture, Japan under the Edo period Tokugawa shogunate.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual castle keep visits.",
+      "parking": "Hamamatsu Castle Park Parking (approx. 220 spaces, 08:00–21:30): first 90 min free, then ¥100 per 30 min (weekend/holiday cap ¥520). Additional 60 min free with paid facility validation (e.g., castle keep).",
+      "openingHours": "08:30–16:30 (last admission 16:20); closed Dec 29–31."
     },
     "ja": {
       "name": "浜松城",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・料金を確認"
       ],
       "notes": "浜松城の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "天守閣・天守門の個人見学は予約不要。",
+      "parking": "浜松城公園駐車場（約220台、8:00〜21:30）：最初の90分無料、以降30分100円（土日祝上限520円）。天守閣等の有料施設利用でさらに60分無料。",
+      "openingHours": "8:30〜16:30（最終入場16:20）。休館日：12月29日〜31日。"
     }
   },
-  "officialWebsite": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
+  "officialWebsite": "https://hamamatsu-daisuki.net/ieyasu/place/spot/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1280px-Hamamatsu_Castle%2C_enkei-3.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Hamamatsu_Castle%2C_enkei-3.jpg/1280px-Hamamatsu_Castle%2C_enkei-3.jpg",
@@ -126,16 +126,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "verified_paid",
+    "provenance": "verified_source",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 200,
+      "max": 200
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Castle keep and gate combined: Adult (HS+) ¥200; JHS and under, ages 70+, and disability certificate holders free. Operator site entetsuassist-dms.com/hamamatsu-jyo/ currently redirects to maintenance.html.",
+    "sourceUrls": ["https://hamamatsu-daisuki.net/ieyasu/place/spot/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +157,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Hamamatsu Castle in Hamamatsu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +178,12 @@
         "url": "https://en.wikipedia.org/wiki/Hamamatsu_Castle",
         "title": "English Wikipedia: Hamamatsu Castle",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://hamamatsu-daisuki.net/ieyasu/place/spot/",
+        "title": "Hamamatsu Castle official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -243,9 +250,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.entetsuassist-dms.com/hamamatsu-jyo/",
-          "title": "Hamamatsu Castle official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://hamamatsu-daisuki.net/ieyasu/place/spot/",
+          "title": "Hamamatsu Castle official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -281,6 +288,14 @@
           "title": "English Wikipedia: Hamamatsu Castle",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://hamamatsu-daisuki.net/ieyasu/place/spot/",
+          "title": "Hamamatsu Castle official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +316,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://hamamatsu-daisuki.net/ieyasu/place/spot/"
+  },
+  "reservation": "Not required for individual castle keep visits.",
+  "reservationJa": "天守閣・天守門の個人見学は予約不要。"
 }

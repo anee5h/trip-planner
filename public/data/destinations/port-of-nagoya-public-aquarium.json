@@ -34,10 +34,10 @@
   ],
   "notes": "It is a member of the Japanese Association of Zoos and Aquariums (JAZA), and is the public aquarium with the largest tank capacity and total area in Japan. It also contains Japan's largest dolphin show tank.",
   "notesJa": "延床面積は約41,800平方メートル、総水量は約27,000トンで、最大の水槽である北館のメインプールは約13,400トンの水量を有する。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking at Garden Pier Parking (enter 8:00–21:00, exit 24h) or Garden Pier West Parking (24h): ¥100 per 30 min, ¥1,000 max per 24h (bus ¥900/day, exit by 21:00).",
+  "parkingJa": "有料駐車場あり（ガーデンふ頭駐車場・ガーデンふ頭西駐車場：乗用車100円/30分、24時間上限1,000円。バス900円/日・21時までに出庫）。",
+  "openingHours": "9:30–17:30 (last admission 1 hour before closing); winter hours 9:30–17:00 and extended evening hours until 20:00 during Golden Week and summer holidays. Closed Mondays (except national holidays and peak holiday periods) and winter maintenance days.",
+  "openingHoursJa": "9:30～17:30（入館は閉館時間の1時間前まで）。冬期は9:30～17:00、GW・夏休み期間は20:00まで夜間営業あり。休館日：月曜（祝日の場合は翌平日、GW・夏休み等は無休）、冬期メンテナンス休館。",
   "content": {
     "en": {
       "name": "Port of Nagoya Public Aquarium",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "It is a member of the Japanese Association of Zoos and Aquariums (JAZA), and is the public aquarium with the largest tank capacity and total area in Japan. It also contains Japan's largest dolphin show tank.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Same-day tickets are available on site and online via official e-ticket sales.",
+      "parking": "Paid parking at Garden Pier Parking (enter 8:00–21:00, exit 24h) or Garden Pier West Parking (24h): ¥100 per 30 min, ¥1,000 max per 24h (bus ¥900/day, exit by 21:00).",
+      "openingHours": "9:30–17:30 (last admission 1 hour before closing); winter hours 9:30–17:00 and extended evening hours until 20:00 during Golden Week and summer holidays. Closed Mondays (except national holidays and peak holiday periods) and winter maintenance days."
     },
     "ja": {
       "name": "名古屋港水族館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "延床面積は約41,800平方メートル、総水量は約27,000トンで、最大の水槽である北館のメインプールは約13,400トンの水量を有する。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "当日券は現地チケット売場または公式電子チケットで購入可能。",
+      "parking": "有料駐車場あり（ガーデンふ頭駐車場・ガーデンふ頭西駐車場：乗用車100円/30分、24時間上限1,000円。バス900円/日・21時までに出庫）。",
+      "openingHours": "9:30～17:30（入館は閉館時間の1時間前まで）。冬期は9:30～17:00、GW・夏休み期間は20:00まで夜間営業あり。休館日：月曜（祝日の場合は翌平日、GW・夏休み等は無休）、冬期メンテナンス休館。"
     }
   },
   "officialWebsite": "https://nagoyaaqua.jp/",
@@ -134,9 +134,12 @@
       "max": 2030
     },
     "scope": "general_entry",
-    "basis": "Official Port of Nagoya Public Aquarium fee page: 大人 2,030円 (adult 2,030 yen).",
-    "sourceUrls": ["https://nagoyaaqua.jp/fee/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official ticket page lists standard aquarium general adult/high school admission ¥2,030 (elementary/junior high ¥1,010; ages 4+ ¥500). Discounted evening admission (from 17:00 on night-opening days: adult ¥1,620) and 4-facility combined tickets are also sold.",
+    "sourceUrls": [
+      "https://nagoyaaqua.jp/fee/",
+      "https://nagoyaaqua.jp/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +160,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Port of Nagoya Public Aquarium in Nagoya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -178,6 +181,18 @@
         "url": "https://en.wikipedia.org/wiki/Port_of_Nagoya_Public_Aquarium",
         "title": "English Wikipedia: Port of Nagoya Public Aquarium",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://nagoyaaqua.jp/fee/",
+        "title": "Port of Nagoya Public Aquarium official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://nagoyaaqua.jp/access/",
+        "title": "Port of Nagoya Public Aquarium official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -245,8 +260,8 @@
         {
           "type": "official",
           "url": "https://nagoyaaqua.jp/",
-          "title": "Port of Nagoya Public Aquarium official information",
-          "accessedAt": "2026-12-19"
+          "title": "Port of Nagoya Public Aquarium official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -282,6 +297,20 @@
           "title": "English Wikipedia: Port of Nagoya Public Aquarium",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://nagoyaaqua.jp/fee/",
+          "title": "Port of Nagoya Public Aquarium official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://nagoyaaqua.jp/access/",
+          "title": "Port of Nagoya Public Aquarium official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -302,5 +331,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://nagoyaaqua.jp/"
+  },
+  "reservation": "Same-day tickets are available on site and online via official e-ticket sales.",
+  "reservationJa": "当日券は現地チケット売場または公式電子チケットで購入可能。"
 }

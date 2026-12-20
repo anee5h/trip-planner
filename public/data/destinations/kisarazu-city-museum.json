@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kisarazu City Museum (Kanenosuzu) before planning a visit.",
   "notesJa": "木更津市郷土博物館金のすずの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking available within adjacent Odayama Park (multiple lots totaling ~60 spaces).",
+  "parkingJa": "隣接する太田山公園内の無料駐車場を利用可能（複数箇所合計約60台）。",
+  "openingHours": "09:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 28–Jan 4, and temporary maintenance/changeover days.",
+  "openingHoursJa": "9:00〜17:00（入館は16:30まで）。休館日：月曜日（祝日の場合は翌平日）、年末年始（12月28日〜1月4日）、臨時休館日。",
   "content": {
     "en": {
       "name": "Kisarazu City Museum (Kanenosuzu)",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Kisarazu City Museum (Kanenosuzu) before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; visitors needing backstage elevator access for wheelchairs or strollers by prior arrangement.",
+      "parking": "Free parking available within adjacent Odayama Park (multiple lots totaling ~60 spaces).",
+      "openingHours": "09:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 28–Jan 4, and temporary maintenance/changeover days."
     },
     "ja": {
       "name": "木更津市郷土博物館金のすず",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "木更津市郷土博物館金のすずの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人利用は予約不要。車いす・ベビーカー等でバックヤード用エレベーターを利用する場合は事前連絡制。",
+      "parking": "隣接する太田山公園内の無料駐車場を利用可能（複数箇所合計約60台）。",
+      "openingHours": "9:00〜17:00（入館は16:30まで）。休館日：月曜日（祝日の場合は翌平日）、年末年始（12月28日〜1月4日）、臨時休館日。"
     }
   },
-  "officialWebsite": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
+  "officialWebsite": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2993.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kisarazu_city_folk_museum_Kin_no_Suzu.jpg/1280px-Kisarazu_city_folk_museum_Kin_no_Suzu.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kisarazu_city_folk_museum_Kin_no_Suzu.jpg/1280px-Kisarazu_city_folk_museum_Kin_no_Suzu.jpg",
@@ -134,11 +134,11 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "FREE_ENTRY: Official Kisarazu City page: 令和6年(2024年)4月から常設展示の観覧料が無料 (permanent exhibition admission free since April 2024).",
+    "basis": "FREE_ENTRY: Permanent exhibition is free for all visitors. Special exhibitions may charge up to ¥1,000 per exhibition.",
     "sourceUrls": [
-      "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html"
+      "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2993.html"
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -154,9 +154,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Kisarazu City Museum (Kanenosuzu) in Kisarazu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -169,6 +169,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%87%91%E3%81%AE%E3%81%99%E3%81%9A",
         "title": "Japanese Wikipedia: 木更津市郷土博物館金のすず",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2993.html",
+        "title": "Kisarazu City Museum (Kanenosuzu) official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -217,9 +223,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2742.html",
-          "title": "Kisarazu City Museum (Kanenosuzu) official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2993.html",
+          "title": "Kisarazu City Museum (Kanenosuzu) official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -243,6 +249,14 @@
           "title": "Japanese Wikipedia: 木更津市郷土博物館金のすず",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2993.html",
+          "title": "Kisarazu City Museum (Kanenosuzu) official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -263,5 +277,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.kisarazu.lg.jp/soshiki/kyoikuiinkai/kyodohakubutsukankinnosuzu/1/2993.html"
+  },
+  "reservation": "Not required for individual visits; visitors needing backstage elevator access for wheelchairs or strollers by prior arrangement.",
+  "reservationJa": "個人利用は予約不要。車いす・ベビーカー等でバックヤード用エレベーターを利用する場合は事前連絡制。"
 }

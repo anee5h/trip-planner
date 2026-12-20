@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for 21st Century Forest and Square before planning a visit.",
   "notesJa": "21世紀の森と広場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Four paid lots totaling 710 spaces: East (323 spaces, ¥500/entry; only lot for large vehicles), North (56 spaces, ¥500/entry), West (225 spaces, timed ¥100/h capped at ¥500), and South (106 spaces, timed ¥100/h capped at ¥500; nearest for pets).",
+  "parkingJa": "有料駐車場4か所（計710台）：東駐車場323台・北駐車場56台は1回500円（大型車は東のみ可）、西駐車場225台・南駐車場106台は時間制（1時間毎100円、3時間以上500円。ペット同伴は南口最寄り）。",
+  "openingHours": "Park/facility hours: 09:00–17:00 (Mar 1–Jul 20, Aug 21–Oct 31), 09:00–18:30 (Jul 21–Aug 20), 09:00–16:30 (Nov 1–end of Feb); closed Dec 30–Jan 1. Individual facility hours vary.",
+  "openingHoursJa": "施設営業時間：9:00〜17:00（3月1日〜7月20日・8月21日〜10月31日）、9:00〜18:30（7月21日〜8月20日）、9:00〜16:30（11月1日〜2月末日）。休園日：12月30日〜1月1日。",
   "content": {
     "en": {
       "name": "21st Century Forest and Square",
@@ -48,9 +48,9 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for 21st Century Forest and Square before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general park entry; BBQ area and select park facilities operate by prior arrangement.",
+      "parking": "Four paid lots totaling 710 spaces: East (323 spaces, ¥500/entry; only lot for large vehicles), North (56 spaces, ¥500/entry), West (225 spaces, timed ¥100/h capped at ¥500), and South (106 spaces, timed ¥100/h capped at ¥500; nearest for pets).",
+      "openingHours": "Park/facility hours: 09:00–17:00 (Mar 1–Jul 20, Aug 21–Oct 31), 09:00–18:30 (Jul 21–Aug 20), 09:00–16:30 (Nov 1–end of Feb); closed Dec 30–Jan 1. Individual facility hours vary."
     },
     "ja": {
       "name": "21世紀の森と広場",
@@ -61,12 +61,12 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "21世紀の森と広場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般入園は予約不要。バーベキュー場など一部施設は事前申込制。",
+      "parking": "有料駐車場4か所（計710台）：東駐車場323台・北駐車場56台は1回500円（大型車は東のみ可）、西駐車場225台・南駐車場106台は時間制（1時間毎100円、3時間以上500円。ペット同伴は南口最寄り）。",
+      "openingHours": "施設営業時間：9:00〜17:00（3月1日〜7月20日・8月21日〜10月31日）、9:00〜18:30（7月21日〜8月20日）、9:00〜16:30（11月1日〜2月末日）。休園日：12月30日〜1月1日。"
     }
   },
-  "officialWebsite": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/index.html",
+  "officialWebsite": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/riyouannnai/index.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%E5%BA%83%E5%A4%A7%E3%81%AA%E8%8A%9D%E5%9C%B0.JPG/1280px-%E5%BA%83%E5%A4%A7%E3%81%AA%E8%8A%9D%E5%9C%B0.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%E5%BA%83%E5%A4%A7%E3%81%AA%E8%8A%9D%E5%9C%B0.JPG/1280px-%E5%BA%83%E5%A4%A7%E3%81%AA%E8%8A%9D%E5%9C%B0.JPG",
@@ -133,11 +133,12 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Matsudo City park guide presents 21st Century Forest and Square as a public park; its fee page lists paid parking only, with no gate admission fee for park entry. Optional facilities and events are separate.",
+    "basis": "Public municipal park with free entry; optional paid components include parking, BBQ area, and adjacent Matsudo City Museum.",
     "sourceUrls": [
+      "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/riyouannnai/index.html",
       "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/koutuu.html"
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -158,9 +159,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added 21st Century Forest and Square in Matsudo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -173,6 +174,18 @@
         "url": "https://ja.wikipedia.org/wiki/21%E4%B8%96%E7%B4%80%E3%81%AE%E6%A3%AE%E3%81%A8%E5%BA%83%E5%A0%B4",
         "title": "Japanese Wikipedia: 21世紀の森と広場",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/riyouannnai/index.html",
+        "title": "21st Century Forest and Square official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/koutuu.html",
+        "title": "21st Century Forest and Square official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -221,9 +234,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/index.html",
-          "title": "21st Century Forest and Square official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/riyouannnai/index.html",
+          "title": "21st Century Forest and Square official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -247,6 +260,20 @@
           "title": "Japanese Wikipedia: 21世紀の森と広場",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/riyouannnai/index.html",
+          "title": "21st Century Forest and Square official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/koutuu.html",
+          "title": "21st Century Forest and Square official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -267,5 +294,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.matsudo.chiba.jp/shisetsu-guide/kouen_ryokuka/top/riyouannnai/index.html"
+  },
+  "reservation": "Not required for general park entry; BBQ area and select park facilities operate by prior arrangement.",
+  "reservationJa": "一般入園は予約不要。バーベキュー場など一部施設は事前申込制。"
 }

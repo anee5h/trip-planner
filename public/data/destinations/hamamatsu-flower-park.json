@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hamamatsu Flower Park before planning a visit.",
   "notesJa": "浜松市フルーツパーク（1996年（平成8年）開園）とともに財団法人浜松市フラワー・フルーツパーク公社が運営していたが、現在は浜松市花みどり振興財団が運営している。 隣接する浜松市動物園とは園内で繋がっており、共通券を購入することで両園を自由に巡ることができる。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Approx. 580 spaces (Flower Park side) / approx. 590 spaces (Zoo side); ¥200 per entry for standard cars.",
+  "parkingJa": "駐車場あり（フラワーパーク側約580台・動物園側約590台）。普通車1回200円。",
+  "openingHours": "Seasonal hours (last admission 30 min before close): Mar–Sep 09:00–17:00, Oct–Nov 09:00–16:30, Dec–Feb 10:00–16:30 (evening illumination Dec 1–28, 2026: weekdays 10:00–20:00, weekends 10:00–20:30, Dec 24–25 until 20:30). Closed Dec 29–31.",
+  "openingHoursJa": "季節により変動（入園は閉園30分前まで）：3月〜9月9:00〜17:00、10月〜11月9:00〜16:30、12月〜2月10:00〜16:30（2026年12月1日〜28日は夜間開園あり：平日10:00〜20:00、土日10:00〜20:30、12/24・25は20:30まで）。休園日：12月29日〜31日。",
   "content": {
     "en": {
       "name": "Hamamatsu Flower Park",
@@ -48,9 +48,9 @@
         "Check the official website for opening days"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hamamatsu Flower Park before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; group visits and optional online advance tickets are available.",
+      "parking": "Approx. 580 spaces (Flower Park side) / approx. 590 spaces (Zoo side); ¥200 per entry for standard cars.",
+      "openingHours": "Seasonal hours (last admission 30 min before close): Mar–Sep 09:00–17:00, Oct–Nov 09:00–16:30, Dec–Feb 10:00–16:30 (evening illumination Dec 1–28, 2026: weekdays 10:00–20:00, weekends 10:00–20:30, Dec 24–25 until 20:30). Closed Dec 29–31."
     },
     "ja": {
       "name": "浜松市フラワーパーク",
@@ -61,9 +61,9 @@
         "公式サイトで開園日・料金を確認"
       ],
       "notes": "浜松市フルーツパーク（1996年（平成8年）開園）とともに財団法人浜松市フラワー・フルーツパーク公社が運営していたが、現在は浜松市花みどり振興財団が運営している。 隣接する浜松市動物園とは園内で繋がっており、共通券を購入することで両園を自由に巡ることができる。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人入園は予約不要。団体予約およびオンラインチケット販売あり。",
+      "parking": "駐車場あり（フラワーパーク側約580台・動物園側約590台）。普通車1回200円。",
+      "openingHours": "季節により変動（入園は閉園30分前まで）：3月〜9月9:00〜17:00、10月〜11月9:00〜16:30、12月〜2月10:00〜16:30（2026年12月1日〜28日は夜間開園あり：平日10:00〜20:00、土日10:00〜20:30、12/24・25は20:30まで）。休園日：12月29日〜31日。"
     }
   },
   "officialWebsite": "https://e-flowerpark.com/",
@@ -128,15 +128,16 @@
   "admission": {
     "state": "verified_paid",
     "provenance": "verified_source",
+    "reasonCode": "seasonal_pricing",
     "cost": {
       "kind": "bounded",
-      "min": 500,
-      "max": 500
+      "min": 0,
+      "max": 1200
     },
     "scope": "general_entry",
-    "basis": "Official Hamamatsu Flower Park site: 入園料 大人 500円 (adult 500 yen; elementary/junior high free).",
-    "sourceUrls": ["https://e-flowerpark.com/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Admission varies seasonally by blooming conditions (Adult ¥0–¥1,200, Elem/JHS ¥0–¥600, preschool free). Dec 1–28, 2026 rate: Adult ¥500 (incl. ¥200 shopping voucher), Elem/JHS free; combined Zoo set ticket ¥850.",
+    "sourceUrls": ["https://e-flowerpark.com/price/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Hamamatsu Flower Park in Hamamatsu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -172,6 +173,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E5%B8%82%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF",
         "title": "Japanese Wikipedia: 浜松市フラワーパーク",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://e-flowerpark.com/price/",
+        "title": "Hamamatsu Flower Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -220,9 +227,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://e-flowerpark.com/",
-          "title": "Hamamatsu Flower Park official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://e-flowerpark.com/price/",
+          "title": "Hamamatsu Flower Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -246,6 +253,14 @@
           "title": "Japanese Wikipedia: 浜松市フラワーパーク",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://e-flowerpark.com/price/",
+          "title": "Hamamatsu Flower Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -266,5 +281,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://e-flowerpark.com/price/"
+  },
+  "reservation": "Not required for individual visits; group visits and optional online advance tickets are available.",
+  "reservationJa": "個人入園は予約不要。団体予約およびオンラインチケット販売あり。"
 }

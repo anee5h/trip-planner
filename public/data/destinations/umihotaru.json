@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Umihotaru before planning a visit.",
   "notesJa": "展望デッキやモニュメント、幸せの鐘、うみめがね〜アクアラインシアター〜、ご当地グルメなど観光スポットとなっている。 日本夜景遺産に指定されている。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free 24-hour parking (height limit 2.5 m for passenger cars; oversized vehicles use 1F large-vehicle lot). Inbound and outbound parking lots are separated by vehicle, though accessible between floors on foot. Tokyo Bay Aqua-Line toll applies.",
+  "parkingJa": "無料・24時間利用可能（普通車高さ制限2.5m、超過車両は1階大型車用駐車場）。上り・下りで駐車場は分かれていますが徒歩での往来は可能。別途東京湾アクアライン通行料金が必要。",
+  "openingHours": "Parking, restrooms, and observation decks are open 24 hours daily. Shops, restaurants, and cafes operate on individual schedules (generally morning through evening, with some 24-hour facilities).",
+  "openingHoursJa": "駐車場・トイレ・展望デッキは24時間利用可能（年中無休）。売店・レストラン・カフェの営業時間は店舗ごとに異なります（一部24時間営業店舗あり）。",
   "content": {
     "en": {
       "name": "Umihotaru",
@@ -47,9 +47,9 @@
         "Check individual shop hours before visiting"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Umihotaru before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general access or parking.",
+      "parking": "Free 24-hour parking (height limit 2.5 m for passenger cars; oversized vehicles use 1F large-vehicle lot). Inbound and outbound parking lots are separated by vehicle, though accessible between floors on foot. Tokyo Bay Aqua-Line toll applies.",
+      "openingHours": "Parking, restrooms, and observation decks are open 24 hours daily. Shops, restaurants, and cafes operate on individual schedules (generally morning through evening, with some 24-hour facilities)."
     },
     "ja": {
       "name": "海ほたるパーキングエリア",
@@ -60,9 +60,9 @@
         "各店舗の営業時間を確認"
       ],
       "notes": "展望デッキやモニュメント、幸せの鐘、うみめがね〜アクアラインシアター〜、ご当地グルメなど観光スポットとなっている。 日本夜景遺産に指定されている。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般利用・駐車場は予約不要。",
+      "parking": "無料・24時間利用可能（普通車高さ制限2.5m、超過車両は1階大型車用駐車場）。上り・下りで駐車場は分かれていますが徒歩での往来は可能。別途東京湾アクアライン通行料金が必要。",
+      "openingHours": "駐車場・トイレ・展望デッキは24時間利用可能（年中無休）。売店・レストラン・カフェの営業時間は店舗ごとに異なります（一部24時間営業店舗あり）。"
     }
   },
   "officialWebsite": "https://www.umihotaru.com/",
@@ -132,9 +132,9 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Umihotaru guide lists 入場無料 (free admission) for its observation/theater facilities and 屋内無料休憩所; expressway tolls, parking, dining, shops and attractions are separate.",
+    "basis": "Highway parking area with free entry and free parking; Tokyo Bay Aqua-Line toll applies to access by vehicle and shops/dining are charged separately.",
     "sourceUrls": ["https://www.umihotaru.com/guide/"],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -150,9 +150,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Umihotaru in Kisarazu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -214,8 +214,8 @@
         {
           "type": "official",
           "url": "https://www.umihotaru.com/",
-          "title": "Umihotaru official information",
-          "accessedAt": "2026-12-19"
+          "title": "Umihotaru official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -239,6 +239,14 @@
           "title": "Japanese Wikipedia: 海ほたるパーキングエリア",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.umihotaru.com/guide/",
+          "title": "Umihotaru official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -259,5 +267,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.umihotaru.com/"
+  },
+  "reservation": "Not required for general access or parking.",
+  "reservationJa": "一般利用・駐車場は予約不要。"
 }

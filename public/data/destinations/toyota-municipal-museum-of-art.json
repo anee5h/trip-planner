@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Toyota Municipal Museum of Art before planning a visit.",
   "notesJa": "豊田市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free museum parking (248 standard cars, 7 buses, accessible spaces). Adjacent Toyota City Museum parking (150 cars, 5 buses) is also free.",
+  "parkingJa": "無料駐車場あり（美術館駐車場：乗用車248台・バス7台・障がい者用スペース）。隣接する豊田市博物館の駐車場（150台・バス5台）も無料。",
+  "openingHours": "10:00–17:30 (last admission 17:00); closed Mondays (open if a national holiday), Year-End/New Year holidays, and exhibition changeover/maintenance days.",
+  "openingHoursJa": "10:00〜17:30（入場は17:00まで）。休館日：毎週月曜日（祝日の場合は開館）、年末年始、展示替え期間・保守点検日。",
   "content": {
     "en": {
       "name": "Toyota Municipal Museum of Art",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Toyota Municipal Museum of Art before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for permanent collection visits; groups of 20 or more apply in advance, and special exhibitions offer optional online timed tickets.",
+      "parking": "Free museum parking (248 standard cars, 7 buses, accessible spaces). Adjacent Toyota City Museum parking (150 cars, 5 buses) is also free.",
+      "openingHours": "10:00–17:30 (last admission 17:00); closed Mondays (open if a national holiday), Year-End/New Year holidays, and exhibition changeover/maintenance days."
     },
     "ja": {
       "name": "豊田市美術館",
@@ -61,12 +61,12 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "豊田市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "常設展の個人観覧は予約不要。20名以上の団体は事前申込制。企画展はオンラインチケット販売あり。",
+      "parking": "無料駐車場あり（美術館駐車場：乗用車248台・バス7台・障がい者用スペース）。隣接する豊田市博物館の駐車場（150台・バス5台）も無料。",
+      "openingHours": "10:00〜17:30（入場は17:00まで）。休館日：毎週月曜日（祝日の場合は開館）、年末年始、展示替え期間・保守点検日。"
     }
   },
-  "officialWebsite": "https://www.museum.toyota.aichi.jp",
+  "officialWebsite": "https://www.museum.toyota.aichi.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG/1280px-Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG/1280px-Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG",
@@ -128,15 +128,16 @@
   "admission": {
     "state": "verified_paid",
     "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
       "kind": "bounded",
       "min": 300,
       "max": 300
     },
     "scope": "general_entry",
-    "basis": "Official Toyota Municipal Museum of Art admission page: 常設展 一般 300円 (permanent exhibition adult 300 yen; high school/university 200 yen).",
+    "basis": "Permanent collection (incl. Takahashi Setsuro Gallery): Adult ¥300, HS/University ¥200, JHS and under free. Special exhibitions are priced separately per exhibition.",
     "sourceUrls": ["https://www.museum.toyota.aichi.jp/visit/admission.html"],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Toyota Municipal Museum of Art in Toyota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -178,6 +179,24 @@
         "url": "https://en.wikipedia.org/wiki/Toyota_Municipal_Museum_of_Art",
         "title": "English Wikipedia: Toyota Municipal Museum of Art",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.museum.toyota.aichi.jp/",
+        "title": "Toyota Municipal Museum of Art official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.museum.toyota.aichi.jp/visit/",
+        "title": "Toyota Municipal Museum of Art official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.museum.toyota.aichi.jp/visit/admission.html",
+        "title": "Toyota Municipal Museum of Art official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -244,9 +263,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.museum.toyota.aichi.jp",
-          "title": "Toyota Municipal Museum of Art official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.museum.toyota.aichi.jp/visit/",
+          "title": "Toyota Municipal Museum of Art official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -282,6 +301,14 @@
           "title": "English Wikipedia: Toyota Municipal Museum of Art",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.museum.toyota.aichi.jp/visit/admission.html",
+          "title": "Toyota Municipal Museum of Art official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -302,5 +329,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.museum.toyota.aichi.jp/visit/"
+  },
+  "reservation": "Not required for permanent collection visits; groups of 20 or more apply in advance, and special exhibitions offer optional online timed tickets.",
+  "reservationJa": "常設展の個人観覧は予約不要。20名以上の団体は事前申込制。企画展はオンラインチケット販売あり。"
 }

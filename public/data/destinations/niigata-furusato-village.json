@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Niigata Furusato Village before planning a visit.",
   "notesJa": "「新潟ふるさと村」の名称は、施設の総称として開業当初から使用しているが、1993年（平成5年）4月22日付で道の駅に登録する際の正式名称は、当時の町名から「道の駅黒埼」として登録した。 その後2001年1月1日に黒埼町が新潟市に編入合併されたことに伴い、施設の総称「新潟ふるさと村」を道の駅の正式名称として採用した。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking available at Lot 1 (along National Route 8) and Lot 2 (Shinano Riverbank).",
+  "parkingJa": "無料駐車場あり（第1駐車場：国道8号線沿い、第2駐車場：信濃川河川敷）。",
+  "openingHours": "Bazaar Hall 9:30–17:30; Five One Iine! Niigata Hall 9:00–17:00 (extended hours during peak holiday periods). Open year-round. Note: Five One Iine! Niigata Hall is closed Dec 15, 2026–Feb 28, 2027 for facility construction (Bazaar Hall and Green House remain open).",
+  "openingHoursJa": "バザール館 9:30～17:30（大型連休時延長あり）、ファイブワン いいね！新潟館 9:00～17:00（夏期延長あり）。年中無休。※設備工事のためファイブワン いいね！新潟館は2026年12月15日～2027年2月28日休館（バザール館・グリーンハウスは営業中）。",
   "content": {
     "en": {
       "name": "Niigata Furusato Village",
@@ -47,9 +47,8 @@
         "Check individual shop hours before visiting"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Niigata Furusato Village before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Free parking available at Lot 1 (along National Route 8) and Lot 2 (Shinano Riverbank).",
+      "openingHours": "Bazaar Hall 9:30–17:30; Five One Iine! Niigata Hall 9:00–17:00 (extended hours during peak holiday periods). Open year-round. Note: Five One Iine! Niigata Hall is closed Dec 15, 2026–Feb 28, 2027 for facility construction (Bazaar Hall and Green House remain open)."
     },
     "ja": {
       "name": "新潟ふるさと村",
@@ -60,12 +59,11 @@
         "各店舗の営業時間を確認"
       ],
       "notes": "「新潟ふるさと村」の名称は、施設の総称として開業当初から使用しているが、1993年（平成5年）4月22日付で道の駅に登録する際の正式名称は、当時の町名から「道の駅黒埼」として登録した。 その後2001年1月1日に黒埼町が新潟市に編入合併されたことに伴い、施設の総称「新潟ふるさと村」を道の駅の正式名称として採用した。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "無料駐車場あり（第1駐車場：国道8号線沿い、第2駐車場：信濃川河川敷）。",
+      "openingHours": "バザール館 9:30～17:30（大型連休時延長あり）、ファイブワン いいね！新潟館 9:00～17:00（夏期延長あり）。年中無休。※設備工事のためファイブワン いいね！新潟館は2026年12月15日～2027年2月28日休館（バザール館・グリーンハウスは営業中）。"
     }
   },
-  "officialWebsite": "https://www.city.niigata.lg.jp/",
+  "officialWebsite": "https://furusatomura.pref.niigata.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/R008_2-509.jpg/1280px-R008_2-509.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/R008_2-509.jpg/1280px-R008_2-509.jpg",
@@ -132,9 +130,12 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Niigata Furusato Village facility guide states 利用料金 無料 (use fee free; sales commissions separate) and presents the complex as a public roadside market/cultural facility; shops, meals, experiences and events are separate.",
-    "sourceUrls": ["https://furusatomura.pref.niigata.jp/use/facility"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Niigata Furusato Village site describes a free-entry roadside station complex with Bazaar Hall shopping/dining, exhibition hall, and seasonal gardens; dining, shopping, and workshops are optional paid components.",
+    "sourceUrls": [
+      "https://furusatomura.pref.niigata.jp/",
+      "https://furusatomura.pref.niigata.jp/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -155,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Niigata Furusato Village in Niigata City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -170,6 +171,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%96%B0%E6%BD%9F%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%9D%91",
         "title": "Japanese Wikipedia: 道の駅新潟ふるさと村",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://furusatomura.pref.niigata.jp/",
+        "title": "Niigata Furusato Village official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://furusatomura.pref.niigata.jp/access/",
+        "title": "Niigata Furusato Village official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -218,9 +231,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.niigata.lg.jp/",
-          "title": "Niigata Furusato Village official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://furusatomura.pref.niigata.jp/",
+          "title": "Niigata Furusato Village official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -244,6 +257,20 @@
           "title": "Japanese Wikipedia: 道の駅新潟ふるさと村",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://furusatomura.pref.niigata.jp/",
+          "title": "Niigata Furusato Village official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://furusatomura.pref.niigata.jp/access/",
+          "title": "Niigata Furusato Village official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +291,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://furusatomura.pref.niigata.jp/"
   }
 }

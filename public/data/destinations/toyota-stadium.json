@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Toyota Stadium before planning a visit.",
   "notesJa": "豊田スタジアムの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Chuo Park Sports Park lots (approx. 185 spaces): free for first 3 hours, then ¥200 per 30 min. Unavailable or restricted during major matches and concerts.",
+  "parkingJa": "中央公園スポーツパーク駐車場（第1・第2計約185台）：通常時は入庫後3時間無料、以降30分200円。大規模イベント時は利用制限・予約制の場合あり。",
+  "openingHours": "Facility hours vary by event and interior venue (sports plaza, pool, restaurant). Closed Dec 28–Jan 4 (subject to change).",
+  "openingHoursJa": "施設・イベントにより営業時間が異なる（スポーツプラザ・屋内プール・レストラン等）。休館日：年末年始（12月28日〜1月4日、変更の場合あり）。",
   "content": {
     "en": {
       "name": "Toyota Stadium",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Toyota Stadium before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Guided stadium tours (40–50 min) operate by prior arrangement (generally 10+ visitors); event entry follows each event's ticketing rules.",
+      "parking": "Chuo Park Sports Park lots (approx. 185 spaces): free for first 3 hours, then ¥200 per 30 min. Unavailable or restricted during major matches and concerts.",
+      "openingHours": "Facility hours vary by event and interior venue (sports plaza, pool, restaurant). Closed Dec 28–Jan 4 (subject to change)."
     },
     "ja": {
       "name": "豊田スタジアム",
@@ -61,9 +61,9 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "豊田スタジアムの見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "スタジアム見学ツアー（約40〜50分）は事前予約制（原則10名以上）。試合・イベント入場は各主催者のチケット規定による。",
+      "parking": "中央公園スポーツパーク駐車場（第1・第2計約185台）：通常時は入庫後3時間無料、以降30分200円。大規模イベント時は利用制限・予約制の場合あり。",
+      "openingHours": "施設・イベントにより営業時間が異なる（スポーツプラザ・屋内プール・レストラン等）。休館日：年末年始（12月28日〜1月4日、変更の場合あり）。"
     }
   },
   "officialWebsite": "https://www.toyota-stadium.co.jp/",
@@ -126,16 +126,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "scope": "venue",
+    "basis": "Entry depends on the match or event. Guided stadium tours require separate payment and fees vary by course.",
+    "sourceUrls": ["https://www.toyota-stadium.co.jp/visit/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Toyota Stadium in Toyota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +177,12 @@
         "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Japan)",
         "title": "English Wikipedia: Toyota Stadium (Japan)",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.toyota-stadium.co.jp/access/",
+        "title": "Toyota Stadium official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -243,9 +249,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.toyota-stadium.co.jp/",
-          "title": "Toyota Stadium official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.toyota-stadium.co.jp/access/",
+          "title": "Toyota Stadium official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -281,6 +287,14 @@
           "title": "English Wikipedia: Toyota Stadium (Japan)",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.toyota-stadium.co.jp/visit/",
+          "title": "Toyota Stadium official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +315,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.toyota-stadium.co.jp/access/"
+  },
+  "reservation": "Guided stadium tours (40–50 min) operate by prior arrangement (generally 10+ visitors); event entry follows each event's ticketing rules.",
+  "reservationJa": "スタジアム見学ツアー（約40〜50分）は事前予約制（原則10名以上）。試合・イベント入場は各主催者のチケット規定による。"
 }

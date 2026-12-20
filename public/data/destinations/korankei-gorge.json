@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Korankei Gorge before planning a visit.",
   "notesJa": "香嵐渓の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking lots around Korankei (approx. 670 spaces): ¥500/day in regular season, ¥1,000/day during November autumn foliage season.",
+  "parkingJa": "香嵐渓周辺の有料駐車場あり（約670台）。通常期は普通車1回500円、11月の紅葉シーズンは1回1,000円。",
+  "openingHours": "Open 24 hours (gorge walking area). Autumn foliage illumination during the Korankei Momiji Festival (Nov 1–30) runs sunset–21:00.",
+  "openingHoursJa": "終日開放（散策エリア）。香嵐渓もみじまつり期間中（11月1日〜30日）のライトアップは日没〜21:00。",
   "content": {
     "en": {
       "name": "Korankei Gorge",
@@ -47,9 +47,9 @@
         "Check the official website for hours and access"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Korankei Gorge before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for gorge walking; select temporary parking lots during peak November foliage may use advance booking.",
+      "parking": "Paid parking lots around Korankei (approx. 670 spaces): ¥500/day in regular season, ¥1,000/day during November autumn foliage season.",
+      "openingHours": "Open 24 hours (gorge walking area). Autumn foliage illumination during the Korankei Momiji Festival (Nov 1–30) runs sunset–21:00."
     },
     "ja": {
       "name": "香嵐渓",
@@ -60,12 +60,12 @@
         "公式サイトで時間・アクセスを確認"
       ],
       "notes": "香嵐渓の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "散策は予約不要。11月の紅葉ピーク期は一部の臨時駐車場で事前予約制を実施する場合あり。",
+      "parking": "香嵐渓周辺の有料駐車場あり（約670台）。通常期は普通車1回500円、11月の紅葉シーズンは1回1,000円。",
+      "openingHours": "終日開放（散策エリア）。香嵐渓もみじまつり期間中（11月1日〜30日）のライトアップは日没〜21:00。"
     }
   },
-  "officialWebsite": "https://www.city.toyota.aichi.jp/",
+  "officialWebsite": "https://asuke.info/korankei/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/K%C5%8Drankei.jpg/1280px-K%C5%8Drankei.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/K%C5%8Drankei.jpg/1280px-K%C5%8Drankei.jpg",
@@ -125,17 +125,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "verified_free",
+    "state": "not_applicable",
     "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "bounded",
-      "min": 0,
-      "max": 0
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "FREE_ENTRY: Official Toyota City Tourism page for Korankei lists 料金 無料 and 終日見学可 (admission free, open all day); parking is separately paid (香嵐渓駐車場).",
-    "sourceUrls": ["https://www.tourismtoyota.jp/spots/detail/22/"],
-    "checkedAt": "2026-12-19",
+    "scope": "open_area",
+    "basis": "Public river gorge and hiking area with free access; parking and adjacent facilities such as Sanshu Asuke Yashiki charge separately.",
+    "sourceUrls": ["https://asuke.info/korankei/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +155,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Korankei Gorge in Toyota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -171,6 +170,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B5%90%E6%B8%93",
         "title": "Japanese Wikipedia: 香嵐渓",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://asuke.info/korankei/",
+        "title": "Korankei Gorge official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -219,9 +224,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.toyota.aichi.jp/",
-          "title": "Korankei Gorge official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://asuke.info/korankei/",
+          "title": "Korankei Gorge official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -245,6 +250,14 @@
           "title": "Japanese Wikipedia: 香嵐渓",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://asuke.info/korankei/",
+          "title": "Korankei Gorge official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +278,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://asuke.info/korankei/"
+  },
+  "reservation": "Not required for gorge walking; select temporary parking lots during peak November foliage may use advance booking.",
+  "reservationJa": "散策は予約不要。11月の紅葉ピーク期は一部の臨時駐車場で事前予約制を実施する場合あり。"
 }

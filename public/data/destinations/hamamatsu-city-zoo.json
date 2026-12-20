@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hamamatsu City Zoo before planning a visit.",
   "notesJa": "浜松市動物園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Standard cars ¥200 per entry; large buses and microbuses free.",
+  "parkingJa": "普通車1回200円。大型バス・マイクロバスは無料。",
+  "openingHours": "Standard hours: 09:00–16:30 (last entry 16:00); closed Dec 29–31. Limited winter entry Dec 1, 2026–Feb 28, 2027: 10:00–16:00. Temporary closure scheduled Mar 1–19, 2027.",
+  "openingHoursJa": "通常開園時間：9:00〜16:30（入園は16:00まで）。休園日：12月29日〜31日。2026年12月1日〜2027年2月28日は限定入園（10:00〜16:00）。2027年3月1日〜19日は臨時休園予定。",
   "content": {
     "en": {
       "name": "Hamamatsu City Zoo",
@@ -47,9 +47,9 @@
         "Check the official website for hours and admission"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Hamamatsu City Zoo before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; school excursions and groups contact the zoo in advance.",
+      "parking": "Standard cars ¥200 per entry; large buses and microbuses free.",
+      "openingHours": "Standard hours: 09:00–16:30 (last entry 16:00); closed Dec 29–31. Limited winter entry Dec 1, 2026–Feb 28, 2027: 10:00–16:00. Temporary closure scheduled Mar 1–19, 2027."
     },
     "ja": {
       "name": "浜松市動物園",
@@ -60,12 +60,12 @@
         "公式サイトで開園時間・料金を確認"
       ],
       "notes": "浜松市動物園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人入園は予約不要。遠足・校外学習などの団体は事前連絡制。",
+      "parking": "普通車1回200円。大型バス・マイクロバスは無料。",
+      "openingHours": "通常開園時間：9:00〜16:30（入園は16:00まで）。休園日：12月29日〜31日。2026年12月1日〜2027年2月28日は限定入園（10:00〜16:00）。2027年3月1日〜19日は臨時休園予定。"
     }
   },
-  "officialWebsite": "https://hamazoo.net/",
+  "officialWebsite": "https://www.hamazoo.net/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/%E6%B5%9C%E6%9D%BE%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E3%82%B2%E3%83%BC%E3%83%88.jpg/1280px-%E6%B5%9C%E6%9D%BE%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E3%82%B2%E3%83%BC%E3%83%88.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/%E6%B5%9C%E6%9D%BE%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E3%82%B2%E3%83%BC%E3%83%88.jpg/1280px-%E6%B5%9C%E6%9D%BE%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92%E3%82%B2%E3%83%BC%E3%83%88.jpg",
@@ -133,9 +133,9 @@
       "max": 500
     },
     "scope": "general_entry",
-    "basis": "Official Hamamatsu City Zoo information: 通常入園料 大人(高校生以上) 500円 (junior high and younger free).",
-    "sourceUrls": ["https://hamazoo.net/information.php"],
-    "checkedAt": "2026-12-19",
+    "basis": "Adult (HS+) ¥500; JHS and under, ages 70+ (with ID), and disability/rehabilitation certificate holders plus 1 caregiver free. Annual pass ¥1,500.",
+    "sourceUrls": ["https://www.hamazoo.net/information.php"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Hamamatsu City Zoo in Hamamatsu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -171,6 +171,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E5%B8%82%E5%8B%95%E7%89%A9%E5%9C%92",
         "title": "Japanese Wikipedia: 浜松市動物園",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hamazoo.net/",
+        "title": "Hamamatsu City Zoo official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hamazoo.net/information.php",
+        "title": "Hamamatsu City Zoo official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -219,9 +231,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://hamazoo.net/",
-          "title": "Hamamatsu City Zoo official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.hamazoo.net/information.php",
+          "title": "Hamamatsu City Zoo official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -245,6 +257,14 @@
           "title": "Japanese Wikipedia: 浜松市動物園",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.hamazoo.net/information.php",
+          "title": "Hamamatsu City Zoo official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +285,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.hamazoo.net/information.php"
+  },
+  "reservation": "Not required for individual visits; school excursions and groups contact the zoo in advance.",
+  "reservationJa": "個人入園は予約不要。遠足・校外学習などの団体は事前連絡制。"
 }

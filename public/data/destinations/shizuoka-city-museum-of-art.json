@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Shizuoka City Museum of Art before planning a visit.",
   "notesJa": "静岡市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated museum parking. Nearby paid partner parking lots offer partial discounts (e.g., Ekikita Parking: 30-min voucher for stays over 1 hour; ¥150/30 min first 2 hours, then ¥100/30 min, max ¥1,200/24h).",
+  "parkingJa": "専用駐車場なし。近隣の提携有料駐車場を利用（例：駅北パーキング 1時間以上利用で30分券1枚サービス、最初の2時間30分150円・以降100円、24時間上限1,200円）。",
+  "openingHours": "10:00–19:00 (last exhibition admission 18:30); closed Mondays (or next weekday if a holiday), year-end/New Year holidays, and exhibition changeover periods.",
+  "openingHoursJa": "10:00〜19:00（展示室入場は18:30まで）。休館日：月曜日（祝日の場合は開館・翌日休館）、年末年始、展示替え期間。",
   "content": {
     "en": {
       "name": "Shizuoka City Museum of Art",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Shizuoka City Museum of Art before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for standard exhibition visits unless specified for a particular popular exhibition.",
+      "parking": "No dedicated museum parking. Nearby paid partner parking lots offer partial discounts (e.g., Ekikita Parking: 30-min voucher for stays over 1 hour; ¥150/30 min first 2 hours, then ¥100/30 min, max ¥1,200/24h).",
+      "openingHours": "10:00–19:00 (last exhibition admission 18:30); closed Mondays (or next weekday if a holiday), year-end/New Year holidays, and exhibition changeover periods."
     },
     "ja": {
       "name": "静岡市美術館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "静岡市美術館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "通常展覧会は予約不要（企画展により日時指定制となる場合あり）。",
+      "parking": "専用駐車場なし。近隣の提携有料駐車場を利用（例：駅北パーキング 1時間以上利用で30分券1枚サービス、最初の2時間30分150円・以降100円、24時間上限1,200円）。",
+      "openingHours": "10:00〜19:00（展示室入場は18:30まで）。休館日：月曜日（祝日の場合は開館・翌日休館）、年末年始、展示替え期間。"
     }
   },
   "officialWebsite": "https://shizubi.jp/",
@@ -126,16 +126,19 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Exhibition admission varies by exhibition; the museum's Exchange Zone (lobby) and shop are free to enter.",
+    "sourceUrls": [
+      "https://shizubi.jp/museum_guide/about/",
+      "https://shizubi.jp/museum_guide/parking/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +159,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Shizuoka City Museum of Art in Shizuoka City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -171,6 +174,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
         "title": "Japanese Wikipedia: 静岡市美術館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://shizubi.jp/museum_guide/about/",
+        "title": "Shizuoka City Museum of Art official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://shizubi.jp/museum_guide/parking/",
+        "title": "Shizuoka City Museum of Art official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -219,9 +234,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://shizubi.jp/",
-          "title": "Shizuoka City Museum of Art official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://shizubi.jp/museum_guide/about/",
+          "title": "Shizuoka City Museum of Art official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -245,6 +260,20 @@
           "title": "Japanese Wikipedia: 静岡市美術館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://shizubi.jp/museum_guide/about/",
+          "title": "Shizuoka City Museum of Art official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://shizubi.jp/museum_guide/parking/",
+          "title": "Shizuoka City Museum of Art official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +294,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://shizubi.jp/museum_guide/about/"
+  },
+  "reservation": "Not required for standard exhibition visits unless specified for a particular popular exhibition.",
+  "reservationJa": "通常展覧会は予約不要（企画展により日時指定制となる場合あり）。"
 }

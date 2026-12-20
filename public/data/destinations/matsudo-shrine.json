@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Matsudo Shrine before planning a visit.",
   "notesJa": "松戸神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free visitor parking for ~10 cars behind the grounds (unavailable during peak New Year and festival periods).",
+  "parkingJa": "参拝者用無料駐車場あり（約10台、正月・祭礼期間等は利用不可の場合あり）。",
+  "openingHours": "Precinct accessible 24 hours; shrine office and amulet/prayer reception 08:30–17:00.",
+  "openingHoursJa": "境内参拝は24時間可能。社務所・授与所・祈願受付は8:30〜17:00。",
   "content": {
     "en": {
       "name": "Matsudo Shrine",
@@ -47,9 +47,9 @@
         "Check the official website for seasonal events"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Matsudo Shrine before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for shrine visits.",
+      "parking": "Free visitor parking for ~10 cars behind the grounds (unavailable during peak New Year and festival periods).",
+      "openingHours": "Precinct accessible 24 hours; shrine office and amulet/prayer reception 08:30–17:00."
     },
     "ja": {
       "name": "松戸神社",
@@ -60,9 +60,9 @@
         "公式サイトで季節の行事を確認"
       ],
       "notes": "松戸神社の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "参拝は予約不要。",
+      "parking": "参拝者用無料駐車場あり（約10台、正月・祭礼期間等は利用不可の場合あり）。",
+      "openingHours": "境内参拝は24時間可能。社務所・授与所・祈願受付は8:30〜17:00。"
     }
   },
   "officialWebsite": "https://www.matsudojinja.com/",
@@ -125,16 +125,17 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_free",
     "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
-    "scope": "open_area",
-    "basis": "Official Matsudo Shrine visitor guide describes worship procedures and open shrine grounds; no gate admission fee is listed, while optional prayers, amulets and events are separate.",
-    "sourceUrls": ["https://www.matsudojinja.com/visitors"],
-    "checkedAt": "2026-12-19",
+    "scope": "general_entry",
+    "basis": "FREE_ENTRY: Shrine grounds are free to enter; optional prayers, amulets, and goshuin carry separate fees.",
+    "sourceUrls": ["https://www.matsudojinja.com/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -155,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Matsudo Shrine in Matsudo City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -219,8 +220,8 @@
         {
           "type": "official",
           "url": "https://www.matsudojinja.com/",
-          "title": "Matsudo Shrine official information",
-          "accessedAt": "2026-12-19"
+          "title": "Matsudo Shrine official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -244,6 +245,14 @@
           "title": "Japanese Wikipedia: 松戸神社",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.matsudojinja.com/",
+          "title": "Matsudo Shrine official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +273,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.matsudojinja.com/"
+  },
+  "reservation": "Not required for shrine visits.",
+  "reservationJa": "参拝は予約不要。"
 }

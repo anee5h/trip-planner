@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sanshu Asuke Yashiki before planning a visit.",
   "notesJa": "三州足助屋敷の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Uses nearby Korankei paid parking lots: ¥500/day in regular season, ¥1,000/day during November autumn foliage season.",
+  "parkingJa": "香嵐渓周辺の有料駐車場を利用（通常期は普通車1回500円、11月の紅葉シーズンは1回1,000円）。",
+  "openingHours": "09:00–17:00 (last admission 16:30); closed Thursdays (next Friday if a holiday) and Dec 25–Jan 2. Open daily Apr 29–May 5 and throughout November.",
+  "openingHoursJa": "9:00〜17:00（入場は16:30まで）。休館日：毎週木曜日（祝日の場合は翌金曜日）、年末年始（12月25日〜1月2日）。4月29日〜5月5日および11月は無休。",
   "content": {
     "en": {
       "name": "Sanshu Asuke Yashiki",
@@ -47,9 +47,9 @@
         "Check the official website for visiting information"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Sanshu Asuke Yashiki before planning a visit.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general entry; hands-on craft workshops and BBQ facility (Asuke-mura) operate by prior arrangement.",
+      "parking": "Uses nearby Korankei paid parking lots: ¥500/day in regular season, ¥1,000/day during November autumn foliage season.",
+      "openingHours": "09:00–17:00 (last admission 16:30); closed Thursdays (next Friday if a holiday) and Dec 25–Jan 2. Open daily Apr 29–May 5 and throughout November."
     },
     "ja": {
       "name": "三州足助屋敷",
@@ -60,12 +60,12 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "三州足助屋敷の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般入館は予約不要。体験実習やBBQ施設「足助村」は事前申込制。",
+      "parking": "香嵐渓周辺の有料駐車場を利用（通常期は普通車1回500円、11月の紅葉シーズンは1回1,000円）。",
+      "openingHours": "9:00〜17:00（入場は16:30まで）。休館日：毎週木曜日（祝日の場合は翌金曜日）、年末年始（12月25日〜1月2日）。4月29日〜5月5日および11月は無休。"
     }
   },
-  "officialWebsite": "http://asukeyashiki.jp/",
+  "officialWebsite": "https://asukeyashiki.jp/",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Sanshu-Asuke-Yashiki-2.jpg/1280px-Sanshu-Asuke-Yashiki-2.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Sanshu-Asuke-Yashiki-2.jpg/1280px-Sanshu-Asuke-Yashiki-2.jpg",
@@ -133,9 +133,9 @@
       "max": 300
     },
     "scope": "general_entry",
-    "basis": "Official Sanshu Asuke Yashiki admission page: 入館料 一般大人 300円 (general adult 300 yen; child 100 yen).",
-    "sourceUrls": ["http://asukeyashiki.jp/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Adult ¥300, Child/Student (elementary through high school) ¥100, preschool free. 10% group discount for 20+. Free for Toyota City residents/students meeting city criteria.",
+    "sourceUrls": ["https://asukeyashiki.jp/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Sanshu Asuke Yashiki in Toyota City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -171,6 +171,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B7%9E%E8%B6%B3%E5%8A%A9%E5%B1%8B%E6%95%B7",
         "title": "Japanese Wikipedia: 三州足助屋敷",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://asukeyashiki.jp/",
+        "title": "Sanshu Asuke Yashiki official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -219,9 +225,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "http://asukeyashiki.jp/",
-          "title": "Sanshu Asuke Yashiki official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://asukeyashiki.jp/",
+          "title": "Sanshu Asuke Yashiki official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -245,6 +251,14 @@
           "title": "Japanese Wikipedia: 三州足助屋敷",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://asukeyashiki.jp/",
+          "title": "Sanshu Asuke Yashiki official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -265,5 +279,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://asukeyashiki.jp/"
+  },
+  "reservation": "Not required for general entry; hands-on craft workshops and BBQ facility (Asuke-mura) operate by prior arrangement.",
+  "reservationJa": "一般入館は予約不要。体験実習やBBQ施設「足助村」は事前申込制。"
 }

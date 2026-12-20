@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi Racecourse before planning a visit.",
   "notesJa": "船橋競馬場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid on-site parking: ¥1,000/12h on regular race days (¥2,000/12h during GW, New Year, and major graded races); ¥800/24h on non-race days.",
+  "parkingJa": "有料駐車場あり：船橋競馬開催日1,000円/12時間（GW・年末年始・特定重賞開催日は2,000円/12時間）、非開催日800円/24時間。",
+  "openingHours": "Varies by racing schedule (typically 14:00–21:00 for Heartbeat Nighter race days, 10:00–17:00 for daytime race days, and 12:30–16:00 on off-track betting days).",
+  "openingHoursJa": "開催日程により異なります（ナイター開催時は14:00〜21:00、昼間開催時は10:00〜17:00、場外発売日は12:30〜16:00頃）。",
   "content": {
     "en": {
       "name": "Funabashi Racecourse",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Funabashi Racecourse before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for general admission; reserved seating operates by prior arrangement.",
+      "parking": "Paid on-site parking: ¥1,000/12h on regular race days (¥2,000/12h during GW, New Year, and major graded races); ¥800/24h on non-race days.",
+      "openingHours": "Varies by racing schedule (typically 14:00–21:00 for Heartbeat Nighter race days, 10:00–17:00 for daytime race days, and 12:30–16:00 on off-track betting days)."
     },
     "ja": {
       "name": "船橋競馬場",
@@ -61,9 +61,9 @@
         "公式サイトで時間・チケットを確認"
       ],
       "notes": "船橋競馬場の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "一般入場は予約不要。特別観覧席等は事前申込制。",
+      "parking": "有料駐車場あり：船橋競馬開催日1,000円/12時間（GW・年末年始・特定重賞開催日は2,000円/12時間）、非開催日800円/24時間。",
+      "openingHours": "開催日程により異なります（ナイター開催時は14:00〜21:00、昼間開催時は10:00〜17:00、場外発売日は12:30〜16:00頃）。"
     }
   },
   "officialWebsite": "https://www.f-keiba.com/",
@@ -126,17 +126,18 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "verified_paid",
+    "state": "variable_price",
     "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
     "cost": {
       "kind": "bounded",
-      "min": 100,
+      "min": 0,
       "max": 100
     },
     "scope": "general_entry",
-    "basis": "Official Funabashi Racecourse guide: 入場料 船橋競馬開催中 100円; 場外発売中 入場料無料. Recorded standard race-day admission (100 yen) for adults.",
-    "sourceUrls": ["https://www.f-keiba.com/guide/"],
-    "checkedAt": "2026-12-19",
+    "basis": "General admission is ¥100 on Funabashi race days and free on off-track betting days; reserved seating is charged separately.",
+    "sourceUrls": ["https://www.f-keiba.com/"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Funabashi Racecourse in Funabashi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -245,8 +246,8 @@
         {
           "type": "official",
           "url": "https://www.f-keiba.com/",
-          "title": "Funabashi Racecourse official information",
-          "accessedAt": "2026-12-19"
+          "title": "Funabashi Racecourse official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -282,6 +283,14 @@
           "title": "English Wikipedia: Funabashi Racecourse",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.f-keiba.com/",
+          "title": "Funabashi Racecourse official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -302,5 +311,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.f-keiba.com/"
+  },
+  "reservation": "Not required for general admission; reserved seating operates by prior arrangement.",
+  "reservationJa": "一般入場は予約不要。特別観覧席等は事前申込制。"
 }

@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsuruma Park before planning a visit.",
   "notesJa": "鶴舞公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Paid parking lots available around the park (Tsuruma Park, Aki-no-Ike, and South lots; public transit via JR/Subway Tsurumai Station recommended on weekends and event days).",
+  "parkingJa": "園内周辺に有料駐車場あり（鶴舞公園駐車場・秋の池駐車場・南駐車場。土日祝・催事時は公共交通機関推奨）。",
+  "openingHours": "Park grounds are freely open year-round for strolling. The on-site Nagoya City Ryokka Center operates 9:00–16:30.",
+  "openingHoursJa": "公園敷地内は終日入園自由。園内の名古屋市緑化センターは9:00～16:30（月曜・第3水曜・12/29～1/3休館）。",
   "content": {
     "en": {
       "name": "Tsuruma Park",
@@ -48,9 +48,8 @@
         "Check the official website for seasonal hours"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Tsuruma Park before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "parking": "Paid parking lots available around the park (Tsuruma Park, Aki-no-Ike, and South lots; public transit via JR/Subway Tsurumai Station recommended on weekends and event days).",
+      "openingHours": "Park grounds are freely open year-round for strolling. The on-site Nagoya City Ryokka Center operates 9:00–16:30."
     },
     "ja": {
       "name": "鶴舞公園",
@@ -61,9 +60,8 @@
         "公式サイトで季節の開園情報を確認"
       ],
       "notes": "鶴舞公園の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "parking": "園内周辺に有料駐車場あり（鶴舞公園駐車場・秋の池駐車場・南駐車場。土日祝・催事時は公共交通機関推奨）。",
+      "openingHours": "公園敷地内は終日入園自由。園内の名古屋市緑化センターは9:00～16:30（月曜・第3水曜・12/29～1/3休館）。"
     }
   },
   "officialWebsite": "https://tsurumapark.info/",
@@ -133,9 +131,12 @@
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Tsuruma Park page lists 入園時間 24時間自由 (park entry freely open 24 hours); paid parking, venue rentals and events are separate.",
-    "sourceUrls": ["https://tsurumapark.info/access/"],
-    "checkedAt": "2026-12-19",
+    "basis": "Official Tsuruma Park website confirms free year-round park entry; optional paid facilities, sports venues, and cafes exist within the park grounds.",
+    "sourceUrls": [
+      "https://tsurumapark.info/",
+      "https://tsurumapark.info/access/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +157,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Tsuruma Park in Nagoya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +178,12 @@
         "url": "https://en.wikipedia.org/wiki/Tsuruma_Park",
         "title": "English Wikipedia: Tsuruma Park",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://tsurumapark.info/access/",
+        "title": "Tsuruma Park official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -243,9 +250,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://tsurumapark.info/",
-          "title": "Tsuruma Park official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://tsurumapark.info/access/",
+          "title": "Tsuruma Park official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -281,6 +288,20 @@
           "title": "English Wikipedia: Tsuruma Park",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://tsurumapark.info/",
+          "title": "Tsuruma Park official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://tsurumapark.info/access/",
+          "title": "Tsuruma Park official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +322,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://tsurumapark.info/access/"
   }
 }

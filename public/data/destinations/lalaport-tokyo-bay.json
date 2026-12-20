@@ -33,10 +33,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for LaLaport Tokyo-Bay before planning a visit.",
   "notesJa": "店舗数は約440店舗で、国内最大規模であり、年間約630億円の売上と約2,500万人の来客がある。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Multiple large parking structures (P1–P13). First hour free, then ~¥200/30 min; additional free hours granted based on shopping/dining spend and Mitsui Shopping Park membership. Special rates may apply on LaLa arena event days.",
+  "parkingJa": "大型駐車場完備（P1〜P13）。最初の1時間無料、以降30分毎約200円。買上げ金額および三井ショッピングパーク会員特典による無料サービスあり（LaLa arenaイベント日等の特定日料金あり）。",
+  "openingHours": "Shops and services: 10:00–20:00 (weekdays), 10:00–21:00 (Sat/Sun/holidays). Restaurants and food courts: 11:00–21:00 (weekdays), 11:00–22:00 (Sat/Sun/holidays); some shops and cinema hours vary.",
+  "openingHoursJa": "ショップ・サービス：平日10:00〜20:00、土日祝10:00〜21:00。飲食店舗：平日11:00〜21:00、土日祝11:00〜22:00（一部店舗・映画館等は異なる）。",
   "content": {
     "en": {
       "name": "LaLaport Tokyo-Bay",
@@ -47,9 +47,9 @@
         "Check individual shop hours before visiting"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for LaLaport Tokyo-Bay before planning a visit.",
-      "reservation": "No reservation required; this is an open public area.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for shopping mall entry.",
+      "parking": "Multiple large parking structures (P1–P13). First hour free, then ~¥200/30 min; additional free hours granted based on shopping/dining spend and Mitsui Shopping Park membership. Special rates may apply on LaLa arena event days.",
+      "openingHours": "Shops and services: 10:00–20:00 (weekdays), 10:00–21:00 (Sat/Sun/holidays). Restaurants and food courts: 11:00–21:00 (weekdays), 11:00–22:00 (Sat/Sun/holidays); some shops and cinema hours vary."
     },
     "ja": {
       "name": "ららぽーとTOKYO-BAY",
@@ -60,9 +60,9 @@
         "各店舗の営業時間を確認"
       ],
       "notes": "店舗数は約440店舗で、国内最大規模であり、年間約630億円の売上と約2,500万人の来客がある。",
-      "reservation": "予約不要です。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "施設への入場は予約不要。",
+      "parking": "大型駐車場完備（P1〜P13）。最初の1時間無料、以降30分毎約200円。買上げ金額および三井ショッピングパーク会員特典による無料サービスあり（LaLa arenaイベント日等の特定日料金あり）。",
+      "openingHours": "ショップ・サービス：平日10:00〜20:00、土日祝10:00〜21:00。飲食店舗：平日11:00〜21:00、土日祝11:00〜22:00（一部店舗・映画館等は異なる）。"
     }
   },
   "officialWebsite": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
@@ -127,16 +127,17 @@
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
+    "reasonCode": "no_single_admission_product",
     "cost": {
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official LaLaport Tokyo-Bay access/guide presents the complex as an open shopping mall with no gate admission product; shops, dining, parking and events are separate.",
+    "basis": "Commercial shopping complex with free public entry; dining, retail, and cinema tickets are purchased individually.",
     "sourceUrls": [
+      "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
       "https://mitsui-shopping-park.com/lalaport/tokyo-bay/access/"
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -157,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added LaLaport Tokyo-Bay in Funabashi City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -172,6 +173,18 @@
         "url": "https://ja.wikipedia.org/wiki/%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY",
         "title": "Japanese Wikipedia: ららぽーとTOKYO-BAY",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/info/",
+        "title": "LaLaport Tokyo-Bay official visitor guide",
+        "accessedAt": "2026-12-20"
+      },
+      {
+        "type": "official",
+        "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/access/",
+        "title": "LaLaport Tokyo-Bay official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -220,9 +233,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
-          "title": "LaLaport Tokyo-Bay official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/info/",
+          "title": "LaLaport Tokyo-Bay official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -246,6 +259,20 @@
           "title": "Japanese Wikipedia: ららぽーとTOKYO-BAY",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/",
+          "title": "LaLaport Tokyo-Bay official admission source",
+          "accessedAt": "2026-12-20"
+        },
+        {
+          "type": "official",
+          "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/access/",
+          "title": "LaLaport Tokyo-Bay official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -266,5 +293,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/info/"
+  },
+  "reservation": "Not required for shopping mall entry.",
+  "reservationJa": "施設への入場は予約不要。"
 }

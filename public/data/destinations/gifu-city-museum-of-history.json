@@ -34,10 +34,10 @@
   ],
   "notes": "Located in Gifu Park at the base of Mount Kinka, it is in the heart of Gifu City's sightseeing area.",
   "notesJa": "博物館法上の博物館（登録博物館）である。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "No dedicated museum parking. Use nearby Gifu Park paid parking lots (e.g., Teigai Parking) or surrounding coin parking.",
+  "parkingJa": "専用駐車場なし。近隣の岐阜公園駐車場（堤外駐車場等）または周辺有料駐車場を利用。",
+  "openingHours": "09:00–17:00 (last admission 16:30); closed Mondays (next day if a holiday), days following holidays, and Dec 28–Jan 3.",
+  "openingHoursJa": "9:00〜17:00（入館は16:30まで）。休館日：毎週月曜日（祝日の場合は翌日）、祝日の翌日、年末年始（12月28日〜1月3日）。",
   "content": {
     "en": {
       "name": "Gifu City Museum of History",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Located in Gifu Park at the base of Mount Kinka, it is in the heart of Gifu City's sightseeing area.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; school and group visits apply in advance.",
+      "parking": "No dedicated museum parking. Use nearby Gifu Park paid parking lots (e.g., Teigai Parking) or surrounding coin parking.",
+      "openingHours": "09:00–17:00 (last admission 16:30); closed Mondays (next day if a holiday), days following holidays, and Dec 28–Jan 3."
     },
     "ja": {
       "name": "岐阜市歴史博物館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "博物館法上の博物館（登録博物館）である。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人観覧は予約不要。学校・団体利用は事前申込制。",
+      "parking": "専用駐車場なし。近隣の岐阜公園駐車場（堤外駐車場等）または周辺有料駐車場を利用。",
+      "openingHours": "9:00〜17:00（入館は16:30まで）。休館日：毎週月曜日（祝日の場合は翌日）、祝日の翌日、年末年始（12月28日〜1月3日）。"
     }
   },
   "officialWebsite": "https://www.rekihaku.gifu.gifu.jp/",
@@ -134,9 +134,9 @@
       "max": 460
     },
     "scope": "general_entry",
-    "basis": "Official Gifu City Museum of History guide: 常設観覧料 一般（高校生以上）460円 (permanent exhibition adult 460 yen).",
+    "basis": "Permanent exhibition: Adult (HS+) ¥460 (group ¥370), Elementary/JHS ¥230 (group ¥140). Combined ticket with Kato Eizo-Toichi Memorial Art Museum branch: ¥660 adult / ¥330 child. Special exhibitions priced separately (up to ¥680).",
     "sourceUrls": ["https://www.rekihaku.gifu.gifu.jp/guide/"],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -156,9 +156,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Gifu City Museum of History in Gifu City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -177,6 +177,12 @@
         "url": "https://en.wikipedia.org/wiki/Gifu_City_Museum_of_History",
         "title": "English Wikipedia: Gifu City Museum of History",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.rekihaku.gifu.gifu.jp/guide/",
+        "title": "Gifu City Museum of History official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -243,9 +249,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.rekihaku.gifu.gifu.jp/",
-          "title": "Gifu City Museum of History official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.rekihaku.gifu.gifu.jp/guide/",
+          "title": "Gifu City Museum of History official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -281,6 +287,14 @@
           "title": "English Wikipedia: Gifu City Museum of History",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.rekihaku.gifu.gifu.jp/guide/",
+          "title": "Gifu City Museum of History official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -301,5 +315,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.rekihaku.gifu.gifu.jp/guide/"
+  },
+  "reservation": "Not required for individual visits; school and group visits apply in advance.",
+  "reservationJa": "個人観覧は予約不要。学校・団体利用は事前申込制。"
 }

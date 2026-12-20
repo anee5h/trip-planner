@@ -33,10 +33,10 @@
   ],
   "notes": "It was constructed in 1922 during the Taishō era, when western influences in architecture were increasingly fashionable in Japan. It was originally built as the Nagoya Court of Appeals building.",
   "notesJa": "名古屋市市政資料館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking available (12 passenger cars, 2 large buses; public transit recommended due to limited spaces).",
+  "parkingJa": "無料駐車場あり（普通車12台、大型バス2台）。混雑するため公共交通機関の利用推奨。",
+  "openingHours": "9:00–17:00. Closed Mondays (or the following weekday if a holiday), 3rd Thursdays (4th Thursday if a holiday), and Dec 29–Jan 3.",
+  "openingHoursJa": "9:00～17:00。休館日：月曜（休日の場合は直後の平日）、第3木曜（休日の場合は第4木曜）、12月29日～1月3日。",
   "content": {
     "en": {
       "name": "Nagoya City Archives",
@@ -47,9 +47,9 @@
         "Check the official website for visiting information"
       ],
       "notes": "It was constructed in 1922 during the Taishō era, when western influences in architecture were increasingly fashionable in Japan. It was originally built as the Nagoya Court of Appeals building.",
-      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Large-bus parking requires advance reservation.",
+      "parking": "Free parking available (12 passenger cars, 2 large buses; public transit recommended due to limited spaces).",
+      "openingHours": "9:00–17:00. Closed Mondays (or the following weekday if a holiday), 3rd Thursdays (4th Thursday if a holiday), and Dec 29–Jan 3."
     },
     "ja": {
       "name": "名古屋市市政資料館",
@@ -60,9 +60,9 @@
         "公式サイトで見学情報を確認"
       ],
       "notes": "名古屋市市政資料館の見どころや最新の営業時間・料金・アクセスは公式サイトで確認してください。",
-      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "大型バス駐車場の利用は事前予約が必要。",
+      "parking": "無料駐車場あり（普通車12台、大型バス2台）。混雑するため公共交通機関の利用推奨。",
+      "openingHours": "9:00～17:00。休館日：月曜（休日の場合は直後の平日）、第3木曜（休日の場合は第4木曜）、12月29日～1月3日。"
     }
   },
   "officialWebsite": "https://www.city.nagoya.jp/kankou/rekishi/1004614/1004627/1016058.html",
@@ -133,11 +133,11 @@
       "max": 0
     },
     "scope": "general_entry",
-    "basis": "FREE_ENTRY: Official Nagoya City page for the Municipal Archives: 入館料 無料 (admission free).",
+    "basis": "FREE_ENTRY: Official Nagoya City Archives facility guide states 入館料 無料 (free general admission to the Important Cultural Property former Nagoya Court of Appeals building and archives exhibits).",
     "sourceUrls": [
       "https://www.city.nagoya.jp/kankou/rekishi/1004614/1004627/1016058.html"
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -158,9 +158,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Nagoya City Archives in Nagoya City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -246,8 +246,8 @@
         {
           "type": "official",
           "url": "https://www.city.nagoya.jp/kankou/rekishi/1004614/1004627/1016058.html",
-          "title": "Nagoya City Archives official information",
-          "accessedAt": "2026-12-19"
+          "title": "Nagoya City Archives official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -283,6 +283,14 @@
           "title": "English Wikipedia: Nagoya City Archives",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.nagoya.jp/kankou/rekishi/1004614/1004627/1016058.html",
+          "title": "Nagoya City Archives official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -303,5 +311,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.nagoya.jp/kankou/rekishi/1004614/1004627/1016058.html"
+  },
+  "reservation": "Large-bus parking requires advance reservation.",
+  "reservationJa": "大型バス駐車場の利用は事前予約が必要。"
 }

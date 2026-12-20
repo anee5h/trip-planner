@@ -34,10 +34,10 @@
   ],
   "notes": "Check the official website for current opening hours, admission, access and temporary closures for Okazaki City Museum of Art before planning a visit.",
   "notesJa": "1996年（平成8年）度には第4回愛知まちなみ建築賞を受賞している。",
-  "parking": "Check the official website for parking and access information.",
-  "parkingJa": "駐車場・アクセスは公式サイトで確認してください。",
-  "openingHours": "See the official website for current opening hours and closure days.",
-  "openingHoursJa": "最新の営業時間・休館日は公式サイトで確認してください。",
+  "parking": "Free parking available within Okazaki Chuo Sogo Park surrounding the museum.",
+  "parkingJa": "岡崎中央総合公園内の無料駐車場を利用可能。",
+  "openingHours": "10:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 28–Jan 3, and exhibition changeover periods.",
+  "openingHoursJa": "10:00〜17:00（最終入場16:30）。休館日：月曜日（祝日の場合は翌平日以降）、年末年始（12月28日〜1月3日）、展示替え期間。",
   "content": {
     "en": {
       "name": "Okazaki City Museum of Art",
@@ -48,9 +48,9 @@
         "Check the official website for hours and tickets"
       ],
       "notes": "Check the official website for current opening hours, admission, access and temporary closures for Okazaki City Museum of Art before planning a visit.",
-      "reservation": "Check the official website for admission and reservation requirements.",
-      "parking": "Check the official website for parking and access information.",
-      "openingHours": "See the official website for current opening hours and closure days."
+      "reservation": "Not required for individual visits; written advance application applies to groups of 20+ organized via travel agencies or schools.",
+      "parking": "Free parking available within Okazaki Chuo Sogo Park surrounding the museum.",
+      "openingHours": "10:00–17:00 (last admission 16:30); closed Mondays (or next weekday if a holiday), Dec 28–Jan 3, and exhibition changeover periods."
     },
     "ja": {
       "name": "岡崎市美術博物館",
@@ -61,9 +61,9 @@
         "公式サイトで開館時間・チケットを確認"
       ],
       "notes": "1996年（平成8年）度には第4回愛知まちなみ建築賞を受賞している。",
-      "reservation": "入館・予約の要否は公式サイトで確認してください。",
-      "parking": "駐車場・アクセスは公式サイトで確認してください。",
-      "openingHours": "最新の営業時間・休館日は公式サイトで確認してください。"
+      "reservation": "個人観覧は予約不要。旅行業者経由や学校授業での20名以上の団体観覧は事前書面申込制。",
+      "parking": "岡崎中央総合公園内の無料駐車場を利用可能。",
+      "openingHours": "10:00〜17:00（最終入場16:30）。休館日：月曜日（祝日の場合は翌平日以降）、年末年始（12月28日〜1月3日）、展示替え期間。"
     }
   },
   "officialWebsite": "https://www.city.okazaki.lg.jp/museum/",
@@ -126,16 +126,16 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "unavailable",
-    "provenance": "none",
-    "reasonCode": "source_missing",
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Admission was not verified against a primary source for this place; left unavailable rather than inferred from a Wikipedia page or homepage.",
-    "checkedAt": "2026-12-19",
+    "basis": "Admission varies by exhibition. Okazaki elementary/junior high students and disability certificate holders (plus 1 attendant) are free.",
+    "sourceUrls": ["https://www.city.okazaki.lg.jp/museum/raikan/1010135.html"],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
@@ -155,9 +155,9 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-19",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
-    "changeSummary": "KAI-564: added Okazaki City Museum of Art in Okazaki City as part of the city-coverage expansion with sourced visitor information and a licensed Wikimedia Commons image.",
+    "changeSummary": "KAI-570: verified official website, opening hours, parking/reservation, and admission against live official sources (2026-12-20).",
     "sources": [
       {
         "type": "official",
@@ -170,6 +170,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%B8%82%E7%BE%8E%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
         "title": "Japanese Wikipedia: 岡崎市美術博物館",
         "accessedAt": "2026-12-19"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.okazaki.lg.jp/museum/raikan/1010135.html",
+        "title": "Okazaki City Museum of Art official visitor guide",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -218,9 +224,9 @@
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.okazaki.lg.jp/museum/",
-          "title": "Okazaki City Museum of Art official information",
-          "accessedAt": "2026-12-19"
+          "url": "https://www.city.okazaki.lg.jp/museum/raikan/1010135.html",
+          "title": "Okazaki City Museum of Art official visitor guide",
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
@@ -244,6 +250,14 @@
           "title": "Japanese Wikipedia: 岡崎市美術博物館",
           "accessedAt": "2026-12-19"
         }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.okazaki.lg.jp/museum/raikan/1010135.html",
+          "title": "Okazaki City Museum of Art official admission source",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -264,5 +278,11 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "No per-place seasonal evidence was verified for this destination; unknown stays unknown."
-  }
+  },
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-20",
+    "sourceUrl": "https://www.city.okazaki.lg.jp/museum/raikan/1010135.html"
+  },
+  "reservation": "Not required for individual visits; written advance application applies to groups of 20+ organized via travel agencies or schools.",
+  "reservationJa": "個人観覧は予約不要。旅行業者経由や学校授業での20名以上の団体観覧は事前書面申込制。"
 }
