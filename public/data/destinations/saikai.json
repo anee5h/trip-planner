@@ -98,7 +98,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR C parks audit: new national park record",
     "fieldSources": {
@@ -170,7 +170,7 @@
     },
     "scope": "open_area",
     "basis": "National park: park entry free (MOE); Kujukushima Pearl Sea Resort cruise paid",
-    "sourceUrls": ["https://www.env.go.jp/en/nature/nps/"],
+    "sourceUrls": ["https://www.env.go.jp/park/saikai/"],
     "checkedAt": "2026-08-28"
   },
   "localTransport": {

@@ -108,9 +108,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.ibusuki.or.jp/en/spot/saraku/",
+        "url": "https://www.ibusuki-saraku.jp/ja",
         "title": "Sand Bath Hall Saraku Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -119,7 +119,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -143,7 +143,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.ibusuki.or.jp/en/spot/saraku/",
+  "officialWebsite": "https://www.ibusuki-saraku.jp/ja",
   "municipalityId": "Kagoshima:ibusuki",
   "crowdMetadata": {
     "method": "unknown",

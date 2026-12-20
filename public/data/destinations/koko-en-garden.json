@@ -22,7 +22,7 @@
     "lat": 34.8364,
     "lng": 134.6892
   },
-  "officialWebsite": "https://www.himeji-machishin.jp/kokoen/",
+  "officialWebsite": "https://www.himeji-machishin.jp/ryokka/kokoen/en/",
   "rating": 4.7,
   "editorial": {
     "rating": 4.7,
@@ -32,13 +32,13 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.himeji-machishin.jp/kokoen/",
+        "url": "https://www.himeji-machishin.jp/ryokka/kokoen/en/",
         "title": "Koko-en Garden",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "walkingMin": [

@@ -109,7 +109,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR C parks audit: new national park record",
     "fieldSources": {
@@ -181,7 +181,7 @@
     },
     "scope": "open_area",
     "basis": "National park: park entry free (MOE); Tottori Sand Dunes activities & Uradome boat tours paid",
-    "sourceUrls": ["https://www.env.go.jp/en/nature/nps/"],
+    "sourceUrls": ["https://www.env.go.jp/park/sanin/"],
     "checkedAt": "2026-08-28"
   },
   "localTransport": {

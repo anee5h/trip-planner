@@ -57,7 +57,7 @@
   "openingHoursJa": "09:00～17:00（最終入館16:30）。月曜休館。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.oidehita.com/en/spot/kangien/",
+    "sourceUrl": "https://www.city.hita.oita.jp/site/kangien/",
     "closedDays": "Mondays (or Tuesday if Monday is a public holiday)"
   },
   "transportOptions": {
@@ -113,9 +113,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.oidehita.com/en/spot/kangien/",
+        "url": "https://www.city.hita.oita.jp/site/kangien/",
         "title": "Kangien Academy Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -124,7 +124,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -156,7 +156,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.oidehita.com/en/spot/kangien/",
+  "officialWebsite": "https://www.city.hita.oita.jp/site/kangien/",
   "municipalityId": "Oita:hita",
   "comfortMetadata": {
     "method": "model",
@@ -198,7 +198,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Kangien Academy as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.oidehita.com/en/spot/kangien/"],
+    "sourceUrls": ["https://www.city.hita.oita.jp/site/kangien/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

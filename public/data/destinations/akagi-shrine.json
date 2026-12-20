@@ -3,7 +3,7 @@
   "name": "Akagi Shrine",
   "nameJa": "赤城神社",
   "aliases": ["Akagi Jinja", "Akagi Shrine at Lake Onuma"],
-  "officialWebsite": "https://www.akagijinja.jp/",
+  "officialWebsite": "https://www.maebashi-cvb.com/spot/1053",
   "officialWebsiteRequirement": "required",
   "municipalityId": "Gunma:maebashi",
   "kind": "shrine",
@@ -59,7 +59,7 @@
       "kind": "unavailable"
     },
     "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-    "sourceUrls": ["https://www.akagijinja.jp/"],
+    "sourceUrls": ["https://www.maebashi-cvb.com/spot/1053"],
     "checkedAt": "2026-08-31",
     "reviewIntervalMonths": 12
   },
@@ -102,9 +102,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.akagijinja.jp/",
+        "url": "https://www.maebashi-cvb.com/spot/1053",
         "title": "Akagi Shrine official website",
-        "accessedAt": "2026-08-31"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "calculated",
@@ -117,25 +117,25 @@
       "name": [
         {
           "type": "official",
-          "url": "https://www.akagijinja.jp/",
+          "url": "https://www.maebashi-cvb.com/spot/1053",
           "title": "Akagi Shrine official website",
-          "accessedAt": "2026-08-31"
+          "accessedAt": "2026-12-20"
         }
       ],
       "description": [
         {
           "type": "official",
-          "url": "https://www.akagijinja.jp/",
+          "url": "https://www.maebashi-cvb.com/spot/1053",
           "title": "Akagi Shrine official website",
-          "accessedAt": "2026-08-31"
+          "accessedAt": "2026-12-20"
         }
       ],
       "highlights": [
         {
           "type": "official",
-          "url": "https://www.akagijinja.jp/",
+          "url": "https://www.maebashi-cvb.com/spot/1053",
           "title": "Akagi Shrine official website",
-          "accessedAt": "2026-08-31"
+          "accessedAt": "2026-12-20"
         }
       ],
       "coordinates": [
@@ -157,9 +157,9 @@
       "relationships": [
         {
           "type": "official",
-          "url": "https://www.akagijinja.jp/",
+          "url": "https://www.maebashi-cvb.com/spot/1053",
           "title": "Akagi Shrine official website",
-          "accessedAt": "2026-08-31"
+          "accessedAt": "2026-12-20"
         }
       ],
       "walkingMin": [
@@ -170,7 +170,8 @@
           "accessedAt": "2026-08-14"
         }
       ]
-    }
+    },
+    "checkedAt": "2026-12-20"
   },
   "addedAt": "2026-08-31",
   "status": "verified",

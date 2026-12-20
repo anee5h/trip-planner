@@ -23,7 +23,7 @@
     "lat": 34.2831,
     "lng": 135.0042
   },
-  "officialWebsite": "https://www.city.wakayama.wakayama.jp/kankou/tomogashima/",
+  "officialWebsite": "https://visitwakayama.jp/en/attractions/detail_577.html",
   "rating": 4.8,
   "editorial": {
     "rating": 4.8,
@@ -33,9 +33,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.city.wakayama.wakayama.jp/kankou/tomogashima/",
+        "url": "https://visitwakayama.jp/en/attractions/detail_577.html",
         "title": "Tomogashima Islands (Laputa Island)",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",
@@ -45,7 +45,7 @@
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "walkingMin": [
@@ -169,7 +169,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Tomogashima Islands (Laputa Island) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.city.wakayama.wakayama.jp/kankou/tomogashima/"],
+    "sourceUrls": ["https://visitwakayama.jp/en/attractions/detail_577.html"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

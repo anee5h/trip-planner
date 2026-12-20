@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "osaka-city"
   },
-  "officialWebsite": "http://www.senyo.co.jp/tempozan/",
+  "officialWebsite": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Viewpoint"],
   "tags": ["Culture", "Osaka City"],
@@ -97,37 +97,37 @@
       },
       {
         "type": "official",
-        "url": "http://www.senyo.co.jp/tempozan/",
+        "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
         "title": "Tempozan Ferris Wheel official website",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-13",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "description": [
         {
           "type": "official",
-          "url": "http://www.senyo.co.jp/tempozan/",
+          "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
           "title": "Tempozan Ferris Wheel official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.en.description": [
         {
           "type": "official",
-          "url": "http://www.senyo.co.jp/tempozan/",
+          "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
           "title": "Tempozan Ferris Wheel official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.ja.description": [
         {
           "type": "official",
-          "url": "http://www.senyo.co.jp/tempozan/",
+          "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
           "title": "Tempozan Ferris Wheel official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "comfort": [
@@ -208,7 +208,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Tempozan Ferris Wheel as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["http://www.senyo.co.jp/tempozan/"],
+    "sourceUrls": ["https://osaka-info.jp/en/spot/tempozan-ferris-wheel/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

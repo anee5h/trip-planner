@@ -92,12 +92,12 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html",
+        "url": "https://www.homyoji.or.jp/kishimojin/",
         "title": "Zoshigaya Kishimojindo",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
     "changes": [
@@ -126,7 +126,7 @@
     "method": "assisted",
     "confidence": "low"
   },
-  "officialWebsite": "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html",
+  "officialWebsite": "https://www.homyoji.or.jp/kishimojin/",
   "businessHours": "Open access",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Zoshigaya_Kishimojindo.jpg/1920px-Zoshigaya_Kishimojindo.jpg",
   "imageMetadata": {
@@ -186,9 +186,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Zoshigaya Kishimojindo as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": [
-      "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html"
-    ],
+    "sourceUrls": ["https://www.homyoji.or.jp/kishimojin/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

@@ -35,7 +35,7 @@
   "relationships": {
     "parentDestinationId": "koto-city"
   },
-  "officialWebsite": "https://www.shijou.metro.tokyo.lg.jp/toyosu/",
+  "officialWebsite": "https://www.toyosu-market.or.jp/en/",
   "officialWebsiteRequirement": "none",
   "categories": ["Food"],
   "tags": ["Food", "Koto City"],
@@ -109,12 +109,12 @@
       },
       {
         "type": "official",
-        "url": "https://www.shijou.metro.tokyo.lg.jp/toyosu/",
+        "url": "https://www.toyosu-market.or.jp/en/",
         "title": "Toyosu Market official website",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
     "fieldSources": {
@@ -210,7 +210,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Toyosu Market as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.shijou.metro.tokyo.lg.jp/toyosu/"],
+    "sourceUrls": ["https://www.toyosu-market.or.jp/en/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

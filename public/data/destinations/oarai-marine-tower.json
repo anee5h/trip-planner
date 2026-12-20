@@ -81,20 +81,20 @@
     "min": 2,
     "max": 4
   },
-  "officialWebsite": "https://oarai-mt.jp/",
+  "officialWebsite": "https://www.oarai-info.jp/spot/postid_3127/",
   "businessHours": "09:00-18:00",
   "editorial": {
     "lifecycle": "published",
     "sources": [
       {
         "type": "official",
-        "url": "https://oarai-mt.jp/",
+        "url": "https://www.oarai-info.jp/spot/postid_3127/",
         "title": "Oarai Marine Tower official website",
-        "accessedAt": "2026-08-02"
+        "accessedAt": "2026-12-20"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
@@ -180,7 +180,7 @@
     },
     "scope": "general_entry",
     "basis": "Official Oarai Marine Tower page lists 3F observation-room admission for adults/high-school students at ¥340; the free 1F/2F cafe area and group/child rates are excluded.",
-    "sourceUrls": ["https://www.oarai-mt.jp/"],
+    "sourceUrls": ["https://www.oarai-info.jp/spot/postid_3127/"],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12
   },

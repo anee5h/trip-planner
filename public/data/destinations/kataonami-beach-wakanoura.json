@@ -22,7 +22,7 @@
     "lat": 34.1814,
     "lng": 135.1764
   },
-  "officialWebsite": "https://www.wakayamakanko.com/spot/detail.php?id=38",
+  "officialWebsite": "https://www.wakayama-kanko.or.jp/spots/detail_53.html",
   "rating": 4.6,
   "editorial": {
     "rating": 4.6,
@@ -32,13 +32,13 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.wakayamakanko.com/spot/detail.php?id=38",
+        "url": "https://www.wakayama-kanko.or.jp/spots/detail_53.html",
         "title": "Kataonami Beach & Wakanoura Bay",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "recommendedVisitHours": [
@@ -176,7 +176,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Kataonami Beach & Wakanoura Bay as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.wakayamakanko.com/spot/detail.php?id=38"],
+    "sourceUrls": ["https://www.wakayama-kanko.or.jp/spots/detail_53.html"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

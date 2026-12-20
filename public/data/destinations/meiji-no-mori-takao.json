@@ -46,7 +46,7 @@
     "attribution": "Guilhem Vellut from Annecy, France, CC BY 2.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Summit_@_Mount_Takao_(9876503685).jpg"
   },
-  "officialWebsite": "https://www.kankyo.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html",
+  "officialWebsite": "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html",
   "businessHours": "Open access (park; facility hours vary by season and area)",
   "openingHoursJa": "公園は基本的に自由に訪れられます（施設により季節・時間が異なります）",
   "municipalityId": "Tokyo:hachioji",
@@ -89,9 +89,9 @@
     "sources": [
       {
         "type": "government",
-        "url": "https://www.kankyo.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html",
+        "url": "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html",
         "title": "Meiji no Mori Takao Quasi-National Park official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "government",
@@ -100,7 +100,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR C parks audit: new quasi-national park record",
     "fieldSources": {
@@ -155,7 +155,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Meiji no Mori Takao Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": [
-      "https://www.kankyo.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html"
+      "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html"
     ],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12

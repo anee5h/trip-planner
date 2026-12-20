@@ -98,7 +98,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR C parks audit: new national park record",
     "fieldSources": {
@@ -164,7 +164,7 @@
     },
     "scope": "open_area",
     "basis": "National park: park entry free (MOE); Toyako Onsen baths & Usuzan ropeway paid",
-    "sourceUrls": ["https://www.env.go.jp/en/nature/nps/"],
+    "sourceUrls": ["https://www.env.go.jp/park/shikotsu/"],
     "checkedAt": "2026-08-28"
   },
   "localTransport": {

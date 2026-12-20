@@ -57,7 +57,7 @@
   "openingHoursJa": "24時間開放（集落）。窯元の店舗は概ね09:00〜17:00。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://oidehita.com/archives/51821"
+    "sourceUrl": "https://oidehita.com/archives/304"
   },
   "transportOptions": {
     "bus": 500
@@ -112,9 +112,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://oidehita.com/archives/51821",
+        "url": "https://oidehita.com/archives/304",
         "title": "Onta Pottery Village Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -123,7 +123,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -171,7 +171,7 @@
       ]
     }
   },
-  "officialWebsite": "https://oidehita.com/archives/51821",
+  "officialWebsite": "https://oidehita.com/archives/304",
   "municipalityId": "Oita:hita",
   "bestSeason": "All Year (indoor)",
   "seasonMetadata": {
@@ -213,7 +213,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Onta Pottery Village as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://oidehita.com/archives/51821"],
+    "sourceUrls": ["https://oidehita.com/archives/304"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

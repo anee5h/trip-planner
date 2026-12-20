@@ -111,7 +111,7 @@
         "accessedAt": "2026-08-04"
       }
     ],
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR 12C Kyushu Regional Expansion",
     "changes": [
@@ -141,7 +141,7 @@
   "openingHoursJa": "営業時間の設定なし（地区エリア）",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/kannawa-onsen-district/"
+    "sourceUrl": "https://kannawaonsen.com/"
   },
   "notesJa": "浴衣で共同浴場を巡るのがこの温泉地の定番スタイルです。",
   "crowdMetadata": {

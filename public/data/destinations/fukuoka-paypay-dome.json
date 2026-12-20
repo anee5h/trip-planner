@@ -111,9 +111,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://e-zo.jp/",
+        "url": "https://e-zofukuoka.com/",
         "title": "Fukuoka PayPay Dome & BOSS E-ZO Official Website",
-        "accessedAt": "2026-08-04"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -122,7 +122,7 @@
         "accessedAt": "2026-08-04"
       }
     ],
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR 12C Kyushu Regional Expansion",
     "changes": [
@@ -170,7 +170,7 @@
       ]
     }
   },
-  "officialWebsite": "https://e-zo.jp/",
+  "officialWebsite": "https://e-zofukuoka.com/",
   "municipalityId": "Fukuoka:fukuoka",
   "openingHours": "Event times vary (Tours 10:00–17:00)",
   "openingHoursJa": "イベントにより異なる（ツアーは10:00～17:00）",
@@ -219,7 +219,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Mizuho PayPay Dome Fukuoka & BOSS E-ZO as an open area, aggregate, temple/monument, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://e-zo.jp/"],
+    "sourceUrls": ["https://e-zofukuoka.com/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

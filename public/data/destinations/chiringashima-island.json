@@ -58,7 +58,7 @@
   "openingHoursJa": "干潮時のみ渡島可能（現地の潮汐表を確認）。毎日干潮前後約3～4時間。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.ibusuki.or.jp/en/spot/chiringashima/",
+    "sourceUrl": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
     "hoursNote": "Sandbar accessible only at low tide — check Ibusuki tide tables before visiting"
   },
   "transportOptions": {
@@ -114,9 +114,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.ibusuki.or.jp/en/spot/chiringashima/",
+        "url": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
         "title": "Chiringashima Island Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -125,7 +125,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -157,7 +157,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.ibusuki.or.jp/en/spot/chiringashima/",
+  "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
   "municipalityId": "Kagoshima:ibusuki",
   "durationMetadata": {
     "method": "model",
@@ -199,7 +199,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Chiringashima Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.ibusuki.or.jp/en/spot/chiringashima/"],
+    "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/chiringashima/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

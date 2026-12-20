@@ -57,7 +57,7 @@
   "openingHoursJa": "自由見学（日中推奨）",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.ibusuki.or.jp/en/spot/nagasakibana/"
+    "sourceUrl": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/"
   },
   "transportOptions": {
     "bus": 250
@@ -112,9 +112,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.ibusuki.or.jp/en/spot/nagasakibana/",
+        "url": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/",
         "title": "Cape Nagasakibana Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -123,7 +123,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -155,7 +155,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.ibusuki.or.jp/en/spot/nagasakibana/",
+  "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/",
   "municipalityId": "Kagoshima:ibusuki",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -203,7 +203,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Cape Nagasakibana as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.ibusuki.or.jp/en/spot/nagasakibana/"],
+    "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/nagasakibana/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

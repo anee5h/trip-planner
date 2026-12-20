@@ -79,7 +79,7 @@
   "editorial": {
     "lifecycle": "published",
     "freshness": "current",
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-04",
     "reviewedBy": "Kyushu Regional Editorial Batch",
     "sources": [
@@ -178,7 +178,7 @@
     "basis": "The current official Kumamoto Castle viewing guide lists ordinary individual admission for high-school age and older at ¥800. Group, child, exemption, annual, and shared tickets are excluded; separate Kumamoto Museum exhibitions do not replace the castle admission.",
     "sourceUrls": [
       "https://castle.kumamoto-guide.jp/info/",
-      "https://castle.kumamoto-guide.jp/ticket/"
+      "https://castle.kumamoto-guide.jp/en/info/"
     ],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12

@@ -57,7 +57,7 @@
   "openingHoursJa": "06:00～19:00（4～9月）、07:00～18:00（10～3月）",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.kankou-nichinan.jp/en/spot/udo-jingu/"
+    "sourceUrl": "https://www.kankou-nichinan.jp/tourisms/209/"
   },
   "transportOptions": {
     "bus": 350
@@ -112,9 +112,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.kankou-nichinan.jp/en/spot/udo-jingu/",
+        "url": "https://www.kankou-nichinan.jp/tourisms/209/",
         "title": "Udo Jingu Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -123,7 +123,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -155,7 +155,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.kankou-nichinan.jp/en/spot/udo-jingu/",
+  "officialWebsite": "https://www.kankou-nichinan.jp/tourisms/209/",
   "municipalityId": "Miyazaki:nichinan",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -203,7 +203,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity is the open worship grounds of Udo Jingu; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-    "sourceUrls": ["https://www.kankou-nichinan.jp/en/spot/udo-jingu/"],
+    "sourceUrls": ["https://www.kankou-nichinan.jp/tourisms/209/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

@@ -49,7 +49,7 @@
     "attribution": "8-hachiro, CC BY-SA 4.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takatori_Castle_2014a.JPG"
   },
-  "officialWebsite": "https://sightseeing.takatori.info/",
+  "officialWebsite": "https://sightseeing2.takatori.info/takatorijyou-d/",
   "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
   "openingHoursJa": "城跡は自由に見学可（季節により開館時間が変わる施設あり）",
   "municipalityId": "Nara:takatori",
@@ -96,9 +96,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://sightseeing.takatori.info/",
+        "url": "https://sightseeing2.takatori.info/takatorijyou-d/",
         "title": "Takatori Castle official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",
@@ -107,7 +107,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR B 100名城 audit: new record completing the official list",
     "fieldSources": {
@@ -154,7 +154,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents the open Takatori Castle ruins/park/site, not one admission-controlled keep or museum; separate towers, museums, events, and transport are excluded.",
-    "sourceUrls": ["https://sightseeing.takatori.info/"],
+    "sourceUrls": ["https://sightseeing2.takatori.info/takatorijyou-d/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

@@ -57,7 +57,7 @@
   "openingHoursJa": "登山道は日中のみ通行可能。日没後・悪天候時は非推奨",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.ibusuki.or.jp/en/spot/mount-kaimon/",
+    "sourceUrl": "https://www.ibusuki.or.jp/tourism/view/kaimondake/",
     "hoursNote": "Open hiking trail, not a managed facility — weather and daylight dependent"
   },
   "transportOptions": {
@@ -112,9 +112,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.ibusuki.or.jp/en/spot/mount-kaimon/",
+        "url": "https://www.ibusuki.or.jp/tourism/view/kaimondake/",
         "title": "Mount Kaimon Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -123,7 +123,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -155,7 +155,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.ibusuki.or.jp/en/spot/mount-kaimon/",
+  "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/kaimondake/",
   "municipalityId": "Kagoshima:ibusuki",
   "transportMetadata": {
     "method": "legacy-fallback",
@@ -202,7 +202,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Mount Kaimon as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.ibusuki.or.jp/en/spot/mount-kaimon/"],
+    "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/kaimondake/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

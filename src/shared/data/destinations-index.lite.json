@@ -7703,7 +7703,7 @@
       "lat": 43.063944444444445,
       "lng": 141.348
     },
-    "officialWebsite": "http://www.pref.hokkaido.lg.jp/sm/sum/sk/akarenga.htm",
+    "officialWebsite": "https://www.hokkaido-redbrick.jp/en/",
     "officialWebsiteRequirement": "optional",
     "status": "beta",
     "seasonMetadata": {
@@ -10103,7 +10103,7 @@
       "lat": 35.4339,
       "lng": 136.7821
     },
-    "officialWebsite": "https://www.city.gifu.lg.jp/kanko/gifucastle/",
+    "officialWebsite": "https://www.gifucvb.or.jp/sightseeing/gifu-castle.php",
     "status": "verified",
     "season": {
       "spring": 7,
@@ -11929,7 +11929,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Hachioji Castle Ruins (Mount Castle) as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": [
-        "https://www.city.hachioji.tokyo.jp/kankobunka/001/003/p005221.html"
+        "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html"
       ],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
@@ -19257,7 +19257,7 @@
       "lat": 36.5645,
       "lng": 136.6592
     },
-    "officialWebsite": "https://www.pref.ishikawa.jp/kanko/castle/",
+    "officialWebsite": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/",
     "status": "verified",
     "season": {
       "spring": 10,
@@ -19321,7 +19321,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Kanazawa Castle Park as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-      "sourceUrls": ["https://www.pref.ishikawa.jp/kanko/castle/"],
+      "sourceUrls": ["https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -22799,7 +22799,7 @@
       "lat": 34.67905556,
       "lng": 135.18180556
     },
-    "officialWebsite": "https://www.harborland.co.jp/en/",
+    "officialWebsite": "https://harborland.co.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -22870,7 +22870,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Kobe Harborland as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.harborland.co.jp/en/"],
+      "sourceUrls": ["https://harborland.co.jp/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -24406,7 +24406,7 @@
       "basis": "The current official Kumamoto Castle viewing guide lists ordinary individual admission for high-school age and older at ¥800. Group, child, exemption, annual, and shared tickets are excluded; separate Kumamoto Museum exhibitions do not replace the castle admission.",
       "sourceUrls": [
         "https://castle.kumamoto-guide.jp/info/",
-        "https://castle.kumamoto-guide.jp/ticket/"
+        "https://castle.kumamoto-guide.jp/en/info/"
       ],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
@@ -25544,7 +25544,7 @@
       "lat": 35.025278,
       "lng": 135.762222
     },
-    "officialWebsite": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
+    "officialWebsite": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -26198,7 +26198,7 @@
       "lat": 39.723,
       "lng": 140.6589
     },
-    "officialWebsite": "https://www.tazawako.org/",
+    "officialWebsite": "https://tazawako-kakunodate.com/spots/6000/",
     "status": "beta",
     "season": {
       "spring": 8,
@@ -26259,7 +26259,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Lake Tazawa as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.tazawako.org/"],
+      "sourceUrls": ["https://tazawako-kakunodate.com/spots/6000/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -29975,7 +29975,7 @@
       "lat": 34.4116,
       "lng": 131.0617
     },
-    "officialWebsite": "https://nanavi.jp/sightseeing/motonosumijinja/",
+    "officialWebsite": "https://nanavi.jp/sightseeing/motonosumiinarijinja/",
     "status": "beta",
     "seasonMetadata": {
       "method": "unknown",
@@ -30038,7 +30038,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Motonosumi Shrine as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://nanavi.jp/sightseeing/motonosumijinja/"],
+      "sourceUrls": ["https://nanavi.jp/sightseeing/motonosumiinarijinja/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -36286,7 +36286,7 @@
       "lat": 36.3115,
       "lng": 140.5732
     },
-    "officialWebsite": "https://oarai-mt.jp/",
+    "officialWebsite": "https://www.oarai-info.jp/spot/postid_3127/",
     "status": "published",
     "season": {
       "spring": 8,
@@ -36357,7 +36357,7 @@
       },
       "scope": "general_entry",
       "basis": "Official Oarai Marine Tower page lists 3F observation-room admission for adults/high-school students at ¥340; the free 1F/2F cafe area and group/child rates are excluded.",
-      "sourceUrls": ["https://www.oarai-mt.jp/"],
+      "sourceUrls": ["https://www.oarai-info.jp/spot/postid_3127/"],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
     },
@@ -41721,7 +41721,7 @@
       "lat": 35.7208,
       "lng": 140.2185
     },
-    "officialWebsite": "https://www.city.sakura.lg.jp/soshiki/sakuranooshiro/",
+    "officialWebsite": "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html",
     "status": "published",
     "season": {
       "spring": 10,
@@ -41790,7 +41790,9 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Sakura Castle Park & Ruins as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-      "sourceUrls": ["https://www.city.sakura.lg.jp/soshiki/sakuranooshiro/"],
+      "sourceUrls": [
+        "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html"
+      ],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -45146,7 +45148,7 @@
       "lat": 40.4688,
       "lng": 140.1264
     },
-    "officialWebsite": "https://www.pref.aomori.lg.jp/soshiki/kankyo/kankyo/shirakami.html",
+    "officialWebsite": "https://www.env.go.jp/nature/isan/worldheritage/english/shirakami.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -45214,7 +45216,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Shirakami-Sanchi as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.pref.aomori.lg.jp/soshiki/kankyo/kankyo/shirakami.html"
+        "https://www.env.go.jp/nature/isan/worldheritage/english/shirakami.html"
       ],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
@@ -47669,7 +47671,7 @@
       "lat": 35.3005,
       "lng": 134.8294
     },
-    "officialWebsite": "https://www.city.asago.hyogo.jp/site/takeda-castle/",
+    "officialWebsite": "https://www.city.asago.hyogo.jp/site/takeda/",
     "status": "published",
     "season": {
       "spring": 8,
@@ -48471,7 +48473,7 @@
       "lat": 34.6562,
       "lng": 135.431
     },
-    "officialWebsite": "http://www.senyo.co.jp/tempozan/",
+    "officialWebsite": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -48537,7 +48539,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Tempozan Ferris Wheel as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["http://www.senyo.co.jp/tempozan/"],
+      "sourceUrls": ["https://osaka-info.jp/en/spot/tempozan-ferris-wheel/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -48685,7 +48687,7 @@
       "lat": 34.65,
       "lng": 135.51
     },
-    "officialWebsite": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+    "officialWebsite": "https://www.tennoji-park.jp/",
     "officialWebsiteRequirement": "none",
     "status": "published",
     "seasonMetadata": {
@@ -48751,9 +48753,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Tennoji Park; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-      "sourceUrls": [
-        "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html"
-      ],
+      "sourceUrls": ["https://www.tennoji-park.jp/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -49230,7 +49230,7 @@
       "lat": 35.5861,
       "lng": 139.65
     },
-    "officialWebsite": "https://www.city.kawasaki.jp/shisetsu/category/30-11-0-0-0-0-0-0-0-0.html",
+    "officialWebsite": "https://kawasaki-todoroki-park.co.jp/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -49302,9 +49302,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Todoroki Ryokuchi as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-      "sourceUrls": [
-        "https://www.city.kawasaki.jp/shisetsu/category/30-11-0-0-0-0-0-0-0-0.html"
-      ],
+      "sourceUrls": ["https://kawasaki-todoroki-park.co.jp/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -51712,7 +51710,7 @@
       "lat": 35.64416666666666,
       "lng": 139.7836111111111
     },
-    "officialWebsite": "https://www.shijou.metro.tokyo.lg.jp/toyosu/",
+    "officialWebsite": "https://www.toyosu-market.or.jp/en/",
     "officialWebsiteRequirement": "none",
     "status": "published",
     "seasonMetadata": {
@@ -51776,7 +51774,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Toyosu Market as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.shijou.metro.tokyo.lg.jp/toyosu/"],
+      "sourceUrls": ["https://www.toyosu-market.or.jp/en/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -55336,10 +55334,7 @@
       },
       "scope": "general_entry",
       "basis": "The current official Sky Garden notice states that the 69th-floor observation deck is temporarily closed because of the Landmark Tower large-scale repair work and that reopening is planned for 2028 or later, with details still undecided. The official facility and guide/PDF paths were checked, but no currently sellable ordinary adult admission product exists; pre-closure prices are historical and are not restored. Paid, free, and variable states are inappropriate while the canonical observation deck is closed and no reopening price is defined; N/A is inappropriate because this is a defined admission attraction, not an open area or hub. Hidden from recommendations (recommendationEligible: false) while closed.",
-      "sourceUrls": [
-        "https://yokohama-landmark.jp/skygarden/",
-        "https://yokohama-landmark.jp/skygarden/skygarden_news/detail.php?id=62613"
-      ],
+      "sourceUrls": ["https://yokohama-landmark.jp/skygarden/"],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
     },
@@ -58834,7 +58829,7 @@
       "lat": 35.7205,
       "lng": 139.7141
     },
-    "officialWebsite": "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html",
+    "officialWebsite": "https://www.homyoji.or.jp/kishimojin/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -58904,9 +58899,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Zoshigaya Kishimojindo as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": [
-        "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html"
-      ],
+      "sourceUrls": ["https://www.homyoji.or.jp/kishimojin/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -58955,7 +58948,7 @@
       "lat": 35.7355,
       "lng": 139.7364
     },
-    "officialWebsite": "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html",
+    "officialWebsite": "https://sugamo.or.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "seasonMetadata": {
@@ -59017,9 +59010,7 @@
       },
       "scope": "open_area",
       "basis": "Sugamo Jizo-dori: public shopping street, free to walk (Go Tokyo official)",
-      "sourceUrls": [
-        "https://www.gotokyo.org/en/destinations/western-tokyo/ikebukuro/index.html"
-      ],
+      "sourceUrls": ["https://sugamo.or.jp/"],
       "checkedAt": "2026-08-28"
     },
     "localTransport": {
@@ -59641,7 +59632,7 @@
       "lat": 35.6252,
       "lng": 139.2436
     },
-    "officialWebsite": "https://www.hkc.or.jp/eng/",
+    "officialWebsite": "https://www.hkc.or.jp/en/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "seasonMetadata": {
@@ -59703,7 +59694,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Mount Takao as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.hkc.or.jp/eng/"],
+      "sourceUrls": ["https://www.hkc.or.jp/en/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -59752,7 +59743,7 @@
       "lat": 35.6255,
       "lng": 139.2508
     },
-    "officialWebsite": "https://www.hkc.or.jp/eng/",
+    "officialWebsite": "https://www.takaosan.or.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -59822,7 +59813,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Takaosan Yakuoin; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-      "sourceUrls": ["https://www.hkc.or.jp/eng/"],
+      "sourceUrls": ["https://www.takaosan.or.jp/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -59875,7 +59866,7 @@
       "lat": 35.6321,
       "lng": 139.2691
     },
-    "officialWebsite": "https://www.hkc.or.jp/eng/",
+    "officialWebsite": "https://www.takao599museum.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -59998,7 +59989,7 @@
       "lat": 35.6453,
       "lng": 139.2786
     },
-    "officialWebsite": "https://www.hkc.or.jp/eng/",
+    "officialWebsite": "https://www.ffpri.go.jp/tmk/en/",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "seasonMetadata": {
@@ -60060,7 +60051,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Tama Forest Science Garden as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.hkc.or.jp/eng/"],
+      "sourceUrls": ["https://www.ffpri.go.jp/tmk/en/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -62440,7 +62431,7 @@
       "lat": 34.6934,
       "lng": 135.505
     },
-    "officialWebsite": "https://osaka-chuokokaido.jp/english/",
+    "officialWebsite": "https://osaka-chuokokaido.com/en",
     "officialWebsiteRequirement": "recommended",
     "status": "published",
     "season": {
@@ -62510,7 +62501,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Osaka City Central Public Hall as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-      "sourceUrls": ["https://osaka-chuokokaido.jp/english/"],
+      "sourceUrls": ["https://osaka-chuokokaido.com/en"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -62672,7 +62663,7 @@
       "lat": 34.3993,
       "lng": 132.4665
     },
-    "officialWebsite": "https://shukkeien.jp/en/",
+    "officialWebsite": "https://shukkeien.jp/",
     "officialWebsiteRequirement": "recommended",
     "status": "beta",
     "seasonMetadata": {
@@ -63792,7 +63783,7 @@
       "lat": 34.8364,
       "lng": 134.6892
     },
-    "officialWebsite": "https://www.himeji-machishin.jp/kokoen/",
+    "officialWebsite": "https://www.himeji-machishin.jp/ryokka/kokoen/en/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -64540,7 +64531,7 @@
       "lat": 35.0706,
       "lng": 135.8411
     },
-    "officialWebsite": "https://www.hieizan.or.jp/en/",
+    "officialWebsite": "https://www.hieizan.or.jp/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -64636,7 +64627,7 @@
       "lat": 35.1097,
       "lng": 135.9189
     },
-    "officialWebsite": "https://www.biwako-visitors.jp/spot/detail/109/",
+    "officialWebsite": "https://www.biwako-visitors.jp/spot/detail/91/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -64691,7 +64682,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Ukimido Mangetsu-ji Floating Temple; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-      "sourceUrls": ["https://www.biwako-visitors.jp/spot/detail/109/"],
+      "sourceUrls": ["https://www.biwako-visitors.jp/spot/detail/91/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -65474,7 +65465,7 @@
       "lat": 34.5086,
       "lng": 136.7886
     },
-    "officialWebsite": "https://www.isekanko.jp/spot/1283/",
+    "officialWebsite": "https://futamiokitamajinja.or.jp/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -65529,7 +65520,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Meoto Iwa Wedded Rocks as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.isekanko.jp/spot/1283/"],
+      "sourceUrls": ["https://futamiokitamajinja.or.jp/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -65678,7 +65669,7 @@
       "lat": 34.1814,
       "lng": 135.1764
     },
-    "officialWebsite": "https://www.wakayamakanko.com/spot/detail.php?id=38",
+    "officialWebsite": "https://www.wakayama-kanko.or.jp/spots/detail_53.html",
     "status": "published",
     "season": {
       "spring": 7,
@@ -65741,7 +65732,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Kataonami Beach & Wakanoura Bay as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.wakayamakanko.com/spot/detail.php?id=38"],
+      "sourceUrls": ["https://www.wakayama-kanko.or.jp/spots/detail_53.html"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -66454,7 +66445,7 @@
       "lat": 35.0381,
       "lng": 135.8458
     },
-    "officialWebsite": "https://www.hieizan-way.com/",
+    "officialWebsite": "https://hieizan-way.com/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -66508,7 +66499,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Mount Hiei Driveway & Yumemi Observatory as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.hieizan-way.com/"],
+      "sourceUrls": ["https://hieizan-way.com/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -66737,7 +66728,7 @@
       "lat": 34.2831,
       "lng": 135.0042
     },
-    "officialWebsite": "https://www.city.wakayama.wakayama.jp/kankou/tomogashima/",
+    "officialWebsite": "https://visitwakayama.jp/en/attractions/detail_577.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -66792,9 +66783,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Tomogashima Islands (Laputa Island) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": [
-        "https://www.city.wakayama.wakayama.jp/kankou/tomogashima/"
-      ],
+      "sourceUrls": ["https://visitwakayama.jp/en/attractions/detail_577.html"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -72017,7 +72006,7 @@
       "lat": 33.5903,
       "lng": 130.3701
     },
-    "officialWebsite": "https://e-zo.jp/",
+    "officialWebsite": "https://e-zofukuoka.com/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -72083,7 +72072,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Mizuho PayPay Dome Fukuoka & BOSS E-ZO as an open area, aggregate, temple/monument, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-      "sourceUrls": ["https://e-zo.jp/"],
+      "sourceUrls": ["https://e-zofukuoka.com/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -73046,7 +73035,7 @@
       "lat": 33.1608,
       "lng": 129.6819
     },
-    "officialWebsite": "https://www.pearlsea.jp/en/aquarium/",
+    "officialWebsite": "https://www.umikirara.jp/en/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73446,7 +73435,7 @@
       "lat": 31.2358,
       "lng": 130.6433
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/saraku/",
+    "officialWebsite": "https://www.ibusuki-saraku.jp/ja",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73554,7 +73543,7 @@
       "lat": 31.2386,
       "lng": 130.5708
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/lake-ikeda/",
+    "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/ikedalake/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73612,7 +73601,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Lake Ikeda as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.ibusuki.or.jp/en/spot/lake-ikeda/"],
+      "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/ikedalake/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -73657,7 +73646,7 @@
       "lat": 31.2117,
       "lng": 130.5933
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/chiringashima/",
+    "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73716,7 +73705,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Chiringashima Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.ibusuki.or.jp/en/spot/chiringashima/"],
+      "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/chiringashima/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -73761,7 +73750,7 @@
       "lat": 31.2183,
       "lng": 130.5731
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/nagasakibana/",
+    "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73819,7 +73808,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Cape Nagasakibana as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.ibusuki.or.jp/en/spot/nagasakibana/"],
+      "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/nagasakibana/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -73864,7 +73853,7 @@
       "lat": 31.1806,
       "lng": 130.5283
     },
-    "officialWebsite": "https://www.ibusuki.or.jp/en/spot/mount-kaimon/",
+    "officialWebsite": "https://www.ibusuki.or.jp/tourism/view/kaimondake/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -73922,7 +73911,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Mount Kaimon as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.ibusuki.or.jp/en/spot/mount-kaimon/"],
+      "sourceUrls": ["https://www.ibusuki.or.jp/tourism/view/kaimondake/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -74060,7 +74049,7 @@
       "lat": 31.6291,
       "lng": 131.3503
     },
-    "officialWebsite": "https://www.kankou-nichinan.jp/en/spot/obi/",
+    "officialWebsite": "https://www.kankou-nichinan.jp/tourisms/375/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -74128,7 +74117,7 @@
       },
       "scope": "open_area",
       "basis": "Official Nichinan tourism information distinguishes the free castle ruins/grounds from separately ticketed museum, restored residence, and combined town-facility products; no single required admission applies to the canonical castle-ruin identity.",
-      "sourceUrls": ["https://www.kankou-nichinan.jp/en/spot/obi/"],
+      "sourceUrls": ["https://www.kankou-nichinan.jp/tourisms/375/"],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12,
       "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."
@@ -74174,7 +74163,7 @@
       "lat": 31.6492,
       "lng": 131.4661
     },
-    "officialWebsite": "https://www.kankou-nichinan.jp/en/spot/udo-jingu/",
+    "officialWebsite": "https://www.kankou-nichinan.jp/tourisms/209/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -74232,7 +74221,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Udo Jingu; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-      "sourceUrls": ["https://www.kankou-nichinan.jp/en/spot/udo-jingu/"],
+      "sourceUrls": ["https://www.kankou-nichinan.jp/tourisms/209/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -74475,7 +74464,7 @@
       "lat": 33.3214,
       "lng": 130.9358
     },
-    "officialWebsite": "https://www.oidehita.com/en/spot/mameda/",
+    "officialWebsite": "https://oidehita.com/archives/29493",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "seasonMetadata": {
@@ -74533,7 +74522,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Mameda Historic District as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.oidehita.com/en/spot/mameda/"],
+      "sourceUrls": ["https://oidehita.com/archives/29493"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -74578,7 +74567,7 @@
       "lat": 33.3228,
       "lng": 130.9381
     },
-    "officialWebsite": "https://www.oidehita.com/en/spot/kangien/",
+    "officialWebsite": "https://www.city.hita.oita.jp/site/kangien/",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -74636,7 +74625,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Kangien Academy as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.oidehita.com/en/spot/kangien/"],
+      "sourceUrls": ["https://www.city.hita.oita.jp/site/kangien/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -74681,7 +74670,7 @@
       "lat": 33.3231,
       "lng": 130.9367
     },
-    "officialWebsite": "https://www.oidehita.com/en/spot/yamahoko/",
+    "officialWebsite": "https://oidehita.com/archives/365",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -74787,7 +74776,7 @@
       "lat": 33.4072,
       "lng": 130.9328
     },
-    "officialWebsite": "https://oidehita.com/archives/51821",
+    "officialWebsite": "https://oidehita.com/archives/304",
     "officialWebsiteRequirement": "optional",
     "status": "published",
     "season": {
@@ -74852,7 +74841,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Onta Pottery Village as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://oidehita.com/archives/51821"],
+      "sourceUrls": ["https://oidehita.com/archives/304"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -87238,7 +87227,7 @@
       "lat": 35.6321,
       "lng": 136.6089
     },
-    "officialWebsite": "https://www.city.motosu.lg.jp/category/1-4-1-0-0.html",
+    "officialWebsite": "https://www.city.motosu.lg.jp/0000000256.html",
     "status": "published",
     "season": {
       "spring": 10,
@@ -87309,7 +87298,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Usuzumi-zakura (Neodani Usuzumi Cherry) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.city.motosu.lg.jp/category/1-4-1-0-0.html"],
+      "sourceUrls": ["https://www.city.motosu.lg.jp/0000000256.html"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -88439,7 +88428,7 @@
       "lat": 36.3375,
       "lng": 139.4522
     },
-    "officialWebsite": "https://www.ashikaga-bannaji.org/",
+    "officialWebsite": "https://www.ashikaga-kankou.jp/spot/bannaji",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -88500,7 +88489,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Ashikaga-shi Yakata (Banna-ji) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.ashikaga-bannaji.org/"],
+      "sourceUrls": ["https://www.ashikaga-kankou.jp/spot/bannaji"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -90127,7 +90116,7 @@
       "lat": 34.9564,
       "lng": 137.1589
     },
-    "officialWebsite": "https://okazakipark.com/",
+    "officialWebsite": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top",
     "status": "published",
     "season": {
       "spring": 10,
@@ -90197,7 +90186,9 @@
       },
       "scope": "general_entry",
       "basis": "Official Okazaki Park operator information lists adult Okazaki Castle keep admission at ¥360; the adjacent Ieyasu Museum and combined tickets excluded.",
-      "sourceUrls": ["https://okazakipark.com/"],
+      "sourceUrls": [
+        "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top"
+      ],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
     },
@@ -90346,7 +90337,7 @@
       "lat": 34.7701,
       "lng": 136.1271
     },
-    "officialWebsite": "https://www.igaueno-castle.jp/",
+    "officialWebsite": "https://www.kankomie.or.jp/spot/3156",
     "status": "published",
     "season": {
       "spring": 6,
@@ -90416,7 +90407,7 @@
       },
       "scope": "whole_area",
       "basis": "Committed notes: keep admission ¥600 incl. ninja museum; fixed.",
-      "sourceUrls": ["https://www.igaueno-castle.jp/"],
+      "sourceUrls": ["https://www.kankomie.or.jp/spot/3156"],
       "checkedAt": "2026-08-14",
       "reviewIntervalMonths": 12
     },
@@ -91283,7 +91274,7 @@
       "lat": 34.4294,
       "lng": 135.8268
     },
-    "officialWebsite": "https://sightseeing.takatori.info/",
+    "officialWebsite": "https://sightseeing2.takatori.info/takatorijyou-d/",
     "status": "published",
     "season": {
       "spring": 6,
@@ -91352,7 +91343,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents the open Takatori Castle ruins/park/site, not one admission-controlled keep or museum; separate towers, museums, events, and transport are excluded.",
-      "sourceUrls": ["https://sightseeing.takatori.info/"],
+      "sourceUrls": ["https://sightseeing2.takatori.info/takatorijyou-d/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -92343,7 +92334,7 @@
       "lat": 34.0633,
       "lng": 133.0068
     },
-    "officialWebsite": "https://museum.city.imabari.ehime.jp/",
+    "officialWebsite": "https://www.city.imabari.ehime.jp/museum/imabarijo/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -92408,7 +92399,7 @@
       },
       "scope": "open_area",
       "basis": "Committed notes: keep admission ¥500; fixed component admission.",
-      "sourceUrls": ["https://museum.city.imabari.ehime.jp/"],
+      "sourceUrls": ["https://www.city.imabari.ehime.jp/museum/imabarijo/"],
       "checkedAt": "2026-08-14",
       "reviewIntervalMonths": 12
     },
@@ -94269,7 +94260,7 @@
       },
       "scope": "open_area",
       "basis": "National park: park entry free (MOE); Toyako Onsen baths & Usuzan ropeway paid",
-      "sourceUrls": ["https://www.env.go.jp/en/nature/nps/"],
+      "sourceUrls": ["https://www.env.go.jp/park/shikotsu/"],
       "checkedAt": "2026-08-28"
     },
     "localTransport": {
@@ -94661,7 +94652,7 @@
       },
       "scope": "open_area",
       "basis": "National park: park entry free (MOE); Kegon elevator & shrines/temples inside paid",
-      "sourceUrls": ["https://www.env.go.jp/en/nature/nps/"],
+      "sourceUrls": ["https://www.env.go.jp/park/nikko/"],
       "checkedAt": "2026-08-28"
     },
     "localTransport": {
@@ -95787,7 +95778,7 @@
       },
       "scope": "open_area",
       "basis": "National park: park entry free (MOE); Tottori Sand Dunes activities & Uradome boat tours paid",
-      "sourceUrls": ["https://www.env.go.jp/en/nature/nps/"],
+      "sourceUrls": ["https://www.env.go.jp/park/sanin/"],
       "checkedAt": "2026-08-28"
     },
     "localTransport": {
@@ -96216,7 +96207,7 @@
       },
       "scope": "open_area",
       "basis": "National park: park entry free (MOE); Kujukushima Pearl Sea Resort cruise paid",
-      "sourceUrls": ["https://www.env.go.jp/en/nature/nps/"],
+      "sourceUrls": ["https://www.env.go.jp/park/saikai/"],
       "checkedAt": "2026-08-28"
     },
     "localTransport": {
@@ -97975,7 +97966,7 @@
       "lat": 38.15,
       "lng": 140.45
     },
-    "officialWebsite": "https://www.pref.miyagi.jp/soshiki/sizenhogo/zao.html",
+    "officialWebsite": "https://www.pref.miyagi.jp/soshiki/sizenhogo/kouen-top.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -98036,7 +98027,9 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Zao Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.pref.miyagi.jp/soshiki/sizenhogo/zao.html"],
+      "sourceUrls": [
+        "https://www.pref.miyagi.jp/soshiki/sizenhogo/kouen-top.html"
+      ],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -98677,7 +98670,7 @@
       "lat": 35.63,
       "lng": 139.25
     },
-    "officialWebsite": "https://www.kankyo.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html",
+    "officialWebsite": "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -98741,7 +98734,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Meiji no Mori Takao Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.kankyo.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html"
+        "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html"
       ],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
@@ -100115,7 +100108,7 @@
       "lat": 35,
       "lng": 136.4
     },
-    "officialWebsite": "https://www.kankomie.or.jp/special/nationalpark/index.html",
+    "officialWebsite": "https://www.kankomie.or.jp/special/nationalpark/suzuka/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -100176,9 +100169,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Suzuka Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": [
-        "https://www.kankomie.or.jp/special/nationalpark/index.html"
-      ],
+      "sourceUrls": ["https://www.kankomie.or.jp/special/nationalpark/suzuka/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -100215,7 +100206,7 @@
       "lat": 34.62,
       "lng": 136.13
     },
-    "officialWebsite": "https://www.kankomie.or.jp/special/nationalpark/index.html",
+    "officialWebsite": "https://www.kankomie.or.jp/special/nationalpark/murou/",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -100276,9 +100267,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity represents Muro-Akame-Aoyama Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": [
-        "https://www.kankomie.or.jp/special/nationalpark/index.html"
-      ],
+      "sourceUrls": ["https://www.kankomie.or.jp/special/nationalpark/murou/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -101007,7 +100996,7 @@
       "lat": 34.21,
       "lng": 135.58
     },
-    "officialWebsite": "https://www.pref.wakayama.lg.jp/prefg/032000/032500/shizen/park/koyaryujin.html",
+    "officialWebsite": "https://www.pref.wakayama.lg.jp/prefg/032600/nature/park/koyaryujin.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -101069,7 +101058,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Koya-Ryujin Quasi-National Park as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": [
-        "https://www.pref.wakayama.lg.jp/prefg/032000/032500/shizen/park/koyaryujin.html"
+        "https://www.pref.wakayama.lg.jp/prefg/032600/nature/park/koyaryujin.html"
       ],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
@@ -105035,7 +105024,7 @@
       "lat": 35.31,
       "lng": 138.589
     },
-    "officialWebsite": "https://www.city.fujinomiya.shizuoka.jp/",
+    "officialWebsite": "https://www.city.fujinomiya.lg.jp/1025200000/p001794.html",
     "status": "published",
     "seasonMetadata": {
       "method": "unknown",
@@ -105097,7 +105086,9 @@
       },
       "scope": "general_entry",
       "basis": "FREE_ENTRY: Shiraito Falls: free to view (Fujinomiya city official) (no admission fee)",
-      "sourceUrls": ["https://www.city.fujinomiya.shizuoka.jp/"],
+      "sourceUrls": [
+        "https://www.city.fujinomiya.lg.jp/1025200000/p001794.html"
+      ],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -112754,10 +112745,7 @@
       },
       "scope": "general_entry",
       "basis": "FREE_ENTRY: Suganuma Gassho village: free to enter village (Gokayama tourism official); museums ¥300 combined (no admission fee)",
-      "sourceUrls": [
-        "https://gokayama-info.jp/en/archives/1270",
-        "http://gokayama-info.jp/en/archives/3510"
-      ],
+      "sourceUrls": ["https://gokayama-info.jp/en/archives/1270"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -113962,7 +113950,7 @@
       "lat": 33.7322978,
       "lng": 135.9836823
     },
-    "officialWebsite": "https://www.shinguu.jp/en/spots/detail/A0001",
+    "officialWebsite": "https://kumanohayatama.jp/",
     "officialWebsiteRequirement": "required",
     "status": "verified",
     "season": {
@@ -114029,7 +114017,7 @@
       },
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Kumano Hayatama Taisha; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-      "sourceUrls": ["https://www.shinguu.jp/en/spots/detail/A0001"],
+      "sourceUrls": ["https://kumanohayatama.jp/"],
       "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
@@ -117238,7 +117226,7 @@
       "lat": 36.2307236,
       "lng": 138.140291
     },
-    "officialWebsite": "https://www.utsukushi2034.jp/",
+    "officialWebsite": "https://visitmatsumoto.com/spot/detail_1034.html",
     "officialWebsiteRequirement": "required",
     "status": "verified",
     "seasonMetadata": {
@@ -117297,7 +117285,7 @@
       },
       "scope": "open_area",
       "basis": "Official Utsukushigahara tourism source covers the open highland area; visitor-centre and facility services are separate products, with no mandatory highland admission identified.",
-      "sourceUrls": ["https://www.utsukushi2034.jp/"],
+      "sourceUrls": ["https://visitmatsumoto.com/spot/detail_1034.html"],
       "checkedAt": "2026-09-09",
       "reviewIntervalMonths": 12
     },
@@ -119135,7 +119123,7 @@
       "lat": 36.5439,
       "lng": 139.1838
     },
-    "officialWebsite": "https://www.akagijinja.jp/",
+    "officialWebsite": "https://www.maebashi-cvb.com/spot/1053",
     "officialWebsiteRequirement": "required",
     "status": "verified",
     "seasonMetadata": {
@@ -119194,7 +119182,7 @@
         "kind": "unavailable"
       },
       "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-      "sourceUrls": ["https://www.akagijinja.jp/"],
+      "sourceUrls": ["https://www.maebashi-cvb.com/spot/1053"],
       "checkedAt": "2026-08-31",
       "reviewIntervalMonths": 12
     },
@@ -144349,7 +144337,7 @@
       "lat": 35.75056,
       "lng": 139.73889
     },
-    "officialWebsite": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+    "officialWebsite": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
@@ -144420,7 +144408,7 @@
       "scope": "open_area",
       "basis": "Kita City presents Asukayama Park as a free public park; nearby museums and some facilities are optional paid components.",
       "sourceUrls": [
-        "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+        "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
       ],
       "checkedAt": "2026-12-18",
       "reviewIntervalMonths": 12,
@@ -145090,7 +145078,7 @@
       "lat": 35.78180556,
       "lng": 139.64411111
     },
-    "officialWebsite": "https://www.tokyo-daibutsu.com/",
+    "officialWebsite": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
     "officialWebsiteRequirement": "required",
     "status": "published",
     "season": {
@@ -145160,7 +145148,9 @@
       },
       "scope": "open_area",
       "basis": "Temple grounds and the Tokyo Daibutsu are open for free viewing; prayers, amulets and seasonal offerings are optional separate items with no single required admission product.",
-      "sourceUrls": ["https://www.tokyo-daibutsu.com/"],
+      "sourceUrls": [
+        "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
+      ],
       "checkedAt": "2026-12-18",
       "reviewIntervalMonths": 12
     },

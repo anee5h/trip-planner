@@ -89,7 +89,7 @@
     "min": 3,
     "max": 5
   },
-  "officialWebsite": "https://www.pref.ishikawa.jp/kanko/castle/",
+  "officialWebsite": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/",
   "businessHours": "09:00 - 17:00 (Last admission 16:30)",
   "comfortMetadata": {
     "method": "model",
@@ -124,7 +124,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Kanazawa Castle Park as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://www.pref.ishikawa.jp/kanko/castle/"],
+    "sourceUrls": ["https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

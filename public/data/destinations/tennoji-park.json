@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "osaka-city"
   },
-  "officialWebsite": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+  "officialWebsite": "https://www.tennoji-park.jp/",
   "officialWebsiteRequirement": "none",
   "categories": ["Nature", "History"],
   "tags": ["Nature", "History", "Osaka City"],
@@ -97,37 +97,37 @@
       },
       {
         "type": "official",
-        "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+        "url": "https://www.tennoji-park.jp/",
         "title": "Tennoji Park official website",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-13",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "description": [
         {
           "type": "official",
-          "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+          "url": "https://www.tennoji-park.jp/",
           "title": "Tennoji Park official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.en.description": [
         {
           "type": "official",
-          "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+          "url": "https://www.tennoji-park.jp/",
           "title": "Tennoji Park official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.ja.description": [
         {
           "type": "official",
-          "url": "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html",
+          "url": "https://www.tennoji-park.jp/",
           "title": "Tennoji Park official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "comfort": [
@@ -222,9 +222,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity is the open worship grounds of Tennoji Park; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-    "sourceUrls": [
-      "https://www.city.osaka.lg.jp/contents/wdu170/tennojizoo/top.html"
-    ],
+    "sourceUrls": ["https://www.tennoji-park.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

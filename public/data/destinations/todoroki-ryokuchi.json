@@ -31,7 +31,7 @@
   "relationships": {
     "parentDestinationId": "kawasaki-city"
   },
-  "officialWebsite": "https://www.city.kawasaki.jp/shisetsu/category/30-11-0-0-0-0-0-0-0-0.html",
+  "officialWebsite": "https://kawasaki-todoroki-park.co.jp/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Kawasaki City"],
@@ -108,12 +108,12 @@
       },
       {
         "type": "official",
-        "url": "https://www.city.kawasaki.jp/shisetsu/category/30-11-0-0-0-0-0-0-0-0.html",
+        "url": "https://kawasaki-todoroki-park.co.jp/",
         "title": "Todoroki Ryokuchi official website",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-08-02",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
     "fieldSources": {
@@ -226,9 +226,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Todoroki Ryokuchi as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": [
-      "https://www.city.kawasaki.jp/shisetsu/category/30-11-0-0-0-0-0-0-0-0.html"
-    ],
+    "sourceUrls": ["https://kawasaki-todoroki-park.co.jp/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

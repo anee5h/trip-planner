@@ -131,7 +131,7 @@
   "editorial": {
     "lifecycle": "approved",
     "freshness": "current",
-    "checkedAt": "2026-08-23",
+    "checkedAt": "2026-12-20",
     "reviewedAt": "2026-08-23",
     "reviewedBy": "Meguruto editorial",
     "changeSummary": "Added or refreshed after first-party operational, identity, and local-access verification for KAI-58 Chubu/Hokuriku regional depth.",
@@ -282,10 +282,7 @@
     },
     "scope": "general_entry",
     "basis": "FREE_ENTRY: Suganuma Gassho village: free to enter village (Gokayama tourism official); museums ¥300 combined (no admission fee)",
-    "sourceUrls": [
-      "https://gokayama-info.jp/en/archives/1270",
-      "http://gokayama-info.jp/en/archives/3510"
-    ],
+    "sourceUrls": ["https://gokayama-info.jp/en/archives/1270"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

@@ -22,7 +22,7 @@
     "lat": 35.0381,
     "lng": 135.8458
   },
-  "officialWebsite": "https://www.hieizan-way.com/",
+  "officialWebsite": "https://hieizan-way.com/",
   "rating": 4.7,
   "editorial": {
     "rating": 4.7,
@@ -32,13 +32,13 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.hieizan-way.com/",
+        "url": "https://hieizan-way.com/",
         "title": "Mount Hiei Driveway & Yumemi Observatory",
-        "accessedAt": "2026-08-13"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "walkingMin": [
@@ -138,7 +138,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Mount Hiei Driveway & Yumemi Observatory as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.hieizan-way.com/"],
+    "sourceUrls": ["https://hieizan-way.com/"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
@@ -149,7 +149,7 @@
   },
   "businessHours": "07:00 – 23:00 (varies by season; see official site)",
   "openingHoursMetadata": {
-    "sourceUrl": "https://www.hieizan-way.com/",
+    "sourceUrl": "https://hieizan-way.com/",
     "verifiedAt": "2026-09-05"
   }
 }

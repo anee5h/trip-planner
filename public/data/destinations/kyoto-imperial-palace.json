@@ -23,7 +23,7 @@
   "relationships": {
     "parentDestinationId": "kyoto-city"
   },
-  "officialWebsite": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
+  "officialWebsite": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
   "officialWebsiteRequirement": "optional",
   "categories": ["History"],
   "tags": ["History", "Kyoto City"],
@@ -97,37 +97,37 @@
       },
       {
         "type": "official",
-        "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
+        "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
         "title": "Kyoto Imperial Palace official website",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-13",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "fieldSources": {
       "description": [
         {
           "type": "official",
-          "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
+          "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
           "title": "Kyoto Imperial Palace official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.en.description": [
         {
           "type": "official",
-          "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
+          "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
           "title": "Kyoto Imperial Palace official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "content.ja.description": [
         {
           "type": "official",
-          "url": "https://sankan.kunaicho.go.jp/guide/kyoto.html",
+          "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
           "title": "Kyoto Imperial Palace official website",
-          "accessedAt": "2026-08-13"
+          "accessedAt": "2026-12-20"
         }
       ],
       "comfort": [

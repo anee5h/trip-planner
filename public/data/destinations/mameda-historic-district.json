@@ -57,7 +57,7 @@
   "openingHoursJa": "町並み：自由散策。各店舗・博物館：通常09:00～17:00（多くは夕方までに閉店）",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.oidehita.com/en/spot/mameda/",
+    "sourceUrl": "https://oidehita.com/archives/29493",
     "hoursNote": "Public district — individual shops, museums and cafés set their own hours"
   },
   "transportOptions": {
@@ -108,9 +108,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.oidehita.com/en/spot/mameda/",
+        "url": "https://oidehita.com/archives/29493",
         "title": "Mameda Historic District Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -119,7 +119,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -151,7 +151,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.oidehita.com/en/spot/mameda/",
+  "officialWebsite": "https://oidehita.com/archives/29493",
   "municipalityId": "Oita:hita",
   "seasonMetadata": {
     "method": "unknown",
@@ -192,7 +192,7 @@
     },
     "scope": "open_area",
     "basis": "The catalogue identity represents Mameda Historic District as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.oidehita.com/en/spot/mameda/"],
+    "sourceUrls": ["https://oidehita.com/archives/29493"],
     "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },

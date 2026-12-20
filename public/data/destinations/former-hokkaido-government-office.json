@@ -24,7 +24,7 @@
   "relationships": {
     "parentDestinationId": "sapporo-city"
   },
-  "officialWebsite": "http://www.pref.hokkaido.lg.jp/sm/sum/sk/akarenga.htm",
+  "officialWebsite": "https://www.hokkaido-redbrick.jp/en/",
   "officialWebsiteRequirement": "optional",
   "categories": ["Culture"],
   "tags": ["Culture", "Sapporo City"],
@@ -93,12 +93,12 @@
       },
       {
         "type": "official",
-        "url": "http://www.pref.hokkaido.lg.jp/sm/sum/sk/akarenga.htm",
+        "url": "https://www.hokkaido-redbrick.jp/en/",
         "title": "Former Hokkaido Government Office official website",
-        "accessedAt": "2026-07-29"
+        "accessedAt": "2026-12-20"
       }
     ],
-    "checkedAt": "2026-07-29",
+    "checkedAt": "2026-12-20",
     "freshness": "review_due",
     "changeSummary": "v1.9.3 semantic audit; awaiting individual editorial review",
     "fieldSources": {

@@ -47,7 +47,7 @@
   "openingHoursJa": "境内は昼間に毎日拝観可能。寺務所や堂宇は別途の対応時間があります。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-18",
-    "sourceUrl": "https://www.tokyo-daibutsu.com/"
+    "sourceUrl": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
   },
   "content": {
     "en": {
@@ -77,7 +77,7 @@
       "openingHours": "境内は昼間に毎日拝観可能。寺務所や堂宇は別途の対応時間があります。"
     }
   },
-  "officialWebsite": "https://www.tokyo-daibutsu.com/",
+  "officialWebsite": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Jyorenji_hondo.jpg/1280px-Jyorenji_hondo.jpg",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Jyorenji_hondo.jpg/1280px-Jyorenji_hondo.jpg",
@@ -180,7 +180,9 @@
     },
     "scope": "open_area",
     "basis": "Temple grounds and the Tokyo Daibutsu are open for free viewing; prayers, amulets and seasonal offerings are optional separate items with no single required admission product.",
-    "sourceUrls": ["https://www.tokyo-daibutsu.com/"],
+    "sourceUrls": [
+      "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
+    ],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12
   },
@@ -205,72 +207,72 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-18",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-560: added Tokyo Daibutsu at Jorenji to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
     "sources": [
       {
         "type": "official",
-        "url": "https://www.tokyo-daibutsu.com/",
+        "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
         "title": "Tokyo Daibutsu at Jorenji official website",
-        "accessedAt": "2026-12-18"
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
       "description": [
         {
           "type": "official",
-          "url": "https://www.tokyo-daibutsu.com/",
+          "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
           "title": "Tokyo Daibutsu at Jorenji official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "highlights": [
         {
           "type": "official",
-          "url": "https://www.tokyo-daibutsu.com/",
+          "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
           "title": "Tokyo Daibutsu at Jorenji official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "notes": [
         {
           "type": "official",
-          "url": "https://www.tokyo-daibutsu.com/",
+          "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
           "title": "Tokyo Daibutsu at Jorenji official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.tokyo-daibutsu.com/",
+          "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
           "title": "Tokyo Daibutsu at Jorenji official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "admission": [
         {
           "type": "official",
-          "url": "https://www.tokyo-daibutsu.com/",
+          "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
           "title": "Tokyo Daibutsu at Jorenji official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
         {
           "type": "official",
-          "url": "https://www.tokyo-daibutsu.com/",
+          "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
           "title": "Tokyo Daibutsu at Jorenji official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "coordinates": [
         {
           "type": "official",
-          "url": "https://www.tokyo-daibutsu.com/",
+          "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
           "title": "Tokyo Daibutsu at Jorenji official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ]
     }

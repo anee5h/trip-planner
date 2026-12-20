@@ -117,7 +117,7 @@
         "accessedAt": "2026-08-04"
       }
     ],
-    "checkedAt": "2026-08-04",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR 12C Kyushu Regional Expansion",
     "changes": [
@@ -171,7 +171,7 @@
   "openingHoursJa": "営業時間の設定なし（地区エリア）",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.japan.travel/en/destinations/kyushu/hakata-station-area/"
+    "sourceUrl": "https://www.jrhakatacity.com/"
   },
   "notesJa": "9階の屋上庭園は無料で市内の展望が楽しめます。",
   "bestSeason": "All Year (indoor)",

@@ -42,7 +42,7 @@
   "openingHoursJa": "公園は毎日開園。博物館や歴史的建造物は別途の開館時間です。",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-18",
-    "sourceUrl": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+    "sourceUrl": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
   },
   "content": {
     "en": {
@@ -72,7 +72,7 @@
       "openingHours": "公園は毎日開園。博物館や歴史的建造物は別途の開館時間です。"
     }
   },
-  "officialWebsite": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+  "officialWebsite": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
   "officialWebsiteRequirement": "required",
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Asukayama_Park.jpg",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Asukayama_Park.jpg",
@@ -176,7 +176,7 @@
     "scope": "open_area",
     "basis": "Kita City presents Asukayama Park as a free public park; nearby museums and some facilities are optional paid components.",
     "sourceUrls": [
-      "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+      "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
     ],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12,
@@ -210,15 +210,15 @@
     "lifecycle": "published",
     "reviewedAt": "2026-12-18",
     "reviewedBy": "Meguruto editorial",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "KAI-560: added Asukayama Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
     "sources": [
       {
         "type": "official",
-        "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+        "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
         "title": "Asukayama Park official website",
-        "accessedAt": "2026-12-18"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -231,9 +231,9 @@
       "description": [
         {
           "type": "official",
-          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
           "title": "Asukayama Park official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         },
         {
           "type": "wikipedia",
@@ -245,9 +245,9 @@
       "highlights": [
         {
           "type": "official",
-          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
           "title": "Asukayama Park official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         },
         {
           "type": "wikipedia",
@@ -259,33 +259,33 @@
       "notes": [
         {
           "type": "official",
-          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
           "title": "Asukayama Park official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "openingHours": [
         {
           "type": "official",
-          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
           "title": "Asukayama Park official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "admission": [
         {
           "type": "official",
-          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
           "title": "Asukayama Park official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "localTransport": [
         {
           "type": "official",
-          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
           "title": "Asukayama Park official website",
-          "accessedAt": "2026-12-18"
+          "accessedAt": "2026-12-20"
         }
       ],
       "coordinates": [

@@ -57,7 +57,7 @@
   "openingHoursJa": "09:00～18:00（3～10月）、09:00～17:00（11～2月）",
   "openingHoursMetadata": {
     "verifiedAt": "2026-08-05",
-    "sourceUrl": "https://www.pearlsea.jp/en/aquarium/",
+    "sourceUrl": "https://www.umikirara.jp/en/",
     "closedDays": "Open daily"
   },
   "transportOptions": {
@@ -113,9 +113,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.pearlsea.jp/en/aquarium/",
+        "url": "https://www.umikirara.jp/en/",
         "title": "Umi Kirara Aquarium Official Website",
-        "accessedAt": "2026-08-05"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "wikipedia",
@@ -124,7 +124,7 @@
         "accessedAt": "2026-08-05"
       }
     ],
-    "checkedAt": "2026-08-05",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "Kyushu-to-100 expansion",
     "changes": [
@@ -164,7 +164,7 @@
       ]
     }
   },
-  "officialWebsite": "https://www.pearlsea.jp/en/aquarium/",
+  "officialWebsite": "https://www.umikirara.jp/en/",
   "municipalityId": "Nagasaki:sasebo",
   "transportMetadata": {
     "method": "legacy-fallback",

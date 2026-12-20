@@ -49,7 +49,7 @@
     "attribution": "z tanuki, CC BY 3.0, via Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iga_Ueno_Castle,_伊賀上野城_-_panoramio_(15).jpg"
   },
-  "officialWebsite": "https://www.igaueno-castle.jp/",
+  "officialWebsite": "https://www.kankomie.or.jp/spot/3156",
   "businessHours": "Open daily; hours vary by season (see official site)",
   "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
   "municipalityId": "Mie:iga",
@@ -102,9 +102,9 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://www.igaueno-castle.jp/",
+        "url": "https://www.kankomie.or.jp/spot/3156",
         "title": "Iga Ueno Castle official page",
-        "accessedAt": "2026-08-12"
+        "accessedAt": "2026-12-20"
       },
       {
         "type": "official",
@@ -113,7 +113,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-20",
     "freshness": "current",
     "changeSummary": "PR B 100名城 audit: new record completing the official list",
     "fieldSources": {
@@ -161,7 +161,7 @@
     },
     "scope": "whole_area",
     "basis": "Committed notes: keep admission ¥600 incl. ninja museum; fixed.",
-    "sourceUrls": ["https://www.igaueno-castle.jp/"],
+    "sourceUrls": ["https://www.kankomie.or.jp/spot/3156"],
     "checkedAt": "2026-08-14",
     "reviewIntervalMonths": 12
   },
