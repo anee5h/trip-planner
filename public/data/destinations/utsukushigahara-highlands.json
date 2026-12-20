@@ -101,9 +101,9 @@
     "lifecycle": "approved",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-        "title": "Utsukushigahara Tourism Association",
+        "title": "Utsukushigahara Highlands — visitmatsumoto.com",
         "accessedAt": "2026-08-31"
       },
       {
@@ -116,25 +116,25 @@
     "fieldSources": {
       "name": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-          "title": "Utsukushigahara Tourism Association",
+          "title": "Utsukushigahara Highlands — visitmatsumoto.com",
           "accessedAt": "2026-08-31"
         }
       ],
       "description": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-          "title": "Utsukushigahara Tourism Association",
+          "title": "Utsukushigahara Highlands — visitmatsumoto.com",
           "accessedAt": "2026-08-31"
         }
       ],
       "highlights": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-          "title": "Utsukushigahara Tourism Association",
+          "title": "Utsukushigahara Highlands — visitmatsumoto.com",
           "accessedAt": "2026-08-31"
         }
       ],
@@ -156,9 +156,9 @@
       ],
       "relationships": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-          "title": "Utsukushigahara Tourism Association",
+          "title": "Utsukushigahara Highlands — visitmatsumoto.com",
           "accessedAt": "2026-08-31"
         }
       ],

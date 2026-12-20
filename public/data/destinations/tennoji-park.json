@@ -96,9 +96,9 @@
         "accessedAt": "2026-07-29"
       },
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.tennoji-park.jp/",
-        "title": "Tennoji Park official website",
+        "title": "Tennoji Park — www.tennoji-park.jp",
         "accessedAt": "2026-07-29"
       }
     ],
@@ -108,25 +108,25 @@
     "fieldSources": {
       "description": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://www.tennoji-park.jp/",
-          "title": "Tennoji Park official website",
+          "title": "Tennoji Park — www.tennoji-park.jp",
           "accessedAt": "2026-08-13"
         }
       ],
       "content.en.description": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://www.tennoji-park.jp/",
-          "title": "Tennoji Park official website",
+          "title": "Tennoji Park — www.tennoji-park.jp",
           "accessedAt": "2026-08-13"
         }
       ],
       "content.ja.description": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://www.tennoji-park.jp/",
-          "title": "Tennoji Park official website",
+          "title": "Tennoji Park — www.tennoji-park.jp",
           "accessedAt": "2026-08-13"
         }
       ],

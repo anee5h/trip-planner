@@ -112,9 +112,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.city.hita.oita.jp/site/kangien/",
-        "title": "Kangien Academy Official Website",
+        "title": "Kangien Academy — www.city.hita.oita.jp",
         "accessedAt": "2026-08-05"
       },
       {

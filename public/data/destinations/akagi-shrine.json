@@ -101,9 +101,9 @@
     "lifecycle": "approved",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.maebashi-cvb.com/spot/1053",
-        "title": "Akagi Shrine official website",
+        "title": "Akagi Shrine — www.maebashi-cvb.com",
         "accessedAt": "2026-08-31"
       },
       {
@@ -116,25 +116,25 @@
     "fieldSources": {
       "name": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine official website",
+          "title": "Akagi Shrine — www.maebashi-cvb.com",
           "accessedAt": "2026-08-31"
         }
       ],
       "description": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine official website",
+          "title": "Akagi Shrine — www.maebashi-cvb.com",
           "accessedAt": "2026-08-31"
         }
       ],
       "highlights": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine official website",
+          "title": "Akagi Shrine — www.maebashi-cvb.com",
           "accessedAt": "2026-08-31"
         }
       ],
@@ -156,9 +156,9 @@
       ],
       "relationships": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://www.maebashi-cvb.com/spot/1053",
-          "title": "Akagi Shrine official website",
+          "title": "Akagi Shrine — www.maebashi-cvb.com",
           "accessedAt": "2026-08-31"
         }
       ],

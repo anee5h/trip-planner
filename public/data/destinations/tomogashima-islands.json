@@ -32,9 +32,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://visitwakayama.jp/en/attractions/detail_577.html",
-        "title": "Tomogashima Islands (Laputa Island)",
+        "title": "Tomogashima Islands (Laputa Island) — visitwakayama.jp",
         "accessedAt": "2026-08-13"
       },
       {

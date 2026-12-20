@@ -112,9 +112,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.umikirara.jp/en/",
-        "title": "Umi Kirara Aquarium Official Website",
+        "title": "Umi Kirara Aquarium — www.umikirara.jp",
         "accessedAt": "2026-08-05"
       },
       {

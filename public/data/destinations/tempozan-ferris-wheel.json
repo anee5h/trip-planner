@@ -96,9 +96,9 @@
         "accessedAt": "2026-07-29"
       },
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-        "title": "Tempozan Ferris Wheel official website",
+        "title": "Tempozan Ferris Wheel — osaka-info.jp",
         "accessedAt": "2026-07-29"
       }
     ],
@@ -108,25 +108,25 @@
     "fieldSources": {
       "description": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-          "title": "Tempozan Ferris Wheel official website",
+          "title": "Tempozan Ferris Wheel — osaka-info.jp",
           "accessedAt": "2026-08-13"
         }
       ],
       "content.en.description": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-          "title": "Tempozan Ferris Wheel official website",
+          "title": "Tempozan Ferris Wheel — osaka-info.jp",
           "accessedAt": "2026-08-13"
         }
       ],
       "content.ja.description": [
         {
-          "type": "official",
+          "type": "tourism_board",
           "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-          "title": "Tempozan Ferris Wheel official website",
+          "title": "Tempozan Ferris Wheel — osaka-info.jp",
           "accessedAt": "2026-08-13"
         }
       ],

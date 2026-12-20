@@ -344345,7 +344345,8 @@
         "manual": [
           "Verified every replacement URL returns live HTTPS HTTP 200 on 2026-12-20 (reachability only).",
           "Read page content for four facts and bumped their dates: Kumamoto Castle admission (¥800 on castle.kumamoto-guide.jp/en/info/), and opening hours for Sengan-en (09:00-17:00), Hita Gion Yamahoko Museum (09:00-17:00) and Shukkeien (09:00-18:00 / 09:00-17:00, ¥350 on shukkeien.jp).",
-          "All other swapped sources keep their previous checkedAt/accessedAt/verifiedAt: the new page was not shown to support the recorded fact."
+          "All other swapped sources keep their previous checkedAt/accessedAt/verifiedAt: the new page was not shown to support the recorded fact.",
+          "Evidence entries whose replacement URL moved to a different domain are labelled tourism_board with the host in the title, not official (57 entries, 24 places)."
         ]
       },
       "sources": [
@@ -344716,7 +344717,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "9746238cdfb7cc73f24d0aa2c0f25e62be54c6aa34f04190f99476608a138212",
-      "afterCanonicalSha256": "89544c0d9a085ed81ac20b332066a7b1b7332733585890079c2929649de23482",
+      "afterCanonicalSha256": "1aed03a86f8227491356cbda497b542d77e80c46023e010bdae1543f697bdb12",
       "records": [
         {
           "id": "akagi-shrine",
@@ -344755,9 +344756,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.maebashi-cvb.com/spot/1053",
-                  "title": "Akagi Shrine official website",
+                  "title": "Akagi Shrine — www.maebashi-cvb.com",
                   "accessedAt": "2026-08-31"
                 },
                 {
@@ -344789,9 +344790,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.maebashi-cvb.com/spot/1053",
-                  "title": "Akagi Shrine official website",
+                  "title": "Akagi Shrine — www.maebashi-cvb.com",
                   "accessedAt": "2026-08-31"
                 }
               ]
@@ -344810,9 +344811,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.maebashi-cvb.com/spot/1053",
-                  "title": "Akagi Shrine official website",
+                  "title": "Akagi Shrine — www.maebashi-cvb.com",
                   "accessedAt": "2026-08-31"
                 }
               ]
@@ -344831,9 +344832,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.maebashi-cvb.com/spot/1053",
-                  "title": "Akagi Shrine official website",
+                  "title": "Akagi Shrine — www.maebashi-cvb.com",
                   "accessedAt": "2026-08-31"
                 }
               ]
@@ -344852,9 +344853,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.maebashi-cvb.com/spot/1053",
-                  "title": "Akagi Shrine official website",
+                  "title": "Akagi Shrine — www.maebashi-cvb.com",
                   "accessedAt": "2026-08-31"
                 }
               ]
@@ -344898,9 +344899,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.ashikaga-kankou.jp/spot/bannaji",
-                  "title": "Ashikaga-shi Yakata (Banna-ji) official page",
+                  "title": "Ashikaga-shi Yakata (Banna-ji) — www.ashikaga-kankou.jp",
                   "accessedAt": "2026-08-12"
                 },
                 {
@@ -344980,9 +344981,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park official website",
+                  "title": "Asukayama Park — www.city.kita.lg.jp",
                   "accessedAt": "2026-12-18"
                 },
                 {
@@ -345013,9 +345014,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park official website",
+                  "title": "Asukayama Park — www.city.kita.lg.jp",
                   "accessedAt": "2026-12-18"
                 },
                 {
@@ -345046,9 +345047,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park official website",
+                  "title": "Asukayama Park — www.city.kita.lg.jp",
                   "accessedAt": "2026-12-18"
                 },
                 {
@@ -345073,9 +345074,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park official website",
+                  "title": "Asukayama Park — www.city.kita.lg.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -345094,9 +345095,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park official website",
+                  "title": "Asukayama Park — www.city.kita.lg.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -345115,9 +345116,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park official website",
+                  "title": "Asukayama Park — www.city.kita.lg.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -345136,9 +345137,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html",
-                  "title": "Asukayama Park official website",
+                  "title": "Asukayama Park — www.city.kita.lg.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -345356,9 +345357,9 @@
                   "accessedAt": "2026-07-29"
                 },
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.hokkaido-redbrick.jp/en/",
-                  "title": "Former Hokkaido Government Office official website",
+                  "title": "Former Hokkaido Government Office — www.hokkaido-redbrick.jp",
                   "accessedAt": "2026-07-29"
                 }
               ]
@@ -345400,9 +345401,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://e-zofukuoka.com/",
-                  "title": "Fukuoka PayPay Dome & BOSS E-ZO Official Website",
+                  "title": "Mizuho PayPay Dome Fukuoka & BOSS E-ZO — e-zofukuoka.com",
                   "accessedAt": "2026-08-04"
                 },
                 {
@@ -345728,9 +345729,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.kankomie.or.jp/spot/3156",
-                  "title": "Iga Ueno Castle official page",
+                  "title": "Iga Ueno Castle — www.kankomie.or.jp",
                   "accessedAt": "2026-08-12"
                 },
                 {
@@ -345877,9 +345878,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.hita.oita.jp/site/kangien/",
-                  "title": "Kangien Academy Official Website",
+                  "title": "Kangien Academy — www.city.hita.oita.jp",
                   "accessedAt": "2026-08-05"
                 },
                 {
@@ -345942,9 +345943,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.wakayama-kanko.or.jp/spots/detail_53.html",
-                  "title": "Kataonami Beach & Wakanoura Bay",
+                  "title": "Kataonami Beach & Wakanoura Bay — www.wakayama-kanko.or.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]
@@ -346169,9 +346170,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-08-23"
                 },
                 {
@@ -346208,9 +346209,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-08-23"
                 }
               ]
@@ -346229,9 +346230,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-08-23"
                 }
               ]
@@ -346250,9 +346251,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-08-23"
                 }
               ]
@@ -346271,9 +346272,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-08-23"
                 }
               ]
@@ -346292,9 +346293,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-08-23"
                 }
               ]
@@ -346313,9 +346314,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://kumanohayatama.jp/",
-                  "title": "Kumano Hayatama Taisha Grand Shrine — Shingu City Tourist Association (hours, access, Shimpokan)",
+                  "title": "Kumano Hayatama Taisha — kumanohayatama.jp",
                   "accessedAt": "2026-08-23"
                 }
               ]
@@ -346654,9 +346655,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://futamiokitamajinja.or.jp/",
-                  "title": "Meoto Iwa Wedded Rocks",
+                  "title": "Meoto Iwa Wedded Rocks — futamiokitamajinja.or.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]
@@ -346961,9 +346962,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.oarai-info.jp/spot/postid_3127/",
-                  "title": "Oarai Marine Tower official website",
+                  "title": "Oarai Marine Tower — www.oarai-info.jp",
                   "accessedAt": "2026-08-02"
                 }
               ]
@@ -347066,9 +347067,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top",
-                  "title": "Okazaki Castle official page",
+                  "title": "Okazaki Castle — okazaki-kanko.jp",
                   "accessedAt": "2026-08-12"
                 },
                 {
@@ -347336,9 +347337,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.fujinomiya.lg.jp/1025200000/p001794.html",
-                  "title": "Shiraito Falls official page",
+                  "title": "Shiraito Falls — www.city.fujinomiya.lg.jp",
                   "accessedAt": "2026-08-12"
                 }
               ]
@@ -347420,9 +347421,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://sugamo.or.jp/",
-                  "title": "Sugamo Jizo-dori",
+                  "title": "Sugamo Jizo-dori — sugamo.or.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]
@@ -347483,9 +347484,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.ibusuki-saraku.jp/ja",
-                  "title": "Sand Bath Hall Saraku Official Website",
+                  "title": "Sand Bath Hall Saraku — www.ibusuki-saraku.jp",
                   "accessedAt": "2026-08-05"
                 },
                 {
@@ -347807,9 +347808,9 @@
                   "accessedAt": "2026-07-29"
                 },
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-                  "title": "Tempozan Ferris Wheel official website",
+                  "title": "Tempozan Ferris Wheel — osaka-info.jp",
                   "accessedAt": "2026-07-29"
                 }
               ]
@@ -347828,9 +347829,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-                  "title": "Tempozan Ferris Wheel official website",
+                  "title": "Tempozan Ferris Wheel — osaka-info.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]
@@ -347849,9 +347850,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-                  "title": "Tempozan Ferris Wheel official website",
+                  "title": "Tempozan Ferris Wheel — osaka-info.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]
@@ -347870,9 +347871,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://osaka-info.jp/en/spot/tempozan-ferris-wheel/",
-                  "title": "Tempozan Ferris Wheel official website",
+                  "title": "Tempozan Ferris Wheel — osaka-info.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]
@@ -347922,9 +347923,9 @@
                   "accessedAt": "2026-07-29"
                 },
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.tennoji-park.jp/",
-                  "title": "Tennoji Park official website",
+                  "title": "Tennoji Park — www.tennoji-park.jp",
                   "accessedAt": "2026-07-29"
                 }
               ]
@@ -347943,9 +347944,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.tennoji-park.jp/",
-                  "title": "Tennoji Park official website",
+                  "title": "Tennoji Park — www.tennoji-park.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]
@@ -347964,9 +347965,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.tennoji-park.jp/",
-                  "title": "Tennoji Park official website",
+                  "title": "Tennoji Park — www.tennoji-park.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]
@@ -347985,9 +347986,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.tennoji-park.jp/",
-                  "title": "Tennoji Park official website",
+                  "title": "Tennoji Park — www.tennoji-park.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]
@@ -348039,9 +348040,9 @@
                   "accessedAt": "2026-07-29"
                 },
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://kawasaki-todoroki-park.co.jp/",
-                  "title": "Todoroki Ryokuchi official website",
+                  "title": "Todoroki Ryokuchi — kawasaki-todoroki-park.co.jp",
                   "accessedAt": "2026-07-29"
                 }
               ]
@@ -348097,9 +348098,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
+                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -348118,9 +348119,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
+                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -348139,9 +348140,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
+                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -348160,9 +348161,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
+                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -348181,9 +348182,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
+                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -348202,9 +348203,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
+                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -348223,9 +348224,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
+                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -348244,9 +348245,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html",
-                  "title": "Tokyo Daibutsu at Jorenji official website",
+                  "title": "Tokyo Daibutsu at Jorenji — www.city.itabashi.tokyo.jp",
                   "accessedAt": "2026-12-18"
                 }
               ]
@@ -348283,9 +348284,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://visitwakayama.jp/en/attractions/detail_577.html",
-                  "title": "Tomogashima Islands (Laputa Island)",
+                  "title": "Tomogashima Islands (Laputa Island) — visitwakayama.jp",
                   "accessedAt": "2026-08-13"
                 },
                 {
@@ -348345,9 +348346,9 @@
                   "accessedAt": "2026-07-29"
                 },
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.toyosu-market.or.jp/en/",
-                  "title": "Toyosu Market official website",
+                  "title": "Toyosu Market — www.toyosu-market.or.jp",
                   "accessedAt": "2026-07-29"
                 }
               ]
@@ -348490,9 +348491,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.umikirara.jp/en/",
-                  "title": "Umi Kirara Aquarium Official Website",
+                  "title": "Umi Kirara Aquarium — www.umikirara.jp",
                   "accessedAt": "2026-08-05"
                 },
                 {
@@ -348603,9 +348604,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-                  "title": "Utsukushigahara Tourism Association",
+                  "title": "Utsukushigahara Highlands — visitmatsumoto.com",
                   "accessedAt": "2026-08-31"
                 },
                 {
@@ -348637,9 +348638,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-                  "title": "Utsukushigahara Tourism Association",
+                  "title": "Utsukushigahara Highlands — visitmatsumoto.com",
                   "accessedAt": "2026-08-31"
                 }
               ]
@@ -348658,9 +348659,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-                  "title": "Utsukushigahara Tourism Association",
+                  "title": "Utsukushigahara Highlands — visitmatsumoto.com",
                   "accessedAt": "2026-08-31"
                 }
               ]
@@ -348679,9 +348680,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-                  "title": "Utsukushigahara Tourism Association",
+                  "title": "Utsukushigahara Highlands — visitmatsumoto.com",
                   "accessedAt": "2026-08-31"
                 }
               ]
@@ -348700,9 +348701,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://visitmatsumoto.com/spot/detail_1034.html",
-                  "title": "Utsukushigahara Tourism Association",
+                  "title": "Utsukushigahara Highlands — visitmatsumoto.com",
                   "accessedAt": "2026-08-31"
                 }
               ]
@@ -348840,9 +348841,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.homyoji.or.jp/kishimojin/",
-                  "title": "Zoshigaya Kishimojindo",
+                  "title": "Zoshigaya Kishimojindo — www.homyoji.or.jp",
                   "accessedAt": "2026-08-13"
                 }
               ]

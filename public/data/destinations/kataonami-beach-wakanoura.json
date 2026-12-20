@@ -31,9 +31,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.wakayama-kanko.or.jp/spots/detail_53.html",
-        "title": "Kataonami Beach & Wakanoura Bay",
+        "title": "Kataonami Beach & Wakanoura Bay — www.wakayama-kanko.or.jp",
         "accessedAt": "2026-08-13"
       }
     ],

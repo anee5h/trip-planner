@@ -90,9 +90,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://sugamo.or.jp/",
-        "title": "Sugamo Jizo-dori",
+        "title": "Sugamo Jizo-dori — sugamo.or.jp",
         "accessedAt": "2026-08-13"
       }
     ],
