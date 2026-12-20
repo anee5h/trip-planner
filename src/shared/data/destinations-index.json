@@ -302213,7 +302213,7 @@
       "optionalPaidComponents": [
         {
           "name": "Museums on the hill (separate admission)",
-          "sourceUrl": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+          "sourceUrl": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
         }
       ]
     },
@@ -302222,7 +302222,7 @@
       "walkingEvidence": "Asukayama Park is about 2 minutes on foot from Asukayama Station on the Toden Arakawa Line and about 5 minutes from Oji Station.",
       "walkingMinutes": 2,
       "sourceUrls": [
-        "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+        "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
       ],
       "checkedAt": "2026-12-18",
       "reviewIntervalMonths": 12
@@ -303871,7 +303871,7 @@
       "walkingEvidence": "Temple access information places Jorenji about 10 minutes on foot from Nishi-Takashimadaira Station.",
       "walkingMinutes": 10,
       "sourceUrls": [
-        "https://www.tokyo-daibutsu.com/"
+        "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
       ],
       "checkedAt": "2026-12-18",
       "reviewIntervalMonths": 12

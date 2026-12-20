@@ -344717,7 +344717,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "9746238cdfb7cc73f24d0aa2c0f25e62be54c6aa34f04190f99476608a138212",
-      "afterCanonicalSha256": "d14fe7ee7bf5c2a0787b264fdc3d86471d06c59041fd8e4cb40a0e405da274d9",
+      "afterCanonicalSha256": "0fc45367edb3e84d17f25ae62ef4ea09969c3b2ca5bfaabc0da0bae4089aac94",
       "records": [
         {
           "id": "akagi-shrine",
@@ -344938,6 +344938,34 @@
             },
             {
               "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
+              ]
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "name": "Museums on the hill (separate admission)",
+                  "sourceUrl": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Museums on the hill (separate admission)",
+                  "sourceUrl": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
+                }
+              ]
+            },
+            {
+              "path": ["localTransport", "sourceUrls"],
               "beforePresent": true,
               "before": [
                 "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
@@ -348063,6 +348091,15 @@
             },
             {
               "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.tokyo-daibutsu.com/"],
+              "afterPresent": true,
+              "after": [
+                "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
+              ]
+            },
+            {
+              "path": ["localTransport", "sourceUrls"],
               "beforePresent": true,
               "before": ["https://www.tokyo-daibutsu.com/"],
               "afterPresent": true,

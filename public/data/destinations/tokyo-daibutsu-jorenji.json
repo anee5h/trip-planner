@@ -190,7 +190,9 @@
     "kind": "verified_walking",
     "walkingEvidence": "Temple access information places Jorenji about 10 minutes on foot from Nishi-Takashimadaira Station.",
     "walkingMinutes": 10,
-    "sourceUrls": ["https://www.tokyo-daibutsu.com/"],
+    "sourceUrls": [
+      "https://www.city.itabashi.tokyo.jp/bunka/kanko/jyukei/1006827.html"
+    ],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12
   },

@@ -183,7 +183,7 @@
     "optionalPaidComponents": [
       {
         "name": "Museums on the hill (separate admission)",
-        "sourceUrl": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+        "sourceUrl": "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
       }
     ]
   },
@@ -192,7 +192,7 @@
     "walkingEvidence": "Asukayama Park is about 2 minutes on foot from Asukayama Station on the Toden Arakawa Line and about 5 minutes from Oji Station.",
     "walkingMinutes": 2,
     "sourceUrls": [
-      "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+      "https://www.city.kita.lg.jp/parks/asukayamapark/index.html"
     ],
     "checkedAt": "2026-12-18",
     "reviewIntervalMonths": 12
