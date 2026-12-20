@@ -76,9 +76,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.zushitrip.com/",
-        "title": "Zushi & Yokosuka official website",
+        "title": "Zushi & Yokosuka — admission",
         "accessedAt": "2026-12-20"
       }
     ],
@@ -118,6 +118,14 @@
           "url": "catalogue-model://kai-89",
           "title": "season-model-v1; temperate latitude band; calibrated beach peaks",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.zushitrip.com/",
+          "title": "Zushi & Yokosuka — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -207,7 +215,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Zushi & Yokosuka as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://www.zushitrip.com/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

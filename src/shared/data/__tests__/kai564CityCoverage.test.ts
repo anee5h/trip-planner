@@ -213,13 +213,57 @@ describe("KAI-564 city coverage PR 3", () => {
       expect(p.openingHoursMetadata?.sourceUrl, id).toMatch(/^https:\/\//);
       expect(p.openingHoursMetadata?.verifiedAt, id).toBe("2026-12-20");
       expect(p.admission?.reasonCode, id).not.toBe("source_missing");
-      if (p.admission?.state === "unavailable") {
-        expect(p.admission.reasonCode, id).toBe("temporarily_closed");
+      const { state, cost, sourceUrls, reasonCode, scope, provenance } =
+        p.admission!;
+      expect(sourceUrls?.length, id).toBeGreaterThan(0);
+      const sources = (sourceUrls ?? []).map((url) => new URL(url));
+      for (const source of sources) expect(source.protocol, id).toBe("https:");
+      if (state === "unavailable") {
+        expect(reasonCode, id).toBe("temporarily_closed");
+        expect(cost, id).toEqual({
+          kind: "unavailable",
+          reason: "temporarily_closed",
+        });
         expect(p.recommendationEligible, id).toBe(false);
       } else {
-        expect(p.admission?.provenance, id).toBe("verified_source");
+        expect(provenance, id).toBe("verified_source");
+        if (state === "not_applicable") {
+          expect(cost, id).toEqual({ kind: "not_applicable" });
+          expect(scope, id).toBe(
+            id === "toyota-stadium" ? "venue" : "open_area",
+          );
+          expect(
+            [
+              "no_single_admission_product",
+              "free_area_with_optional_paid_components",
+            ],
+            id,
+          ).toContain(reasonCode);
+          expect(
+            sources.some((url) => url.pathname !== "/"),
+            id,
+          ).toBe(true);
+        } else {
+          if (state === "variable_price") {
+            expect(
+              ["price_variable_by_date", "exhibition_dependent_pricing"],
+              id,
+            ).toContain(reasonCode);
+            expect(cost.kind, id).toBe(
+              reasonCode === "price_variable_by_date" ? "bounded" : "variable",
+            );
+          } else {
+            expect(["verified_paid", "verified_free"], id).toContain(state);
+            expect(cost.kind, id).toBe("bounded");
+          }
+          if (cost.kind === "bounded") {
+            expect(cost.min, id).toBeGreaterThanOrEqual(0);
+            expect(cost.max, id).toBeGreaterThanOrEqual(cost.min);
+            if (state === "verified_free") expect(cost.max, id).toBe(0);
+            else expect(cost.max, id).toBeGreaterThan(0);
+          }
+        }
       }
-      expect(p.admission?.sourceUrls?.length, id).toBeGreaterThan(0);
       expect(p.admission?.basis, id).toBeTruthy();
       expect(p.editorial?.fieldSources?.admission?.length, id).toBeGreaterThan(
         0,
@@ -233,18 +277,31 @@ describe("KAI-564 city coverage PR 3", () => {
     }
   });
   it("keeps reservation copy consistent with the admission evidence for recent additions", () => {
-    // All KAI-562/563/564 records are now verified by KAI-568/569/570; confirm none
-    // still carry placeholder reservation copy or claim 無料 without verified_free.
+    // KAI-568 through KAI-570 cover the first three batches (44 + 42 + 42).
     const verified = destinations.filter(
       (d) =>
         d.addedAt === "2026-12-19" &&
         !KAI565_IDS.has(d.id) &&
         Boolean(d.openingHoursMetadata?.verifiedAt),
     );
-    expect(verified.length).toBeGreaterThanOrEqual(128);
+    expect(verified).toHaveLength(128);
+    const batchIds = new Set<string>(NEW_IDS);
+    const currentBatch = verified.filter((d) => batchIds.has(d.id));
+    expect(currentBatch.map((d) => d.id).sort()).toEqual([...NEW_IDS].sort());
     for (const destination of verified) {
       const en = destination.content?.en?.reservation ?? "";
       const ja = destination.content?.ja?.reservation ?? "";
+      // Free exhibitions and the first-floor shops do not imply free museum entry.
+      const claim =
+        destination.id === "nerima-art-museum"
+          ? ja.replace("無料展は直接展示室へ", "")
+          : destination.id === "yokohama-anpanman-children-s-museum"
+            ? ja.replace("1Fショップ＆フード・レストランは入場無料", "")
+            : ja;
+      if (claim.includes("無料"))
+        expect(destination.admission?.state, destination.id).toBe(
+          "verified_free",
+        );
       expect(en, destination.id).not.toContain(
         "Check the official website for admission and reservation",
       );

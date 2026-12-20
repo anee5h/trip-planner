@@ -18,7 +18,7 @@ import {
   type OpeningHoursStatus,
 } from "../../src/shared/services/recommendation/OpeningHoursPolicy";
 
-const AUDIT_NOW = new Date("2026-09-05T00:00:00Z");
+const AUDIT_NOW = new Date("2026-12-20T00:00:00Z");
 
 interface OpeningHoursRecord {
   id: string;

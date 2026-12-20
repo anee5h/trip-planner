@@ -31,9 +31,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://daytrip-izushi.jp/",
-        "title": "Izushi Historic Castle Town",
+        "title": "Izushi Historic Castle Town — admission",
         "accessedAt": "2026-12-20"
       }
     ],
@@ -47,6 +47,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; walk-share estimate: 50% of 2h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://daytrip-izushi.jp/",
+          "title": "Izushi Historic Castle Town — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -144,7 +152,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Izushi Historic Castle Town as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://daytrip-izushi.jp/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

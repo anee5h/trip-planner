@@ -106,15 +106,15 @@
     "sources": [
       {
         "type": "official",
-        "url": "https://shodoshima.or.jp/",
-        "title": "Shodoshima Island official page",
-        "accessedAt": "2026-12-20"
-      },
-      {
-        "type": "official",
         "url": "https://www.shodoshima-ferry.co.jp/lang/en.html",
         "title": "Official destination or transport access source",
         "accessedAt": "2026-09-02"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://shodoshima.or.jp/",
+        "title": "Shodoshima Island — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-12-20",
@@ -151,6 +151,14 @@
           "url": "https://www.shodoshima-ferry.co.jp/lang/en.html",
           "title": "official local-access mode evidence",
           "accessedAt": "2026-09-02"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://shodoshima.or.jp/",
+          "title": "Shodoshima Island — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     },
@@ -198,7 +206,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Shodoshima Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://shodoshima.or.jp/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

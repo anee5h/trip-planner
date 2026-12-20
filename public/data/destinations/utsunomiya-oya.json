@@ -80,7 +80,7 @@
       {
         "type": "official",
         "url": "https://oya-stone-city.jp/",
-        "title": "Utsunomiya & Oya official website",
+        "title": "Oya — admission",
         "accessedAt": "2026-12-20"
       }
     ],
@@ -89,7 +89,16 @@
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
-    "fieldSources": {},
+    "fieldSources": {
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://oya-stone-city.jp/",
+          "title": "Oya — admission",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    },
     "changes": [
       {
         "changedAt": "2026-12-18",
@@ -164,7 +173,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Utsunomiya & Oya as an open area, aggregate, temple/monument, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
     "sourceUrls": ["https://oya-stone-city.jp/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

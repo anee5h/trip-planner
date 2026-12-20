@@ -73,9 +73,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "government",
         "url": "https://sankan.kunaicho.go.jp/english/index.html",
-        "title": "Imperial Palace (Chiyoda) official website",
+        "title": "Imperial Palace (Chiyoda) — admission",
         "accessedAt": "2026-12-20"
       }
     ],
@@ -91,6 +91,14 @@
           "url": "catalogue-model://kai-89",
           "title": "comfort-model-v1; FIX_CONTRADICTION impossible walkingIntensity derived from walkingMin",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "government",
+          "url": "https://sankan.kunaicho.go.jp/english/index.html",
+          "title": "Imperial Palace (Chiyoda) — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -178,7 +186,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Imperial Palace (Chiyoda) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://sankan.kunaicho.go.jp/english/index.html"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

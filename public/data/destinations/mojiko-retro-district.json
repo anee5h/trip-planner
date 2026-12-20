@@ -98,16 +98,16 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
-        "url": "https://www.mojiko.info/",
-        "title": "Mojiko Retro District Official Website",
-        "accessedAt": "2026-12-20"
-      },
-      {
         "type": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mojiko_Retro",
         "title": "Mojiko Retro",
         "accessedAt": "2026-08-04"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.mojiko.info/",
+        "title": "Mojiko Retro District — openingHours",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-12-20",
@@ -139,6 +139,22 @@
           "title": "walking-model-v1; template metre value 5000 replaced by walk-share estimate (FIX_UNIT): 50% of 4h visit",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.mojiko.info/",
+          "title": "Mojiko Retro District — admission",
+          "accessedAt": "2026-12-20"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.mojiko.info/",
+          "title": "Mojiko Retro District — openingHours",
+          "accessedAt": "2026-12-20"
+        }
       ]
     }
   },
@@ -147,7 +163,7 @@
   "openingHours": "No fixed opening hours (district area)",
   "openingHoursJa": "営業時間の設定なし（地区エリア）",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-08-05",
+    "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.mojiko.info/"
   },
   "notesJa": "夕暮れ時には歴史的建造物のライトアップが美しいです。",
@@ -191,7 +207,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Mojiko Retro District as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://www.mojiko.info/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -73,9 +73,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://visit-minato-city.tokyo/en/",
-        "title": "Akasaka (Minato) official website",
+        "title": "Akasaka (Minato) — admission",
         "accessedAt": "2026-12-20"
       }
     ],
@@ -99,6 +99,14 @@
           "url": "catalogue-model://kai-89",
           "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://visit-minato-city.tokyo/en/",
+          "title": "Akasaka (Minato) — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -172,7 +180,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Akasaka (Minato) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://visit-minato-city.tokyo/en/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

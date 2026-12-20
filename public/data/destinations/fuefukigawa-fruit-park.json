@@ -101,7 +101,7 @@
       {
         "type": "official",
         "url": "https://fuefukigawafp.co.jp/",
-        "title": "Fuefukigawa Fruit Park official page",
+        "title": "Fuefukigawa Fruit Park — admission",
         "accessedAt": "2026-12-20"
       }
     ],
@@ -115,6 +115,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; walk-share estimate: 80% of 3.5h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://fuefukigawafp.co.jp/",
+          "title": "Fuefukigawa Fruit Park — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -153,7 +161,7 @@
     "scope": "open_area",
     "basis": "Official fruit-park operator page identifies a free-entry park with separate seasonal fruit picking and illumination/activities; there is no single required admission.",
     "sourceUrls": ["https://fuefukigawafp.co.jp/"],
-    "checkedAt": "2026-08-29",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12,
     "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."
   },

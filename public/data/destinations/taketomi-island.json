@@ -122,7 +122,7 @@
       {
         "type": "official",
         "url": "https://taketomijima.jp/",
-        "title": "Taketomi Island official page",
+        "title": "Taketomi Island — admission",
         "accessedAt": "2026-12-20"
       }
     ],
@@ -136,6 +136,14 @@
           "url": "catalogue-model://kai-89",
           "title": "comfort-model-v1; derived from indoorPercent=15, kind='island', walkingMin=150",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://taketomijima.jp/",
+          "title": "Taketomi Island — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -180,7 +188,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Taketomi Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://taketomijima.jp/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

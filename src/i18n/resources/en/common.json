@@ -1065,6 +1065,7 @@
       "about": "About {{name}}"
     },
     "heroFacts": {
+      "generalFree": "General entry free",
       "hours": "Hours",
       "entry": "Entry",
       "free": "Free",

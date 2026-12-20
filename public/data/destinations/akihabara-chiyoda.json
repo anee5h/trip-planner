@@ -79,9 +79,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://visit-chiyoda.tokyo/en/",
-        "title": "Akihabara (Chiyoda) official website",
+        "title": "Akihabara (Chiyoda) — admission",
         "accessedAt": "2026-12-20"
       }
     ],
@@ -90,7 +90,16 @@
     "reviewedAt": "2026-08-02",
     "reviewedBy": "Meguruto Editorial Reviewer",
     "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
-    "fieldSources": {}
+    "fieldSources": {
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://visit-chiyoda.tokyo/en/",
+          "title": "Akihabara (Chiyoda) — admission",
+          "accessedAt": "2026-12-20"
+        }
+      ]
+    }
   },
   "nameJa": "秋葉原",
   "content": {
@@ -154,7 +163,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Akihabara (Chiyoda) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://visit-chiyoda.tokyo/en/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

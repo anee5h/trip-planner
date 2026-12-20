@@ -83,16 +83,16 @@
     "lifecycle": "in_review",
     "sources": [
       {
-        "type": "tourism_board",
-        "url": "https://towadako.or.jp/",
-        "title": "Towadako Tourism Association",
-        "accessedAt": "2026-08-11"
-      },
-      {
         "type": "official",
         "url": "https://aomori-tourism.com/en/feature/detail_125.html",
         "title": "Official destination or transport access source",
         "accessedAt": "2026-09-02"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://towadako.or.jp/",
+        "title": "Lake Towada — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-12-20",
@@ -135,6 +135,14 @@
           "url": "https://aomori-tourism.com/en/feature/detail_125.html",
           "title": "KAI-87 P0 transport fallback derived from official access evidence",
           "accessedAt": "2026-09-02"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://towadako.or.jp/",
+          "title": "Lake Towada — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -179,7 +187,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Lake Towada as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
     "sourceUrls": ["https://towadako.or.jp/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

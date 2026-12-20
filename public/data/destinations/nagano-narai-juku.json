@@ -119,11 +119,41 @@
     "scope": "open_area",
     "basis": "Narai-juku: preserved historic street free to walk (official site)",
     "sourceUrls": ["https://www.naraijuku.com/"],
-    "checkedAt": "2026-08-28"
+    "checkedAt": "2026-12-20"
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "editorial": {
+    "lifecycle": "legacy",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.naraijuku.com/",
+        "title": "Narai-juku — admission",
+        "accessedAt": "2026-12-20"
+      }
+    ],
+    "checkedAt": "2026-12-20",
+    "fieldSources": {
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.naraijuku.com/",
+          "title": "Narai-juku — admission",
+          "accessedAt": "2026-12-20"
+        }
+      ],
+      "comfort": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "comfort-model-v1; derived from indoorPercent=40, kind='historic_town', walkingMin=80",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
   }
 }

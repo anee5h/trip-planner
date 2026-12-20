@@ -102,6 +102,12 @@
         "url": "https://www.art-takamatsu.com/jp/spot/entry-642.html",
         "title": "栗林公園 — Experience Takamatsu (Japanese)",
         "accessedAt": "2026-08-10"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide/",
+        "title": "Ritsurin Garden — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "checkedAt": "2026-12-20",
@@ -130,6 +136,14 @@
           "url": "catalogue-model://kai-89",
           "title": "walking-model-v1; template metre value 6000 replaced by walk-share estimate (FIX_UNIT): 80% of 3h visit",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide/",
+          "title": "Ritsurin Garden — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -182,9 +196,11 @@
       "max": 500
     },
     "scope": "general_entry",
-    "basis": "Official Takamatsu tourism organization listing lists adult Ritsurin Garden admission at ¥500; discounts and optional experiences excluded.",
-    "sourceUrls": ["https://www.my-kagawa.jp/ritsuringarden/"],
-    "checkedAt": "2026-08-28",
+    "basis": "Kagawa Tourism Association lists ordinary adult garden admission at ¥500.",
+    "sourceUrls": [
+      "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide/"
+    ],
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

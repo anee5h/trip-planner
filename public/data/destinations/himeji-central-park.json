@@ -136,7 +136,7 @@
     "provenance": "verified_source",
     "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "variable",
+      "kind": "bounded",
       "min": 4200,
       "max": 4600
     },

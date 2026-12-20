@@ -100,9 +100,9 @@
         "accessedAt": "2026-07-29"
       },
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.kanagawa-kankou.or.jp/spot/1234",
-        "title": "Official website for Kanayama Shrine",
+        "title": "Kanayama Shrine — admission",
         "accessedAt": "2026-12-20"
       }
     ],
@@ -140,6 +140,14 @@
           "url": "catalogue-model://kai-89",
           "title": "comfort-model-v1; derived from indoorPercent=25, kind='shrine', walkingMin=60",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanagawa-kankou.or.jp/spot/1234",
+          "title": "Kanayama Shrine — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     },
@@ -213,7 +221,7 @@
     "scope": "open_area",
     "basis": "The catalogue identity is the open worship grounds of Kanayama Shrine; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
     "sourceUrls": ["https://www.kanagawa-kankou.or.jp/spot/1234"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

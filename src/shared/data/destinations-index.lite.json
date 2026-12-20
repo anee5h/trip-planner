@@ -641,7 +641,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Akasaka (Minato) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://visit-minato-city.tokyo/en/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -747,7 +747,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Akihabara (Chiyoda) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://visit-chiyoda.tokyo/en/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -953,7 +953,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Akiu Onsen as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://www.akiuonsenkumiai.com/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -2367,7 +2367,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Asakusa (Taito) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://t-navi.city.taito.lg.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -2475,7 +2475,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Ashigara as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://ashigara-local.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -3111,9 +3111,9 @@
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "The catalogue identity represents Atsuta Shrine (Nagoya) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
+      "basis": "Visit Nagoya lists Atsuta Jingu as a free-admission site. The shrine grounds have no single required ticket. Separate museum visits are optional.",
       "sourceUrls": ["https://www.nagoya-info.jp/en/spot/detail/11/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -3123,10 +3123,10 @@
       "fareBasis": "one_way",
       "coverage": "all_required_access",
       "sourceUrls": [
-        "https://atsutajingu.or.jp/en/vis/",
+        "https://www.nagoya-info.jp/en/spot/detail/11/",
         "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/TransferSearch?defaultCondition=0&dnvName=神宮前&start=00004372&orvName=名鉄名古屋&goal=00004438"
       ],
-      "basis": "Canonical arrival is Nagoya Station; Meitetsu Nagoya → Jingumae is ¥250 ordinary adult one-way, and Atsuta Shrine's official access page places the shrine three minutes on foot from Jingumae Station.",
+      "basis": "Canonical arrival is Nagoya Station. Meitetsu Nagoya to Jingumae is ¥250 ordinary adult one-way. Visit Nagoya identifies Jingu-Mae as an access station.",
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
     },
@@ -3146,7 +3146,8 @@
         "shikemichi"
       ],
       "parentDestinationId": "nagoya-city"
-    }
+    },
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "beppu-city",
@@ -6144,7 +6145,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Dakigaeri Valley as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://akita-fun.jp/spots/14"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -6897,7 +6898,7 @@
       "sourceUrls": [
         "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -8507,7 +8508,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Fukui City as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://fuku-iro.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -8541,7 +8542,8 @@
         "tsuruga-red-brick-warehouse",
         "kehi-jingu-shrine"
       ]
-    }
+    },
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "fukuoka-art-museum",
@@ -14489,7 +14491,7 @@
       "scope": "general_entry",
       "basis": "Official Hiroshima Peace Memorial Museum visitor guide: adult individual admission ¥200. This record is the museum; the surrounding Peace Memorial Park is free and is a separate record (hiroshima-peace-memorial-park).",
       "sourceUrls": ["https://hpmmuseum.jp/?lang=eng"],
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -15585,9 +15587,9 @@
         "max": 0
       },
       "scope": "general_entry",
-      "basis": "FREE_ENTRY: Free admission (ledger LEDGER_VERIFIED)",
+      "basis": "FREE_ENTRY: Walking the public streets of Ikebukuro is free. Individual attractions set their own fees.",
       "sourceUrls": ["https://www.kanko-toshima.jp/"],
-      "checkedAt": "2026-08-14"
+      "checkedAt": "2026-12-20"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -15799,7 +15801,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Imperial Palace (Chiyoda) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://sankan.kunaicho.go.jp/english/index.html"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -18754,7 +18756,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Kakunodate Samurai District as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://akita-fun.jp/spots/4"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -19087,7 +19089,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Kanayama Shrine; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
       "sourceUrls": ["https://www.kanagawa-kankou.or.jp/spot/1234"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -24196,7 +24198,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Kouri Island & Heart Rock as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://www.nakijinson.jp/spot.php?id=13&ct=1"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -26043,7 +26045,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Lake Hamanako as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://hamamatsu-daisuki.net/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -26064,7 +26066,8 @@
         "hamamatsu-museum-of-musical-instruments",
         "hamamatsu-city"
       ]
-    }
+    },
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "lake-sagami",
@@ -26363,7 +26366,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Lake Towada as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://towadako.or.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -30139,7 +30142,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Mount Aso Active Caldera as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://www.aso-volcano.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -30480,7 +30483,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Mount Inasa (Nagasaki Night View) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://inasayama.info/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -30954,7 +30957,7 @@
       "sourceUrls": [
         "https://www.city.sakai.lg.jp/kanko/rekishi/sei/index.html"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -31713,7 +31716,7 @@
       "scope": "open_area",
       "basis": "Narai-juku: preserved historic street free to walk (official site)",
       "sourceUrls": ["https://www.naraijuku.com/"],
-      "checkedAt": "2026-08-28"
+      "checkedAt": "2026-12-20"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -31729,7 +31732,8 @@
     "businessHours": "Open access (historic town); individual facilities have their own hours",
     "relationships": {
       "gatewayHubId": "matsumoto-city"
-    }
+    },
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "nagano-suwa",
@@ -35376,7 +35380,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Ninna-ji; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
       "sourceUrls": ["https://ninnaji.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -35706,7 +35710,7 @@
       "scope": "open_area",
       "basis": "Noto Peninsula: public coastline free to visit (Noto tourism official)",
       "sourceUrls": ["https://www.notohantou.com/"],
-      "checkedAt": "2026-08-28"
+      "checkedAt": "2026-12-20"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -35908,7 +35912,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Nunobiki Falls as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": ["https://www.feel-kobe.jp/facilities/0000000093/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -36230,7 +36234,7 @@
       "scope": "open_area",
       "basis": "Nyuto onsen village: free to walk; each ryokan bath has onsen fee (pass ~¥600/day)",
       "sourceUrls": ["https://tazawako-kakunodate.com/spots/6225/"],
-      "checkedAt": "2026-08-28"
+      "checkedAt": "2026-12-20"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -36796,7 +36800,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Ogasawara Islands as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://www.visitogasawara.com/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -37008,7 +37012,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Oirase Mountain Stream & Gorge as an open area, aggregate, temple/monument, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": ["https://www.eco-oirase.com/ja"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -37114,7 +37118,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Okama Crater Lake as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": ["https://feel-the-zao.jp/tour/tour-660/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -39890,7 +39894,7 @@
       "rainFriendly": 5,
       "walkingIntensity": 8
     },
-    "openingHours": "08:30–18:00",
+    "openingHours": "Oura Church: 08:30–18:00 Mar–Oct, 08:30–17:30 Nov–Feb. Last entry 30 minutes before closing.",
     "relationships": {
       "parentDestinationId": "nagasaki-city"
     },
@@ -44892,7 +44896,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Shinsekai as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://shinsekaiofficial.com/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -46558,7 +46562,7 @@
       "sourceUrls": [
         "https://www.sapporo.travel/en/night-view-guide/spot/susukino/"
       ],
-      "checkedAt": "2026-08-28"
+      "checkedAt": "2026-12-20"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -47518,7 +47522,7 @@
       "sourceUrls": [
         "https://www.inacity.jp/kankojoho/sakura_meisho/takatojoshi_sakura/index.html"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -47535,7 +47539,8 @@
     "businessHours": "Open access",
     "relationships": {
       "gatewayHubId": "matsumoto-city"
-    }
+    },
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "takayama-city",
@@ -47863,7 +47868,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Tsutsujigasaki Castle (Takeda Shrine) as an open area, aggregate, temple/monument, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": ["https://www.takedajinja.or.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -47880,7 +47885,8 @@
     "businessHours": "06:00 - 17:00 (Grounds open 24 hours)",
     "relationships": {
       "parentDestinationId": "kofu-city"
-    }
+    },
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "tama-zoological-park",
@@ -52769,7 +52775,7 @@
       "scope": "open_area",
       "basis": "Official Ueda Castle Park information identifies the record as a public castle park with separate museum/seasonal products; no single required admission applies to the park identity.",
       "sourceUrls": ["https://www.city.ueda.nagano.jp/site/uedajo/"],
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12,
       "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."
     },
@@ -52785,7 +52791,8 @@
       "walkingIntensity": 5
     },
     "businessHours": "09:00 - 17:00 (Last admission 16:30)",
-    "relationships": {}
+    "relationships": {},
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "ueno-park",
@@ -53752,7 +53759,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Utsunomiya & Oya as an open area, aggregate, temple/monument, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
       "sourceUrls": ["https://oya-stone-city.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -54516,7 +54523,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Shosenkyo Gorge as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://www.shosenkyo-kankoukyokai.com/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -54533,7 +54540,8 @@
     "businessHours": "Open access",
     "relationships": {
       "parentDestinationId": "kofu-city"
-    }
+    },
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "yamashita-park-yokohama",
@@ -56650,7 +56658,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Zushi & Yokosuka as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://www.zushitrip.com/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -63473,7 +63481,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity is the open worship grounds of Uji Tea Culture Center & Ujigami Shrine; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
       "sourceUrls": ["https://www.ujikamijinja.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -64035,7 +64043,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Izushi Historic Castle Town as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://daytrip-izushi.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -64958,7 +64966,7 @@
       "scope": "open_area",
       "basis": "Okage Yokocho: free to stroll (official site); food/souvenirs per stall",
       "sourceUrls": ["https://okageyokocho.com/"],
-      "checkedAt": "2026-08-28"
+      "checkedAt": "2026-12-20"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -71735,7 +71743,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Mojiko Retro District as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://www.mojiko.info/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -73231,11 +73239,11 @@
     "categories": ["Sightseeing", "Leisure"],
     "tags": ["Cruise", "Naval", "Port", "Sasebo City"],
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sasebo-Harbor_Yumiharidake_20171201.jpg",
-    "description": "A 50-minute harbour cruise departing from Sasebo Port offering close-up views of Japan Maritime Self-Defense Force vessels and US Navy ships docked at the Sasebo Naval Base. Narration describes the history and role of the joint naval facilities. A rare opportunity to see active warships at close range.",
+    "description": "A one-hour harbour cruise departing from Sasebo Port offering close-up views of Japan Maritime Self-Defense Force vessels and US Navy ships docked at the Sasebo Naval Base. Narration describes the history and role of the joint naval facilities. A rare opportunity to see active warships at close range.",
     "highlights": [
       "Close-up views of active naval warships",
       "Guided narration on the port's naval history",
-      "50-minute cruise through the working harbour"
+      "one-hour cruise through the working harbour"
     ],
     "coordinates": {
       "lat": 33.165,
@@ -73314,7 +73322,7 @@
       "rainFriendly": 5,
       "walkingIntensity": 5
     },
-    "openingHours": "Cruises depart daily 10:00–16:00 (approximately hourly). Closed during bad weather and certain base events.",
+    "openingHours": "One departure at 11:30 on Saturdays, Sundays and public holidays. Suspended Dec 26, 2026–Feb 28, 2027.",
     "relationships": {
       "parentDestinationId": "sasebo-city"
     },
@@ -75150,9 +75158,11 @@
         "max": 500
       },
       "scope": "general_entry",
-      "basis": "Official Takamatsu tourism organization listing lists adult Ritsurin Garden admission at ¥500; discounts and optional experiences excluded.",
-      "sourceUrls": ["https://www.my-kagawa.jp/ritsuringarden/"],
-      "checkedAt": "2026-08-28",
+      "basis": "Kagawa Tourism Association lists ordinary adult garden admission at ¥500.",
+      "sourceUrls": [
+        "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -75376,7 +75386,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Yashima as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://www.my-kagawa.jp/feature/yashima/top"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -86211,7 +86221,7 @@
       "scope": "open_area",
       "basis": "Castle town itself free; castle keep ¥600 optional component.",
       "sourceUrls": ["https://kaminoyama-castle.info/"],
-      "checkedAt": "2026-08-14"
+      "checkedAt": "2026-12-20"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -87753,7 +87763,7 @@
       "sourceUrls": [
         "https://travel-matsumae.jp/spot/%E6%9D%BE%E5%89%8D%E5%9F%8E/"
       ],
-      "checkedAt": "2026-08-14"
+      "checkedAt": "2026-12-20"
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -89754,7 +89764,7 @@
       "scope": "open_area",
       "basis": "Official Ichijodani site information distinguishes free castle ruins from the separately paid reconstructed town/museum products.",
       "sourceUrls": ["https://ichijo-dani.com/"],
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12,
       "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."
     },
@@ -90075,7 +90085,7 @@
       "scope": "open_area",
       "basis": "Official Shizuoka City information identifies Sunpu Park as free; the East Gate/seasonal structures are separate products, not a single park admission.",
       "sourceUrls": ["https://sumpu-castlepark.com/"],
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12,
       "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."
     },
@@ -103307,7 +103317,7 @@
       "scope": "open_area",
       "basis": "Official fruit-park operator page identifies a free-entry park with separate seasonal fruit picking and illumination/activities; there is no single required admission.",
       "sourceUrls": ["https://fuefukigawafp.co.jp/"],
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12,
       "optionalPaidNote": "Optional paid museum, tower, gate, turret, residence, exhibition, activity, or seasonal facility is excluded from the free/open-area canonical admission fact."
     },
@@ -103601,16 +103611,19 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
+      "state": "verified_paid",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 1100,
+        "max": 1100
       },
-      "scope": "open_area",
-      "basis": "The catalogue identity represents Hida Great Limestone Cave as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.syonyudo.com/"],
-      "checkedAt": "2026-08-28",
+      "scope": "general_entry",
+      "basis": "Operator lists standard adult entry at ¥1,100 (high school age and above), excluding optional activities.",
+      "sourceUrls": [
+        "https://www.syonyudo.com/%E5%85%A5%E5%A0%B4%E6%96%99%E9%87%91/"
+      ],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -103803,16 +103816,17 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
+      "state": "verified_paid",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 1100,
+        "max": 1100
       },
-      "scope": "open_area",
-      "basis": "The catalogue identity represents Kyusendo Cave as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://kyusendo.jp/"],
-      "checkedAt": "2026-08-28",
+      "scope": "general_entry",
+      "basis": "Operator lists standard adult entry at ¥1,100 (high school age and above), excluding optional activities.",
+      "sourceUrls": ["https://kyusendo.jp/play/course"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -105199,7 +105213,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Taketomi Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://taketomijima.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -105313,7 +105327,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Shodoshima Island as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://shodoshima.or.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -106067,7 +106081,7 @@
       "scope": "open_area",
       "basis": "The catalogue identity represents Saigoku Kannon Pilgrimage (33 Temples) as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
       "sourceUrls": ["https://saikoku33.gr.jp/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -116678,8 +116692,8 @@
       },
       "scope": "general_entry",
       "basis": "Official Onioshidashi Park fee page: adult (junior high+) admission ¥700.",
-      "sourceUrls": ["https://www.princehotels.co.jp/amuse/onioshidashi/"],
-      "checkedAt": "2026-12-13",
+      "sourceUrls": ["https://www.princehotels.co.jp/nippon/article/103.html"],
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -118387,7 +118401,7 @@
       "scope": "open_area",
       "basis": "Official Shibukawa tourism source covers the public stone-step street; nearby baths, ropeway, and other activities are separate products, with no mandatory street admission identified.",
       "sourceUrls": ["https://www.ikaho-kankou.com/"],
-      "checkedAt": "2026-09-09",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -118486,7 +118500,7 @@
       "scope": "open_area",
       "basis": "Official Tomioka tourism source describes the public mountain and hiking trails; visitor-centre, shrine, and bathing facilities are separate products, with no mandatory mountain admission identified.",
       "sourceUrls": ["https://mt-myogi.net/"],
-      "checkedAt": "2026-09-09",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -118585,7 +118599,7 @@
       },
       "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
       "sourceUrls": ["https://myougi.or.jp/"],
-      "checkedAt": "2026-08-31",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -119676,8 +119690,9 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "low",
-    "businessHours": "Public bathhouse open daily (hours vary by bath); see official site",
-    "relationships": {}
+    "businessHours": "Bath hours and closing days vary by facility.",
+    "relationships": {},
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "ureshino-onsen",
@@ -119769,8 +119784,9 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "low",
-    "businessHours": "Public bathhouse open daily; hours vary by facility",
-    "relationships": {}
+    "businessHours": "Bath hours and closing days vary by facility.",
+    "relationships": {},
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "misasa-onsen",
@@ -119862,7 +119878,7 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "businessHours": "Public bathhouse open daily; hours vary by facility",
+    "businessHours": "Bath hours and closing days vary by facility.",
     "relationships": {
       "nearbyDestinationIds": [
         "kurayoshi",
@@ -119871,7 +119887,8 @@
         "daisen-ji-temple-approach",
         "daisen-oki"
       ]
-    }
+    },
+    "editorialLifecycle": "legacy"
   },
   {
     "id": "kurayoshi",
@@ -156757,7 +156774,7 @@
       },
       "scope": "open_area",
       "basis": "Highway parking area with free entry and free parking; Tokyo Bay Aqua-Line toll applies to access by vehicle and shops/dining are charged separately.",
-      "sourceUrls": ["https://www.umihotaru.com/"],
+      "sourceUrls": ["https://www.umihotaru.com/guide/"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -157081,7 +157098,7 @@
       },
       "scope": "open_area",
       "basis": "Public seaside park with free entry; optional paid facilities include clam digging, BBQ area, tennis courts, baseball field, and Environmental Learning Museum.",
-      "sourceUrls": ["https://www.sambanze.jp/"],
+      "sourceUrls": ["https://www.sambanze.jp/information/info_park.html"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -158396,8 +158413,8 @@
         "kind": "not_applicable"
       },
       "scope": "venue",
-      "basis": "Multi-purpose stadium where entry depends on matches and events; guided stadium tours are ¥500 adult / ¥100 elementary–junior high / preschool free by prior arrangement.",
-      "sourceUrls": ["https://www.toyota-stadium.co.jp/"],
+      "basis": "Entry depends on the match or event. Guided stadium tours require separate payment and fees vary by course.",
+      "sourceUrls": ["https://www.toyota-stadium.co.jp/visit/"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -159162,7 +159179,7 @@
       },
       "scope": "open_area",
       "basis": "Public coastal sand dunes with free access and free adjacent park parking.",
-      "sourceUrls": ["https://www.nakatajima-sakyu.org/"],
+      "sourceUrls": ["https://www.nakatajima-sakyu.org/nakatajima-sakyu/"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -159270,7 +159287,7 @@
       },
       "scope": "open_area",
       "basis": "Open hot spring resort district with no single admission ticket; day-use baths, accommodations, dining, and nearby attractions are priced individually.",
-      "sourceUrls": ["https://www.kanzanji.gr.jp/"],
+      "sourceUrls": ["https://www.kanzanji.gr.jp/onsen"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
@@ -162044,7 +162061,8 @@
       "provenance": "verified_source",
       "reasonCode": "temporarily_closed",
       "cost": {
-        "kind": "unavailable"
+        "kind": "unavailable",
+        "reason": "temporarily_closed"
       },
       "scope": "general_entry",
       "basis": "Full museum building (including cafe) temporarily closed Apr 1, 2026–late Dec 2027 (scheduled) for major renovation. Normal permanent collection (Kunitomi Keizo Collection Room) fee was ¥210 adult (under 18 free); special exhibitions vary by exhibition.",
@@ -162156,7 +162174,7 @@
       "provenance": "verified_source",
       "reasonCode": "price_variable_by_date",
       "cost": {
-        "kind": "variable",
+        "kind": "bounded",
         "min": 4200,
         "max": 4600
       },
@@ -165124,17 +165142,15 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "verified_paid",
+      "state": "not_applicable",
       "provenance": "verified_source",
       "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "bounded",
-        "min": 1200,
-        "max": 1200
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Paid factory-tour area: Adult (HS+) ¥1,200, Child (ages 4–JHS) ¥600, ages 3 and under free (¥200 discount for disability-handbook holders and 1 companion). Free areas (rose garden, shops, cafes) require no ticket; sweets workshops are charged separately.",
-      "sourceUrls": ["https://www.shiroikoibitopark.jp/"],
+      "scope": "open_area",
+      "basis": "The rose garden and shopping areas require no ticket. The factory tour and workshops are optional paid activities.",
+      "sourceUrls": ["https://www.shiroikoibitopark.jp/facility/counter.html"],
       "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },

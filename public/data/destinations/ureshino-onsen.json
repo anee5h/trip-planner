@@ -59,10 +59,10 @@
   "reservation": "Baths are walk-in",
   "parking": "Free lots near public bathhouses",
   "officialWebsite": "https://spa-u.net/",
-  "businessHours": "Public bathhouse open daily; hours vary by facility",
+  "businessHours": "Bath hours and closing days vary by facility.",
   "openingHoursMetadata": {
-    "sourceUrl": "https://spa-u.net/",
-    "verifiedAt": "2026-09-05"
+    "sourceUrl": "https://spa-u.net/facility/2017/05/kisenkan.php",
+    "verifiedAt": "2026-12-20"
   },
   "description": "Smooth 'beauty bath' town famous for its silky sodium water and the hand-finished Ureshino tea noodles.",
   "notes": "Ureshino is a designated national health resort; try the hot-spring tofu-noodle 'hiyamugi' and the local green tea while the water works its magic.",
@@ -109,5 +109,36 @@
     "kind": "unavailable",
     "reason": "other",
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
-  }
+  },
+  "editorial": {
+    "lifecycle": "legacy",
+    "sources": [
+      {
+        "type": "tourism_board",
+        "url": "https://spa-u.net/facility/2017/05/kisenkan.php",
+        "title": "Ureshino Onsen — openingHours",
+        "accessedAt": "2026-12-20"
+      }
+    ],
+    "checkedAt": "2026-12-20",
+    "fieldSources": {
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://spa-u.net/facility/2017/05/kisenkan.php",
+          "title": "Ureshino Onsen — openingHours",
+          "accessedAt": "2026-12-20"
+        }
+      ],
+      "recommendedVisitHours": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "duration-model-v1; kind band 'onsen'",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
+  },
+  "openingHoursJa": "入浴時間や休業日は施設によって異なります。"
 }

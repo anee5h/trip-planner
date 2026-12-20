@@ -115,6 +115,12 @@
         "type": "government",
         "url": "https://whc.unesco.org/en/list/775",
         "title": "UNESCO WHC – Hiroshima Peace Memorial (Genbaku Dome)"
+      },
+      {
+        "type": "official",
+        "url": "https://hpmmuseum.jp/?lang=eng",
+        "title": "Hiroshima Peace Memorial Museum — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "reviewedAt": "2026-08-10",
@@ -161,6 +167,14 @@
           "url": "catalogue-model://kai-89",
           "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://hpmmuseum.jp/?lang=eng",
+          "title": "Hiroshima Peace Memorial Museum — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     }
@@ -214,7 +228,7 @@
     "scope": "general_entry",
     "basis": "Official Hiroshima Peace Memorial Museum visitor guide: adult individual admission ¥200. This record is the museum; the surrounding Peace Memorial Park is free and is a separate record (hiroshima-peace-memorial-park).",
     "sourceUrls": ["https://hpmmuseum.jp/?lang=eng"],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

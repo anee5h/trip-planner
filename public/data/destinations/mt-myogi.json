@@ -60,7 +60,7 @@
     "scope": "open_area",
     "basis": "Official Tomioka tourism source describes the public mountain and hiking trails; visitor-centre, shrine, and bathing facilities are separate products, with no mandatory mountain admission identified.",
     "sourceUrls": ["https://mt-myogi.net/"],
-    "checkedAt": "2026-09-09",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},
@@ -101,16 +101,16 @@
     "lifecycle": "approved",
     "sources": [
       {
-        "type": "official",
-        "url": "https://mt-myogi.net/",
-        "title": "Tomioka Tourism Association",
-        "accessedAt": "2026-12-20"
-      },
-      {
         "type": "calculated",
         "url": "https://www.openstreetmap.org/search?query=妙義山%20群馬",
         "title": "OpenStreetMap feature used as a map anchor; not a route-time claim",
         "accessedAt": "2026-08-31"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-myogi.net/",
+        "title": "Mount Myogi — admission",
+        "accessedAt": "2026-12-20"
       }
     ],
     "fieldSources": {
@@ -176,6 +176,14 @@
           "url": "catalogue-model://kai-89",
           "title": "duration-model-v1; kind band 'mountain'",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://mt-myogi.net/",
+          "title": "Mount Myogi — admission",
+          "accessedAt": "2026-12-20"
         }
       ]
     },

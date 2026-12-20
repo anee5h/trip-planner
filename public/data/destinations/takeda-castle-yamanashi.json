@@ -126,12 +126,58 @@
     "scope": "open_area",
     "basis": "The catalogue identity represents Tsutsujigasaki Castle (Takeda Shrine) as an open area, aggregate, temple/monument, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
     "sourceUrls": ["https://www.takedajinja.or.jp/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
+  },
+  "editorial": {
+    "lifecycle": "legacy",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.takedajinja.or.jp/",
+        "title": "Tsutsujigasaki Castle (Takeda Shrine) — admission",
+        "accessedAt": "2026-12-20"
+      }
+    ],
+    "checkedAt": "2026-12-20",
+    "fieldSources": {
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.takedajinja.or.jp/",
+          "title": "Tsutsujigasaki Castle (Takeda Shrine) — admission",
+          "accessedAt": "2026-12-20"
+        }
+      ],
+      "season": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
+          "accessedAt": "2026-08-14"
+        }
+      ],
+      "bestMonths": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
+          "accessedAt": "2026-08-14"
+        }
+      ],
+      "comfort": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "comfort-model-v1; derived from indoorPercent=70, kind='', walkingMin=70",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
   }
 }
