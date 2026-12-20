@@ -82,9 +82,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "government",
         "url": "https://www.city.asago.hyogo.jp/site/takeda/",
-        "title": "Takeda Castle Ruins (link reachable; content not verified)",
+        "title": "Takeda Castle Ruins — www.city.asago.hyogo.jp (link reachable; content not verified)",
         "accessedAt": "2026-12-20"
       }
     ],

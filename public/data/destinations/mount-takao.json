@@ -97,9 +97,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "official",
         "url": "https://www.hkc.or.jp/en/",
-        "title": "Hachioji City official visitor guide (link reachable; content not verified)",
+        "title": "Mount Takao — www.hkc.or.jp (link reachable; content not verified)",
         "accessedAt": "2026-12-20"
       }
     ],

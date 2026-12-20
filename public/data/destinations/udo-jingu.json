@@ -111,9 +111,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.kankou-nichinan.jp/tourisms/209/",
-        "title": "Udo Jingu Official Website (link reachable; content not verified)",
+        "title": "Udo Jingu — www.kankou-nichinan.jp (link reachable; content not verified)",
         "accessedAt": "2026-12-20"
       },
       {

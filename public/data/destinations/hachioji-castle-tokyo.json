@@ -71,9 +71,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "government",
         "url": "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html",
-        "title": "Hachioji Castle Ruins (Mount Castle) official website (link reachable; content not verified)",
+        "title": "Hachioji Castle Ruins (Mount Castle) — www.city.hachioji.tokyo.jp (link reachable; content not verified)",
         "accessedAt": "2026-12-20"
       }
     ],

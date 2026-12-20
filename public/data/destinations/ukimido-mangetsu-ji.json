@@ -31,9 +31,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.biwako-visitors.jp/spot/detail/91/",
-        "title": "Ukimido Mangetsu-ji Floating Temple (link reachable; content not verified)",
+        "title": "Ukimido Mangetsu-ji Floating Temple — www.biwako-visitors.jp (link reachable; content not verified)",
         "accessedAt": "2026-12-20"
       }
     ],

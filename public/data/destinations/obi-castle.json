@@ -112,9 +112,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "official",
+        "type": "tourism_board",
         "url": "https://www.kankou-nichinan.jp/tourisms/375/",
-        "title": "Obi Castle Town Official Website (link reachable; content not verified)",
+        "title": "Obi Castle — www.kankou-nichinan.jp (link reachable; content not verified)",
         "accessedAt": "2026-12-20"
       },
       {

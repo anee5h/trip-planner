@@ -97,9 +97,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "official",
         "url": "https://www.takaosan.or.jp/",
-        "title": "Hachioji City official visitor guide (link reachable; content not verified)",
+        "title": "Takaosan Yakuoin — www.takaosan.or.jp (link reachable; content not verified)",
         "accessedAt": "2026-12-20"
       }
     ],

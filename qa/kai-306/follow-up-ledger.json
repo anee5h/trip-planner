@@ -344345,7 +344345,8 @@
         "manual": [
           "Fetched every replacement URL on 2026-12-20 (HTTP 200).",
           "For each fact evidence swap, read the page text: paid facts need the recorded price, free facts a free/無料 statement, hours every recorded time. Facts that pass keep the new source, record what was found in the field-source title and carry a 2026-12-20 date. A page that only names the place is not treated as evidence; those facts keep the previous source, URL and date.",
-          "Replacement sources on other domains are typed official, government or tourism_board by host."
+          "Replacement sources on other domains are typed official, government or tourism_board by host.",
+          "Yokohama Landmark Tower Sky Garden: the dead notice URL was removed; the /skygarden/ page itself states the temporary closure and 2028-or-later reopening (read 2026-12-21), so the admission basis cites that page and checkedAt is 2026-12-21."
         ]
       },
       "sources": [
@@ -344716,7 +344717,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "9746238cdfb7cc73f24d0aa2c0f25e62be54c6aa34f04190f99476608a138212",
-      "afterCanonicalSha256": "f360819651dbca22122c578eca94318cd09be0e6d63f4f1722965676daad6d00",
+      "afterCanonicalSha256": "06228158863abce05ed7b027c3cc3615f6010fbd6ed4e6808b739353d1f9bdd6",
       "records": [
         {
           "id": "akagi-shrine",
@@ -344878,7 +344879,7 @@
                 {
                   "type": "official",
                   "url": "https://www.ibusuki.or.jp/tourism/view/nagasakibana/",
-                  "title": "Cape Nagasakibana Official Website (link reachable; content not verified)",
+                  "title": "Cape Nagasakibana — www.ibusuki.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -344923,7 +344924,7 @@
                 {
                   "type": "official",
                   "url": "https://www.ibusuki.or.jp/tourism/view/chiringashima/",
-                  "title": "Chiringashima Island Official Website (link reachable; content not verified)",
+                  "title": "Chiringashima Island — www.ibusuki.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -344969,7 +344970,7 @@
                 {
                   "type": "official",
                   "url": "https://www.hieizan.or.jp/",
-                  "title": "Enryaku-ji Mount Hiei Monastery (link reachable; content not verified)",
+                  "title": "Enryaku-ji Mount Hiei Monastery — www.hieizan.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -345095,9 +345096,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "government",
                   "url": "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/005/bunkazaikanrenshisetsu/p005201.html",
-                  "title": "Hachioji Castle Ruins (Mount Castle) official website (link reachable; content not verified)",
+                  "title": "Hachioji Castle Ruins (Mount Castle) — www.city.hachioji.tokyo.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -345130,7 +345131,7 @@
                 {
                   "type": "official",
                   "url": "https://hieizan-way.com/",
-                  "title": "Mount Hiei Driveway & Yumemi Observatory (link reachable; content not verified)",
+                  "title": "Mount Hiei Driveway & Yumemi Observatory — hieizan-way.com (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -345162,7 +345163,7 @@
                 {
                   "type": "official",
                   "url": "https://oidehita.com/",
-                  "title": "Hita City Tourism Information (link reachable; content not verified)",
+                  "title": "Hita City — oidehita.com (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -345207,7 +345208,7 @@
                 {
                   "type": "official",
                   "url": "https://oidehita.com/archives/365",
-                  "title": "Hita Gion Yamahoko Museum Official Website (link reachable; content not verified)",
+                  "title": "Hita Gion Yamahoko Museum — oidehita.com (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -345252,7 +345253,7 @@
                 {
                   "type": "official",
                   "url": "https://www.ibusuki.or.jp/",
-                  "title": "Ibusuki City Tourism Information (link reachable; content not verified)",
+                  "title": "Ibusuki City — www.ibusuki.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -345340,9 +345341,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "government",
                   "url": "https://www.city.imabari.ehime.jp/museum/imabarijo/",
-                  "title": "Imabari Castle official page (link reachable; content not verified)",
+                  "title": "Imabari Castle — www.city.imabari.ehime.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -345483,7 +345484,7 @@
                 {
                   "type": "official",
                   "url": "https://www.himeji-machishin.jp/ryokka/kokoen/en/",
-                  "title": "Koko-en Garden (link reachable; content not verified)",
+                  "title": "Koko-en Garden — www.himeji-machishin.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -345522,7 +345523,7 @@
                 {
                   "type": "government",
                   "url": "https://www.pref.wakayama.lg.jp/prefg/032600/nature/park/koyaryujin.html",
-                  "title": "Koya-Ryujin Quasi-National Park official page (link reachable; content not verified)",
+                  "title": "Koya-Ryujin Quasi-National Park — www.pref.wakayama.lg.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -345681,9 +345682,9 @@
                   "accessedAt": "2026-07-29"
                 },
                 {
-                  "type": "official",
+                  "type": "government",
                   "url": "https://kyoto-gosho.kunaicho.go.jp/en/visit",
-                  "title": "Kyoto Imperial Palace official website (link reachable; content not verified)",
+                  "title": "Kyoto Imperial Palace — kyoto-gosho.kunaicho.go.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -345715,7 +345716,7 @@
                 {
                   "type": "official",
                   "url": "https://www.ibusuki.or.jp/tourism/view/ikedalake/",
-                  "title": "Lake Ikeda Official Website (link reachable; content not verified)",
+                  "title": "Lake Ikeda — www.ibusuki.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -345772,7 +345773,7 @@
                 {
                   "type": "official",
                   "url": "https://oidehita.com/archives/29493",
-                  "title": "Mameda Historic District Official Website (link reachable; content not verified)",
+                  "title": "Mameda Historic District — oidehita.com (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -345824,7 +345825,7 @@
                 {
                   "type": "government",
                   "url": "https://www.kankyo1.metro.tokyo.lg.jp/naturepark/know/park/introduction/toritu/meiji/index.html",
-                  "title": "Meiji no Mori Takao Quasi-National Park official page (link reachable; content not verified)",
+                  "title": "Meiji no Mori Takao Quasi-National Park — www.kankyo1.metro.tokyo.lg.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -345907,7 +345908,7 @@
                 {
                   "type": "official",
                   "url": "https://www.ibusuki.or.jp/tourism/view/kaimondake/",
-                  "title": "Mount Kaimon Official Website (link reachable; content not verified)",
+                  "title": "Mount Kaimon — www.ibusuki.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -345944,9 +345945,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "tourism_board",
+                  "type": "official",
                   "url": "https://www.hkc.or.jp/en/",
-                  "title": "Hachioji City official visitor guide (link reachable; content not verified)",
+                  "title": "Mount Takao — www.hkc.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -345990,9 +345991,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "government",
+                  "type": "tourism_board",
                   "url": "https://www.kankomie.or.jp/special/nationalpark/murou/",
-                  "title": "Muro-Akame-Aoyama Quasi-National Park official page (link reachable; content not verified)",
+                  "title": "Muro-Akame-Aoyama Quasi-National Park — www.kankomie.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -346028,9 +346029,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.kankou-nichinan.jp/",
-                  "title": "Nichinan City Tourism Information (link reachable; content not verified)",
+                  "title": "Nichinan City — www.kankou-nichinan.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -346099,9 +346100,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.kankou-nichinan.jp/tourisms/375/",
-                  "title": "Obi Castle Town Official Website (link reachable; content not verified)",
+                  "title": "Obi Castle — www.kankou-nichinan.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -346191,7 +346192,7 @@
                 {
                   "type": "official",
                   "url": "https://oidehita.com/archives/304",
-                  "title": "Onta Pottery Village Official Website (link reachable; content not verified)",
+                  "title": "Onta Pottery Village — oidehita.com (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -346247,9 +346248,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "government",
                   "url": "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html",
-                  "title": "Sakura Castle Park & Ruins official website (link reachable; content not verified)",
+                  "title": "Sakura Castle Park & Ruins — www.city.sakura.lg.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346279,9 +346280,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://travel.sasebo99.com/en/",
-                  "title": "Sasebo City Tourism Information (link reachable; content not verified)",
+                  "title": "Sasebo City — travel.sasebo99.com (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -346306,7 +346307,7 @@
                 {
                   "type": "official",
                   "url": "https://www.senganen.jp/",
-                  "title": "Sengan-en Garden — openingHours: recorded opening times listed on page; content read 2026-12-20",
+                  "title": "Sengan-en Garden — openingHours: 09:00–17:00 listed on page; content read 2026-12-20",
                   "accessedAt": "2026-12-20"
                 }
               ],
@@ -346518,9 +346519,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "government",
+                  "type": "tourism_board",
                   "url": "https://www.kankomie.or.jp/special/nationalpark/suzuka/",
-                  "title": "Suzuka Quasi-National Park official page (link reachable; content not verified)",
+                  "title": "Suzuka Quasi-National Park — www.kankomie.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -346550,9 +346551,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "tourism_board",
+                  "type": "official",
                   "url": "https://www.takao599museum.jp/",
-                  "title": "Hachioji City official visitor guide (link reachable; content not verified)",
+                  "title": "Takao 599 Museum — www.takao599museum.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346583,9 +346584,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "tourism_board",
+                  "type": "official",
                   "url": "https://www.takaosan.or.jp/",
-                  "title": "Hachioji City official visitor guide (link reachable; content not verified)",
+                  "title": "Takaosan Yakuoin — www.takaosan.or.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346629,9 +346630,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://sightseeing2.takatori.info/takatorijyou-d/",
-                  "title": "Takatori Castle official page (link reachable; content not verified)",
+                  "title": "Takatori Castle — sightseeing2.takatori.info (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -346668,9 +346669,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "government",
                   "url": "https://www.city.asago.hyogo.jp/site/takeda/",
-                  "title": "Takeda Castle Ruins (link reachable; content not verified)",
+                  "title": "Takeda Castle Ruins — www.city.asago.hyogo.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346694,9 +346695,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "tourism_board",
+                  "type": "government",
                   "url": "https://www.ffpri.go.jp/tmk/en/",
-                  "title": "Hachioji City official visitor guide (link reachable; content not verified)",
+                  "title": "Tama Forest Science Garden — www.ffpri.go.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -346991,9 +346992,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.kankou-nichinan.jp/tourisms/209/",
-                  "title": "Udo Jingu Official Website (link reachable; content not verified)",
+                  "title": "Udo Jingu — www.kankou-nichinan.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -347037,9 +347038,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "tourism_board",
                   "url": "https://www.biwako-visitors.jp/spot/detail/91/",
-                  "title": "Ukimido Mangetsu-ji Floating Temple (link reachable; content not verified)",
+                  "title": "Ukimido Mangetsu-ji Floating Temple — www.biwako-visitors.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 }
               ]
@@ -347121,9 +347122,9 @@
               "afterPresent": true,
               "after": [
                 {
-                  "type": "official",
+                  "type": "government",
                   "url": "https://www.city.motosu.lg.jp/0000000256.html",
-                  "title": "Motosu City official page: Neodani Usuzumi-zakura (link reachable; content not verified)",
+                  "title": "Usuzumi-zakura (Neodani Usuzumi Cherry) — www.city.motosu.lg.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {
@@ -347185,6 +347186,13 @@
           "id": "yokohama-landmark-tower-sky-garden",
           "changes": [
             {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The current official Sky Garden notice states that the 69th-floor observation deck is temporarily closed because of the Landmark Tower large-scale repair work and that reopening is planned for 2028 or later, with details still undecided. The official facility and guide/PDF paths were checked, but no currently sellable ordinary adult admission product exists; pre-closure prices are historical and are not restored. Paid, free, and variable states are inappropriate while the canonical observation deck is closed and no reopening price is defined; N/A is inappropriate because this is a defined admission attraction, not an open area or hub. Hidden from recommendations (recommendationEligible: false) while closed.",
+              "afterPresent": true,
+              "after": "The official Sky Garden page (yokohama-landmark.jp/skygarden/) states that the 69th-floor observation deck is temporarily closed because of the Landmark Tower large-scale repair work and that reopening is planned for 2028 or later, with details still undecided. The official facility and guide/PDF paths were checked, but no currently sellable ordinary adult admission product exists; pre-closure prices are historical and are not restored. Paid, free, and variable states are inappropriate while the canonical observation deck is closed and no reopening price is defined; N/A is inappropriate because this is a defined admission attraction, not an open area or hub. Hidden from recommendations (recommendationEligible: false) while closed."
+            },
+            {
               "path": ["admission", "sourceUrls"],
               "beforePresent": true,
               "before": [
@@ -347193,6 +347201,13 @@
               ],
               "afterPresent": true,
               "after": ["https://yokohama-landmark.jp/skygarden/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-21"
             }
           ]
         },
@@ -347228,7 +347243,7 @@
                 {
                   "type": "government",
                   "url": "https://www.pref.miyagi.jp/soshiki/sizenhogo/kouen-top.html",
-                  "title": "Zao Quasi-National Park official page (link reachable; content not verified)",
+                  "title": "Zao Quasi-National Park — www.pref.miyagi.jp (link reachable; content not verified)",
                   "accessedAt": "2026-12-20"
                 },
                 {

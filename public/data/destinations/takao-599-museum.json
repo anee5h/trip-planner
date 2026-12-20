@@ -116,9 +116,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "official",
         "url": "https://www.takao599museum.jp/",
-        "title": "Hachioji City official visitor guide (link reachable; content not verified)",
+        "title": "Takao 599 Museum — www.takao599museum.jp (link reachable; content not verified)",
         "accessedAt": "2026-12-20"
       }
     ],

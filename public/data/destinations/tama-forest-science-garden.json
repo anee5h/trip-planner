@@ -97,9 +97,9 @@
     "lifecycle": "published",
     "sources": [
       {
-        "type": "tourism_board",
+        "type": "government",
         "url": "https://www.ffpri.go.jp/tmk/en/",
-        "title": "Hachioji City official visitor guide (link reachable; content not verified)",
+        "title": "Tama Forest Science Garden — www.ffpri.go.jp (link reachable; content not verified)",
         "accessedAt": "2026-12-20"
       }
     ],
