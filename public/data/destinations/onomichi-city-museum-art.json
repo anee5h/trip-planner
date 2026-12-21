@@ -187,13 +187,13 @@
       "from": 310
     },
     "scope": "general_entry",
-    "basis": "Official Onomichi City Museum of Art ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310 and student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, and the museum has no permanent display, so adult admission starts at ¥310 and the upper bound is exhibition-dependent. The current collection exhibition (November 28, 2026–January 11, 2027) is ¥310 adult. Disability-certificate holders, visitors aged 70 and over with proof, and some school groups receive free admission; special exhibition fees change, so this fact is reviewed monthly and visitors should check the current exhibition page.",
+    "basis": "Official Onomichi City Museum of Art ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310 and student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, and the museum has no permanent display, so adult admission starts at ¥310 and the upper bound is exhibition-dependent. The current collection exhibition (November 28, 2026–January 11, 2027) is ¥310 adult. Disability-certificate holders, visitors aged 70 and over with proof, and some school groups receive free admission; special exhibition fees change, so this fact is reviewed monthly and visitors should check the current exhibition page. Re-verified 2026-12-20 on the official ticket page: planned exhibitions adult ¥310, special exhibitions priced per exhibition; no upper bound is published.",
     "sourceUrls": [
       "https://www.onomichi-museum.jp/guide/ticket.html",
       "https://www.onomichi-museum.jp/exhibition/now.html",
       "https://www.onomichi-museum.jp/guide/info.html"
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 1
   },
   "localTransport": {

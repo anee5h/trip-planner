@@ -13818,3 +13818,32 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### raikyuji-temple
 
 - Changed paths: `openingHoursMetadata`.
+
+## 74. KAI-576 (10/N) — Re-verify open-ended variable admission prices
+
+- Date: 2026-12-20.
+- Reason: Re-verify the four variable_price admission records with open_ended costs against their official pages on 2026-12-20 and refresh checkedAt; all four still lack a published upper bound.
+- Related PR: KAI-576 (10/N) (Local work).
+- Canonical SHA-256: `c7e4d4240814` → `6c250a8eff42`.
+- Revert: no.
+
+- Source (2026-12-20): [https://mishima-skywalk.jp/guide/](https://mishima-skywalk.jp/guide/).
+- Source (2026-12-20): [https://www.kobeherb.com/infomation/hours_fare/](https://www.kobeherb.com/infomation/hours_fare/).
+- Source (2026-12-20): [https://www.makino.or.jp/multilingual/?lang=en](https://www.makino.or.jp/multilingual/?lang=en).
+- Source (2026-12-20): [https://www.onomichi-museum.jp/guide/ticket.html](https://www.onomichi-museum.jp/guide/ticket.html).
+
+### makino-botanical-garden
+
+- Changed paths: `admission.basis`, `admission.checkedAt`.
+
+### mishima-skywalk
+
+- Changed paths: `admission.basis`, `admission.checkedAt`.
+
+### nunobiki-herb-gardens
+
+- Changed paths: `admission.basis`, `admission.checkedAt`.
+
+### onomichi-city-museum-art
+
+- Changed paths: `admission.basis`, `admission.checkedAt`.
