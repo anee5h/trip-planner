@@ -13799,3 +13799,22 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### ukimido-mangetsu-ji
 
 - Changed paths: `openingHoursMetadata`.
+
+## 73. KAI-576 (9/N) — Add verified opening-hours metadata (batch 2/2)
+
+- Date: 2026-12-20.
+- Reason: Add openingHoursMetadata (sourceUrl + verifiedAt 2026-12-20) to 2 non-hub records whose existing opening hours exactly match the official page.
+- Related PR: KAI-576 (9/N) (Local work).
+- Canonical SHA-256: `a0b2f2560c82` → `c7e4d4240814`.
+- Revert: no.
+
+- Source (2026-12-20): [https://daisho-in.com/](https://daisho-in.com/).
+- Source (2026-12-20): [https://raikyuji.com/](https://raikyuji.com/).
+
+### daisho-in
+
+- Changed paths: `openingHoursMetadata`.
+
+### raikyuji-temple
+
+- Changed paths: `openingHoursMetadata`.

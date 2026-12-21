@@ -211,5 +211,9 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Raiky%C5%AB-ji",
   "wikipediaPageId": 22379058,
-  "wikidataId": "Q2385052"
+  "wikidataId": "Q2385052",
+  "openingHoursMetadata": {
+    "sourceUrl": "https://raikyuji.com/",
+    "verifiedAt": "2026-12-20"
+  }
 }
