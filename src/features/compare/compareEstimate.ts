@@ -30,6 +30,7 @@ export function resolveCompareEstimate(
         ? tripContext.budget.preset
         : undefined;
     const resolved = resolveExploreBudgetEstimate(destination, {
+      includeModelledMeals: false,
       originCoords: tripContext.origin?.coordinates,
       originZoneId: tripContext.origin?.transportZoneId,
       carMode: tripContext.carMode,
@@ -40,7 +41,7 @@ export function resolveCompareEstimate(
       filterModesByDuration: false,
       // A finite cap remains context for affordability; it must not filter
       // away the user's explicitly selected mode before it is displayed, while
-      // still pricing meals and lodging with the active preset tier.
+      // still pricing lodging with the active preset tier.
       filterModesByBudget: false,
       visitDate,
       ferryTemporal,
@@ -50,6 +51,7 @@ export function resolveCompareEstimate(
     if (resolved) return resolved.estimate;
 
     return calculateTripEstimateForVisit({
+      includeModelledMeals: false,
       dest: destination,
       duration: tripContext.duration,
       partySize: tripContext.partySize,
@@ -63,6 +65,7 @@ export function resolveCompareEstimate(
   }
 
   return calculateTripEstimateForVisit({
+    includeModelledMeals: false,
     dest: destination,
     duration: "fullDay",
     includeOriginTravel: false,

@@ -29,6 +29,7 @@ export interface ExploreBudgetContext {
   childCount?: number;
   admissionSelection?: AdmissionPriceSelection;
   budgetTier?: BudgetTier;
+  includeModelledMeals?: boolean;
   ferryTemporal?: FerryTemporalContext;
 }
 
@@ -91,6 +92,7 @@ function evaluateForMode(
     childCount: context.childCount,
     admissionSelection: context.admissionSelection,
     budgetTier: context.budgetTier,
+    includeModelledMeals: context.includeModelledMeals,
     ferryTemporal: context.ferryTemporal,
     includeOriginTravel: Boolean(context.originCoords),
   });
