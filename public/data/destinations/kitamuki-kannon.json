@@ -218,5 +218,10 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.bessho-spa.jp/sight/temple.html"
-  }
+  },
+  "wikipediaTitle": "北向観音",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%90%91%E8%A6%B3%E9%9F%B3",
+  "wikipediaPageId": 79027,
+  "wikidataId": "Q11401298"
 }
