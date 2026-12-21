@@ -231,6 +231,8 @@ export function DestinationDetailPlanTrip({
 
 interface DestinationDetailBeforeYouGoProps {
   originLabel?: string;
+  directionsHref?: string;
+  directionsLabel?: string;
   tripSummary: React.ReactNode;
   locale: AppLocale;
   copy: DetailCopy;
@@ -267,6 +269,8 @@ interface DestinationDetailBeforeYouGoProps {
 
 export function DestinationDetailBeforeYouGo({
   originLabel,
+  directionsHref,
+  directionsLabel,
   tripSummary,
   locale,
   copy,
@@ -303,6 +307,18 @@ export function DestinationDetailBeforeYouGo({
   const [compareRoutes, setCompareRoutes] = useState(false);
   const comparing =
     compareRoutes && availableModes.length > 1 && !sameOriginAnchorDestination;
+  const canOfferDestinationOnlyFallback =
+    !partialLocalJourney && !ferryRouteKnown && !localAccessKnown;
+  const fallbackDirectionsHref =
+    directionsHref ??
+    (canOfferDestinationOnlyFallback &&
+    destination.coordinates &&
+    Number.isFinite(destination.coordinates.lat) &&
+    Number.isFinite(destination.coordinates.lng)
+      ? `https://www.google.com/maps/dir/?api=1&destination=${destination.coordinates.lat},${destination.coordinates.lng}`
+      : undefined);
+  const fallbackDirectionsLabel =
+    directionsLabel ?? t("destination.directions");
   const carSelected =
     selectedTransport === "car" || selectedTransport === "my_car";
   const activeRowMode =
@@ -461,7 +477,7 @@ export function DestinationDetailBeforeYouGo({
                           </div>
                         </div>
                       ) : (
-                        <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
+                        <div className="space-y-1.5 py-2 text-sm text-slate-500 dark:text-slate-300">
                           {partialLocalJourney ? (
                             <>
                               <div className="font-semibold text-slate-700 dark:text-slate-300">
@@ -471,8 +487,20 @@ export function DestinationDetailBeforeYouGo({
                               </div>
                               <div className="text-xs text-slate-500 dark:text-slate-300">
                                 {locale === "ja"
-                                  ? `既知の現地アクセス: ${partialLocalJourney.legs.map((leg) => leg.mode).join("・")}`
-                                  : `Known local access: ${partialLocalJourney.legs.map((leg) => leg.mode).join(" / ")}`}
+                                  ? `既知の現地アクセス: ${partialLocalJourney.legs
+                                      .map((leg) =>
+                                        t(`home.transportModes.${leg.mode}`, {
+                                          defaultValue: leg.mode,
+                                        }),
+                                      )
+                                      .join("・")}`
+                                  : `Known local access: ${partialLocalJourney.legs
+                                      .map((leg) =>
+                                        t(`home.transportModes.${leg.mode}`, {
+                                          defaultValue: leg.mode,
+                                        }),
+                                      )
+                                      .join(" / ")}`}
                               </div>
                             </>
                           ) : ferryRouteKnown ? (
@@ -483,6 +511,19 @@ export function DestinationDetailBeforeYouGo({
                             <span className="text-xs text-slate-500 dark:text-slate-400">
                               {copy.transportUnavailable}
                             </span>
+                          )}
+                          {fallbackDirectionsHref && (
+                            <div>
+                              <a
+                                href={fallbackDirectionsHref}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-testid="no-route-directions-link"
+                                className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:underline dark:text-emerald-400"
+                              >
+                                {fallbackDirectionsLabel}
+                              </a>
+                            </div>
                           )}
                         </div>
                       ))}

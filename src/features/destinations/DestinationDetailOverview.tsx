@@ -28,7 +28,7 @@ interface DestinationDetailOverviewProps {
   glanceOpeningHours: string;
   openingHoursUnverified: boolean;
   directionsHref: string | undefined;
-  directionsLabel: "ルート案内" | "Get directions";
+  directionsLabel: string;
   glanceOfficialWebsite: string | undefined;
   parentDestination: Destination | null;
   wikiFetched: boolean;

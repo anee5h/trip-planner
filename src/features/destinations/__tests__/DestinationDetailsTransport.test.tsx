@@ -42,7 +42,14 @@ function flush(ms: number): Promise<void> {
 }
 
 vi.mock("react-i18next", () => ({
-  useTranslation: () => ({ t: (key: string) => key }),
+  useTranslation: () => ({
+    t: (key: string) =>
+      key === "destination.directions"
+        ? localeState.locale === "ja"
+          ? "ルート案内"
+          : "Get directions"
+        : key,
+  }),
   initReactI18next: { type: "3rdParty", init: vi.fn() },
 }));
 

@@ -713,7 +713,7 @@ export default function DestinationDetails() {
   }, [location.hash, location.pathname, location.search, user]);
 
   const viewedDestinationId = useRef<string | null>(null);
-  const directionsLabel = locale === "ja" ? "ルート案内" : "Get directions";
+  const directionsLabel = t("destination.directions");
 
   useEffect(() => {
     if (!id) return;
@@ -2614,6 +2614,8 @@ export default function DestinationDetails() {
               originLabel={
                 homeStationCoords ? (homeStation ?? undefined) : undefined
               }
+              directionsHref={directionsHref}
+              directionsLabel={directionsLabel}
               tripSummary={
                 <div className="flex min-w-0 flex-col gap-4">
                   {stopSummary}
