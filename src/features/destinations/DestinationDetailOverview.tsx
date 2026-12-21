@@ -59,6 +59,11 @@ export function DestinationDetailOverview({
   isWikiExpanded,
   isWikiLoading,
 }: DestinationDetailOverviewProps) {
+  const fallbackNotes =
+    locale === "en"
+      ? destination.content?.en?.notes || destination.notes
+      : destination.content?.ja?.notes || destination.notesJa;
+
   return (
     <>
       <section
@@ -89,11 +94,9 @@ export function DestinationDetailOverview({
           </div>
 
           {/* Primary Description */}
-          {(localizedDestination?.description ||
-            (locale === "en" ? destination.notes : destination.notesJa)) && (
+          {(localizedDestination?.description || fallbackNotes) && (
             <p className="my-4 max-w-3xl text-base leading-relaxed text-slate-600 dark:text-slate-300">
-              {localizedDestination?.description ||
-                (locale === "en" ? destination.notes : destination.notesJa)}
+              {localizedDestination?.description || fallbackNotes}
             </p>
           )}
         </div>
