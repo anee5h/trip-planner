@@ -110,6 +110,12 @@ export function useTripAllowances(id: string) {
     inputs.local_transport !== undefined ||
     inputs.admission !== undefined ||
     inputs.accommodation !== undefined;
+  const allowancesMin = (mealsRange?.[0] ?? 0) + (otherRange?.[0] ?? 0);
+  const allowancesMax = (mealsRange?.[1] ?? 0) + (otherRange?.[1] ?? 0);
+  const allowanceRange = useMemo<Range>(
+    () => [allowancesMin, allowancesMax],
+    [allowancesMin, allowancesMax],
+  );
   return {
     inputs,
     overrides,
@@ -123,11 +129,8 @@ export function useTripAllowances(id: string) {
       otherRange && (otherRange[0] > 0 || otherRange[1] > 0)
         ? otherRange
         : undefined,
-    allowances: (mealsRange?.[0] ?? 0) + (otherRange?.[0] ?? 0),
-    allowanceRange: [
-      (mealsRange?.[0] ?? 0) + (otherRange?.[0] ?? 0),
-      (mealsRange?.[1] ?? 0) + (otherRange?.[1] ?? 0),
-    ] as Range,
+    allowances: allowancesMin,
+    allowanceRange,
     update: (key: AllowanceKey, value: string) =>
       setState({ ...inputs, [key]: value }),
   };
