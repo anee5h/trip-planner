@@ -1294,6 +1294,7 @@ describe("TripCostBreakdownWidget generated-plan admission semantics", () => {
     const collapsed = renderPlanWidget(plan);
     expect(collapsed).toContain("Partial total");
     expect(collapsed).toContain("Admission unavailable/not included");
+    expect(collapsed).not.toContain("Missing: Admission / Tickets");
     expect(collapsed).not.toContain("origin transport excluded");
     const toggle = Array.from(host!.querySelectorAll("button")).find((btn) =>
       btn.textContent?.includes("breakdown"),
@@ -1574,7 +1575,7 @@ describe("KAI-512 user-controlled meal allowance", () => {
       el.querySelector('[data-testid="meal-split-summary"]')?.textContent,
     ).toContain("Meals Excluded");
     expect(el.textContent).toContain("Known subtotal ¥4,800");
-    expect(el.textContent).toContain("Missing:");
+    expect(el.textContent).toContain("Admission unavailable/not included");
 
     const input = el.querySelector(
       '[data-testid="custom-meals-input"]',
@@ -1591,9 +1592,9 @@ describe("KAI-512 user-controlled meal allowance", () => {
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toBe("¥9,911");
-    expect(el.textContent).not.toContain("Missing:");
+    expect(el.textContent).not.toContain("Admission unavailable/not included");
     setInputValue(tickets, "");
-    expect(el.textContent).toContain("Missing:");
+    expect(el.textContent).toContain("Admission unavailable/not included");
   });
 
   it("keeps per-person generated-plan headline equal to the sum of rounded rows", () => {
