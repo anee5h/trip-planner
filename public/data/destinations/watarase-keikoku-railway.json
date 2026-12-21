@@ -214,5 +214,10 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.watetsu.com/"
-  }
+  },
+  "wikipediaTitle": "わたらせ渓谷鐵道",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%8F%E3%81%9F%E3%82%89%E3%81%9B%E6%B8%93%E8%B0%B7%E9%90%B5%E9%81%93",
+  "wikipediaPageId": 22649,
+  "wikidataId": "Q11281889"
 }

@@ -13696,3 +13696,87 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### shimonoseki-city
 
 - Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 71. KAI-576 (7/N) — Add verified Japanese Wikipedia identities (batch 6/6)
+
+- Date: 2026-12-20.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 15 places whose Japanese name matches a Japanese Wikipedia article title and whose article coordinates are within 25 km of the catalogue coordinates.
+- Related PR: KAI-576 (7/N) (Local work).
+- Canonical SHA-256: `bda800c523d0` → `f109286613bd`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8](https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%82%8F%E3%81%9F%E3%82%89%E3%81%9B%E6%B8%93%E8%B0%B7%E9%90%B5%E9%81%93](https://ja.wikipedia.org/wiki/%E3%82%8F%E3%81%9F%E3%82%89%E3%81%9B%E6%B8%93%E8%B0%B7%E9%90%B5%E9%81%93).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E8%A8%98%E5%BF%B5%E9%A4%A8](https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E8%A8%98%E5%BF%B5%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E5%A4%A7%E7%A4%BE](https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E5%A4%A7%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89](https://ja.wikipedia.org/wiki/%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%93%B2%E5%AD%A6%E5%A0%82%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%93%B2%E5%AD%A6%E5%A0%82%E5%85%AC%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%96%84%E5%85%89%E5%AF%BA](https://ja.wikipedia.org/wiki/%E5%96%84%E5%85%89%E5%AF%BA).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%96%84%E7%A6%8F%E5%AF%BA%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%96%84%E7%A6%8F%E5%AF%BA%E5%85%AC%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%B3%80%E5%A4%A7%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%B3%80%E5%A4%A7%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A2%E8%A6%8B%E3%83%B6%E5%B4%8E%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%A4%A2%E8%A6%8B%E3%83%B6%E5%B4%8E%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%BE%8D%E5%AF%BA](https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%BE%8D%E5%AF%BA).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%9F%8E](https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%9F%8E).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82](https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE).
+
+### shinagawa-aquarium
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### shuzenji-onsen
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sumiyoshi-taisha
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### taga-taisha
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### tenryu-ji-kyoto
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### tetsugakudo-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### toyota-commemorative-museum-of-industry-and-technology
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### utsunomiya-futaarayama-shrine
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### uwajima-castle
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### uwajima-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### watarase-keikoku-railway
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### yasaka-shrine
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### yumemigasaki-zoological-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### zenkoji-temple
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### zenpukuji-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.

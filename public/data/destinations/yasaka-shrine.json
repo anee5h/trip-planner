@@ -223,5 +223,10 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.yasaka-jinja.or.jp/"
-  }
+  },
+  "wikipediaTitle": "八坂神社",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE",
+  "wikipediaPageId": 67247,
+  "wikidataId": "Q692714"
 }

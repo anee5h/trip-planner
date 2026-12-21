@@ -102147,7 +102147,12 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "トヨタ産業技術記念館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E8%A8%98%E5%BF%B5%E9%A4%A8",
+    "wikipediaPageId": 193304,
+    "wikidataId": "Q7830774"
   },
   {
     "id": "tsujido-seaside-park",
@@ -105950,7 +105955,12 @@
           "城山の緑と歴史を感じる佇まい"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "宇和島城",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%9F%8E",
+    "wikipediaPageId": 114481,
+    "wikidataId": "Q909515"
   },
   {
     "id": "wakayama-city",
@@ -107860,7 +107870,12 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.yasaka-jinja.or.jp/"
-    }
+    },
+    "wikipediaTitle": "八坂神社",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 67247,
+    "wikidataId": "Q692714"
   },
   {
     "id": "yokohama-chinatown",
@@ -157457,7 +157472,12 @@
     "localTransport": {
       "kind": "not_applicable",
       "reason": "canonical_arrival_hub_record_itself"
-    }
+    },
+    "wikipediaTitle": "宇和島市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82",
+    "wikipediaPageId": 48998,
+    "wikidataId": "Q845857"
   },
   {
     "id": "okayama-castle",
@@ -211612,7 +211632,12 @@
       "summer": 5,
       "autumn": 10,
       "winter": 5
-    }
+    },
+    "wikipediaTitle": "天龍寺",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%BE%8D%E5%AF%BA",
+    "wikipediaPageId": 83406,
+    "wikidataId": "Q1759226"
   },
   {
     "id": "uzumasa-kyoto-village",
@@ -217304,7 +217329,12 @@
       "summer": 5,
       "autumn": 5,
       "winter": 10
-    }
+    },
+    "wikipediaTitle": "住吉大社",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E5%A4%A7%E7%A4%BE",
+    "wikipediaPageId": 40306,
+    "wikidataId": "Q705949"
   },
   {
     "id": "teamlab-botanical-garden-osaka",
@@ -224989,7 +225019,12 @@
       "summer": 10,
       "autumn": 5,
       "winter": 5
-    }
+    },
+    "wikipediaTitle": "多賀大社",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%B3%80%E5%A4%A7%E7%A4%BE",
+    "wikipediaPageId": 211184,
+    "wikidataId": "Q402091"
   },
   {
     "id": "nintendo-museum-uji",
@@ -234347,7 +234382,12 @@
       "summer": 5,
       "autumn": 10,
       "winter": 5
-    }
+    },
+    "wikipediaTitle": "善光寺",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%96%84%E5%85%89%E5%AF%BA",
+    "wikipediaPageId": 78794,
+    "wikidataId": "Q189640"
   },
   {
     "id": "jigokudani-monkey-park",
@@ -247468,7 +247508,12 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.watetsu.com/"
-    }
+    },
+    "wikipediaTitle": "わたらせ渓谷鐵道",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%8F%E3%81%9F%E3%82%89%E3%81%9B%E6%B8%93%E8%B0%B7%E9%90%B5%E9%81%93",
+    "wikipediaPageId": 22649,
+    "wikidataId": "Q11281889"
   },
   {
     "id": "eiheiji-temple",
@@ -253272,7 +253317,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "修善寺温泉",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89",
+    "wikipediaPageId": 137417,
+    "wikidataId": "Q11386312"
   },
   {
     "id": "moa-museum-of-art",
@@ -278828,7 +278878,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "宇都宮二荒山神社",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 14624,
+    "wikidataId": "Q10946254"
   },
   {
     "id": "nasu-animal-kingdom",
@@ -293646,7 +293701,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "哲学堂公園",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%93%B2%E5%AD%A6%E5%A0%82%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 239747,
+    "wikidataId": "Q9087421"
   },
   {
     "id": "nakano-sun-mall",
@@ -299219,7 +299279,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "しながわ水族館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "wikipediaPageId": 732770,
+    "wikidataId": "Q11254393"
   },
   {
     "id": "togoshi-ginza",
@@ -311298,7 +311363,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "善福寺公園",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%96%84%E7%A6%8F%E5%AF%BA%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 259709,
+    "wikidataId": "Q6630072"
   },
   {
     "id": "asagaya-pearl-center",
@@ -330658,7 +330728,12 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.yumemizoo.com/"
-    }
+    },
+    "wikipediaTitle": "夢見ヶ崎動物公園",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E8%A6%8B%E3%83%B6%E5%B4%8E%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 184317,
+    "wikidataId": "Q11431697"
   },
   {
     "id": "kawasaki-science-museum",
