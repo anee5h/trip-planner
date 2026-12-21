@@ -525,6 +525,13 @@ describe("DestinationDetails transport rows", () => {
     await act(async () => {
       await flush(80);
     });
+    act(() => {
+      host
+        .querySelector<HTMLButtonElement>(
+          '[data-testid="calculate-budget-button"]',
+        )
+        ?.click();
+    });
     const weekdayWidgetTotal = host.querySelector(
       '[data-testid="trip-cost-total"]',
     )?.textContent;
@@ -549,6 +556,13 @@ describe("DestinationDetails transport rows", () => {
     });
     await act(async () => {
       await flush(80);
+    });
+    act(() => {
+      host
+        .querySelector<HTMLButtonElement>(
+          '[data-testid="calculate-budget-button"]',
+        )
+        ?.click();
     });
     const holidayWidgetTotal = host.querySelector(
       '[data-testid="trip-cost-total"]',

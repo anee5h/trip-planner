@@ -10,6 +10,7 @@ for (const prefix of ["", "/ja"]) {
     await page
       .getByRole("button", { name: /Generate Plan|プランを生成/ })
       .click();
+    await page.getByTestId("calculate-budget-button").click();
     const fit = page.getByTestId("plan-budget-fit");
     await expect(fit).toBeVisible();
     await expect(fit).toHaveText(prefix ? /予算¥[0-9,]+/ : /¥[0-9,]+/);

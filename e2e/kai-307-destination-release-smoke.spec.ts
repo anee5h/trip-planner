@@ -547,14 +547,12 @@ for (const runtimeCase of runtimeCases) {
     }
 
     await page.locator("#detail-tab-plan").click();
-    const expandBreakdown = page.getByRole("button", {
-      name: /Hide details|閉じる/,
-    });
+    const calculateBudget = page.getByTestId("calculate-budget-button");
     await expect(
-      expandBreakdown,
-      `${runtimeCase.id}: cost breakdown action missing`,
+      calculateBudget,
+      `${runtimeCase.id}: calculate budget action missing`,
     ).toBeVisible();
-    await expect(expandBreakdown).toHaveAttribute("aria-expanded", "true");
+    await calculateBudget.click();
     const breakdown = page.getByTestId("trip-cost-breakdown");
     await expect(breakdown).toBeVisible();
     const admissionLabel =

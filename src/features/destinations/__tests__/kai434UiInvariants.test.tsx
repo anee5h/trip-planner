@@ -133,10 +133,12 @@ describe("KAI-434 TripCostBreakdownWidget unknown admission & partial labels", (
       );
     });
 
-    const toggle = host.querySelector("button[aria-expanded]");
-    expect(toggle).not.toBeNull();
+    const calculate = host.querySelector(
+      'button[data-testid="calculate-budget-button"]',
+    );
+    expect(calculate).not.toBeNull();
     await act(async () => {
-      toggle!.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+      calculate!.dispatchEvent(new MouseEvent("click", { bubbles: true }));
     });
 
     const text = host.textContent ?? "";

@@ -6,34 +6,95 @@ import type {
   CostComponent,
 } from "@/shared/services/budget/GeneratedPlanCostService";
 
-type Range = [number, number];
+export type Range = [number, number];
 
-function parseAllowance(value: string): Range | undefined {
-  if (!/^\d{1,9}$/.test(value)) return undefined;
-  const amount = Number(value);
-  return [amount, amount];
+export type AllowanceKey =
+  | "origin_travel"
+  | "local_transport"
+  | "admission"
+  | "accommodation"
+  | "meals"
+  | "other";
+
+export type AllowanceInputs = Record<AllowanceKey, string | undefined>;
+
+const MAX_ALLOWANCE = 999_999_999;
+
+function parseYenPart(part: string): number | undefined {
+  const cleaned = part.replace(/[¥￥,\s]/g, "");
+  if (!/^\d{1,9}$/.test(cleaned)) return undefined;
+  const amount = Number(cleaned);
+  if (!Number.isSafeInteger(amount) || amount < 0 || amount > MAX_ALLOWANCE) {
+    return undefined;
+  }
+  return amount;
+}
+
+/**
+ * Parses either a single whole-yen amount ("1800", "1,800") or a whole-yen
+ * range ("1200-4800", "1,200–4,800", "1200〜4800"). Empty returns undefined.
+ */
+export function parseAllowance(value: string | undefined): Range | undefined {
+  if (value === undefined) return undefined;
+  const trimmed = value.trim();
+  if (!trimmed) return undefined;
+  const parts = trimmed.split(/\s*[-–—〜~]\s*/);
+  if (parts.length === 1) {
+    const amount = parseYenPart(parts[0]);
+    return amount === undefined ? undefined : [amount, amount];
+  }
+  if (parts.length === 2) {
+    const low = parseYenPart(parts[0]);
+    const high = parseYenPart(parts[1]);
+    if (low === undefined || high === undefined || low > high) return undefined;
+    return [low, high];
+  }
+  return undefined;
+}
+
+export function formatEditableDefault(
+  range: readonly [number, number] | undefined,
+): string {
+  if (!range) return "";
+  const low = Math.round(range[0]);
+  const high = Math.round(range[1]);
+  return low === high ? String(low) : `${low}-${high}`;
 }
 
 export function useTripAllowances(id: string) {
-  const empty = {
+  const empty: AllowanceInputs & { id: string } = {
     id,
-    meals: "",
-    other: "",
-    origin_travel: "",
-    local_transport: "",
-    admission: "",
-    accommodation: "",
+    meals: undefined,
+    other: undefined,
+    origin_travel: undefined,
+    local_transport: undefined,
+    admission: undefined,
+    accommodation: undefined,
   };
   const [state, setState] = useState(empty);
   const inputs = state.id === id ? state : empty;
-  const mealsRange = parseAllowance(inputs.meals);
-  const otherRange = parseAllowance(inputs.other);
+  const mealsRange =
+    inputs.meals !== undefined ? parseAllowance(inputs.meals) : undefined;
+  const otherRange =
+    inputs.other !== undefined ? parseAllowance(inputs.other) : undefined;
   const overrides = useMemo(
     () => ({
-      origin_travel: parseAllowance(inputs.origin_travel),
-      local_transport: parseAllowance(inputs.local_transport),
-      admission: parseAllowance(inputs.admission),
-      accommodation: parseAllowance(inputs.accommodation),
+      origin_travel:
+        inputs.origin_travel !== undefined
+          ? parseAllowance(inputs.origin_travel)
+          : undefined,
+      local_transport:
+        inputs.local_transport !== undefined
+          ? parseAllowance(inputs.local_transport)
+          : undefined,
+      admission:
+        inputs.admission !== undefined
+          ? parseAllowance(inputs.admission)
+          : undefined,
+      accommodation:
+        inputs.accommodation !== undefined
+          ? parseAllowance(inputs.accommodation)
+          : undefined,
     }),
     [
       inputs.origin_travel,
@@ -42,14 +103,35 @@ export function useTripAllowances(id: string) {
       inputs.accommodation,
     ],
   );
+  const hasEdits =
+    inputs.meals !== undefined ||
+    inputs.other !== undefined ||
+    inputs.origin_travel !== undefined ||
+    inputs.local_transport !== undefined ||
+    inputs.admission !== undefined ||
+    inputs.accommodation !== undefined;
+  const allowancesMin = (mealsRange?.[0] ?? 0) + (otherRange?.[0] ?? 0);
+  const allowancesMax = (mealsRange?.[1] ?? 0) + (otherRange?.[1] ?? 0);
+  const allowanceRange = useMemo<Range>(
+    () => [allowancesMin, allowancesMax],
+    [allowancesMin, allowancesMax],
+  );
   return {
     inputs,
     overrides,
+    hasEdits,
     reset: () => setState(empty),
-    mealsRange,
-    otherRange,
-    allowances: (mealsRange?.[0] ?? 0) + (otherRange?.[0] ?? 0),
-    update: (key: Exclude<keyof typeof empty, "id">, value: string) =>
+    mealsRange:
+      mealsRange && (mealsRange[0] > 0 || mealsRange[1] > 0)
+        ? mealsRange
+        : undefined,
+    otherRange:
+      otherRange && (otherRange[0] > 0 || otherRange[1] > 0)
+        ? otherRange
+        : undefined,
+    allowances: allowancesMin,
+    allowanceRange,
+    update: (key: AllowanceKey, value: string) =>
       setState({ ...inputs, [key]: value }),
   };
 }
@@ -58,17 +140,20 @@ export function useTripAllowances(id: string) {
 export function withAllowances(
   range: readonly [number, number],
   meals: Range | undefined,
-  allowances: number,
+  allowances: number | Range,
 ): Range {
+  const [extraMin, extraMax] = Array.isArray(allowances)
+    ? allowances
+    : [allowances, allowances];
   return [
-    Math.max(0, range[0] - (meals?.[0] ?? 0)) + allowances,
-    Math.max(0, range[1] - (meals?.[1] ?? 0)) + allowances,
+    Math.max(0, range[0] - (meals?.[0] ?? 0)) + extraMin,
+    Math.max(0, range[1] - (meals?.[1] ?? 0)) + extraMax,
   ];
 }
 
 export function savedBudgetRange(
   cost: GeneratedPlanCostResult | undefined,
-  allowances: number,
+  allowances: number | Range,
 ): Range | undefined {
   if (
     !cost?.totalRange ||
@@ -76,10 +161,14 @@ export function savedBudgetRange(
     cost.hasNumericTotal === false
   )
     return undefined;
+  const [extraMin, extraMax] = Array.isArray(allowances)
+    ? allowances
+    : [allowances, allowances];
   const { meals, originTransport, localTransit, admission, accommodation } =
     cost;
   if (
-    !allowances &&
+    extraMin === 0 &&
+    extraMax === 0 &&
     ![originTransport, localTransit, admission, accommodation].some(
       (row) => row?.applicable && row.knownNumeric,
     )
@@ -88,7 +177,7 @@ export function savedBudgetRange(
   return withAllowances(
     cost.totalRange,
     meals.applicable && meals.knownNumeric ? [meals.min, meals.max] : undefined,
-    allowances,
+    [extraMin, extraMax],
   );
 }
 
