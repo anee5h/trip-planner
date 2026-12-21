@@ -413,24 +413,15 @@ test("hub picks drive the plan and budget adjustments survive tab changes", asyn
   await expect(budget).toHaveCount(1);
 });
 
-test("the destination copies its own address including the postal code", async ({
+test("the destination header omits the address field and keeps route comparison within viewport", async ({
   page,
 }) => {
-  await page.addInitScript(() => {
-    Object.defineProperty(navigator, "clipboard", {
-      configurable: true,
-      value: {
-        writeText: async (value: string) => {
-          document.documentElement.dataset.copied = value;
-        },
-      },
-    });
-  });
   await page.goto("/destinations/takahata-fudoson");
-  const address = "733 Takahata, Hino, Tokyo 191-0031";
-  await expect(page.locator("address")).toHaveText(address);
-  await page.getByRole("button", { name: "Copy address" }).click();
-  await expect(page.locator("html")).toHaveAttribute("data-copied", address);
+  await expect(page.locator("h1").first()).toBeVisible();
+  await expect(page.locator("address")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Copy address" })).toHaveCount(
+    0,
+  );
   await page.locator("#detail-tab-cost").click();
   const compare = page.getByRole("button", { name: "Compare routes" });
   await compare.click();
