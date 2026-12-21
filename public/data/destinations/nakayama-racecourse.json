@@ -332,5 +332,10 @@
     "sourceUrl": "https://www.jra.go.jp/facilities/race/nakayama/"
   },
   "reservation": "Not required for standard general admission; reserved seating operates by prior arrangement (major G1 race days may require advance ticket purchase).",
-  "reservationJa": "通常一般入場は予約不要。指定席は事前申込制（G1開催日等は入場券も事前購入が必要な場合あり）。"
+  "reservationJa": "通常一般入場は予約不要。指定席は事前申込制（G1開催日等は入場券も事前購入が必要な場合あり）。",
+  "wikipediaTitle": "中山競馬場",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%AB%B6%E9%A6%AC%E5%A0%B4",
+  "wikipediaPageId": 8452,
+  "wikidataId": "Q1055536"
 }

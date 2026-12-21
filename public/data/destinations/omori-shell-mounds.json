@@ -321,5 +321,10 @@
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html"
   },
-  "recommendationEligible": false
+  "recommendationEligible": false,
+  "wikipediaTitle": "大森貝塚",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+  "wikipediaPageId": 97198,
+  "wikidataId": "Q11436418"
 }
