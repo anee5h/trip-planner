@@ -1,6 +1,14 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect, vi } from "vitest";
 import type { Destination } from "@/shared/types/destination";
-import { getOriginAwareTransportEstimate } from "../OriginAwareTransportService";
+import {
+  getOriginAwareTransportEstimate,
+  resetOriginAwareEstimateCache,
+} from "../OriginAwareTransportService";
+import {
+  loadRelationshipIndex,
+  resetRelationshipIndexForTests,
+} from "@/shared/services/destination/DestinationRelationshipService";
+import * as PlaceCatalog from "@/shared/services/place/PlaceCatalog";
 
 // ── Real catalogue fixtures ───────────────────────────────────────────────────
 
@@ -1275,5 +1283,50 @@ describe("KAI-66 bus corridor-reversal and service-period semantics", () => {
     expect(estimate).not.toBeNull();
     expect(estimate!.timeRange).toEqual([330, 342]);
     expect(estimate!.servicePeriod).toBe("day");
+  });
+
+  it("recovers the verified Tokyo:chiyoda→Tokyo:shibuya route after relationships load without poisoning caches (KAI-469)", async () => {
+    resetOriginAwareEstimateCache();
+    resetRelationshipIndexForTests();
+    const listSpy = vi
+      .spyOn(PlaceCatalog, "hasLoadedLiteIndex")
+      .mockReturnValue(false);
+    try {
+      const shibuyaSky = dest({
+        id: "shibuya-sky-shibuya",
+        prefecture: "Tokyo",
+        municipalityId: "Tokyo:shibuya",
+        coordinates: { lat: 35.659, lng: 139.7006 },
+      });
+      const tokyoStation = dest({
+        id: "tokyo-station-chiyoda",
+        prefecture: "Tokyo",
+        municipalityId: "Tokyo:chiyoda",
+        kind: "station",
+        role: "poi",
+        coordinates: { lat: 35.681236, lng: 139.767125 },
+      });
+
+      const coldEstimate = getOriginAwareTransportEstimate(
+        shibuyaSky,
+        { homeStationCoords: TOKYO, originZoneId: "mainland-honshu" },
+        ["train"],
+      );
+      expect(coldEstimate?.source).toBe("rough_transit_fallback");
+
+      await loadRelationshipIndex([tokyoStation, shibuyaSky]);
+
+      const hydratedEstimate = getOriginAwareTransportEstimate(
+        shibuyaSky,
+        { homeStationCoords: TOKYO, originZoneId: "mainland-honshu" },
+        ["train"],
+      );
+      expect(hydratedEstimate?.source).toBe("verified_ground_route");
+      expect(hydratedEstimate?.timeRange).toEqual([15, 30]);
+    } finally {
+      listSpy.mockRestore();
+      resetOriginAwareEstimateCache();
+      resetRelationshipIndexForTests();
+    }
   });
 });
