@@ -189,5 +189,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
+  },
+  "openingHoursMetadata": {
+    "sourceUrl": "https://naruto-tourism.jp/en/spot/15466",
+    "verifiedAt": "2026-12-20"
   }
 }

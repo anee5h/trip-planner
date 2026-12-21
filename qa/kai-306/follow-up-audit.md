@@ -13780,3 +13780,22 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### zenpukuji-park
 
 - Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 72. KAI-576 (8/N) — Add verified opening-hours metadata (batch 1/2)
+
+- Date: 2026-12-20.
+- Reason: Add openingHoursMetadata (sourceUrl + verifiedAt 2026-12-20) to 2 non-hub records whose existing opening hours exactly match the official page.
+- Related PR: KAI-576 (8/N) (Local work).
+- Canonical SHA-256: `f109286613bd` → `a0b2f2560c82`.
+- Revert: no.
+
+- Source (2026-12-20): [https://naruto-tourism.jp/en/spot/15466](https://naruto-tourism.jp/en/spot/15466).
+- Source (2026-12-20): [https://www.biwako-visitors.jp/spot/detail/91/](https://www.biwako-visitors.jp/spot/detail/91/).
+
+### ryozen-ji-naruto
+
+- Changed paths: `openingHoursMetadata`.
+
+### ukimido-mangetsu-ji
+
+- Changed paths: `openingHoursMetadata`.
