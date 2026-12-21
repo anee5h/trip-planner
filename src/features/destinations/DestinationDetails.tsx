@@ -1,5 +1,4 @@
 import { HubStopPicker } from "./components/HubStopPicker";
-import { DestinationAddress } from "./components/DestinationAddress";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { areaLinks, OverviewDiscovery } from "./OverviewDiscovery";
 import {
@@ -2169,8 +2168,57 @@ export default function DestinationDetails() {
         </div>
 
         <div className="min-w-0 text-foreground">
-          {/* 1. Destination Title & Japanese Kanji */}
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold break-words tracking-tight mb-2 flex flex-wrap items-baseline gap-2.5">
+          {/* 1. Location & Parent Container Breadcrumb */}
+          <div className="mb-1.5 flex flex-wrap items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+            {user?.user_metadata?.home_city === destination.id && (
+              <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-700 px-3 py-1.5 font-extrabold text-white border border-emerald-200 shadow-lg shadow-emerald-950/40">
+                <House className="w-4 h-4" />{" "}
+                {locale === "ja" ? "ホームシティ" : "Home City"}
+              </div>
+            )}
+            <div className="flex flex-wrap items-baseline gap-x-2">
+              <MapPin
+                aria-hidden
+                className="h-4 w-4 self-center text-emerald-700 dark:text-emerald-300"
+              />
+              {placeParent && (
+                <>
+                  <Link
+                    to={`/destinations/${placeParent.id}`}
+                    state={discoveryState}
+                    data-testid="destination-part-of"
+                    aria-label={t("destination.heroFacts.partOf", {
+                      name: placeParent.name,
+                    })}
+                    className="py-1 text-base font-bold text-emerald-700 hover:underline dark:text-emerald-300"
+                  >
+                    {placeParent.name}
+                  </Link>
+                  <span aria-hidden>·</span>
+                </>
+              )}
+              <Link
+                to={areas.prefecture.to}
+                className={`py-1 font-semibold text-emerald-700 hover:underline dark:text-emerald-300 ${placeParent ? "text-sm" : "text-base"}`}
+              >
+                {areas.prefecture.label}
+              </Link>
+              {areas.region && (
+                <>
+                  <span aria-hidden>·</span>
+                  <Link
+                    to={areas.region.to}
+                    className="py-1 text-sm font-normal underline decoration-slate-400 underline-offset-4"
+                  >
+                    {areas.region.label}
+                  </Link>
+                </>
+              )}
+            </div>
+          </div>
+
+          {/* 2. Destination Title & Japanese Kanji */}
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold break-words tracking-tight mb-2.5 flex flex-wrap items-baseline gap-2.5">
             <span>
               {formatPlaceName(localizedDestination || destination, locale)}
             </span>
@@ -2192,78 +2240,12 @@ export default function DestinationDetails() {
               }
               locale={locale}
               compact
-              className="mb-2 inline-block max-w-2xl rounded-lg bg-amber-50/95 px-3 py-1 shadow-sm dark:bg-slate-950/90"
+              className="mb-2.5 inline-block max-w-2xl rounded-lg bg-amber-50/95 px-3 py-1 shadow-sm dark:bg-slate-950/90"
             />
           )}
 
-          {/* 2. Location & Parent Container Badge */}
-          <div className="flex flex-wrap items-center gap-3 text-sm text-slate-600 dark:text-slate-300 mb-3">
-            {user?.user_metadata?.home_city === destination.id && (
-              <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-700 px-3 py-1.5 font-extrabold text-white border border-emerald-200 shadow-lg shadow-emerald-950/40">
-                <House className="w-4 h-4" />{" "}
-                {locale === "ja" ? "ホームシティ" : "Home City"}
-              </div>
-            )}
-            <div className="flex flex-wrap items-baseline gap-x-2">
-              <MapPin
-                aria-hidden
-                className="h-4 w-4 self-center text-emerald-700 dark:text-emerald-300"
-              />
-              {placeParent && (
-                <>
-                  <Link
-                    to={`/destinations/${placeParent.id}`}
-                    state={discoveryState}
-                    data-testid="destination-part-of"
-                    aria-label={t("destination.heroFacts.partOf", {
-                      name: placeParent.name,
-                    })}
-                    className="py-2 text-lg font-bold text-emerald-700 hover:underline dark:text-emerald-300"
-                  >
-                    {placeParent.name}
-                  </Link>
-                  <span aria-hidden>·</span>
-                </>
-              )}
-              <Link
-                to={areas.prefecture.to}
-                className={`py-2 font-semibold text-emerald-700 hover:underline dark:text-emerald-300 ${placeParent ? "text-[15px]" : "text-lg"}`}
-              >
-                {areas.prefecture.label}
-              </Link>
-              {areas.region && (
-                <>
-                  <span aria-hidden>·</span>
-                  <Link
-                    to={areas.region.to}
-                    className="py-2 text-sm font-normal underline decoration-slate-400 underline-offset-4"
-                  >
-                    {areas.region.label}
-                  </Link>
-                </>
-              )}
-            </div>
-          </div>
-          <DestinationAddress
-            destination={destination}
-            locale={locale}
-            municipality={areas.city?.label ?? placeParent?.name}
-          />
-          <DestinationHeroFacts
-            travelTime={heroTravelTime}
-            travelMode={
-              heroTravelTime && glanceMode
-                ? heroModeLabel(glanceMode)
-                : undefined
-            }
-            costRange={isPlace ? undefined : heroCostLabel}
-            costPartial={isPlace ? false : heroCostPartial}
-            hours={placeHours}
-            entry={placeEntry}
-            partySize={partySize}
-          />
-
-          <div className="flex flex-wrap items-center gap-2 mb-4">
+          {/* 3. Category Tags & Collection Badges */}
+          <div className="mb-4 flex flex-wrap items-center gap-2 empty:hidden">
             {/* Curated Collection Badges */}
             {(() => {
               const activeCols = (destination.collections || [])
@@ -2345,20 +2327,22 @@ export default function DestinationDetails() {
               setSecondaryActionsOpen(false);
               secondaryActionsTriggerRef.current?.focus();
             }}
-            className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center"
+            className="flex flex-col gap-2.5"
           >
-            <div className="flex gap-2 sm:contents">
-              {/* Primary CTA: Add to Itinerary (single dominant action) */}
-              <button
-                onClick={(event) => {
-                  event.currentTarget.focus({ preventScroll: true });
-                  handleAddToItinerary();
-                }}
-                className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-control bg-emerald-700 px-3 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-800 active:bg-emerald-900 sm:w-auto sm:flex-none"
-              >
-                <Plus className="h-4 w-4 shrink-0" />
-                {copy.addToItinerary}
-              </button>
+            {/* Primary CTA: full-width Add to Itinerary */}
+            <button
+              onClick={(event) => {
+                event.currentTarget.focus({ preventScroll: true });
+                handleAddToItinerary();
+              }}
+              className="inline-flex min-h-11 w-full items-center justify-center gap-1.5 rounded-control bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-800 active:bg-emerald-900"
+            >
+              <Plus className="h-4 w-4 shrink-0" />
+              {copy.addToItinerary}
+            </button>
+
+            {/* Secondary actions: equal-width Save, Visited, Compare + More */}
+            <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_auto] gap-2">
               <BucketListButton
                 onSaved={() => recordRecommendationAction("save", rankedPlace)}
                 destinationId={destination.id}
@@ -2366,24 +2350,9 @@ export default function DestinationDetails() {
                 variant="chip"
                 addLabel={t("ui.save")}
                 removeLabel={t("ui.saved")}
-                className="min-h-11 shrink-0"
+                className="min-h-11 w-full min-w-0 px-2 text-xs sm:px-3 sm:text-sm"
               />
 
-              <button
-                ref={secondaryActionsTriggerRef}
-                type="button"
-                aria-expanded={secondaryActionsOpen}
-                aria-controls="detail-secondary-actions"
-                aria-label={t("ui.moreActions")}
-                title={t("ui.moreActions")}
-                onClick={() => setSecondaryActionsOpen((open) => !open)}
-                className="relative inline-flex size-11 shrink-0 items-center justify-center rounded-control border border-input bg-background text-foreground transition-colors hover:bg-muted"
-              >
-                <Ellipsis className="size-5" aria-hidden="true" />
-              </button>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-2">
               {/* Visited Toggle */}
               <button
                 type="button"
@@ -2404,7 +2373,7 @@ export default function DestinationDetails() {
                     ? `${t("ui.visited")} ${getVisitCount(destination.id)}`
                     : t("ui.markVisited")
                 }
-                className={`inline-flex items-center justify-center gap-1.5 min-h-11 rounded-control border px-3 py-2 text-xs font-semibold transition-colors ${
+                className={`inline-flex min-h-11 w-full min-w-0 items-center justify-center gap-1.5 rounded-control border px-2 py-2 text-xs font-semibold transition-colors sm:px-3 sm:text-sm ${
                   isVisited(destination.id)
                     ? "bg-emerald-700 text-white border-emerald-400 shadow-md"
                     : "bg-background hover:bg-muted text-foreground border-input"
@@ -2415,7 +2384,7 @@ export default function DestinationDetails() {
                     isVisited(destination.id) ? "fill-current" : ""
                   }`}
                 />
-                <span>{t("ui.visited")}</span>
+                <span className="truncate">{t("ui.visited")}</span>
               </button>
 
               {/* Compare Toggle */}
@@ -2446,7 +2415,7 @@ export default function DestinationDetails() {
                       ? "比較に追加"
                       : "Add to Compare"
                 }
-                className={`inline-flex items-center justify-center gap-1.5 min-h-11 rounded-control border px-3 py-2 text-xs font-semibold transition-colors ${
+                className={`inline-flex min-h-11 w-full min-w-0 items-center justify-center gap-1.5 rounded-control border px-2 py-2 text-xs font-semibold transition-colors sm:px-3 sm:text-sm ${
                   isComparing(destination.id)
                     ? "bg-indigo-600 text-white border-indigo-400 shadow-md"
                     : "bg-background hover:bg-muted text-foreground border-input"
@@ -2457,9 +2426,25 @@ export default function DestinationDetails() {
                     isComparing(destination.id) ? "fill-current" : ""
                   }`}
                 />
-                <span>{locale === "ja" ? "比較" : "Compare"}</span>
+                <span className="truncate">
+                  {locale === "ja" ? "比較" : "Compare"}
+                </span>
+              </button>
+
+              <button
+                ref={secondaryActionsTriggerRef}
+                type="button"
+                aria-expanded={secondaryActionsOpen}
+                aria-controls="detail-secondary-actions"
+                aria-label={t("ui.moreActions")}
+                title={t("ui.moreActions")}
+                onClick={() => setSecondaryActionsOpen((open) => !open)}
+                className="relative inline-flex size-11 shrink-0 items-center justify-center rounded-control border border-input bg-background text-foreground transition-colors hover:bg-muted"
+              >
+                <Ellipsis className="size-5" aria-hidden="true" />
               </button>
             </div>
+
             <div
               id="detail-secondary-actions"
               data-open={secondaryActionsOpen}
@@ -2477,6 +2462,20 @@ export default function DestinationDetails() {
               ))}
             </div>
           </div>
+
+          <DestinationHeroFacts
+            travelTime={heroTravelTime}
+            travelMode={
+              heroTravelTime && glanceMode
+                ? heroModeLabel(glanceMode)
+                : undefined
+            }
+            costRange={isPlace ? undefined : heroCostLabel}
+            costPartial={isPlace ? false : heroCostPartial}
+            hours={placeHours}
+            entry={placeEntry}
+            partySize={partySize}
+          />
         </div>
       </div>
 

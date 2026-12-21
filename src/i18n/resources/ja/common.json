@@ -1032,14 +1032,6 @@
       "compare": "経路を比較",
       "from": "{{origin}}から"
     },
-    "address": {
-      "street": "住所",
-      "area": "エリア",
-      "copy": "コピー",
-      "copyLabel": "住所をコピー",
-      "copied": "住所をコピーしました",
-      "manual": "住所を選択してコピーしてください。"
-    },
     "tabs": {
       "openPlan": "日程プランを見る",
       "estimate": "{{count}}人分の旅行費用の目安",

@@ -1,13 +1,12 @@
 import type { ReactNode } from "react";
 import type { LucideIcon } from "lucide-react";
 import {
-  ArrowRight,
+  ArrowUpRight,
   CheckCircle2,
   Clock3,
   ExternalLink,
   JapaneseYen,
   MapPin,
-  Navigation,
 } from "lucide-react";
 import type { TripCostResult } from "@/shared/services/budget/budgetV2";
 import type { TripEstimateResult } from "@/shared/services/budget/tripEstimateEngine";
@@ -251,16 +250,22 @@ export function DestinationAtAGlance({
                       </dd>
                     )}
                     {directions && (
-                      <dd className="mt-1.5">
+                      <dd className="mt-2">
                         <a
                           href={directions.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-emerald-800 hover:underline dark:text-emerald-300"
+                          className="inline-flex min-h-11 items-center gap-2 rounded-control border border-input bg-background px-3 py-2 text-xs font-semibold text-foreground transition-colors hover:bg-muted sm:text-sm"
                         >
-                          <Navigation className="size-3 shrink-0" />
+                          <MapPin
+                            aria-hidden="true"
+                            className="size-4 shrink-0 text-emerald-700 dark:text-emerald-300"
+                          />
                           <span>{directions.label}</span>
-                          <ArrowRight className="size-3 shrink-0" />
+                          <ArrowUpRight
+                            aria-hidden="true"
+                            className="size-3.5 shrink-0 text-slate-500 dark:text-slate-400"
+                          />
                         </a>
                       </dd>
                     )}
@@ -277,11 +282,17 @@ export function DestinationAtAGlance({
             href={directionsHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-emerald-800 hover:underline dark:text-emerald-300"
+            className="inline-flex min-h-11 items-center gap-2 rounded-control border border-input bg-background px-3 py-2 text-xs font-semibold text-foreground transition-colors hover:bg-muted sm:text-sm"
           >
-            <Navigation aria-hidden="true" className="size-3 shrink-0" />
+            <MapPin
+              aria-hidden="true"
+              className="size-4 shrink-0 text-emerald-700 dark:text-emerald-300"
+            />
             <span>{directionsLabel}</span>
-            <ArrowRight aria-hidden="true" className="size-3 shrink-0" />
+            <ArrowUpRight
+              aria-hidden="true"
+              className="size-3.5 shrink-0 text-slate-500 dark:text-slate-400"
+            />
           </a>
         </div>
       )}

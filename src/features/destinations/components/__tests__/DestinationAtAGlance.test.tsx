@@ -372,6 +372,8 @@ describe("DestinationAtAGlance", () => {
     ) as HTMLAnchorElement | null;
     expect(link).not.toBeNull();
     expect(link?.textContent).toContain("Get directions");
+    expect(link?.className).toContain("border");
+    expect(link?.className).toContain("rounded-control");
     expect(link?.target).toBe("_blank");
     expect(link?.rel).toContain("noopener");
   });
