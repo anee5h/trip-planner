@@ -79,6 +79,10 @@ export function hasLoadedRelationshipIndex(): boolean {
   return loadedRelationshipPlaces !== null;
 }
 
+export function getLoadedRelationshipPlaces(): Destination[] {
+  return loadedRelationshipPlaces ?? [];
+}
+
 export function resetRelationshipIndexForTests(): void {
   relationshipIndexPromise = null;
   loadedRelationshipPlaces = null;
