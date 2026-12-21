@@ -148,7 +148,6 @@ export function TripCostBreakdownWidget({
     inputs,
     mealsRange,
     otherRange,
-    allowances,
     allowanceRange,
     update,
   } = tripAllowances ?? localAllowances;
@@ -552,7 +551,9 @@ export function TripCostBreakdownWidget({
   // Unknown is not zero: if meals were the only priced component and the user
   // excludes them, do not render ¥0 or "Known subtotal ¥0".
   const noRemainingNumericCost =
-    Boolean(defaultMealsRange) && allowances === 0 && !hasNonMealPricedCost;
+    Boolean(defaultMealsRange) &&
+    allowanceRange[1] === 0 &&
+    !hasNonMealPricedCost;
   const hasEffectiveKnownCost = hasKnownCost && !noRemainingNumericCost;
   const totalRange: [number, number] | undefined =
     baseTotalRange && !noRemainingNumericCost

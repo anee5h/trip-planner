@@ -370,7 +370,7 @@ test.describe("KAI-89 rendered data safety", () => {
     await page.locator("#detail-tab-plan").click();
     await page.getByTestId("calculate-budget-button").click();
     const admissionRow = page.locator(
-      '[data-testid="party-cost-components"] div',
+      '[data-testid="party-cost-components"] > div',
       {
         hasText: "Admission / Tickets",
       },
