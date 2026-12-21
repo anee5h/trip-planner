@@ -12,6 +12,7 @@ const translations: Record<string, string> = {
   "home.transportModes.train": "電車",
   "home.transportModes.bus": "バス",
   "destination.stops.from": "{{origin}}から",
+  "destination.directions": "Get directions",
 };
 
 vi.mock("react-i18next", async (importOriginal) => {

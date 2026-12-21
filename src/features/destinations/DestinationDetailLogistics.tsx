@@ -315,7 +315,7 @@ export function DestinationDetailBeforeYouGo({
       ? `https://www.google.com/maps/dir/?api=1&destination=${destination.coordinates.lat},${destination.coordinates.lng}`
       : undefined);
   const fallbackDirectionsLabel =
-    directionsLabel ?? (locale === "ja" ? "ルート案内" : "Get directions");
+    directionsLabel ?? t("destination.directions");
   const carSelected =
     selectedTransport === "car" || selectedTransport === "my_car";
   const activeRowMode =
