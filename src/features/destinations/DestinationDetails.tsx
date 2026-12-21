@@ -2614,6 +2614,8 @@ export default function DestinationDetails() {
               originLabel={
                 homeStationCoords ? (homeStation ?? undefined) : undefined
               }
+              directionsHref={directionsHref}
+              directionsLabel={directionsLabel}
               tripSummary={
                 <div className="flex min-w-0 flex-col gap-4">
                   {stopSummary}

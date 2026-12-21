@@ -366,7 +366,11 @@ describe("KAI-469 / KAI-470 / KAI-472 P0 acceptance verification", () => {
 
   describe("KAI-472 — missing origin routes never lead with unsupported fallback times", () => {
     it("hides unsupported low-confidence regional transit fallbacks for reported castles and onsen towns", () => {
-      for (const id of ["himeji-castle", "gunma-kusatsu-onsen"]) {
+      for (const id of [
+        "himeji-castle",
+        "azuchi-castle",
+        "gunma-kusatsu-onsen",
+      ]) {
         const dest = destinations.find((d) => d.id === id);
         expect(dest).toBeDefined();
         const estimate = getOriginAwareTransportEstimate(
