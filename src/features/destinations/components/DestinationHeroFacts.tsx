@@ -32,7 +32,7 @@ export function DestinationHeroFacts({
   return (
     <dl
       data-testid="destination-hero-facts"
-      className="mb-3 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-sm font-semibold text-foreground"
+      className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-sm font-semibold text-foreground"
     >
       {travelTime && (
         <div className="flex items-center gap-1.5">

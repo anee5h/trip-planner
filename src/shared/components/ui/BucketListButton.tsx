@@ -3,6 +3,7 @@ import { Bookmark } from "lucide-react";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
+import { cn } from "@/shared/utils/utils";
 import { toast } from "sonner";
 import { useTranslation } from "react-i18next";
 
@@ -117,11 +118,13 @@ export function BucketListButton({
         aria-pressed={active}
         aria-label={currentAriaLabel}
         title={currentTitle}
-        className={`inline-flex items-center justify-center gap-1.5 rounded-control px-3 py-2 text-sm font-semibold transition-colors duration-fast motion-safe:active:scale-95 border ${
+        className={cn(
+          "inline-flex items-center justify-center gap-1.5 rounded-control px-3 py-2 text-sm font-semibold transition-colors duration-fast motion-safe:active:scale-95 border",
           active
             ? "bg-emerald-700 text-white border-emerald-400 shadow-md"
-            : "bg-background hover:bg-muted text-foreground border-input"
-        } ${className}`}
+            : "bg-background hover:bg-muted text-foreground border-input",
+          className,
+        )}
       >
         <Bookmark
           className={`size-4 shrink-0 ${active ? "fill-current" : ""} ${popping ? "animate-favorite-pop" : ""}`}

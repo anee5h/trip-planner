@@ -1032,14 +1032,6 @@
       "compare": "Compare routes",
       "from": "From {{origin}}"
     },
-    "address": {
-      "street": "Address",
-      "area": "Area",
-      "copy": "Copy",
-      "copyLabel": "Copy address",
-      "copied": "Address copied",
-      "manual": "Select the address and copy it manually."
-    },
     "tabs": {
       "openPlan": "View day plan",
       "estimate": "Trip estimate for {{count}}",

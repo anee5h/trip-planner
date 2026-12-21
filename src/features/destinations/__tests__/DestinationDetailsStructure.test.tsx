@@ -230,50 +230,20 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     },
   );
 
-  it.each([
-    ["takahata-fudoson", "en", "733 Takahata, Hino, Tokyo 191-0031"],
-    ["takahata-fudoson", "ja", "〒191-0031 東京都日野市高幡733"],
-    ["tama-zoological-park", "en", "7-1-1 Hodokubo, Hino, Tokyo 191-0042"],
-    ["tama-zoological-park", "ja", "〒191-0042 東京都日野市程久保7-1-1"],
-    ["keio-rail-land", "en", "3-36-39 Hodokubo, Hino, Tokyo 191-0042"],
-    ["keio-rail-land", "ja", "〒191-0042 東京都日野市程久保3-36-39"],
-    ["hijikata-toshizo-museum", "en", "2-1-3 Ishida, Hino, Tokyo 191-0021"],
-    ["hijikata-toshizo-museum", "ja", "〒191-0021 東京都日野市石田2-1-3"],
-    ["keio-mogusaen", "en", "560 Mogusa, Hino, Tokyo"],
-    ["keio-mogusaen", "ja", "東京都日野市百草560"],
-    ["shuri-castle-okinawa", "en", "1-2 Shurijo-mae, Naha, Okinawa 903-0815"],
-    ["hino-city", "en", "Hino, Tokyo, Japan"],
-  ] as const)(
-    "copies the page address for %s in %s",
-    async (id, locale, address) => {
-      localeState.locale = locale;
-      render("/destinations/" + id);
+  it.each(["takahata-fudoson", "hino-city"] as const)(
+    "omits the address field and copy button from the %s header",
+    async (id) => {
+      render(`/destinations/${id}`);
       await act(async () => {
         await flush(120);
       });
-      const addresses = host.querySelectorAll("address");
-      expect(addresses).toHaveLength(1);
-      expect(addresses[0].textContent).toBe(address);
+      expect(host.querySelector("address")).toBeNull();
+      expect(
+        host.querySelector(
+          'button[aria-label="destination.address.copyLabel"]',
+        ),
+      ).toBeNull();
       expect(host.querySelector('a[href*="maps/search"]')).toBeNull();
-      const writeText = vi.fn().mockResolvedValue(undefined);
-      const original = Object.getOwnPropertyDescriptor(navigator, "clipboard");
-      Object.defineProperty(navigator, "clipboard", {
-        configurable: true,
-        value: { writeText },
-      });
-      try {
-        await act(async () => {
-          host
-            .querySelector<HTMLButtonElement>(
-              'button[aria-label="destination.address.copyLabel"]',
-            )
-            ?.click();
-        });
-        expect(writeText).toHaveBeenCalledWith(address);
-      } finally {
-        if (original) Object.defineProperty(navigator, "clipboard", original);
-        else Reflect.deleteProperty(navigator, "clipboard");
-      }
     },
   );
 
@@ -299,9 +269,9 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     expect(more?.getAttribute("aria-expanded")).toBe("true");
     expect(group?.className).toContain("grid");
     expect(group?.querySelectorAll("button")).toHaveLength(2);
-    expect(more?.previousElementSibling?.getAttribute("aria-pressed")).toBe(
-      "false",
-    );
+    const saveButton = host.querySelector("button[aria-pressed]");
+    expect(saveButton?.getAttribute("aria-pressed")).toBe("false");
+    expect(more?.parentElement?.contains(saveButton)).toBe(true);
 
     // Escape works with focus still on the More button, and from inside the group.
     more?.focus();
@@ -375,8 +345,8 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     const more = host.querySelector(
       'button[aria-controls="detail-secondary-actions"]',
     );
-    expect(more?.previousElementSibling?.getAttribute("aria-pressed")).toBe(
-      "true",
-    );
+    const saveButton = host.querySelector("button[aria-pressed]");
+    expect(saveButton?.getAttribute("aria-pressed")).toBe("true");
+    expect(more?.parentElement?.contains(saveButton)).toBe(true);
   });
 });
