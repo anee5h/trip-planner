@@ -159641,7 +159641,11 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Raiky%C5%AB-ji",
     "wikipediaPageId": 22379058,
-    "wikidataId": "Q2385052"
+    "wikidataId": "Q2385052",
+    "openingHoursMetadata": {
+      "sourceUrl": "https://raikyuji.com/",
+      "verifiedAt": "2026-12-20"
+    }
   },
   {
     "id": "fukiya-village",
@@ -161140,6 +161144,10 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
+    },
+    "openingHoursMetadata": {
+      "sourceUrl": "https://daisho-in.com/",
+      "verifiedAt": "2026-12-20"
     }
   },
   {
