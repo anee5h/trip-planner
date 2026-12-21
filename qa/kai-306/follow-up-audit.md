@@ -13276,3 +13276,87 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### zao-fox-village-miyagi
 
 - Changed paths: `officialWebsite`, `admission.sourceUrls`.
+
+## 66. KAI-576 (2/N) — Add verified Japanese Wikipedia identities (batch 1/6)
+
+- Date: 2026-12-20.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 15 places whose Japanese name matches a Japanese Wikipedia article title and whose article coordinates are within 25 km of the catalogue coordinates.
+- Related PR: KAI-576 (2/N) (Local work).
+- Canonical SHA-256: `7479623ba543` → `0c91b43988e3`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/アメリカ村](https://ja.wikipedia.org/wiki/アメリカ村).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/ギャラクシティ](https://ja.wikipedia.org/wiki/ギャラクシティ).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/万博記念公園](https://ja.wikipedia.org/wiki/万博記念公園).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/下呂温泉](https://ja.wikipedia.org/wiki/下呂温泉).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/備中松山城](https://ja.wikipedia.org/wiki/備中松山城).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/別府市](https://ja.wikipedia.org/wiki/別府市).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/千葉ポートパーク](https://ja.wikipedia.org/wiki/千葉ポートパーク).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/土合駅](https://ja.wikipedia.org/wiki/土合駅).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/大樹寺](https://ja.wikipedia.org/wiki/大樹寺).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/太宰府市](https://ja.wikipedia.org/wiki/太宰府市).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/安土城](https://ja.wikipedia.org/wiki/安土城).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/富士宮市](https://ja.wikipedia.org/wiki/富士宮市).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/富士急ハイランド](https://ja.wikipedia.org/wiki/富士急ハイランド).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/富士河口湖町](https://ja.wikipedia.org/wiki/富士河口湖町).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/富良野市](https://ja.wikipedia.org/wiki/富良野市).
+
+### america-mura
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### azuchi-castle
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### beppu-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### bitchu-matsuyama-castle
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### chiba-port-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### daijuji-temple
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### dazaifu-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### doai-station
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### expo-70-commemorative-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### fuji-q-highland
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### fujikawaguchiko-town
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### fujinomiya-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### furano-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### galaxcity
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### gero-onsen
+
+- Changed paths: `wikipediaTitle`, `wikipediaLanguage`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
