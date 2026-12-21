@@ -134,6 +134,21 @@ describe("DestinationDetailBeforeYouGo missing-route & localization (KAI-472)", 
     expect(link?.textContent).toBe("Get directions");
   });
 
+  it("falls back to a destination-only directions link when journey directionsHref is absent", () => {
+    const el = renderLogistics({
+      directionsHref: undefined,
+      directionsLabel: undefined,
+    });
+    const link = el.querySelector<HTMLAnchorElement>(
+      '[data-testid="no-route-directions-link"]',
+    );
+    expect(link).not.toBeNull();
+    expect(link?.getAttribute("href")).toBe(
+      "https://www.google.com/maps/dir/?api=1&destination=34.8394,134.6939",
+    );
+    expect(link?.textContent).toBe("Get directions");
+  });
+
   it("localizes partial local journey mode labels instead of rendering raw slugs in Japanese", () => {
     const partialJourney = {
       legs: [{ mode: "train" }, { mode: "bus" }],

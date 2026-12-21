@@ -307,6 +307,15 @@ export function DestinationDetailBeforeYouGo({
   const [compareRoutes, setCompareRoutes] = useState(false);
   const comparing =
     compareRoutes && availableModes.length > 1 && !sameOriginAnchorDestination;
+  const fallbackDirectionsHref =
+    directionsHref ??
+    (destination.coordinates &&
+    Number.isFinite(destination.coordinates.lat) &&
+    Number.isFinite(destination.coordinates.lng)
+      ? `https://www.google.com/maps/dir/?api=1&destination=${destination.coordinates.lat},${destination.coordinates.lng}`
+      : undefined);
+  const fallbackDirectionsLabel =
+    directionsLabel ?? (locale === "ja" ? "ルート案内" : "Get directions");
   const carSelected =
     selectedTransport === "car" || selectedTransport === "my_car";
   const activeRowMode =
@@ -500,16 +509,16 @@ export function DestinationDetailBeforeYouGo({
                               {copy.transportUnavailable}
                             </span>
                           )}
-                          {directionsHref && directionsLabel && (
+                          {fallbackDirectionsHref && (
                             <div>
                               <a
-                                href={directionsHref}
+                                href={fallbackDirectionsHref}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 data-testid="no-route-directions-link"
                                 className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:underline dark:text-emerald-400"
                               >
-                                {directionsLabel}
+                                {fallbackDirectionsLabel}
                               </a>
                             </div>
                           )}
