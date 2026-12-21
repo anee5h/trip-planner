@@ -155,9 +155,9 @@ test("KAI-276: Detail to Compare modal keeps Ueno party and estimate context", a
   });
   await page.goto("/destinations/ueno-zoo");
   await expect(page.locator("h1").first()).toBeVisible();
-  const detailCostText = await page
-    .getByTestId("trip-cost-breakdown")
-    .innerText();
+  await page.locator("#detail-tab-cost").click();
+  await page.getByTestId("calculate-budget-button").click();
+  const detailCostText = await page.getByTestId("trip-cost-total").innerText();
   const detailRange = detailCostText.match(/¥([\d.]+)k[–-]¥?([\d.]+)k/);
   expect(detailRange).not.toBeNull();
   // On phones the secondary actions sit behind the More button (KAI-479).

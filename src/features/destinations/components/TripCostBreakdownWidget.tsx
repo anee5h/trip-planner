@@ -1,6 +1,8 @@
 import {
   editPlanCosts,
   editTripCosts,
+  formatEditableDefault,
+  parseAllowance,
   useTripAllowances,
   withAllowances,
 } from "./useTripAllowances";
@@ -17,24 +19,20 @@ import {
 } from "@/shared/services/budget/BudgetService";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { Card, CardContent } from "@/shared/components/ui/card";
-import { Badge } from "@/shared/components/ui/badge";
 import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
 import { ProvenanceBadge } from "@/shared/components/ui/ProvenanceBadge";
 import { CarCostRows } from "./CarCostRows";
 import { CarTollBadge } from "./CarTollBadge";
-import { Button } from "@/shared/components/ui/button";
 import {
-  JapaneseYen,
+  Calculator,
   Train,
   Car,
   Ticket,
   CheckCircle2,
   Users,
   User,
-  Sparkles,
-  ChevronDown,
-  ChevronUp,
   BedDouble,
+  RotateCcw,
 } from "lucide-react";
 import {
   findLowerCostAlternativeCandidates,
@@ -145,15 +143,17 @@ export function TripCostBreakdownWidget({
   const localAllowances = useTripAllowances(`${destination.id}:${duration}`);
   const {
     overrides,
+    hasEdits,
     reset,
     inputs,
     mealsRange,
     otherRange,
     allowances,
+    allowanceRange,
     update,
   } = tripAllowances ?? localAllowances;
   const otherLabel = t("planner.budgetEstimate.otherAllowance");
-  const [isExpanded, setIsExpanded] = useState(defaultExpanded);
+  const [isCalculated, setIsCalculated] = useState(defaultExpanded);
   const [viewMode, setViewMode] = useState<"party" | "perPerson">("party");
   const shouldIncludeOriginTravel = includeOriginTravel ?? Boolean(homeCoords);
 
@@ -195,7 +195,8 @@ export function TripCostBreakdownWidget({
 
   const engineResult = editTripCosts(originalEstimate, overrides);
   const customBudget =
-    Object.values(overrides).some(Boolean) || Boolean(mealsRange || otherRange);
+    Object.values(overrides).some(Boolean) ||
+    Boolean(parseAllowance(inputs.meals) || parseAllowance(inputs.other));
   const money = (range: readonly [number, number]) => {
     const [low, high] = range.map((n) => Math.round(n).toLocaleString(locale));
     return low === high
@@ -327,7 +328,7 @@ export function TripCostBreakdownWidget({
       : undefined
     : componentRange(mealsComp);
   const applyAllowances = (range: readonly [number, number]) =>
-    withAllowances(range, defaultMealsRange, allowances);
+    withAllowances(range, defaultMealsRange, allowanceRange);
   const accommodationRange: [number, number] | undefined = planCostBreakdown
     ? planCostBreakdown.accommodation?.applicable &&
       planCostBreakdown.accommodation.knownNumeric
@@ -650,7 +651,7 @@ export function TripCostBreakdownWidget({
     ? classifyPlanBudgetFit(planCostBreakdown, totalRange, budget)
     : null;
   const lowerCostAlternatives = useMemo(() => {
-    if (!isExpanded) return [];
+    if (!isCalculated) return [];
     const candidates = findLowerCostAlternativeCandidates(
       destination,
       catalogue,
@@ -675,7 +676,7 @@ export function TripCostBreakdownWidget({
       planStopIds,
     );
   }, [
-    isExpanded,
+    isCalculated,
     destination,
     catalogue,
     partySize,
@@ -729,25 +730,15 @@ export function TripCostBreakdownWidget({
             ? t("planner.budgetEstimate.includesEstimatedOrigin")
             : t("planner.budgetEstimate.fullTripEstimate");
 
-  const totalMax = displayedTotalRange?.[1];
-
-  function getCategoryWidth(amount: number): number {
-    if (!totalMax || amount <= 0) return 0;
-    return Math.min(100, Math.max(8, Math.round((amount / totalMax) * 100)));
-  }
-
-  const handleToggleExpand = () => {
-    const nextState = !isExpanded;
-    setIsExpanded(nextState);
-    if (nextState) {
-      onExpand?.();
-      recommendationAnalytics.trackPlanningToolEvent(
-        "cost_breakdown_opened",
-        destination.id,
-        { partySize },
-        locale,
-      );
-    }
+  const handleCalculateBudget = () => {
+    setIsCalculated(true);
+    onExpand?.();
+    recommendationAnalytics.trackPlanningToolEvent?.(
+      "cost_breakdown_opened",
+      destination.id,
+      { partySize },
+      locale,
+    );
   };
 
   const displayBudget = (content: React.ReactElement) => (
@@ -755,7 +746,7 @@ export function TripCostBreakdownWidget({
   );
   if (pendingSelection) {
     return displayBudget(
-      <p className="rounded-card bg-muted p-5 text-sm">
+      <p className="rounded-card border border-slate-200 bg-white p-5 text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-300">
         {t("destination.stops.generate")}
       </p>,
     );
@@ -764,26 +755,16 @@ export function TripCostBreakdownWidget({
     [t("planner.budgetEstimate.meals"), mealsRange],
     [otherLabel, otherRange],
   ] as const;
-  const partyCosts = [
-    [t("planner.budgetEstimate.originTravel"), originTransportRange],
-    [t("planner.budgetEstimate.localTransport"), localTransportRange],
-    [t("planner.budgetEstimate.admissionTickets"), admissionRange],
-    ...allowanceRows,
-    [
-      t("planner.budgetEstimate.accommodation"),
-      hasAccommodationAllowance ? accommodationRange : undefined,
-    ],
-  ] as const;
   if (showCompactUnavailableCost) {
     return displayBudget(
       <Card
         data-testid="trip-cost-breakdown"
         data-cost-state="unavailable-compact"
-        className="border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900"
+        className="border border-slate-200 bg-white shadow-none dark:border-slate-800 dark:bg-slate-900/60"
       >
         <CardContent className="flex items-start justify-between gap-3 px-4 py-3">
           <div className="min-w-0">
-            <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
+            <h3 className="text-sm font-bold text-slate-900 dark:text-white">
               {t("planner.budgetEstimate.onSiteShort")}
             </h3>
             <p className="mt-1 text-xs text-slate-500 dark:text-slate-300">
@@ -792,7 +773,7 @@ export function TripCostBreakdownWidget({
           </div>
           <div className="flex shrink-0 flex-col items-end gap-1 text-right">
             <EvidenceStateBadge state="unavailable" />
-            <span className="text-xs font-bold text-slate-600 dark:text-slate-300">
+            <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
               {t("planner.budgetEstimate.costUnavailable")}
             </span>
           </div>
@@ -818,6 +799,9 @@ export function TripCostBreakdownWidget({
     );
     if (key === "accommodation" && accommodationNights === 0) return [];
     if (!planRow && !estimateRow) return [];
+    const excluded =
+      (planRow && !planRow.applicable) ||
+      estimateRow?.cost.kind === "not_applicable";
     const range: [number, number] | undefined = planRow?.knownNumeric
       ? [planRow.min, planRow.max]
       : componentRange(estimateRow);
@@ -825,46 +809,87 @@ export function TripCostBreakdownWidget({
       {
         key,
         label,
-        range: overrides[key],
-        placeholder:
-          (planRow && !planRow.applicable) ||
-          estimateRow?.cost.kind === "not_applicable"
-            ? t("planner.budgetEstimate.excludedInput")
-            : range
-              ? money(range)
-              : t("planner.budgetEstimate.costUnavailable"),
+        defaultValue: excluded ? "" : formatEditableDefault(range),
+        placeholder: excluded
+          ? t("planner.budgetEstimate.excludedInput")
+          : range
+            ? ""
+            : t("planner.budgetEstimate.costUnavailable"),
+        isNumericOnly: false,
       },
     ];
   });
   const inputRows = [
     ...editable,
     {
-      key: "meals",
+      key: "meals" as const,
       label: t("planner.budgetEstimate.meals"),
-      range: mealsRange,
-      placeholder: "¥0",
+      defaultValue: "0",
+      placeholder: "0",
+      isNumericOnly: true,
     },
-    { key: "other", label: otherLabel, range: otherRange, placeholder: "¥0" },
-  ] as const;
+    {
+      key: "other" as const,
+      label: otherLabel,
+      defaultValue: "0",
+      placeholder: "0",
+      isNumericOnly: true,
+    },
+  ];
+
+  const totalHeadline =
+    viewMode === "perPerson"
+      ? adjustedExpandedPartialLabel
+        ? adjustedExpandedPartialLabel
+        : (planCostBreakdown?.completeness === "complete" &&
+              (planCostBreakdown.hasNumericTotal === false ||
+                noRemainingNumericCost)) ||
+            (!planCostBreakdown &&
+              engineResult?.completeness === "complete" &&
+              noRemainingNumericCost)
+          ? locale === "ja"
+            ? "対象となる料金項目なし"
+            : "No applicable priced components"
+          : hasEffectiveKnownCost
+            ? formatTotal(displayedTotalRange)
+            : locale === "ja"
+              ? "料金不明"
+              : "Cost unavailable"
+      : partialHeadline ||
+          adjustedPartialPlanLabel ||
+          adjustedEnginePartialLabel
+        ? (partialHeadline ??
+          adjustedPartialPlanLabel ??
+          adjustedEnginePartialLabel)
+        : (planCostBreakdown?.completeness === "complete" &&
+              (planCostBreakdown.hasNumericTotal === false ||
+                noRemainingNumericCost)) ||
+            (!planCostBreakdown &&
+              engineResult?.completeness === "complete" &&
+              noRemainingNumericCost)
+          ? locale === "ja"
+            ? "対象となる料金項目なし"
+            : "No applicable priced components"
+          : hasEffectiveKnownCost
+            ? formatTotal(totalRange)
+            : locale === "ja"
+              ? "料金不明"
+              : "Cost unavailable";
+
   return displayBudget(
     <Card
       data-testid="trip-cost-breakdown"
-      className="min-w-0 rounded-card border-0 shadow-none bg-slate-100 dark:bg-slate-900"
+      className="min-w-0 rounded-card border border-slate-200/90 bg-white shadow-none dark:border-slate-800 dark:bg-slate-900/60"
     >
-      <CardContent className="p-4 sm:p-5 space-y-4">
-        <div className="flex flex-col items-start gap-4">
-          <div>
-            <div className="flex items-center gap-2 flex-wrap mb-1">
-              <h3 className="text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
-                <JapaneseYen className="w-5 h-5 text-emerald-700 dark:text-emerald-300" />
-                {headerTitle}
-              </h3>
-              {customBudget && (
-                <span className="text-xs font-medium text-emerald-800 dark:text-emerald-300">
-                  {t("planner.budgetEstimate.customBudget")}
-                </span>
-              )}
-              {badgeState && (!customBudget || badgeState === "partial") && (
+      <CardContent className="p-4 sm:p-5 space-y-5">
+        <div className="space-y-1">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="text-base font-bold tracking-tight text-slate-900 dark:text-white">
+              {headerTitle}
+            </h3>
+            {isCalculated &&
+              badgeState &&
+              (!customBudget || badgeState === "partial") && (
                 <ProvenanceBadge
                   tier={badgeState}
                   label={
@@ -884,328 +909,258 @@ export function TripCostBreakdownWidget({
                   }
                 />
               )}
-            </div>
-            <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              {planBudgetState && budget != null && (
-                <span
-                  data-testid="plan-budget-fit"
-                  className="block font-semibold"
-                >
-                  {t(`planner.budgetEstimate.${planBudgetState}`, {
-                    amount: budget.toLocaleString("en-US"),
-                  })}
-                </span>
-              )}
-              {mandatoryAdmissionDisclosure
-                ? `${t("planner.budgetEstimate.partialTotal")} — ${mandatoryAdmissionDisclosure}`
-                : budgetScopeNotice}
-            </p>
           </div>
+          <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+            {t("planner.budgetEstimate.allowanceScope")}
+          </p>
+        </div>
 
-          <fieldset className="w-full min-w-0 space-y-2 text-sm">
-            <legend className="font-semibold">
-              {t("planner.budgetEstimate.allowances")}
-            </legend>
-            <p className="text-xs text-slate-600 dark:text-slate-300">
-              {t("planner.budgetEstimate.allowanceScope")}
-            </p>
-            <div className="space-y-2">
-              {inputRows.map(({ key, label, range, placeholder }) => {
-                const value = inputs[key];
+        <fieldset className="w-full min-w-0 space-y-3 text-sm">
+          <legend className="sr-only">
+            {t("planner.budgetEstimate.allowances")}
+          </legend>
+          <div className="divide-y divide-slate-100 dark:divide-slate-800/80">
+            {inputRows.map(
+              ({ key, label, defaultValue, placeholder, isNumericOnly }) => {
+                const rawInput = inputs[key];
+                const value = rawInput !== undefined ? rawInput : defaultValue;
+                const isInvalid =
+                  rawInput !== undefined &&
+                  rawInput.trim() !== "" &&
+                  !parseAllowance(rawInput);
                 return (
-                  <label
-                    key={key}
-                    className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] items-center gap-x-2 font-medium"
-                  >
-                    <span>
-                      {label}
-                      {range && (
-                        <span className="block text-xs font-normal text-slate-500 dark:text-slate-300">
-                          {placeholder}
+                  <div key={key} className="py-2 first:pt-0 last:pb-0">
+                    <label className="grid grid-cols-[minmax(0,1fr)_minmax(0,10.5rem)] items-center gap-x-3">
+                      <span className="text-sm font-medium text-slate-700 dark:text-slate-200">
+                        {label}
+                      </span>
+                      <div className="relative flex items-center">
+                        <span
+                          aria-hidden="true"
+                          className="pointer-events-none absolute left-3 text-sm text-slate-400 dark:text-slate-500"
+                        >
+                          ¥
                         </span>
-                      )}
-                    </span>
-                    <input
-                      type="text"
-                      inputMode="numeric"
-                      dir="ltr"
-                      placeholder={placeholder}
-                      aria-label={label}
-                      autoComplete="off"
-                      className="min-h-11 w-full rounded-control border border-input bg-background px-2 text-right text-base tabular-nums placeholder:text-slate-600 dark:placeholder:text-slate-300"
-                      data-testid={`custom-${key}-input`}
-                      value={value}
-                      aria-invalid={!!value && !range}
-                      onChange={(event) =>
-                        update(key, event.currentTarget.value)
-                      }
-                    />
-                    {value && !range && (
+                        <input
+                          type="text"
+                          inputMode={isNumericOnly ? "numeric" : "text"}
+                          dir="ltr"
+                          placeholder={placeholder}
+                          aria-label={label}
+                          autoComplete="off"
+                          className="min-h-11 w-full rounded-control border border-input bg-background pl-7 pr-3 text-right text-sm font-medium tabular-nums text-foreground placeholder:text-slate-400 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-emerald-600 dark:placeholder:text-slate-500"
+                          data-testid={`custom-${key}-input`}
+                          value={value}
+                          aria-invalid={isInvalid}
+                          onChange={(event) =>
+                            update(key, event.currentTarget.value)
+                          }
+                        />
+                      </div>
+                    </label>
+                    {isInvalid && (
                       <span
                         role="alert"
-                        className="col-span-2 text-xs text-red-700 dark:text-red-300"
+                        className="mt-1 block text-right text-xs text-red-700 dark:text-red-300"
                         data-testid={`custom-${key}-error`}
                       >
                         {t("planner.budgetEstimate.invalidReserve")}
                       </span>
                     )}
-                  </label>
+                  </div>
                 );
-              })}
-            </div>
-            {inputRows.some(({ key }) => inputs[key] !== "") && (
+              },
+            )}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 pt-1">
+            {!isCalculated && (
               <button
                 type="button"
-                className="min-h-11 scroll-my-32 text-sm font-semibold text-emerald-800 dark:text-emerald-300"
+                data-testid="calculate-budget-button"
+                onClick={handleCalculateBudget}
+                className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-control bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-800 active:bg-emerald-900"
+              >
+                <Calculator className="size-4 shrink-0" aria-hidden="true" />
+                <span>{t("planner.budgetEstimate.calculateBudget")}</span>
+              </button>
+            )}
+            {hasEdits && (
+              <button
+                type="button"
+                className="inline-flex min-h-11 scroll-my-32 items-center gap-1.5 rounded-control px-2 text-xs font-semibold text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
                 data-testid="reset-budget"
                 onClick={reset}
               >
-                {t("planner.budgetEstimate.resetBudget")}
+                <RotateCcw className="size-3.5 shrink-0" aria-hidden="true" />
+                <span>{t("planner.budgetEstimate.resetBudget")}</span>
               </button>
             )}
-          </fieldset>
-          <div
-            data-testid="trip-cost-actions"
-            className="flex w-full flex-col items-stretch gap-2 self-stretch sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3"
-          >
-            <div className="text-left">
-              {totalRange && (
-                <div className="text-sm text-slate-600 dark:text-slate-300 font-medium">
-                  {t("planner.budgetEstimate.totalPartyCost", {
-                    count: partySize,
-                  })}
-                </div>
-              )}
-              <div
-                data-testid="trip-cost-total"
-                aria-live="polite"
-                aria-atomic="true"
-                className="break-words text-2xl sm:text-3xl font-bold tracking-tight tabular-nums text-slate-900 dark:text-white"
-              >
-                {partialHeadline ||
-                adjustedPartialPlanLabel ||
-                adjustedEnginePartialLabel
-                  ? (partialHeadline ??
-                    adjustedPartialPlanLabel ??
-                    adjustedEnginePartialLabel)
-                  : // KAI-219A final N/A guard: a COMPLETE plan with no
-                    // numeric cost claim (all-N/A) shows an honest
-                    // non-numeric summary — never an overall ¥0.
-                    (planCostBreakdown?.completeness === "complete" &&
-                        (planCostBreakdown.hasNumericTotal === false ||
-                          noRemainingNumericCost)) ||
-                      (!planCostBreakdown &&
-                        engineResult?.completeness === "complete" &&
-                        noRemainingNumericCost)
-                    ? locale === "ja"
-                      ? "対象となる料金項目なし"
-                      : "No applicable priced components"
-                    : hasEffectiveKnownCost
-                      ? formatTotal(totalRange)
-                      : locale === "ja"
-                        ? "料金不明"
-                        : "Cost unavailable"}
-              </div>
-            </div>
-
-            <Button
-              variant="outline"
-              onClick={handleToggleExpand}
-              aria-expanded={isExpanded}
-              className="min-h-[44px] w-full shrink-0 rounded-xl px-3.5 text-xs font-bold sm:w-auto flex items-center gap-1.5"
-            >
-              <span>
-                {isExpanded
-                  ? locale === "ja"
-                    ? "閉じる"
-                    : "Hide details"
-                  : locale === "ja"
-                    ? "費用内訳を表示"
-                    : "View cost breakdown"}
-              </span>
-              {isExpanded ? (
-                <ChevronUp className="w-4 h-4" />
-              ) : (
-                <ChevronDown className="w-4 h-4" />
-              )}
-            </Button>
           </div>
-        </div>
+        </fieldset>
 
-        {!isExpanded && partyCosts.some(([, range]) => range) && (
-          <dl data-testid="party-cost-components" className="space-y-1 text-sm">
-            <dt className="font-semibold">
-              {t("planner.budgetEstimate.partyCosts", { count: partySize })}
-              {budgetTier && ` · ${t(`home.budgets.${budgetTier}`)}`}
-            </dt>
-            <dd className="divide-y divide-slate-200 dark:divide-slate-700">
-              {partyCosts.map(
-                ([label, range]) =>
-                  range && (
-                    <p
-                      key={label}
-                      className="flex flex-wrap justify-between gap-x-3 py-2"
-                    >
-                      <span>{label}</span>
-                      <span className="font-medium tabular-nums">
-                        {formatLine(range)}
-                      </span>
-                    </p>
-                  ),
-              )}
-              {admissionPricingNote && admissionRange && (
-                <p className="text-xs">{admissionPricingNote}</p>
-              )}
-            </dd>
-          </dl>
-        )}
-        {isExpanded && (
-          <div className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-3 animate-in fade-in duration-200">
-            <div className="flex flex-wrap gap-2 items-center justify-between">
-              <span className="text-sm font-semibold">
-                {locale === "ja" ? "項目別内訳" : "Breakdown"}
-              </span>
+        {isCalculated && (
+          <div
+            data-testid="trip-cost-result"
+            className="space-y-4 border-t border-slate-200 pt-5 dark:border-slate-800 animate-in fade-in duration-200"
+          >
+            <div
+              data-testid="trip-cost-actions"
+              className="flex flex-wrap items-start justify-between gap-3"
+            >
+              <div className="min-w-0 text-left">
+                <div className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                  {viewMode === "party"
+                    ? t("planner.budgetEstimate.totalPartyCost", {
+                        count: partySize,
+                      })
+                    : locale === "ja"
+                      ? "1名あたり"
+                      : "Per Person"}
+                </div>
+                <div
+                  data-testid="trip-cost-total"
+                  aria-live="polite"
+                  aria-atomic="true"
+                  className="mt-0.5 break-words text-2xl font-bold tracking-tight tabular-nums text-slate-900 dark:text-white sm:text-3xl"
+                >
+                  {totalHeadline}
+                </div>
+              </div>
 
-              <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-lg text-xs font-semibold">
+              <div className="inline-flex items-center gap-1 rounded-control bg-slate-100 p-1 text-xs font-semibold dark:bg-slate-800">
                 <button
+                  type="button"
                   aria-pressed={viewMode === "party"}
                   onClick={() => setViewMode("party")}
-                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md min-h-[36px] transition-colors duration-fast ${
+                  className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-md px-2.5 py-1 transition-colors duration-fast ${
                     viewMode === "party"
-                      ? "bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm font-bold"
-                      : "text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
+                      ? "bg-white text-slate-900 shadow-xs dark:bg-slate-700 dark:text-white"
+                      : "text-slate-500 hover:text-slate-800 dark:text-slate-300 dark:hover:text-white"
                   }`}
                 >
-                  <Users className="w-3.5 h-3.5" />
+                  <Users className="size-3.5" aria-hidden="true" />
                   {locale === "ja"
                     ? `グループ (${partySize}名)`
                     : `Party (${partySize})`}
                 </button>
                 <button
+                  type="button"
                   aria-pressed={viewMode === "perPerson"}
                   onClick={() => setViewMode("perPerson")}
-                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md min-h-[36px] transition-colors duration-fast ${
+                  className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-md px-2.5 py-1 transition-colors duration-fast ${
                     viewMode === "perPerson"
-                      ? "bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm font-bold"
-                      : "text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
+                      ? "bg-white text-slate-900 shadow-xs dark:bg-slate-700 dark:text-white"
+                      : "text-slate-500 hover:text-slate-800 dark:text-slate-300 dark:hover:text-white"
                   }`}
                 >
-                  <User className="w-3.5 h-3.5" />
+                  <User className="size-3.5" aria-hidden="true" />
                   {locale === "ja" ? "1名あたり" : "Per Person"}
                 </button>
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div>
-                {viewMode === "perPerson" && (
-                  <>
-                    <span className="text-sm font-semibold">
-                      {locale === "ja" ? "1名あたり" : "Per Person"}
-                    </span>
-                    <div className="text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">
-                      {adjustedExpandedPartialLabel
-                        ? adjustedExpandedPartialLabel
-                        : // KAI-219A final N/A guard: a COMPLETE plan with no
-                          // numeric cost claim shows the honest non-numeric
-                          // summary — never an overall ¥0.
-                          (planCostBreakdown?.completeness === "complete" &&
-                              (planCostBreakdown.hasNumericTotal === false ||
-                                noRemainingNumericCost)) ||
-                            (!planCostBreakdown &&
-                              engineResult?.completeness === "complete" &&
-                              noRemainingNumericCost)
-                          ? locale === "ja"
-                            ? "対象となる料金項目なし"
-                            : "No applicable priced components"
-                          : hasEffectiveKnownCost
-                            ? formatTotal(displayedTotalRange)
-                            : locale === "ja"
-                              ? "料金不明"
-                              : "Cost unavailable"}
-                    </div>
-                  </>
-                )}
-                {defaultMealsRange && displayedNonMealSubtotal && (
-                  <div
-                    data-testid="meal-split-summary"
-                    className="mt-1.5 flex flex-wrap gap-x-3 gap-y-0.5 text-[11px] text-slate-600 dark:text-slate-300"
+            {(planBudgetState && budget != null) ||
+            mandatoryAdmissionDisclosure ||
+            partialPlanLabel ||
+            enginePartialLabel ||
+            budgetScopeNotice ? (
+              <div className="space-y-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                {planBudgetState && budget != null && (
+                  <p
+                    data-testid="plan-budget-fit"
+                    className="font-semibold text-slate-800 dark:text-slate-100"
                   >
-                    <span>
-                      {hasAccommodationAllowance
-                        ? t("planner.budgetEstimate.travelEntryAndStay")
-                        : t("planner.budgetEstimate.travelAndEntry")}{" "}
-                      {formatLine(displayedNonMealSubtotal)}
-                    </span>
-                    <span>·</span>
-                    <span>
-                      {t("planner.budgetEstimate.meals")}{" "}
-                      {mealsRange
-                        ? formatLine(displayRange(mealsRange))
-                        : t("planner.budgetEstimate.mealsExcluded")}
-                    </span>
-                    {otherRange && (
-                      <span>
-                        {otherLabel} {formatLine(displayRange(otherRange))}
-                      </span>
-                    )}
-                  </div>
+                    {t(`planner.budgetEstimate.${planBudgetState}`, {
+                      amount: budget.toLocaleString("en-US"),
+                    })}
+                  </p>
                 )}
+                <p>
+                  {mandatoryAdmissionDisclosure
+                    ? `${t("planner.budgetEstimate.partialTotal")} — ${mandatoryAdmissionDisclosure}`
+                    : budgetScopeNotice}
+                </p>
                 {(partialPlanLabel || enginePartialLabel) &&
                   (planCostBreakdown?.completeness === "partial" ||
                     engineResult?.completeness === "partial") && (
-                    <div className="text-[11px] text-amber-600 dark:text-amber-400 mt-1">
+                    <p className="font-medium text-amber-700 dark:text-amber-300">
                       {missingComponentsText ??
                         t("planner.budgetEstimate.unknownComponents")}
-                    </div>
+                    </p>
                   )}
               </div>
+            ) : null}
 
-              {isFreeAdmission && (
-                <Badge className="bg-emerald-700 text-white font-bold px-3 py-1 text-xs shadow-sm">
-                  <CheckCircle2 className="w-3.5 h-3.5 mr-1 inline" />
-                  {!planCostBreakdown &&
-                  destination.kind === "museum" &&
-                  destination.admission?.scope === "general_entry"
-                    ? t("destination.heroFacts.generalFree")
-                    : locale === "ja"
-                      ? "入場無料"
-                      : "Free Admission"}
-                </Badge>
-              )}
-            </div>
+            {defaultMealsRange && displayedNonMealSubtotal && (
+              <div
+                data-testid="meal-split-summary"
+                className="flex flex-wrap gap-x-2.5 gap-y-0.5 text-xs text-slate-500 dark:text-slate-400"
+              >
+                <span>
+                  {hasAccommodationAllowance
+                    ? t("planner.budgetEstimate.travelEntryAndStay")
+                    : t("planner.budgetEstimate.travelAndEntry")}{" "}
+                  {formatLine(displayedNonMealSubtotal)}
+                </span>
+                <span aria-hidden="true">·</span>
+                <span>
+                  {t("planner.budgetEstimate.meals")}{" "}
+                  {mealsRange
+                    ? formatLine(displayRange(mealsRange))
+                    : t("planner.budgetEstimate.mealsExcluded")}
+                </span>
+                {otherRange && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span>
+                      {otherLabel} {formatLine(displayRange(otherRange))}
+                    </span>
+                  </>
+                )}
+              </div>
+            )}
 
-            <div className="space-y-4">
+            <dl
+              data-testid="party-cost-components"
+              className="divide-y divide-slate-100 border-t border-slate-100 text-sm dark:divide-slate-800/80 dark:border-slate-800/80"
+            >
               {(originTransportRange || originIsUnavailable) && (
-                <div className="space-y-1.5">
-                  <div className="flex justify-between text-xs font-bold">
-                    <span className="text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
+                <div className="space-y-1.5 py-2.5">
+                  <div className="flex items-center justify-between gap-3">
+                    <dt className="flex items-center gap-2 font-medium text-slate-700 dark:text-slate-200">
                       {activeTransportMode === "car" ||
                       activeTransportMode === "my_car" ? (
-                        <Car className="w-4 h-4 text-sky-500 shrink-0" />
+                        <Car
+                          className="size-4 shrink-0 text-slate-400"
+                          aria-hidden="true"
+                        />
                       ) : (
-                        <Train className="w-4 h-4 text-emerald-500 shrink-0" />
+                        <Train
+                          className="size-4 shrink-0 text-slate-400"
+                          aria-hidden="true"
+                        />
                       )}
                       {t("planner.budgetEstimate.originTravel")}
-                    </span>
-                    <span className="text-slate-900 dark:text-white">
+                    </dt>
+                    <dd className="font-semibold tabular-nums text-slate-900 dark:text-white">
                       {originTransportRange
                         ? formatLine(
                             displayRangeOrUndefined(originTransportRange),
                           )
                         : t("planner.budgetEstimate.costUnavailable")}
-                    </span>
+                    </dd>
                   </div>
                   {originIsUnavailable && (
-                    <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-300">
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
                       {t("planner.budgetEstimate.partialOriginUnavailable")}
-                    </div>
+                    </p>
                   )}
                   {(activeTransportMode === "car" ||
                     activeTransportMode === "my_car") &&
                     !overrides.origin_travel &&
                     (hasOriginTransport || originTollsExcluded) && (
-                      <>
+                      <div className="pl-6 space-y-1">
                         <CarCostRows
                           route={carRoute}
                           options={carCostOptions}
@@ -1216,99 +1171,105 @@ export function TripCostBreakdownWidget({
                           tollsExcluded={originTollsExcluded}
                           align="left"
                         />
-                      </>
+                      </div>
                     )}
                   {originTollsExcluded && (
-                    <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-300">
+                    <p className="pl-6 text-xs text-slate-500 dark:text-slate-400">
                       {t("planner.budgetEstimate.tollsExcluded")}
-                    </div>
+                    </p>
                   )}
-                  <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                    <div
-                      className="h-full bg-emerald-700 rounded-full transition-[width] duration-celebration ease-motion"
-                      style={{
-                        width: `${getCategoryWidth(
-                          displayRangeOrUndefined(originTransportRange)?.[1] ??
-                            0,
-                        )}%`,
-                      }}
-                    />
-                  </div>
                 </div>
               )}
 
               {localTransportRange && (
-                <div className="space-y-1.5">
-                  <div className="flex justify-between text-xs font-bold">
-                    <span className="text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                      <Train className="w-4 h-4 text-emerald-500 shrink-0" />
-                      {t("planner.budgetEstimate.localTransport")}
-                    </span>
-                    <span className="text-slate-900 dark:text-white">
-                      {formatLine(displayRangeOrUndefined(localTransportRange))}
-                    </span>
-                  </div>
-                  <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                    <div
-                      className="h-full bg-emerald-500 rounded-full transition-[width] duration-celebration ease-motion"
-                      style={{
-                        width: `${getCategoryWidth(
-                          displayRangeOrUndefined(localTransportRange)?.[1] ??
-                            0,
-                        )}%`,
-                      }}
+                <div className="flex items-center justify-between gap-3 py-2.5">
+                  <dt className="flex items-center gap-2 font-medium text-slate-700 dark:text-slate-200">
+                    <Train
+                      className="size-4 shrink-0 text-slate-400"
+                      aria-hidden="true"
                     />
-                  </div>
+                    {t("planner.budgetEstimate.localTransport")}
+                  </dt>
+                  <dd className="font-semibold tabular-nums text-slate-900 dark:text-white">
+                    {formatLine(displayRangeOrUndefined(localTransportRange))}
+                  </dd>
                 </div>
               )}
 
               {showAdmissionRow && (
-                <div className="space-y-1.5">
-                  <div className="flex justify-between text-xs font-bold">
-                    <span className="text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                      <Ticket className="w-4 h-4 text-purple-500 shrink-0" />
+                <div className="space-y-1 py-2.5">
+                  <div className="flex items-center justify-between gap-3">
+                    <dt className="flex items-center gap-2 font-medium text-slate-700 dark:text-slate-200">
+                      <Ticket
+                        className="size-4 shrink-0 text-slate-400"
+                        aria-hidden="true"
+                      />
                       {t("planner.budgetEstimate.admissionTickets")}
-                    </span>
-                    <span className="text-slate-900 dark:text-white">
-                      {(() => {
-                        // Component-level displayability: bounded admission
-                        // shows its range even when the trip is partial; free
-                        // shows Free; unknown remains unknown/unavailable.
-                        if (isFreeAdmission) {
-                          return locale === "ja" ? "無料" : "Free";
-                        }
-                        if (admissionRange) {
-                          return formatLine(
-                            displayRangeOrUndefined(admissionRange),
-                          );
-                        }
-                        if (planCostBreakdown?.admission.source === "unknown") {
-                          return locale === "ja"
-                            ? "変動・未確認"
-                            : "Variable / unknown admission";
-                        }
-                        return locale === "ja"
-                          ? "料金不明"
-                          : "Cost unavailable";
-                      })()}
-                    </span>
+                    </dt>
+                    <dd className="flex items-center gap-1.5 font-semibold tabular-nums text-slate-900 dark:text-white">
+                      {isFreeAdmission ? (
+                        <span className="inline-flex items-center gap-1 text-emerald-700 dark:text-emerald-300">
+                          <CheckCircle2
+                            className="size-3.5 shrink-0"
+                            aria-hidden="true"
+                          />
+                          {!planCostBreakdown &&
+                          destination.kind === "museum" &&
+                          destination.admission?.scope === "general_entry"
+                            ? t("destination.heroFacts.generalFree")
+                            : locale === "ja"
+                              ? "無料"
+                              : "Free"}
+                        </span>
+                      ) : admissionRange ? (
+                        formatLine(displayRangeOrUndefined(admissionRange))
+                      ) : planCostBreakdown?.admission.source === "unknown" ? (
+                        locale === "ja" ? (
+                          "変動・未確認"
+                        ) : (
+                          "Variable / unknown admission"
+                        )
+                      ) : locale === "ja" ? (
+                        "料金不明"
+                      ) : (
+                        "Cost unavailable"
+                      )}
+                    </dd>
                   </div>
                   {admissionPricingNote && (
                     <p
                       data-testid="admission-pricing-note"
-                      className="text-[11px] text-slate-500 dark:text-slate-400"
+                      className="pl-6 text-xs text-slate-500 dark:text-slate-400"
                     >
                       {admissionPricingNote}
                     </p>
                   )}
-                  <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                    <div
-                      className="h-full bg-purple-500 rounded-full transition-[width] duration-celebration ease-motion"
-                      style={{
-                        width: `${isFreeAdmission ? 0 : getCategoryWidth(displayRangeOrUndefined(admissionRange)?.[1] ?? 0)}%`,
-                      }}
-                    />
+                </div>
+              )}
+
+              {hasAccommodationAllowance && (
+                <div className="space-y-1 py-2.5">
+                  <div className="flex items-center justify-between gap-3">
+                    <dt className="flex items-center gap-2 font-medium text-slate-700 dark:text-slate-200">
+                      <BedDouble
+                        className="size-4 shrink-0 text-slate-400"
+                        aria-hidden="true"
+                      />
+                      {t("planner.stayAllowanceRow", {
+                        count: accommodationNights,
+                      })}
+                    </dt>
+                    <dd className="font-semibold tabular-nums text-slate-900 dark:text-white">
+                      {formatLine(
+                        viewMode === "party"
+                          ? accommodationAllowanceRange
+                          : displayRange(accommodationAllowanceRange),
+                      )}
+                    </dd>
                   </div>
+                  <p className="pl-6 text-xs text-slate-500 dark:text-slate-400">
+                    {t("planner.stayAllowanceNote")}
+                  </p>
                 </div>
               )}
 
@@ -1317,63 +1278,27 @@ export function TripCostBreakdownWidget({
                   range && (
                     <div
                       key={label}
-                      className="flex justify-between gap-2 text-sm"
+                      className="flex items-center justify-between gap-3 py-2.5"
                     >
-                      <span>{label}</span>
-                      <span className="font-semibold tabular-nums">
+                      <dt className="font-medium text-slate-700 dark:text-slate-200">
+                        {label}
+                      </dt>
+                      <dd className="font-semibold tabular-nums text-slate-900 dark:text-white">
                         {formatLine(displayRange(range))}
-                      </span>
+                      </dd>
                     </div>
                   ),
               )}
-              {/* Parking remains absent unless a future canonical component
-                  supplies an explicit, bounded parking fact. */}
-
-              {hasAccommodationAllowance && (
-                <div className="space-y-1.5">
-                  <div className="flex justify-between text-xs font-bold">
-                    <span className="text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                      <BedDouble className="w-4 h-4 text-teal-500 shrink-0" />
-                      {t("planner.stayAllowanceRow", {
-                        count: accommodationNights,
-                      })}
-                    </span>
-                    <span className="text-slate-900 dark:text-white">
-                      {formatLine(
-                        viewMode === "party"
-                          ? accommodationAllowanceRange
-                          : displayRange(accommodationAllowanceRange),
-                      )}
-                    </span>
-                  </div>
-                  <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                    <div
-                      className="h-full bg-teal-500 rounded-full transition-[width] duration-celebration ease-motion"
-                      style={{
-                        width: `${getCategoryWidth(
-                          viewMode === "party"
-                            ? accommodationAllowanceRange[1]
-                            : displayRange(accommodationAllowanceRange)[1],
-                        )}%`,
-                      }}
-                    />
-                  </div>
-                  <p className="text-[10px] text-slate-500">
-                    {t("planner.stayAllowanceNote")}
-                  </p>
-                </div>
-              )}
-            </div>
+            </dl>
 
             {lowerCostAlternatives.length > 0 && (
-              <div className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-3">
-                <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
-                  💡{" "}
+              <div className="space-y-3 border-t border-slate-100 pt-4 dark:border-slate-800/80">
+                <h4 className="text-xs font-semibold text-slate-600 dark:text-slate-300">
                   {locale === "ja"
                     ? "より低予算の近隣スポット"
-                    : "Lower-Cost Alternatives Nearby"}
-                </span>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    : "Lower-cost alternatives nearby"}
+                </h4>
+                <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                   {lowerCostAlternatives.map((alt) => {
                     const altLocalized = getLocalizedPlace(alt, locale);
                     const altEstimate = calculateTripEstimateForVisit({
@@ -1417,7 +1342,7 @@ export function TripCostBreakdownWidget({
                             ? { estimateVisitDate: visitDate }
                             : {}),
                         }}
-                        className="flex items-center gap-3 p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-emerald-700/50 transition-colors duration-fast group bg-slate-50/50 dark:bg-slate-800/40"
+                        className="group flex items-center gap-3 rounded-control border border-slate-200 bg-slate-50/60 p-2.5 transition-colors duration-fast hover:border-emerald-700/50 dark:border-slate-800 dark:bg-slate-800/40"
                       >
                         <img
                           src={altLocalized.heroImage}
@@ -1425,20 +1350,19 @@ export function TripCostBreakdownWidget({
                             photoSubject(altLocalized, locale) ??
                             altLocalized.name
                           }
-                          className="w-12 h-12 rounded-lg object-cover shrink-0"
+                          className="size-11 shrink-0 rounded-lg object-cover"
                         />
                         <div className="min-w-0 flex-1 space-y-0.5">
-                          <h5 className="text-xs font-bold text-slate-900 dark:text-white truncate group-hover:text-emerald-700 transition-colors">
+                          <span className="block truncate text-xs font-bold text-slate-900 transition-colors group-hover:text-emerald-700 dark:text-white dark:group-hover:text-emerald-300">
                             {formatPlaceName(altLocalized, locale)}
-                          </h5>
-                          <div className="text-[11px] text-slate-500 dark:text-slate-300 flex items-center gap-1 font-semibold">
-                            <Sparkles className="w-3 h-3 text-amber-500 shrink-0" />
+                          </span>
+                          <span className="block text-xs tabular-nums text-slate-500 dark:text-slate-400">
                             {altRange
                               ? `${locale === "ja" ? "約 " : "Approx. "}${formatLocalizedJPYRange(altRange, locale)}`
                               : locale === "ja"
                                 ? "料金不明"
                                 : "Cost unavailable"}
-                          </div>
+                          </span>
                         </div>
                       </Link>
                     );

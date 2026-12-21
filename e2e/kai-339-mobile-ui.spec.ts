@@ -44,18 +44,24 @@ test("mobile destination labels and partial-cost actions fit at 360px and 390px"
     await page.locator("#detail-tab-plan").click();
     const costBreakdown = page.getByTestId("trip-cost-breakdown");
     await expect(costBreakdown).toBeVisible();
+    const calculateBtn = costBreakdown.getByTestId("calculate-budget-button");
+    await expect(calculateBtn).toBeVisible();
+    await calculateBtn.click();
     const actions = costBreakdown.getByTestId("trip-cost-actions");
     const total = costBreakdown.getByTestId("trip-cost-total");
-    const disclosure = actions.getByRole("button");
-    await expect(disclosure).toBeVisible();
+    await expect(total).toBeVisible();
+    const toggle = actions.getByRole("button").first();
+    await expect(toggle).toBeVisible();
 
     const totalBox = await total.boundingBox();
-    const disclosureBox = await disclosure.boundingBox();
+    const toggleBox = await toggle.boundingBox();
     expect(totalBox).not.toBeNull();
-    expect(disclosureBox).not.toBeNull();
-    expect(disclosureBox!.y).toBeGreaterThanOrEqual(
-      totalBox!.y + totalBox!.height,
-    );
+    expect(toggleBox).not.toBeNull();
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth,
+      ),
+    ).toBe(true);
 
     if (locale === "en") {
       await costBreakdown.screenshot({

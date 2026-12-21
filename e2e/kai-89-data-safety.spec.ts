@@ -183,9 +183,7 @@ test.describe("KAI-89 rendered data safety", () => {
       await page.goto(`/destinations/${id}`);
       if (id === "hiroshima-national-peace-memorial-hall") {
         await page.locator("#detail-tab-plan").click();
-        await expect(
-          page.getByRole("button", { name: "Hide details" }),
-        ).toBeVisible();
+        await page.getByTestId("calculate-budget-button").click();
       }
       await expect(page.locator("body")).toContainText(expected);
       await assertVisibleDataIsSafe(page);
@@ -370,12 +368,13 @@ test.describe("KAI-89 rendered data safety", () => {
     await page.goto("/destinations/engakuji");
     await expect(page.locator("main")).toBeVisible();
     await page.locator("#detail-tab-plan").click();
-    await expect(
-      page.getByRole("button", { name: "Hide details" }),
-    ).toBeVisible();
-    const admissionRow = page.locator("div.flex.justify-between", {
-      hasText: "Admission / Tickets",
-    });
+    await page.getByTestId("calculate-budget-button").click();
+    const admissionRow = page.locator(
+      '[data-testid="party-cost-components"] div',
+      {
+        hasText: "Admission / Tickets",
+      },
+    );
     // ¥500 × 2 guests = ¥1,000, compacted to "¥1k" — the row must show
     // the party-scaled amount, not the per-person ¥500.
     await expect(admissionRow).toContainText(/\b1k\b/);

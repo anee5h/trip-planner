@@ -142,9 +142,7 @@ test.describe("KAI-206 detail-page information architecture", () => {
     await expect(
       page.getByRole("heading", { name: "Estimated trip total", exact: true }),
     ).toHaveCount(1);
-    await expect(
-      page.getByRole("button", { name: "Hide details" }),
-    ).toHaveCount(1);
+    await expect(page.getByTestId("calculate-budget-button")).toHaveCount(1);
     await expect(
       page.locator('section[data-section="top-sights"]'),
     ).toHaveCount(0);

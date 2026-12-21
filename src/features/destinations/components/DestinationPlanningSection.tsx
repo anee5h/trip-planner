@@ -460,7 +460,7 @@ export function DestinationPlanningSection({
     ],
   );
   const tripAllowances = useTripAllowances(`${destination.id}:${duration}`);
-  const { allowances, overrides } = tripAllowances;
+  const { allowanceRange, overrides } = tripAllowances;
   const livePlan = useMemo(
     () =>
       generatedPlan
@@ -476,7 +476,7 @@ export function DestinationPlanningSection({
               : {}),
             totalBudgetRange: savedBudgetRange(
               editPlanCosts(costBreakdown, overrides),
-              allowances,
+              allowanceRange,
             ),
           }
         : null,
@@ -486,7 +486,7 @@ export function DestinationPlanningSection({
       travelDate,
       activeAdmissionSelection,
       costBreakdown,
-      allowances,
+      allowanceRange,
       overrides,
     ],
   );
@@ -501,14 +501,14 @@ export function DestinationPlanningSection({
     <div className="space-y-3 pb-2 md:pb-0">
       <BudgetPlacement host={budgetHost}>
         {hasTicketOptions && (
-          <fieldset className="rounded-xl border border-slate-200 px-3 py-2 dark:border-slate-700">
-            <legend className="px-1 text-xs font-semibold text-slate-700 dark:text-slate-200">
+          <fieldset className="rounded-card border border-slate-200/90 bg-white p-4 space-y-3 dark:border-slate-800 dark:bg-slate-900/60">
+            <legend className="px-1 text-sm font-bold text-slate-900 dark:text-white">
               {t("planner.admissionPartyComposition.title")}
             </legend>
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
               <label
                 htmlFor={childCountInputId}
-                className="text-xs text-slate-600 dark:text-slate-300"
+                className="text-sm font-medium text-slate-700 dark:text-slate-200"
               >
                 {t("planner.admissionPartyComposition.children")}
               </label>
@@ -543,7 +543,7 @@ export function DestinationPlanningSection({
                   });
                   onChildCountChange?.(count);
                 }}
-                className="w-16 rounded-md border border-slate-300 bg-white px-2 py-1 text-sm text-slate-900 dark:border-slate-600 dark:bg-slate-800 dark:text-white"
+                className="min-h-11 w-20 rounded-control border border-input bg-background px-3 py-1.5 text-right text-sm font-medium tabular-nums text-foreground"
               />
               <span
                 id={childCountHelpId}
@@ -562,13 +562,13 @@ export function DestinationPlanningSection({
               <p
                 id={childCountErrorId}
                 role="alert"
-                className="mt-1 text-xs text-red-700 dark:text-red-300"
+                className="text-xs text-red-700 dark:text-red-300"
               >
                 {childCountError}
               </p>
             )}
             {requiredProductIds.length > 1 && (
-              <label className="mt-2 flex flex-col gap-1 text-xs text-slate-700 dark:text-slate-200">
+              <label className="flex flex-col gap-1 text-xs font-medium text-slate-700 dark:text-slate-200">
                 {t("planner.admissionOptions.product")}
                 <select
                   value={selectedTicketSelection?.productId ?? ""}
@@ -577,7 +577,7 @@ export function DestinationPlanningSection({
                       productId: event.currentTarget.value || undefined,
                     })
                   }
-                  className="rounded-md border border-slate-300 bg-white px-2 py-1 text-sm dark:border-slate-600 dark:bg-slate-800"
+                  className="min-h-11 rounded-control border border-input bg-background px-3 py-2 text-sm text-foreground"
                 >
                   <option value="">
                     {t("planner.admissionOptions.choose")}
@@ -598,7 +598,7 @@ export function DestinationPlanningSection({
               </label>
             )}
             {channels.length > 1 && (
-              <label className="mt-2 flex flex-col gap-1 text-xs text-slate-700 dark:text-slate-200">
+              <label className="flex flex-col gap-1 text-xs font-medium text-slate-700 dark:text-slate-200">
                 {t("planner.admissionOptions.channel")}
                 <select
                   aria-label={t("planner.admissionOptions.channel")}
@@ -609,7 +609,7 @@ export function DestinationPlanningSection({
                         undefined) as AdmissionPriceSelection["channel"],
                     })
                   }
-                  className="rounded-md border border-slate-300 bg-white px-2 py-1 text-sm dark:border-slate-600 dark:bg-slate-800"
+                  className="min-h-11 rounded-control border border-input bg-background px-3 py-2 text-sm text-foreground"
                 >
                   <option value="">{t("planner.admissionOptions.any")}</option>
                   {channels.map((channel) => (
@@ -621,7 +621,7 @@ export function DestinationPlanningSection({
               </label>
             )}
             {timeSlots.length > 1 && (
-              <label className="mt-2 flex flex-col gap-1 text-xs text-slate-700 dark:text-slate-200">
+              <label className="flex flex-col gap-1 text-xs font-medium text-slate-700 dark:text-slate-200">
                 {t("planner.admissionOptions.timeSlot")}
                 <select
                   aria-label={t("planner.admissionOptions.timeSlot")}
@@ -631,7 +631,7 @@ export function DestinationPlanningSection({
                       timeSlot: event.currentTarget.value || undefined,
                     })
                   }
-                  className="rounded-md border border-slate-300 bg-white px-2 py-1 text-sm dark:border-slate-600 dark:bg-slate-800"
+                  className="min-h-11 rounded-control border border-input bg-background px-3 py-2 text-sm text-foreground"
                 >
                   <option value="">{t("planner.admissionOptions.any")}</option>
                   {timeSlots.map((timeSlot) => (
@@ -643,14 +643,14 @@ export function DestinationPlanningSection({
               </label>
             )}
             {addOnProductIds.length > 0 && (
-              <div className="mt-2 space-y-1">
+              <div className="space-y-1.5">
                 <p className="text-xs font-medium text-slate-700 dark:text-slate-200">
                   {t("planner.admissionOptions.addOns")}
                 </p>
                 {addOnProductIds.map((productId, index) => (
                   <label
                     key={productId}
-                    className="flex items-center gap-2 text-xs text-slate-700 dark:text-slate-200"
+                    className="flex min-h-9 items-center gap-2 text-sm text-slate-700 dark:text-slate-200"
                   >
                     <input
                       type="checkbox"
@@ -713,7 +713,6 @@ export function DestinationPlanningSection({
         <div className="min-w-0 space-y-4">
           <TripCostBreakdownWidget
             tripAllowances={tripAllowances}
-            defaultExpanded
             pendingSelection={Boolean(
               selectedStopIds && !hasValidGeneratedPlan,
             )}

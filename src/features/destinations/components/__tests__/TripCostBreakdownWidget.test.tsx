@@ -164,6 +164,7 @@ vi.mock("react-router-dom", () => ({
 
 vi.mock("lucide-react", () => ({
   Calculator: () => null,
+  RotateCcw: () => null,
   CircleDashed: () => null,
   CircleHelp: () => null,
   CircleMinus: () => null,
@@ -583,8 +584,60 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     expect(total?.textContent).toBe(before);
   }
 
-  it("shows the party components before expansion and includes only valid other spending", () => {
+  it("hides budget until Calculate budget is clicked, pre-fills editable defaults, and never shows ¥0 under Meals", () => {
     const container = renderWidget({ partySize: 2 });
+    expect(
+      container.querySelector('[data-testid="trip-cost-total"]'),
+    ).toBeNull();
+    expect(
+      container.querySelector('[data-testid="party-cost-components"]'),
+    ).toBeNull();
+
+    // First three inputs are pre-filled with real editable values, not placeholders.
+    const travel = container.querySelector<HTMLInputElement>(
+      '[data-testid="custom-origin_travel-input"]',
+    )!;
+    const local = container.querySelector<HTMLInputElement>(
+      '[data-testid="custom-local_transport-input"]',
+    )!;
+    const tickets = container.querySelector<HTMLInputElement>(
+      '[data-testid="custom-admission-input"]',
+    )!;
+    const meals = container.querySelector<HTMLInputElement>(
+      '[data-testid="custom-meals-input"]',
+    )!;
+    const other = container.querySelector<HTMLInputElement>(
+      '[data-testid="custom-other-input"]',
+    )!;
+    expect(travel.value).toBe("800");
+    expect(local.value).toBe("3000");
+    expect(tickets.value).toBe("3000");
+    expect(meals.value).toBe("0");
+    expect(other.value).toBe("0");
+
+    // Entering a value for Meals must never leave a "¥0" sub-label below Meals.
+    const set = Object.getOwnPropertyDescriptor(
+      HTMLInputElement.prototype,
+      "value",
+    )!.set!;
+    set.call(meals, "2000");
+    act(() => {
+      meals.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(meals.closest("label")?.textContent).not.toContain("¥0");
+    set.call(meals, "0");
+    act(() => {
+      meals.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+
+    // Clicking Calculate budget reveals the total and full breakdown open by default.
+    act(() => {
+      container
+        .querySelector<HTMLButtonElement>(
+          '[data-testid="calculate-budget-button"]',
+        )
+        ?.click();
+    });
     const costs = container.querySelector(
       '[data-testid="party-cost-components"]',
     );
@@ -593,27 +646,21 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     const total = container.querySelector('[data-testid="trip-cost-total"]');
     const before = total?.textContent;
     expect(before).toBeTruthy();
-    const input = container.querySelector<HTMLInputElement>(
-      '[data-testid="custom-other-input"]',
-    )!;
-    const set = Object.getOwnPropertyDescriptor(
-      HTMLInputElement.prototype,
-      "value",
-    )!.set!;
-    set.call(input, "4500");
+
+    set.call(other, "4500");
     act(() => {
-      input.dispatchEvent(new Event("input", { bubbles: true }));
+      other.dispatchEvent(new Event("input", { bubbles: true }));
     });
     expect(total?.textContent).not.toBe(before);
     expect(costs?.textContent).toContain("4,500");
-    set.call(input, "0");
+    set.call(other, "0");
     act(() => {
-      input.dispatchEvent(new Event("input", { bubbles: true }));
+      other.dispatchEvent(new Event("input", { bubbles: true }));
     });
     expect(total?.textContent).toBe("¥6,800");
-    set.call(input, "-1");
+    set.call(other, "-1");
     act(() => {
-      input.dispatchEvent(new Event("input", { bubbles: true }));
+      other.dispatchEvent(new Event("input", { bubbles: true }));
     });
     expect(
       container.querySelector('[data-testid="custom-other-error"]')
@@ -621,13 +668,23 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     ).toContain("invalidReserve");
   });
 
-  it("DisneySea variable admission is disclosed at the collapsed and expanded boundary in EN/JA", () => {
+  it("DisneySea variable admission is disclosed after calculating budget in EN/JA", () => {
     const disneySea = (destinations as unknown as Destination[]).find(
       (destination) => destination.id === "disneysea",
     );
     expect(disneySea).toBeDefined();
 
     const container = renderWidget({ destination: disneySea });
+    expect(
+      container.querySelector('[data-testid="trip-cost-total"]'),
+    ).toBeNull();
+    act(() => {
+      container
+        .querySelector<HTMLButtonElement>(
+          '[data-testid="calculate-budget-button"]',
+        )
+        ?.click();
+    });
     expect(container.textContent).toContain("Partial total");
     checkPartialAllowance(container);
     expect(container.textContent).toContain(
@@ -637,12 +694,6 @@ describe("TripCostBreakdownWidget canonical duration", () => {
       container.textContent?.match(/Admission unavailable\/not included/g),
     ).toHaveLength(1);
     expect(container.textContent).not.toContain("origin transport excluded");
-
-    const toggle = Array.from(container.querySelectorAll("button")).find(
-      (btn) => btn.textContent?.includes("breakdown"),
-    );
-    act(() => toggle?.click());
-    expect(container.textContent).toContain("Admission unavailable");
     expect(container.textContent).not.toContain("Meal allowance included");
 
     act(() => root?.unmount());
@@ -650,6 +701,13 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     root = undefined;
     host = undefined;
     const japanese = renderWidget({ destination: disneySea, locale: "ja" });
+    act(() => {
+      japanese
+        .querySelector<HTMLButtonElement>(
+          '[data-testid="calculate-budget-button"]',
+        )
+        ?.click();
+    });
     expect(japanese.textContent).toContain("部分合計");
     expect(japanese.textContent).toContain("入場料不明・未算入");
   });
@@ -709,26 +767,18 @@ describe("TripCostBreakdownWidget canonical duration", () => {
         />,
       );
     });
-    const collapsedText = host.textContent ?? "";
-    expect(collapsedText).toContain("Known");
+    expect(host.querySelector('[data-testid="trip-cost-total"]')).toBeNull();
+    act(() => {
+      host
+        ?.querySelector<HTMLButtonElement>(
+          '[data-testid="calculate-budget-button"]',
+        )
+        ?.click();
+    });
+    const calculatedText = host.textContent ?? "";
+    expect(calculatedText).toContain("Known subtotal");
     checkPartialAllowance(host);
-    const mobileActions = host.querySelector(
-      '[data-testid="trip-cost-actions"]',
-    );
-    expect(mobileActions?.className).toContain("flex-col");
-    expect(mobileActions?.className).toContain("sm:flex-row");
-    expect(
-      Array.from(mobileActions?.querySelectorAll("button") ?? [])[0]?.className,
-    ).toContain("w-full");
-    // Click the expand toggle to show the expanded body.
-    const toggleBtn = Array.from(host.querySelectorAll("button")).find((btn) =>
-      btn.textContent?.includes("breakdown"),
-    );
-    act(() => toggleBtn?.click());
-    const expandedText = host.textContent ?? "";
-    expect(expandedText).toContain("Known subtotal");
-    expect(expandedText).not.toContain("Total Party Cost");
-    expect(expandedText).not.toContain("Per Person Total");
+    expect(calculatedText).not.toContain("Per Person Total");
   });
 
   it("expanded widget cannot disagree with the engine: legacy budgetBreakdown.transport NEVER displayed when engine local_transport is unavailable (KAI-217B round-5)", async () => {
@@ -1407,8 +1457,8 @@ describe("KAI-512 user-controlled meal allowance", () => {
     const other = el.querySelector<HTMLInputElement>(
       '[data-testid="custom-other-input"]',
     )!;
-    expect(meals.value).toBe("");
-    expect(other.value).toBe("");
+    expect(meals.value).toBe("0");
+    expect(other.value).toBe("0");
     setInputValue(meals, "2500");
     setInputValue(other, "1000");
     expect(total?.textContent).toContain("9,500");
