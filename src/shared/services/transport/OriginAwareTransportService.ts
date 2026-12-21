@@ -46,6 +46,8 @@ import {
 } from "./TransportTopologyService";
 import { resolveOriginMunicipalityId } from "../recommendation/OriginAreaService";
 import { getDestinationList } from "../destination/DestinationService";
+import { getLoadedRelationshipPlaces } from "../destination/DestinationRelationshipService";
+import { getLoadedLitePlaces, hasLoadedLiteIndex } from "../place/PlaceCatalog";
 
 export type OriginAwareEstimateSource =
   | "verified_ground_route"
@@ -213,33 +215,68 @@ export interface OriginAwareEstimateContext {
 let originAreaCache:
   | {
       key: string;
+      signature: string;
       municipalityId?: string;
       prefecture?: string;
     }
   | undefined;
 
+const originSourceIds = new WeakMap<readonly Destination[], number>();
+let nextOriginSourceId = 1;
+
+function originSourceId(places: readonly Destination[]): number {
+  let id = originSourceIds.get(places);
+  if (id === undefined) {
+    id = nextOriginSourceId++;
+    originSourceIds.set(places, id);
+  }
+  return id;
+}
+
+function getOriginLookupSignature(): string {
+  if (hasLoadedLiteIndex()) {
+    const places = getLoadedLitePlaces();
+    if (places.length > 0) {
+      return `catalog:${originSourceId(places)}:${places.length}`;
+    }
+  }
+  // All hub/station origin anchors in the full index are included in the
+  // relationship projection (guarded by an invariant test).
+  const relationships = getLoadedRelationshipPlaces();
+  if (relationships.length > 0) {
+    return `rel:${originSourceId(relationships)}:${relationships.length}`;
+  }
+  return "empty";
+}
+
 /**
  * Resolves the origin municipality/prefecture from the home coordinates via
  * the same confidence-guarded nearest-hub resolution the pipeline uses.
- * `undefined` when the origin cannot be resolved confidently — ground
- * corridors then return no duration rather than guessing.
+ * Falls back to the loaded relationship projection on direct detail loads
+ * before the full catalogue chunk arrives, and never poisons the cache with
+ * an empty catalogue lookup.
  */
 function resolveOriginArea(homeStationCoords: { lat: number; lng: number }): {
   municipalityId?: string;
   prefecture?: string;
 } {
+  const signature = getOriginLookupSignature();
   const key = `${homeStationCoords.lat.toFixed(4)},${homeStationCoords.lng.toFixed(4)}`;
-  if (originAreaCache?.key === key) return originAreaCache;
-  const municipalityId = resolveOriginMunicipalityId(
-    homeStationCoords,
-    getDestinationList("en") as Destination[],
-  );
-  originAreaCache = {
-    key,
+  if (originAreaCache?.key === key && originAreaCache.signature === signature) {
+    return originAreaCache;
+  }
+  const places = signature.startsWith("catalog:")
+    ? (getDestinationList("en") as Destination[])
+    : getLoadedRelationshipPlaces();
+  const municipalityId = resolveOriginMunicipalityId(homeStationCoords, places);
+  const resolved = {
     municipalityId,
     prefecture: municipalityId?.split(":")[0]?.toLowerCase(),
   };
-  return originAreaCache;
+  if (signature !== "empty") {
+    originAreaCache = { key, signature, ...resolved };
+  }
+  return resolved;
 }
 
 /**
@@ -741,6 +778,7 @@ let originAwareCacheMisses = 0;
 /** QA/performance harness hook; production callers never need to clear this cache. */
 export function resetOriginAwareEstimateCache(): void {
   originAwareEstimateCache.clear();
+  originAreaCache = undefined;
   originAwareCacheHits = 0;
   originAwareCacheMisses = 0;
 }
@@ -774,6 +812,7 @@ function buildEstimateCacheKey(
     context.originZoneId ?? "",
     context.originPrefecture ?? "",
     context.originMunicipalityId ?? "",
+    getOriginLookupSignature(),
     context.excludeNightBus ? "day-bus" : "",
     travelDate,
     context.ferryTemporal?.season ?? "",
