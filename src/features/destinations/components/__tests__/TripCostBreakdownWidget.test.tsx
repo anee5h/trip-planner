@@ -615,11 +615,19 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     expect(meals.value).toBe("0");
     expect(other.value).toBe("0");
 
-    // Entering a value for Meals must never leave a "¥0" sub-label below Meals.
+    // Clearing a field with a default shows that default in the muted placeholder.
     const set = Object.getOwnPropertyDescriptor(
       HTMLInputElement.prototype,
       "value",
     )!.set!;
+    set.call(travel, "");
+    act(() => {
+      travel.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(travel.value).toBe("");
+    expect(travel.placeholder).toBe("800");
+
+    // Entering a value for Meals must never leave a "¥0" sub-label below Meals.
     set.call(meals, "2000");
     act(() => {
       meals.dispatchEvent(new Event("input", { bubbles: true }));

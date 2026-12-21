@@ -806,16 +806,15 @@ export function TripCostBreakdownWidget({
     const range: [number, number] | undefined = planRow?.knownNumeric
       ? [planRow.min, planRow.max]
       : componentRange(estimateRow);
+    const defaultValue = excluded ? "" : formatEditableDefault(range);
     return [
       {
         key,
         label,
-        defaultValue: excluded ? "" : formatEditableDefault(range),
+        defaultValue,
         placeholder: excluded
           ? t("planner.budgetEstimate.excludedInput")
-          : range
-            ? ""
-            : t("planner.budgetEstimate.costUnavailable"),
+          : defaultValue || t("planner.budgetEstimate.costUnavailable"),
         isNumericOnly: false,
       },
     ];
