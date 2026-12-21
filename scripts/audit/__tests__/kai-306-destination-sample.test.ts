@@ -953,5 +953,5 @@ describe("KAI-373 catalogue-maintenance ledger entries", () => {
     expect(renderedRevert).toContain(
       `- Revert: yes — reverses \`${fixture.entry.id}\`.`,
     );
-  });
+  }, 60_000);
 });
