@@ -297,6 +297,71 @@ describe("KAI-469 / KAI-470 / KAI-472 P0 acceptance verification", () => {
         );
       }
     });
+
+    it.each([
+      {
+        id: "shibuya-crossing-hachiko",
+        state: "not_applicable",
+        costKind: "not_applicable",
+      },
+      {
+        id: "meiji-jingu",
+        state: "not_applicable",
+        costKind: "not_applicable",
+      },
+      {
+        id: "kiyomizu-dera",
+        state: "verified_paid",
+        costKind: "bounded",
+        min: 500,
+        max: 500,
+      },
+      {
+        id: "osaka-castle",
+        state: "verified_paid",
+        costKind: "bounded",
+        min: 1200,
+        max: 1200,
+      },
+      {
+        id: "azuchi-castle",
+        state: "variable_price",
+        costKind: "bounded",
+        min: 700,
+        max: 1000,
+      },
+      {
+        id: "shibuya-sky-shibuya",
+        state: "variable_price",
+        costKind: "bounded",
+        min: 2700,
+        max: 3700,
+      },
+      {
+        id: "himeji-castle",
+        state: "verified_paid",
+        costKind: "bounded",
+        min: 2500,
+        max: 2500,
+      },
+    ])(
+      "keeps M-02 representative admission source-backed for $id",
+      ({ id, state, costKind, min, max }) => {
+        const dest = destinations.find((d) => d.id === id);
+        expect(dest).toBeDefined();
+        expect(dest!.admission?.state).toBe(state);
+        expect(dest!.admission?.cost.kind).toBe(costKind);
+        expect(dest!.admission?.sourceUrls?.length).toBeGreaterThan(0);
+        expect(dest!.admission?.checkedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+        if (
+          costKind === "bounded" &&
+          dest!.admission?.cost.kind === "bounded"
+        ) {
+          expect(dest!.admission.cost.min).toBe(min);
+          expect(dest!.admission.cost.max).toBe(max);
+        }
+      },
+    );
   });
 
   describe("KAI-472 — missing origin routes never lead with unsupported fallback times", () => {
