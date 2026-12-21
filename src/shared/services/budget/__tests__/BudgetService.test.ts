@@ -114,6 +114,15 @@ describe("BudgetService", () => {
   });
 
   it("marks non-verified traveller ranges consistently in both locales", () => {
+    expect(formatTravellerEstimateRange([600, 2000], "estimated", "en")).toBe(
+      "~¥600–2k",
+    );
+    expect(formatTravellerEstimateRange([50, 800], "estimated", "ja")).toBe(
+      "約 ¥50〜800",
+    );
+    expect(formatTravellerEstimateRange([0, 2000], "estimated", "en")).toBe(
+      "~¥0–2k",
+    );
     expect(formatTravellerEstimateRange([9500, 21300], "estimated", "en")).toBe(
       "~¥9k–22k",
     );

@@ -444,10 +444,23 @@ export function TripCostBreakdownWidget({
             : []),
         ]
       : [];
+  const mandatoryAdmissionUnresolved = planCostBreakdown
+    ? planCostBreakdown.completeness === "partial" &&
+      planCostBreakdown.admission.applicable &&
+      planCostBreakdown.admission.knownNumeric !== true
+    : engineResult?.completeness === "partial" &&
+      admissionComp !== undefined &&
+      admissionComp.cost.kind !== "bounded" &&
+      admissionComp.cost.kind !== "not_applicable";
+  const mandatoryAdmissionDisclosure = mandatoryAdmissionUnresolved
+    ? t("planner.budgetEstimate.admissionUnavailable")
+    : undefined;
   const missingComponentNames = [
     ...engineMissingComponents.map((m) => scopeLabel(m.scope)),
     ...planMissingComponents,
-  ];
+  ].filter(
+    (name) => !mandatoryAdmissionDisclosure || name !== scopeLabel("admission"),
+  );
   const missingComponentsText: string | undefined =
     missingComponentNames.length > 0
       ? t("planner.budgetEstimate.missingComponents", {
@@ -700,17 +713,6 @@ export function TripCostBreakdownWidget({
 
   if (!destination) return null;
 
-  const mandatoryAdmissionUnresolved = planCostBreakdown
-    ? planCostBreakdown.completeness === "partial" &&
-      planCostBreakdown.admission.applicable &&
-      planCostBreakdown.admission.knownNumeric !== true
-    : engineResult?.completeness === "partial" &&
-      admissionComp !== undefined &&
-      admissionComp.cost.kind !== "bounded" &&
-      admissionComp.cost.kind !== "not_applicable";
-  const mandatoryAdmissionDisclosure = mandatoryAdmissionUnresolved
-    ? t("planner.budgetEstimate.admissionUnavailable")
-    : undefined;
   const partialHeadline =
     mandatoryAdmissionUnresolved &&
     (adjustedPartialPlanLabel || adjustedEnginePartialLabel)
@@ -898,9 +900,6 @@ export function TripCostBreakdownWidget({
                         : "Verified Fares"
                       : undefined
                   }
-                  detail={
-                    badgeState === "partial" ? missingComponentsText : undefined
-                  }
                   explain={
                     badgeState === "estimated"
                       ? t("ui.provenance.estimatedExplain")
@@ -1080,7 +1079,8 @@ export function TripCostBreakdownWidget({
                     ? `${t("planner.budgetEstimate.partialTotal")} — ${mandatoryAdmissionDisclosure}`
                     : budgetScopeNotice}
                 </p>
-                {(partialPlanLabel || enginePartialLabel) &&
+                {(!mandatoryAdmissionDisclosure || missingComponentsText) &&
+                  (partialPlanLabel || enginePartialLabel) &&
                   (planCostBreakdown?.completeness === "partial" ||
                     engineResult?.completeness === "partial") && (
                     <p className="font-medium text-amber-700 dark:text-amber-300">

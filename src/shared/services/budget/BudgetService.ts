@@ -154,7 +154,8 @@ export function formatLocalizedApproximateJPYRange(
   }
   const unit = range[1] >= 1000 ? 1000 : 100;
   const rounded: PriceRange = [
-    Math.floor(range[0] / unit) * unit,
+    // Keep a positive lower bound when outward rounding would imply free travel.
+    range[0] < unit ? range[0] : Math.floor(range[0] / unit) * unit,
     Math.ceil(range[1] / unit) * unit,
   ];
   return formatLocalizedJPYRange(rounded, locale);

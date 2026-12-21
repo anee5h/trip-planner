@@ -145,7 +145,10 @@ describe("KAI-434 TripCostBreakdownWidget unknown admission & partial labels", (
     expect(text).toContain("Variable / unknown admission");
     expect(text).not.toContain("¥0");
     // Only unknown admission is missing; bounded estimated origin/local transit are NOT missing.
-    expect(text).toContain("Missing: Admission & tickets");
+    expect(
+      text.match(/planner\.budgetEstimate\.admissionUnavailable/g),
+    ).toHaveLength(1);
+    expect(text).not.toContain("Missing: Admission & tickets");
     expect(text).not.toContain("Missing: Origin travel");
   });
 });
