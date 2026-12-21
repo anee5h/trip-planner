@@ -307,9 +307,12 @@ export function DestinationDetailBeforeYouGo({
   const [compareRoutes, setCompareRoutes] = useState(false);
   const comparing =
     compareRoutes && availableModes.length > 1 && !sameOriginAnchorDestination;
+  const canOfferDestinationOnlyFallback =
+    !partialLocalJourney && !ferryRouteKnown && !localAccessKnown;
   const fallbackDirectionsHref =
     directionsHref ??
-    (destination.coordinates &&
+    (canOfferDestinationOnlyFallback &&
+    destination.coordinates &&
     Number.isFinite(destination.coordinates.lat) &&
     Number.isFinite(destination.coordinates.lng)
       ? `https://www.google.com/maps/dir/?api=1&destination=${destination.coordinates.lat},${destination.coordinates.lng}`

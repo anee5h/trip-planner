@@ -150,6 +150,21 @@ describe("DestinationDetailBeforeYouGo missing-route & localization (KAI-472)", 
     expect(link?.textContent).toBe("Get directions");
   });
 
+  it("does not emit a destination-only fallback directions link for partial local/island journeys (KAI-278)", () => {
+    const partialJourney = {
+      legs: [{ mode: "train" }, { mode: "bus" }],
+    } as unknown as Journey;
+
+    const el = renderLogistics({
+      directionsHref: undefined,
+      directionsLabel: undefined,
+      partialLocalJourney: partialJourney,
+    });
+    expect(
+      el.querySelector('[data-testid="no-route-directions-link"]'),
+    ).toBeNull();
+  });
+
   it("localizes partial local journey mode labels instead of rendering raw slugs in Japanese", () => {
     const partialJourney = {
       legs: [{ mode: "train" }, { mode: "bus" }],
