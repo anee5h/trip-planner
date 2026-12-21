@@ -485,7 +485,8 @@ export function TripCostBreakdownWidget({
   const anyModelEstimate = costBearingComponents.some(
     (c) =>
       c.evidence.derivation === "model_estimate" ||
-      c.evidence.derivation === "computed",
+      c.evidence.derivation === "computed" ||
+      c.evidence.derivation === "user_allowance",
   );
   const allVerified = costBearingComponents.every(
     (c) =>
@@ -504,11 +505,9 @@ export function TripCostBreakdownWidget({
           : undefined
       : engineResult
         ? engineResult.completeness === "complete"
-          ? allVerified
-            ? "verified"
-            : anyModelEstimate
-              ? "estimated"
-              : "verified"
+          ? anyModelEstimate || !allVerified
+            ? "estimated"
+            : "verified"
           : engineResult.completeness === "partial"
             ? "partial"
             : undefined
