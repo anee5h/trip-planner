@@ -70332,11 +70332,11 @@
         "from": 2000
       },
       "scope": "general_entry",
-      "basis": "Official Kobe Nunobiki Herb Gardens fare page (revised 2026-04-01): adult round trip ¥2,500 in the daytime and ¥2,000 after 17:00 (evening round trip only), both including ropeway and garden entry; one way ¥1,900. Christmas-season fares (2026-11-07 to 2026-12-28) are higher and no 2026 amount was found, so no upper bound is stored. This is the combined ticket for nunobiki-ropeway too.",
+      "basis": "Official Kobe Nunobiki Herb Gardens fare page (revised 2026-04-01): adult round trip ¥2,500 in the daytime and ¥2,000 after 17:00 (evening round trip only), both including ropeway and garden entry; one way ¥1,900. Christmas-season fares (2026-11-07 to 2026-12-28) are higher and no 2026 amount was found, so no upper bound is stored. This is the combined ticket for nunobiki-ropeway too. Re-verified 2026-12-20 on the official fare page: ordinary adult round trip ¥2,500, night round trip ¥2,000, one way ¥1,900; the Christmas season requires a separate special charge and no 2026 amount is published.",
       "sourceUrls": [
         "https://www.kobeherb.com/infomation/hours_fare/"
       ],
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -155175,11 +155175,11 @@
         "from": 850
       },
       "scope": "general_entry",
-      "basis": "Official garden guide lists adult admission at ¥850 and states fees may change during special exhibitions; no upper bound is published.",
+      "basis": "Official garden guide lists adult admission at ¥850 and states fees may change during special exhibitions; no upper bound is published. Re-verified 2026-12-20 on the official multilingual guide: adult admission ¥850; special-exhibition fees may differ and no upper bound is published.",
       "sourceUrls": [
         "https://www.makino.or.jp/multilingual/?lang=en"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -254450,12 +254450,12 @@
         "from": 1100
       },
       "scope": "general_entry",
-      "basis": "Official Mishima Skywalk hours/price page: the bridge uses date-variable pricing, with adult admission from ¥1,100, junior/senior high from ¥500 and elementary from ¥200; no upper bound is published for the ordinary adult ticket. Activities and other facilities are separate.",
+      "basis": "Official Mishima Skywalk hours/price page: the bridge uses date-variable pricing, with adult admission from ¥1,100, junior/senior high from ¥500 and elementary from ¥200; no upper bound is published for the ordinary adult ticket. Activities and other facilities are separate. Re-verified 2026-12-20 on the official hours/price page: adult bridge admission starts at ¥1,100 with date-variable pricing; no upper bound is published.",
       "sourceUrls": [
         "https://mishima-skywalk.jp/information/",
         "https://mishima-skywalk.jp/guide/"
       ],
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -287165,13 +287165,13 @@
         "from": 310
       },
       "scope": "general_entry",
-      "basis": "Official Onomichi City Museum of Art ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310 and student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, and the museum has no permanent display, so adult admission starts at ¥310 and the upper bound is exhibition-dependent. The current collection exhibition (November 28, 2026–January 11, 2027) is ¥310 adult. Disability-certificate holders, visitors aged 70 and over with proof, and some school groups receive free admission; special exhibition fees change, so this fact is reviewed monthly and visitors should check the current exhibition page.",
+      "basis": "Official Onomichi City Museum of Art ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310 and student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, and the museum has no permanent display, so adult admission starts at ¥310 and the upper bound is exhibition-dependent. The current collection exhibition (November 28, 2026–January 11, 2027) is ¥310 adult. Disability-certificate holders, visitors aged 70 and over with proof, and some school groups receive free admission; special exhibition fees change, so this fact is reviewed monthly and visitors should check the current exhibition page. Re-verified 2026-12-20 on the official ticket page: planned exhibitions adult ¥310, special exhibitions priced per exhibition; no upper bound is published.",
       "sourceUrls": [
         "https://www.onomichi-museum.jp/guide/ticket.html",
         "https://www.onomichi-museum.jp/exhibition/now.html",
         "https://www.onomichi-museum.jp/guide/info.html"
       ],
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-20",
       "reviewIntervalMonths": 1
     },
     "localTransport": {

@@ -184,9 +184,9 @@
       "from": 850
     },
     "scope": "general_entry",
-    "basis": "Official garden guide lists adult admission at ¥850 and states fees may change during special exhibitions; no upper bound is published.",
+    "basis": "Official garden guide lists adult admission at ¥850 and states fees may change during special exhibitions; no upper bound is published. Re-verified 2026-12-20 on the official multilingual guide: adult admission ¥850; special-exhibition fees may differ and no upper bound is published.",
     "sourceUrls": ["https://www.makino.or.jp/multilingual/?lang=en"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

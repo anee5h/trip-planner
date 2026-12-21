@@ -165,12 +165,12 @@
       "from": 1100
     },
     "scope": "general_entry",
-    "basis": "Official Mishima Skywalk hours/price page: the bridge uses date-variable pricing, with adult admission from ¥1,100, junior/senior high from ¥500 and elementary from ¥200; no upper bound is published for the ordinary adult ticket. Activities and other facilities are separate.",
+    "basis": "Official Mishima Skywalk hours/price page: the bridge uses date-variable pricing, with adult admission from ¥1,100, junior/senior high from ¥500 and elementary from ¥200; no upper bound is published for the ordinary adult ticket. Activities and other facilities are separate. Re-verified 2026-12-20 on the official hours/price page: adult bridge admission starts at ¥1,100 with date-variable pricing; no upper bound is published.",
     "sourceUrls": [
       "https://mishima-skywalk.jp/information/",
       "https://mishima-skywalk.jp/guide/"
     ],
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-20",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
