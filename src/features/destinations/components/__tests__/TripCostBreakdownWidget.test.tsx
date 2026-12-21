@@ -1104,6 +1104,35 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     ).not.toBeNull();
     expect(text).not.toContain("Verified Fares");
   });
+
+  it("E) verified travel + user_allowance admission must show Estimated, not Verified Fares (KAI-470)", async () => {
+    const text = await renderWithEngine({
+      completeness: "complete",
+      components: [
+        {
+          cost: { kind: "bounded", min: 1500, max: 2000 },
+          evidence: {
+            scope: "origin_travel",
+            derivation: "source_fact",
+            state: "verified_paid",
+          },
+        },
+        {
+          cost: { kind: "bounded", min: 1000, max: 1000 },
+          evidence: {
+            scope: "admission",
+            derivation: "user_allowance",
+          },
+        },
+      ],
+      total: { kind: "bounded", min: 2500, max: 3000 },
+    });
+    expect(text).toContain("Estimated");
+    expect(
+      host?.querySelector('[data-evidence-state="estimated"]'),
+    ).not.toBeNull();
+    expect(text).not.toContain("Verified Fares");
+  });
 });
 
 // ── KAI-219A FINAL repair: widget consumes generated-plan semanticState ──────
@@ -1784,4 +1813,76 @@ describe("KAI-512 user-controlled meal allowance", () => {
       el.querySelector('[data-testid="meal-split-summary"]')?.textContent,
     ).toContain("Meals Excluded");
   });
+
+  it.each([1, 6])(
+    "keeps partial status and adds optional allowance cleanly for %i traveller(s) with unknown admission (KAI-470)",
+    (partySize) => {
+      const partialUnknownAdmission: GeneratedPlanCostResult = {
+        ...completePlanWithMeals(),
+        completeness: "partial",
+        totalRange: undefined,
+        hasNumericTotal: false,
+        knownSubtotal: [3000 * partySize, 4000 * partySize],
+        originTransport: {
+          min: 1000 * partySize,
+          max: 1500 * partySize,
+          source: "curated",
+          applicable: true,
+          satisfied: true,
+          knownNumeric: true,
+        },
+        localTransit: {
+          min: 0,
+          max: 0,
+          source: "unknown",
+          applicable: false,
+          satisfied: true,
+          knownNumeric: false,
+        },
+        admission: {
+          min: 0,
+          max: 0,
+          source: "unknown",
+          applicable: true,
+          satisfied: false,
+          knownNumeric: false,
+          semanticState: "unknown",
+        },
+        meals: {
+          min: 2000 * partySize,
+          max: 2500 * partySize,
+          source: "estimated",
+          applicable: true,
+          satisfied: true,
+          knownNumeric: true,
+        },
+      };
+      const el = renderWidget(
+        partialUnknownAdmission,
+        `dest-kai470-partial-${partySize}`,
+        "en",
+        partySize,
+      );
+      expect(
+        el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+      ).toContain(`¥${(1000 * partySize).toLocaleString("en")}`);
+      expect(
+        el.querySelector('[data-evidence-state="partial"]'),
+      ).not.toBeNull();
+      expect(el.textContent).not.toContain("Free");
+
+      setInputValue(
+        el.querySelector<HTMLInputElement>(
+          '[data-testid="custom-other-input"]',
+        )!,
+        "4500",
+      );
+      expect(
+        el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+      ).toContain(`¥${(1000 * partySize + 4500).toLocaleString("en")}`);
+      expect(
+        el.querySelector('[data-evidence-state="partial"]'),
+      ).not.toBeNull();
+    },
+  );
 });
