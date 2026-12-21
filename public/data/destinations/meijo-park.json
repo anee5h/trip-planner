@@ -332,5 +332,10 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.meijyo-fp.com/"
-  }
+  },
+  "wikipediaTitle": "名城公園",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%9F%8E%E5%85%AC%E5%9C%92",
+  "wikipediaPageId": 200989,
+  "wikidataId": "Q6810044"
 }

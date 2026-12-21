@@ -322,5 +322,10 @@
     "sourceUrl": "https://kokura-castle.jp/"
   },
   "reservation": "Not required for individual castle admission; large groups and tour buses should arrange in advance.",
-  "reservationJa": "個人入城は予約不要。団体利用・観光バス駐車場は事前申込制。"
+  "reservationJa": "個人入城は予約不要。団体利用・観光バス駐車場は事前申込制。",
+  "wikipediaTitle": "小倉城",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E",
+  "wikipediaPageId": 126762,
+  "wikidataId": "Q581644"
 }
