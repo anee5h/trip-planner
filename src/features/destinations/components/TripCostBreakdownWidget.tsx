@@ -956,7 +956,7 @@ export function TripCostBreakdownWidget({
             {inputRows.some(({ key }) => inputs[key] !== "") && (
               <button
                 type="button"
-                className="min-h-10 text-sm font-semibold text-emerald-800 dark:text-emerald-300"
+                className="min-h-11 scroll-my-32 text-sm font-semibold text-emerald-800 dark:text-emerald-300"
                 data-testid="reset-budget"
                 onClick={reset}
               >

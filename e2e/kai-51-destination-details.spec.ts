@@ -440,7 +440,11 @@ test("plan summary is unclipped and allowances update the open breakdown", async
   await budget.getByTestId("custom-local_transport-input").fill("0");
   await budget.getByTestId("custom-admission-input").fill("13200");
   await expect(total).toHaveText("¥23,010");
-  await budget.getByTestId("reset-budget").click();
+  const reset = budget.getByTestId("reset-budget");
+  await reset.evaluate((button) =>
+    button.scrollIntoView({ block: "center", behavior: "instant" }),
+  );
+  await reset.click();
   await expect(meals).toHaveValue("");
   await expect(other).toHaveValue("");
   await meals.fill("1500");
