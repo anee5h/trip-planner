@@ -221,14 +221,30 @@ let originAreaCache:
     }
   | undefined;
 
+const originSourceIds = new WeakMap<readonly Destination[], number>();
+let nextOriginSourceId = 1;
+
+function originSourceId(places: readonly Destination[]): number {
+  let id = originSourceIds.get(places);
+  if (id === undefined) {
+    id = nextOriginSourceId++;
+    originSourceIds.set(places, id);
+  }
+  return id;
+}
+
 function getOriginLookupSignature(): string {
   if (hasLoadedLiteIndex()) {
-    const count = getLoadedLitePlaces().length;
-    if (count > 0) return `catalog:${count}`;
+    const places = getLoadedLitePlaces();
+    if (places.length > 0) {
+      return `catalog:${originSourceId(places)}:${places.length}`;
+    }
   }
+  // All hub/station origin anchors in the full index are included in the
+  // relationship projection (guarded by an invariant test).
   const relationships = getLoadedRelationshipPlaces();
   if (relationships.length > 0) {
-    return `rel:${relationships.length}`;
+    return `rel:${originSourceId(relationships)}:${relationships.length}`;
   }
   return "empty";
 }
