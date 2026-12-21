@@ -90,6 +90,7 @@ export interface TripEstimateContext {
   readonly homeCoords?: { lat: number; lng: number };
   readonly duration: TripDuration;
   readonly budgetTier?: BudgetTier;
+  readonly includeModelledMeals?: boolean;
   readonly ferryTemporal?: FerryTemporalContext;
   /** Normalized provider output; absent means car cost stays unavailable. */
   readonly carRoute?: CarRoundTripRoute;
@@ -1245,7 +1246,7 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
     forParty(origin),
     forParty(admission),
     forParty(local),
-    meals,
+    ...(context.includeModelledMeals === false ? [] : [meals]),
     accommodation.component,
   ] as const;
   const required = components.filter(

@@ -40,6 +40,7 @@ describe("resolveCompareEstimate", () => {
 
     const actual = resolveCompareEstimate(kyoto!, context, true);
     const expected = calculateTripEstimate({
+      includeModelledMeals: false,
       dest: kyoto!,
       duration: "2d1n",
       partySize: 2,
@@ -73,6 +74,7 @@ describe("resolveCompareEstimate", () => {
       true,
     );
     const expectedEconomy = calculateTripEstimate({
+      includeModelledMeals: false,
       dest: kyoto!,
       duration: "2d1n",
       partySize: 2,
@@ -135,6 +137,7 @@ describe("resolveCompareEstimate", () => {
 
     const actual = resolveCompareEstimate(ueno!, context, true);
     const expected = calculateTripEstimate({
+      includeModelledMeals: false,
       dest: ueno!,
       duration: "2d1n",
       partySize: 4,
@@ -160,6 +163,7 @@ describe("resolveCompareEstimate", () => {
     };
     const actual = resolveCompareEstimate(ueno, context, true);
     const expected = calculateTripEstimate({
+      includeModelledMeals: false,
       dest: ueno,
       duration: "fullDay",
       partySize: 2,

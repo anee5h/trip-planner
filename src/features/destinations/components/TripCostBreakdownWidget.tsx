@@ -1,3 +1,9 @@
+import {
+  editPlanCosts,
+  editTripCosts,
+  useTripAllowances,
+  withAllowances,
+} from "./useTripAllowances";
 import { BudgetPlacement } from "./BudgetPlacement";
 import { classifyPlanBudgetFit } from "@/shared/services/budget/budgetConstraint";
 import { useState, useMemo } from "react";
@@ -26,7 +32,6 @@ import {
   Users,
   User,
   Sparkles,
-  Utensils,
   ChevronDown,
   ChevronUp,
   BedDouble,
@@ -53,6 +58,7 @@ import type { BudgetTier } from "@/shared/types/planner";
 import { exploreSearchOf } from "@/features/destinations/destinationSearchParams";
 
 export interface TripCostBreakdownWidgetProps {
+  tripAllowances?: ReturnType<typeof useTripAllowances>;
   pendingSelection?: boolean;
   budgetHost?: HTMLDivElement | null;
   destination: Destination;
@@ -122,7 +128,7 @@ export function TripCostBreakdownWidget({
   defaultExpanded = false,
   planStopIds,
   hasGeneratedPlan = false,
-  planCostBreakdown,
+  planCostBreakdown: originalPlan,
   duration = "fullDay",
   budgetTier,
   budget,
@@ -131,31 +137,22 @@ export function TripCostBreakdownWidget({
   carMode,
   publicModes,
   catalogue,
+  tripAllowances,
   onExpand,
 }: TripCostBreakdownWidgetProps) {
   const { t } = useTranslation();
   const location = useLocation();
-  const [reserve, setReserve] = useState({ id: destination.id, value: "" });
-  const extra = reserve.id === destination.id ? reserve.value : "";
-  const yen = Number(extra);
-  const [mealControl, setMealControl] = useState({
-    id: destination.id,
-    included: true,
-    customYen: "",
-  });
-  const mealsIncluded =
-    mealControl.id === destination.id ? mealControl.included : true;
-  const customMealsRaw =
-    mealControl.id === destination.id ? mealControl.customYen : "";
-  const customMealsTrimmed = customMealsRaw.trim();
-  const customMealsParsed =
-    customMealsTrimmed !== "" ? Number(customMealsTrimmed) : undefined;
-  const customMealsValid =
-    customMealsParsed !== undefined &&
-    Number.isSafeInteger(customMealsParsed) &&
-    customMealsParsed >= 0 &&
-    customMealsParsed <= 999999999;
-  const customMealsInvalid = customMealsTrimmed !== "" && !customMealsValid;
+  const localAllowances = useTripAllowances(`${destination.id}:${duration}`);
+  const {
+    overrides,
+    reset,
+    inputs,
+    mealsRange,
+    otherRange,
+    allowances,
+    update,
+  } = tripAllowances ?? localAllowances;
+  const otherLabel = t("planner.budgetEstimate.otherAllowance");
   const [isExpanded, setIsExpanded] = useState(defaultExpanded);
   const [viewMode, setViewMode] = useState<"party" | "perPerson">("party");
   const shouldIncludeOriginTravel = includeOriginTravel ?? Boolean(homeCoords);
@@ -163,8 +160,9 @@ export function TripCostBreakdownWidget({
   // KAI-217B round-5: ONE canonical engine call for the non-generated path.
   // ALL displayed costs derive from TripCostResult.components — never from
   // calculateItemizedTripCost / budgetBreakdown legacy scalars.
-  const engineResult = useMemo(() => {
-    if (planCostBreakdown) return undefined;
+  const planCostBreakdown = editPlanCosts(originalPlan, overrides);
+  const originalEstimate = useMemo(() => {
+    if (originalPlan) return undefined;
     return calculateTripEstimateForVisit({
       dest: destination,
       mode: activeTransportMode ?? undefined,
@@ -186,7 +184,7 @@ export function TripCostBreakdownWidget({
     activeTransportMode,
     carRoute,
     carCostOptions,
-    planCostBreakdown,
+    originalPlan,
     duration,
     ferryTemporal,
     visitDate,
@@ -195,6 +193,19 @@ export function TripCostBreakdownWidget({
     shouldIncludeOriginTravel,
   ]);
 
+  const engineResult = editTripCosts(originalEstimate, overrides);
+  const customBudget =
+    Object.values(overrides).some(Boolean) || Boolean(mealsRange || otherRange);
+  const money = (range: readonly [number, number]) => {
+    const [low, high] = range.map((n) => Math.round(n).toLocaleString(locale));
+    return low === high
+      ? "¥" + low
+      : "¥" + low + (locale === "ja" ? "〜" : "–") + high;
+  };
+  const formatTotal = (range: [number, number] | undefined) =>
+    customBudget && range
+      ? money(range)
+      : formatTravellerEstimateRange(range, estimateQuality, locale);
   // Component lookup by scope (canonical).
   const engineComponent = (scope: string) =>
     engineResult?.components.find((c) => c.evidence.scope === scope);
@@ -315,25 +326,8 @@ export function TripCostBreakdownWidget({
       ? [planCostBreakdown.meals.min, planCostBreakdown.meals.max]
       : undefined
     : componentRange(mealsComp);
-  const mealsRange: [number, number] | undefined = !defaultMealsRange
-    ? undefined
-    : !mealsIncluded
-      ? undefined
-      : customMealsValid && customMealsParsed !== undefined
-        ? [customMealsParsed, customMealsParsed]
-        : defaultMealsRange;
-  const mealDelta: [number, number] = defaultMealsRange
-    ? [
-        (mealsRange?.[0] ?? 0) - defaultMealsRange[0],
-        (mealsRange?.[1] ?? 0) - defaultMealsRange[1],
-      ]
-    : [0, 0];
-  const applyMealDelta = (
-    range: readonly [number, number],
-  ): [number, number] => [
-    Math.max(0, range[0] + mealDelta[0]),
-    Math.max(0, range[1] + mealDelta[1]),
-  ];
+  const applyAllowances = (range: readonly [number, number]) =>
+    withAllowances(range, defaultMealsRange, allowances);
   const accommodationRange: [number, number] | undefined = planCostBreakdown
     ? planCostBreakdown.accommodation?.applicable &&
       planCostBreakdown.accommodation.knownNumeric
@@ -344,10 +338,12 @@ export function TripCostBreakdownWidget({
       : undefined
     : componentRange(accommodationComp);
   const hasOriginTransport = Boolean(originTransportRange);
-  const originIsOnSiteOnly = planCostBreakdown
-    ? !planCostBreakdown.originTransport.applicable
-    : !shouldIncludeOriginTravel ||
-      originTravelComp?.cost.kind === "not_applicable";
+  const originIsOnSiteOnly = overrides.origin_travel
+    ? false
+    : planCostBreakdown
+      ? !planCostBreakdown.originTransport.applicable
+      : !shouldIncludeOriginTravel ||
+        originTravelComp?.cost.kind === "not_applicable";
   const originIsUnavailable = !originIsOnSiteOnly && !hasOriginTransport;
   const originIsModelled = planCostBreakdown
     ? planCostBreakdown.originTransport.source === "estimated" &&
@@ -360,7 +356,8 @@ export function TripCostBreakdownWidget({
   const accommodationNights = getTripNights(duration);
   const hasAccommodationAllowance =
     // A ¥0 accommodation component (zero-night duration) is not a row.
-    (accommodationRange?.[1] ?? 0) > 0;
+    (accommodationRange?.[1] ?? 0) > 0 ||
+    Boolean(overrides.accommodation && accommodationNights);
   const accommodationAllowanceRange: [number, number] = accommodationRange ?? [
     0, 0,
   ];
@@ -379,7 +376,11 @@ export function TripCostBreakdownWidget({
       ]
     : [];
   const effectiveVisiblePartyRanges = planCostBreakdown
-    ? [...nonMealVisiblePartyRanges, ...(mealsRange ? [mealsRange] : [])]
+    ? [
+        ...nonMealVisiblePartyRanges,
+        ...(mealsRange ? [mealsRange] : []),
+        ...(otherRange ? [otherRange] : []),
+      ]
     : [];
   // KAI-217B round-5: localized scope names for the missing-component list.
   const scopeLabel = (scope: string): string => {
@@ -550,37 +551,35 @@ export function TripCostBreakdownWidget({
   // Unknown is not zero: if meals were the only priced component and the user
   // excludes them, do not render ¥0 or "Known subtotal ¥0".
   const noRemainingNumericCost =
-    Boolean(defaultMealsRange) && !mealsIncluded && !hasNonMealPricedCost;
+    Boolean(defaultMealsRange) && allowances === 0 && !hasNonMealPricedCost;
   const hasEffectiveKnownCost = hasKnownCost && !noRemainingNumericCost;
   const totalRange: [number, number] | undefined =
     baseTotalRange && !noRemainingNumericCost
-      ? applyMealDelta(baseTotalRange)
+      ? applyAllowances(baseTotalRange)
       : undefined;
   const adjustedKnownSubtotal: [number, number] | undefined =
     noRemainingNumericCost
       ? undefined
       : planCostBreakdown?.completeness === "partial"
-        ? applyMealDelta(planCostBreakdown.knownSubtotal)
+        ? applyAllowances(planCostBreakdown.knownSubtotal)
         : !planCostBreakdown && engineResult?.completeness === "partial"
-          ? applyMealDelta(engineResult.knownSubtotal)
+          ? applyAllowances(engineResult.knownSubtotal)
           : undefined;
+  const formatLine = (range: [number, number] | undefined) =>
+    customBudget && range
+      ? money(range)
+      : formatLocalizedJPYRange(range, locale);
   const adjustedPartialPlanLabel: string | undefined = noRemainingNumericCost
     ? undefined
     : planCostBreakdown?.completeness === "partial" && adjustedKnownSubtotal
-      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-          adjustedKnownSubtotal,
-          locale,
-        )}`
+      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLine(adjustedKnownSubtotal)}`
       : partialPlanLabel;
   const adjustedEnginePartialLabel: string | undefined = noRemainingNumericCost
     ? undefined
     : !planCostBreakdown &&
         engineResult?.completeness === "partial" &&
         adjustedKnownSubtotal
-      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-          adjustedKnownSubtotal,
-          locale,
-        )}`
+      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLine(adjustedKnownSubtotal)}`
       : enginePartialLabel;
   const adjustedExpandedPartialSubtotal: [number, number] | undefined =
     noRemainingNumericCost
@@ -592,10 +591,7 @@ export function TripCostBreakdownWidget({
     noRemainingNumericCost
       ? undefined
       : adjustedExpandedPartialSubtotal
-        ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-            adjustedExpandedPartialSubtotal,
-            locale,
-          )}`
+        ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLine(adjustedExpandedPartialSubtotal)}`
         : expandedPartialLabel;
   const displayedNonMealSubtotal: [number, number] | undefined =
     !nonMealSubtotal || !hasNonMealPricedCost
@@ -643,8 +639,13 @@ export function TripCostBreakdownWidget({
     [admissionSelection],
   );
 
-  // Candidate estimates include default meals, so compare both sides before meal edits.
-  const totalRangeMin = baseTotalRange?.[0];
+  // Compare base trips without personal allowances.
+  const totalRangeMin =
+    !Object.values(overrides).some(Boolean) &&
+    baseTotalRange &&
+    hasNonMealPricedCost
+      ? (nonMealSubtotal ?? baseTotalRange)[0]
+      : undefined;
   const planBudgetState = hasGeneratedPlan
     ? classifyPlanBudgetFit(planCostBreakdown, totalRange, budget)
     : null;
@@ -660,6 +661,7 @@ export function TripCostBreakdownWidget({
       (sec) =>
         calculateTripEstimateForVisit({
           dest: sec,
+          includeModelledMeals: false,
           mode: activeTransportMode ?? undefined,
           visitDate,
           admissionSelection: alternativeAdmissionSelection,
@@ -715,20 +717,22 @@ export function TripCostBreakdownWidget({
           details: adjustedPartialPlanLabel ?? adjustedEnginePartialLabel,
         })
       : undefined;
-  const budgetScopeNotice = originIsOnSiteOnly
-    ? t("planner.budgetEstimate.onSiteEstimate")
-    : originIsUnavailable
-      ? t("planner.budgetEstimate.partialOriginUnavailable")
-      : originTollsExcluded
-        ? t("planner.budgetEstimate.tollsExcludedSummary")
-        : originIsModelled
-          ? t("planner.budgetEstimate.includesEstimatedOrigin")
-          : t("planner.budgetEstimate.fullTripEstimate");
+  const budgetScopeNotice = overrides.origin_travel
+    ? t("planner.budgetEstimate.customTravel")
+    : originIsOnSiteOnly
+      ? t("planner.budgetEstimate.onSiteEstimate")
+      : originIsUnavailable
+        ? t("planner.budgetEstimate.partialOriginUnavailable")
+        : originTollsExcluded
+          ? t("planner.budgetEstimate.tollsExcludedSummary")
+          : originIsModelled
+            ? t("planner.budgetEstimate.includesEstimatedOrigin")
+            : t("planner.budgetEstimate.fullTripEstimate");
 
   const totalMax = displayedTotalRange?.[1];
 
   function getCategoryWidth(amount: number): number {
-    if (!totalMax || totalMax === 0) return 0;
+    if (!totalMax || amount <= 0) return 0;
     return Math.min(100, Math.max(8, Math.round((amount / totalMax) * 100)));
   }
 
@@ -756,11 +760,15 @@ export function TripCostBreakdownWidget({
       </p>,
     );
   }
+  const allowanceRows = [
+    [t("planner.budgetEstimate.meals"), mealsRange],
+    [otherLabel, otherRange],
+  ] as const;
   const partyCosts = [
     [t("planner.budgetEstimate.originTravel"), originTransportRange],
     [t("planner.budgetEstimate.localTransport"), localTransportRange],
     [t("planner.budgetEstimate.admissionTickets"), admissionRange],
-    [t("planner.budgetEstimate.meals"), mealsRange],
+    ...allowanceRows,
     [
       t("planner.budgetEstimate.accommodation"),
       hasAccommodationAllowance ? accommodationRange : undefined,
@@ -793,6 +801,51 @@ export function TripCostBreakdownWidget({
     );
   }
 
+  const fields = [
+    [
+      "origin_travel",
+      "originTransport",
+      t("planner.budgetEstimate.travelInput"),
+    ],
+    ["local_transport", "localTransit", t("planner.budgetEstimate.localInput")],
+    ["admission", "admission", t("planner.budgetEstimate.ticketInput")],
+    ["accommodation", "accommodation", t("planner.budgetEstimate.stayInput")],
+  ] as const;
+  const editable = fields.flatMap(([key, planKey, label]) => {
+    const planRow = originalPlan?.[planKey];
+    const estimateRow = originalEstimate?.components.find(
+      (row) => row.evidence.scope === key,
+    );
+    if (key === "accommodation" && accommodationNights === 0) return [];
+    if (!planRow && !estimateRow) return [];
+    const range: [number, number] | undefined = planRow?.knownNumeric
+      ? [planRow.min, planRow.max]
+      : componentRange(estimateRow);
+    return [
+      {
+        key,
+        label,
+        range: overrides[key],
+        placeholder:
+          (planRow && !planRow.applicable) ||
+          estimateRow?.cost.kind === "not_applicable"
+            ? t("planner.budgetEstimate.excludedInput")
+            : range
+              ? money(range)
+              : t("planner.budgetEstimate.costUnavailable"),
+      },
+    ];
+  });
+  const inputRows = [
+    ...editable,
+    {
+      key: "meals",
+      label: t("planner.budgetEstimate.meals"),
+      range: mealsRange,
+      placeholder: "¥0",
+    },
+    { key: "other", label: otherLabel, range: otherRange, placeholder: "¥0" },
+  ] as const;
   return displayBudget(
     <Card
       data-testid="trip-cost-breakdown"
@@ -806,7 +859,12 @@ export function TripCostBreakdownWidget({
                 <JapaneseYen className="w-5 h-5 text-emerald-700 dark:text-emerald-300" />
                 {headerTitle}
               </h3>
-              {badgeState && (
+              {customBudget && (
+                <span className="text-xs font-medium text-emerald-800 dark:text-emerald-300">
+                  {t("planner.budgetEstimate.customBudget")}
+                </span>
+              )}
+              {badgeState && (!customBudget || badgeState === "partial") && (
                 <ProvenanceBadge
                   tier={badgeState}
                   label={
@@ -844,17 +902,85 @@ export function TripCostBreakdownWidget({
             </p>
           </div>
 
+          <fieldset className="w-full min-w-0 space-y-2 text-sm">
+            <legend className="font-semibold">
+              {t("planner.budgetEstimate.allowances")}
+            </legend>
+            <p className="text-xs text-slate-600 dark:text-slate-300">
+              {t("planner.budgetEstimate.allowanceScope")}
+            </p>
+            <div className="space-y-2">
+              {inputRows.map(({ key, label, range, placeholder }) => {
+                const value = inputs[key];
+                return (
+                  <label
+                    key={key}
+                    className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] items-center gap-x-2 font-medium"
+                  >
+                    <span>
+                      {label}
+                      {range && (
+                        <span className="block text-xs font-normal text-slate-500 dark:text-slate-300">
+                          {placeholder}
+                        </span>
+                      )}
+                    </span>
+                    <input
+                      type="text"
+                      inputMode="numeric"
+                      dir="ltr"
+                      placeholder={placeholder}
+                      aria-label={label}
+                      autoComplete="off"
+                      className="min-h-11 w-full rounded-control border border-input bg-background px-2 text-right text-base tabular-nums placeholder:text-slate-600 dark:placeholder:text-slate-300"
+                      data-testid={`custom-${key}-input`}
+                      value={value}
+                      aria-invalid={!!value && !range}
+                      onChange={(event) =>
+                        update(key, event.currentTarget.value)
+                      }
+                    />
+                    {value && !range && (
+                      <span
+                        role="alert"
+                        className="col-span-2 text-xs text-red-700 dark:text-red-300"
+                        data-testid={`custom-${key}-error`}
+                      >
+                        {t("planner.budgetEstimate.invalidReserve")}
+                      </span>
+                    )}
+                  </label>
+                );
+              })}
+            </div>
+            {inputRows.some(({ key }) => inputs[key] !== "") && (
+              <button
+                type="button"
+                className="min-h-11 scroll-my-32 text-sm font-semibold text-emerald-800 dark:text-emerald-300"
+                data-testid="reset-budget"
+                onClick={reset}
+              >
+                {t("planner.budgetEstimate.resetBudget")}
+              </button>
+            )}
+          </fieldset>
           <div
             data-testid="trip-cost-actions"
             className="flex w-full flex-col items-stretch gap-2 self-stretch sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3"
           >
             <div className="text-left">
-              <div className="text-sm text-slate-600 dark:text-slate-300 font-medium">
-                {locale === "ja" ? "概算合計" : "Est. Range"}
-              </div>
+              {totalRange && (
+                <div className="text-sm text-slate-600 dark:text-slate-300 font-medium">
+                  {t("planner.budgetEstimate.totalPartyCost", {
+                    count: partySize,
+                  })}
+                </div>
+              )}
               <div
                 data-testid="trip-cost-total"
-                className="text-2xl sm:text-3xl font-bold tracking-tight tabular-nums text-slate-900 dark:text-white"
+                aria-live="polite"
+                aria-atomic="true"
+                className="break-words text-2xl sm:text-3xl font-bold tracking-tight tabular-nums text-slate-900 dark:text-white"
               >
                 {partialHeadline ||
                 adjustedPartialPlanLabel ||
@@ -875,11 +1001,7 @@ export function TripCostBreakdownWidget({
                       ? "対象となる料金項目なし"
                       : "No applicable priced components"
                     : hasEffectiveKnownCost
-                      ? formatTravellerEstimateRange(
-                          totalRange,
-                          estimateQuality,
-                          locale,
-                        )
+                      ? formatTotal(totalRange)
                       : locale === "ja"
                         ? "料金不明"
                         : "Cost unavailable"}
@@ -926,7 +1048,7 @@ export function TripCostBreakdownWidget({
                     >
                       <span>{label}</span>
                       <span className="font-medium tabular-nums">
-                        {formatLocalizedJPYRange(range, locale)}
+                        {formatLine(range)}
                       </span>
                     </p>
                   ),
@@ -937,64 +1059,16 @@ export function TripCostBreakdownWidget({
             </dd>
           </dl>
         )}
-        <details key={destination.id} className="text-sm">
-          <summary className="cursor-pointer py-2 font-semibold">
-            {t("planner.budgetEstimate.optionalSpending")}
-          </summary>
-          <p className="mb-2 text-xs">
-            {t("planner.budgetEstimate.optionalScope")}
-          </p>
-          <label className="flex flex-wrap items-center gap-2">
-            {t("planner.budgetEstimate.extraPartyYen")}
-            <input
-              type="number"
-              min="0"
-              max="999999999"
-              step="1"
-              inputMode="numeric"
-              value={extra}
-              onChange={(event) =>
-                setReserve({
-                  id: destination.id,
-                  value: event.currentTarget.value,
-                })
-              }
-              autoComplete="off"
-              className="w-36 rounded-lg border bg-transparent p-2 text-base"
-            />
-          </label>
-          <output className="block mt-2 font-semibold">
-            {extra &&
-              (Number.isSafeInteger(yen) && yen >= 0 && yen <= 999999999
-                ? totalRange &&
-                  hasKnownCost &&
-                  !partialHeadline &&
-                  !partialPlanLabel &&
-                  !enginePartialLabel &&
-                  !mandatoryAdmissionDisclosure &&
-                  badgeState !== "partial"
-                  ? t("planner.budgetEstimate.withReserve", {
-                      range: formatTravellerEstimateRange(
-                        [totalRange[0] + yen, totalRange[1] + yen],
-                        estimateQuality,
-                        locale,
-                      ),
-                    })
-                  : t("planner.budgetEstimate.reserveOnly", {
-                      amount: yen.toLocaleString(locale),
-                    })
-                : t("planner.budgetEstimate.invalidReserve"))}
-          </output>
-        </details>
         {isExpanded && (
-          <div className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-6 animate-in fade-in duration-200">
-            <div className="flex items-center justify-between">
-              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
-                {locale === "ja" ? "項目別内訳" : "Itemized Categories"}
+          <div className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-3 animate-in fade-in duration-200">
+            <div className="flex flex-wrap gap-2 items-center justify-between">
+              <span className="text-sm font-semibold">
+                {locale === "ja" ? "項目別内訳" : "Breakdown"}
               </span>
 
               <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-lg text-xs font-semibold">
                 <button
+                  aria-pressed={viewMode === "party"}
                   onClick={() => setViewMode("party")}
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md min-h-[36px] transition-colors duration-fast ${
                     viewMode === "party"
@@ -1008,6 +1082,7 @@ export function TripCostBreakdownWidget({
                     : `Party (${partySize})`}
                 </button>
                 <button
+                  aria-pressed={viewMode === "perPerson"}
                   onClick={() => setViewMode("perPerson")}
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md min-h-[36px] transition-colors duration-fast ${
                     viewMode === "perPerson"
@@ -1021,46 +1096,36 @@ export function TripCostBreakdownWidget({
               </div>
             </div>
 
-            <div className="flex items-center justify-between p-4 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200/80 dark:border-slate-700/80">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-slate-500 block">
-                  {partialPlanLabel || enginePartialLabel
-                    ? locale === "ja"
-                      ? "判明済み小計"
-                      : "Known subtotal"
-                    : viewMode === "party"
-                      ? t("planner.budgetEstimate.totalPartyCost", {
-                          count: partySize,
-                        })
-                      : locale === "ja"
-                        ? "1名あたりの予想費用"
-                        : "Per Person Total"}
-                </span>
-                <div className="text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">
-                  {adjustedExpandedPartialLabel
-                    ? adjustedExpandedPartialLabel
-                    : // KAI-219A final N/A guard: a COMPLETE plan with no
-                      // numeric cost claim shows the honest non-numeric
-                      // summary — never an overall ¥0.
-                      (planCostBreakdown?.completeness === "complete" &&
-                          (planCostBreakdown.hasNumericTotal === false ||
-                            noRemainingNumericCost)) ||
-                        (!planCostBreakdown &&
-                          engineResult?.completeness === "complete" &&
-                          noRemainingNumericCost)
-                      ? locale === "ja"
-                        ? "対象となる料金項目なし"
-                        : "No applicable priced components"
-                      : hasEffectiveKnownCost
-                        ? formatTravellerEstimateRange(
-                            displayedTotalRange,
-                            estimateQuality,
-                            locale,
-                          )
-                        : locale === "ja"
-                          ? "料金不明"
-                          : "Cost unavailable"}
-                </div>
+                {viewMode === "perPerson" && (
+                  <>
+                    <span className="text-sm font-semibold">
+                      {locale === "ja" ? "1名あたり" : "Per Person"}
+                    </span>
+                    <div className="text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">
+                      {adjustedExpandedPartialLabel
+                        ? adjustedExpandedPartialLabel
+                        : // KAI-219A final N/A guard: a COMPLETE plan with no
+                          // numeric cost claim shows the honest non-numeric
+                          // summary — never an overall ¥0.
+                          (planCostBreakdown?.completeness === "complete" &&
+                              (planCostBreakdown.hasNumericTotal === false ||
+                                noRemainingNumericCost)) ||
+                            (!planCostBreakdown &&
+                              engineResult?.completeness === "complete" &&
+                              noRemainingNumericCost)
+                          ? locale === "ja"
+                            ? "対象となる料金項目なし"
+                            : "No applicable priced components"
+                          : hasEffectiveKnownCost
+                            ? formatTotal(displayedTotalRange)
+                            : locale === "ja"
+                              ? "料金不明"
+                              : "Cost unavailable"}
+                    </div>
+                  </>
+                )}
                 {defaultMealsRange && displayedNonMealSubtotal && (
                   <div
                     data-testid="meal-split-summary"
@@ -1070,21 +1135,20 @@ export function TripCostBreakdownWidget({
                       {hasAccommodationAllowance
                         ? t("planner.budgetEstimate.travelEntryAndStay")
                         : t("planner.budgetEstimate.travelAndEntry")}{" "}
-                      {formatLocalizedJPYRange(
-                        displayedNonMealSubtotal,
-                        locale,
-                      )}
+                      {formatLine(displayedNonMealSubtotal)}
                     </span>
                     <span>·</span>
                     <span>
                       {t("planner.budgetEstimate.meals")}{" "}
                       {mealsRange
-                        ? formatLocalizedJPYRange(
-                            displayRange(mealsRange),
-                            locale,
-                          )
+                        ? formatLine(displayRange(mealsRange))
                         : t("planner.budgetEstimate.mealsExcluded")}
                     </span>
+                    {otherRange && (
+                      <span>
+                        {otherLabel} {formatLine(displayRange(otherRange))}
+                      </span>
+                    )}
                   </div>
                 )}
                 {(partialPlanLabel || enginePartialLabel) &&
@@ -1126,9 +1190,8 @@ export function TripCostBreakdownWidget({
                     </span>
                     <span className="text-slate-900 dark:text-white">
                       {originTransportRange
-                        ? formatLocalizedJPYRange(
+                        ? formatLine(
                             displayRangeOrUndefined(originTransportRange),
-                            locale,
                           )
                         : t("planner.budgetEstimate.costUnavailable")}
                     </span>
@@ -1140,6 +1203,7 @@ export function TripCostBreakdownWidget({
                   )}
                   {(activeTransportMode === "car" ||
                     activeTransportMode === "my_car") &&
+                    !overrides.origin_travel &&
                     (hasOriginTransport || originTollsExcluded) && (
                       <>
                         <CarCostRows
@@ -1181,10 +1245,7 @@ export function TripCostBreakdownWidget({
                       {t("planner.budgetEstimate.localTransport")}
                     </span>
                     <span className="text-slate-900 dark:text-white">
-                      {formatLocalizedJPYRange(
-                        displayRangeOrUndefined(localTransportRange),
-                        locale,
-                      )}
+                      {formatLine(displayRangeOrUndefined(localTransportRange))}
                     </span>
                   </div>
                   <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
@@ -1217,9 +1278,8 @@ export function TripCostBreakdownWidget({
                           return locale === "ja" ? "無料" : "Free";
                         }
                         if (admissionRange) {
-                          return formatLocalizedJPYRange(
+                          return formatLine(
                             displayRangeOrUndefined(admissionRange),
-                            locale,
                           );
                         }
                         if (planCostBreakdown?.admission.source === "unknown") {
@@ -1252,124 +1312,20 @@ export function TripCostBreakdownWidget({
                 </div>
               )}
 
-              {defaultMealsRange && (
-                <div className="space-y-2" data-testid="meal-allowance-row">
-                  <div className="flex justify-between text-xs font-bold">
-                    <span className="text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                      <Utensils className="w-4 h-4 text-orange-500 shrink-0" />
-                      {!mealsIncluded
-                        ? t("planner.budgetEstimate.meals")
-                        : customMealsValid
-                          ? t("planner.budgetEstimate.mealAllowanceCustom")
-                          : t("planner.budgetEstimate.mealAllowance")}
-                      {mealsIncluded &&
-                        !customMealsValid &&
-                        budgetTier &&
-                        ` · ${t(`home.budgets.${budgetTier}`)}`}
-                    </span>
-                    <span className="text-slate-900 dark:text-white">
-                      {mealsRange
-                        ? formatLocalizedJPYRange(
-                            displayRangeOrUndefined(mealsRange),
-                            locale,
-                          )
-                        : t("planner.budgetEstimate.mealsExcluded")}
-                    </span>
-                  </div>
-                  <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-xl overflow-hidden">
+              {allowanceRows.map(
+                ([label, range]) =>
+                  range && (
                     <div
-                      className="h-full bg-orange-500 rounded-xl transition-[width] duration-celebration ease-motion"
-                      style={{
-                        width: `${
-                          mealsRange
-                            ? getCategoryWidth(
-                                displayRangeOrUndefined(mealsRange)?.[1] ?? 0,
-                              )
-                            : 0
-                        }%`,
-                      }}
-                    />
-                  </div>
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pt-0.5 text-xs text-slate-600 dark:text-slate-300">
-                    <label className="inline-flex items-center gap-1.5 cursor-pointer select-none">
-                      <input
-                        type="checkbox"
-                        data-testid="toggle-meals-included"
-                        checked={mealsIncluded}
-                        onChange={(event) =>
-                          setMealControl({
-                            id: destination.id,
-                            included: event.currentTarget.checked,
-                            customYen: customMealsRaw,
-                          })
-                        }
-                        className="h-4 w-4 rounded border-slate-300 text-orange-500 focus:ring-orange-500"
-                      />
-                      <span>{t("planner.budgetEstimate.includeMeals")}</span>
-                    </label>
-                    {mealsIncluded ? (
-                      <div className="flex flex-wrap items-center gap-2">
-                        <label className="inline-flex items-center gap-1.5">
-                          <span>
-                            {t("planner.budgetEstimate.customMealsPartyYen")}
-                          </span>
-                          <input
-                            type="number"
-                            data-testid="custom-meals-input"
-                            min="0"
-                            max="999999999"
-                            step="100"
-                            inputMode="numeric"
-                            value={customMealsRaw}
-                            placeholder={formatLocalizedJPYRange(
-                              defaultMealsRange,
-                              locale,
-                            )}
-                            onChange={(event) =>
-                              setMealControl({
-                                id: destination.id,
-                                included: true,
-                                customYen: event.currentTarget.value,
-                              })
-                            }
-                            autoComplete="off"
-                            className="w-32 rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent px-2 py-1 text-xs text-slate-900 dark:text-white"
-                          />
-                        </label>
-                        {customMealsRaw !== "" && (
-                          <button
-                            type="button"
-                            data-testid="reset-meal-allowance"
-                            onClick={() =>
-                              setMealControl({
-                                id: destination.id,
-                                included: true,
-                                customYen: "",
-                              })
-                            }
-                            className="text-xs font-semibold text-orange-600 dark:text-orange-400 hover:underline"
-                          >
-                            {t("planner.budgetEstimate.resetMealAllowance")}
-                          </button>
-                        )}
-                      </div>
-                    ) : (
-                      <span className="text-[11px] text-slate-500 dark:text-slate-400">
-                        {t("planner.budgetEstimate.mealsExcludedNote")}
-                      </span>
-                    )}
-                  </div>
-                  {mealsIncluded && customMealsInvalid && (
-                    <p
-                      data-testid="custom-meals-error"
-                      className="text-[11px] text-red-600 dark:text-red-400"
+                      key={label}
+                      className="flex justify-between gap-2 text-sm"
                     >
-                      {t("planner.budgetEstimate.invalidReserve")}
-                    </p>
-                  )}
-                </div>
+                      <span>{label}</span>
+                      <span className="font-semibold tabular-nums">
+                        {formatLine(displayRange(range))}
+                      </span>
+                    </div>
+                  ),
               )}
-
               {/* Parking remains absent unless a future canonical component
                   supplies an explicit, bounded parking fact. */}
 
@@ -1383,11 +1339,10 @@ export function TripCostBreakdownWidget({
                       })}
                     </span>
                     <span className="text-slate-900 dark:text-white">
-                      {formatLocalizedJPYRange(
+                      {formatLine(
                         viewMode === "party"
                           ? accommodationAllowanceRange
                           : displayRange(accommodationAllowanceRange),
-                        locale,
                       )}
                     </span>
                   </div>
@@ -1423,6 +1378,7 @@ export function TripCostBreakdownWidget({
                     const altLocalized = getLocalizedPlace(alt, locale);
                     const altEstimate = calculateTripEstimateForVisit({
                       dest: alt,
+                      includeModelledMeals: false,
                       mode: activeTransportMode ?? undefined,
                       visitDate,
                       admissionSelection: alternativeAdmissionSelection,

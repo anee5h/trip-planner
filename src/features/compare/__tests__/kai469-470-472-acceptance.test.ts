@@ -49,7 +49,7 @@ describe("KAI-469 / KAI-470 / KAI-472 P0 acceptance verification", () => {
       { id: "shibuya-sky-shibuya", expectedVisit: { min: 2, max: 4 } },
       { id: "shibuya-crossing-hachiko", expectedVisit: { min: 1, max: 3 } },
     ])(
-      "keeps $id identical across Explore, Compare, and Detail for Tokyo Station train fullDay (2 travellers)",
+      "matches $id base costs across Explore, Compare, and Detail for Tokyo Station train fullDay (2 travellers)",
       ({ id, expectedVisit }) => {
         const dest = destinations.find((d) => d.id === id);
         expect(dest).toBeDefined();
@@ -67,6 +67,7 @@ describe("KAI-469 / KAI-470 / KAI-472 P0 acceptance verification", () => {
         });
         const compare = resolveCompareEstimate(dest!, context, true);
         const detail = calculateTripEstimate({
+          includeModelledMeals: false,
           dest: dest!,
           duration: "fullDay",
           partySize: 2,
@@ -77,7 +78,16 @@ describe("KAI-469 / KAI-470 / KAI-472 P0 acceptance verification", () => {
         });
 
         expect(explore).not.toBeNull();
-        expect(explore!.estimate.total).toEqual(detail.total);
+        const meals = explore!.estimate.components.find(
+          (c) => c.evidence.scope === "meals",
+        )?.cost;
+        if (meals?.kind !== "bounded" || !detail.total)
+          throw new Error("Expected bounded Shibuya costs");
+        expect(explore!.estimate.total).toEqual({
+          ...detail.total,
+          min: detail.total.min + meals.min,
+          max: detail.total.max + meals.max,
+        });
         expect(compare.total).toEqual(detail.total);
         expect(explore!.estimate.completeness).toBe(detail.completeness);
         expect(compare.completeness).toBe(detail.completeness);

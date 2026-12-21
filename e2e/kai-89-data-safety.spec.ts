@@ -183,7 +183,9 @@ test.describe("KAI-89 rendered data safety", () => {
       await page.goto(`/destinations/${id}`);
       if (id === "hiroshima-national-peace-memorial-hall") {
         await page.locator("#detail-tab-plan").click();
-        await page.getByRole("button", { name: "View cost breakdown" }).click();
+        await expect(
+          page.getByRole("button", { name: "Hide details" }),
+        ).toBeVisible();
       }
       await expect(page.locator("body")).toContainText(expected);
       await assertVisibleDataIsSafe(page);
@@ -368,7 +370,9 @@ test.describe("KAI-89 rendered data safety", () => {
     await page.goto("/destinations/engakuji");
     await expect(page.locator("main")).toBeVisible();
     await page.locator("#detail-tab-plan").click();
-    await page.getByRole("button", { name: "View cost breakdown" }).click();
+    await expect(
+      page.getByRole("button", { name: "Hide details" }),
+    ).toBeVisible();
     const admissionRow = page.locator("div.flex.justify-between", {
       hasText: "Admission / Tickets",
     });

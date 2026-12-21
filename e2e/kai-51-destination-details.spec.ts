@@ -28,9 +28,9 @@ test("Destination details render hero, tabs and cost breakdown for sparse destin
   await expect(
     page.getByRole("heading", { name: "Estimated trip total", exact: true }),
   ).toHaveCount(1);
-  await expect(
-    page.getByRole("button", { name: "View cost breakdown" }),
-  ).toHaveCount(1);
+  await expect(page.getByRole("button", { name: "Hide details" })).toHaveCount(
+    1,
+  );
   await expect(page.getByTestId("trip-cost-breakdown")).toHaveCount(1);
   await expect(
     page.getByText("On-site budget (transport excluded)", { exact: true }),
@@ -253,7 +253,7 @@ test("DisneySea shows variable admission and stays in Saved across language chan
     page.getByText(/Entry · ¥17,800–24,800 for 2 .*variable/).first(),
   ).toBeVisible();
   await page.locator("#detail-tab-plan").click();
-  await expect(page.getByTestId("party-cost-components")).toContainText(
+  await expect(page.getByTestId("trip-cost-breakdown")).toContainText(
     "Admission / Tickets",
   );
   await page.locator("#detail-tab-overview").click();
@@ -404,13 +404,60 @@ test("hub picks drive the plan and budget adjustments survive tab changes", asyn
   await expect(
     page.locator("#before-you-go").getByTestId("trip-cost-breakdown"),
   ).toBeVisible();
-  await budget.getByText("Set aside optional spending").click();
-  await budget.locator("details input[type=number]").first().fill("2300");
+  await expect(budget.getByTestId("custom-meals-input")).toBeVisible();
+  await budget.getByTestId("custom-other-input").fill("2300");
   await page.locator("#detail-tab-plan").click();
-  await expect(
-    budget.locator("details input[type=number]").first(),
-  ).toHaveValue("2300");
+  await expect(budget.getByTestId("custom-other-input")).toHaveValue("2300");
   await expect(budget).toHaveCount(1);
+});
+
+test("plan summary is unclipped and allowances update the open breakdown", async ({
+  page,
+}) => {
+  await page.goto("/destinations/harry-potter-studio");
+  await page.locator("#detail-tab-plan").click();
+  const summary = page.getByTestId("planner-default-summary");
+  await expect(summary).toContainText("Full day");
+  await expect(
+    summary.locator("xpath=ancestor::*[contains(@class,'bg-transparent')][1]"),
+  ).toHaveCSS("border-bottom-left-radius", "0px");
+  const budget = page.getByTestId("trip-cost-breakdown");
+  await expect(
+    budget.getByRole("button", { name: "Hide details" }),
+  ).toHaveAttribute("aria-expanded", "true");
+  const meals = budget.getByTestId("custom-meals-input");
+  const other = budget.getByTestId("custom-other-input");
+  await expect(meals).toHaveValue("");
+  await expect(other).toHaveValue("");
+  const total = budget.getByTestId("trip-cost-total");
+  const base = await total.innerText();
+  await meals.fill("5000");
+  await expect(total).not.toHaveText(base);
+  const withMeals = await total.innerText();
+  await other.fill("3000");
+  await expect(total).not.toHaveText(withMeals);
+  await budget.getByTestId("custom-origin_travel-input").fill("1810");
+  await budget.getByTestId("custom-local_transport-input").fill("0");
+  await budget.getByTestId("custom-admission-input").fill("13200");
+  await expect(total).toHaveText("¥23,010");
+  const reset = budget.getByTestId("reset-budget");
+  await reset.evaluate((button) =>
+    button.scrollIntoView({ block: "center", behavior: "instant" }),
+  );
+  await reset.click();
+  await expect(meals).toHaveValue("");
+  await expect(other).toHaveValue("");
+  await meals.fill("1500");
+  await meals.clear();
+  await other.clear();
+  await expect(total).toHaveText(base);
+  await expect
+    .poll(() =>
+      page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth,
+      ),
+    )
+    .toBe(true);
 });
 
 test("the destination header omits the address field and keeps route comparison within viewport", async ({

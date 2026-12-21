@@ -579,7 +579,7 @@ export function DayPlanWidget({
     : t("destination.dayPlan.visitDurationUnavailable", { lng: locale });
 
   return (
-    <Card className="w-full overflow-hidden border-0 bg-transparent shadow-none dark:bg-transparent focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+    <Card className="w-full overflow-hidden rounded-none border-0 bg-transparent shadow-none dark:bg-transparent focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
       {hasGenerated && generatedPlan && !generatedPlan.isUnfeasible && (
         <div className="flex items-center gap-2 border-b border-slate-100 bg-slate-50/80 px-5 py-3 text-xs font-bold text-slate-700 dark:border-slate-800 dark:bg-slate-950/80 dark:text-slate-300 sm:px-6">
           <Clock className="size-4 text-emerald-700 dark:text-emerald-300" />

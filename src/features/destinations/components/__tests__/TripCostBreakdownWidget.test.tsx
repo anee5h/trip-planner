@@ -3,6 +3,7 @@
  *
  * Tests TripCostBreakdownWidget accommodation allowance rendering.
  */
+import { editPlanCosts, savedBudgetRange } from "../useTripAllowances";
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, describe, it, expect, vi } from "vitest";
@@ -555,11 +556,13 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     expect(estimateSpy).toHaveBeenCalledTimes(1);
   });
 
-  function checkSeparateReserve(container: HTMLElement) {
+  function checkPartialAllowance(container: HTMLElement) {
     const total = container.querySelector('[data-testid="trip-cost-total"]');
     const before = total?.textContent;
     expect(before).toBeTruthy();
-    const input = container.querySelector<HTMLInputElement>("details input")!;
+    const input = container.querySelector<HTMLInputElement>(
+      '[data-testid="custom-other-input"]',
+    )!;
     const set = Object.getOwnPropertyDescriptor(
       HTMLInputElement.prototype,
       "value",
@@ -568,13 +571,19 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     act(() => {
       input.dispatchEvent(new Event("input", { bubbles: true }));
     });
-    expect(container.querySelector("details output")?.textContent).toContain(
-      "reserveOnly",
-    );
+    expect(total?.textContent).not.toBe(before);
+    expect(
+      container.querySelector('[data-testid="party-cost-components"]')
+        ?.textContent,
+    ).toContain("4,500");
+    set.call(input, "");
+    act(() => {
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
     expect(total?.textContent).toBe(before);
   }
 
-  it("shows the party components before expansion and keeps extra spending separate", () => {
+  it("shows the party components before expansion and includes only valid other spending", () => {
     const container = renderWidget({ partySize: 2 });
     const costs = container.querySelector(
       '[data-testid="party-cost-components"]',
@@ -584,7 +593,9 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     const total = container.querySelector('[data-testid="trip-cost-total"]');
     const before = total?.textContent;
     expect(before).toBeTruthy();
-    const input = container.querySelector<HTMLInputElement>("details input")!;
+    const input = container.querySelector<HTMLInputElement>(
+      '[data-testid="custom-other-input"]',
+    )!;
     const set = Object.getOwnPropertyDescriptor(
       HTMLInputElement.prototype,
       "value",
@@ -593,25 +604,21 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     act(() => {
       input.dispatchEvent(new Event("input", { bubbles: true }));
     });
-    expect(total?.textContent).toBe(before);
-    expect(costs?.textContent).not.toContain("4,500");
-    expect(container.querySelector("details output")?.textContent).toMatch(
-      /withReserve/,
-    );
+    expect(total?.textContent).not.toBe(before);
+    expect(costs?.textContent).toContain("4,500");
     set.call(input, "0");
     act(() => {
       input.dispatchEvent(new Event("input", { bubbles: true }));
     });
-    expect(container.querySelector("details output")?.textContent).toBe(
-      "withReserve " + before,
-    );
+    expect(total?.textContent).toBe("¥6,800");
     set.call(input, "-1");
     act(() => {
       input.dispatchEvent(new Event("input", { bubbles: true }));
     });
-    expect(container.querySelector("details output")?.textContent).toContain(
-      "invalidReserve",
-    );
+    expect(
+      container.querySelector('[data-testid="custom-other-error"]')
+        ?.textContent,
+    ).toContain("invalidReserve");
   });
 
   it("DisneySea variable admission is disclosed at the collapsed and expanded boundary in EN/JA", () => {
@@ -622,7 +629,7 @@ describe("TripCostBreakdownWidget canonical duration", () => {
 
     const container = renderWidget({ destination: disneySea });
     expect(container.textContent).toContain("Partial total");
-    checkSeparateReserve(container);
+    checkPartialAllowance(container);
     expect(container.textContent).toContain(
       "Admission unavailable/not included",
     );
@@ -636,7 +643,7 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     );
     act(() => toggle?.click());
     expect(container.textContent).toContain("Admission unavailable");
-    expect(container.textContent).toContain("Meal allowance included");
+    expect(container.textContent).not.toContain("Meal allowance included");
 
     act(() => root?.unmount());
     host?.remove();
@@ -704,7 +711,7 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     });
     const collapsedText = host.textContent ?? "";
     expect(collapsedText).toContain("Known");
-    checkSeparateReserve(host);
+    checkPartialAllowance(host);
     const mobileActions = host.querySelector(
       '[data-testid="trip-cost-actions"]',
     );
@@ -1319,7 +1326,7 @@ describe("KAI-512 user-controlled meal allowance", () => {
     return host!;
   };
 
-  it("compares default meal prices even after a custom allowance or exclusion", () => {
+  it("compares base costs independently of personal allowances", () => {
     const el = renderWidget(completePlanWithMeals());
     const input = el.querySelector<HTMLInputElement>(
       '[data-testid="custom-meals-input"]',
@@ -1328,47 +1335,87 @@ describe("KAI-512 user-controlled meal allowance", () => {
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toContain("15,000");
-    expect(alternativeFixtures.select).toHaveBeenLastCalledWith(12000);
-    act(() =>
-      el
-        .querySelector<HTMLInputElement>(
-          '[data-testid="toggle-meals-included"]',
-        )!
-        .click(),
-    );
+    expect(alternativeFixtures.select).toHaveBeenLastCalledWith(6000);
+    setInputValue(input, "");
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toContain("6,000");
-    expect(alternativeFixtures.select).toHaveBeenLastCalledWith(12000);
+    expect(alternativeFixtures.select).toHaveBeenLastCalledWith(6000);
   });
 
-  it("shows Travel & entry + Meals split and lets users toggle meals off/on", () => {
+  it("saves the edited range once and never saves an incomplete range", () => {
+    const plan = completePlanWithMeals();
+    const edits = {
+      origin_travel: [1900, 1900],
+      local_transport: [0, 0],
+      admission: [3200, 3200],
+      accommodation: [11500, 11500],
+    } satisfies Parameters<typeof editPlanCosts>[1];
+    const overnight = {
+      ...plan,
+      accommodation: { ...plan.originTransport, min: 8000, max: 15000 },
+    };
+    expect(savedBudgetRange(editPlanCosts(overnight, edits), 3500)).toEqual([
+      20100, 20100,
+    ]);
+    const missing = {
+      ...overnight,
+      admission: { ...plan.admission, knownNumeric: false, satisfied: false },
+    };
+    expect(
+      savedBudgetRange(
+        editPlanCosts(missing, { ...edits, admission: undefined }),
+        3500,
+      ),
+    ).toBeUndefined();
+    expect(plan.originTransport.min).toBe(4000);
+  });
+
+  it("replaces each group amount, including explicit zero, and restores defaults", () => {
     const el = renderWidget(completePlanWithMeals());
-    const split = el.querySelector('[data-testid="meal-split-summary"]');
-    expect(split?.textContent).toContain("Travel & entry ¥6,000");
-    expect(split?.textContent).toContain("Meals ¥6,000");
-    expect(
-      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
-    ).toContain("12,000");
+    const edit = (key: string, value: string) =>
+      setInputValue(
+        el.querySelector<HTMLInputElement>(
+          `[data-testid="custom-${key}-input"]`,
+        )!,
+        value,
+      );
+    const total = el.querySelector('[data-testid="trip-cost-total"]');
+    edit("origin_travel", "1911");
+    edit("local_transport", "0");
+    edit("admission", "3200");
+    edit("other", "100");
+    edit("meals", "550");
+    expect(total?.textContent).toBe("¥5,761");
+    edit("local_transport", "");
+    expect(total?.textContent).toBe("¥6,561");
+    act(() =>
+      el
+        .querySelector<HTMLButtonElement>('[data-testid="reset-budget"]')!
+        .click(),
+    );
+    expect(total?.textContent).toContain("6,000");
+  });
 
-    const toggle = el.querySelector(
-      '[data-testid="toggle-meals-included"]',
-    ) as HTMLInputElement;
-    expect(toggle.checked).toBe(true);
-
-    act(() => toggle.click());
-    expect(toggle.checked).toBe(false);
-    expect(
-      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
-    ).toContain("6,000");
-    expect(split?.textContent).toContain("Meals Excluded");
-    expect(el.textContent).toContain("Meals excluded from total");
-
-    act(() => toggle.click());
-    expect(toggle.checked).toBe(true);
-    expect(
-      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
-    ).toContain("12,000");
+  it("starts with travel and entry, then adds both group allowances exactly once", () => {
+    const el = renderWidget(completePlanWithMeals());
+    const total = el.querySelector('[data-testid="trip-cost-total"]');
+    expect(total?.textContent).toContain("6,000");
+    const meals = el.querySelector<HTMLInputElement>(
+      '[data-testid="custom-meals-input"]',
+    )!;
+    const other = el.querySelector<HTMLInputElement>(
+      '[data-testid="custom-other-input"]',
+    )!;
+    expect(meals.value).toBe("");
+    expect(other.value).toBe("");
+    setInputValue(meals, "2500");
+    setInputValue(other, "1000");
+    expect(total?.textContent).toContain("9,500");
+    setInputValue(meals, "");
+    expect(total?.textContent).toContain("7,000");
+    setInputValue(other, "");
+    expect(total?.textContent).toContain("6,000");
   });
 
   it("applies custom meal allowance, validates input, and resets on request or destination change", () => {
@@ -1382,27 +1429,21 @@ describe("KAI-512 user-controlled meal allowance", () => {
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toContain("10,000");
-    expect(el.textContent).toContain("Meal allowance (custom)");
-
-    // Invalid input shows error and falls back to the modelled allowance.
+    // Invalid input falls back to the base estimate.
     setInputValue(input, "-50");
     expect(
       el.querySelector('[data-testid="custom-meals-error"]')?.textContent,
     ).toContain("invalidReserve");
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
-    ).toContain("12,000");
+    ).toContain("6,000");
 
-    // Valid again, then reset via button.
     setInputValue(input, "4000");
-    const resetBtn = el.querySelector(
-      '[data-testid="reset-meal-allowance"]',
-    ) as HTMLButtonElement;
-    act(() => resetBtn.click());
+    setInputValue(input, "");
     expect(input.value).toBe("");
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
-    ).toContain("12,000");
+    ).toContain("6,000");
 
     // Changing destination resets custom override.
     setInputValue(input, "3000");
@@ -1412,7 +1453,7 @@ describe("KAI-512 user-controlled meal allowance", () => {
     renderWidget(plan, "dest-b");
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
-    ).toContain("12,000");
+    ).toContain("6,000");
   });
 
   it("keeps partial totals visibly partial when meals are excluded or customized", () => {
@@ -1436,10 +1477,6 @@ describe("KAI-512 user-controlled meal allowance", () => {
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toContain("Partial total");
 
-    const toggle = el.querySelector(
-      '[data-testid="toggle-meals-included"]',
-    ) as HTMLInputElement;
-    act(() => toggle.click());
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toContain("4,800");
@@ -1452,8 +1489,6 @@ describe("KAI-512 user-controlled meal allowance", () => {
     expect(el.textContent).toContain("Known subtotal ¥4,800");
     expect(el.textContent).toContain("Missing:");
 
-    // Re-enable meals and customize: header partial headline updates too.
-    act(() => toggle.click());
     const input = el.querySelector(
       '[data-testid="custom-meals-input"]',
     ) as HTMLInputElement;
@@ -1462,6 +1497,16 @@ describe("KAI-512 user-controlled meal allowance", () => {
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toContain("8,800");
     expect(el.textContent).toContain("Known subtotal ¥8,800");
+    const tickets = el.querySelector<HTMLInputElement>(
+      '[data-testid="custom-admission-input"]',
+    )!;
+    setInputValue(tickets, "1111");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toBe("¥9,911");
+    expect(el.textContent).not.toContain("Missing:");
+    setInputValue(tickets, "");
+    expect(el.textContent).toContain("Missing:");
   });
 
   it("keeps per-person generated-plan headline equal to the sum of rounded rows", () => {
@@ -1508,15 +1553,12 @@ describe("KAI-512 user-controlled meal allowance", () => {
       btn.textContent?.includes("Per Person"),
     );
     act(() => perPersonBtn?.click());
-    // 3 rows of ¥1,000 / 3 = ¥333 each → sum is ¥999 (not round(3000/3) = ¥1,000).
-    expect(el.textContent).toContain("¥999");
-
-    // Excluding meals drops the per-person total to ¥333 + ¥333 = ¥666.
-    const toggle = el.querySelector(
-      '[data-testid="toggle-meals-included"]',
-    ) as HTMLInputElement;
-    act(() => toggle.click());
     expect(el.textContent).toContain("¥666");
+    setInputValue(
+      el.querySelector<HTMLInputElement>('[data-testid="custom-meals-input"]')!,
+      "1000",
+    );
+    expect(el.textContent).toContain("¥999");
   });
 
   it("keeps per-person Travel & entry split equal to the sum of rounded non-meal rows", () => {
@@ -1563,10 +1605,6 @@ describe("KAI-512 user-controlled meal allowance", () => {
       btn.textContent?.includes("Per Person"),
     );
     act(() => perPersonBtn?.click());
-    const toggle = el.querySelector(
-      '[data-testid="toggle-meals-included"]',
-    ) as HTMLInputElement;
-    act(() => toggle.click());
     // Two rows of round(1499/3) = ¥500 each → both headline and split show ¥1,000
     // (not round(2998/3) = ¥999).
     const split = el.querySelector('[data-testid="meal-split-summary"]');
@@ -1607,10 +1645,6 @@ describe("KAI-512 user-controlled meal allowance", () => {
       },
     };
     const el = renderWidget(mealsOnlyPartial, "dest-meals-only-partial");
-    const toggle = el.querySelector(
-      '[data-testid="toggle-meals-included"]',
-    ) as HTMLInputElement;
-    act(() => toggle.click());
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toBe("Cost unavailable");
@@ -1644,10 +1678,6 @@ describe("KAI-512 user-controlled meal allowance", () => {
       mealsOnlyComplete,
       "dest-meals-only-complete",
     );
-    const toggleComplete = elComplete.querySelector(
-      '[data-testid="toggle-meals-included"]',
-    ) as HTMLInputElement;
-    act(() => toggleComplete.click());
     expect(
       elComplete.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toBe("No applicable priced components");
@@ -1686,10 +1716,6 @@ describe("KAI-512 user-controlled meal allowance", () => {
       },
     };
     const el = renderWidget(walkingOnlyComplete, "dest-verified-walking");
-    const toggle = el.querySelector(
-      '[data-testid="toggle-meals-included"]',
-    ) as HTMLInputElement;
-    act(() => toggle.click());
     expect(
       el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
     ).toContain("¥0");
