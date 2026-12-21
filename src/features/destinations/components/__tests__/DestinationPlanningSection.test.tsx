@@ -241,10 +241,7 @@ describe("DestinationPlanningSection", () => {
         .click();
     });
 
-    expect(saved.at(-1)?.totalBudgetRange).toEqual(
-      calculateGeneratedPlanCost(plannerCapture.generatedPlan as DayPlan, 4)
-        .totalRange,
-    );
+    expect(saved.at(-1)?.totalBudgetRange).toBeUndefined();
     expect(saved.at(-1)).not.toHaveProperty("travelDate");
     expect(saved.at(-1)).not.toHaveProperty("admissionSelection");
 
@@ -914,12 +911,21 @@ describe("DestinationPlanningSection", () => {
       totalBudgetRange: expect.any(Array),
     });
     const latestPlan = published.at(-1)!;
-    expect(latestPlan.totalBudgetRange).toEqual(
-      calculateGeneratedPlanCost(latestPlan, 4, null, false, undefined, {
+    const base = calculateGeneratedPlanCost(
+      latestPlan,
+      4,
+      null,
+      false,
+      undefined,
+      {
         travelDate: "2026-11-14",
         admissionSelection: latestPlan.admissionSelection,
-      }).totalRange,
+      },
     );
+    expect(latestPlan.totalBudgetRange).toEqual([
+      base.totalRange![0] - base.meals.min,
+      base.totalRange![1] - base.meals.max,
+    ]);
     expect(
       host!
         .querySelector('[data-testid="cost-selection"]')

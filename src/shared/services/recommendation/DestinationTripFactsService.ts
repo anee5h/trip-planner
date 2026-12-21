@@ -39,6 +39,7 @@ export interface DestinationTripFactsContext {
   readonly childCount?: number;
   readonly admissionSelection?: AdmissionPriceSelection;
   readonly budgetTier?: BudgetTier;
+  readonly includeModelledMeals?: boolean;
   readonly ferryTemporal?: FerryTemporalContext;
   readonly carRoute?: CarRoundTripRoute;
   readonly carCostOptions?: PersonalCarCostOptions | RentalCarCostOptions;
@@ -92,6 +93,7 @@ export function evaluateDestinationTripFacts(
     admissionSelection: context.admissionSelection,
     homeCoords: context.homeStationCoords ?? undefined,
     budgetTier: context.budgetTier,
+    includeModelledMeals: context.includeModelledMeals,
     ferryTemporal: context.ferryTemporal,
     carRoute: context.carRoute,
     carCostOptions: context.carCostOptions,

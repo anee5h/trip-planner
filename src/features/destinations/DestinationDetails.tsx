@@ -1168,6 +1168,7 @@ export default function DestinationDetails() {
     if (!destination) return undefined;
     const isCarMode = mode === "car" || mode === "my_car";
     return evaluateDestinationTripFacts({
+      includeModelledMeals: false,
       destination,
       mode,
       modes: [mode],

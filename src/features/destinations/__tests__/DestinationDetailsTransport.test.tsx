@@ -1298,7 +1298,7 @@ describe("DestinationDetails transport rows", () => {
       const text = host.textContent ?? "";
       expect(text).toContain("Train");
       expect(text).toContain("est.");
-      expect(text).toMatch(/¥[0-9.]+k–[0-9.]+k/);
+      expect(text).toMatch(/¥(?:[0-9]{1,3}|[0-9.]+k)–[0-9.]+k/);
     },
   );
 

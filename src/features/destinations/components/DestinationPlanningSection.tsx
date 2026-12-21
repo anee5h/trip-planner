@@ -1,3 +1,8 @@
+import {
+  editPlanCosts,
+  useTripAllowances,
+  savedBudgetRange,
+} from "./useTripAllowances";
 import { BudgetPlacement } from "./BudgetPlacement";
 import {
   useEffect,
@@ -454,30 +459,35 @@ export function DestinationPlanningSection({
       budgetTier,
     ],
   );
+  const tripAllowances = useTripAllowances(`${destination.id}:${duration}`);
+  const { allowances, overrides } = tripAllowances;
   const livePlan = useMemo(
     () =>
       generatedPlan
-        ? planHasTicketOptions
-          ? {
-              ...generatedPlan,
-              travelDate,
-              admissionSelection: activeAdmissionSelection,
-              totalBudgetRange: costBreakdown?.totalRange,
-              assumptions:
-                costBreakdown?.assumptions ?? generatedPlan.assumptions,
-            }
-          : {
-              ...generatedPlan,
-              totalBudgetRange: costBreakdown?.totalRange,
-            }
+        ? {
+            ...generatedPlan,
+            ...(planHasTicketOptions
+              ? {
+                  travelDate,
+                  admissionSelection: activeAdmissionSelection,
+                  assumptions:
+                    costBreakdown?.assumptions ?? generatedPlan.assumptions,
+                }
+              : {}),
+            totalBudgetRange: savedBudgetRange(
+              editPlanCosts(costBreakdown, overrides),
+              allowances,
+            ),
+          }
         : null,
     [
       generatedPlan,
       planHasTicketOptions,
       travelDate,
       activeAdmissionSelection,
-      costBreakdown?.totalRange,
-      costBreakdown?.assumptions,
+      costBreakdown,
+      allowances,
+      overrides,
     ],
   );
 
@@ -702,6 +712,8 @@ export function DestinationPlanningSection({
         </div>
         <div className="min-w-0 space-y-4">
           <TripCostBreakdownWidget
+            tripAllowances={tripAllowances}
+            defaultExpanded
             pendingSelection={Boolean(
               selectedStopIds && !hasValidGeneratedPlan,
             )}

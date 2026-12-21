@@ -143,7 +143,7 @@ test.describe("KAI-206 detail-page information architecture", () => {
       page.getByRole("heading", { name: "Estimated trip total", exact: true }),
     ).toHaveCount(1);
     await expect(
-      page.getByRole("button", { name: "View cost breakdown" }),
+      page.getByRole("button", { name: "Hide details" }),
     ).toHaveCount(1);
     await expect(
       page.locator('section[data-section="top-sights"]'),
