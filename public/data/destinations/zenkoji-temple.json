@@ -275,5 +275,10 @@
     "summer": 5,
     "autumn": 10,
     "winter": 5
-  }
+  },
+  "wikipediaTitle": "善光寺",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%96%84%E5%85%89%E5%AF%BA",
+  "wikipediaPageId": 78794,
+  "wikidataId": "Q189640"
 }
