@@ -300,5 +300,10 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "wikipediaTitle": "六義園",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92",
+  "wikipediaPageId": 286979,
+  "wikidataId": "Q1889010"
 }

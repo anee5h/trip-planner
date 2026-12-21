@@ -317,5 +317,10 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.sagamiko-resort.jp/"
-  }
+  },
+  "wikipediaTitle": "さがみ湖MORI MORI",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI",
+  "wikipediaPageId": 825664,
+  "wikidataId": "Q6477602"
 }

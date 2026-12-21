@@ -343,5 +343,10 @@
     "sourceUrl": "https://www.osakamushis.jp/visit/fee.html"
   },
   "reservation": "Not required for individual visits; online tickets are available.",
-  "reservationJa": "個人観覧は予約不要（Webチケット購入可）。"
+  "reservationJa": "個人観覧は予約不要（Webチケット購入可）。",
+  "wikipediaTitle": "大阪歴史博物館",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+  "wikipediaPageId": 55199,
+  "wikidataId": "Q11261312"
 }

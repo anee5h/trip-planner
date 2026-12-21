@@ -77469,7 +77469,12 @@
           "港町ならではの新鮮な寿司"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "小樽市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E5%B8%82",
+    "wikipediaPageId": 19385,
+    "wikidataId": "Q242108"
   },
   {
     "id": "otsu-city",
@@ -82739,7 +82744,12 @@
           "貴重な出土品を伝える歴史保存エリア"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "三内丸山遺跡",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1",
+    "wikipediaPageId": 231267,
+    "wikidataId": "Q911970"
   },
   {
     "id": "sapporo-beer-museum",
@@ -83605,7 +83615,12 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "さっぽろテレビ塔",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%86%E3%83%AC%E3%83%93%E5%A1%94",
+    "wikipediaPageId": 54018,
+    "wikidataId": "Q1063319"
   },
   {
     "id": "sasuke-inari-shrine",
@@ -85177,7 +85192,12 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "仙台市博物館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 64101,
+    "wikidataId": "Q3330092"
   },
   {
     "id": "sendai-mediatheque",
@@ -85388,7 +85408,12 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "せんだいメディアテーク",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%9B%E3%82%93%E3%81%A0%E3%81%84%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%86%E3%83%BC%E3%82%AF",
+    "wikipediaPageId": 207101,
+    "wikidataId": "Q988508"
   },
   {
     "id": "sendai-umino-mori-aquarium",
@@ -86462,7 +86487,12 @@
           "海峡に面した港町の景観"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "下関市",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%96%A2%E5%B8%82",
+    "wikipediaPageId": 27572,
+    "wikidataId": "Q203308"
   },
   {
     "id": "shin-yokohama-ramen-museum",
@@ -123544,7 +123574,12 @@
       "detail": "Canonical arrival Shin-Osaka Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "wikipediaTitle": "大阪市中央公会堂",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E4%BC%9A%E5%A0%82",
+    "wikipediaPageId": 55134,
+    "wikidataId": "Q10938355"
   },
   {
     "id": "hiroshima-castle",
@@ -153632,7 +153667,12 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "大塚国際美術館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E5%9B%BD%E9%9A%9B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 92972,
+    "wikidataId": "Q3329659"
   },
   {
     "id": "naruto-german-house",
@@ -212816,7 +212856,12 @@
       "detail": "Canonical arrival Kyoto Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "wikipediaTitle": "三千院",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8D%83%E9%99%A2",
+    "wikipediaPageId": 83480,
+    "wikidataId": "Q1072538"
   },
   {
     "id": "jakko-in-ohara",
@@ -290002,7 +290047,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "六義園",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92",
+    "wikipediaPageId": 286979,
+    "wikidataId": "Q1889010"
   },
   {
     "id": "koishikawa-korakuen",
@@ -295237,7 +295287,12 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "世田谷美術館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 90579,
+    "wikidataId": "Q3892314"
   },
   {
     "id": "shoin-shrine",
@@ -318399,7 +318454,12 @@
       "sourceUrl": "https://www.sankeien.or.jp/price-service/"
     },
     "reservation": "No reservation required for general entry (advance online tickets available). Group bus parking requires advance reservation.",
-    "reservationJa": "一般入園は予約不要（事前購入できるオンラインチケットあり）。団体バス駐車は要予約。"
+    "reservationJa": "一般入園は予約不要（事前購入できるオンラインチケットあり）。団体バス駐車は要予約。",
+    "wikipediaTitle": "三溪園",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%BA%AA%E5%9C%92",
+    "wikipediaPageId": 67932,
+    "wikidataId": "Q4249885"
   },
   {
     "id": "yokohama-museum-of-art",
@@ -330306,7 +330366,12 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.sagamiko-resort.jp/"
-    }
+    },
+    "wikipediaTitle": "さがみ湖MORI MORI",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI",
+    "wikipediaPageId": 825664,
+    "wikidataId": "Q6477602"
   },
   {
     "id": "yumemigasaki-zoological-park",
@@ -350534,7 +350599,12 @@
       "sourceUrl": "https://nagoyaaqua.jp/"
     },
     "reservation": "Same-day tickets are available on site and online via official e-ticket sales.",
-    "reservationJa": "当日券は現地チケット売場または公式電子チケットで購入可能。"
+    "reservationJa": "当日券は現地チケット売場または公式電子チケットで購入可能。",
+    "wikipediaTitle": "名古屋港水族館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "wikipediaPageId": 185215,
+    "wikidataId": "Q7231211"
   },
   {
     "id": "shikemichi",
@@ -355445,7 +355515,12 @@
       "sourceUrl": "https://www.osakamushis.jp/visit/fee.html"
     },
     "reservation": "Not required for individual visits; online tickets are available.",
-    "reservationJa": "個人観覧は予約不要（Webチケット購入可）。"
+    "reservationJa": "個人観覧は予約不要（Webチケット購入可）。",
+    "wikipediaTitle": "大阪歴史博物館",
+    "wikipediaLanguage": "ja",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 55199,
+    "wikidataId": "Q11261312"
   },
   {
     "id": "osaka-science-museum",

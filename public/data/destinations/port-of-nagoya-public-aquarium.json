@@ -337,5 +337,10 @@
     "sourceUrl": "https://nagoyaaqua.jp/"
   },
   "reservation": "Same-day tickets are available on site and online via official e-ticket sales.",
-  "reservationJa": "当日券は現地チケット売場または公式電子チケットで購入可能。"
+  "reservationJa": "当日券は現地チケット売場または公式電子チケットで購入可能。",
+  "wikipediaTitle": "名古屋港水族館",
+  "wikipediaLanguage": "ja",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A8",
+  "wikipediaPageId": 185215,
+  "wikidataId": "Q7231211"
 }
