@@ -168,21 +168,28 @@
   "status": "published",
   "addedAt": "2026-12-17",
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 400,
-      "max": 400
+      "kind": "not_applicable"
     },
-    "scope": "main_site_only",
-    "basis": "Official Tsuruga Red Brick Warehouse visitor guide: North Building Diorama Hall individual general admission ¥400 (groups of 20+ ¥320; elementary school and under ¥200, group ¥160; under 3 and disability certificate holder with one helper free). The Diorama Hall is the main ticketed site; the restaurant/shop buildings and open garden have no general admission ticket, and the model-driving experience (¥100 per 3 minutes) is a separate optional charge.",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Diorama hall. Official Tsuruga Red Brick Warehouse visitor guide: North Building Diorama Hall individual general admission ¥400 (groups of 20+ ¥320; elementary school and under ¥200, group ¥160; under 3 and disability certificate holder with one helper free). The Diorama Hall is the main ticketed site; the restaurant/shop buildings and open garden have no general admission ticket, and the model-driving experience (¥100 per 3 minutes) is a separate optional charge.",
     "sourceUrls": [
       "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
       "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6"
     ],
-    "checkedAt": "2026-12-17",
-    "reviewIntervalMonths": 12
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Diorama Hall",
+        "nameJa": "ジオラマ館",
+        "sourceUrl": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+        "price": 400
+      }
+    ]
   },
   "localTransport": {
     "kind": "unavailable",

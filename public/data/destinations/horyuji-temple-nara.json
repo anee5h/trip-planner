@@ -168,17 +168,24 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 2000,
-      "max": 2000
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Verified admission ¥2000 (ledger FIXED_PAID); source: https://www.horyuji.or.jp/en/annai/",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Horyuji temple viewing ticket within the wider heritage area. Verified admission ¥2000 (ledger FIXED_PAID); source: https://www.horyuji.or.jp/en/annai/",
     "sourceUrls": ["https://www.horyuji.or.jp/en/annai/"],
-    "checkedAt": "2026-08-14"
+    "checkedAt": "2026-12-22",
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Horyuji viewing route",
+        "nameJa": "法隆寺拝観",
+        "sourceUrl": "https://www.horyuji.or.jp/en/annai/",
+        "price": 2000
+      }
+    ]
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

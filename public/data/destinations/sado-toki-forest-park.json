@@ -173,11 +173,20 @@
     "basis": "Official Toki Forest Park guide lists the charge as a cooperation fee (協力費): adult high school and older ¥500, elementary and junior high school child ¥200 (revised April 1, 2025), with all proceeds going to the Sado City Toki Environment Fund. The 2026 winter notice waives the fee during the December 15–31, 2026 exhibition-only period; the bounded ¥0–500 range covers the waived and regular periods. Recheck after the waiver ends.",
     "sourceUrls": [
       "https://www.city.sado.niigata.jp/site/tokinomori/1161.html",
-      "https://www.city.sado.niigata.jp/site/tokinomori/32239.html"
+      "https://www.city.sado.niigata.jp/site/tokinomori/32239.html",
+      "https://www.city.sado.niigata.jp/site/tokinomori/89646.html"
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-22",
     "reviewIntervalMonths": 1,
-    "reasonCode": "price_variable_by_date"
+    "reasonCode": "price_variable_by_date",
+    "regularPrice": 500,
+    "seasonalRates": [
+      {
+        "start": "2026-12-15",
+        "end": "2026-12-31",
+        "price": 0
+      }
+    ]
   },
   "localTransport": {
     "kind": "unavailable",

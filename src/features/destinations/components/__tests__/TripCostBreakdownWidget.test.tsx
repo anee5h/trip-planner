@@ -189,84 +189,98 @@ vi.mock("lucide-react", () => ({
 // components (origin_travel 800, local_transport 3000, admission 3000,
 // accommodation = allowance) so the rows + total are derived from the SAME
 // source.
-vi.mock("@/shared/services/budget/tripEstimateEngine", () => {
-  const calculateTripEstimate = ({
-    dest,
-    duration,
-  }: {
-    dest?: Destination;
-    duration?: string;
-  }) => {
-    if (dest?.id === "disneysea") {
+vi.mock(
+  "@/shared/services/budget/tripEstimateEngine",
+  async (importOriginal) => {
+    const real =
+      await importOriginal<
+        typeof import("@/shared/services/budget/tripEstimateEngine")
+      >();
+    const calculateTripEstimate = ({
+      dest,
+      duration,
+    }: {
+      dest?: Destination;
+      duration?: string;
+    }) => {
+      if (dest?.id === "ginza-urban")
+        return real.calculateTripEstimate({
+          dest,
+          duration: "fullDay",
+          partySize: 2,
+          mode: "train",
+        });
+      if (dest?.id === "disneysea") {
+        return {
+          completeness: "partial",
+          total: undefined,
+          knownSubtotal: [8800, 18200],
+          missingComponents: [
+            { scope: "admission", reason: "price_variable_by_date" },
+          ],
+          estimateQuality: "estimated",
+          components: [
+            {
+              cost: { kind: "unavailable", reason: "price_variable_by_date" },
+              evidence: { scope: "admission", derivation: "source_fact" },
+            },
+            {
+              cost: { kind: "bounded", min: 8800, max: 18200 },
+              evidence: { scope: "meals", derivation: "model_estimate" },
+            },
+          ],
+        };
+      }
+      const allowance =
+        duration === "2d1n" ? 10000 : duration === "3d2n" ? 20000 : 0;
+      const components = [
+        {
+          cost: { kind: "bounded", min: 800, max: 800 },
+          evidence: {
+            scope: "origin_travel",
+            derivation: "model_estimate",
+          },
+        },
+        {
+          cost: { kind: "bounded", min: 3000, max: 3000 },
+          evidence: {
+            scope: "local_transport",
+            derivation: "model_estimate",
+          },
+        },
+        {
+          cost: { kind: "bounded", min: 3000, max: 3000 },
+          evidence: {
+            scope: "admission",
+            derivation: "source_fact",
+            state: "verified_paid",
+          },
+        },
+        {
+          cost: { kind: "bounded", min: allowance, max: allowance },
+          evidence: {
+            scope: "accommodation",
+            derivation: "model_estimate",
+          },
+        },
+      ];
       return {
-        completeness: "partial",
-        total: undefined,
-        knownSubtotal: [8800, 18200],
-        missingComponents: [
-          { scope: "admission", reason: "price_variable_by_date" },
-        ],
-        estimateQuality: "estimated",
-        components: [
-          {
-            cost: { kind: "unavailable", reason: "price_variable_by_date" },
-            evidence: { scope: "admission", derivation: "source_fact" },
-          },
-          {
-            cost: { kind: "bounded", min: 8800, max: 18200 },
-            evidence: { scope: "meals", derivation: "model_estimate" },
-          },
-        ],
+        completeness: "complete",
+        total: {
+          kind: "bounded",
+          min: 800 + 3000 + 3000 + allowance,
+          max: 800 + 3000 + 3000 + allowance,
+        },
+        components,
       };
-    }
-    const allowance =
-      duration === "2d1n" ? 10000 : duration === "3d2n" ? 20000 : 0;
-    const components = [
-      {
-        cost: { kind: "bounded", min: 800, max: 800 },
-        evidence: {
-          scope: "origin_travel",
-          derivation: "model_estimate",
-        },
-      },
-      {
-        cost: { kind: "bounded", min: 3000, max: 3000 },
-        evidence: {
-          scope: "local_transport",
-          derivation: "model_estimate",
-        },
-      },
-      {
-        cost: { kind: "bounded", min: 3000, max: 3000 },
-        evidence: {
-          scope: "admission",
-          derivation: "source_fact",
-          state: "verified_paid",
-        },
-      },
-      {
-        cost: { kind: "bounded", min: allowance, max: allowance },
-        evidence: {
-          scope: "accommodation",
-          derivation: "model_estimate",
-        },
-      },
-    ];
-    return {
-      completeness: "complete",
-      total: {
-        kind: "bounded",
-        min: 800 + 3000 + 3000 + allowance,
-        max: 800 + 3000 + 3000 + allowance,
-      },
-      components,
     };
-  };
-  return {
-    calculateTripEstimate,
-    calculateTripEstimateForVisit: calculateTripEstimate,
-    evaluateAffordability: () => "fits",
-  };
-});
+    return {
+      calculateTripEstimate,
+      calculateTripEstimateForVisit: calculateTripEstimate,
+      evaluateAffordability: () => "fits",
+    };
+  },
+);
 
 vi.mock("@/shared/services/budget/BudgetService", () => ({
   calculateItemizedTripCost: (
@@ -583,6 +597,19 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     });
     expect(total?.textContent).toBe(before);
   }
+
+  it("omits the ticket input for Ginza", () => {
+    const destination = (destinations as unknown as Destination[]).find(
+      (d) => d.id === "ginza-urban",
+    )!;
+    const container = renderWidget({ destination, partySize: 2 });
+    expect(
+      container.querySelector('[data-testid="custom-origin_travel-input"]'),
+    ).not.toBeNull();
+    expect(
+      container.querySelector('[data-testid="custom-admission-input"]'),
+    ).toBeNull();
+  });
 
   it("hides budget until Calculate budget is clicked, pre-fills editable defaults, and never shows ¥0 under Meals", () => {
     const container = renderWidget({ partySize: 2 });

@@ -315,6 +315,14 @@ export type AdmissionApplicability = "applicable" | "not_applicable";
  * Scaling: values are PER-PERSON; the engine multiplies by partySize.
  */
 export interface AdmissionCostFact {
+  /** Inclusive MM-DD seasons may cross New Year. ISO dates apply only once.
+   * Uncovered dates retain the full range unless a regular price is published. */
+  readonly seasonalRates?: readonly {
+    readonly start: string;
+    readonly end: string;
+    readonly price: number;
+  }[];
+  readonly regularPrice?: number;
   readonly state: Exclude<BudgetValueState, "legacy_unverified">;
   readonly provenance: BudgetProvenance;
   readonly reasonCode?: BudgetReasonCode;
@@ -339,7 +347,9 @@ export interface AdmissionCostFact {
    *  folded into a bounded [0,0]. */
   readonly optionalPaidComponents?: readonly {
     readonly name: string;
+    readonly nameJa?: string;
     readonly price?: number;
+    readonly maxPrice?: number;
     readonly sourceUrl?: string;
   }[];
 }

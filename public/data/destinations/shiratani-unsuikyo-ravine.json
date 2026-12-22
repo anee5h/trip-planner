@@ -184,11 +184,12 @@
       "max": 800
     },
     "scope": "general_entry",
-    "basis": "Official Yakushima town: conservation cooperation fee 協力金 1人¥800 from April 2026 (令和8年4月から), group 20+ ¥600; required entry payment for the ravine.",
+    "basis": "Yakushima Tourism Association lists a forest conservation contribution of ¥800 from April 2026. Budget for this contribution. Enforcement is unconfirmed.",
     "sourceUrls": [
-      "https://www.town.yakushima.kagoshima.jp/kanko/kankospot/6/2632.html"
+      "https://www.town.yakushima.kagoshima.jp/kanko/kankospot/6/2632.html",
+      "https://yakukan.jp/topics/17898.html"
     ],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-22",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

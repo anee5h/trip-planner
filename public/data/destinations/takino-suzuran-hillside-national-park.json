@@ -144,8 +144,20 @@
       "https://takinopark.com/guide/fee/",
       "https://takinopark.com/"
     ],
-    "checkedAt": "2026-12-20",
-    "reviewIntervalMonths": 12
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "seasonalRates": [
+      {
+        "start": "12-23",
+        "end": "03-31",
+        "price": 0
+      },
+      {
+        "start": "04-20",
+        "end": "11-10",
+        "price": 450
+      }
+    ]
   },
   "localTransport": {
     "kind": "unavailable",

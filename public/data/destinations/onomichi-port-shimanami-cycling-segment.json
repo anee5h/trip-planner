@@ -205,26 +205,32 @@
   "status": "published",
   "addedAt": "2026-12-17",
   "admission": {
-    "state": "variable_price",
+    "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "bounded",
-      "min": 3000,
-      "max": 8000
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Official Shimanami Japan rental cycle page lists ordinary adult rental prices (tax included): cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only), and tandem ¥4,000 per day (same-day return, loan terminals only); children's bike ¥1,000 per day. Drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are free with a rental; the page notes prices may change. The adult rental range is therefore ¥3,000–8,000 per day and represents the bike rental, not a public-path admission fee; bringing your own bicycle avoids the rental cost. Onomichi–Mukaishima ferry fares are separate (adult ¥100 / bicycle ¥110 per the Onomichi City fare PDF), and JB Honshi lists bridge bicycle tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge).",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Bicycle hire only. Official Shimanami Japan rental cycle page lists ordinary adult rental prices (tax included): cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only), and tandem ¥4,000 per day (same-day return, loan terminals only); children's bike ¥1,000 per day. Drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are free with a rental; the page notes prices may change. The adult rental range is therefore ¥3,000–8,000 per day and represents the bike rental, not a public-path admission fee; bringing your own bicycle avoids the rental cost. Onomichi–Mukaishima ferry fares are separate (adult ¥100 / bicycle ¥110 per the Onomichi City fare PDF), and JB Honshi lists bridge bicycle tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge).",
     "sourceUrls": [
       "https://shimanami-cycle.or.jp/rental/rental/",
       "https://shimanami-cycle.or.jp/rental/terminal/",
       "https://shimanami-cycle.or.jp/rental/202611/9874",
       "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
-      "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html"
+      "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+      "https://shimanami-cycle.or.jp/rental/rental"
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-22",
     "reviewIntervalMonths": 12,
     "optionalPaidComponents": [
+      {
+        "name": "Daily bicycle rental",
+        "nameJa": "レンタサイクル（1日）",
+        "sourceUrl": "https://shimanami-cycle.or.jp/rental/rental/",
+        "price": 3000,
+        "maxPrice": 8000
+      },
       {
         "name": "Drop-off at a different Shimanami rental terminal (adult; child ¥500)",
         "price": 1000,

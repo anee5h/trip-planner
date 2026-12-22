@@ -804,6 +804,7 @@ export function TripCostBreakdownWidget({
     const excluded =
       (planRow && !planRow.applicable) ||
       estimateRow?.cost.kind === "not_applicable";
+    if (key === "admission" && excluded) return [];
     const range: [number, number] | undefined = planRow?.knownNumeric
       ? [planRow.min, planRow.max]
       : componentRange(estimateRow);

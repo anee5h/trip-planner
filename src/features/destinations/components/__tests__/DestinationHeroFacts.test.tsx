@@ -29,7 +29,7 @@ describe("DestinationHeroFacts", () => {
   });
 
   it("shows travel and cost, and marks a partial cost", () => {
-    const text = render(
+    const host = render(
       <DestinationHeroFacts
         travelTime="48 min – 1h 25m"
         travelMode="Train"
@@ -37,7 +37,11 @@ describe("DestinationHeroFacts", () => {
         costPartial
         partySize={2}
       />,
-    ).textContent;
+    );
+    expect(host.querySelector("dt:not(.sr-only)")?.textContent).toBe(
+      "destination.heroFacts.cost",
+    );
+    const text = host.textContent;
     expect(text).toContain("48 min – 1h 25m · Train");
     expect(text).toContain("¥8,000–¥19,000");
     expect(text).toContain("destination.heroFacts.costForParty:2");

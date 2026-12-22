@@ -174,11 +174,11 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "variable_price",
     "provenance": "verified_source",
     "cost": {
       "kind": "bounded",
-      "min": 320,
+      "min": 0,
       "max": 320
     },
     "scope": "general_entry",
@@ -188,8 +188,21 @@
       "http://www.hirosakipark.or.jp/hirosakipark/charge.html",
       "https://www.city.hirosaki.aomori.jp/gaiyou/shisetsu/park/2015-0217-1525-48.html"
     ],
-    "checkedAt": "2026-08-29",
-    "reviewIntervalMonths": 12
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "price_variable_by_date",
+    "seasonalRates": [
+      {
+        "start": "11-24",
+        "end": "03-31",
+        "price": 0
+      },
+      {
+        "start": "04-01",
+        "end": "11-23",
+        "price": 320
+      }
+    ]
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

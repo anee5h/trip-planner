@@ -129,21 +129,30 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 670,
-      "max": 1300
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Official Okurayama and Sapporo Olympic Museum pages list museum entry at ¥670 for adults (65+ ¥500, junior high and under free), round-trip observation lift at ¥1,000 for adults (child ¥500), and combined museum + lift set ticket at ¥1,300 for adults.",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Observation lift or museum, separately priced. Official Okurayama and Sapporo Olympic Museum pages list museum entry at ¥670 for adults (65+ ¥500, junior high and under free), round-trip observation lift at ¥1,000 for adults (child ¥500), and combined museum + lift set ticket at ¥1,300 for adults.",
     "sourceUrls": [
       "https://okurayama-jump.jp/guide/",
-      "https://sapporo-olympicmuseum.jp/"
+      "https://sapporo-olympicmuseum.jp/",
+      "https://okurayama-jump.jp/faq/"
     ],
-    "checkedAt": "2026-12-20",
-    "reviewIntervalMonths": 12
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Museum or observation lift",
+        "nameJa": "博物館・展望台リフト",
+        "sourceUrl": "https://okurayama-jump.jp/guide/",
+        "price": 670,
+        "maxPrice": 1300
+      }
+    ]
   },
   "localTransport": {
     "kind": "unavailable",

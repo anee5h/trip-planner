@@ -325,10 +325,13 @@ describe("KAI-530 Hiroshima catalogue additions and existing-ID repairs", () => 
 
     const cycling = record("onomichi-port-shimanami-cycling-segment");
     expect(cycling.admission).toMatchObject({
-      state: "variable_price",
-      reasonCode: "price_variable_by_product",
-      scope: "general_entry",
-      cost: { kind: "bounded", min: 3000, max: 8000 },
+      state: "not_applicable",
+      scope: "open_area",
+      reasonCode: "no_single_admission_product",
+      cost: { kind: "not_applicable" },
+      optionalPaidComponents: expect.arrayContaining([
+        expect.objectContaining({ price: 3000, maxPrice: 8000 }),
+      ]),
     });
     expect(cycling.admission?.basis).toContain("¥3,000");
     expect(cycling.admission?.basis).toContain("¥8,000");

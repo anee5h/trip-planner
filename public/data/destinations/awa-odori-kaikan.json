@@ -162,19 +162,29 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "bounded",
-      "min": 500,
-      "max": 1600
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Official Awa Odori Kaikan fee page lists distinct ordinary products: museum ¥500, daytime performance ¥1,300, and night performance ¥1,600. The canonical facility has no single scalar admission; the full normal product range is preserved.",
-    "sourceUrls": ["https://www.awaodori-kaikan.jp/fee"],
-    "checkedAt": "2026-08-29",
-    "reviewIntervalMonths": 12
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Museum or performance, priced separately. Official Awa Odori Kaikan fee page lists distinct ordinary products: museum ¥500, daytime performance ¥1,300, and night performance ¥1,600. The canonical facility has no single scalar admission; the full normal product range is preserved.",
+    "sourceUrls": [
+      "https://www.awaodori-kaikan.jp/fee",
+      "https://www.awaodori-kaikan.jp/"
+    ],
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Awa Odori Museum",
+        "nameJa": "阿波おどりミュージアム",
+        "sourceUrl": "https://www.awaodori-kaikan.jp/fee",
+        "price": 500,
+        "maxPrice": 1600
+      }
+    ]
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

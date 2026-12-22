@@ -65,6 +65,7 @@ import {
   normalizeBudgetState,
 } from "@/shared/services/budget/budgetState";
 import {
+  isValidCheckedAtDate,
   validateAdmissionFact,
   validateLocalTransportFact,
 } from "@/shared/services/budget/factValidation";
@@ -363,6 +364,45 @@ function admissionFromLegacy(
   );
 }
 
+function datedAdmission(
+  fact: NonNullable<Destination["admission"]>,
+  date: string,
+) {
+  const { seasonalRates, cost, regularPrice } = fact;
+  if (
+    !Array.isArray(seasonalRates) ||
+    !seasonalRates.length ||
+    cost.kind !== "bounded" ||
+    !isValidCheckedAtDate(date)
+  )
+    return;
+  let match: number | undefined;
+  for (const row of seasonalRates) {
+    if (!row || typeof row.start !== "string" || typeof row.end !== "string")
+      return;
+    const { start, end, price } = row;
+    const annual = start.length === 5;
+    const prefix = annual ? "2000-" : "";
+    if (
+      !isValidCheckedAtDate(prefix + start) ||
+      !isValidCheckedAtDate(prefix + end) ||
+      (!annual && start > end) ||
+      !Number.isInteger(price) ||
+      price < cost.min ||
+      price > cost.max
+    )
+      return;
+    const day = annual ? date.slice(5) : date;
+    if (
+      start <= end ? day >= start && day <= end : day >= start || day <= end
+    ) {
+      if (match !== undefined) return;
+      match = price;
+    }
+  }
+  return match ?? (regularPrice === cost.max ? regularPrice : undefined);
+}
+
 function admissionComponent(
   dest: Destination,
   partySize: number,
@@ -452,6 +492,20 @@ function admissionComponent(
         { ...evidence, derivation: "computed" },
       );
     case "bounded": {
+      if (fact.state === "variable_price" && visitDate) {
+        const rate = datedAdmission(fact, visitDate);
+        if (rate !== undefined) {
+          const total = rate * partySize;
+          return component(
+            { kind: "bounded", min: total, max: total },
+            {
+              ...evidence,
+              state: rate === 0 ? "verified_free" : "verified_paid",
+              derivation: "source_fact",
+            },
+          );
+        }
+      }
       const total = scalePerPerson([fact.cost.min, fact.cost.max], partySize);
       return component(
         { kind: "bounded", min: total[0], max: total[1] },

@@ -1,4 +1,4 @@
-import { Clock, JapaneseYen, Ticket, TrainFront } from "lucide-react";
+import { Clock, Ticket, TrainFront } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 interface DestinationHeroFactsProps {
@@ -76,12 +76,8 @@ export function DestinationHeroFacts({
         </div>
       )}
       {costRange && (
-        <div className="flex items-center gap-1.5">
-          <dt className="sr-only">{t("destination.heroFacts.cost")}</dt>
-          <JapaneseYen
-            className="size-4 text-emerald-700 dark:text-emerald-300"
-            aria-hidden="true"
-          />
+        <div className="flex flex-wrap items-baseline gap-x-1.5">
+          <dt>{t("destination.heroFacts.cost")}</dt>
           <dd>
             {costRange}{" "}
             <span className="font-medium text-slate-600 dark:text-slate-300">

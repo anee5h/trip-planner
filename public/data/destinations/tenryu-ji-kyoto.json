@@ -260,18 +260,28 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 500,
-      "max": 500
+      "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "Official Tenryu-ji page: garden-only admission high school+ ¥500; garden+buildings ¥800.",
-    "sourceUrls": ["https://www.tenryuji.com/en/visit/index.html"],
-    "checkedAt": "2026-08-27",
-    "reviewIntervalMonths": 12
+    "basis": "No single general admission. Separate product: Garden, with additional fee for buildings. Official Tenryu-ji page: garden-only admission high school+ ¥500; garden+buildings ¥800.",
+    "sourceUrls": [
+      "https://www.tenryuji.com/en/visit/index.html",
+      "https://www.tenryuji.com/visit/"
+    ],
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Temple garden",
+        "nameJa": "庭園拝観",
+        "sourceUrl": "https://www.tenryuji.com/en/visit/index.html",
+        "price": 500
+      }
+    ]
   },
   "localTransport": {
     "detail": "Canonical arrival Kyoto Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
