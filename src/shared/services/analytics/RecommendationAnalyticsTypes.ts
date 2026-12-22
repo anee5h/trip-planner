@@ -22,6 +22,7 @@ export type RecommendationEventType =
   | "signup_started"
   | "signup_completed"
   | "login_completed"
+  | "auth_completed"
   | "signup_error"
   | "signup_dismissed";
 
@@ -155,6 +156,15 @@ export interface SignupCompletedEvent extends BaseAnalyticsEvent {
   authProvider: SignupAuthProvider;
 }
 
+export interface AuthCompletedEvent extends BaseAnalyticsEvent {
+  eventType: "auth_completed";
+  source: SignupSource;
+  source_surface: SignupSource;
+  device_class: DeviceClass;
+  authProvider: SignupAuthProvider;
+  authOutcome: "signup" | "login";
+}
+
 export interface SignupErrorEvent extends BaseAnalyticsEvent {
   eventType: "signup_error";
   source: SignupSource;
@@ -185,5 +195,6 @@ export type AnyRecommendationAnalyticsEvent =
   | SignupCtaClickEvent
   | SignupStartedEvent
   | SignupCompletedEvent
+  | AuthCompletedEvent
   | SignupErrorEvent
   | SignupDismissedEvent;

@@ -108,6 +108,7 @@ describe("RecommendationAnalyticsService Unit Tests", () => {
       "signup_cta_click",
       "signup_started",
       "signup_completed",
+      "auth_completed",
     ]);
     expect(queue[0]).toMatchObject({
       source: "header",
@@ -116,6 +117,11 @@ describe("RecommendationAnalyticsService Unit Tests", () => {
     expect(queue[3]).toMatchObject({
       source: "header",
       authProvider: "email",
+    });
+    expect(queue[4]).toMatchObject({
+      source: "header",
+      authProvider: "email",
+      authOutcome: "signup",
     });
   });
 
@@ -131,13 +137,19 @@ describe("RecommendationAnalyticsService Unit Tests", () => {
 
   it("does not expose sensitive auth data in signup events", () => {
     recommendationAnalytics.trackSignupCompleted("email", "header");
-    const event = recommendationAnalytics.getQueue()[0];
+    const queue = recommendationAnalytics.getQueue();
 
-    expect(event).not.toHaveProperty("email");
-    expect(event).not.toHaveProperty("password");
-    expect(event).not.toHaveProperty("access_token");
-    expect(event).not.toHaveProperty("refresh_token");
-    expect(event).not.toHaveProperty("userId");
+    expect(queue.map((event) => event.eventType)).toEqual([
+      "signup_completed",
+      "auth_completed",
+    ]);
+    for (const event of queue) {
+      expect(event).not.toHaveProperty("email");
+      expect(event).not.toHaveProperty("password");
+      expect(event).not.toHaveProperty("access_token");
+      expect(event).not.toHaveProperty("refresh_token");
+      expect(event).not.toHaveProperty("userId");
+    }
   });
 
   it.each([
@@ -167,9 +179,27 @@ describe("RecommendationAnalyticsService Unit Tests", () => {
           authProvider: provider,
           source: "bucket_list_save",
         }),
+        expect.objectContaining({
+          eventType: "auth_completed",
+          authProvider: provider,
+          source: "bucket_list_save",
+          authOutcome: outcome === "signup_completed" ? "signup" : "login",
+        }),
       ]);
     },
   );
+
+  it("does not emit auth_completed when the outcome event was deduplicated", () => {
+    expect(
+      recommendationAnalytics.trackSignupCompleted("google", "header"),
+    ).toBe(true);
+    expect(
+      recommendationAnalytics.trackSignupCompleted("google", "header"),
+    ).toBe(false);
+    expect(
+      recommendationAnalytics.getQueue().map((event) => event.eventType),
+    ).toEqual(["signup_completed", "auth_completed"]);
+  });
 
   it("ignores re-emitted sign-ins from an older session", () => {
     const timestamp = new Date(Date.now() - 180_000).toISOString();

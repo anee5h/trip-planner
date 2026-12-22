@@ -311,3 +311,64 @@ it("keeps the ingestion fence when PostHog erasure fails and allows an erasure r
   expect((await erase(worker)).status).toBe(200);
   expect(upstream).toHaveBeenCalledTimes(2);
 });
+
+it("accepts auth_completed and drops an auth_outcome outside the allowlist", async () => {
+  const state = new Map();
+  const worker = makeCoordinator(state);
+  const env = {
+    VITE_POSTHOG_PROJECT_TOKEN: "phc_test",
+    SUPABASE_URL: "https://fake.supabase.co",
+    SUPABASE_PUBLISHABLE_KEY: "fake-key",
+    POSTHOG_ACCOUNT_COORDINATOR: bindingFor(worker),
+  };
+  const upstream = vi.fn(async (url, init) => {
+    const href = String(url);
+    if (href.endsWith("/auth/v1/user")) return Response.json({ id: ACCOUNT });
+    if (href.endsWith(CAPTURE_PATH)) return acknowledgement(init);
+    return Response.json({ results: [{ id: "posthog-person" }] });
+  });
+  vi.stubGlobal("fetch", upstream);
+  const send = (properties) =>
+    onRequest({
+      request: new Request("https://example.com/api/analytics/capture", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: "Bearer first",
+        },
+        body: JSON.stringify({
+          event: "auth_completed",
+          properties: {
+            locale: "en",
+            journey_id: JOURNEY,
+            email: "private@example.com",
+            ...properties,
+          },
+        }),
+      }),
+      env,
+    });
+
+  expect(
+    (await send({ auth_provider: "google", auth_outcome: "signup" })).status,
+  ).toBe(200);
+  expect(
+    (await send({ auth_provider: "email", auth_outcome: "admin" })).status,
+  ).toBe(200);
+  const captures = upstream.mock.calls.filter(([url]) =>
+    String(url).endsWith(CAPTURE_PATH),
+  );
+  expect(captures).toHaveLength(2);
+  const first = JSON.parse(captures[0][1].body).batch[0];
+  expect(first.event).toBe("auth_completed");
+  expect(first.properties).toMatchObject({
+    locale: "en",
+    auth_provider: "google",
+    auth_outcome: "signup",
+    journey_id: JOURNEY,
+  });
+  expect(JSON.stringify(first)).not.toContain("private@example.com");
+  const second = JSON.parse(captures[1][1].body).batch[0];
+  expect(second.properties).not.toHaveProperty("auth_outcome");
+  expect(second.properties).toHaveProperty("auth_provider", "email");
+});

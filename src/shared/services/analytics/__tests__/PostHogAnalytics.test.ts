@@ -187,4 +187,61 @@ describe("PostHog analytics", () => {
     expect(getAnalyticsConsentChoice()).toBe("denied");
     expect(hasAnalyticsConsent()).toBe(false);
   });
+
+  it("forwards auth_outcome on auth_completed events and keeps it in the allowlist", async () => {
+    const { setAnalyticsConsent } = await import("../AnalyticsConsent");
+    const { capturePostHogRecommendation } =
+      await import("../PostHogAnalytics");
+    const { ANALYTICS_SCHEMA_VERSION } =
+      await import("../RecommendationAnalyticsTypes");
+    setAnalyticsConsent("granted");
+    capturePostHogRecommendation({
+      eventId: "event-1",
+      eventType: "auth_completed",
+      schemaVersion: ANALYTICS_SCHEMA_VERSION,
+      timestamp: Date.now(),
+      locale: "en",
+      sessionId: "session-1",
+      source: "header",
+      source_surface: "header",
+      device_class: "mobile",
+      authProvider: "google",
+      authOutcome: "login",
+    });
+    await vi.waitFor(() => expect(sdk.capture).toHaveBeenCalledTimes(1));
+    expect(sdk.capture).toHaveBeenCalledWith("auth_completed", {
+      locale: "en",
+      schema_version: "1.0",
+      source_surface: "header",
+      auth_provider: "google",
+      auth_outcome: "login",
+      device_class: "mobile",
+      journey_id: expect.any(String),
+    });
+
+    const config: PostHogConfig = sdk.init.mock.calls[0][1];
+    const filter = config.before_send as (
+      event: CaptureResult,
+    ) => CaptureResult | null;
+    expect(
+      filter({
+        uuid: "event-id",
+        event: "auth_completed",
+        properties: {
+          token: "phc_test",
+          distinct_id: "journey-id",
+          auth_outcome: "login",
+          email: "private@example.com",
+        },
+      }),
+    ).toEqual({
+      uuid: "event-id",
+      event: "auth_completed",
+      properties: {
+        token: "phc_test",
+        distinct_id: "journey-id",
+        auth_outcome: "login",
+      },
+    });
+  });
 });

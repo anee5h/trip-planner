@@ -26,6 +26,7 @@ const propertyKeys = [
   "schema_version",
   "source_surface",
   "auth_provider",
+  "auth_outcome",
   "device_class",
   "error_type",
 ] as const;
@@ -196,6 +197,7 @@ export function capturePostHogRecommendation(
   if ("source_surface" in event)
     properties.source_surface = event.source_surface;
   if ("authProvider" in event) properties.auth_provider = event.authProvider;
+  if ("authOutcome" in event) properties.auth_outcome = event.authOutcome;
   if ("device_class" in event) properties.device_class = event.device_class;
   if ("error_type" in event) properties.error_type = event.error_type;
   capture(event.eventType, properties);

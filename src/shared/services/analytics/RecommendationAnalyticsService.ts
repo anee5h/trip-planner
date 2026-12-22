@@ -417,15 +417,32 @@ class RecommendationAnalyticsService {
     locale: "en" | "ja" = "en",
     eventType: "signup_completed" | "login_completed" = "signup_completed",
   ): boolean {
+    const deviceClass = getAnalyticsDeviceClass();
     const base = this.createBaseEvent(eventType, locale);
-    return this.emitEvent({
+    const emitted = this.emitEvent({
       ...base,
       eventType,
       source,
       source_surface: source,
-      device_class: getAnalyticsDeviceClass(),
+      device_class: deviceClass,
       authProvider,
     });
+    if (emitted) {
+      // One event for both outcomes, so a signup funnel can follow
+      // signup_started → auth_completed by journey_id without joining
+      // anonymous and account identities.
+      const authBase = this.createBaseEvent("auth_completed", locale);
+      this.emitEvent({
+        ...authBase,
+        eventType: "auth_completed",
+        source,
+        source_surface: source,
+        device_class: deviceClass,
+        authProvider,
+        authOutcome: eventType === "signup_completed" ? "signup" : "login",
+      });
+    }
+    return emitted;
   }
 
   public trackSignupError(
