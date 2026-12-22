@@ -292,9 +292,13 @@ describe("KAI-518 Fukui catalogue additions and hub promotion", () => {
       cost: { kind: "bounded", min: 2200, max: 2200 },
     });
     expect(record("tsuruga-red-brick-warehouse").admission).toMatchObject({
-      state: "verified_paid",
-      scope: "main_site_only",
-      cost: { kind: "bounded", min: 400, max: 400 },
+      state: "not_applicable",
+      scope: "open_area",
+      reasonCode: "no_single_admission_product",
+      cost: { kind: "not_applicable" },
+      optionalPaidComponents: expect.arrayContaining([
+        expect.objectContaining({ price: 400 }),
+      ]),
     });
 
     expect(

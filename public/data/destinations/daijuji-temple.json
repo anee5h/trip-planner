@@ -125,18 +125,25 @@
   "status": "published",
   "addedAt": "2026-12-19",
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 500,
-      "max": 500
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Treasure Hall (Homotsuden) and Main Hall (Daihojo) admission: Adults ¥500 (¥400 for groups of 15+); elementary/junior high ¥300; preschool children free. Outer temple grounds are accessible without fee.",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Paid temple viewing route. Treasure Hall (Homotsuden) and Main Hall (Daihojo) admission: Adults ¥500 (¥400 for groups of 15+); elementary/junior high ¥300; preschool children free. Outer temple grounds are accessible without fee.",
     "sourceUrls": ["https://daijuji.jp/access/", "https://daijuji.jp/parking/"],
-    "checkedAt": "2026-12-20",
-    "reviewIntervalMonths": 12
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Temple viewing route",
+        "nameJa": "有料拝観コース",
+        "sourceUrl": "https://daijuji.jp/access/",
+        "price": 500
+      }
+    ]
   },
   "localTransport": {
     "kind": "unavailable",

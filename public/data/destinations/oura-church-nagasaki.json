@@ -178,17 +178,24 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 1000,
-      "max": 1000
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Verified admission ¥1000 (ledger FIXED_PAID); source: https://oura-church.jp/guide-en/",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Oura Cathedral within the wider heritage area. Verified admission ¥1000 (ledger FIXED_PAID); source: https://oura-church.jp/guide-en/",
     "sourceUrls": ["https://oura-church.jp/guide-en/"],
-    "checkedAt": "2026-08-14"
+    "checkedAt": "2026-12-22",
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Oura Cathedral",
+        "nameJa": "大浦天主堂",
+        "sourceUrl": "https://oura-church.jp/guide-en/",
+        "price": 1000
+      }
+    ]
   },
   "localTransport": {
     "detail": "Canonical arrival Nagasaki Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",

@@ -15384,3 +15384,160 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### shikemichi
 
 - Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 87. KAI-576 — Separate admission from optional products and seasonal charges
+
+- Date: 2026-12-22.
+- Reason: Distinguish the cost of visiting a place from optional products, rentals and dated exceptions.
+- Related PR: KAI-576 admission review (Local work).
+- Canonical SHA-256: `0626f704ecd2` → `e22e8e1c29bd`.
+- Revert: no.
+
+- Source (2026-12-22): [https://daijuji.jp/access/](https://daijuji.jp/access/).
+- Source (2026-12-22): [https://e-flowerpark.com/price/](https://e-flowerpark.com/price/).
+- Source (2026-12-22): [https://gala.co.jp/winter/hours-pricing/](https://gala.co.jp/winter/hours-pricing/).
+- Source (2026-12-22): [https://houkokuji.or.jp/guide/](https://houkokuji.or.jp/guide/).
+- Source (2026-12-22): [https://hyogo-maikopark.jp/price/](https://hyogo-maikopark.jp/price/).
+- Source (2026-12-22): [https://iwatake-mountain-resort.com/contact](https://iwatake-mountain-resort.com/contact).
+- Source (2026-12-22): [https://oki-park.jp/shurijo/guide/](https://oki-park.jp/shurijo/guide/).
+- Source (2026-12-22): [https://okurayama-jump.jp/faq/](https://okurayama-jump.jp/faq/).
+- Source (2026-12-22): [https://oura-church.jp/guide-en/](https://oura-church.jp/guide-en/).
+- Source (2026-12-22): [https://shimanami-cycle.or.jp/rental/rental](https://shimanami-cycle.or.jp/rental/rental).
+- Source (2026-12-22): [https://takinopark.com/guide/fee/](https://takinopark.com/guide/fee/).
+- Source (2026-12-22): [https://tanigawadake-joch.com/information/20261205/](https://tanigawadake-joch.com/information/20261205/).
+- Source (2026-12-22): [https://toshogu.jp/pages/25](https://toshogu.jp/pages/25).
+- Source (2026-12-22): [https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5](https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5).
+- Source (2026-12-22): [https://www.awaodori-kaikan.jp/](https://www.awaodori-kaikan.jp/).
+- Source (2026-12-22): [https://www.chusonji.or.jp/worship/](https://www.chusonji.or.jp/worship/).
+- Source (2026-12-22): [https://www.city.hachinohe.aomori.jp/soshikikarasagasu/hakubutsukan/3865.html](https://www.city.hachinohe.aomori.jp/soshikikarasagasu/hakubutsukan/3865.html).
+- Source (2026-12-22): [https://www.city.sado.niigata.jp/site/tokinomori/1161.html](https://www.city.sado.niigata.jp/site/tokinomori/1161.html).
+- Source (2026-12-22): [https://www.city.sado.niigata.jp/site/tokinomori/89646.html](https://www.city.sado.niigata.jp/site/tokinomori/89646.html).
+- Source (2026-12-22): [https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html](https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html).
+- Source (2026-12-22): [https://www.city.shirakawa.fukushima.jp/page/page000397.html](https://www.city.shirakawa.fukushima.jp/page/page000397.html).
+- Source (2026-12-22): [https://www.city.tendo.yamagata.jp/cityreport/shiho/20261101.pdf#page=17](https://www.city.tendo.yamagata.jp/cityreport/shiho/20261101.pdf#page=17).
+- Source (2026-12-22): [https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html](https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html).
+- Source (2026-12-22): [https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html](https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html).
+- Source (2026-12-22): [https://www.hirosakipark.jp/price.html](https://www.hirosakipark.jp/price.html).
+- Source (2026-12-22): [https://www.horyuji.or.jp/en/annai/](https://www.horyuji.or.jp/en/annai/).
+- Source (2026-12-22): [https://www.iwagin-akarengakan.jp/redbrick/facility.html](https://www.iwagin-akarengakan.jp/redbrick/facility.html).
+- Source (2026-12-22): [https://www.port-of-nagoya.jp/_res/projects/default_project/_page_/001/000/900/r8d/zentai08-1001-r1.pdf#page=186](https://www.port-of-nagoya.jp/_res/projects/default_project/_page_/001/000/900/r8d/zentai08-1001-r1.pdf#page=186).
+- Source (2026-12-22): [https://www.shikisainooka.jp/about/guide/](https://www.shikisainooka.jp/about/guide/).
+- Source (2026-12-22): [https://www.tenryuji.com/visit/](https://www.tenryuji.com/visit/).
+- Source (2026-12-22): [https://www.tif.ne.jp/yamafuku/spot/](https://www.tif.ne.jp/yamafuku/spot/).
+- Source (2026-12-22): [https://yakukan.jp/topics/17898.html](https://yakukan.jp/topics/17898.html).
+
+### gala-yuzawa
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.optionalPaidComponents`.
+
+### hiraizumi-chusonji-iwate
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### hirosaki-castle
+
+- Changed paths: `admission.state`, `admission.cost.min`, `admission.checkedAt`, `admission.reasonCode`.
+
+### hokokuji
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### horyuji-temple-nara
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### nagoya-port-tower
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### nikko-toshogu-shrine-tochigi
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### oura-church-nagasaki
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### shuri-castle-okinawa
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### sakai-city-museum
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### shiratani-unsuikyo-ravine
+
+- Changed paths: `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### awa-odori-kaikan
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.optionalPaidComponents`.
+
+### bank-of-iwate-red-brick
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### ne-castle-hachinohe
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### shirakawa-komine-castle
+
+- Changed paths: `notes`, `content.en.notes`, `content.ja.notes`, `admission.state`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### akashi-kaikyo-bridge
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.optionalPaidComponents`.
+
+### shikisai-no-oka
+
+- Changed paths: `admission.checkedAt`.
+
+### tenryu-ji-kyoto
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### hakuba-iwatake-mountain-resort
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.optionalPaidComponents`.
+
+### mt-tanigawa
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.optionalPaidComponents`.
+
+### toyama-city-folkcraft-village
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### tsuruga-red-brick-warehouse
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### sado-toki-forest-park
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### tendo-shogi-museum
+
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+
+### onomichi-port-shimanami-cycling-segment
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.optionalPaidComponents`.
+
+### hamamatsu-flower-park
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.basis`, `admission.checkedAt`.
+
+### daijuji-temple
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+### takino-suzuran-hillside-national-park
+
+- Changed paths: `admission.checkedAt`.
+
+### okurayama-ski-jump-stadium-and-sapporo-winter-sports-museum
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reasonCode`, `admission.optionalPaidComponents`.

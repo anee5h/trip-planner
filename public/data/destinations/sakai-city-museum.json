@@ -169,19 +169,26 @@
     "noteKey": "destination.scoreUnavailable"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 200,
-      "max": 200
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Verified admission ¥200 (ledger FIXED_PAID); source: https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Museum exhibitions only, separate from the burial mound viewpoint. Verified admission ¥200 (ledger FIXED_PAID); source: https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html",
     "sourceUrls": [
       "https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html"
     ],
-    "checkedAt": "2026-08-14"
+    "checkedAt": "2026-12-22",
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Museum exhibitions",
+        "nameJa": "博物館展示",
+        "sourceUrl": "https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html",
+        "price": 200
+      }
+    ]
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

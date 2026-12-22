@@ -168,19 +168,29 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_date",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "bounded",
-      "min": 250,
-      "max": 300
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Official Maiko Marine Promenade fee table: adult 土日祝 ¥300, 平日 ¥250 (groups ¥200); weekday/holiday date variation — full normal adult range ¥250–¥300.",
-    "sourceUrls": ["https://hyogo-maikopark.jp/facility/f01/"],
-    "checkedAt": "2026-08-28",
-    "reviewIntervalMonths": 12
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Maiko Marine Promenade only. Official Maiko Marine Promenade fee table: adult 土日祝 ¥300, 平日 ¥250 (groups ¥200); weekday/holiday date variation — full normal adult range ¥250–¥300.",
+    "sourceUrls": [
+      "https://hyogo-maikopark.jp/facility/f01/",
+      "https://hyogo-maikopark.jp/price/"
+    ],
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Maiko Marine Promenade",
+        "nameJa": "舞子海上プロムナード",
+        "sourceUrl": "https://hyogo-maikopark.jp/facility/f01/",
+        "price": 250,
+        "maxPrice": 300
+      }
+    ]
   },
   "localTransport": {
     "detail": "Canonical arrival Shin-Kobe Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",

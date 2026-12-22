@@ -162,23 +162,30 @@
   "status": "published",
   "addedAt": "2026-12-17",
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 530,
-      "max": 530
+      "kind": "not_applicable"
     },
-    "scope": "whole_area",
-    "basis": "Official Folkcraft Village guide: adult all-building pass ¥530 (¥420 for groups of 20 or more); one building ¥100 (¥90 for groups). High school students and younger are free. Tea house matcha and pottery/clay-doll experiences are charged separately and are not included.",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Individual museum or optional multi-building pass. Official Folkcraft Village guide: adult all-building pass ¥530 (¥420 for groups of 20 or more); one building ¥100 (¥90 for groups). High school students and younger are free. Tea house matcha and pottery/clay-doll experiences are charged separately and are not included.",
     "sourceUrls": [
       "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
       "https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html",
       "https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/",
       "https://www.info-toyama.com/attractions/11017"
     ],
-    "checkedAt": "2026-12-17",
-    "reviewIntervalMonths": 12
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "All-building pass",
+        "nameJa": "全館共通券",
+        "sourceUrl": "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+        "price": 530
+      }
+    ]
   },
   "localTransport": {
     "kind": "unavailable",

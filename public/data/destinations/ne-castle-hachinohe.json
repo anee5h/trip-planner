@@ -172,18 +172,28 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 250,
-      "max": 250
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Official Hachinohe museum/史跡 fee table lists individual adult admission to the historic site at ¥250; common tickets and special exhibitions excluded.",
-    "sourceUrls": ["https://hachinohe-city-museum.jp/guide_information/"],
-    "checkedAt": "2026-08-28",
-    "reviewIntervalMonths": 12
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Reconstructed main enclosure. Official Hachinohe museum/史跡 fee table lists individual adult admission to the historic site at ¥250; common tickets and special exhibitions excluded.",
+    "sourceUrls": [
+      "https://hachinohe-city-museum.jp/guide_information/",
+      "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/hakubutsukan/3865.html"
+    ],
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Main enclosure",
+        "nameJa": "本丸",
+        "sourceUrl": "https://hachinohe-city-museum.jp/guide_information/",
+        "price": 250
+      }
+    ]
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

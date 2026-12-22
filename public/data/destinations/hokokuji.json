@@ -230,18 +230,25 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 400,
-      "max": 400
+      "kind": "not_applicable"
     },
-    "scope": "whole_area",
-    "basis": "Official temple page: bamboo-garden worship fee ¥400 (high-school+), ¥200 child; fixed.",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Bamboo garden behind the main hall. Official temple page: bamboo-garden worship fee ¥400 (high-school+), ¥200 child; fixed.",
     "sourceUrls": ["https://houkokuji.or.jp/guide/"],
-    "checkedAt": "2026-08-27",
-    "reviewIntervalMonths": 12
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Bamboo garden",
+        "nameJa": "竹の庭",
+        "sourceUrl": "https://houkokuji.or.jp/guide/",
+        "price": 400
+      }
+    ]
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

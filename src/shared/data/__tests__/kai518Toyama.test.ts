@@ -286,8 +286,13 @@ describe("KAI-518 Toyama catalogue additions and hub promotion", () => {
       cost: { kind: "bounded", min: 350, max: 350 },
     });
     expect(record("toyama-city-folkcraft-village").admission).toMatchObject({
-      state: "verified_paid",
-      cost: { kind: "bounded", min: 530, max: 530 },
+      state: "not_applicable",
+      scope: "open_area",
+      reasonCode: "no_single_admission_product",
+      cost: { kind: "not_applicable" },
+      optionalPaidComponents: expect.arrayContaining([
+        expect.objectContaining({ price: 530 }),
+      ]),
     });
     expect(record("zuiryu-ji-takaoka").admission).toMatchObject({
       state: "verified_paid",

@@ -65,6 +65,7 @@ import {
   normalizeBudgetState,
 } from "@/shared/services/budget/budgetState";
 import {
+  isValidCheckedAtDate,
   validateAdmissionFact,
   validateLocalTransportFact,
 } from "@/shared/services/budget/factValidation";
@@ -363,6 +364,27 @@ function admissionFromLegacy(
   );
 }
 
+// Only resolve published boundaries. Event calendars and weather-dependent
+// prices retain their source range until the visit has a confirmed price.
+function datedAdmission(id: string, date: string): "free" | "paid" | undefined {
+  const day = date.slice(5);
+  switch (id) {
+    case "hirosaki-castle":
+      return day >= "11-24" || day <= "03-31" ? "free" : "paid";
+    case "shikisai-no-oka":
+      return day >= "07-01" && day <= "09-30" ? "paid" : "free";
+    case "hamamatsu-flower-park":
+      return day >= "07-01" && day <= "08-31" ? "free" : undefined;
+    case "takino-suzuran-hillside-national-park":
+      if (day >= "12-23" || day <= "03-31") return "free";
+      return day >= "04-20" && day <= "11-10" ? "paid" : undefined;
+    case "tendo-shogi-museum":
+      return day === "11-17" ? "free" : "paid";
+    case "sado-toki-forest-park":
+      return date >= "2026-12-15" && date <= "2026-12-31" ? "free" : "paid";
+  }
+}
+
 function admissionComponent(
   dest: Destination,
   partySize: number,
@@ -452,6 +474,28 @@ function admissionComponent(
         { ...evidence, derivation: "computed" },
       );
     case "bounded": {
+      if (
+        fact.state === "variable_price" &&
+        fact.cost.min === 0 &&
+        visitDate &&
+        isValidCheckedAtDate(visitDate)
+      ) {
+        const rate = datedAdmission(dest.id, visitDate);
+        if (rate) {
+          const total =
+            rate === "free"
+              ? 0
+              : scalePerPerson([fact.cost.max, fact.cost.max], partySize)[0];
+          return component(
+            { kind: "bounded", min: total, max: total },
+            {
+              ...evidence,
+              state: rate === "free" ? "verified_free" : "verified_paid",
+              derivation: "source_fact",
+            },
+          );
+        }
+      }
       const total = scalePerPerson([fact.cost.min, fact.cost.max], partySize);
       return component(
         { kind: "bounded", min: total[0], max: total[1] },

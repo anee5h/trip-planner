@@ -339,7 +339,9 @@ export interface AdmissionCostFact {
    *  folded into a bounded [0,0]. */
   readonly optionalPaidComponents?: readonly {
     readonly name: string;
+    readonly nameJa?: string;
     readonly price?: number;
+    readonly maxPrice?: number;
     readonly sourceUrl?: string;
   }[];
 }

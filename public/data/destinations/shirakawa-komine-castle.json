@@ -20,7 +20,7 @@
     "1991 traditional keep reconstruction",
     "Edo stone walls"
   ],
-  "notes": "The keep interior is open (¥320 adult, closed Mon). Free to walk the grounds.",
+  "notes": "The grounds and three-storey turret are free to visit. The history museum charges separately.",
   "transportOptions": {},
   "recommendedVisitHours": {
     "min": 1.5,
@@ -74,7 +74,7 @@
         "1991 traditional keep reconstruction",
         "Edo stone walls"
       ],
-      "notes": "The keep interior is open (¥320 adult, closed Mon). Free to walk the grounds.",
+      "notes": "The grounds and three-storey turret are free to visit. The history museum charges separately.",
       "reservation": "None required",
       "parking": "Free/paid parking near the site (varies)",
       "openingHours": "Open daily; hours vary by season (see official site)"
@@ -87,7 +87,7 @@
         "伝統工法で再建された天守",
         "江戸期の石垣"
       ],
-      "notes": "天守内部は大人320円（月曜休館）。城跡は無料で散策できます。",
+      "notes": "城跡の散策と三重櫓の見学は無料です。小峰城歴史館は別途入館料がかかります。",
       "reservation": "予約不要",
       "parking": "周辺の無料・有料駐車場あり（施設により異なる）",
       "openingHours": "毎日開館（時期により異なる・公式サイトで確認）"
@@ -150,17 +150,20 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "verified_free",
     "provenance": "verified_source",
     "cost": {
       "kind": "bounded",
-      "min": 320,
-      "max": 320
+      "min": 0,
+      "max": 0
     },
     "scope": "general_entry",
-    "basis": "Official Shirakawa tourism information lists adult admission to the open keep interior at ¥320; the free grounds and child/group categories excluded.",
-    "sourceUrls": ["https://shirakawa315.com/"],
-    "checkedAt": "2026-08-29",
+    "basis": "FREE_ENTRY: Fukushima tourism lists free viewing of the three-storey turret. The separately ticketed history museum is excluded.",
+    "sourceUrls": [
+      "https://www.tif.ne.jp/yamafuku/spot/",
+      "https://www.city.shirakawa.fukushima.jp/page/page000397.html"
+    ],
+    "checkedAt": "2026-12-22",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

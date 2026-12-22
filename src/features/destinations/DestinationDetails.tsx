@@ -1955,6 +1955,19 @@ export default function DestinationDetails() {
     const component = placeEntryComponent;
     if (!component) return undefined;
     const fact = destination.admission;
+    const product = fact?.optionalPaidComponents?.[0];
+    if (fact?.state === "not_applicable" && product?.nameJa) {
+      const name = locale === "ja" ? product.nameJa : product.name;
+      const price =
+        product.price === undefined
+          ? ""
+          : " · " +
+            formatJPYRange([product.price, product.maxPrice ?? product.price]);
+      return {
+        label: t("destination.heroFacts.separateCost", { name, price }),
+        estimated: false,
+      };
+    }
     const scope = fact?.scope;
     const isGeneralScope =
       !scope || scope === "general_entry" || scope === "whole_area";

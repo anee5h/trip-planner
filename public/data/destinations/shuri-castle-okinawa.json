@@ -193,18 +193,28 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 1000,
-      "max": 1000
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Official Shurijo Castle Park fee page: adult paid-zone admission ¥1,000 effective with the Seiden reopening on 2026-11-23 (advance timed reservation required for Seiden interior).",
-    "sourceUrls": ["https://oki-park.jp/shurijo/en/"],
-    "checkedAt": "2026-12-13",
-    "reviewIntervalMonths": 12
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Paid precinct of Shuri Castle Park. Official Shurijo Castle Park fee page: adult paid-zone admission ¥1,000 effective with the Seiden reopening on 2026-11-23 (advance timed reservation required for Seiden interior).",
+    "sourceUrls": [
+      "https://oki-park.jp/shurijo/en/",
+      "https://oki-park.jp/shurijo/guide/"
+    ],
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Shuri Castle paid zone",
+        "nameJa": "首里城有料区域",
+        "sourceUrl": "https://oki-park.jp/shurijo/en/",
+        "price": 1000
+      }
+    ]
   },
   "localTransport": {
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

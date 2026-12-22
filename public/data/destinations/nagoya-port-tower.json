@@ -115,20 +115,28 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "not_applicable",
     "provenance": "verified_source",
     "cost": {
-      "kind": "bounded",
-      "min": 300,
-      "max": 300
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "The Nagoya Port Authority official facility page for Nagoya Port Building/Maritime Tower lists ordinary adult admission at ¥300. The page is the municipal operator visitor-information source; parking, group, student, and other harbour facilities are excluded.",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Observation room or maritime museum. The Nagoya Port Authority official facility page for Nagoya Port Building/Maritime Tower lists ordinary adult admission at ¥300. The page is the municipal operator visitor-information source; parking, group, student, and other harbour facilities are excluded.",
     "sourceUrls": [
-      "https://www.port-of-nagoya.jp/kanko/kankoshisetsu/1000885.html"
+      "https://www.port-of-nagoya.jp/kanko/kankoshisetsu/1000885.html",
+      "https://www.port-of-nagoya.jp/_res/projects/default_project/_page_/001/000/900/r8d/zentai08-1001-r1.pdf#page=186"
     ],
-    "checkedAt": "2026-08-29",
-    "reviewIntervalMonths": 12
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "reasonCode": "no_single_admission_product",
+    "optionalPaidComponents": [
+      {
+        "name": "Observation deck",
+        "nameJa": "展望室",
+        "sourceUrl": "https://www.port-of-nagoya.jp/kanko/kankoshisetsu/1000885.html",
+        "price": 300
+      }
+    ]
   },
   "localTransport": {
     "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",

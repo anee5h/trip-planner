@@ -1076,6 +1076,7 @@
       "free": "Free",
       "fromAmount": "from {{amount}}",
       "scopeMainSite": "main site only",
+      "separateCost": "{{name}}{{price}} · Separate cost per adult",
       "scopePaidArea": "paid area only",
       "scopePerActivity": "per activity",
       "partOf": "Part of {{name}}",
@@ -1084,7 +1085,7 @@
       "costForParty": "for {{count}}",
       "partial": "partial",
       "travel": "Travel",
-      "cost": "Cost"
+      "cost": "Trip estimate"
     },
     "newYearClosure": {
       "chip": "Closure notice",

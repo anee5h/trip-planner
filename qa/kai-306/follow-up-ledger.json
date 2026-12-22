@@ -452296,6 +452296,2636 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-576-admission-scope",
+      "sequence": 87,
+      "date": "2026-12-22",
+      "title": "KAI-576 — Separate admission from optional products and seasonal charges",
+      "baseCommit": "fd18f0936b2ec51a1a0b435b1fd931ae7288bc98",
+      "pr": {
+        "label": "KAI-576 admission review",
+        "status": "Local work",
+        "url": null
+      },
+      "reason": "Distinguish the cost of visiting a place from optional products, rentals and dated exceptions.",
+      "validation": {
+        "automated": [
+          "Catalogue sync, admission regression tests and KAI-306 replay."
+        ],
+        "manual": [
+          "Reviewed official visitor guidance for the affected products and dates."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://daijuji.jp/access/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://e-flowerpark.com/price/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://gala.co.jp/winter/hours-pricing/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://houkokuji.or.jp/guide/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://hyogo-maikopark.jp/price/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://iwatake-mountain-resort.com/contact",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://oki-park.jp/shurijo/guide/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://okurayama-jump.jp/faq/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://oura-church.jp/guide-en/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://shimanami-cycle.or.jp/rental/rental",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://takinopark.com/guide/fee/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://tanigawadake-joch.com/information/20261205/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://toshogu.jp/pages/25",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.awaodori-kaikan.jp/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.chusonji.or.jp/worship/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/hakubutsukan/3865.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.city.sado.niigata.jp/site/tokinomori/1161.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.city.sado.niigata.jp/site/tokinomori/89646.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.city.shirakawa.fukushima.jp/page/page000397.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.city.tendo.yamagata.jp/cityreport/shiho/20261101.pdf#page=17",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.hirosakipark.jp/price.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.horyuji.or.jp/en/annai/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.iwagin-akarengakan.jp/redbrick/facility.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.port-of-nagoya.jp/_res/projects/default_project/_page_/001/000/900/r8d/zentai08-1001-r1.pdf#page=186",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.shikisainooka.jp/about/guide/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.tenryuji.com/visit/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.tif.ne.jp/yamafuku/spot/",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://yakukan.jp/topics/17898.html",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "0626f704ecd21038e19f767880a43c8b3cebdf423d46163999fbadec0ea9da71",
+      "afterCanonicalSha256": "e22e8e1c29bdf5e93fbcd0326d971cfa0c6cf3b3c2e90c952086ac628050579c",
+      "records": [
+        {
+          "id": "gala-yuzawa",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "not_applicable"
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator separates seasonal summer/winter, gondola, lift, activity, rental, and school products; no single admission price represents the destination.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Gondola or ski lift pass for mountain activities. Official operator separates seasonal summer/winter, gondola, lift, activity, rental, and school products; no single admission price represents the destination."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://gala.co.jp/"],
+              "afterPresent": true,
+              "after": [
+                "https://gala.co.jp/",
+                "https://gala.co.jp/winter/hours-pricing/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Gondola or lift",
+                  "nameJa": "ゴンドラ・リフト",
+                  "sourceUrl": "https://gala.co.jp/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hiraizumi-chusonji-iwate",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 1000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 1000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Verified admission ¥1000 (ledger FIXED_PAID); source: https://www.chusonji.or.jp/",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Chusonji paid halls only within the wider heritage area. Verified admission ¥1000 (ledger FIXED_PAID); source: https://www.chusonji.or.jp/"
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.chusonji.or.jp/"],
+              "afterPresent": true,
+              "after": [
+                "https://www.chusonji.or.jp/",
+                "https://www.chusonji.or.jp/worship/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-14",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Chusonji halls",
+                  "nameJa": "中尊寺有料拝観",
+                  "sourceUrl": "https://www.chusonji.or.jp/",
+                  "price": 1000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hirosaki-castle",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "variable_price",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 320,
+              "afterPresent": true,
+              "after": 0
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "price_variable_by_date"
+            }
+          ]
+        },
+        {
+          "id": "hokokuji",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 400,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 400,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "whole_area",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official temple page: bamboo-garden worship fee ¥400 (high-school+), ¥200 child; fixed.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Bamboo garden behind the main hall. Official temple page: bamboo-garden worship fee ¥400 (high-school+), ¥200 child; fixed."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-27",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Bamboo garden",
+                  "nameJa": "竹の庭",
+                  "sourceUrl": "https://houkokuji.or.jp/guide/",
+                  "price": 400
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "horyuji-temple-nara",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 2000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 2000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Verified admission ¥2000 (ledger FIXED_PAID); source: https://www.horyuji.or.jp/en/annai/",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Horyuji temple viewing ticket within the wider heritage area. Verified admission ¥2000 (ledger FIXED_PAID); source: https://www.horyuji.or.jp/en/annai/"
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-14",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Horyuji viewing route",
+                  "nameJa": "法隆寺拝観",
+                  "sourceUrl": "https://www.horyuji.or.jp/en/annai/",
+                  "price": 2000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nagoya-port-tower",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 300,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 300,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The Nagoya Port Authority official facility page for Nagoya Port Building/Maritime Tower lists ordinary adult admission at ¥300. The page is the municipal operator visitor-information source; parking, group, student, and other harbour facilities are excluded.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Observation room or maritime museum. The Nagoya Port Authority official facility page for Nagoya Port Building/Maritime Tower lists ordinary adult admission at ¥300. The page is the municipal operator visitor-information source; parking, group, student, and other harbour facilities are excluded."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.port-of-nagoya.jp/kanko/kankoshisetsu/1000885.html"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.port-of-nagoya.jp/kanko/kankoshisetsu/1000885.html",
+                "https://www.port-of-nagoya.jp/_res/projects/default_project/_page_/001/000/900/r8d/zentai08-1001-r1.pdf#page=186"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Observation deck",
+                  "nameJa": "展望室",
+                  "sourceUrl": "https://www.port-of-nagoya.jp/kanko/kankoshisetsu/1000885.html",
+                  "price": 300
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nikko-toshogu-shrine-tochigi",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 1600,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 1600,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Nikko Toshogu admission page lists the ordinary individual adult/high-school general worship admission at ¥1,600; the canonical Toshogu experience is the controlled paid precinct, not merely open worship grounds.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Toshogu precinct admission within the heritage area. Official Nikko Toshogu admission page lists the ordinary individual adult/high-school general worship admission at ¥1,600; the canonical Toshogu experience is the controlled paid precinct, not merely open worship grounds."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.toshogu.jp/pages/25/"],
+              "afterPresent": true,
+              "after": [
+                "https://www.toshogu.jp/pages/25/",
+                "https://toshogu.jp/pages/25"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Toshogu Shrine",
+                  "nameJa": "東照宮拝観",
+                  "sourceUrl": "https://www.toshogu.jp/pages/25/",
+                  "price": 1600
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "oura-church-nagasaki",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 1000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 1000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Verified admission ¥1000 (ledger FIXED_PAID); source: https://oura-church.jp/guide-en/",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Oura Cathedral within the wider heritage area. Verified admission ¥1000 (ledger FIXED_PAID); source: https://oura-church.jp/guide-en/"
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-14",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Oura Cathedral",
+                  "nameJa": "大浦天主堂",
+                  "sourceUrl": "https://oura-church.jp/guide-en/",
+                  "price": 1000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shuri-castle-okinawa",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 1000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 1000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Shurijo Castle Park fee page: adult paid-zone admission ¥1,000 effective with the Seiden reopening on 2026-11-23 (advance timed reservation required for Seiden interior).",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Paid precinct of Shuri Castle Park. Official Shurijo Castle Park fee page: adult paid-zone admission ¥1,000 effective with the Seiden reopening on 2026-11-23 (advance timed reservation required for Seiden interior)."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://oki-park.jp/shurijo/en/"],
+              "afterPresent": true,
+              "after": [
+                "https://oki-park.jp/shurijo/en/",
+                "https://oki-park.jp/shurijo/guide/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-13",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Shuri Castle paid zone",
+                  "nameJa": "首里城有料区域",
+                  "sourceUrl": "https://oki-park.jp/shurijo/en/",
+                  "price": 1000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sakai-city-museum",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 200,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 200,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Verified admission ¥200 (ledger FIXED_PAID); source: https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Museum exhibitions only, separate from the burial mound viewpoint. Verified admission ¥200 (ledger FIXED_PAID); source: https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html"
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-14",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Museum exhibitions",
+                  "nameJa": "博物館展示",
+                  "sourceUrl": "https://www.city.sakai.lg.jp/kanko/hakubutsukan/annai/kaikanzikan.html",
+                  "price": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shiratani-unsuikyo-ravine",
+          "changes": [
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Yakushima town: conservation cooperation fee 協力金 1人¥800 from April 2026 (令和8年4月から), group 20+ ¥600; required entry payment for the ravine.",
+              "afterPresent": true,
+              "after": "Yakushima Tourism Association lists a forest conservation contribution of ¥800 from April 2026. Budget for this contribution. Enforcement is unconfirmed."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.town.yakushima.kagoshima.jp/kanko/kankospot/6/2632.html"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.town.yakushima.kagoshima.jp/kanko/kankospot/6/2632.html",
+                "https://yakukan.jp/topics/17898.html"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "awa-odori-kaikan",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 500,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 1600,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Awa Odori Kaikan fee page lists distinct ordinary products: museum ¥500, daytime performance ¥1,300, and night performance ¥1,600. The canonical facility has no single scalar admission; the full normal product range is preserved.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Museum or performance, priced separately. Official Awa Odori Kaikan fee page lists distinct ordinary products: museum ¥500, daytime performance ¥1,300, and night performance ¥1,600. The canonical facility has no single scalar admission; the full normal product range is preserved."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.awaodori-kaikan.jp/fee"],
+              "afterPresent": true,
+              "after": [
+                "https://www.awaodori-kaikan.jp/fee",
+                "https://www.awaodori-kaikan.jp/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Awa Odori Museum",
+                  "nameJa": "阿波おどりミュージアム",
+                  "sourceUrl": "https://www.awaodori-kaikan.jp/fee",
+                  "price": 500,
+                  "maxPrice": 1600
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bank-of-iwate-red-brick",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 300,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 300,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator fee table lists general individual entry at ¥300; facility rentals and event charges excluded.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Morioka Bank zone only, Iwate Bank zone free. Official operator fee table lists general individual entry at ¥300; facility rentals and event charges excluded."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.iwagin-akarengakan.jp/redbrick/usage.html"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.iwagin-akarengakan.jp/redbrick/usage.html",
+                "https://www.iwagin-akarengakan.jp/redbrick/facility.html"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Morioka Bank zone",
+                  "nameJa": "盛岡銀行ゾーン",
+                  "sourceUrl": "https://www.iwagin-akarengakan.jp/redbrick/usage.html",
+                  "price": 300
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ne-castle-hachinohe",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 250,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 250,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Hachinohe museum/史跡 fee table lists individual adult admission to the historic site at ¥250; common tickets and special exhibitions excluded.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Reconstructed main enclosure. Official Hachinohe museum/史跡 fee table lists individual adult admission to the historic site at ¥250; common tickets and special exhibitions excluded."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://hachinohe-city-museum.jp/guide_information/"],
+              "afterPresent": true,
+              "after": [
+                "https://hachinohe-city-museum.jp/guide_information/",
+                "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/hakubutsukan/3865.html"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Main enclosure",
+                  "nameJa": "本丸",
+                  "sourceUrl": "https://hachinohe-city-museum.jp/guide_information/",
+                  "price": 250
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shirakawa-komine-castle",
+          "changes": [
+            {
+              "path": ["notes"],
+              "beforePresent": true,
+              "before": "The keep interior is open (¥320 adult, closed Mon). Free to walk the grounds.",
+              "afterPresent": true,
+              "after": "The grounds and three-storey turret are free to visit. The history museum charges separately."
+            },
+            {
+              "path": ["content", "en", "notes"],
+              "beforePresent": true,
+              "before": "The keep interior is open (¥320 adult, closed Mon). Free to walk the grounds.",
+              "afterPresent": true,
+              "after": "The grounds and three-storey turret are free to visit. The history museum charges separately."
+            },
+            {
+              "path": ["content", "ja", "notes"],
+              "beforePresent": true,
+              "before": "天守内部は大人320円（月曜休館）。城跡は無料で散策できます。",
+              "afterPresent": true,
+              "after": "城跡の散策と三重櫓の見学は無料です。小峰城歴史館は別途入館料がかかります。"
+            },
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "verified_free"
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 320,
+              "afterPresent": true,
+              "after": 0
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 320,
+              "afterPresent": true,
+              "after": 0
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Shirakawa tourism information lists adult admission to the open keep interior at ¥320; the free grounds and child/group categories excluded.",
+              "afterPresent": true,
+              "after": "FREE_ENTRY: Fukushima tourism lists free viewing of the three-storey turret. The separately ticketed history museum is excluded."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://shirakawa315.com/"],
+              "afterPresent": true,
+              "after": [
+                "https://www.tif.ne.jp/yamafuku/spot/",
+                "https://www.city.shirakawa.fukushima.jp/page/page000397.html"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "akashi-kaikyo-bridge",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_date",
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 250,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 300,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Maiko Marine Promenade fee table: adult 土日祝 ¥300, 平日 ¥250 (groups ¥200); weekday/holiday date variation — full normal adult range ¥250–¥300.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Maiko Marine Promenade only. Official Maiko Marine Promenade fee table: adult 土日祝 ¥300, 平日 ¥250 (groups ¥200); weekday/holiday date variation — full normal adult range ¥250–¥300."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://hyogo-maikopark.jp/facility/f01/"],
+              "afterPresent": true,
+              "after": [
+                "https://hyogo-maikopark.jp/facility/f01/",
+                "https://hyogo-maikopark.jp/price/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Maiko Marine Promenade",
+                  "nameJa": "舞子海上プロムナード",
+                  "sourceUrl": "https://hyogo-maikopark.jp/facility/f01/",
+                  "price": 250,
+                  "maxPrice": 300
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shikisai-no-oka",
+          "changes": [
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-13",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "tenryu-ji-kyoto",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 500,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 500,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Tenryu-ji page: garden-only admission high school+ ¥500; garden+buildings ¥800.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Garden, with additional fee for buildings. Official Tenryu-ji page: garden-only admission high school+ ¥500; garden+buildings ¥800."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.tenryuji.com/en/visit/index.html"],
+              "afterPresent": true,
+              "after": [
+                "https://www.tenryuji.com/en/visit/index.html",
+                "https://www.tenryuji.com/visit/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-27",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Temple garden",
+                  "nameJa": "庭園拝観",
+                  "sourceUrl": "https://www.tenryuji.com/en/visit/index.html",
+                  "price": 500
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hakuba-iwatake-mountain-resort",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "seasonal_pricing",
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 2400,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 3300,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Hakuba Iwatake Mountain Resort: green-season adult gondola/resort tickets from ¥2,400, and winter individual adult sightseeing gondola round trip ¥3,300. Ski lift tickets are not counted.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Gondola to summit resort. Official Hakuba Iwatake Mountain Resort: green-season adult gondola/resort tickets from ¥2,400, and winter individual adult sightseeing gondola round trip ¥3,300. Ski lift tickets are not counted."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://iwatake-mountain-resort.com/",
+                "https://iwatake-mountain-resort.com/rates/"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://iwatake-mountain-resort.com/",
+                "https://iwatake-mountain-resort.com/rates/",
+                "https://iwatake-mountain-resort.com/contact"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-13",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Summit gondola",
+                  "nameJa": "山頂ゴンドラ",
+                  "sourceUrl": "https://iwatake-mountain-resort.com/",
+                  "price": 2400,
+                  "maxPrice": 3300
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mt-tanigawa",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 2800,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 3600,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Tanigawadake Ropeway winter 2026-27 fare table (rates D to S): adult round trip ¥2,800–¥3,600. The optional upper sightseeing lift (ropeway plus lift up to ¥4,500) is not counted. Winter fares only; other seasons not checked.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Ropeway fare only. Official Tanigawadake Ropeway winter 2026-27 fare table (rates D to S): adult round trip ¥2,800–¥3,600. The optional upper sightseeing lift (ropeway plus lift up to ¥4,500) is not counted. Winter fares only; other seasons not checked."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://tanigawadake-joch.com/en/"],
+              "afterPresent": true,
+              "after": [
+                "https://tanigawadake-joch.com/en/",
+                "https://tanigawadake-joch.com/information/20261205/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-13",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Winter ropeway round trip",
+                  "nameJa": "冬季ロープウェイ往復",
+                  "sourceUrl": "https://tanigawadake-joch.com/en/",
+                  "price": 2800,
+                  "maxPrice": 3600
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "toyama-city-folkcraft-village",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 530,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 530,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "whole_area",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Folkcraft Village guide: adult all-building pass ¥530 (¥420 for groups of 20 or more); one building ¥100 (¥90 for groups). High school students and younger are free. Tea house matcha and pottery/clay-doll experiences are charged separately and are not included.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Individual museum or optional multi-building pass. Official Folkcraft Village guide: adult all-building pass ¥530 (¥420 for groups of 20 or more); one building ¥100 (¥90 for groups). High school students and younger are free. Tea house matcha and pottery/clay-doll experiences are charged separately and are not included."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-17",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "All-building pass",
+                  "nameJa": "全館共通券",
+                  "sourceUrl": "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+                  "price": 530
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tsuruga-red-brick-warehouse",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 400,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 400,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "main_site_only",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Tsuruga Red Brick Warehouse visitor guide: North Building Diorama Hall individual general admission ¥400 (groups of 20+ ¥320; elementary school and under ¥200, group ¥160; under 3 and disability certificate holder with one helper free). The Diorama Hall is the main ticketed site; the restaurant/shop buildings and open garden have no general admission ticket, and the model-driving experience (¥100 per 3 minutes) is a separate optional charge.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Diorama hall. Official Tsuruga Red Brick Warehouse visitor guide: North Building Diorama Hall individual general admission ¥400 (groups of 20+ ¥320; elementary school and under ¥200, group ¥160; under 3 and disability certificate holder with one helper free). The Diorama Hall is the main ticketed site; the restaurant/shop buildings and open garden have no general admission ticket, and the model-driving experience (¥100 per 3 minutes) is a separate optional charge."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-17",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Diorama Hall",
+                  "nameJa": "ジオラマ館",
+                  "sourceUrl": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+                  "price": 400
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sado-toki-forest-park",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.city.sado.niigata.jp/site/tokinomori/1161.html",
+                "https://www.city.sado.niigata.jp/site/tokinomori/32239.html"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.city.sado.niigata.jp/site/tokinomori/1161.html",
+                "https://www.city.sado.niigata.jp/site/tokinomori/32239.html",
+                "https://www.city.sado.niigata.jp/site/tokinomori/89646.html"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-17",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "tendo-shogi-museum",
+          "changes": [
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+                "https://bussan-tendo.gr.jp/museum/"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+                "https://bussan-tendo.gr.jp/museum/",
+                "https://www.city.tendo.yamagata.jp/cityreport/shiho/20261101.pdf#page=17"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-17",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "onomichi-port-shimanami-cycling-segment",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "not_applicable"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 3000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 8000,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Shimanami Japan rental cycle page lists ordinary adult rental prices (tax included): cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only), and tandem ¥4,000 per day (same-day return, loan terminals only); children's bike ¥1,000 per day. Drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are free with a rental; the page notes prices may change. The adult rental range is therefore ¥3,000–8,000 per day and represents the bike rental, not a public-path admission fee; bringing your own bicycle avoids the rental cost. Onomichi–Mukaishima ferry fares are separate (adult ¥100 / bicycle ¥110 per the Onomichi City fare PDF), and JB Honshi lists bridge bicycle tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge).",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Bicycle hire only. Official Shimanami Japan rental cycle page lists ordinary adult rental prices (tax included): cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only), and tandem ¥4,000 per day (same-day return, loan terminals only); children's bike ¥1,000 per day. Drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are free with a rental; the page notes prices may change. The adult rental range is therefore ¥3,000–8,000 per day and represents the bike rental, not a public-path admission fee; bringing your own bicycle avoids the rental cost. Onomichi–Mukaishima ferry fares are separate (adult ¥100 / bicycle ¥110 per the Onomichi City fare PDF), and JB Honshi lists bridge bicycle tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge)."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://shimanami-cycle.or.jp/rental/rental/",
+                "https://shimanami-cycle.or.jp/rental/terminal/",
+                "https://shimanami-cycle.or.jp/rental/202611/9874",
+                "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+                "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://shimanami-cycle.or.jp/rental/rental/",
+                "https://shimanami-cycle.or.jp/rental/terminal/",
+                "https://shimanami-cycle.or.jp/rental/202611/9874",
+                "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+                "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+                "https://shimanami-cycle.or.jp/rental/rental"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-17",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "name": "Drop-off at a different Shimanami rental terminal (adult; child ¥500)",
+                  "price": 1000,
+                  "sourceUrl": "https://shimanami-cycle.or.jp/rental/rental/"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Daily bicycle rental",
+                  "nameJa": "レンタサイクル（1日）",
+                  "sourceUrl": "https://shimanami-cycle.or.jp/rental/rental/",
+                  "price": 3000,
+                  "maxPrice": 8000
+                },
+                {
+                  "name": "Drop-off at a different Shimanami rental terminal (adult; child ¥500)",
+                  "price": 1000,
+                  "sourceUrl": "https://shimanami-cycle.or.jp/rental/rental/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hamamatsu-flower-park",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "variable_price"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "seasonal_pricing",
+              "afterPresent": true,
+              "after": "price_variable_by_date"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Admission varies seasonally by blooming conditions (Adult ¥0–¥1,200, Elem/JHS ¥0–¥600, preschool free). Dec 1–28, 2026 rate: Adult ¥500 (incl. ¥200 shopping voucher), Elem/JHS free; combined Zoo set ticket ¥850.",
+              "afterPresent": true,
+              "after": "July and August admission is free. Admission varies seasonally by blooming conditions (Adult ¥0–¥1,200, Elem/JHS ¥0–¥600, preschool free). Dec 1–28, 2026 rate: Adult ¥500 (incl. ¥200 shopping voucher), Elem/JHS free; combined Zoo set ticket ¥850."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-20",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "daijuji-temple",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 500,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 500,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Treasure Hall (Homotsuden) and Main Hall (Daihojo) admission: Adults ¥500 (¥400 for groups of 15+); elementary/junior high ¥300; preschool children free. Outer temple grounds are accessible without fee.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Paid temple viewing route. Treasure Hall (Homotsuden) and Main Hall (Daihojo) admission: Adults ¥500 (¥400 for groups of 15+); elementary/junior high ¥300; preschool children free. Outer temple grounds are accessible without fee."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-20",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Temple viewing route",
+                  "nameJa": "有料拝観コース",
+                  "sourceUrl": "https://daijuji.jp/access/",
+                  "price": 500
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "takino-suzuran-hillside-national-park",
+          "changes": [
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-20",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "okurayama-ski-jump-stadium-and-sapporo-winter-sports-museum",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 670,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 1300,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Okurayama and Sapporo Olympic Museum pages list museum entry at ¥670 for adults (65+ ¥500, junior high and under free), round-trip observation lift at ¥1,000 for adults (child ¥500), and combined museum + lift set ticket at ¥1,300 for adults.",
+              "afterPresent": true,
+              "after": "No single general admission. Separate product: Observation lift or museum, separately priced. Official Okurayama and Sapporo Olympic Museum pages list museum entry at ¥670 for adults (65+ ¥500, junior high and under free), round-trip observation lift at ¥1,000 for adults (child ¥500), and combined museum + lift set ticket at ¥1,300 for adults."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://okurayama-jump.jp/guide/",
+                "https://sapporo-olympicmuseum.jp/"
+              ],
+              "afterPresent": true,
+              "after": [
+                "https://okurayama-jump.jp/guide/",
+                "https://sapporo-olympicmuseum.jp/",
+                "https://okurayama-jump.jp/faq/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-20",
+              "afterPresent": true,
+              "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "Museum or observation lift",
+                  "nameJa": "博物館・展望台リフト",
+                  "sourceUrl": "https://okurayama-jump.jp/guide/",
+                  "price": 670,
+                  "maxPrice": 1300
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

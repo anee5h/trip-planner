@@ -250,22 +250,30 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "seasonal_pricing",
+    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "bounded",
-      "min": 2400,
-      "max": 3300
+      "kind": "not_applicable"
     },
-    "scope": "general_entry",
-    "basis": "Official Hakuba Iwatake Mountain Resort: green-season adult gondola/resort tickets from ¥2,400, and winter individual adult sightseeing gondola round trip ¥3,300. Ski lift tickets are not counted.",
+    "scope": "open_area",
+    "basis": "No single general admission. Separate product: Gondola to summit resort. Official Hakuba Iwatake Mountain Resort: green-season adult gondola/resort tickets from ¥2,400, and winter individual adult sightseeing gondola round trip ¥3,300. Ski lift tickets are not counted.",
     "sourceUrls": [
       "https://iwatake-mountain-resort.com/",
-      "https://iwatake-mountain-resort.com/rates/"
+      "https://iwatake-mountain-resort.com/rates/",
+      "https://iwatake-mountain-resort.com/contact"
     ],
-    "checkedAt": "2026-12-13",
-    "reviewIntervalMonths": 12
+    "checkedAt": "2026-12-22",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Summit gondola",
+        "nameJa": "山頂ゴンドラ",
+        "sourceUrl": "https://iwatake-mountain-resort.com/",
+        "price": 2400,
+        "maxPrice": 3300
+      }
+    ]
   },
   "localTransport": {
     "kind": "unavailable",

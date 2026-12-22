@@ -1076,6 +1076,7 @@
       "free": "無料",
       "fromAmount": "{{amount}}〜",
       "scopeMainSite": "主要施設のみ",
+      "separateCost": "{{name}}{{price}}（大人1名・別料金）",
       "scopePaidArea": "有料エリアのみ",
       "scopePerActivity": "体験ごと",
       "partOf": "{{name}}の一部",
@@ -1084,7 +1085,7 @@
       "costForParty": "{{count}}人分",
       "partial": "一部のみ",
       "travel": "移動",
-      "cost": "費用"
+      "cost": "旅行費用の目安"
     },
     "newYearClosure": {
       "chip": "休業のお知らせ",
