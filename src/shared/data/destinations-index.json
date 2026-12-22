@@ -59598,7 +59598,11 @@
           "自然を満喫するアクティブな滞在"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "富士山",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
+    "wikipediaPageId": 5149,
+    "wikidataId": "Q39231"
   },
   {
     "id": "mount-inasa-nagasaki",
@@ -60293,7 +60297,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "吉野山",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E5%B1%B1",
+    "wikipediaPageId": 1341166,
+    "wikidataId": "Q1036938"
   },
   {
     "id": "mount-zao-yamagata",
@@ -61865,7 +61873,11 @@
           "穂高連峰の雄大な稜線"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "上高地",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E5%9C%B0",
+    "wikipediaPageId": 314220,
+    "wikidataId": "Q1048234"
   },
   {
     "id": "nagano-narai-juku",
@@ -62046,7 +62058,11 @@
           "当時の町家建築を伝える中村邸"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "奈良井宿",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E4%BA%95%E5%AE%BF",
+    "wikipediaPageId": 245249,
+    "wikidataId": "Q3336018"
   },
   {
     "id": "nagano-suwa",
@@ -62356,7 +62372,11 @@
           "妻籠〜馬籠を結ぶ中山道トレイル"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "妻籠宿",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A6%BB%E7%B1%A0%E5%AE%BF",
+    "wikipediaPageId": 236384,
+    "wikidataId": "Q1079904"
   },
   {
     "id": "nagasaki-city",
@@ -63358,7 +63378,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "名古屋市美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 660344,
+    "wikidataId": "Q469573"
   },
   {
     "id": "nagoya-city-science-museum",
@@ -65501,7 +65525,11 @@
     "heroImageSubject": {
       "en": "Yakushi-ji Temple",
       "ja": "薬師寺"
-    }
+    },
+    "wikipediaTitle": "古都奈良の文化財",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E9%83%BD%E5%A5%88%E8%89%AF%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1",
+    "wikipediaPageId": 122898,
+    "wikidataId": "Q1055749"
   },
   {
     "id": "nara-park-todaiji",
@@ -67260,7 +67288,11 @@
         ]
       }
     },
-    "role": "poi"
+    "role": "poi",
+    "wikipediaTitle": "ねぶたの家 ワ・ラッセ",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%AD%E3%81%B6%E3%81%9F%E3%81%AE%E5%AE%B6_%E3%83%AF%E3%83%BB%E3%83%A9%E3%83%83%E3%82%BB",
+    "wikipediaPageId": 2010100,
+    "wikidataId": "Q11275091"
   },
   {
     "id": "nerima-city",
@@ -68372,7 +68404,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "二条市場",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4",
+    "wikipediaPageId": 992251,
+    "wikidataId": "Q11371661"
   },
   {
     "id": "nikko-city",
@@ -72488,7 +72524,11 @@
           "渓谷を鮮やかに彩る秋の紅葉"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "奥入瀬渓流",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81",
+    "wikipediaPageId": 183587,
+    "wikidataId": "Q10942580"
   },
   {
     "id": "okama-crater-yamagata",
@@ -73211,7 +73251,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "「神宿る島」宗像・沖ノ島と関連遺産群",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%80%8C%E7%A5%9E%E5%AE%BF%E3%82%8B%E5%B3%B6%E3%80%8D%E5%AE%97%E5%83%8F%E3%83%BB%E6%B2%96%E3%83%8E%E5%B3%B6%E3%81%A8%E9%96%A2%E9%80%A3%E9%81%BA%E7%94%A3%E7%BE%A4",
+    "wikipediaPageId": 1818039,
+    "wikidataId": "Q324638"
   },
   {
     "id": "okuhida",
@@ -73803,7 +73847,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "さいたま市大宮盆栽美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E7%9B%86%E6%A0%BD%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 3010225,
+    "wikidataId": "Q17991646"
   },
   {
     "id": "omiya-bonsai-village",
@@ -76500,7 +76548,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "大阪ステーションシティ",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3",
+    "wikipediaPageId": 2225681,
+    "wikidataId": "Q11439963"
   },
   {
     "id": "osaki-hachimangu",
@@ -76725,7 +76777,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "大崎八幡宮",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%85%AB%E5%B9%A1%E5%AE%AE",
+    "wikipediaPageId": 1214724,
+    "wikidataId": "Q874428"
   },
   {
     "id": "osu-kannon",
@@ -76958,7 +77014,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "大須観音",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%88%E8%A6%B3%E9%9F%B3",
+    "wikipediaPageId": 247812,
+    "wikidataId": "Q3594052"
   },
   {
     "id": "osu-shopping-district",
@@ -77972,7 +78032,11 @@
           "冬に雪を纏う幻想的な集落風景"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "大内宿",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%85%E5%AE%BF",
+    "wikipediaPageId": 311250,
+    "wikidataId": "Q3594058"
   },
   {
     "id": "oura-church-nagasaki",
