@@ -452305,8 +452305,8 @@
       "baseCommit": "fd18f0936b2ec51a1a0b435b1fd931ae7288bc98",
       "pr": {
         "label": "KAI-576 admission review",
-        "status": "Local work",
-        "url": null
+        "status": "Open",
+        "url": "https://github.com/anee5h/trip-planner/pull/858"
       },
       "reason": "Distinguish the cost of visiting a place from optional products, rentals and dated exceptions.",
       "validation": {
@@ -452449,7 +452449,7 @@
       ],
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "0626f704ecd21038e19f767880a43c8b3cebdf423d46163999fbadec0ea9da71",
-      "afterCanonicalSha256": "e22e8e1c29bdf5e93fbcd0326d971cfa0c6cf3b3c2e90c952086ac628050579c",
+      "afterCanonicalSha256": "9f4b9e0310ab14ef7f48bcd14df06e1114dc1289bd4da559d7b45c3e4d55aefc",
       "records": [
         {
           "id": "gala-yuzawa",
@@ -452679,7 +452679,8 @@
                 "sourceUrls",
                 "checkedAt",
                 "reviewIntervalMonths",
-                "reasonCode"
+                "reasonCode",
+                "seasonalRates"
               ]
             },
             {
@@ -452702,6 +452703,24 @@
               "before": null,
               "afterPresent": true,
               "after": "price_variable_by_date"
+            },
+            {
+              "path": ["admission", "seasonalRates"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "start": "11-24",
+                  "end": "03-31",
+                  "price": 0
+                },
+                {
+                  "start": "04-01",
+                  "end": "11-23",
+                  "price": 320
+                }
+              ]
             }
           ]
         },
@@ -453976,7 +453995,48 @@
               "beforePresent": true,
               "before": "2026-12-13",
               "afterPresent": true,
-              "after": "2026-12-22"
+              "after": "2026-12-22",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "seasonalRates"
+              ]
+            },
+            {
+              "path": ["admission", "seasonalRates"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "start": "07-01",
+                  "end": "09-30",
+                  "price": 800
+                },
+                {
+                  "start": "10-01",
+                  "end": "06-30",
+                  "price": 0
+                }
+              ]
             }
           ]
         },
@@ -454521,6 +454581,30 @@
                 "https://www.city.sado.niigata.jp/site/tokinomori/1161.html",
                 "https://www.city.sado.niigata.jp/site/tokinomori/32239.html",
                 "https://www.city.sado.niigata.jp/site/tokinomori/89646.html"
+              ],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "reasonCode",
+                "regularPrice",
+                "seasonalRates"
               ]
             },
             {
@@ -454529,6 +454613,26 @@
               "before": "2026-12-17",
               "afterPresent": true,
               "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "regularPrice"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 500
+            },
+            {
+              "path": ["admission", "seasonalRates"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "start": "2026-12-15",
+                  "end": "2026-12-31",
+                  "price": 0
+                }
+              ]
             }
           ]
         },
@@ -454547,6 +454651,29 @@
                 "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
                 "https://bussan-tendo.gr.jp/museum/",
                 "https://www.city.tendo.yamagata.jp/cityreport/shiho/20261101.pdf#page=17"
+              ],
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "seasonalRates"
               ]
             },
             {
@@ -454555,6 +454682,24 @@
               "before": "2026-12-17",
               "afterPresent": true,
               "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "seasonalRates"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "start": "11-17",
+                  "end": "11-17",
+                  "price": 0
+                },
+                {
+                  "start": "11-18",
+                  "end": "11-16",
+                  "price": 320
+                }
+              ]
             }
           ]
         },
@@ -454675,7 +454820,30 @@
               "beforePresent": true,
               "before": "verified_paid",
               "afterPresent": true,
-              "after": "variable_price"
+              "after": "variable_price",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "seasonalRates"
+              ]
             },
             {
               "path": ["admission", "reasonCode"],
@@ -454697,6 +454865,19 @@
               "before": "2026-12-20",
               "afterPresent": true,
               "after": "2026-12-22"
+            },
+            {
+              "path": ["admission", "seasonalRates"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "start": "07-01",
+                  "end": "08-31",
+                  "price": 0
+                }
+              ]
             }
           ]
         },
@@ -454807,7 +454988,48 @@
               "beforePresent": true,
               "before": "2026-12-20",
               "afterPresent": true,
-              "after": "2026-12-22"
+              "after": "2026-12-22",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "seasonalRates"
+              ]
+            },
+            {
+              "path": ["admission", "seasonalRates"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "start": "12-23",
+                  "end": "03-31",
+                  "price": 0
+                },
+                {
+                  "start": "04-20",
+                  "end": "11-10",
+                  "price": 450
+                }
+              ]
             }
           ]
         },

@@ -56,3 +56,30 @@ it.each([undefined, "2026-02-30"])(
     });
   },
 );
+
+it("uses the supplied schedule independently of the destination id and rejects invalid or ambiguous prices", () => {
+  const dest = (catalogue as unknown as Destination[]).find(
+    (d) => d.id === "shikisai-no-oka",
+  )!;
+  const valid = { start: "06-01", end: "06-30", price: 800 };
+  function price(seasonalRates: (typeof valid)[]) {
+    return calculateTripEstimate({
+      dest: {
+        ...dest,
+        id: "fixture",
+        admission: { ...dest.admission!, seasonalRates },
+      },
+      partySize: 1,
+      duration: "fullDay",
+      visitDate: "2026-06-01",
+    }).components.find((c) => c.evidence.scope === "admission")!.cost;
+  }
+  expect(price([valid])).toEqual({ kind: "bounded", min: 800, max: 800 });
+  for (const rates of [
+    [{ ...valid, start: "02-30" }],
+    [{ ...valid, price: 801 }],
+    [valid, { ...valid, price: 0 }],
+  ]) {
+    expect(price(rates)).toEqual({ kind: "bounded", min: 0, max: 800 });
+  }
+});

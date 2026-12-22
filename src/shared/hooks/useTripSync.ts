@@ -30,10 +30,7 @@ import { withJwtFutureRecovery } from "@/shared/hooks/jwtRecovery";
 import { reportError } from "@/shared/utils/errorReporter";
 import i18n from "@/i18n";
 import { getLocalizedStationNameOnly } from "@/shared/utils/formatOriginLocation";
-import {
-  lookupJapanPostalCode,
-  normalizeJapanPostalCode,
-} from "@/shared/services/geocoding/NominatimService";
+import { normalizeJapanPostalCode } from "@/shared/services/geocoding/normalizeJapanPostalCode";
 
 type VisitDates = Record<string, string[] | string>;
 type DestinationRatings = Record<string, "up" | "down">;
@@ -354,6 +351,8 @@ async function resolveHomeStationCoordinates(
   }
 
   try {
+    const { lookupJapanPostalCode } =
+      await import("@/shared/services/geocoding/NominatimService");
     const coords = await lookupJapanPostalCode(normalizedPostalCode);
     if (coords && isValidResolvedCoordinates(coords)) {
       return { ...coords, source: "postal_code" };

@@ -15389,8 +15389,8 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Date: 2026-12-22.
 - Reason: Distinguish the cost of visiting a place from optional products, rentals and dated exceptions.
-- Related PR: KAI-576 admission review (Local work).
-- Canonical SHA-256: `0626f704ecd2` → `e22e8e1c29bd`.
+- Related PR: [KAI-576 admission review](https://github.com/anee5h/trip-planner/pull/858) (Open).
+- Canonical SHA-256: `0626f704ecd2` → `9f4b9e0310ab`.
 - Revert: no.
 
 - Source (2026-12-22): [https://daijuji.jp/access/](https://daijuji.jp/access/).
@@ -15436,7 +15436,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### hirosaki-castle
 
-- Changed paths: `admission.state`, `admission.cost.min`, `admission.checkedAt`, `admission.reasonCode`.
+- Changed paths: `admission.state`, `admission.cost.min`, `admission.checkedAt`, `admission.reasonCode`, `admission.seasonalRates`.
 
 ### hokokuji
 
@@ -15492,7 +15492,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### shikisai-no-oka
 
-- Changed paths: `admission.checkedAt`.
+- Changed paths: `admission.checkedAt`, `admission.seasonalRates`.
 
 ### tenryu-ji-kyoto
 
@@ -15516,11 +15516,11 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### sado-toki-forest-park
 
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`, `admission.regularPrice`, `admission.seasonalRates`.
 
 ### tendo-shogi-museum
 
-- Changed paths: `admission.sourceUrls`, `admission.checkedAt`.
+- Changed paths: `admission.sourceUrls`, `admission.checkedAt`, `admission.seasonalRates`.
 
 ### onomichi-port-shimanami-cycling-segment
 
@@ -15528,7 +15528,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### hamamatsu-flower-park
 
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.basis`, `admission.checkedAt`.
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.basis`, `admission.checkedAt`, `admission.seasonalRates`.
 
 ### daijuji-temple
 
@@ -15536,7 +15536,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### takino-suzuran-hillside-national-park
 
-- Changed paths: `admission.checkedAt`.
+- Changed paths: `admission.checkedAt`, `admission.seasonalRates`.
 
 ### okurayama-ski-jump-stadium-and-sapporo-winter-sports-museum
 

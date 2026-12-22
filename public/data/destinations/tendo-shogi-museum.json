@@ -178,7 +178,19 @@
       "https://www.city.tendo.yamagata.jp/cityreport/shiho/20261101.pdf#page=17"
     ],
     "checkedAt": "2026-12-22",
-    "reviewIntervalMonths": 1
+    "reviewIntervalMonths": 1,
+    "seasonalRates": [
+      {
+        "start": "11-17",
+        "end": "11-17",
+        "price": 0
+      },
+      {
+        "start": "11-18",
+        "end": "11-16",
+        "price": 320
+      }
+    ]
   },
   "localTransport": {
     "kind": "verified_walking",

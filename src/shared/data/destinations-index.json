@@ -27874,7 +27874,19 @@
       ],
       "checkedAt": "2026-12-22",
       "reviewIntervalMonths": 12,
-      "reasonCode": "price_variable_by_date"
+      "reasonCode": "price_variable_by_date",
+      "seasonalRates": [
+        {
+          "start": "11-24",
+          "end": "03-31",
+          "price": 0
+        },
+        {
+          "start": "04-01",
+          "end": "11-23",
+          "price": 320
+        }
+      ]
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -207818,7 +207830,19 @@
         "https://www.shikisainooka.jp/about/guide/"
       ],
       "checkedAt": "2026-12-22",
-      "reviewIntervalMonths": 12
+      "reviewIntervalMonths": 12,
+      "seasonalRates": [
+        {
+          "start": "07-01",
+          "end": "09-30",
+          "price": 800
+        },
+        {
+          "start": "10-01",
+          "end": "06-30",
+          "price": 0
+        }
+      ]
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
@@ -271135,7 +271159,15 @@
       ],
       "checkedAt": "2026-12-22",
       "reviewIntervalMonths": 1,
-      "reasonCode": "price_variable_by_date"
+      "reasonCode": "price_variable_by_date",
+      "regularPrice": 500,
+      "seasonalRates": [
+        {
+          "start": "2026-12-15",
+          "end": "2026-12-31",
+          "price": 0
+        }
+      ]
     },
     "localTransport": {
       "kind": "unavailable",
@@ -273880,7 +273912,19 @@
         "https://www.city.tendo.yamagata.jp/cityreport/shiho/20261101.pdf#page=17"
       ],
       "checkedAt": "2026-12-22",
-      "reviewIntervalMonths": 1
+      "reviewIntervalMonths": 1,
+      "seasonalRates": [
+        {
+          "start": "11-17",
+          "end": "11-17",
+          "price": 0
+        },
+        {
+          "start": "11-18",
+          "end": "11-16",
+          "price": 320
+        }
+      ]
     },
     "localTransport": {
       "kind": "verified_walking",
@@ -346176,7 +346220,14 @@
         "https://e-flowerpark.com/price/"
       ],
       "checkedAt": "2026-12-22",
-      "reviewIntervalMonths": 12
+      "reviewIntervalMonths": 12,
+      "seasonalRates": [
+        {
+          "start": "07-01",
+          "end": "08-31",
+          "price": 0
+        }
+      ]
     },
     "localTransport": {
       "kind": "unavailable",
@@ -365149,7 +365200,19 @@
         "https://takinopark.com/"
       ],
       "checkedAt": "2026-12-22",
-      "reviewIntervalMonths": 12
+      "reviewIntervalMonths": 12,
+      "seasonalRates": [
+        {
+          "start": "12-23",
+          "end": "03-31",
+          "price": 0
+        },
+        {
+          "start": "04-20",
+          "end": "11-10",
+          "price": 450
+        }
+      ]
     },
     "localTransport": {
       "kind": "unavailable",

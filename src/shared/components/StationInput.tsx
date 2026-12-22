@@ -9,7 +9,6 @@ import { OriginLocationDisplay } from "@/shared/components/OriginLocationDisplay
 import { useLocale } from "@/shared/context/LocaleContext";
 import { getLocalizedStationNameOnly } from "@/shared/utils/formatOriginLocation";
 import { formatPrefecture } from "@/shared/utils/placeLabels";
-import { lookupJapanPostalCode } from "@/shared/services/geocoding/NominatimService";
 
 const PREFECTURES = [
   "Hokkaido",
@@ -213,6 +212,8 @@ export default function StationInput({
       setZipError("");
       try {
         const trimmedZip = zipCode.trim();
+        const { lookupJapanPostalCode } =
+          await import("@/shared/services/geocoding/NominatimService");
         const coords = await lookupJapanPostalCode(trimmedZip);
         if (coords) {
           setOriginLocation({
