@@ -2,7 +2,7 @@
   "id": "abeno-harukas-300-osaka",
   "name": "Abeno Harukas 300 (Osaka Skyline)",
   "kind": "viewpoint",
-  "role": "destination",
+  "role": "poi",
   "importance": "major",
   "relationships": {
     "parentDestinationId": "osaka-city"

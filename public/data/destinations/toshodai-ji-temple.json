@@ -5,7 +5,7 @@
   "prefecture": "Nara",
   "region": "Kansai",
   "nearHubs": ["nara-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "temple",
   "category": "Culture",
   "categories": ["Culture", "History", "UNESCO"],

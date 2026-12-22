@@ -18,7 +18,7 @@
   "prefecture": "Osaka",
   "region": "Kansai",
   "kind": "temple",
-  "role": "destination",
+  "role": "poi",
   "placeType": "destination",
   "relationships": {
     "parentDestinationId": "osaka-city"

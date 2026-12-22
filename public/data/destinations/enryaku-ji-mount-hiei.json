@@ -5,7 +5,7 @@
   "prefecture": "Shiga",
   "region": "Kansai",
   "nearHubs": ["otsu-city", "kyoto-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "temple",
   "category": "Culture",
   "categories": ["Culture", "History", "UNESCO"],

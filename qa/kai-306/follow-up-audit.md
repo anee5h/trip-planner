@@ -14061,3 +14061,441 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yokohama-marine-tower
 
 - Changed paths: `role`.
+
+## 76. KAI-576 (13/N) — Normalise 107 legacy destination roles (98 poi, 9 standalone)
+
+- Date: 2026-12-22.
+- Reason: Normalise all 107 legacy role=destination records to valid union roles (98 poi, 9 standalone), assigning kishi-station-tama-cat to poi so its local-transport estimate stays walkable with zero budget golden drift. Clears all 107 OFF_UNION_ROLE warnings (catalog-warnings-baseline 406 -> 299).
+- Related PR: [KAI-576 (13/N)](https://github.com/anee5h/trip-planner/pull/847) (Local work).
+- Canonical SHA-256: `38c3e5a98d3d` → `9b7dac0ad371`.
+- Revert: no.
+
+- Source (2026-12-22): [https://www.japan.travel/en/us/](https://www.japan.travel/en/us/).
+
+### abeno-harukas-300-osaka
+
+- Changed paths: `role`.
+
+### amanohashidate-kyoto
+
+- Changed paths: `role`.
+
+### arima-onsen
+
+- Changed paths: `role`.
+
+### asuka-fujiwara-nara
+
+- Changed paths: `role`.
+
+### byodoin-temple
+
+- Changed paths: `role`.
+
+### chogosonshi-ji-temple
+
+- Changed paths: `role`.
+
+### churaumi-aquarium-motobu
+
+- Changed paths: `role`.
+
+### cupnoodles-museum-osaka-ikeda
+
+- Changed paths: `role`.
+
+### danjo-garan-koyasan
+
+- Changed paths: `role`.
+
+### dotonbori
+
+- Changed paths: `role`.
+
+### engyo-ji-mount-shosha
+
+- Changed paths: `role`.
+
+### enryaku-ji-mount-hiei
+
+- Changed paths: `role`.
+
+### fushimi-inari-taisha
+
+- Changed paths: `role`.
+
+### genbudo-cave-park
+
+- Changed paths: `role`.
+
+### genkyuen-garden
+
+- Changed paths: `role`.
+
+### ginkaku-ji
+
+- Changed paths: `role`.
+
+### heian-jingu
+
+- Changed paths: `role`.
+
+### hiei-zan-driveway-observatory
+
+- Changed paths: `role`.
+
+### hikone-castle-shiga
+
+- Changed paths: `role`.
+
+### himeji-castle
+
+- Changed paths: `role`.
+
+### hokki-ji-pagoda
+
+- Changed paths: `role`.
+
+### horyuji-temple-nara
+
+- Changed paths: `role`.
+
+### ikuno-silver-mine
+
+- Changed paths: `role`.
+
+### ine-funaya-boathouses
+
+- Changed paths: `role`.
+
+### ise-grand-shrine
+
+- Changed paths: `role`.
+
+### izushi-castle-town
+
+- Changed paths: `role`.
+
+### kabira-bay-ishigaki
+
+- Changed paths: `role`.
+
+### kasamatsu-park-view
+
+- Changed paths: `role`.
+
+### kataonami-beach-wakanoura
+
+- Changed paths: `role`.
+
+### kawagoe-kurazukuri
+
+- Changed paths: `role`.
+
+### kennin-ji
+
+- Changed paths: `role`.
+
+### kimii-dera-temple
+
+- Changed paths: `role`.
+
+### kinkaku-ji
+
+- Changed paths: `role`.
+
+### kinosaki-onsen
+
+- Changed paths: `role`.
+
+### kishi-station-tama-cat
+
+- Changed paths: `role`.
+
+### kitano-ijinkan
+
+- Changed paths: `role`.
+
+### kobe-animal-kingdom
+
+- Changed paths: `role`.
+
+### kobe-harborland
+
+- Changed paths: `role`.
+
+### kobe-maritime-museum
+
+- Changed paths: `role`.
+
+### kobe-maya-night-view
+
+- Changed paths: `role`.
+
+### kobe-port-tower
+
+- Changed paths: `role`.
+
+### koko-en-garden
+
+- Changed paths: `role`.
+
+### kokusai-dori-naha
+
+- Changed paths: `role`.
+
+### kouri-island-okinawa
+
+- Changed paths: `role`.
+
+### kumano-kodo-koya-wakayama
+
+- Changed paths: `role`.
+
+### kuromon-market
+
+- Changed paths: `role`.
+
+### kuroshio-market-marina-city
+
+- Changed paths: `role`.
+
+### kyoto-imperial-palace
+
+- Changed paths: `role`.
+
+### kyoto-international-manga-museum
+
+- Changed paths: `role`.
+
+### kyoto-national-museum
+
+- Changed paths: `role`.
+
+### kyoto-railway-museum
+
+- Changed paths: `role`.
+
+### lake-biwa-shiga
+
+- Changed paths: `role`.
+
+### meoto-iwa-wedded-rocks
+
+- Changed paths: `role`.
+
+### meriken-park
+
+- Changed paths: `role`.
+
+### miho-museum-koka
+
+- Changed paths: `role`.
+
+### mimuroto-ji-temple
+
+- Changed paths: `role`.
+
+### mount-yoshino-nara
+
+- Changed paths: `role`.
+
+### mozufuruichi-kofun-osaka
+
+- Changed paths: `role`.
+
+### nachi-falls-wakayama
+
+- Changed paths: `role`.
+
+### nakanoshima-museum-art-osaka
+
+- Changed paths: `role`.
+
+### nankinmachi-chinatown
+
+- Changed paths: `role`.
+
+### nanzen-ji
+
+- Changed paths: `role`.
+
+### nara-historic
+
+- Changed paths: `role`.
+
+### nara-park-todaiji
+
+- Changed paths: `role`.
+
+### naramachi-historic-district
+
+- Changed paths: `role`.
+
+### nijo-castle-kyoto
+
+- Changed paths: `role`.
+
+### ninna-ji
+
+- Changed paths: `role`.
+
+### nishiki-market
+
+- Changed paths: `role`.
+
+### nunobiki-falls
+
+- Changed paths: `role`.
+
+### nunobiki-herb-gardens
+
+- Changed paths: `role`.
+
+### nunobiki-ropeway
+
+- Changed paths: `role`.
+
+### okage-yokocho-oharai-machi
+
+- Changed paths: `role`.
+
+### okunoin-cemetery-koyasan
+
+- Changed paths: `role`.
+
+### omi-hachiman-canal
+
+- Changed paths: `role`.
+
+### osaka-aquarium-kaiyukan
+
+- Changed paths: `role`.
+
+### osaka-castle
+
+- Changed paths: `role`.
+
+### osaka-castle-park
+
+- Changed paths: `role`.
+
+### osaka-central-public-hall
+
+- Changed paths: `role`.
+
+### osaka-museum-of-housing-and-living
+
+- Changed paths: `role`.
+
+### osaka-station-city
+
+- Changed paths: `role`.
+
+### philosopher-s-walk
+
+- Changed paths: `role`.
+
+### ritsuunkyo-viewpoint
+
+- Changed paths: `role`.
+
+### ryoan-ji
+
+- Changed paths: `role`.
+
+### sakai-city-museum
+
+- Changed paths: `role`.
+
+### sanjusangen-do
+
+- Changed paths: `role`.
+
+### senjojiki-sandanbeki-cliffs
+
+- Changed paths: `role`.
+
+### shinsaibashi
+
+- Changed paths: `role`.
+
+### shinsekai
+
+- Changed paths: `role`.
+
+### shirahama-beach-adventure-world
+
+- Changed paths: `role`.
+
+### shirahige-shrine-lake-biwa
+
+- Changed paths: `role`.
+
+### shitennoji
+
+- Changed paths: `role`.
+
+### shuri-castle-okinawa
+
+- Changed paths: `role`.
+
+### takayama-sanmachi
+
+- Changed paths: `role`.
+
+### takeda-castle-ruins-hyogo
+
+- Changed paths: `role`.
+
+### tempozan-ferris-wheel
+
+- Changed paths: `role`.
+
+### tennoji-park
+
+- Changed paths: `role`.
+
+### the-national-museum-of-art-osaka
+
+- Changed paths: `role`.
+
+### tomogashima-islands
+
+- Changed paths: `role`.
+
+### toshodai-ji-temple
+
+- Changed paths: `role`.
+
+### uji-tea-culture-center
+
+- Changed paths: `role`.
+
+### ukimido-mangetsu-ji
+
+- Changed paths: `role`.
+
+### umeda-sky-building
+
+- Changed paths: `role`.
+
+### universal-studios-japan
+
+- Changed paths: `role`.
+
+### wakayama-castle
+
+- Changed paths: `role`.
+
+### yakushi-ji-temple
+
+- Changed paths: `role`.
+
+### yasaka-shrine
+
+- Changed paths: `role`.
+
+### yonaha-maehama-beach-miyako
+
+- Changed paths: `role`.

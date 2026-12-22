@@ -92,7 +92,7 @@
   "reservation": "None required",
   "parking": "Available on site",
   "walkingIntensity": "high",
-  "role": "destination",
+  "role": "standalone",
   "placeType": "destination",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {

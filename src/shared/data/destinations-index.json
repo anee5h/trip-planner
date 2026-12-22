@@ -170,7 +170,7 @@
     "id": "abeno-harukas-300-osaka",
     "name": "Abeno Harukas 300 (Osaka Skyline)",
     "kind": "viewpoint",
-    "role": "destination",
+    "role": "poi",
     "importance": "major",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -2413,7 +2413,7 @@
     "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
     "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
     "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
-    "role": "destination",
+    "role": "poi",
     "content": {
       "en": {
         "name": "Amanohashidate (Bridge to Heaven)",
@@ -3686,7 +3686,7 @@
     "nearHubs": [
       "kobe-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "content": {
       "en": {
         "name": "Arima Onsen",
@@ -5476,7 +5476,7 @@
       "walkingIntensity": 8
     },
     "walkingIntensity": "low",
-    "role": "destination",
+    "role": "standalone",
     "placeType": "destination",
     "ratingsSchemaVersion": 2,
     "recommendedVisitHours": {
@@ -13309,7 +13309,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "district",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "namba-minami",
     "relationships": {
@@ -19026,7 +19026,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "shrine",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "fushimi",
     "relationships": {
@@ -20907,7 +20907,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "temple",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -25923,7 +25923,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "shrine",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -26495,7 +26495,7 @@
     "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
     "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
     "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
-    "role": "destination",
+    "role": "poi",
     "municipalityId": "Shiga:hikone",
     "comfortMetadata": {
       "method": "model",
@@ -26901,7 +26901,7 @@
     "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
     "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
     "openingHoursJa": "09:00〜17:00（最終入場 16:00；夏期 18:00まで）",
-    "role": "destination",
+    "role": "poi",
     "content": {
       "en": {
         "name": "Himeji Castle (White Heron Castle)",
@@ -29606,7 +29606,7 @@
     "nearHubs": [
       "ikaruga-town"
     ],
-    "role": "destination",
+    "role": "poi",
     "municipalityId": "Nara:ikaruga",
     "transportMetadata": {
       "method": "legacy-fallback",
@@ -32370,7 +32370,7 @@
     "nearHubs": [
       "ise-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "content": {
       "en": {
         "name": "Ise Grand Shrine (Ise Jingu)",
@@ -41546,7 +41546,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "temple",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -41797,7 +41797,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "temple",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "northern-kyoto",
     "relationships": {
@@ -42209,7 +42209,7 @@
     "nearHubs": [
       "toyooka-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "content": {
       "en": {
         "name": "Kinosaki Onsen",
@@ -43964,7 +43964,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "kitano",
     "relationships": {
@@ -44380,7 +44380,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "port-island",
     "relationships": {
@@ -44862,7 +44862,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "kobe-waterfront",
     "relationships": {
@@ -45117,7 +45117,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kobe-city"
@@ -45467,7 +45467,7 @@
     "nearHubs": [
       "kobe-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "content": {
       "en": {
         "name": "Mount Maya Kikuseidai (Kobe)",
@@ -45562,7 +45562,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "tower",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "kobe-waterfront",
     "relationships": {
@@ -47473,7 +47473,7 @@
     },
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Heart-shaped_rocks_at_Kouri_Island_202006.jpg/1920px-Heart-shaped_rocks_at_Kouri_Island_202006.jpg",
     "walkingIntensity": "low",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "recommendedVisitHours": {
       "min": 4,
@@ -48352,7 +48352,7 @@
       "walkingIntensity": 8
     },
     "walkingIntensity": "low",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "ratingsSchemaVersion": 2,
     "recommendedVisitHours": {
@@ -48835,7 +48835,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "market",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -50236,7 +50236,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -50489,7 +50489,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -50744,7 +50744,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -50996,7 +50996,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -55456,7 +55456,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "park",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kobe-city"
@@ -60119,7 +60119,7 @@
     "reservation": "None required",
     "parking": "Available on site",
     "walkingIntensity": "high",
-    "role": "destination",
+    "role": "standalone",
     "placeType": "destination",
     "ratingsSchemaVersion": 2,
     "recommendedVisitHours": {
@@ -60488,7 +60488,7 @@
       "walkingIntensity": 8
     },
     "walkingIntensity": "low",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "ratingsSchemaVersion": 2,
     "recommendedVisitHours": {
@@ -61201,7 +61201,7 @@
     "parking": "Available on site",
     "schemaVersion": 2,
     "walkingIntensity": "high",
-    "role": "destination",
+    "role": "standalone",
     "placeType": "destination",
     "ratingsSchemaVersion": 2,
     "recommendedVisitHours": {
@@ -64399,7 +64399,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "street",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kobe-city"
@@ -64647,7 +64647,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "temple",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -65361,7 +65361,7 @@
     "nearHubs": [
       "nara-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "content": {
       "en": {
         "name": "Historic Monuments of Ancient Nara",
@@ -65579,7 +65579,7 @@
     "nearHubs": [
       "nara-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "content": {
       "en": {
         "name": "Historic Nara (Todai-ji Great Buddha)",
@@ -67920,7 +67920,7 @@
       "min": 3,
       "max": 5
     },
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "central-kyoto",
     "officialWebsite": "https://nijo-jocastle.city.kyoto.lg.jp/",
@@ -68794,7 +68794,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "temple",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -69218,7 +69218,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "market",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -69887,7 +69887,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kobe-city"
@@ -70157,7 +70157,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "garden",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kobe-city"
@@ -70420,7 +70420,7 @@
     "prefecture": "Hyogo",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kobe-city"
@@ -74886,7 +74886,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "aquarium",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -75220,7 +75220,7 @@
       "min": 3,
       "max": 5
     },
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "osaka-castle",
     "officialWebsite": "https://www.osakacastle.net/",
@@ -75428,7 +75428,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "park",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -75959,7 +75959,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -76208,7 +76208,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -78348,7 +78348,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -79322,7 +79322,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "temple",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -82363,7 +82363,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -87740,7 +87740,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -87989,7 +87989,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -89702,7 +89702,7 @@
     "officialWebsite": "https://oki-park.jp/shurijo/",
     "businessHours": "08:30 - 18:30 (seasonal; entry until 30 min before close; see official calendar)",
     "kind": "castle",
-    "role": "destination",
+    "role": "poi",
     "rating": 4.7,
     "ratingCount": 2150,
     "location": {
@@ -93559,7 +93559,7 @@
     "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
     "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
     "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
-    "role": "destination",
+    "role": "poi",
     "ratingsSchemaVersion": 2,
     "content": {
       "en": {
@@ -95083,7 +95083,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "viewpoint",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -95580,7 +95580,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "temple",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -96237,7 +96237,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -104493,7 +104493,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "umeda-kita",
     "relationships": {
@@ -104755,7 +104755,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "theme_park",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "areaId": "bay-area",
     "relationships": {
@@ -107705,7 +107705,7 @@
     "prefecture": "Kyoto",
     "region": "Kansai",
     "kind": "shrine",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "kyoto-city"
@@ -122957,7 +122957,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "temple",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -123172,7 +123172,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -123423,7 +123423,7 @@
     "prefecture": "Osaka",
     "region": "Kansai",
     "kind": "museum",
-    "role": "destination",
+    "role": "poi",
     "placeType": "destination",
     "relationships": {
       "parentDestinationId": "osaka-city"
@@ -124930,7 +124930,7 @@
       "sakai-city",
       "osaka-city"
     ],
-    "role": "destination",
+    "role": "standalone",
     "kind": "museum",
     "category": "Museum",
     "categories": [
@@ -125131,7 +125131,7 @@
       "uji-city",
       "kyoto-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -125319,7 +125319,7 @@
       "uji-city",
       "kyoto-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "shrine",
     "category": "Culture",
     "categories": [
@@ -125492,7 +125492,7 @@
     "nearHubs": [
       "uji-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Nature",
     "categories": [
@@ -125667,7 +125667,7 @@
     "nearHubs": [
       "miyazu-city"
     ],
-    "role": "destination",
+    "role": "standalone",
     "kind": "historic_town",
     "category": "Culture",
     "categories": [
@@ -125896,7 +125896,7 @@
     "nearHubs": [
       "miyazu-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "viewpoint",
     "category": "Nature",
     "categories": [
@@ -126066,7 +126066,7 @@
     "nearHubs": [
       "himeji-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "garden",
     "category": "Nature",
     "categories": [
@@ -126242,7 +126242,7 @@
     "nearHubs": [
       "himeji-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -126420,7 +126420,7 @@
     "nearHubs": [
       "toyooka-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "category": "Culture",
     "categories": [
@@ -126592,7 +126592,7 @@
     "nearHubs": [
       "toyooka-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "park",
     "category": "Nature",
     "categories": [
@@ -126754,7 +126754,7 @@
     "nearHubs": [
       "asago-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "viewpoint",
     "category": "Nature",
     "categories": [
@@ -126940,7 +126940,7 @@
     "nearHubs": [
       "asago-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "category": "History",
     "categories": [
@@ -127154,7 +127154,7 @@
     "nearHubs": [
       "ikaruga-town"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -127338,7 +127338,7 @@
     "nearHubs": [
       "ikaruga-town"
     ],
-    "role": "destination",
+    "role": "standalone",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -127502,7 +127502,7 @@
       "otsu-city",
       "kyoto-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -127687,7 +127687,7 @@
     "nearHubs": [
       "otsu-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -127849,7 +127849,7 @@
     "nearHubs": [
       "hikone-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "garden",
     "category": "Nature",
     "categories": [
@@ -128017,7 +128017,7 @@
     "nearHubs": [
       "hikone-city"
     ],
-    "role": "destination",
+    "role": "standalone",
     "kind": "museum",
     "category": "Art",
     "categories": [
@@ -128231,7 +128231,7 @@
     "nearHubs": [
       "ise-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "category": "Culture",
     "categories": [
@@ -128404,7 +128404,7 @@
     "nearHubs": [
       "wakayama-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "station",
     "category": "Culture",
     "categories": [
@@ -128563,7 +128563,7 @@
     "nearHubs": [
       "koya-town"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "cemetery",
     "category": "Culture",
     "categories": [
@@ -128726,7 +128726,7 @@
     "nearHubs": [
       "shirahama-town"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "cliff",
     "category": "Nature",
     "categories": [
@@ -128887,7 +128887,7 @@
       "sakai-city",
       "osaka-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "category": "Museum",
     "categories": [
@@ -129097,7 +129097,7 @@
     "nearHubs": [
       "otsu-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "lake",
     "category": "Nature",
     "categories": [
@@ -129284,7 +129284,7 @@
     "nearHubs": [
       "ise-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "rock_formation",
     "category": "Nature",
     "categories": [
@@ -129449,7 +129449,7 @@
     "nearHubs": [
       "wakayama-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "castle",
     "category": "Castle",
     "categories": [
@@ -129640,7 +129640,7 @@
     "nearHubs": [
       "wakayama-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "beach",
     "category": "Nature",
     "categories": [
@@ -129839,7 +129839,7 @@
     "nearHubs": [
       "koya-town"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -130021,7 +130021,7 @@
     "nearHubs": [
       "shirahama-town"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "beach",
     "category": "Nature",
     "categories": [
@@ -130208,7 +130208,7 @@
     "nearHubs": [
       "nara-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -130404,7 +130404,7 @@
     "nearHubs": [
       "nara-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -130585,7 +130585,7 @@
     "nearHubs": [
       "nara-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "category": "Culture",
     "categories": [
@@ -130743,7 +130743,7 @@
     "nearHubs": [
       "otsu-city"
     ],
-    "role": "destination",
+    "role": "standalone",
     "kind": "shrine",
     "category": "Culture",
     "categories": [
@@ -130914,7 +130914,7 @@
     "nearHubs": [
       "otsu-city"
     ],
-    "role": "destination",
+    "role": "standalone",
     "kind": "historic_town",
     "category": "Culture",
     "categories": [
@@ -131074,7 +131074,7 @@
     "nearHubs": [
       "otsu-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "viewpoint",
     "category": "Nature",
     "categories": [
@@ -131237,7 +131237,7 @@
     "nearHubs": [
       "wakayama-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "category": "Culture",
     "categories": [
@@ -131412,7 +131412,7 @@
     "nearHubs": [
       "wakayama-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "market",
     "category": "Food",
     "categories": [
@@ -131613,7 +131613,7 @@
     "nearHubs": [
       "wakayama-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "island",
     "category": "Nature",
     "categories": [
@@ -131805,7 +131805,7 @@
     "region": "Okinawa",
     "prefecture": "Okinawa",
     "kind": "district",
-    "role": "destination",
+    "role": "poi",
     "status": "published",
     "rating": 4.5,
     "ratingCount": 1840,
@@ -132784,7 +132784,7 @@
     "region": "Okinawa",
     "prefecture": "Okinawa",
     "kind": "aquarium",
-    "role": "destination",
+    "role": "poi",
     "status": "published",
     "rating": 4.8,
     "ratingCount": 3890,
@@ -133384,7 +133384,7 @@
     "region": "Okinawa",
     "prefecture": "Okinawa",
     "kind": "nature",
-    "role": "destination",
+    "role": "poi",
     "status": "published",
     "rating": 4.8,
     "ratingCount": 2450,
@@ -133947,7 +133947,7 @@
     "region": "Okinawa",
     "prefecture": "Okinawa",
     "kind": "beach",
-    "role": "destination",
+    "role": "poi",
     "status": "published",
     "rating": 4.9,
     "ratingCount": 2890,
@@ -204028,7 +204028,7 @@
     "nearHubs": [
       "kawagoe-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "category": "Culture",
     "categories": [
@@ -204192,7 +204192,7 @@
     "nearHubs": [
       "takayama-city"
     ],
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "category": "Culture",
     "categories": [

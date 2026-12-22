@@ -24,7 +24,7 @@
   "prefecture": "Kyoto",
   "region": "Kansai",
   "kind": "shrine",
-  "role": "destination",
+  "role": "poi",
   "placeType": "destination",
   "areaId": "fushimi",
   "relationships": {

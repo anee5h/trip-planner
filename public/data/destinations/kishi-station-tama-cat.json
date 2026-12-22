@@ -5,7 +5,7 @@
   "prefecture": "Wakayama",
   "region": "Kansai",
   "nearHubs": ["wakayama-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "station",
   "category": "Culture",
   "categories": ["Culture", "Family", "Train"],

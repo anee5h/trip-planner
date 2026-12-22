@@ -5,7 +5,7 @@
   "prefecture": "Nara",
   "region": "Kansai",
   "nearHubs": ["ikaruga-town"],
-  "role": "destination",
+  "role": "standalone",
   "kind": "temple",
   "category": "Culture",
   "categories": ["Culture", "History", "Views"],

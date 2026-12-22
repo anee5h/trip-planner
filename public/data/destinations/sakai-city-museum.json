@@ -5,7 +5,7 @@
   "prefecture": "Osaka",
   "region": "Kansai",
   "nearHubs": ["sakai-city", "osaka-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "museum",
   "category": "Museum",
   "categories": ["Museum", "History", "Culture"],

@@ -5,7 +5,7 @@
   "prefecture": "Wakayama",
   "region": "Kansai",
   "nearHubs": ["shirahama-town"],
-  "role": "destination",
+  "role": "poi",
   "kind": "beach",
   "category": "Nature",
   "categories": ["Nature", "Beach", "Onsen"],

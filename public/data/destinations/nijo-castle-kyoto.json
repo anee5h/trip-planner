@@ -87,7 +87,7 @@
     "min": 3,
     "max": 5
   },
-  "role": "destination",
+  "role": "poi",
   "placeType": "destination",
   "areaId": "central-kyoto",
   "officialWebsite": "https://nijo-jocastle.city.kyoto.lg.jp/",

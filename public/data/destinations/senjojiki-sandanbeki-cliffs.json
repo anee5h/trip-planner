@@ -5,7 +5,7 @@
   "prefecture": "Wakayama",
   "region": "Kansai",
   "nearHubs": ["shirahama-town"],
-  "role": "destination",
+  "role": "poi",
   "kind": "cliff",
   "category": "Nature",
   "categories": ["Nature", "Geology", "Views"],

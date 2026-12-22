@@ -20,7 +20,7 @@
   "prefecture": "Osaka",
   "region": "Kansai",
   "kind": "aquarium",
-  "role": "destination",
+  "role": "poi",
   "placeType": "destination",
   "relationships": {
     "parentDestinationId": "osaka-city"

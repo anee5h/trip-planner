@@ -18,7 +18,7 @@
   "prefecture": "Hyogo",
   "region": "Kansai",
   "kind": "tower",
-  "role": "destination",
+  "role": "poi",
   "placeType": "destination",
   "areaId": "kobe-waterfront",
   "relationships": {
