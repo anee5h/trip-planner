@@ -222,5 +222,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "リニア・鉄道館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%8B%E3%82%A2%E3%83%BB%E9%89%84%E9%81%93%E9%A4%A8",
+  "wikipediaPageId": 1840802,
+  "wikidataId": "Q5362576"
 }

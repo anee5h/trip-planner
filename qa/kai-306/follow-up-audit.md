@@ -14677,3 +14677,92 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### ouchi-juku-fukushima
 
 - Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 79. KAI-576 (16/N) — Add verified Japanese Wikipedia identities (extra batch 3/10)
+
+- Date: 2026-12-22.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 16 places whose Japanese name exactly matches a Japanese Wikipedia article title and whose article extract/categories name the record prefecture.
+- Related PR: [KAI-576 (16/N)](https://github.com/anee5h/trip-planner/pull/850) (Local work).
+- Canonical SHA-256: `d9bcd43d2ac0` → `fdec845f8b56`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%8A%E3%82%8A%E3%81%A5%E3%82%8B%E3%82%BF%E3%83%AF%E3%83%BC](https://ja.wikipedia.org/wiki/%E3%81%8A%E3%82%8A%E3%81%A5%E3%82%8B%E3%82%BF%E3%83%AF%E3%83%BC).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%8B%E3%82%A2%E3%83%BB%E9%89%84%E9%81%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%8B%E3%82%A2%E3%83%BB%E9%89%84%E9%81%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%89%E7%80%A7%E5%AF%BA](https://ja.wikipedia.org/wiki/%E4%B8%89%E7%80%A7%E5%AF%BA).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E5%9F%8E%E8%B7%A1%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E5%9F%8E%E8%B7%A1%E5%85%AC%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BA%AC%E7%8E%8B%E3%82%8C%E3%83%BC%E3%82%8B%E3%83%A9%E3%83%B3%E3%83%89](https://ja.wikipedia.org/wiki/%E4%BA%AC%E7%8E%8B%E3%82%8C%E3%83%BC%E3%82%8B%E3%83%A9%E3%83%B3%E3%83%89).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E3%81%86%E3%81%BF%E3%81%AE%E6%9D%9C%E6%B0%B4%E6%97%8F%E9%A4%A8](https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E3%81%86%E3%81%BF%E3%81%AE%E6%9D%9C%E6%B0%B4%E6%97%8F%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E6%9C%9D%E5%B8%82](https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E6%9C%9D%E5%B8%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BB%99%E5%B7%8C%E5%9C%92](https://ja.wikipedia.org/wiki/%E4%BB%99%E5%B7%8C%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%A0%B9%E3%81%AE%E8%88%9F%E5%B1%8B](https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%A0%B9%E3%81%AE%E8%88%9F%E5%B1%8B).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BD%90%E5%80%89%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E4%BD%90%E5%80%89%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E5%B3%B6%E3%81%AE%E9%87%91%E5%B1%B1](https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E5%B3%B6%E3%81%AE%E9%87%91%E5%B1%B1).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%A6%B3%E5%B3%B0](https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%A6%B3%E5%B3%B0).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE](https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%A4%9A%E6%91%A9](https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%A4%9A%E6%91%A9).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4%E3%81%A8%E7%B5%B9%E7%94%A3%E6%A5%AD%E9%81%BA%E7%94%A3%E7%BE%A4](https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4%E3%81%A8%E7%B5%B9%E7%94%A3%E6%A5%AD%E9%81%BA%E7%94%A3%E7%BE%A4).
+
+### daikanbo-viewpoint-aso
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### dazaifu-tenmangu
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### ine-funaya-boathouses
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### keio-rail-land
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### mitaki-dera
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### orizuru-tower
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sado-island
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sakura-castle-chiba
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sapporo-beer-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### scmaglev-and-railway-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sendai-asaichi-morning-market
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sendai-umino-mori-aquarium
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sengan-en-garden-kagoshima
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### tokyo-okutama
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### tomioka-silk-mill-gunma
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### ueda-castle-nagano
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.

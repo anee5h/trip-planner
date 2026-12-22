@@ -196,5 +196,9 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "wikipediaTitle": "大観峰",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%A6%B3%E5%B3%B0",
+  "wikipediaPageId": 1114730,
+  "wikidataId": "Q11438960"
 }

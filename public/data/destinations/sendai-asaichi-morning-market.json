@@ -210,5 +210,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "仙台朝市",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E6%9C%9D%E5%B8%82",
+  "wikipediaPageId": 1468364,
+  "wikidataId": "Q11378013"
 }

@@ -177,5 +177,9 @@
     "kind": "unavailable",
     "reason": "fare_not_found"
   },
-  "officialWebsite": "https://dive-hiroshima.com/explore/3320/"
+  "officialWebsite": "https://dive-hiroshima.com/explore/3320/",
+  "wikipediaTitle": "三瀧寺",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%80%A7%E5%AF%BA",
+  "wikipediaPageId": 756453,
+  "wikidataId": "Q63712"
 }
