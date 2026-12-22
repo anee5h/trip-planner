@@ -208,5 +208,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "名古屋市美術館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+  "wikipediaPageId": 660344,
+  "wikidataId": "Q469573"
 }

@@ -14588,3 +14588,92 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### motonosumi-shrine-yamaguchi
 
 - Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 78. KAI-576 (15/N) — Add verified Japanese Wikipedia identities (extra batch 2/10)
+
+- Date: 2026-12-22.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 16 places whose Japanese name exactly matches a Japanese Wikipedia article title and whose article extract/categories name the record prefecture.
+- Related PR: [KAI-576 (15/N)](https://github.com/anee5h/trip-planner/pull/849) (Local work).
+- Canonical SHA-256: `75dffb6bad6b` → `d9bcd43d2ac0`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%80%8C%E7%A5%9E%E5%AE%BF%E3%82%8B%E5%B3%B6%E3%80%8D%E5%AE%97%E5%83%8F%E3%83%BB%E6%B2%96%E3%83%8E%E5%B3%B6%E3%81%A8%E9%96%A2%E9%80%A3%E9%81%BA%E7%94%A3%E7%BE%A4](https://ja.wikipedia.org/wiki/%E3%80%8C%E7%A5%9E%E5%AE%BF%E3%82%8B%E5%B3%B6%E3%80%8D%E5%AE%97%E5%83%8F%E3%83%BB%E6%B2%96%E3%83%8E%E5%B3%B6%E3%81%A8%E9%96%A2%E9%80%A3%E9%81%BA%E7%94%A3%E7%BE%A4).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E7%9B%86%E6%A0%BD%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E7%9B%86%E6%A0%BD%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%AD%E3%81%B6%E3%81%9F%E3%81%AE%E5%AE%B6_%E3%83%AF%E3%83%BB%E3%83%A9%E3%83%83%E3%82%BB](https://ja.wikipedia.org/wiki/%E3%81%AD%E3%81%B6%E3%81%9F%E3%81%AE%E5%AE%B6_%E3%83%AF%E3%83%BB%E3%83%A9%E3%83%83%E3%82%BB).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E5%9C%B0](https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E5%9C%B0).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4](https://ja.wikipedia.org/wiki/%E4%BA%8C%E6%9D%A1%E5%B8%82%E5%A0%B4).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8F%A4%E9%83%BD%E5%A5%88%E8%89%AF%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1](https://ja.wikipedia.org/wiki/%E5%8F%A4%E9%83%BD%E5%A5%88%E8%89%AF%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E5%B1%B1](https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E5%B1%B1).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%85%E5%AE%BF](https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%85%E5%AE%BF).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%85%AB%E5%B9%A1%E5%AE%AE](https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%85%AB%E5%B9%A1%E5%AE%AE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3](https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%88%E8%A6%B3%E9%9F%B3](https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%88%E8%A6%B3%E9%9F%B3).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E4%BA%95%E5%AE%BF](https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E4%BA%95%E5%AE%BF).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81](https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A6%BB%E7%B1%A0%E5%AE%BF](https://ja.wikipedia.org/wiki/%E5%A6%BB%E7%B1%A0%E5%AE%BF).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1](https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1).
+
+### mount-fuji
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### mount-yoshino-nara
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### nagano-kamikochi
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### nagano-narai-juku
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### nagano-tsumago-juku
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### nagoya-city-art-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### nara-historic
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### nebuta-museum-wa-rasse-aomori
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### nijo-market
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### oirase-gorge-aomori
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### okinoshima-munakata-fukuoka
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### omiya-bonsai-art-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### osaka-station-city
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### osaki-hachimangu
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### osu-kannon
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### ouchi-juku-fukushima
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
