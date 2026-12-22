@@ -80200,7 +80200,11 @@
           "鶴子銀山の採掘跡"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "佐渡島の金山",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E5%B3%B6%E3%81%AE%E9%87%91%E5%B1%B1",
+    "wikipediaPageId": 4529340,
+    "wikidataId": "Q11248197"
   },
   {
     "id": "sagamihara-city",
@@ -82007,7 +82011,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.city.sakura.lg.jp/soshiki/koenryokuchika/3/13/4609.html"
-    }
+    },
+    "wikipediaTitle": "佐倉城址公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%80%89%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 4020686,
+    "wikidataId": "Q76343317"
   },
   {
     "id": "sakurajima-volcano-kagoshima",
@@ -83147,7 +83155,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "サッポロビール博物館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 1015602,
+    "wikidataId": "Q1055944"
   },
   {
     "id": "sapporo-city",
@@ -84278,7 +84290,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "リニア・鉄道館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%8B%E3%82%A2%E3%83%BB%E9%89%84%E9%81%93%E9%A4%A8",
+    "wikipediaPageId": 1840802,
+    "wikidataId": "Q5362576"
   },
   {
     "id": "semboku-city",
@@ -84700,7 +84716,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "仙台朝市",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E6%9C%9D%E5%B8%82",
+    "wikipediaPageId": 1468364,
+    "wikidataId": "Q11378013"
   },
   {
     "id": "sendai-castle-ruins-miyagi",
@@ -85809,7 +85829,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "仙台うみの杜水族館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E3%81%86%E3%81%BF%E3%81%AE%E6%9D%9C%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "wikipediaPageId": 3000116,
+    "wikidataId": "Q17222417"
   },
   {
     "id": "setagaya-city",
@@ -99790,7 +99814,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "奥多摩",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%A4%9A%E6%91%A9",
+    "wikipediaPageId": 168206,
+    "wikidataId": "Q10843518"
   },
   {
     "id": "tokyo-skytree-sumida",
@@ -100780,7 +100808,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "富岡製糸場と絹産業遺産群",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4%E3%81%A8%E7%B5%B9%E7%94%A3%E6%A5%AD%E9%81%BA%E7%94%A3%E7%BE%A4",
+    "wikipediaPageId": 2966265,
+    "wikidataId": "Q7769551"
   },
   {
     "id": "toshima-city",
@@ -103897,7 +103929,11 @@
           "春を彩る千本桜の景観"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "上田城跡公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E5%9F%8E%E8%B7%A1%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 1888519,
+    "wikidataId": "Q11359740"
   },
   {
     "id": "ueno-park",
@@ -119504,7 +119540,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "京王れーるランド",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E7%8E%8B%E3%82%8C%E3%83%BC%E3%82%8B%E3%83%A9%E3%83%B3%E3%83%89",
+    "wikipediaPageId": 413313,
+    "wikidataId": "Q11374577"
   },
   {
     "id": "keio-mogusaen",
@@ -124639,7 +124679,11 @@
       "kind": "unavailable",
       "reason": "fare_not_found"
     },
-    "officialWebsite": "https://dive-hiroshima.com/explore/3320/"
+    "officialWebsite": "https://dive-hiroshima.com/explore/3320/",
+    "wikipediaTitle": "三瀧寺",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%80%A7%E5%AF%BA",
+    "wikipediaPageId": 756453,
+    "wikidataId": "Q63712"
   },
   {
     "id": "orizuru-tower",
@@ -124845,7 +124889,11 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://www.orizurutower.jp/",
       "verifiedAt": "2026-09-05"
-    }
+    },
+    "wikipediaTitle": "おりづるタワー",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%82%8A%E3%81%A5%E3%82%8B%E3%82%BF%E3%83%AF%E3%83%BC",
+    "wikipediaPageId": 3497715,
+    "wikidataId": "Q27103981"
   },
   {
     "id": "okonomimura",
@@ -126013,7 +126061,11 @@
       "kind": "unavailable",
       "reason": "other"
     },
-    "image": "https://images.unsplash.com/photo-1752478521436-c45144a94b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600"
+    "image": "https://images.unsplash.com/photo-1752478521436-c45144a94b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
+    "wikipediaTitle": "伊根の舟屋",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%A0%B9%E3%81%AE%E8%88%9F%E5%B1%8B",
+    "wikipediaPageId": 1258405,
+    "wikidataId": "Q11379620"
   },
   {
     "id": "kasamatsu-park-view",
@@ -138362,7 +138414,11 @@
       "summer": 4,
       "autumn": 5,
       "winter": 10
-    }
+    },
+    "wikipediaTitle": "太宰府天満宮",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE",
+    "wikipediaPageId": 1467126,
+    "wikidataId": "Q710786"
   },
   {
     "id": "kyushu-national-museum",
@@ -139100,7 +139156,11 @@
       "summer": 6,
       "autumn": 5,
       "winter": 8
-    }
+    },
+    "wikipediaTitle": "仙巌園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%B7%8C%E5%9C%92",
+    "wikipediaPageId": 428416,
+    "wikidataId": "Q10884282"
   },
   {
     "id": "kagoshima-city-aquarium",
@@ -140023,7 +140083,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "大観峰",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%A6%B3%E5%B3%B0",
+    "wikipediaPageId": 1114730,
+    "wikidataId": "Q11438960"
   },
   {
     "id": "aso-volcanic-museum",

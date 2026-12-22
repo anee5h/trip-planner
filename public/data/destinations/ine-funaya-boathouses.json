@@ -213,5 +213,9 @@
     "kind": "unavailable",
     "reason": "other"
   },
-  "image": "https://images.unsplash.com/photo-1752478521436-c45144a94b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600"
+  "image": "https://images.unsplash.com/photo-1752478521436-c45144a94b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTY2Njc4fDB8MXxhbGx8fHx8fHx8fHwxNzk3NTY2NDY4fA&ixlib=rb-4.1.0&q=80&w=1600",
+  "wikipediaTitle": "伊根の舟屋",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%A0%B9%E3%81%AE%E8%88%9F%E5%B1%8B",
+  "wikipediaPageId": 1258405,
+  "wikidataId": "Q11379620"
 }
