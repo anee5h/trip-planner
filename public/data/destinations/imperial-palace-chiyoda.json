@@ -198,5 +198,6 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%B1%85",
   "wikipediaPageId": 21208,
-  "wikidataId": "Q500681"
+  "wikidataId": "Q500681",
+  "role": "poi"
 }

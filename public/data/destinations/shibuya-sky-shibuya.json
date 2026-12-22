@@ -221,5 +221,6 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/SHIBUYA_SKY",
   "wikipediaPageId": 4339622,
-  "wikidataId": "Q116281743"
+  "wikidataId": "Q116281743",
+  "role": "poi"
 }

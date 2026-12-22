@@ -198,5 +198,6 @@
     "sourceUrls": ["https://www.nmwa.go.jp/en/visit/map.html"],
     "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12
-  }
+  },
+  "role": "poi"
 }

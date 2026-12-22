@@ -271,7 +271,7 @@
     "name": "Akasaka (Minato)",
     "prefecture": "Tokyo",
     "region": "Kanto",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -367,7 +367,7 @@
     "name": "Akihabara (Chiyoda)",
     "prefecture": "Tokyo",
     "region": "Kanto",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -416,7 +416,7 @@
     "name": "Akiu Onsen",
     "prefecture": "Miyagi",
     "region": "Tohoku",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "beta",
     "relationships": {
@@ -904,7 +904,7 @@
     "name": "Asakusa (Taito)",
     "prefecture": "Tokyo",
     "region": "Kanto",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -3574,7 +3574,7 @@
     "name": "Ginza",
     "prefecture": "Tokyo",
     "region": "Kanto",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -3920,7 +3920,7 @@
     "name": "Hakkeijima Sea Paradise",
     "prefecture": "Kanagawa",
     "region": "Kanto",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -5462,7 +5462,7 @@
     "name": "Ikebukuro (Toshima)",
     "prefecture": "Tokyo",
     "region": "Kanto",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -6583,7 +6583,7 @@
     "name": "Kakunodate Samurai District",
     "prefecture": "Akita",
     "region": "Tohoku",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "beta",
     "relationships": {
@@ -9789,7 +9789,7 @@
     "name": "Matsushima Bay",
     "prefecture": "Miyagi",
     "region": "Tohoku",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "beta",
     "relationships": {
@@ -17329,7 +17329,7 @@
     "name": "Takanawa Gateway",
     "prefecture": "Tokyo",
     "region": "Kanto",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -19485,7 +19485,7 @@
     "name": "Oya",
     "prefecture": "Tochigi",
     "region": "Kanto",
-    "role": "poi",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {

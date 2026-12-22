@@ -188,5 +188,6 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokyo_Disneyland",
   "wikipediaPageId": 1088528,
-  "wikidataId": "Q843997"
+  "wikidataId": "Q843997",
+  "role": "poi"
 }

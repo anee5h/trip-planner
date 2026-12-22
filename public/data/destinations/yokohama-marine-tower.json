@@ -218,5 +218,6 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://marinetower.yokohama/"
-  }
+  },
+  "role": "poi"
 }

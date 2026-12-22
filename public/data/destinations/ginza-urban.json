@@ -237,5 +237,6 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ginza",
   "wikipediaPageId": 242257,
-  "wikidataId": "Q746052"
+  "wikidataId": "Q746052",
+  "role": "standalone"
 }

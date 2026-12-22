@@ -175,5 +175,6 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8E%9F",
   "wikipediaPageId": 1725166,
-  "wikidataId": "Q418096"
+  "wikidataId": "Q418096",
+  "role": "standalone"
 }

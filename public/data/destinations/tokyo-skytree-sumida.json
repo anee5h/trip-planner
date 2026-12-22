@@ -228,5 +228,6 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://en.tokyo-skytree.jp/open-hours/",
     "verifiedAt": "2026-10-16"
-  }
+  },
+  "role": "poi"
 }

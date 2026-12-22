@@ -13847,3 +13847,217 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### onomichi-city-museum-art
 
 - Changed paths: `admission.basis`, `admission.checkedAt`.
+
+## 75. KAI-576 (12/N) — Assign missing destination roles (40 poi, 11 standalone)
+
+- Date: 2026-12-22.
+- Reason: Assign explicit valid roles to all 51 records missing role: 11 multi-venue districts/areas/complexes without area-like kind (akasaka-minato, akihabara-chiyoda, akiu-onsen-miyagi, asakusa-taito, ginza-urban, hakkeijima, ikebukuro-toshima, kakunodate-samurai-district-akita, matsushima-bay, takanawa-gateway-minato, utsunomiya-oya) receive role=standalone so they keep area-level detail/cost behavior without changing WeekendAreaPolicy, and 40 sights (including miyajima-itsukushima, which retains parentDestinationId=hatsukaichi-city) receive role=poi. Clears all 30 MISSING_ROLE warnings (catalog-warnings-baseline 436 -> 406).
+- Related PR: [KAI-576 (12/N)](https://github.com/anee5h/trip-planner/pull/846) (Local work).
+- Canonical SHA-256: `6c250a8eff42` → `38c3e5a98d3d`.
+- Revert: no.
+
+- Source (2026-12-22): [https://www.japan.travel/en/us/](https://www.japan.travel/en/us/).
+
+### akasaka-minato
+
+- Changed paths: `role`.
+
+### akihabara-chiyoda
+
+- Changed paths: `role`.
+
+### akiu-onsen-miyagi
+
+- Changed paths: `role`.
+
+### akiyoshido-cave-yamaguchi
+
+- Changed paths: `role`.
+
+### arakurayama-sengen-park-yamanashi
+
+- Changed paths: `role`.
+
+### art-tower-mito
+
+- Changed paths: `role`.
+
+### asakusa-taito
+
+- Changed paths: `role`.
+
+### ashikaga-flower-park-tochigi
+
+- Changed paths: `role`.
+
+### disneyland
+
+- Changed paths: `role`.
+
+### disneysea
+
+- Changed paths: `role`.
+
+### dogo-onsen-ehime
+
+- Changed paths: `role`.
+
+### edo-castle-tokyo
+
+- Changed paths: `role`.
+
+### gifu-castle-gifu
+
+- Changed paths: `role`.
+
+### ginza-urban
+
+- Changed paths: `role`.
+
+### hakkeijima
+
+- Changed paths: `role`.
+
+### hakodate-night-view
+
+- Changed paths: `role`.
+
+### harry-potter-studio
+
+- Changed paths: `role`.
+
+### higashiyama-sky-tower-nagoya
+
+- Changed paths: `role`.
+
+### hirosaki-castle
+
+- Changed paths: `role`.
+
+### hiroshima-peace-memorial
+
+- Changed paths: `role`.
+
+### ikebukuro-toshima
+
+- Changed paths: `role`.
+
+### imperial-palace-chiyoda
+
+- Changed paths: `role`.
+
+### kakunodate-samurai-district-akita
+
+- Changed paths: `role`.
+
+### kegon-falls-nikko
+
+- Changed paths: `role`.
+
+### kintai-bridge-yamaguchi
+
+- Changed paths: `role`.
+
+### kochi-castle
+
+- Changed paths: `role`.
+
+### korakuen-okayama
+
+- Changed paths: `role`.
+
+### lake-tazawa-akita
+
+- Changed paths: `role`.
+
+### marugame-castle
+
+- Changed paths: `role`.
+
+### matsue-castle
+
+- Changed paths: `role`.
+
+### matsushima-bay
+
+- Changed paths: `role`.
+
+### matsuyama-castle-ehime
+
+- Changed paths: `role`.
+
+### mito-castle-ibaraki
+
+- Changed paths: `role`.
+
+### miyajima-itsukushima
+
+- Changed paths: `role`.
+
+### nagoya-port-tower
+
+- Changed paths: `role`.
+
+### national-museum-western-art-tokyo
+
+- Changed paths: `role`.
+
+### nebuta-museum-wa-rasse-aomori
+
+- Changed paths: `role`.
+
+### roppongi-hills-tokyo-city-view
+
+- Changed paths: `role`.
+
+### sannai-maruyama-jomon-aomori
+
+- Changed paths: `role`.
+
+### shibuya-sky-shibuya
+
+- Changed paths: `role`.
+
+### sunshine-60-observatory-ikebukuro
+
+- Changed paths: `role`.
+
+### takanawa-gateway-minato
+
+- Changed paths: `role`.
+
+### teamlab-planets
+
+- Changed paths: `role`.
+
+### toki-messe-tower-niigata
+
+- Changed paths: `role`.
+
+### tokyo-metropolitan-government-building-shinjuku
+
+- Changed paths: `role`.
+
+### tokyo-skytree-sumida
+
+- Changed paths: `role`.
+
+### tokyo-tower-minato
+
+- Changed paths: `role`.
+
+### tsuruga-castle-fukushima
+
+- Changed paths: `role`.
+
+### utsunomiya-oya
+
+- Changed paths: `role`.
+
+### yokohama-landmark-tower-sky-garden
+
+- Changed paths: `role`.
+
+### yokohama-marine-tower
+
+- Changed paths: `role`.

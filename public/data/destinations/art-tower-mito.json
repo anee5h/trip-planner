@@ -219,5 +219,6 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Art_Tower_Mito",
   "wikipediaPageId": 34996816,
-  "wikidataId": "Q705767"
+  "wikidataId": "Q705767",
+  "role": "poi"
 }

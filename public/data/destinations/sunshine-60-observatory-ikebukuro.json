@@ -212,5 +212,6 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://sunshinecity.jp/observatory/"
-  }
+  },
+  "role": "poi"
 }
