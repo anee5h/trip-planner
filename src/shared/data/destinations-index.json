@@ -293571,7 +293571,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "中野ブロードウェイ",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A4",
+    "wikipediaPageId": 254943,
+    "wikidataId": "Q10856007"
   },
   {
     "id": "araiyakushi-baishoin",
@@ -294542,7 +294546,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "中野サンモール商店街",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%82%B5%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%95%86%E5%BA%97%E8%A1%97",
+    "wikipediaPageId": 1137985,
+    "wikidataId": "Q11367445"
   },
   {
     "id": "nakano-shiki-no-mori-park",
@@ -297184,7 +297192,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "地下鉄博物館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E4%B8%8B%E9%89%84%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 13735,
+    "wikidataId": "Q11424081"
   },
   {
     "id": "gyosen-park",
@@ -300444,7 +300456,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "品川神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 1740122,
+    "wikidataId": "Q11418419"
   },
   {
     "id": "tennozu-isle-waterfront",
@@ -301097,7 +301113,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "品川区立品川歴史館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%8C%BA%E7%AB%8B%E5%93%81%E5%B7%9D%E6%AD%B4%E5%8F%B2%E9%A4%A8",
+    "wikipediaPageId": 2019851,
+    "wikidataId": "Q11418382"
   },
   {
     "id": "ikegami-honmonji",
@@ -302726,7 +302746,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "大森海苔のふるさと館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E6%B5%B7%E8%8B%94%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+    "wikipediaPageId": 3256258,
+    "wikidataId": "Q20748918"
   },
   {
     "id": "nishiarai-daishi",
@@ -304354,7 +304378,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "千住神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 961406,
+    "wikidataId": "Q11405353"
   },
   {
     "id": "nippori-fabric-town",
@@ -305000,7 +305028,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "あらかわ遊園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%89%E3%81%8B%E3%82%8F%E9%81%8A%E5%9C%92",
+    "wikipediaPageId": 949123,
+    "wikidataId": "Q17191904"
   },
   {
     "id": "arakawa-nature-park",
@@ -310257,7 +310289,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "ちひろ美術館・東京",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B2%E3%82%8D%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E6%9D%B1%E4%BA%AC",
+    "wikipediaPageId": 874017,
+    "wikidataId": "Q11271822"
   },
   {
     "id": "hikarigaoka-park",
@@ -310579,7 +310615,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "光が丘公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%89%E3%81%8C%E4%B8%98%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 907328,
+    "wikidataId": "Q6631678"
   },
   {
     "id": "suginami-animation-museum",
@@ -311232,7 +311272,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "大田黒公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E9%BB%92%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 1735011,
+    "wikidataId": "Q11437973"
   },
   {
     "id": "koenji-pal-shopping-street",
@@ -313488,7 +313532,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.setabun.or.jp/outline/index.html"
-    }
+    },
+    "wikipediaTitle": "世田谷文学館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8",
+    "wikipediaPageId": 2236610,
+    "wikidataId": "Q11362100"
   },
   {
     "id": "tamagawadai-park",
@@ -313808,7 +313856,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html"
-    }
+    },
+    "wikipediaTitle": "多摩川台公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%91%A9%E5%B7%9D%E5%8F%B0%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 883846,
+    "wikidataId": "Q11430740"
   },
   {
     "id": "setagaya-hachimangu-shrine",
@@ -314107,7 +314159,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://80000.or.jp/access.html"
-    }
+    },
+    "wikipediaTitle": "世田谷八幡宮",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE",
+    "wikipediaPageId": 685079,
+    "wikidataId": "Q11362061"
   },
   {
     "id": "nerima-art-museum",
@@ -315371,7 +315427,11 @@
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/"
     },
-    "recommendationEligible": false
+    "recommendationEligible": false,
+    "wikipediaTitle": "大田区立郷土博物館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 4521659,
+    "wikidataId": "Q104708388"
   },
   {
     "id": "omori-shell-mounds",
@@ -316330,7 +316390,11 @@
       "sourceUrl": "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html"
     },
     "reservation": "No reservation required for general park entry. Advance reservation required for large bus parking.",
-    "reservationJa": "一般入園は予約不要。大型バスの駐車利用は要予約。"
+    "reservationJa": "一般入園は予約不要。大型バスの駐車利用は要予約。",
+    "wikipediaTitle": "大島小松川公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E5%B0%8F%E6%9D%BE%E5%B7%9D%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 1097806,
+    "wikidataId": "Q6629688"
   },
   {
     "id": "shinozaki-park",

@@ -286,5 +286,9 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://80000.or.jp/access.html"
-  }
+  },
+  "wikipediaTitle": "世田谷八幡宮",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E5%85%AB%E5%B9%A1%E5%AE%AE",
+  "wikipediaPageId": 685079,
+  "wikidataId": "Q11362061"
 }

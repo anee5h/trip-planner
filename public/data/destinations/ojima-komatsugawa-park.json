@@ -323,5 +323,9 @@
     "sourceUrl": "https://www.tokyo-park.or.jp/park/ojima-komatsugawa/index.html"
   },
   "reservation": "No reservation required for general park entry. Advance reservation required for large bus parking.",
-  "reservationJa": "一般入園は予約不要。大型バスの駐車利用は要予約。"
+  "reservationJa": "一般入園は予約不要。大型バスの駐車利用は要予約。",
+  "wikipediaTitle": "大島小松川公園",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6%E5%B0%8F%E6%9D%BE%E5%B7%9D%E5%85%AC%E5%9C%92",
+  "wikipediaPageId": 1097806,
+  "wikidataId": "Q6629688"
 }
