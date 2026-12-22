@@ -28,6 +28,7 @@ const eventNames = new Set([
   "signup_started",
   "signup_completed",
   "login_completed",
+  "auth_completed",
   "signup_error",
   "signup_dismissed",
   "search_performed",
@@ -47,6 +48,7 @@ const propertyValues = {
     "passport",
   ],
   auth_provider: ["email", "google", "line", "twitter"],
+  auth_outcome: ["signup", "login"],
   device_class: ["desktop", "tablet", "mobile"],
   error_type: [
     "oauth_callback",

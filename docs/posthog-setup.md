@@ -29,8 +29,15 @@ Create a dashboard named **Meguruto Product Analytics** and save these insights 
 | Insight | Type | Configuration |
 | --- | --- | --- |
 | Signups by provider | Trends | Count unique people for `signup_completed`, with a breakdown by `auth_provider`. |
-| Activation funnel | Funnels | Use `search_performed` → `destination_viewed` → `save_blocked_by_auth` → `signup_started` → `signup_completed` in that order. Under **Aggregating by**, use the SQL expression `properties.journey_id` to follow the same tab across signup. |
+| Activation funnel | Funnels | Use `search_performed` → `destination_viewed` → `save_blocked_by_auth` → `signup_started` → `auth_completed` in that order. Under **Aggregating by**, use the SQL expression `properties.journey_id` to follow the same tab across signup, and break down by `auth_outcome` to separate new signups from returning logins. |
 | Weekly retention | Retention | Start with `signup_completed`, return on `destination_viewed`, and set the interval to weeks. Filter to identified users if the dashboard includes anonymous traffic. |
+
+`auth_completed` is emitted for every completed authentication, next to
+`signup_completed` (new account) or `login_completed` (existing account), with
+`auth_outcome` set to `signup` or `login`. Use it for funnels that cross the
+sign-in redirect: pre-auth events carry the anonymous tab journey id while
+post-auth events carry the account identity, so a person-based funnel drops the
+conversion.
 
 The reports cover opted-in visitors. The activation funnel uses a random tab
 journey identifier across signup without merging guest identities into
