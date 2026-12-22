@@ -14944,3 +14944,92 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### towada-art-center
 
 - Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 82. KAI-576 (19/N) — Add verified Japanese Wikipedia identities (extra batch 6/10)
+
+- Date: 2026-12-22.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 16 places whose Japanese name exactly matches a Japanese Wikipedia article title and whose article extract/categories name the record prefecture.
+- Related PR: [KAI-576 (19/N)](https://github.com/anee5h/trip-planner/pull/853) (Local work).
+- Canonical SHA-256: `a1cff091b616` → `7220ce65aecc`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B3%B6%E3%83%B6%E5%8E%9F%E6%B9%BF%E5%8E%9F](https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B3%B6%E3%83%B6%E5%8E%9F%E6%B9%BF%E5%8E%9F).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%85%AB%E6%96%B9%E6%B1%A0](https://ja.wikipedia.org/wiki/%E5%85%AB%E6%96%B9%E6%B1%A0).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8F%A3%E6%9C%AC%E5%AE%AE%E5%86%A8%E5%A3%AB%E6%B5%85%E9%96%93%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8F%A3%E6%9C%AC%E5%AE%AE%E5%86%A8%E5%A3%AB%E6%B5%85%E9%96%93%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%8E%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%8E%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E6%95%B7%E3%82%AB%E3%83%BC%E3%83%AB](https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E6%95%B7%E3%82%AB%E3%83%BC%E3%83%AB).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%90%B9%E5%89%B2%E3%81%AE%E6%BB%9D](https://ja.wikipedia.org/wiki/%E5%90%B9%E5%89%B2%E3%81%AE%E6%BB%9D).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%B7%A5%E8%8A%B8%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%B7%A5%E8%8A%B8%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%8E%8B%E3%82%8F%E3%81%95%E3%81%B3%E8%BE%B2%E5%A0%B4](https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%8E%8B%E3%82%8F%E3%81%95%E3%81%B3%E8%BE%B2%E5%A0%B4).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E5%B1%B1](https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E5%B1%B1).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AC%89%E9%87%8E%E6%B8%A9%E6%B3%89](https://ja.wikipedia.org/wiki/%E5%AC%89%E9%87%8E%E6%B8%A9%E6%B3%89).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AE%89%E6%88%BF%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%AE%89%E6%88%BF%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E3%82%AC%E3%83%A9%E3%82%B9%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E3%82%AC%E3%83%A9%E3%82%B9%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E6%B0%91%E4%BF%97%E6%B0%91%E8%8A%B8%E6%9D%91](https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E6%B0%91%E4%BF%97%E6%B0%91%E8%8A%B8%E6%9D%91).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3%E7%92%B0%E6%B0%B4%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3%E7%92%B0%E6%B0%B4%E5%85%AC%E5%9C%92).
+
+### awa-shrine-tateyama
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### daio-wasabi-farm
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### fugan-canal-kansui-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### fukiware-falls
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### happo-pond
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hokusai-museum-obuse
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### kitaguchi-hongu-fuji-sengen-shrine
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### mt-myogi
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### myogi-shrine
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### national-crafts-museum-kanazawa
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### senjojiki-cirque
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### toyama-city-folkcraft-village
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### toyama-glass-art-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### toyama-prefectural-museum-of-art-and-design
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### ureshino-onsen
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### yashimagahara-wetland
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.

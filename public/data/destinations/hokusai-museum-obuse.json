@@ -241,5 +241,9 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://hokusai-kan.com/"
-  }
+  },
+  "wikipediaTitle": "北斎館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%8E%E9%A4%A8",
+  "wikipediaPageId": 4069093,
+  "wikidataId": "Q61393839"
 }

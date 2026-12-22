@@ -260,5 +260,9 @@
     "kind": "unavailable",
     "reason": "fare_not_found",
     "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
-  }
+  },
+  "wikipediaTitle": "千畳敷カール",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E6%95%B7%E3%82%AB%E3%83%BC%E3%83%AB",
+  "wikipediaPageId": 346945,
+  "wikidataId": "Q11405757"
 }

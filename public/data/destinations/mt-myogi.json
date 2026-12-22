@@ -234,5 +234,9 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://mt-myogi.net/"
-  }
+  },
+  "wikipediaTitle": "妙義山",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E5%B1%B1",
+  "wikipediaPageId": 196907,
+  "wikidataId": "Q994071"
 }

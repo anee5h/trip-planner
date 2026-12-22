@@ -256,5 +256,9 @@
     "kind": "unavailable",
     "reason": "fare_not_found",
     "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
-  }
+  },
+  "wikipediaTitle": "大王わさび農場",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%8E%8B%E3%82%8F%E3%81%95%E3%81%B3%E8%BE%B2%E5%A0%B4",
+  "wikipediaPageId": 329964,
+  "wikidataId": "Q5209528"
 }
