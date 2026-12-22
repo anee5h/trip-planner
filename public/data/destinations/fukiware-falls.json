@@ -257,5 +257,9 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "reservationJa": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-  "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+  "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+  "wikipediaTitle": "吹割の滝",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%B9%E5%89%B2%E3%81%AE%E6%BB%9D",
+  "wikipediaPageId": 309698,
+  "wikidataId": "Q11416484"
 }

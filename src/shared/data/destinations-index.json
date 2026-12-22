@@ -230485,7 +230485,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "富山市ガラス美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E3%82%AC%E3%83%A9%E3%82%B9%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 3280629,
+    "wikidataId": "Q21653817"
   },
   {
     "id": "fukui-prefectural-dinosaur-museum",
@@ -231408,7 +231412,11 @@
       "summer": 6,
       "autumn": 5,
       "winter": 4
-    }
+    },
+    "wikipediaTitle": "安房神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%88%BF%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 439892,
+    "wikidataId": "Q705547"
   },
   {
     "id": "kamogawa-sea-world",
@@ -236527,7 +236535,11 @@
       "summer": 10,
       "autumn": 8,
       "winter": 4
-    }
+    },
+    "wikipediaTitle": "八方池",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%96%B9%E6%B1%A0",
+    "wikipediaPageId": 5137782,
+    "wikidataId": "Q136412296"
   },
   {
     "id": "hakuba-iwatake-mountain-resort",
@@ -237391,7 +237403,11 @@
       "kind": "unavailable",
       "reason": "fare_not_found",
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
-    }
+    },
+    "wikipediaTitle": "大王わさび農場",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%8E%8B%E3%82%8F%E3%81%95%E3%81%B3%E8%BE%B2%E5%A0%B4",
+    "wikipediaPageId": 329964,
+    "wikidataId": "Q5209528"
   },
   {
     "id": "senjojiki-cirque",
@@ -237671,7 +237687,11 @@
       "kind": "unavailable",
       "reason": "fare_not_found",
       "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
-    }
+    },
+    "wikipediaTitle": "千畳敷カール",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E6%95%B7%E3%82%AB%E3%83%BC%E3%83%AB",
+    "wikipediaPageId": 346945,
+    "wikidataId": "Q11405757"
   },
   {
     "id": "suwa-taisha",
@@ -240525,7 +240545,11 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "reservationJa": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
-    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。"
+    "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
+    "wikipediaTitle": "吹割の滝",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%B9%E5%89%B2%E3%81%AE%E6%BB%9D",
+    "wikipediaPageId": 309698,
+    "wikidataId": "Q11416484"
   },
   {
     "id": "usui-third-bridge",
@@ -244124,7 +244148,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://shimosuwaonsen.jp/yashima/visitor-center/"
-    }
+    },
+    "wikipediaTitle": "八島ヶ原湿原",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B3%B6%E3%83%B6%E5%8E%9F%E6%B9%BF%E5%8E%9F",
+    "wikipediaPageId": 2369295,
+    "wikidataId": "Q11390872"
   },
   {
     "id": "lake-shirakaba",
@@ -244898,7 +244926,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://hokusai-kan.com/"
-    }
+    },
+    "wikipediaTitle": "北斎館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%8E%E9%A4%A8",
+    "wikipediaPageId": 4069093,
+    "wikidataId": "Q61393839"
   },
   {
     "id": "gansho-in-temple",
@@ -245885,7 +245917,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://mt-myogi.net/"
-    }
+    },
+    "wikipediaTitle": "妙義山",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E5%B1%B1",
+    "wikipediaPageId": 196907,
+    "wikidataId": "Q994071"
   },
   {
     "id": "myogi-shrine",
@@ -246132,7 +246168,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://myougi.jp/"
-    }
+    },
+    "wikipediaTitle": "妙義神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 1011265,
+    "wikidataId": "Q11446997"
   },
   {
     "id": "usui-pass-railway-heritage-park",
@@ -248642,7 +248682,11 @@
           "お茶の文化を感じる落ち着いた温泉街"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "嬉野温泉",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AC%89%E9%87%8E%E6%B8%A9%E6%B3%89",
+    "wikipediaPageId": 131144,
+    "wikidataId": "Q11447797"
   },
   {
     "id": "misasa-onsen",
@@ -252504,7 +252548,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "北口本宮冨士浅間神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8F%A3%E6%9C%AC%E5%AE%AE%E5%86%A8%E5%A3%AB%E6%B5%85%E9%96%93%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 415283,
+    "wikidataId": "Q11401286"
   },
   {
     "id": "nagaike-shinsui-park",
@@ -257637,7 +257685,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "国立工芸館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%B7%A5%E8%8A%B8%E9%A4%A8",
+    "wikipediaPageId": 4188248,
+    "wikidataId": "Q101001030"
   },
   {
     "id": "fugan-canal-kansui-park",
@@ -257994,7 +258046,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "富岩運河環水公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3%E7%92%B0%E6%B0%B4%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 1209245,
+    "wikidataId": "Q11456932"
   },
   {
     "id": "toyama-prefectural-museum-of-art-and-design",
@@ -258360,7 +258416,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "富山県美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 3540317,
+    "wikidataId": "Q28689689"
   },
   {
     "id": "toyama-city-folkcraft-village",
@@ -258710,7 +258770,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "富山市民俗民芸村",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E6%B0%91%E4%BF%97%E6%B0%91%E8%8A%B8%E6%9D%91",
+    "wikipediaPageId": 3525126,
+    "wikidataId": "Q28687459"
   },
   {
     "id": "zuiryu-ji-takaoka",
