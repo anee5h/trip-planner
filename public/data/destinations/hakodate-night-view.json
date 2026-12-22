@@ -144,5 +144,9 @@
       ]
     }
   },
-  "role": "poi"
+  "role": "poi",
+  "wikipediaTitle": "函館山",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B1%B1",
+  "wikipediaPageId": 332659,
+  "wikidataId": "Q3526214"
 }

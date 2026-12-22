@@ -14499,3 +14499,92 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yonaha-maehama-beach-miyako
 
 - Changed paths: `role`.
+
+## 77. KAI-576 (14/N) — Add verified Japanese Wikipedia identities (extra batch 1/10)
+
+- Date: 2026-12-22.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 16 places whose Japanese name exactly matches a Japanese Wikipedia article title and whose article extract/categories name the record prefecture.
+- Related PR: [KAI-576 (14/N)](https://github.com/anee5h/trip-planner/pull/848) (Local work).
+- Canonical SHA-256: `9b7dac0ad371` → `75dffb6bad6b`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%80%8C%E5%8D%9A%E5%A4%9A%E7%94%BA%E5%AE%B6%E3%80%8D%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8](https://ja.wikipedia.org/wiki/%E3%80%8C%E5%8D%9A%E5%A4%9A%E7%94%BA%E5%AE%B6%E3%80%8D%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%B6%E3%81%8F%E3%81%BE%E6%B4%9E](https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%B6%E3%81%8F%E3%81%BE%E6%B4%9E).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84](https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BA%94%E8%89%B2%E6%B2%BC](https://ja.wikipedia.org/wiki/%E4%BA%94%E8%89%B2%E6%B2%BC).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%85%83%E4%B9%83%E9%9A%85%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%85%83%E4%B9%83%E9%9A%85%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%87%BA%E7%BE%BD%E4%B8%89%E5%B1%B1](https://ja.wikipedia.org/wiki/%E5%87%BA%E7%BE%BD%E4%B8%89%E5%B1%B1).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B1%B1](https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B1%B1).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%9C%B0%E7%8D%84%E3%82%81%E3%81%90%E3%82%8A](https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%9C%B0%E7%8D%84%E3%82%81%E3%81%90%E3%82%8A).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%81%E6%97%A7%E6%9C%AC%E5%BA%81%E8%88%8E](https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%81%E6%97%A7%E6%9C%AC%E5%BA%81%E8%88%8E).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%85%AC%E5%9C%92).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E7%AB%8B%E6%88%BF%E7%B7%8F%E3%81%AE%E3%82%80%E3%82%89](https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E7%AB%8B%E6%88%BF%E7%B7%8F%E3%81%AE%E3%82%80%E3%82%89).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6%E3%80%81%E5%BE%B3%E4%B9%8B%E5%B3%B6%E3%80%81%E6%B2%96%E7%B8%84%E5%B3%B6%E5%8C%97%E9%83%A8%E5%8F%8A%E3%81%B3%E8%A5%BF%E8%A1%A8%E5%B3%B6](https://ja.wikipedia.org/wiki/%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6%E3%80%81%E5%BE%B3%E4%B9%8B%E5%B3%B6%E3%80%81%E6%B2%96%E7%B8%84%E5%B3%B6%E5%8C%97%E9%83%A8%E5%8F%8A%E3%81%B3%E8%A5%BF%E8%A1%A8%E5%B3%B6).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E4%BA%94%E6%B9%96](https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E4%BA%94%E6%B9%96).
+
+### abukuma-cave-fukushima
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### amami-iriomote-natural-site
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### beppu-hells-oita
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### boso-no-mura
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### chiba-city-museum-of-art
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### chiba-park
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### dewa-sanzan-yamagata
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### former-hokkaido-government-office
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### fuji-5-lake
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### goshikinuma-ponds-fukushima
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hakata-machiya-folk-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hakodate-night-view
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hokkaido-museum-of-modern-art
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### izumo-taisha
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### minato-mirai-yokohama
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### motonosumi-shrine-yamaguchi
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.

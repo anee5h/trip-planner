@@ -217,5 +217,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "「博多町家」ふるさと館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%80%8C%E5%8D%9A%E5%A4%9A%E7%94%BA%E5%AE%B6%E3%80%8D%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+  "wikipediaPageId": 3787490,
+  "wikidataId": "Q55528690"
 }
