@@ -20,6 +20,9 @@ import JaLocaleBanner from "./shared/components/layout/JaLocaleBanner";
 import Footer from "./shared/components/layout/Footer";
 import { StartupSkeleton } from "./shared/components/layout/StartupSkeleton";
 import Home from "./features/home/Home";
+const PasswordRecoveryPage = lazy(
+  () => import("./shared/components/auth/PasswordRecoveryPage"),
+);
 const Destinations = lazy(() => import("./features/destinations/Destinations"));
 import { ErrorBoundary } from "./shared/components/layout/ErrorBoundary";
 import { Toaster } from "sonner";
@@ -115,7 +118,6 @@ import { TripStoreProvider } from "./shared/hooks/useTripStore";
 import { AuthModalProvider } from "./shared/context/AuthModalContext";
 import { TripContextProvider } from "./shared/context/TripContext";
 import { PreferencesPromptBanner } from "./shared/components/auth/PreferencesPromptBanner";
-import PasswordRecoveryPage from "./shared/components/auth/PasswordRecoveryPage";
 import { PendingPersistenceResume } from "./shared/components/auth/PendingPersistenceResume";
 import { isPasswordRecoveryRoute } from "./shared/services/auth/passwordRecovery";
 
