@@ -217,5 +217,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "北海道庁旧本庁舎",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%81%E6%97%A7%E6%9C%AC%E5%BA%81%E8%88%8E",
+  "wikipediaPageId": 343500,
+  "wikidataId": "Q861554"
 }

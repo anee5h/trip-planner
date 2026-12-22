@@ -269,5 +269,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "千葉公園",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%85%AC%E5%9C%92",
+  "wikipediaPageId": 943840,
+  "wikidataId": "Q11405927"
 }

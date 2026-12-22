@@ -211,5 +211,9 @@
     "method": "source-verified",
     "confidence": "medium",
     "basis": "Official operator/access evidence verifies the ferry corridor and the listed crossing duration; fare remains unavailable by design."
-  }
+  },
+  "wikipediaTitle": "奄美大島、徳之島、沖縄島北部及び西表島",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6%E3%80%81%E5%BE%B3%E4%B9%8B%E5%B3%B6%E3%80%81%E6%B2%96%E7%B8%84%E5%B3%B6%E5%8C%97%E9%83%A8%E5%8F%8A%E3%81%B3%E8%A5%BF%E8%A1%A8%E5%B3%B6",
+  "wikipediaPageId": 2724790,
+  "wikidataId": "Q11444847"
 }

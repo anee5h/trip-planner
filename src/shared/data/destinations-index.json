@@ -640,7 +640,11 @@
           "福島の地下に広がる鍾乳洞空間"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "あぶくま洞",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%B6%E3%81%8F%E3%81%BE%E6%B4%9E",
+    "wikipediaPageId": 1090723,
+    "wikidataId": "Q4670566"
   },
   {
     "id": "adachi-city",
@@ -2279,7 +2283,11 @@
       "method": "source-verified",
       "confidence": "medium",
       "basis": "Official operator/access evidence verifies the ferry corridor and the listed crossing duration; fare remains unavailable by design."
-    }
+    },
+    "wikipediaTitle": "奄美大島、徳之島、沖縄島北部及び西表島",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6%E3%80%81%E5%BE%B3%E4%B9%8B%E5%B3%B6%E3%80%81%E6%B2%96%E7%B8%84%E5%B3%B6%E5%8C%97%E9%83%A8%E5%8F%8A%E3%81%B3%E8%A5%BF%E8%A1%A8%E5%B3%B6",
+    "wikipediaPageId": 2724790,
+    "wikidataId": "Q11444847"
   },
   {
     "id": "amanohashidate-kyoto",
@@ -6358,7 +6366,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "別府地獄めぐり",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%9C%B0%E7%8D%84%E3%82%81%E3%81%90%E3%82%8A",
+    "wikipediaPageId": 1276015,
+    "wikidataId": "Q5709027"
   },
   {
     "id": "biei-town",
@@ -7036,7 +7048,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "千葉県立房総のむら",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E7%AB%8B%E6%88%BF%E7%B7%8F%E3%81%AE%E3%82%80%E3%82%89",
+    "wikipediaPageId": 1025820,
+    "wikidataId": "Q11406280"
   },
   {
     "id": "boso-peninsula",
@@ -8500,7 +8516,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "千葉市美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 1695972,
+    "wikidataId": "Q11406050"
   },
   {
     "id": "chiba-nokogiriyama",
@@ -8998,7 +9018,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "千葉公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 943840,
+    "wikidataId": "Q11405927"
   },
   {
     "id": "chiba-port-park",
@@ -12689,7 +12713,11 @@
           "生まれ変わりを象徴する信仰の道"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "出羽三山",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%87%BA%E7%BE%BD%E4%B8%89%E5%B1%B1",
+    "wikipediaPageId": 116446,
+    "wikidataId": "Q1155726"
   },
   {
     "id": "disneyland",
@@ -15759,7 +15787,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "北海道庁旧本庁舎",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%81%E6%97%A7%E6%9C%AC%E5%BA%81%E8%88%8E",
+    "wikipediaPageId": 343500,
+    "wikidataId": "Q861554"
   },
   {
     "id": "fuji-5-lake",
@@ -15918,7 +15950,11 @@
           "湖畔でのサイクリング体験"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "富士五湖",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E4%BA%94%E6%B9%96",
+    "wikipediaPageId": 26847,
+    "wikidataId": "Q952163"
   },
   {
     "id": "fujikawaguchiko-town",
@@ -22060,7 +22096,11 @@
           "磐梯山を望む背景の景観"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "五色沼",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%89%B2%E6%B2%BC",
+    "wikipediaPageId": 30079,
+    "wikidataId": "Q11372625"
   },
   {
     "id": "gotemba-city",
@@ -24143,7 +24183,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "「博多町家」ふるさと館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%80%8C%E5%8D%9A%E5%A4%9A%E7%94%BA%E5%AE%B6%E3%80%8D%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+    "wikipediaPageId": 3787490,
+    "wikidataId": "Q55528690"
   },
   {
     "id": "hakkeijima",
@@ -24680,7 +24724,11 @@
         ]
       }
     },
-    "role": "poi"
+    "role": "poi",
+    "wikipediaTitle": "函館山",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B1%B1",
+    "wikipediaPageId": 332659,
+    "wikidataId": "Q3526214"
   },
   {
     "id": "hakone-town",
@@ -28962,7 +29010,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "北海道立近代美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 623453,
+    "wikidataId": "Q11402992"
   },
   {
     "id": "hokokuji",
@@ -34231,7 +34283,11 @@
           "日本最古級の神社建築と境内の趣"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "出雲大社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE",
+    "wikipediaPageId": 1502122,
+    "wikidataId": "Q696362"
   },
   {
     "id": "jochi-ji",
@@ -56355,7 +56411,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://minatomirai21.com/"
-    }
+    },
+    "wikipediaTitle": "みなとみらい",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%84",
+    "wikipediaPageId": 27145,
+    "wikidataId": "Q11279143"
   },
   {
     "id": "mine-city",
@@ -58975,7 +59035,11 @@
           "鳥居と海が織りなす色彩のコントラスト"
         ]
       }
-    }
+    },
+    "wikipediaTitle": "元乃隅神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%83%E4%B9%83%E9%9A%85%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 3350049,
+    "wikidataId": "Q22120637"
   },
   {
     "id": "mount-aso-kumamoto",
