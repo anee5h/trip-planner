@@ -330,5 +330,9 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "wikipediaTitle": "DMMかりゆし水族館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/DMM%E3%81%8B%E3%82%8A%E3%82%86%E3%81%97%E6%B0%B4%E6%97%8F%E9%A4%A8",
+  "wikipediaPageId": 3822013,
+  "wikidataId": "Q56347666"
 }

@@ -234,5 +234,9 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "wikipediaTitle": "会津武家屋敷",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7",
+  "wikipediaPageId": 4594449,
+  "wikidataId": "Q112033912"
 }
