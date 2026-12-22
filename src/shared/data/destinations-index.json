@@ -1283,7 +1283,8 @@
       "detail": "Canonical arrival Shinagawa Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "role": "standalone"
   },
   {
     "id": "akihabara-chiyoda",
@@ -1488,7 +1489,8 @@
     "wikipediaLanguage": "ja",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8E%9F",
     "wikipediaPageId": 1725166,
-    "wikidataId": "Q418096"
+    "wikidataId": "Q418096",
+    "role": "standalone"
   },
   {
     "id": "akita-city",
@@ -1890,7 +1892,8 @@
           "皇室ゆかりの歴史ある湯"
         ]
       }
-    }
+    },
+    "role": "standalone"
   },
   {
     "id": "akiyoshido-cave-yamaguchi",
@@ -2054,7 +2057,8 @@
           "秋吉台カルスト台地の地下空間"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "amami-iriomote-natural-site",
@@ -3543,7 +3547,8 @@
           "新倉山展望台からの眺望"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "arima-onsen",
@@ -3998,7 +4003,8 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Art_Tower_Mito",
     "wikipediaPageId": 34996816,
-    "wikidataId": "Q705767"
+    "wikidataId": "Q705767",
+    "role": "poi"
   },
   {
     "id": "asago-city",
@@ -4553,7 +4559,8 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Asakusa",
     "wikipediaPageId": 242250,
-    "wikidataId": "Q720644"
+    "wikidataId": "Q720644",
+    "role": "standalone"
   },
   {
     "id": "ashigara",
@@ -5192,7 +5199,8 @@
     "wikipediaLanguage": "ja",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%97%E3%81%8B%E3%81%8C%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF",
     "wikipediaPageId": 113160,
-    "wikidataId": "Q11257294"
+    "wikidataId": "Q11257294",
+    "role": "poi"
   },
   {
     "id": "aso-city",
@@ -12893,7 +12901,8 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokyo_Disneyland",
     "wikipediaPageId": 1088528,
-    "wikidataId": "Q843997"
+    "wikidataId": "Q843997",
+    "role": "poi"
   },
   {
     "id": "disneysea",
@@ -13102,7 +13111,8 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokyo_DisneySea",
     "wikipediaPageId": 23738176,
-    "wikidataId": "Q1202341"
+    "wikidataId": "Q1202341",
+    "role": "poi"
   },
   {
     "id": "dogo-onsen-ehime",
@@ -13263,7 +13273,8 @@
           "日本最古級の公衆浴場体験"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "dotonbori",
@@ -13687,7 +13698,8 @@
       "detail": "Canonical arrival Tokyo Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "edogawa-city",
@@ -20376,7 +20388,8 @@
           "ぎふ金華山リス村"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "gifu-city",
@@ -21376,7 +21389,8 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Ginza",
     "wikipediaPageId": 242257,
-    "wikidataId": "Q746052"
+    "wikidataId": "Q746052",
+    "role": "standalone"
   },
   {
     "id": "ginzan-onsen-yamagata",
@@ -24344,7 +24358,8 @@
     "wikipediaLanguage": "ja",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%BB%E5%85%AB%E6%99%AF%E5%B3%B6%E3%82%B7%E3%83%BC%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9",
     "wikipediaPageId": 133007,
-    "wikidataId": "Q863153"
+    "wikidataId": "Q863153",
+    "role": "standalone"
   },
   {
     "id": "hakodate-city",
@@ -24664,7 +24679,8 @@
           "山頂展望エリアからのパノラマ眺望"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "hakone-town",
@@ -25438,7 +25454,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "hasedera",
@@ -26319,7 +26336,8 @@
           "日本夜景遺産にも選ばれる夜景"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "hikone-castle-shiga",
@@ -27818,7 +27836,8 @@
           "津軽の歴史を感じる城郭と石垣"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "hirosaki-city",
@@ -28459,7 +28478,8 @@
         "sourceUrl": "https://www.pcf.city.hiroshima.jp/hpcf/oshirase/heiwagakushu/information.pdf?20251029=",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "role": "poi"
   },
   {
     "id": "hokkaido-jingu",
@@ -30700,7 +30720,8 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.kanko-toshima.jp/"
-    }
+    },
+    "role": "standalone"
   },
   {
     "id": "ikuta-ryokuchi",
@@ -31166,7 +31187,8 @@
     "wikipediaLanguage": "ja",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%9A%87%E5%B1%85",
     "wikipediaPageId": 21208,
-    "wikidataId": "Q500681"
+    "wikidataId": "Q500681",
+    "role": "poi"
   },
   {
     "id": "inage-seaside-park",
@@ -36638,7 +36660,8 @@
           "東北の小京都と称される街並み"
         ]
       }
-    }
+    },
+    "role": "standalone"
   },
   {
     "id": "kamakura-city",
@@ -41493,7 +41516,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "kennin-ji",
@@ -42433,7 +42457,8 @@
           "1673年創建の伝統技術を継ぐ構造美"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "kinugawa-onsen",
@@ -45938,7 +45963,8 @@
           "天守と御殿がそろう貴重な城郭建築"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "kochi-city",
@@ -46671,7 +46697,8 @@
           "園内に配された茶畑と四季の風景"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "koriyama-city",
@@ -51796,7 +51823,8 @@
           "乳頭温泉郷への玄関口"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "lake-towada-aomori",
@@ -53165,7 +53193,8 @@
     "wikipediaLanguage": "ja",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E4%BA%80%E5%9F%8E",
     "wikipediaPageId": 62788,
-    "wikidataId": "Q250658"
+    "wikidataId": "Q250658",
+    "role": "poi"
   },
   {
     "id": "marugame-city",
@@ -54136,7 +54165,8 @@
           "歴史的な城郭の佇まい"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "matsue-city",
@@ -54836,7 +54866,8 @@
           "穏やかな内湾の海景"
         ]
       }
-    }
+    },
+    "role": "standalone"
   },
   {
     "id": "matsuyama-castle-ehime",
@@ -55003,7 +55034,8 @@
           "山頂から望む松山市街の景色"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "matsuyama-city",
@@ -57111,7 +57143,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "mito-city",
@@ -57513,7 +57546,8 @@
     "wikipediaLanguage": "ja",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE",
     "wikipediaPageId": 38442,
-    "wikidataId": "Q191763"
+    "wikidataId": "Q191763",
+    "role": "poi"
   },
   {
     "id": "miyakojima-city",
@@ -63659,7 +63693,8 @@
           "南極観測船ふじの展示"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "naha-city",
@@ -66949,7 +66984,8 @@
       ],
       "checkedAt": "2026-08-29",
       "reviewIntervalMonths": 12
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "nebuta-museum-wa-rasse-aomori",
@@ -67159,7 +67195,8 @@
           "青森ベイエリアの好立地"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "nerima-city",
@@ -79253,7 +79290,8 @@
       "detail": "Canonical arrival Shinagawa Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "ryoan-ji",
@@ -82749,7 +82787,8 @@
     "wikipediaLanguage": "ja",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1",
     "wikipediaPageId": 231267,
-    "wikidataId": "Q911970"
+    "wikidataId": "Q911970",
+    "role": "poi"
   },
   {
     "id": "sapporo-beer-museum",
@@ -86326,7 +86365,8 @@
     "wikipediaLanguage": "ja",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/SHIBUYA_SKY",
     "wikipediaPageId": 4339622,
-    "wikidataId": "Q116281743"
+    "wikidataId": "Q116281743",
+    "role": "poi"
   },
   {
     "id": "shimonoseki-city",
@@ -90722,7 +90762,8 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://sunshinecity.jp/observatory/"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "sunshine-aquarium",
@@ -92871,7 +92912,8 @@
       "detail": "Canonical arrival Shinagawa Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "role": "standalone"
   },
   {
     "id": "takaoka",
@@ -95011,7 +95053,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "tempozan-ferris-wheel",
@@ -97410,7 +97453,8 @@
           "ホテル日航新潟のラウンジ空間"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "toki-no-kane",
@@ -98944,7 +98988,8 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.yokoso.metro.tokyo.lg.jp/"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "tokyo-mt-mitake",
@@ -99871,7 +99916,8 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://en.tokyo-skytree.jp/open-hours/",
       "verifiedAt": "2026-10-16"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "tokyo-station-chiyoda",
@@ -100397,7 +100443,8 @@
       "sourceUrl": "https://en.tokyotower.co.jp/fee/",
       "verifiedAt": "2026-10-16",
       "lastAdmission": "22:30"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "tomioka-silk-mill-gunma",
@@ -102985,7 +103032,8 @@
           "天守から望む会津盆地の大パノラマ"
         ]
       }
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "tsurugaoka-hachimangu",
@@ -105798,7 +105846,8 @@
       "license": "Public domain",
       "attribution": "Abasaa",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utsunomiya_Oya-ji_Temple.JPG"
-    }
+    },
+    "role": "standalone"
   },
   {
     "id": "uwajima-castle",
@@ -108855,7 +108904,8 @@
       "kind": "unavailable",
       "reason": "fare_not_found"
     },
-    "recommendationEligible": false
+    "recommendationEligible": false,
+    "role": "poi"
   },
   {
     "id": "yokohama-marine-tower",
@@ -109102,7 +109152,8 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://marinetower.yokohama/"
-    }
+    },
+    "role": "poi"
   },
   {
     "id": "yokohama-red-brick-warehouse",

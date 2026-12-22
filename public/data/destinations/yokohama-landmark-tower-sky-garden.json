@@ -232,5 +232,6 @@
     "kind": "unavailable",
     "reason": "fare_not_found"
   },
-  "recommendationEligible": false
+  "recommendationEligible": false,
+  "role": "poi"
 }

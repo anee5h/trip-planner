@@ -178,5 +178,6 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.kanko-toshima.jp/"
-  }
+  },
+  "role": "standalone"
 }

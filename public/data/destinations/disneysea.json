@@ -184,5 +184,6 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokyo_DisneySea",
   "wikipediaPageId": 23738176,
-  "wikidataId": "Q1202341"
+  "wikidataId": "Q1202341",
+  "role": "poi"
 }

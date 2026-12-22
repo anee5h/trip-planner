@@ -209,5 +209,6 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.yokoso.metro.tokyo.lg.jp/"
-  }
+  },
+  "role": "poi"
 }

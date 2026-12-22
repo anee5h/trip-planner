@@ -173,5 +173,6 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Asakusa",
   "wikipediaPageId": 242250,
-  "wikidataId": "Q720644"
+  "wikidataId": "Q720644",
+  "role": "standalone"
 }
