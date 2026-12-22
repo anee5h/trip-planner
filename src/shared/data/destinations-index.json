@@ -141015,7 +141015,11 @@
       "summer": 5,
       "autumn": 10,
       "winter": 5
-    }
+    },
+    "wikipediaTitle": "宮崎神宮",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%A5%9E%E5%AE%AE",
+    "wikipediaPageId": 393446,
+    "wikidataId": "Q704686"
   },
   {
     "id": "takachiho-gorge",
@@ -142833,7 +142837,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "北九州市漫画ミュージアム",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E6%BC%AB%E7%94%BB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+    "wikipediaPageId": 2619798,
+    "wikidataId": "Q121084173"
   },
   {
     "id": "kawachi-wisteria-garden",
@@ -144224,7 +144232,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "呼子朝市",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%91%BC%E5%AD%90%E6%9C%9D%E5%B8%82",
+    "wikipediaPageId": 2503990,
+    "wikidataId": "Q11417066"
   },
   {
     "id": "nijinomatsubara-pine-grove",
@@ -145393,7 +145405,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "九十九島パールシーリゾート",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%8D%81%E4%B9%9D%E5%B3%B6%E3%83%91%E3%83%BC%E3%83%AB%E3%82%B7%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88",
+    "wikipediaPageId": 516765,
+    "wikidataId": "Q7400110"
   },
   {
     "id": "umi-kirara-aquarium",
@@ -150892,7 +150908,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "四国村",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD%E6%9D%91",
+    "wikipediaPageId": 746145,
+    "wikidataId": "Q4250629"
   },
   {
     "id": "takamatsu-art-museum",
@@ -154792,7 +154812,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "ひろめ市場",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8D%E3%82%81%E5%B8%82%E5%A0%B4",
+    "wikipediaPageId": 953750,
+    "wikidataId": "Q11276774"
   },
   {
     "id": "sakamoto-ryoma-memorial-museum",
@@ -155858,7 +155882,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "中津万象園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%A5%E4%B8%87%E8%B1%A1%E5%9C%92",
+    "wikipediaPageId": 214946,
+    "wikidataId": "Q11366422"
   },
   {
     "id": "marugame-uchiwa-museum",
@@ -156926,7 +156954,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "宇和島市立伊達博物館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82%E7%AB%8B%E4%BC%8A%E9%81%94%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 1841387,
+    "wikidataId": "Q11449130"
   },
   {
     "id": "warei-taisha-shrine",
@@ -157137,7 +157169,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "和霊神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%92%8C%E9%9C%8A%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 841251,
+    "wikidataId": "Q11418237"
   },
   {
     "id": "tenshaen-garden-uwajima",
@@ -157367,7 +157403,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "天赦園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E8%B5%A6%E5%9C%92",
+    "wikipediaPageId": 718390,
+    "wikidataId": "Q17218362"
   },
   {
     "id": "miyoshi-city",
@@ -160741,7 +160781,11 @@
         "sourceUrl": "https://www.pcf.city.hiroshima.jp/hpcf/oshirase/heiwagakushu/information.pdf?20251029=",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "wikipediaTitle": "国立広島原爆死没者追悼平和祈念館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%BA%83%E5%B3%B6%E5%8E%9F%E7%88%86%E6%AD%BB%E6%B2%A1%E8%80%85%E8%BF%BD%E6%82%BC%E5%B9%B3%E5%92%8C%E7%A5%88%E5%BF%B5%E9%A4%A8",
+    "wikipediaPageId": 358450,
+    "wikidataId": "Q114067"
   },
   {
     "id": "hondori",
@@ -161391,7 +161435,11 @@
     "openingHoursMetadata": {
       "sourceUrl": "https://daisho-in.com/",
       "verifiedAt": "2026-12-20"
-    }
+    },
+    "wikipediaTitle": "大聖院",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%81%96%E9%99%A2",
+    "wikipediaPageId": 767966,
+    "wikidataId": "Q11438538"
   },
   {
     "id": "miyajima-gojunoto",
@@ -164052,7 +164100,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "唐戸市場",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%88%B8%E5%B8%82%E5%A0%B4",
+    "wikipediaPageId": 2325347,
+    "wikidataId": "Q11418545"
   },
   {
     "id": "akiyoshidai-plateau",
@@ -165201,7 +165253,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "五大堂",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%A4%A7%E5%A0%82",
+    "wikipediaPageId": 345308,
+    "wikidataId": "Q11372280"
   },
   {
     "id": "kanrantei",
@@ -166049,7 +166105,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "円通院",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%86%86%E9%80%9A%E9%99%A2",
+    "wikipediaPageId": 3679331,
+    "wikidataId": "Q63758677"
   },
   {
     "id": "matsushima-bay-cruise",
@@ -166973,7 +167033,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "八甲田ロープウェー",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E7%94%B2%E7%94%B0%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%83%BC",
+    "wikipediaPageId": 2117147,
+    "wikidataId": "Q5640557"
   },
   {
     "id": "asamushi-onsen",

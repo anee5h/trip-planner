@@ -199,5 +199,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "四国村",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD%E6%9D%91",
+  "wikipediaPageId": 746145,
+  "wikidataId": "Q4250629"
 }

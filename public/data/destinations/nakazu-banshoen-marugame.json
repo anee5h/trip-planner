@@ -195,5 +195,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "中津万象園",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%A5%E4%B8%87%E8%B1%A1%E5%9C%92",
+  "wikipediaPageId": 214946,
+  "wikidataId": "Q11366422"
 }

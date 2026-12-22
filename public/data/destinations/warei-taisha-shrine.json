@@ -184,5 +184,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "和霊神社",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%92%8C%E9%9C%8A%E7%A5%9E%E7%A4%BE",
+  "wikipediaPageId": 841251,
+  "wikidataId": "Q11418237"
 }

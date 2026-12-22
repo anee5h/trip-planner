@@ -190,5 +190,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "円通院",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%86%86%E9%80%9A%E9%99%A2",
+  "wikipediaPageId": 3679331,
+  "wikidataId": "Q63758677"
 }

@@ -174,5 +174,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "ひろめ市場",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8D%E3%82%81%E5%B8%82%E5%A0%B4",
+  "wikipediaPageId": 953750,
+  "wikidataId": "Q11276774"
 }

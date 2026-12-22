@@ -205,5 +205,9 @@
     "modelVersion": "season-model-v1",
     "confidence": "unknown",
     "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-  }
+  },
+  "wikipediaTitle": "天赦園",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E8%B5%A6%E5%9C%92",
+  "wikipediaPageId": 718390,
+  "wikidataId": "Q17218362"
 }
