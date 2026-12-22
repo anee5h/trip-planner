@@ -436,5 +436,9 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "transportZoneId": "sado"
+  "transportZoneId": "sado",
+  "wikipediaTitle": "宿根木",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%BF%E6%A0%B9%E6%9C%A8",
+  "wikipediaPageId": 2383380,
+  "wikidataId": "Q11455626"
 }
