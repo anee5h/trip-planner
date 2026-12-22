@@ -278,5 +278,9 @@
     "sourceUrl": "https://www.iseyama.jp/gokitou/"
   },
   "reservation": "Not required for general worship. Advance reservation available for corporate/group prayers and shrine weddings.",
-  "reservationJa": "一般参拝は予約不要。法人祈願・神前結婚式は予約可。"
+  "reservationJa": "一般参拝は予約不要。法人祈願・神前結婚式は予約可。",
+  "wikipediaTitle": "伊勢山皇大神宮",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+  "wikipediaPageId": 609767,
+  "wikidataId": "Q11378990"
 }

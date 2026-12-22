@@ -296,5 +296,9 @@
     "sourceUrl": "https://www.expocenter.or.jp/information/opening/"
   },
   "reservation": "Same-day tickets sold at the counter only (cash only, no advance individual sales; groups of 20+ arrange ahead).",
-  "reservationJa": "個人は当日券のみ窓口販売（現金のみ・事前販売なし）。20名以上の団体は要事前予約。"
+  "reservationJa": "個人は当日券のみ窓口販売（現金のみ・事前販売なし）。20名以上の団体は要事前予約。",
+  "wikipediaTitle": "つくばエキスポセンター",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%81%8F%E3%81%B0%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%9D%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+  "wikipediaPageId": 2380664,
+  "wikidataId": "Q11272218"
 }
