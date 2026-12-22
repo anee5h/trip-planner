@@ -341713,7 +341713,11 @@
       "sourceUrl": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/info/"
     },
     "reservation": "Not required for shopping mall entry.",
-    "reservationJa": "施設への入場は予約不要。"
+    "reservationJa": "施設への入場は予約不要。",
+    "wikipediaTitle": "ららぽーとTOKYO-BAY",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY",
+    "wikipediaPageId": 833904,
+    "wikidataId": "Q11281386"
   },
   {
     "id": "nakayama-racecourse",
@@ -344235,7 +344239,11 @@
       "sourceUrl": "https://asukeyashiki.jp/"
     },
     "reservation": "Not required for general entry; hands-on craft workshops and BBQ facility (Asuke-mura) operate by prior arrangement.",
-    "reservationJa": "一般入館は予約不要。体験実習やBBQ施設「足助村」は事前申込制。"
+    "reservationJa": "一般入館は予約不要。体験実習やBBQ施設「足助村」は事前申込制。",
+    "wikipediaTitle": "三州足助屋敷",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B7%9E%E8%B6%B3%E5%8A%A9%E5%B1%8B%E6%95%B7",
+    "wikipediaPageId": 356689,
+    "wikidataId": "Q11355357"
   },
   {
     "id": "toyota-stadium",
@@ -346805,7 +346813,11 @@
       "sourceUrl": "https://www.nakatajima-sakyu.org/"
     },
     "reservation": "Not required for visiting the sand dunes.",
-    "reservationJa": "砂丘の見学は予約不要。"
+    "reservationJa": "砂丘の見学は予約不要。",
+    "wikipediaTitle": "中田島砂丘",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%94%B0%E5%B3%B6%E7%A0%82%E4%B8%98",
+    "wikipediaPageId": 522031,
+    "wikidataId": "Q1963977"
   },
   {
     "id": "kanzanji-onsen",
@@ -351615,7 +351627,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html"
-    }
+    },
+    "wikipediaTitle": "四間道",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E9%96%93%E9%81%93",
+    "wikipediaPageId": 2217480,
+    "wikidataId": "Q7496572"
   },
   {
     "id": "tsuruma-park",
@@ -352945,7 +352961,11 @@
       "sourceUrl": "https://www.city.nagoya.jp/kankou/rekishi/1004614/1004627/1016058.html"
     },
     "reservation": "Large-bus parking requires advance reservation.",
-    "reservationJa": "大型バス駐車場の利用は事前予約が必要。"
+    "reservationJa": "大型バス駐車場の利用は事前予約が必要。",
+    "wikipediaTitle": "名古屋市市政資料館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E5%B8%82%E6%94%BF%E8%B3%87%E6%96%99%E9%A4%A8",
+    "wikipediaPageId": 635494,
+    "wikidataId": "Q1089458"
   },
   {
     "id": "daisen-park",
@@ -353250,7 +353270,11 @@
       "sourceUrl": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html"
     },
     "reservation": "Not required for general park entry or parking.",
-    "reservationJa": "一般の公園利用・駐車場は予約不要。"
+    "reservationJa": "一般の公園利用・駐車場は予約不要。",
+    "wikipediaTitle": "大仙公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 398995,
+    "wikidataId": "Q11432310"
   },
   {
     "id": "mozu-hachimangu-shrine",
@@ -354293,7 +354317,11 @@
       "sourceUrl": "https://www.sakai-tcb.or.jp/spot/detail/153"
     },
     "reservation": "Individual visits need no advance booking; advance booking applies to groups of 15 or more.",
-    "reservationJa": "個人拝観は予約不要。15名以上の団体は事前予約制。"
+    "reservationJa": "個人拝観は予約不要。15名以上の団体は事前予約制。",
+    "wikipediaTitle": "妙国寺",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A6%99%E5%9B%BD%E5%AF%BA",
+    "wikipediaPageId": 408885,
+    "wikidataId": "Q3331932"
   },
   {
     "id": "old-sakai-lighthouse",
@@ -355244,7 +355272,11 @@
     },
     "reservation": "Not applicable during full-building renovation closure.",
     "reservationJa": "全館休館中のため利用不可。",
-    "recommendationEligible": false
+    "recommendationEligible": false,
+    "wikipediaTitle": "姫路市立美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 251623,
+    "wikidataId": "Q11447532"
   },
   {
     "id": "himeji-central-park",
@@ -355587,7 +355619,11 @@
       "sourceUrl": "https://www.central-park.co.jp/"
     },
     "reservation": "Not required for general admission, though web tickets and advance booking for certain safari bus tours/experiences are available.",
-    "reservationJa": "一般入園は予約不要。WEBチケット購入可、一部のサファリ体験・バスツアーは事前予約制。"
+    "reservationJa": "一般入園は予約不要。WEBチケット購入可、一部のサファリ体験・バスツアーは事前予約制。",
+    "wikipediaTitle": "姫路セントラルパーク",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+    "wikipediaPageId": 557555,
+    "wikidataId": "Q2585012"
   },
   {
     "id": "tegarayama-central-park",
@@ -356586,7 +356622,11 @@
       "sourceUrl": "https://www.sci-museum.jp/info/guide/"
     },
     "reservation": "Not required for general exhibition admission; online ticket purchase is available (especially recommended for planetarium shows).",
-    "reservationJa": "展示場の一般利用は予約不要。Webチケット事前購入可（プラネタリウムは事前購入推奨）。"
+    "reservationJa": "展示場の一般利用は予約不要。Webチケット事前購入可（プラネタリウムは事前購入推奨）。",
+    "wikipediaTitle": "大阪市立科学館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E7%AB%8B%E7%A7%91%E5%AD%A6%E9%A4%A8",
+    "wikipediaPageId": 128660,
+    "wikidataId": "Q875709"
   },
   {
     "id": "osaka-museum-of-natural-history",
@@ -356928,7 +356968,11 @@
       "sourceUrl": "https://omnh.jp/guide_top/guide"
     },
     "reservation": "Not required for individual visits.",
-    "reservationJa": "個人観覧は予約不要。"
+    "reservationJa": "個人観覧は予約不要。",
+    "wikipediaTitle": "大阪市立自然史博物館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E7%AB%8B%E8%87%AA%E7%84%B6%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 231272,
+    "wikidataId": "Q11440688"
   },
   {
     "id": "kids-plaza-osaka",
@@ -359388,7 +359432,11 @@
       "sourceUrl": "https://www.ivysquare.co.jp/access/"
     },
     "reservation": "Not required for entering the grounds or Kurabo Memorial Hall; hotel stays, dining, and pottery workshops offer advance booking.",
-    "reservationJa": "敷地内散策・倉紡記念館の入館は予約不要。宿泊・レストラン・陶芸体験等は事前申込可。"
+    "reservationJa": "敷地内散策・倉紡記念館の入館は予約不要。宿泊・レストラン・陶芸体験等は事前申込可。",
+    "wikipediaTitle": "倉敷アイビースクエア",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+    "wikipediaPageId": 919035,
+    "wikidataId": "Q11386670"
   },
   {
     "id": "hiroshima-city-museum-of-contemporary-art",
@@ -360995,7 +361043,11 @@
       "sourceUrl": "https://www.kato-jinja.or.jp/visit/"
     },
     "reservation": "Not required for general shrine visits; formal prayer ceremonies (gokigan) and group visits may be arranged with the shrine office.",
-    "reservationJa": "一般参拝は予約不要。ご祈願・団体参拝等は社務所へ事前連絡可。"
+    "reservationJa": "一般参拝は予約不要。ご祈願・団体参拝等は社務所へ事前連絡可。",
+    "wikipediaTitle": "加藤神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 1280164,
+    "wikidataId": "Q137707"
   },
   {
     "id": "ezu-lake-park",
@@ -362259,7 +362311,11 @@
       "sourceUrl": "https://kmma.jp/"
     },
     "reservation": "Not required for individual visits to the collection exhibition; select special exhibitions or groups may use advance booking.",
-    "reservationJa": "コレクション展の個人鑑賞は予約不要。一部企画展や団体利用は事前申込・予約推奨。"
+    "reservationJa": "コレクション展の個人鑑賞は予約不要。一部企画展や団体利用は事前申込・予約推奨。",
+    "wikipediaTitle": "北九州市立美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 426755,
+    "wikidataId": "Q3297769"
   },
   {
     "id": "terukuni-shrine",
@@ -363201,7 +363257,11 @@
       "sourceUrl": "https://www.miyazaki-city-zoo.jp/"
     },
     "reservation": "Not required for general zoo entry.",
-    "reservationJa": "一般入園は予約不要。"
+    "reservationJa": "一般入園は予約不要。",
+    "wikipediaTitle": "宮崎市フェニックス自然動物園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82%E3%83%95%E3%82%A7%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%9C%92",
+    "wikipediaPageId": 564724,
+    "wikidataId": "Q11454261"
   },
   {
     "id": "otokoyama-sake-museum",

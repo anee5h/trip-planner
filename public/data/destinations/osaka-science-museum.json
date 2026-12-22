@@ -337,5 +337,9 @@
     "sourceUrl": "https://www.sci-museum.jp/info/guide/"
   },
   "reservation": "Not required for general exhibition admission; online ticket purchase is available (especially recommended for planetarium shows).",
-  "reservationJa": "展示場の一般利用は予約不要。Webチケット事前購入可（プラネタリウムは事前購入推奨）。"
+  "reservationJa": "展示場の一般利用は予約不要。Webチケット事前購入可（プラネタリウムは事前購入推奨）。",
+  "wikipediaTitle": "大阪市立科学館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E7%AB%8B%E7%A7%91%E5%AD%A6%E9%A4%A8",
+  "wikipediaPageId": 128660,
+  "wikidataId": "Q875709"
 }

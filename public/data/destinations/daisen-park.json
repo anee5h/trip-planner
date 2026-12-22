@@ -294,5 +294,9 @@
     "sourceUrl": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html"
   },
   "reservation": "Not required for general park entry or parking.",
-  "reservationJa": "一般の公園利用・駐車場は予約不要。"
+  "reservationJa": "一般の公園利用・駐車場は予約不要。",
+  "wikipediaTitle": "大仙公園",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%85%AC%E5%9C%92",
+  "wikipediaPageId": 398995,
+  "wikidataId": "Q11432310"
 }

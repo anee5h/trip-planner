@@ -336,5 +336,9 @@
     "sourceUrl": "https://www.kato-jinja.or.jp/visit/"
   },
   "reservation": "Not required for general shrine visits; formal prayer ceremonies (gokigan) and group visits may be arranged with the shrine office.",
-  "reservationJa": "一般参拝は予約不要。ご祈願・団体参拝等は社務所へ事前連絡可。"
+  "reservationJa": "一般参拝は予約不要。ご祈願・団体参拝等は社務所へ事前連絡可。",
+  "wikipediaTitle": "加藤神社",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E7%A5%9E%E7%A4%BE",
+  "wikipediaPageId": 1280164,
+  "wikidataId": "Q137707"
 }

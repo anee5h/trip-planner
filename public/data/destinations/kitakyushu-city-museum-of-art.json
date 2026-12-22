@@ -317,5 +317,9 @@
     "sourceUrl": "https://kmma.jp/"
   },
   "reservation": "Not required for individual visits to the collection exhibition; select special exhibitions or groups may use advance booking.",
-  "reservationJa": "コレクション展の個人鑑賞は予約不要。一部企画展や団体利用は事前申込・予約推奨。"
+  "reservationJa": "コレクション展の個人鑑賞は予約不要。一部企画展や団体利用は事前申込・予約推奨。",
+  "wikipediaTitle": "北九州市立美術館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+  "wikipediaPageId": 426755,
+  "wikidataId": "Q3297769"
 }

@@ -336,5 +336,9 @@
     "sourceUrl": "https://www.sakai-tcb.or.jp/spot/detail/153"
   },
   "reservation": "Individual visits need no advance booking; advance booking applies to groups of 15 or more.",
-  "reservationJa": "個人拝観は予約不要。15名以上の団体は事前予約制。"
+  "reservationJa": "個人拝観は予約不要。15名以上の団体は事前予約制。",
+  "wikipediaTitle": "妙国寺",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A6%99%E5%9B%BD%E5%AF%BA",
+  "wikipediaPageId": 408885,
+  "wikidataId": "Q3331932"
 }
