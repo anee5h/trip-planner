@@ -299,5 +299,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "wikipediaTitle": "光が丘公園",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%89%E3%81%8C%E4%B8%98%E5%85%AC%E5%9C%92",
+  "wikipediaPageId": 907328,
+  "wikidataId": "Q6631678"
 }

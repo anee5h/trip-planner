@@ -292,5 +292,9 @@
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/"
   },
-  "recommendationEligible": false
+  "recommendationEligible": false,
+  "wikipediaTitle": "大田区立郷土博物館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
+  "wikipediaPageId": 4521659,
+  "wikidataId": "Q104708388"
 }

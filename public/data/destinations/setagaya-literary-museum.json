@@ -317,5 +317,9 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.setabun.or.jp/outline/index.html"
-  }
+  },
+  "wikipediaTitle": "世田谷文学館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E6%96%87%E5%AD%A6%E9%A4%A8",
+  "wikipediaPageId": 2236610,
+  "wikidataId": "Q11362100"
 }

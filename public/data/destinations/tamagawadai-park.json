@@ -309,5 +309,9 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.city.ota.tokyo.jp/shisetsu/park/tamagawadai.html"
-  }
+  },
+  "wikipediaTitle": "多摩川台公園",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%91%A9%E5%B7%9D%E5%8F%B0%E5%85%AC%E5%9C%92",
+  "wikipediaPageId": 883846,
+  "wikidataId": "Q11430740"
 }
