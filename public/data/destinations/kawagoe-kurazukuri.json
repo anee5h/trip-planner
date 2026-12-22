@@ -5,7 +5,7 @@
   "prefecture": "Saitama",
   "region": "Kanto",
   "nearHubs": ["kawagoe-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "historic_town",
   "category": "Culture",
   "categories": ["Culture", "History", "Food"],

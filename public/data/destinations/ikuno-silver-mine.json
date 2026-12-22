@@ -5,7 +5,7 @@
   "prefecture": "Hyogo",
   "region": "Kansai",
   "nearHubs": ["asago-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "museum",
   "category": "History",
   "categories": ["History", "Culture", "Museum"],

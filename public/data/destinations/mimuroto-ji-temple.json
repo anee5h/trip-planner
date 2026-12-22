@@ -5,7 +5,7 @@
   "prefecture": "Kyoto",
   "region": "Kansai",
   "nearHubs": ["uji-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "temple",
   "category": "Nature",
   "categories": ["Nature", "Culture", "Seasons"],

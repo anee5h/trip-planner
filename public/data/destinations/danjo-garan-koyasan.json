@@ -5,7 +5,7 @@
   "prefecture": "Wakayama",
   "region": "Kansai",
   "nearHubs": ["koya-town"],
-  "role": "destination",
+  "role": "poi",
   "kind": "temple",
   "category": "Culture",
   "categories": ["Culture", "History", "UNESCO"],

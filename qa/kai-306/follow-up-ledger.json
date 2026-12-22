@@ -427024,6 +427024,1325 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-576-roles-legacy",
+      "sequence": 76,
+      "date": "2026-12-22",
+      "title": "KAI-576 (13/N) — Normalise 107 legacy destination roles (98 poi, 9 standalone)",
+      "baseCommit": "43eb69e92f1e5fca39f6c8c613b6761c796fd274",
+      "pr": {
+        "label": "KAI-576 (13/N)",
+        "status": "Local work",
+        "url": "https://github.com/anee5h/trip-planner/pull/847"
+      },
+      "reason": "Normalise all 107 legacy role=destination records to valid union roles (98 poi, 9 standalone), assigning kishi-station-tama-cat to poi so its local-transport estimate stays walkable with zero budget golden drift. Clears all 107 OFF_UNION_ROLE warnings (catalog-warnings-baseline 406 -> 299).",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details regenerated 1,474 destination detail files and projections.",
+          "npm run check:catalog-ci passed with 0 errors and 299 warnings (OFF_UNION_ROLE 107 -> 0).",
+          "legacyCatalogueGolden.test.ts (1/1, zero drift) and kai-291a-anchor-tooling.test.ts (71/71) passed.",
+          "npm run audit:kai-306 verified the 76-entry follow-up ledger."
+        ],
+        "manual": [
+          "Kept kishi-station-tama-cat as role=poi per review so its station local-transport profile remains walkable."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.japan.travel/en/us/",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "38c3e5a98d3d5a879a35fe93b2fa5023325bf1c40750c084342980068fc64881",
+      "afterCanonicalSha256": "9b7dac0ad3719cf1c65443107f5918853adb21922d6bdc5df2774db09239b430",
+      "records": [
+        {
+          "id": "abeno-harukas-300-osaka",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "amanohashidate-kyoto",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "arima-onsen",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "asuka-fujiwara-nara",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "standalone"
+            }
+          ]
+        },
+        {
+          "id": "byodoin-temple",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "chogosonshi-ji-temple",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "standalone"
+            }
+          ]
+        },
+        {
+          "id": "churaumi-aquarium-motobu",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "cupnoodles-museum-osaka-ikeda",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "standalone"
+            }
+          ]
+        },
+        {
+          "id": "danjo-garan-koyasan",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "dotonbori",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "engyo-ji-mount-shosha",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "enryaku-ji-mount-hiei",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "fushimi-inari-taisha",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "genbudo-cave-park",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "genkyuen-garden",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "ginkaku-ji",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "heian-jingu",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "hiei-zan-driveway-observatory",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "hikone-castle-shiga",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "himeji-castle",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "hokki-ji-pagoda",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "horyuji-temple-nara",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "ikuno-silver-mine",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "ine-funaya-boathouses",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "standalone"
+            }
+          ]
+        },
+        {
+          "id": "ise-grand-shrine",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "izushi-castle-town",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kabira-bay-ishigaki",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kasamatsu-park-view",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kataonami-beach-wakanoura",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kawagoe-kurazukuri",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kennin-ji",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kimii-dera-temple",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kinkaku-ji",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kinosaki-onsen",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kishi-station-tama-cat",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kitano-ijinkan",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kobe-animal-kingdom",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kobe-harborland",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kobe-maritime-museum",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kobe-maya-night-view",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kobe-port-tower",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "koko-en-garden",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kokusai-dori-naha",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kouri-island-okinawa",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kumano-kodo-koya-wakayama",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kuromon-market",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kuroshio-market-marina-city",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-imperial-palace",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-international-manga-museum",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-national-museum",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-railway-museum",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "lake-biwa-shiga",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "meoto-iwa-wedded-rocks",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "meriken-park",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "miho-museum-koka",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "standalone"
+            }
+          ]
+        },
+        {
+          "id": "mimuroto-ji-temple",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "mount-yoshino-nara",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "standalone"
+            }
+          ]
+        },
+        {
+          "id": "mozufuruichi-kofun-osaka",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nachi-falls-wakayama",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "standalone"
+            }
+          ]
+        },
+        {
+          "id": "nakanoshima-museum-art-osaka",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nankinmachi-chinatown",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nanzen-ji",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nara-historic",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nara-park-todaiji",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "naramachi-historic-district",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nijo-castle-kyoto",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "ninna-ji",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nishiki-market",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nunobiki-falls",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nunobiki-herb-gardens",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "nunobiki-ropeway",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "okage-yokocho-oharai-machi",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "okunoin-cemetery-koyasan",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "omi-hachiman-canal",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "standalone"
+            }
+          ]
+        },
+        {
+          "id": "osaka-aquarium-kaiyukan",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "osaka-castle",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "osaka-castle-park",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "osaka-central-public-hall",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "osaka-museum-of-housing-and-living",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "osaka-station-city",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "philosopher-s-walk",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "ritsuunkyo-viewpoint",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "ryoan-ji",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "sakai-city-museum",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "sanjusangen-do",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "senjojiki-sandanbeki-cliffs",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "shinsaibashi",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "shinsekai",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "shirahama-beach-adventure-world",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "shirahige-shrine-lake-biwa",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "standalone"
+            }
+          ]
+        },
+        {
+          "id": "shitennoji",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "shuri-castle-okinawa",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "takayama-sanmachi",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "takeda-castle-ruins-hyogo",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "tempozan-ferris-wheel",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "tennoji-park",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "the-national-museum-of-art-osaka",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "tomogashima-islands",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "toshodai-ji-temple",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "uji-tea-culture-center",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "ukimido-mangetsu-ji",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "umeda-sky-building",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "universal-studios-japan",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "wakayama-castle",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "yakushi-ji-temple",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "yasaka-shrine",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        },
+        {
+          "id": "yonaha-maehama-beach-miyako",
+          "changes": [
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "destination",
+              "afterPresent": true,
+              "after": "poi"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

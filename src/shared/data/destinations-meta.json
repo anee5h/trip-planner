@@ -73,7 +73,7 @@
     "name": "Abeno Harukas 300 (Osaka Skyline)",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "viewpoint",
     "status": "published",
     "relationships": {
@@ -508,7 +508,7 @@
     "name": "Amanohashidate (Bridge to Heaven)",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -763,7 +763,7 @@
     "name": "Arima Onsen",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -1033,7 +1033,7 @@
     "name": "Ancient Capitals of Asuka and Fujiwara",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -1428,7 +1428,7 @@
     "name": "Byodoin Temple",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -1817,7 +1817,7 @@
     "name": "Chogosonshi-ji Tiger Temple",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "standalone",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -1911,7 +1911,7 @@
     "name": "Okinawa Churaumi Aquarium",
     "prefecture": "Okinawa",
     "region": "Okinawa",
-    "role": "destination",
+    "role": "poi",
     "kind": "aquarium",
     "status": "published",
     "relationships": {
@@ -1935,7 +1935,7 @@
     "name": "CupNoodles Museum Osaka Ikeda",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "standalone",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -2091,7 +2091,7 @@
     "name": "Danjo Garan Sacred Temple Complex",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -2271,7 +2271,7 @@
     "name": "Dotonbori",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "district",
     "status": "published",
     "relationships": {
@@ -2451,7 +2451,7 @@
     "name": "Engyo-ji Temple Mount Shosha",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -2523,7 +2523,7 @@
     "name": "Enryaku-ji Mount Hiei Monastery",
     "prefecture": "Shiga",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -3231,7 +3231,7 @@
     "name": "Fushimi Inari Taisha",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "shrine",
     "status": "published",
     "relationships": {
@@ -3336,7 +3336,7 @@
     "name": "Genbudo Basalt Cave Park",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "park",
     "status": "published",
     "relationships": {
@@ -3358,7 +3358,7 @@
     "name": "Genkyuen Feudal Garden",
     "prefecture": "Shiga",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "garden",
     "status": "published",
     "relationships": {
@@ -3550,7 +3550,7 @@
     "name": "Ginkaku-ji",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -4382,7 +4382,7 @@
     "name": "Heian Jingu",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "shrine",
     "status": "published",
     "relationships": {
@@ -4468,7 +4468,7 @@
     "name": "Mount Hiei Driveway & Yumemi Observatory",
     "prefecture": "Shiga",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "viewpoint",
     "status": "published",
     "relationships": {
@@ -4565,7 +4565,7 @@
     "name": "Hikone Castle (National Treasure)",
     "prefecture": "Shiga",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -4590,7 +4590,7 @@
     "name": "Himeji Castle (White Heron Castle)",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -5059,7 +5059,7 @@
     "name": "Hokki-ji Three-Story Pagoda",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -5213,7 +5213,7 @@
     "name": "Buddhist Monuments in the Horyu-ji Area",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -5538,7 +5538,7 @@
     "name": "Ikuno Historic Silver Mine",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -5632,7 +5632,7 @@
     "name": "Ine Funaya Boathouses",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "standalone",
     "kind": "historic_town",
     "status": "published",
     "relationships": {
@@ -5747,7 +5747,7 @@
     "name": "Ise Grand Shrine (Ise Jingu)",
     "prefecture": "Mie",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -6162,7 +6162,7 @@
     "name": "Izushi Historic Castle Town",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "status": "published",
     "relationships": {
@@ -6412,7 +6412,7 @@
     "name": "Kabira Bay",
     "prefecture": "Okinawa",
     "region": "Okinawa",
-    "role": "destination",
+    "role": "poi",
     "kind": "nature",
     "status": "published",
     "relationships": {
@@ -6989,7 +6989,7 @@
     "name": "Kasamatsu Park Lookout",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "viewpoint",
     "status": "published",
     "relationships": {
@@ -7047,7 +7047,7 @@
     "name": "Kataonami Beach & Wakanoura Bay",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "beach",
     "status": "published",
     "relationships": {
@@ -7229,7 +7229,7 @@
     "name": "Kawagoe Kurazukuri District",
     "prefecture": "Saitama",
     "region": "Kanto",
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "status": "published",
     "relationships": {
@@ -7495,7 +7495,7 @@
     "name": "Kennin-ji",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -7588,7 +7588,7 @@
     "name": "Kimii-dera Temple",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -7600,7 +7600,7 @@
     "name": "Kinkaku-ji",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -7622,7 +7622,7 @@
     "name": "Kinosaki Onsen",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -7791,7 +7791,7 @@
     "name": "Kishi Station Tama Cat Conductor",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "station",
     "status": "published",
     "relationships": {
@@ -7977,7 +7977,7 @@
     "name": "Kitano Ijinkan",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -8039,7 +8039,7 @@
     "name": "Kobe Animal Kingdom",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -8081,7 +8081,7 @@
     "name": "Kobe Harborland",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -8093,7 +8093,7 @@
     "name": "Kobe Maritime Museum",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -8105,7 +8105,7 @@
     "name": "Mount Maya Kikuseidai (Kobe)",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -8123,7 +8123,7 @@
     "name": "Kobe Port Tower",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "tower",
     "status": "published",
     "relationships": {
@@ -8284,7 +8284,7 @@
     "name": "Koko-en Garden",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "garden",
     "status": "published",
     "relationships": {
@@ -8314,7 +8314,7 @@
     "name": "Kokusai-dori & Makishi Public Market",
     "prefecture": "Okinawa",
     "region": "Okinawa",
-    "role": "destination",
+    "role": "poi",
     "kind": "district",
     "status": "published",
     "relationships": {
@@ -8515,7 +8515,7 @@
     "name": "Kouri Island & Heart Rock",
     "prefecture": "Okinawa",
     "region": "Okinawa",
-    "role": "destination",
+    "role": "poi",
     "kind": "island",
     "status": "published",
     "relationships": {
@@ -8705,7 +8705,7 @@
     "name": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -8870,7 +8870,7 @@
     "name": "Kuromon Market",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "market",
     "status": "published",
     "relationships": {
@@ -8882,7 +8882,7 @@
     "name": "Kuroshio Market Wakayama Marina City",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "market",
     "status": "published",
     "relationships": {
@@ -9058,7 +9058,7 @@
     "name": "Kyoto Imperial Palace",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -9070,7 +9070,7 @@
     "name": "Kyoto International Manga Museum",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -9082,7 +9082,7 @@
     "name": "Kyoto National Museum",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -9094,7 +9094,7 @@
     "name": "Kyoto Railway Museum",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -9190,7 +9190,7 @@
     "name": "Lake Biwa Scenic Cruise & Coast",
     "prefecture": "Shiga",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "lake",
     "status": "published",
     "relationships": {
@@ -10005,7 +10005,7 @@
     "name": "Meoto Iwa Wedded Rocks",
     "prefecture": "Mie",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "rock_formation",
     "status": "published",
     "relationships": {
@@ -10023,7 +10023,7 @@
     "name": "Meriken Park",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "park",
     "status": "published",
     "relationships": {
@@ -10048,7 +10048,7 @@
     "name": "Miho Museum Koka",
     "prefecture": "Shiga",
     "region": "Kansai",
-    "role": "destination",
+    "role": "standalone",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -10132,7 +10132,7 @@
     "name": "Mimuroto-ji Hydrangea Temple",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -10849,7 +10849,7 @@
     "name": "Mount Yoshino (Yoshinoyama)",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -10899,7 +10899,7 @@
     "name": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -11159,7 +11159,7 @@
     "name": "Nachi Falls & Pagoda",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "standalone",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -11593,7 +11593,7 @@
     "name": "Nakanoshima Museum of Art, Osaka",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -11739,7 +11739,7 @@
     "name": "Nankinmachi Chinatown",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "street",
     "status": "published",
     "relationships": {
@@ -11769,7 +11769,7 @@
     "name": "Nanzen-ji",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -11808,7 +11808,7 @@
     "name": "Historic Monuments of Ancient Nara",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -11820,7 +11820,7 @@
     "name": "Historic Nara (Todai-ji Great Buddha)",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -11834,7 +11834,7 @@
     "name": "Naramachi Historic Lattice District",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "status": "published",
     "relationships": {
@@ -12348,7 +12348,7 @@
     "name": "Nijo Castle (Kyoto)",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -12463,7 +12463,7 @@
     "name": "Ninna-ji",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -12617,7 +12617,7 @@
     "name": "Nishiki Market",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "market",
     "status": "published",
     "relationships": {
@@ -12781,7 +12781,7 @@
     "name": "Nunobiki Falls",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -12793,7 +12793,7 @@
     "name": "Nunobiki Herb Gardens",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "garden",
     "status": "published",
     "relationships": {
@@ -12805,7 +12805,7 @@
     "name": "Nunobiki Ropeway",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -13159,7 +13159,7 @@
     "name": "Okage Yokocho & Oharai-machi",
     "prefecture": "Mie",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "status": "published",
     "relationships": {
@@ -13364,7 +13364,7 @@
     "name": "Okunoin Sacred Forest Cemetery",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "cemetery",
     "status": "published",
     "relationships": {
@@ -13454,7 +13454,7 @@
     "name": "Omi-Hachiman Merchant Canal",
     "prefecture": "Shiga",
     "region": "Kansai",
-    "role": "destination",
+    "role": "standalone",
     "kind": "historic_town",
     "status": "published",
     "relationships": {
@@ -13733,7 +13733,7 @@
     "name": "Osaka Aquarium Kaiyukan",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "aquarium",
     "status": "published",
     "relationships": {
@@ -13745,7 +13745,7 @@
     "name": "Osaka Castle (Osaka-jo)",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -13760,7 +13760,7 @@
     "name": "Osaka Castle Park",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "park",
     "status": "published",
     "relationships": {
@@ -13772,7 +13772,7 @@
     "name": "Osaka City Central Public Hall",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -13834,7 +13834,7 @@
     "name": "Osaka Museum of Housing and Living",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -13882,7 +13882,7 @@
     "name": "Osaka Station City",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -14212,7 +14212,7 @@
     "name": "Philosopher's Walk",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -14403,7 +14403,7 @@
     "name": "Ritsuunkyo Sea of Clouds Viewpoint",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "viewpoint",
     "status": "published",
     "relationships": {
@@ -14445,7 +14445,7 @@
     "name": "Ryoan-ji",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -14914,7 +14914,7 @@
     "name": "Sakai City Museum & Daisen Kofun View",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -15041,7 +15041,7 @@
     "name": "Sanjusangen-do",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -15552,7 +15552,7 @@
     "name": "Senjojiki & Sandanbeki Rock Cliffs",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "cliff",
     "status": "published",
     "relationships": {
@@ -16261,7 +16261,7 @@
     "name": "Shinsaibashi",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -16273,7 +16273,7 @@
     "name": "Shinsekai",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -16315,7 +16315,7 @@
     "name": "Shirahama White Beach & Coastal Resort",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "beach",
     "status": "published",
     "relationships": {
@@ -16358,7 +16358,7 @@
     "name": "Shirahige Shrine Floating Torii",
     "prefecture": "Shiga",
     "region": "Kansai",
-    "role": "destination",
+    "role": "standalone",
     "kind": "shrine",
     "status": "published",
     "relationships": {
@@ -16497,7 +16497,7 @@
     "name": "Shitennoji",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -16724,7 +16724,7 @@
     "name": "Shuri Castle & Ryukyu Gusuku Sites",
     "prefecture": "Okinawa",
     "region": "Okinawa",
-    "role": "destination",
+    "role": "poi",
     "kind": "castle",
     "status": "published",
     "relationships": {
@@ -17497,7 +17497,7 @@
     "name": "Takayama Sanmachi",
     "prefecture": "Gifu",
     "region": "Chubu",
-    "role": "destination",
+    "role": "poi",
     "kind": "historic_town",
     "status": "published",
     "relationships": {
@@ -17515,7 +17515,7 @@
     "name": "Takeda Castle Ruins",
     "prefecture": "Hyogo",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "attraction",
     "status": "published",
     "relationships": {
@@ -17834,7 +17834,7 @@
     "name": "Tempozan Ferris Wheel",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "viewpoint",
     "status": "published",
     "relationships": {
@@ -17887,7 +17887,7 @@
     "name": "Tennoji Park",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -18011,7 +18011,7 @@
     "name": "The National Museum of Art, Osaka",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -18504,7 +18504,7 @@
     "name": "Tomogashima Islands (Laputa Island)",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "island",
     "status": "published",
     "relationships": {
@@ -18578,7 +18578,7 @@
     "name": "Toshodai-ji Temple",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -19227,7 +19227,7 @@
     "name": "Uji Tea Culture Center & Ujigami Shrine",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "shrine",
     "status": "published",
     "relationships": {
@@ -19239,7 +19239,7 @@
     "name": "Ukimido Mangetsu-ji Floating Temple",
     "prefecture": "Shiga",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -19251,7 +19251,7 @@
     "name": "Umeda Sky Building",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "museum",
     "status": "published",
     "relationships": {
@@ -19288,7 +19288,7 @@
     "name": "Universal Studios Japan",
     "prefecture": "Osaka",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "theme_park",
     "status": "published",
     "relationships": {
@@ -19637,7 +19637,7 @@
     "name": "Wakayama Castle",
     "prefecture": "Wakayama",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "castle",
     "status": "published",
     "relationships": {
@@ -19718,7 +19718,7 @@
     "name": "Yakushi-ji Temple",
     "prefecture": "Nara",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "temple",
     "status": "published",
     "relationships": {
@@ -19996,7 +19996,7 @@
     "name": "Yasaka Shrine",
     "prefecture": "Kyoto",
     "region": "Kansai",
-    "role": "destination",
+    "role": "poi",
     "kind": "shrine",
     "status": "published",
     "relationships": {
@@ -20453,7 +20453,7 @@
     "name": "Yonaha Maehama Beach",
     "prefecture": "Okinawa",
     "region": "Okinawa",
-    "role": "destination",
+    "role": "poi",
     "kind": "beach",
     "status": "published",
     "relationships": {

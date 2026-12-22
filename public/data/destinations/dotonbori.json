@@ -28,7 +28,7 @@
   "prefecture": "Osaka",
   "region": "Kansai",
   "kind": "district",
-  "role": "destination",
+  "role": "poi",
   "placeType": "destination",
   "areaId": "namba-minami",
   "relationships": {

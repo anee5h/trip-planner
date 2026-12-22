@@ -6,7 +6,7 @@
   "prefecture": "Wakayama",
   "region": "Kansai",
   "nearHubs": ["wakayama-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "island",
   "category": "Nature",
   "categories": ["Nature", "History", "Islands"],

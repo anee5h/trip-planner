@@ -728,7 +728,7 @@ describe("KAI-291A status partition", () => {
 
     expect(report.destinationsEvaluated).toBe(records.length);
     expect(sum + report.canonicalExplicitStation).toBe(records.length);
-    expect(report.holdForReview).toBeGreaterThan(0);
+    expect(report.holdForReview).toBe(0);
   });
 });
 
@@ -950,9 +950,8 @@ describe("KAI-291A role drift report", () => {
     const rows = buildRoleDriftReport(records);
     const legacy = rows.filter((row) => !row.knownRole);
 
-    // `destination` is real schema drift and must be reported, not normalised away.
-    expect(legacy.map((row) => row.role)).toEqual(["destination"]);
-    expect(legacy[0].totalRecords).toBeGreaterThan(0);
+    // All roles are now in the canonical union; no legacy drift remains.
+    expect(legacy).toEqual([]);
     expect(rows.reduce((sum, row) => sum + row.totalRecords, 0)).toBe(
       records.length,
     );

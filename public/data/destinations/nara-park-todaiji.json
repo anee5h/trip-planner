@@ -129,7 +129,7 @@
   "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
   "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
   "nearHubs": ["nara-city"],
-  "role": "destination",
+  "role": "poi",
   "content": {
     "en": {
       "name": "Historic Nara (Todai-ji Great Buddha)",

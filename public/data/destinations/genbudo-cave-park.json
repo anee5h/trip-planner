@@ -5,7 +5,7 @@
   "prefecture": "Hyogo",
   "region": "Kansai",
   "nearHubs": ["toyooka-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "park",
   "category": "Nature",
   "categories": ["Nature", "Geology", "Park"],

@@ -86,7 +86,7 @@
     "min": 3,
     "max": 5
   },
-  "role": "destination",
+  "role": "poi",
   "placeType": "destination",
   "areaId": "osaka-castle",
   "officialWebsite": "https://www.osakacastle.net/",

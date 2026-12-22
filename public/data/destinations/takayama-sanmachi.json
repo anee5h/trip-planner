@@ -5,7 +5,7 @@
   "prefecture": "Gifu",
   "region": "Chubu",
   "nearHubs": ["takayama-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "historic_town",
   "category": "Culture",
   "categories": ["Culture", "History", "Food"],

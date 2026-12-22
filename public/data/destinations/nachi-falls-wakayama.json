@@ -87,7 +87,7 @@
   "parking": "Available on site",
   "schemaVersion": 2,
   "walkingIntensity": "high",
-  "role": "destination",
+  "role": "standalone",
   "placeType": "destination",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {

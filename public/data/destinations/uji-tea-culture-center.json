@@ -5,7 +5,7 @@
   "prefecture": "Kyoto",
   "region": "Kansai",
   "nearHubs": ["uji-city", "kyoto-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "shrine",
   "category": "Culture",
   "categories": ["Culture", "History", "UNESCO"],

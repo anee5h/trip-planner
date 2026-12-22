@@ -122,7 +122,7 @@
   "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
   "openingHoursJa": "05:00〜17:00/18:00/19:00（季節により変動）",
   "nearHubs": ["ise-city"],
-  "role": "destination",
+  "role": "poi",
   "content": {
     "en": {
       "name": "Ise Grand Shrine (Ise Jingu)",

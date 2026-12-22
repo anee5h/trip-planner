@@ -5,7 +5,7 @@
   "prefecture": "Mie",
   "region": "Kansai",
   "nearHubs": ["ise-city"],
-  "role": "destination",
+  "role": "poi",
   "kind": "rock_formation",
   "category": "Nature",
   "categories": ["Nature", "Culture", "Views"],

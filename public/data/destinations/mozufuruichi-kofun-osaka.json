@@ -74,7 +74,7 @@
     "walkingIntensity": 8
   },
   "walkingIntensity": "low",
-  "role": "destination",
+  "role": "poi",
   "placeType": "destination",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
