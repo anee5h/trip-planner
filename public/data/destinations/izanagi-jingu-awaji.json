@@ -291,5 +291,9 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "wikipediaTitle": "伊弉諾神宮",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%BC%89%E8%AB%BE%E7%A5%9E%E5%AE%AE",
+  "wikipediaPageId": 424562,
+  "wikidataId": "Q10884977"
 }

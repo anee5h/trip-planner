@@ -168013,7 +168013,11 @@
       "method": "calculated",
       "confidence": "medium",
       "basis": "Official access evidence verifies the destination gateway/mode; the listed value is a deterministic regional fallback duration, not a personalized origin estimate or fare."
-    }
+    },
+    "wikipediaTitle": "十和田市現代美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%92%8C%E7%94%B0%E5%B8%82%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 1442365,
+    "wikidataId": "Q11404944"
   },
   {
     "id": "hirosaki-neputa-mura",
@@ -169580,7 +169584,11 @@
       "modelVersion": "season-model-v1",
       "confidence": "unknown",
       "basis": "hash-era template vector (fractional values, no provenance, default bestMonths) removed; season unknown until sourced"
-    }
+    },
+    "wikipediaTitle": "小岩井農場",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B2%A9%E4%BA%95%E8%BE%B2%E5%A0%B4",
+    "wikipediaPageId": 164947,
+    "wikidataId": "Q11460030"
   },
   {
     "id": "motsu-ji",
@@ -172299,7 +172307,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "会津武家屋敷",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7",
+    "wikipediaPageId": 4594449,
+    "wikidataId": "Q112033912"
   },
   {
     "id": "nisshinkan",
@@ -173890,7 +173902,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.town.miharu.fukushima.jp/soshiki/7/02-0101setumei1.html"
-    }
+    },
+    "wikipediaTitle": "三春滝桜",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%98%A5%E6%BB%9D%E6%A1%9C",
+    "wikipediaPageId": 281455,
+    "wikidataId": "Q3132219"
   },
   {
     "status": "published",
@@ -184026,7 +184042,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "大野城",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%9F%8E",
+    "wikipediaPageId": 158227,
+    "wikidataId": "Q1206694"
   },
   {
     "id": "hizen-nagoya-castle",
@@ -207510,7 +207530,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.farm-tomita.co.jp/"
-    }
+    },
+    "wikipediaTitle": "ファーム富田",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E5%AF%8C%E7%94%B0",
+    "wikipediaPageId": 1058831,
+    "wikidataId": "Q10954584"
   },
   {
     "id": "shikisai-no-oka",
@@ -210637,7 +210661,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "ジャングリア沖縄",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%B0%E3%83%AA%E3%82%A2%E6%B2%96%E7%B8%84",
+    "wikipediaPageId": 5093451,
+    "wikidataId": "Q133878783"
   },
   {
     "id": "dmm-kariyushi-aquarium",
@@ -211005,7 +211033,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "DMMかりゆし水族館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/DMM%E3%81%8B%E3%82%8A%E3%82%86%E3%81%97%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "wikipediaPageId": 3822013,
+    "wikidataId": "Q56347666"
   },
   {
     "id": "kiyomizu-dera",
@@ -214123,7 +214155,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "ふなばしアンデルセン公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%AA%E3%81%B0%E3%81%97%E3%82%A2%E3%83%B3%E3%83%87%E3%83%AB%E3%82%BB%E3%83%B3%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 2074032,
+    "wikidataId": "Q11277206"
   },
   {
     "id": "nakayama-hokekyoji-ichikawa",
@@ -219745,7 +219781,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "ジブリパーク",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%96%E3%83%AA%E3%83%91%E3%83%BC%E3%82%AF",
+    "wikipediaPageId": 4137465,
+    "wikidataId": "Q97125735"
   },
   {
     "id": "legoland-japan-nagoya",
@@ -220051,7 +220091,11 @@
       "detail": "Canonical arrival Nagoya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "wikipediaTitle": "レゴランド・ジャパン",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%B4%E3%83%A9%E3%83%B3%E3%83%89%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "wikipediaPageId": 3580028,
+    "wikidataId": "Q29168099"
   },
   {
     "id": "higashiyama-zoo-and-botanical-gardens",
@@ -222728,7 +222772,11 @@
       "detail": "Canonical arrival Hakata Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
       "kind": "unavailable",
       "reason": "fare_not_found"
-    }
+    },
+    "wikipediaTitle": "マリンワールド海の中道",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E6%B5%B7%E3%81%AE%E4%B8%AD%E9%81%93",
+    "wikipediaPageId": 631168,
+    "wikidataId": "Q6764266"
   },
   {
     "id": "nokonoshima-island-park",
@@ -225640,7 +225688,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "ニンテンドーミュージアム",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%B3%E3%83%86%E3%83%B3%E3%83%89%E3%83%BC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+    "wikipediaPageId": 4828461,
+    "wikidataId": "Q123124346"
   },
   {
     "id": "miyama-kayabuki-no-sato",
@@ -226537,7 +226589,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "伊弉諾神宮",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%BC%89%E8%AB%BE%E7%A5%9E%E5%AE%AE",
+    "wikipediaPageId": 424562,
+    "wikidataId": "Q10884977"
   },
   {
     "id": "awaji-farm-park-england-hill",
@@ -227746,7 +227802,11 @@
       "summer": 6,
       "autumn": 10,
       "winter": 3
-    }
+    },
+    "wikipediaTitle": "みたらい渓谷",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%9F%E3%82%89%E3%81%84%E6%B8%93%E8%B0%B7",
+    "wikipediaPageId": 3224615,
+    "wikidataId": "Q21654796"
   },
   {
     "id": "nijigen-no-mori-awaji",
@@ -229483,7 +229543,11 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "wikipediaTitle": "四国カルスト",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD%E3%82%AB%E3%83%AB%E3%82%B9%E3%83%88",
+    "wikipediaPageId": 213400,
+    "wikidataId": "Q11419667"
   },
   {
     "id": "ainokura-gassho-village",
