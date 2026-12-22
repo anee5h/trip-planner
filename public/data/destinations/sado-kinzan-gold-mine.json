@@ -380,5 +380,9 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "transportZoneId": "sado"
+  "transportZoneId": "sado",
+  "wikipediaTitle": "史跡 佐渡金山",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8F%B2%E8%B7%A1_%E4%BD%90%E6%B8%A1%E9%87%91%E5%B1%B1",
+  "wikipediaPageId": 5119714,
+  "wikidataId": "Q136163112"
 }

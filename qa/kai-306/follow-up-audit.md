@@ -15033,3 +15033,92 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yashimagahara-wetland
 
 - Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+## 83. KAI-576 (20/N) — Add verified Japanese Wikipedia identities (extra batch 7/10)
+
+- Date: 2026-12-22.
+- Reason: Add explicit Japanese Wikipedia identity fields (title, language, URL, page id, Wikidata id) for 16 places whose Japanese name exactly matches a Japanese Wikipedia article title and whose article extract/categories name the record prefecture.
+- Related PR: [KAI-576 (20/N)](https://github.com/anee5h/trip-planner/pull/854) (Local work).
+- Canonical SHA-256: `7220ce65aecc` → `295a1c209cb6`.
+- Revert: no.
+
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%81%BB%E3%81%9F%E3%82%8B%E3%81%84%E3%81%8B%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0](https://ja.wikipedia.org/wiki/%E3%81%BB%E3%81%9F%E3%82%8B%E3%81%84%E3%81%8B%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8](https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%A2Bandai](https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%A2Bandai).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%AD%E3%83%A2%E3%83%88%E7%9C%9F%E7%8F%A0%E5%B3%B6](https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%AD%E3%83%A2%E3%83%88%E7%9C%9F%E7%8F%A0%E5%B3%B6).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%9D%89%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%9D%89%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0](https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89%E5%90%88%E6%8E%8C%E6%9D%91](https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89%E5%90%88%E6%8E%8C%E6%9D%91).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B3%80%E6%B5%81%E5%BF%8D%E8%80%85%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B3%80%E6%B5%81%E5%BF%8D%E8%80%85%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E6%9C%9D%E5%B8%82](https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E6%9C%9D%E5%B8%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%B9%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%B9%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%94%BA%E8%8A%B1%E8%A1%97](https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%94%BA%E8%8A%B1%E8%A1%97).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%8F%B2%E8%B7%A1_%E4%BD%90%E6%B8%A1%E9%87%91%E5%B1%B1](https://ja.wikipedia.org/wiki/%E5%8F%B2%E8%B7%A1_%E4%BD%90%E6%B8%A1%E9%87%91%E5%B1%B1).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B7%9D%E6%9C%9D%E5%B8%82](https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B7%9D%E6%9C%9D%E5%B8%82).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%AE%BF%E6%A0%B9%E6%9C%A8](https://ja.wikipedia.org/wiki/%E5%AE%BF%E6%A0%B9%E6%9C%A8).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3](https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3).
+- Source (2026-12-20): [https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8).
+
+### furumachi-geigi-district
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### gero-onsen-gassho-village
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hakodate-morning-market
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### hotaruika-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### iga-ryu-ninja-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### mikimoto-pearl-island
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### miyagawa-morning-market
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### northern-culture-museum
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### onomichi-city-museum-art
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### otaru-canal
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### pia-bandai
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### sado-kinzan-gold-mine
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### shukunegi-historic-district
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### takefu-knife-village
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### ueno-farm
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.
+
+### yonezawa-uesugi-shrine
+
+- Changed paths: `wikipediaTitle`, `wikipediaUrl`, `wikipediaPageId`, `wikidataId`.

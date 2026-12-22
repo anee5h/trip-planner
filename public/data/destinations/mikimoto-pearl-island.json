@@ -478,5 +478,9 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "wikipediaTitle": "ミキモト真珠島",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%AD%E3%83%A2%E3%83%88%E7%9C%9F%E7%8F%A0%E5%B3%B6",
+  "wikipediaPageId": 2566577,
+  "wikidataId": "Q6849883"
 }

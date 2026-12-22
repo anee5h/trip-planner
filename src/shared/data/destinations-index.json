@@ -260170,7 +260170,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "ほたるいかミュージアム",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%BB%E3%81%9F%E3%82%8B%E3%81%84%E3%81%8B%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+    "wikipediaPageId": 1154388,
+    "wikidataId": "Q11277755"
   },
   {
     "id": "shinminato-kittokito-market",
@@ -262553,7 +262557,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "タケフナイフビレッジ",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8",
+    "wikipediaPageId": 2906454,
+    "wikidataId": "Q17210480"
   },
   {
     "id": "tsuruga-red-brick-warehouse",
@@ -263578,7 +263586,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "小樽運河",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3",
+    "wikipediaPageId": 316631,
+    "wikidataId": "Q10959355"
   },
   {
     "id": "sakaimachi-street",
@@ -265151,7 +265163,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "上野ファーム",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0",
+    "wikipediaPageId": 1650139,
+    "wikidataId": "Q11360263"
   },
   {
     "id": "blue-pond",
@@ -267678,7 +267694,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "函館朝市",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E6%9C%9D%E5%B8%82",
+    "wikipediaPageId": 2173943,
+    "wikidataId": "Q10896697"
   },
   {
     "id": "furano-cheese-factory",
@@ -268754,7 +268774,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "北方文化博物館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%B9%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 433291,
+    "wikidataId": "Q11246368"
   },
   {
     "id": "pia-bandai",
@@ -269161,7 +269185,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "ピアBandai",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%A2Bandai",
+    "wikipediaPageId": 3890145,
+    "wikidataId": "Q60637648"
   },
   {
     "id": "minatopia-niigata-history-museum",
@@ -269919,7 +269947,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "古町花街",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%94%BA%E8%8A%B1%E8%A1%97",
+    "wikipediaPageId": 2836298,
+    "wikidataId": "Q17214905"
   },
   {
     "id": "sado-kinzan-gold-mine",
@@ -270311,7 +270343,11 @@
       },
       "noteKey": "destination.scoreEstimatedNote"
     },
-    "transportZoneId": "sado"
+    "transportZoneId": "sado",
+    "wikipediaTitle": "史跡 佐渡金山",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8F%B2%E8%B7%A1_%E4%BD%90%E6%B8%A1%E9%87%91%E5%B1%B1",
+    "wikipediaPageId": 5119714,
+    "wikidataId": "Q136163112"
   },
   {
     "id": "shukunegi-historic-district",
@@ -270758,7 +270794,11 @@
       },
       "noteKey": "destination.scoreEstimatedNote"
     },
-    "transportZoneId": "sado"
+    "transportZoneId": "sado",
+    "wikipediaTitle": "宿根木",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%BF%E6%A0%B9%E6%9C%A8",
+    "wikipediaPageId": 2383380,
+    "wikidataId": "Q11455626"
   },
   {
     "id": "sado-toki-forest-park",
@@ -274275,7 +274315,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "上杉神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%9D%89%E7%A5%9E%E7%A4%BE",
+    "wikipediaPageId": 644288,
+    "wikidataId": "Q10867478"
   },
   {
     "id": "sand-museum",
@@ -281476,7 +281520,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "ミキモト真珠島",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%AD%E3%83%A2%E3%83%88%E7%9C%9F%E7%8F%A0%E5%B3%B6",
+    "wikipediaPageId": 2566577,
+    "wikidataId": "Q6849883"
   },
   {
     "id": "yokoyama-observatory-ago-bay",
@@ -282805,7 +282853,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "伊賀流忍者博物館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B3%80%E6%B5%81%E5%BF%8D%E8%80%85%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 1348827,
+    "wikidataId": "Q4306401"
   },
   {
     "id": "suzuka-circuit-park",
@@ -284577,7 +284629,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "宮川朝市",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B7%9D%E6%9C%9D%E5%B8%82",
+    "wikipediaPageId": 1662517,
+    "wikidataId": "Q11454701"
   },
   {
     "id": "takayama-jinya",
@@ -286358,7 +286414,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "下呂温泉合掌村",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89%E5%90%88%E6%8E%8C%E6%9D%91",
+    "wikipediaPageId": 1820723,
+    "wikidataId": "Q11360703"
   },
   {
     "id": "gujo-sample-kobo",
@@ -287855,7 +287915,11 @@
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
-    }
+    },
+    "wikipediaTitle": "尾道市立美術館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "wikipediaPageId": 1488014,
+    "wikidataId": "Q11465485"
   },
   {
     "id": "onomichi-port-shimanami-cycling-segment",
