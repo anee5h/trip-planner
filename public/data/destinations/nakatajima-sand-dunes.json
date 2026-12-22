@@ -321,5 +321,9 @@
     "sourceUrl": "https://www.nakatajima-sakyu.org/"
   },
   "reservation": "Not required for visiting the sand dunes.",
-  "reservationJa": "砂丘の見学は予約不要。"
+  "reservationJa": "砂丘の見学は予約不要。",
+  "wikipediaTitle": "中田島砂丘",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%94%B0%E5%B3%B6%E7%A0%82%E4%B8%98",
+  "wikipediaPageId": 522031,
+  "wikidataId": "Q1963977"
 }

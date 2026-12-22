@@ -284,5 +284,9 @@
     "sourceUrl": "https://www.miyazaki-city-zoo.jp/"
   },
   "reservation": "Not required for general zoo entry.",
-  "reservationJa": "一般入園は予約不要。"
+  "reservationJa": "一般入園は予約不要。",
+  "wikipediaTitle": "宮崎市フェニックス自然動物園",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82%E3%83%95%E3%82%A7%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9%E8%87%AA%E7%84%B6%E5%8B%95%E7%89%A9%E5%9C%92",
+  "wikipediaPageId": 564724,
+  "wikidataId": "Q11454261"
 }

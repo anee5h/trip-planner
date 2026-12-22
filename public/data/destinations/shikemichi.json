@@ -282,5 +282,9 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.city.nagoya.jp/kankou/rekishi/1017254/1017255.html"
-  }
+  },
+  "wikipediaTitle": "四間道",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E9%96%93%E9%81%93",
+  "wikipediaPageId": 2217480,
+  "wikidataId": "Q7496572"
 }

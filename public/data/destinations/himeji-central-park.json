@@ -332,5 +332,9 @@
     "sourceUrl": "https://www.central-park.co.jp/"
   },
   "reservation": "Not required for general admission, though web tickets and advance booking for certain safari bus tours/experiences are available.",
-  "reservationJa": "一般入園は予約不要。WEBチケット購入可、一部のサファリ体験・バスツアーは事前予約制。"
+  "reservationJa": "一般入園は予約不要。WEBチケット購入可、一部のサファリ体験・バスツアーは事前予約制。",
+  "wikipediaTitle": "姫路セントラルパーク",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF",
+  "wikipediaPageId": 557555,
+  "wikidataId": "Q2585012"
 }

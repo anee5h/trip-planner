@@ -302,5 +302,9 @@
   },
   "reservation": "Not applicable during full-building renovation closure.",
   "reservationJa": "全館休館中のため利用不可。",
-  "recommendationEligible": false
+  "recommendationEligible": false,
+  "wikipediaTitle": "姫路市立美術館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+  "wikipediaPageId": 251623,
+  "wikidataId": "Q11447532"
 }

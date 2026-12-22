@@ -328,5 +328,9 @@
     "sourceUrl": "https://omnh.jp/guide_top/guide"
   },
   "reservation": "Not required for individual visits.",
-  "reservationJa": "個人観覧は予約不要。"
+  "reservationJa": "個人観覧は予約不要。",
+  "wikipediaTitle": "大阪市立自然史博物館",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82%E7%AB%8B%E8%87%AA%E7%84%B6%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+  "wikipediaPageId": 231272,
+  "wikidataId": "Q11440688"
 }

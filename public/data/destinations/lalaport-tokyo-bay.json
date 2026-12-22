@@ -299,5 +299,9 @@
     "sourceUrl": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/info/"
   },
   "reservation": "Not required for shopping mall entry.",
-  "reservationJa": "施設への入場は予約不要。"
+  "reservationJa": "施設への入場は予約不要。",
+  "wikipediaTitle": "ららぽーとTOKYO-BAY",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY",
+  "wikipediaPageId": 833904,
+  "wikidataId": "Q11281386"
 }
