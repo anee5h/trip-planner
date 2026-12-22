@@ -317553,7 +317553,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html"
-    }
+    },
+    "wikipediaTitle": "千住大橋",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
+    "wikipediaPageId": 336214,
+    "wikidataId": "Q11405344"
   },
   {
     "id": "shobunuma-park",
@@ -317848,7 +317852,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.city.adachi.tokyo.jp/k-iji/shisetsu/koen/010.html"
-    }
+    },
+    "wikipediaTitle": "しょうぶ沼公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%82%87%E3%81%86%E3%81%B6%E6%B2%BC%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 5117673,
+    "wikidataId": "Q42312828"
   },
   {
     "id": "itabashi-city-historical-museum",
@@ -319783,7 +319791,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://osanbashi.jp/faq"
-    }
+    },
+    "wikipediaTitle": "大さん橋",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E3%81%95%E3%82%93%E6%A9%8B",
+    "wikipediaPageId": 399285,
+    "wikidataId": "Q3518430"
   },
   {
     "id": "yokohama-park",
@@ -321000,7 +321012,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/Berrick-Hall/about/outline.php"
-    }
+    },
+    "wikipediaTitle": "ベーリック・ホール",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%BC%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB",
+    "wikipediaPageId": 3502288,
+    "wikidataId": "Q28685468"
   },
   {
     "id": "yokohama-tram-museum",
@@ -323601,7 +323617,11 @@
       "sourceUrl": "https://www.iseyama.jp/gokitou/"
     },
     "reservation": "Not required for general worship. Advance reservation available for corporate/group prayers and shrine weddings.",
-    "reservationJa": "一般参拝は予約不要。法人祈願・神前結婚式は予約可。"
+    "reservationJa": "一般参拝は予約不要。法人祈願・神前結婚式は予約可。",
+    "wikipediaTitle": "伊勢山皇大神宮",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B1%B1%E7%9A%87%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+    "wikipediaPageId": 609767,
+    "wikidataId": "Q11378990"
   },
   {
     "id": "kanazawa-bunko",
@@ -326684,7 +326704,11 @@
       "sourceUrl": "https://southernbeachchigasaki.com/"
     },
     "reservation": "Not required for beach access; beach huts and organized activities operate by prior arrangement.",
-    "reservationJa": "海水浴場・砂浜の利用は予約不要。海の家や各種イベントは事前申込制の場合あり。"
+    "reservationJa": "海水浴場・砂浜の利用は予約不要。海の家や各種イベントは事前申込制の場合あり。",
+    "wikipediaTitle": "サザンビーチちがさき",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%B6%E3%83%B3%E3%83%93%E3%83%BC%E3%83%81%E3%81%A1%E3%81%8C%E3%81%95%E3%81%8D",
+    "wikipediaPageId": 1127037,
+    "wikidataId": "Q11304625"
   },
   {
     "id": "chigasaki-city-museum-of-art",
@@ -327958,7 +327982,11 @@
       "sourceUrl": "https://www.kanagawaparks.com/mikasa/news/202604071524526769.html"
     },
     "reservation": "Not required for park entry; commercial filming and organized events by prior arrangement.",
-    "reservationJa": "入園は予約不要。撮影やイベント利用は事前申込制。"
+    "reservationJa": "入園は予約不要。撮影やイベント利用は事前申込制。",
+    "wikipediaTitle": "三笠公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%AC%A0%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 244343,
+    "wikidataId": "Q6845719"
   },
   {
     "id": "verny-park",
@@ -328255,7 +328283,11 @@
       "sourceUrl": "https://www.kanagawaparks.com/verny/"
     },
     "reservation": "Not required for park grounds; large bus parking and event permits by prior arrangement.",
-    "reservationJa": "園内散策は予約不要。大型バス駐車やイベント利用は事前申込制。"
+    "reservationJa": "園内散策は予約不要。大型バス駐車やイベント利用は事前申込制。",
+    "wikipediaTitle": "ヴェルニー公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%AB%E3%83%8B%E3%83%BC%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 1898692,
+    "wikidataId": "Q11352164"
   },
   {
     "id": "dobuita-street",
@@ -330099,7 +330131,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://miyagasekankou.com/"
-    }
+    },
+    "wikipediaTitle": "宮ヶ瀬湖",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
+    "wikipediaPageId": 290189,
+    "wikidataId": "Q2383422"
   },
   {
     "id": "tsukui-castle",
@@ -333198,7 +333234,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.seseragikan.com/"
-    }
+    },
+    "wikipediaTitle": "二ヶ領用水",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E3%83%B6%E9%A0%98%E7%94%A8%E6%B0%B4",
+    "wikipediaPageId": 189229,
+    "wikidataId": "Q11371257"
   },
   {
     "id": "kawaguchi-city-green-center",
@@ -334139,7 +334179,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.maruetsu-kaihatsu.co.jp/mstown/kawaguchi.html"
-    }
+    },
+    "wikipediaTitle": "キュポ・ラ",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A5%E3%83%9D%E3%83%BB%E3%83%A9",
+    "wikipediaPageId": 2360872,
+    "wikidataId": "Q11297459"
   },
   {
     "id": "kawaguchi-shrine",
@@ -335733,7 +335777,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://tokorozawa-sakuratown.com/guide/hours.html"
-    }
+    },
+    "wikipediaTitle": "ところざわサクラタウン",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%93%E3%82%8D%E3%81%96%E3%82%8F%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%BF%E3%82%A6%E3%83%B3",
+    "wikipediaPageId": 3512564,
+    "wikidataId": "Q28686215"
   },
   {
     "id": "seibuen-yuenchi",
@@ -336708,7 +336756,11 @@
       "sourceUrl": "https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou"
     },
     "reservation": "Walk-in admission available for individual visitors (school/group fee-exemption applications due 10 days prior).",
-    "reservationJa": "個人は予約不要で当日入館可（学校教育課程等の減免申請は見学予定日の10日前まで）。"
+    "reservationJa": "個人は予約不要で当日入館可（学校教育課程等の減免申請は見学予定日の10日前まで）。",
+    "wikipediaTitle": "埼玉県立歴史と民俗の博物館",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E3%81%A8%E6%B0%91%E4%BF%97%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+    "wikipediaPageId": 483834,
+    "wikidataId": "Q11248611"
   },
   {
     "id": "iwatsuki-castle",
@@ -338271,7 +338323,11 @@
       "sourceUrl": "https://www.expocenter.or.jp/information/opening/"
     },
     "reservation": "Same-day tickets sold at the counter only (cash only, no advance individual sales; groups of 20+ arrange ahead).",
-    "reservationJa": "個人は当日券のみ窓口販売（現金のみ・事前販売なし）。20名以上の団体は要事前予約。"
+    "reservationJa": "個人は当日券のみ窓口販売（現金のみ・事前販売なし）。20名以上の団体は要事前予約。",
+    "wikipediaTitle": "つくばエキスポセンター",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%81%8F%E3%81%B0%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%9D%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "wikipediaPageId": 2380664,
+    "wikidataId": "Q11272218"
   },
   {
     "id": "utsunomiya-castle-ruins-park",
@@ -338564,7 +338620,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://www.utsunomiya-cvb.org/spot/detail_10010.html"
-    }
+    },
+    "wikipediaTitle": "宇都宮城址公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 1147927,
+    "wikidataId": "Q11449720"
   },
   {
     "id": "hachimanyama-park",
@@ -338865,7 +338925,11 @@
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://hatimanyama.jp/%e6%96%bd%e8%a8%ad%e8%a9%b3%e7%b4%b0/"
-    }
+    },
+    "wikipediaTitle": "八幡山公園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B1%B1%E5%85%AC%E5%9C%92",
+    "wikipediaPageId": 1139365,
+    "wikidataId": "Q11390960"
   },
   {
     "id": "tochigi-prefectural-museum",

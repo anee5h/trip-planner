@@ -272,5 +272,9 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://www.city.arakawa.tokyo.jp/a020/foreign/ja/240009.html"
-  }
+  },
+  "wikipediaTitle": "千住大橋",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
+  "wikipediaPageId": 336214,
+  "wikidataId": "Q11405344"
 }

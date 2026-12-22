@@ -316,5 +316,9 @@
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-20",
     "sourceUrl": "https://osanbashi.jp/faq"
-  }
+  },
+  "wikipediaTitle": "大さん橋",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E3%81%95%E3%82%93%E6%A9%8B",
+  "wikipediaPageId": 399285,
+  "wikidataId": "Q3518430"
 }

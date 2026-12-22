@@ -284,5 +284,9 @@
     "sourceUrl": "https://www.kanagawaparks.com/verny/"
   },
   "reservation": "Not required for park grounds; large bus parking and event permits by prior arrangement.",
-  "reservationJa": "園内散策は予約不要。大型バス駐車やイベント利用は事前申込制。"
+  "reservationJa": "園内散策は予約不要。大型バス駐車やイベント利用は事前申込制。",
+  "wikipediaTitle": "ヴェルニー公園",
+  "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%AB%E3%83%8B%E3%83%BC%E5%85%AC%E5%9C%92",
+  "wikipediaPageId": 1898692,
+  "wikidataId": "Q11352164"
 }
