@@ -113,7 +113,7 @@
     "check:workflow-safety": "node scripts/check-workflow-safety.mjs"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@react-map/japan": "^1.0.10",
     "@supabase/supabase-js": "^2.120.0",
     "class-variance-authority": "^0.7.1",
